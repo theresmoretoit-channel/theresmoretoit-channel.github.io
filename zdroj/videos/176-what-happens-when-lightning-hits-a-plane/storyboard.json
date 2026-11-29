@@ -1,0 +1,712 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "pause": 0.6,
+      "note": "První obrazovka nese myšlenku (ne SDXL): blesk do letadla je rutina, ne katastrofa. PÁTEŘ 1 = profil() v _kit.py (letadlo z boku, nos vpravo) na pevných souřadnicích PROFIL; vrací se v S03–S04, S15–S17, S23, S26, S28, S28b, S55–S56. BARVY: modrobílá BLESK = výhradně blesk a proud; ambrová = „o tomhle je řeč“.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ profil() uprostřed, v tenké šedé vrstvě mraku. Krátký modrobílý blesk se dotýká nosu. Pod letadlem velký nápis ABOUT ONCE A YEAR, nad ním ztlumeně A TYPICAL PASSENGER JET · ON AVERAGE."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "pause": 0.6,
+      "note": "„Somewhere in the world today… several times“: několik ze všech letadel ve vzduchu, ne většina. assert: právě 3 záblesky ze 14 — „several“, nic víc; čísla se v obraze neuvádějí.",
+      "diagram_generator": "uvod",
+      "diagram": "Vodorovná linie obzoru přes celou šířku, nad ní 14 malých siluet letadel z boku v různých výškách (zmenšený profil()). U tří z nich malý modrobílý záblesk. Nápis TODAY · PROBABLY SEVERAL TIMES."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Čárkovaně, protože je to představa, kterou scéna vyvrací — nekreslit ji plnou modrobílou (tím by obraz tvrdil, že blesk letěl na letadlo).",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř profil(). Nad ním mrak; z mraku dolů k letadlu čárkovaný (= domněnka) blesk mířící na letadlo, u něj otazník. Nápis MOST WEREN'T HEADING FOR THE PLANE."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "pause": 1.2,
+      "anim": "animace",
+      "note": "Upoutávka na S16 — stejná geometrie jisker jako v S16, jen krátké. Čárkovaný blesk z S03 zmizel. ANIMACE: jiskry rostou z nosu a z ocasu během věty „The plane started them“, letadlo stojí.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř profil() na týchž souřadnicích. Z nosu a z ocasu vyrůstají dvě krátké rozvětvené jiskry opačnými směry (nos dopředu dolů, ocas dozadu nahoru). Nápis THE PLANE STARTED THEM."
+    },
+    {
+      "id": "S05",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S05.png",
+      "pause": 1.0,
+      "note": "Otázka z titulu. Atmosféra, žádný text v obraze. První SDXL scéna až tady (ne S01). Letadlo zvenku se nekreslí, jen pohled z okna.",
+      "prompt": "view through a rounded airliner cabin window streaked with rain, grey storm clouds rushing past outside, a faint cold blue-white glow deep inside the cloud, soft interior shadow around the window frame"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "pause": 1.4,
+      "vycet": 0.3,
+      "note": "PÁTEŘ 4 = okno() na pevných souřadnicích, vrací se v S59 a S60. Výčet tří vjemů, žádné drama.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ okno() — zaoblené okénko kabiny uprostřed, za ním šedý mrak. Tři štítky vedle sebe pod oknem: FLASH · BANG · FLIGHT CARRIES ON; v okně slabý modrobílý záblesk."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "pause": 0.5,
+      "note": "„A strong bolt“, ne typický — typický má řádově desítky kA (factcheck). Proto žádný sloupec „typický vs. silný“, který by scénář neřekl.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo svislý modrobílý blesk, vpravo velké číslo 200,000 A a pod ním A STRONG BOLT. Nic na srovnání."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "PÁTEŘ 2 = pudorys() v _kit.py na pevných souřadnicích PUDORYS; nos NAHORU, takže levé křídlo je divákovi VLEVO (S38 na tom stojí). Vrací se v S24–S25, S31–S32, S35, S38, S40–S41, S44, S47–S48, S52, S57–S58. Nádrže kreslí táž funkce nadrze(), ať v S35 a S38 sedí na týchž místech.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ pudorys() (letadlo shora, nos nahoru) uprostřed. Palivové nádrže v křídlech ambrově vyplněné, zbytek obrysově. Nápis TONNES OF FUEL · MUCH OF IT IN THE WINGS."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "pause": 2.4,
+      "note": "Konec úvodu, přebití otázky lepší otázkou. Ambrová druhá, protože ta táhne další blok.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě otázky pod sebou uprostřed: WHY DOES NOTHING HAPPEN? (ztlumeně) a HOW DOES A PLANE MAKE ITS OWN LIGHTNING? (ambrově). Nic jiného."
+    },
+    {
+      "id": "S10",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S10.png",
+      "pause": 0.5,
+      "note": "Pole na Floridě (ICLRT, Camp Blanding) jako atmosféra; konkrétní zařízení se tu nekreslí — to přijde diagramem v S11 a fotkou v S12. Kolo 1 (seed z ID) dalo akácie jako africká savana → kolo 2 s longleaf pines a palmettem.",
+      "prompt": "loose painterly oil sketch with visible brushstrokes of Florida pine flatwoods, open wet clearing with low saw palmetto, a distant row of tall straight longleaf pine trunks with small high crowns, low dark storm cloud base hanging overhead, flat grey overcast sky, no sun, empty and still",
+      "seed": 17610
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Drát ambrově: o něm je řeč. Blesk zatím žádný.",
+      "diagram_generator": "spousteni",
+      "diagram": "Bouřkový mrak nahoře přes celou šířku. Ze země uprostřed stoupá malá raketa, za ní tenký měděný drát (ambrově) až k cívce na zemi. Popisky SMALL ROCKET a THIN COPPER WIRE."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "pause": 1.2,
+      "note": "Archiv NEMÁ volnou fotku blesku spuštěného raketou (2026-11-28: Commons i NASA, pět dotazů — jen motocykly BSA a běžné blesky). Proto diagram na rozvržení S11. Zelený záblesk = měď se odpařuje (Science News, factcheck); zelená jen na drátu, ne jako nová barva významu.",
+      "diagram_generator": "spousteni",
+      "diagram": "Rozvržení S11 beze změny (mrak, raketa nahoře, cívka dole). Po drátu dolů jasný modrobílý kanál, drát v místě kanálu zeleně září a rozpadá se na tečky (pára). Popisky LIGHTNING FINDS THE WIRE a COPPER TURNS TO VAPOUR."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Rozložení náboje schematicky (záporná základna mraku, kladná země) — to je obvyklý případ a scénář o polaritě nic netvrdí, proto žádné další vrstvy mraku.",
+      "diagram_generator": "spousteni",
+      "diagram": "Mrak nahoře s řadou znamének − dole na základně, země dole s řadou +. Mezi nimi vzduch: jemné svislé čárky (napětí) a nápis AIR: A VERY GOOD INSULATOR. Dole A BOLT NEEDS SOMEWHERE TO BEGIN."
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "anim": "animace",
+      "note": "Siločáry se kreslí výpočtem (pole tenkého vodiče v homogenním poli), ne od oka — hustota u hrotů musí vyjít sama. ANIMACE: siločáry se během věty postupně zhušťují ke koncům, na „tear the air apart“ vyskočí na konci jiskra.",
+      "diagram_generator": "spousteni",
+      "diagram": "Uprostřed vodorovná tenká tyč. Kolem ní siločáry, které se na obou koncích zhušťují; konce tyče ambrově září. Popisky AT THE TIPS, THE FIELD CROWDS a TEARS THE AIR APART u jednoho konce s malou jiskrou."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Most mezi raketou a letadlem. Konec křídla je z boku vidět jen jako výběžek; popisek WING TIP u něj, ne u motoru.",
+      "diagram_generator": "spousteni",
+      "diagram": "Vlevo zmenšená tyč z S14 s drátem dolů. Vpravo páteř profil() na týchž souřadnicích jako S01, s ambrovými body na NOSE, WING TIP, TAIL. Nápis A LONG, THIN CONDUCTOR — WITHOUT THE WIRE."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Pokyn uživatele 1: výboje rostou z letadla opačnými směry. NEKRESLIT podle obr. 4 Airbusu (tam se výboj letadla připojuje k blížícímu se přirozenému výboji; tady ho letadlo ZAHAJUJE). Žádný výboj nepřichází zvenku. Každý výboj míří k oblasti OPAČNÉHO náboje, než jaký nese — v kódu assert na směr. ANIMACE: oba výboje rostou současně z nosu a z ocasu po dobu věty, větví se, letadlo stojí.",
+      "diagram_generator": "spousteni",
+      "diagram": "KLÍČOVÝ DIAGRAM. Páteř profil() uprostřed mraku. Vlevo nahoře oblast − (ztlumeně), vpravo dole oblast + (ZMĚNA při kreslení 2026-11-28: dřív + nahoře; teď souhlasí s S13, kde je záporná základna mraku, i se skutečnou stavbou mraku — letadlo u 0 °C je pod hlavní zápornou oblastí). Výboj z ocasu nese +, z nosu −, oba mají znaménko v kroužku. Z OCASU roste rozvětvený výboj NAHORU-DOZADU k oblasti opačného náboje, z NOSU výboj DOLŮ-DOPŘEDU k druhé oblasti. Malé šipky na špičkách výbojů ukazují směr růstu. Popisek FROM BOTH ENDS AT ONCE · IN OPPOSITE DIRECTIONS."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "pause": 1.2,
+      "anim": "animace",
+      "note": "Pokyn uživatele 1: letadlo se stane SOUČÁSTÍ kanálu, ne terčem — kanál nesmí končit na letadle, musí pokračovat na obě strany. ANIMACE: obě špičky se dotknou oblastí a celý kanál naráz zesvětlí.",
+      "diagram_generator": "spousteni",
+      "diagram": "Táž geometrie jako S16, ale výboje dosáhly obou oblastí: jeden souvislý modrobílý kanál shora dolů, letadlo je jeho prostřední úsek (kanál vchází ocasem a vychází nosem). Letadlo obtažené ambrově. Nápis NOT THE TARGET · A PIECE OF THE BOLT."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "pause": 2.4,
+      "vyzva": true,
+      "note": "assert 9 z 10. VÝZVA K ODBĚRU za touto scénou (předěl jev → následky, pokyn uživatele); ověřit podle timing.json, že padne do 1:30–2:15. Bez svgkit.title(), řada letadel v horní polovině, LEVÝ DOLNÍ ROH (x < 22 %, y > 75 %) PRÁZDNÝ — i v S19.",
+      "diagram_generator": "spousteni",
+      "diagram": "Řada 10 malých siluet letadel (zmenšený profil()), 9 z nich se dvěma jiskrami z konců (ambrově), 1 ztlumeně. Nápis ABOUT 9 IN 10 STRIKES ON AIRCRAFT BEGIN THIS WAY."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "pause": 0.4,
+      "note": "Žádná čísla na ose výšky — scénář říká „a few kilometres“. Levý dolní roh prázdný (výzva přetéká do S19): osa začíná až za x = 22 %.",
+      "diagram_generator": "spousteni",
+      "diagram": "Graf letu: vodorovně čas, svisle výška. Profil letu stoupání–cesta–klesání. Šedý pás mraku v několika km, v něm vodorovná čárkovaná čára 0 °C. Úseky stoupání a klesání uvnitř pásu ambrově. Popisky CLIMBING, COMING DOWN, A FEW KM UP, CLOSE TO FREEZING."
+    },
+    {
+      "id": "S20",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S20.png",
+      "pause": 2.2,
+      "note": "„Often with no thunderstorm nearby“ — šedá nudná vrstva, ne bouřka. Obraz nesmí obsahovat blesk.",
+      "prompt": "an endless flat layer of grey stratiform rain cloud seen from above at altitude, soft uniform overcast light, light rain falling below the cloud base, no thunderstorm, no lightning, calm and dull"
+    },
+    {
+      "id": "S21",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S21.png",
+      "pause": 0.6,
+      "note": "PICK Z KONTAKTNÍHO LISTU (2026-11-28, NASA images, dotaz 'Apollo 12 launch', 8 náhledů): S69-58884 — start 14. 11. 1969 do šedé zatažené oblohy, v popředí voda a ptáci. Dotaz je přímo NASA ID, takže pick 0 je jednoznačný. Snímek je na výšku; fit 0.86 nechal fotku malou uprostřed, proto výřez na šířku crop_y 0.4 (špička rakety i kouř v rámu, ověřeno okem). Zoom smí (není to portrét).",
+      "archive": {
+        "provider": "nasa",
+        "query": "S69-58884",
+        "pick": 0,
+        "grade": {
+          "crop_y": 0.4,
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Táž logika jako tyč a letadlo: dlouhý vodič. Časy z NASA (36,5 s a 52 s), scénář říká 36 a o 16 s později.",
+      "diagram_generator": "apollo",
+      "diagram": "Silueta rakety stoupající šikmo vzhůru, pod ní dlouhá vlečka výfuku až k zemi (ztlumeně ambrová = vodič). Dva modrobílé blesky přes raketu a vlečku, u nich T+36 s a T+52 s. Popisek ROCKET + PLUME = A LONG CONDUCTOR."
+    },
+    {
+      "id": "S22b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22b.png",
+      "pause": 2.6,
+      "note": "Bez jména přepínače a bez jména letového ředitele — scénář je nejmenuje a nemá je nést obraz.",
+      "diagram_generator": "apollo",
+      "diagram": "Tři panely zleva doprava, stejné velikosti: (1) budíky s ručičkami na nesmyslných místech, READINGS HAYWIRE; (2) jediný malý přepínač, ONE OBSCURE SWITCH; (3) budíky v normálu a malý půlměsíc, ON TO THE MOON."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Návrat k letadlu po odbočce; stejný obraz jako S17, jen ztlumený kanál, ať je jasné, že jsme zpátky.",
+      "diagram_generator": "proud",
+      "diagram": "Páteř profil() s kanálem z S17 (ztlumeně), letadlo ve středu. Nápis WHAT DOES THE CURRENT DO?"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "„Usually / often“ → alternativa čárkovaně, ať obraz netvrdí jedinou cestu.",
+      "diagram_generator": "proud",
+      "diagram": "Páteř pudorys(). Modrobílá šipka vstupuje do NOSU (popisek ENTERS AT A SHARP EDGE), čárkovaná alternativa u KONCE KŘÍDLA (OR A WING TIP), výstup z OCASU (OFTEN LEAVES AT THE TAIL)."
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "anim": "animace",
+      "note": "Proud teče letadlem, ne kolem něj vzduchem. ANIMACE: proudnice tečou od nosu k ocasu (posun čárkování).",
+      "diagram_generator": "proud",
+      "diagram": "Páteř pudorys(), vstup v nosu a výstup v ocasu jako S24. Mezi nimi hustý svazek tenkých modrobílých proudnic po celém trupu (po plášti), pod ním ztlumeně rám (přepážky). Popisek ALONG THE SKIN AND THE STRUCTURE."
+    },
+    {
+      "id": "S25b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25b.png",
+      "note": "Pokyn uživatele 2 (dobrý vs. špatný spoj vedle sebe), první půlka. Pravý rámeček je prázdný schválně: v S25c se tam objeví špatný spoj na týchž souřadnicích. Geometrie spoje = funkce spoj() v _kit.py, použije se znovu v S42b.",
+      "diagram_generator": "proud",
+      "diagram": "Dva panely vedle sebe na pevných souřadnicích. LEVÝ: dva díly konstrukce (plech pláště a pohyblivá plocha na závěsu) spojené kovovým páskem a nýty; modrobílý proud plynule přechází přes pásek. Popisek BONDED · CURRENT CROSSES. PRAVÝ panel zatím prázdný rámeček."
+    },
+    {
+      "id": "S25c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25c.png",
+      "pause": 1.2,
+      "note": "Připravuje „druhou cestu“ u nádrže (S42b) — tam se tentýž oblouk objeví uvnitř nádrže. Proto stejná funkce spoj(spatny=True).",
+      "diagram_generator": "proud",
+      "diagram": "Tytéž dva panely. LEVÝ jako S25b (ztlumeně). PRAVÝ: tytéž dva díly, ale pásek chybí a mezi nimi úzká mezera; přes ni přeskakuje modrobílý oblouk, kolem něj ambrová spálená skvrna a důlky. Popisek POOR CONNECTION · BURNS, PITS, SPARKS."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "Kanál stojí, letadlo jím projíždí — kanál se v obraze nesmí pohnout (assert na x kanálu mezi S26 a S27). ANIMACE: letadlo pomalu projíždí doprava, kanál stojí, bod dotyku klouže po trupu dozadu.",
+      "diagram_generator": "proud",
+      "diagram": "Páteř profil(). Svislý modrobílý kanál stojí na místě. Letadlo ve dvou polohách: ztlumeně vlevo (dřív) a plně vpravo (teď), mezi nimi šipka TENS OF METRES. Nahoře HALF A SECOND OR MORE."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "pause": 1.4,
+      "note": "Směr: bod dotyku skáče dozadu, protože letadlo jede dopředu (nos vpravo → spáleniny přibývají směrem doleva).",
+      "diagram_generator": "proud",
+      "diagram": "Detail pláště trupu z boku (velký výřez profil()). Po délce trupu řada drobných ambrových spálenin v pravidelných rozestupech jako steh. Popisek A LINE OF SMALL BURN MARKS — LIKE STITCHES. Šipka ukazuje, že bod dotyku šel DOZADU."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Klec, ne pneumatiky (S29). Proud uvnitř kabiny se nekreslí vůbec.",
+      "diagram_generator": "proud",
+      "diagram": "Páteř profil() v řezu: plášť a rám jako jeden souvislý obrys, po vnějšku teče modrobílý proud; uvnitř řada malých postav cestujících v klidu, kolem nich nic. Popisek ALUMINIUM SKIN + FRAME = ONE CONDUCTIVE STRUCTURE, uvnitř SHIELDED."
+    },
+    {
+      "id": "S28b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28b.png",
+      "pause": 0.6,
+      "note": "Faradayova klec není dokonalá (pokyn ve v0.5) — obraz to musí ukázat: pole projde k vedení.",
+      "diagram_generator": "proud",
+      "diagram": "Týž řez jako S28, cestující ztlumeně. Svazek kabelů podél podlahy ambrově. Z vnějšího proudu k němu vedou soustředné vlnky pole, na kabelu malá špička napětí (graf). Popisky FIELDS REACH THE WIRING, INDUCED SURGES."
+    },
+    {
+      "id": "S28c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28c.png",
+      "pause": 2.2,
+      "anim": "animace",
+      "vycet": 0.3,
+      "vycet_slov": 10,
+      "note": "Pokyn uživatele 3: jeden vrstvený diagram, ne čtyři obrázky. Pořadí vrstev = pořadí ve scénáři. Vrstvy nejsou „silnější a slabší“, proto stejná tloušťka a barva. ANIMACE: vrstvy přibývají jedna po druhé s větami scénáře.",
+      "diagram_generator": "proud",
+      "diagram": "VRSTVENÝ DIAGRAM: uprostřed malý rámeček CRITICAL SYSTEM. Kolem něj čtyři soustředné zaoblené vrstvy, každá s popiskem na okraji: 1 DUPLICATED · KEPT APART (dvě kopie rámečku od sebe), 2 SHIELDED CABLES · ROUTED BY RULES, 3 SURGE PROTECTION, 4 SOFTWARE CHECKS THE DATA. Nahoře PROTECTION IN LAYERS."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Škrt jen přes nápis pneumatik, ne přes auto. Proud nesmí vést přes pneumatiky.",
+      "diagram_generator": "proud",
+      "diagram": "Silueta auta z boku, modrobílý blesk do střechy, proud po karoserii k zemi (kolem kabiny). Pneumatiky ztlumeně a přeškrtnutý nápis RUBBER TYRES (text_skrtnuty). Nahoře THE SAME REASON A CAR PROTECTS YOU."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "pause": 1.6,
+      "note": "Poměr není v měřítku (byl by neviditelný) — proto přerušená osa a žádná čísla.",
+      "diagram_generator": "proud",
+      "diagram": "Dva vodorovné pruhy pod sebou: dlouhý přes celou šířku KILOMETRES OF AIR (už přeskočený, modrobílý blesk podél) a nepatrný úsek A FEW CENTIMETRES OF RUBBER. Přerušená osa mezi nimi."
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "anim": "animace",
+      "vycet": 0.3,
+      "vycet_slov": 8,
+      "note": "Zóny podle SAE ARP5414 zjednodušeně (bez 1A/1B/2A/2B); tři kategorie = tři věty scénáře. Geometrie zón = funkce zony() v _kit.py, vrací se v S32 a S57. ANIMACE: zóny se rozsvěcují v pořadí vět.",
+      "diagram_generator": "proud",
+      "diagram": "Páteř pudorys(). Zóny: ZÓNA 1 (nos, konce křídel, konce ocasních ploch, gondoly motorů) ambrově plně; ZÓNA 2 (pruhy za nimi podél trupu a křídel) ambrově šrafovaně; ZBYTEK ztlumeně. Legenda vpravo: STRIKES FIRST / DRAGGED ALONG / ONLY PASSES THROUGH."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "pause": 1.4,
+      "note": "200 kA je zkušební proud nejtěžší zóny, ne typický blesk — štítek míří na zónu 1, ne na celé letadlo.",
+      "diagram_generator": "proud",
+      "diagram": "Táž zónová mapa. Od zóny 1 vede popisek EACH ZONE BUILT FOR ITS CURRENT a vpravo štítek MOST SEVERE TEST: UP TO 200,000 A."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Malá díra je „occasional“ — jedna, nejmenší z nálezů.",
+      "diagram_generator": "proud",
+      "diagram": "Panel pláště zblízka (táž kresba jako S27) s lupou. Tři nálezy s popisky: PITS, SCORCHED PAINT, A SMALL HOLE. Nahoře INSPECTED BEFORE NORMAL SERVICE."
+    },
+    {
+      "id": "S34",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S34.png",
+      "pause": 2.6,
+      "note": "Piloti se bouřkám vyhýbají kvůli turbulenci a kroupám. Bouřka zdálky, žádné letadlo (letadla SDXL nekreslí).",
+      "prompt": "a single towering isolated cumulonimbus thunderstorm seen from far away at cruising altitude, wide flat anvil top spreading, dark rain shafts and hail curtains beneath, clear grey air around it, vast scale, the viewer far outside the storm"
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Callback S08 — tytéž nádrže na týchž místech.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř pudorys() ztlumeně, jen nádrže v křídlech ambrově (táž nadrze() jako S08). Nápis ONE PLACE WHERE A SPARK IS ESPECIALLY DANGEROUS."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "pause": 1.6,
+      "note": "PÁTEŘ 3 = nadrz() v _kit.py na pevných souřadnicích NADRZ; vrací se v S41d–S43, S46, S51b, S54. Výpary nesmí vypadat jako plamen (žádné jazyky, jen tečky).",
+      "diagram_generator": "nadrz",
+      "diagram": "PÁTEŘ nadrz() — řez křídlem s nádrží: dole palivo (ambrově), nad ním vrstva výparů smíšených se vzduchem (jemné tečky). Popisky FUEL a VAPOUR + AIR."
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Zatím diagram. Kdyby se na Commons našla volná fotka letadla N709PA (ne trosek), přepnout na archive — viz --search. Tón věcný, žádné drama. Hudba od S37 do S41 ticho.",
+      "diagram_generator": "nadrz",
+      "diagram": "Schéma: vyčkávací okruh (závodní dráha) s malou siluetou 707 shora, vedle něj bouřkový mrak. Popisky ELKTON, MARYLAND · 8 DECEMBER 1963 · PAN AM BOEING 707 · WAITING FOR A STORM TO PASS."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "pause": 1.4,
+      "note": "Bez ohně, trosek a výbuchu (výbuch = jen zvýrazněná nádrž). LEVÉ křídlo: s nosem nahoru je levé křídlo vlevo — ověřit v kódu, nezrcadlit.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř pudorys(). Modrobílý blesk do LEVÉHO křídla (divákovi vlevo, nos nahoru). Vnější nádrž levého křídla ambrově, vnější část křídla oddělená čárkovanou linií a lehce odsunutá. Popisky VAPOUR IGNITED a OUTER WING BROKE AWAY."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "pause": 3.0,
+      "note": "Nejtišší scéna videa. Žádná grafika, žádná postavičková mřížka.",
+      "diagram_generator": "nadrz",
+      "diagram": "Prázdný obraz, uprostřed jen ztlumeně ALL 81 PEOPLE ON BOARD DIED."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "pause": 1.2,
+      "note": "Několik možných míst rovnocenně — žádné nesmí vypadat jako „to správné“ (stejná barva i velikost).",
+      "diagram_generator": "nadrz",
+      "diagram": "Levé křídlo z pudorys() ve větším měřítku (výřez). Na několika místech nádrže otazníky: víčko, panel, odvětrání, spoje. Popisek WHERE DID THE SPARK FORM?"
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "pause": 2.0,
+      "note": "Pointa Pan Am bloku; tytéž souřadnice jako S40.",
+      "diagram_generator": "nadrz",
+      "diagram": "Týž výřez křídla, všechny otazníky nahrazené stejnými ambrovými značkami ochrany (štít) a celá nádrž ambrově obtažená. Nápis EVERYWHERE AT ONCE."
+    },
+    {
+      "id": "S41b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41b.png",
+      "note": "Žádný přesný den zasedání — scénář říká „within a month“. Osa = funkce osa_pravidel() v _kit.py, pokračuje v S41c a S45.",
+      "diagram_generator": "nadrz",
+      "diagram": "Časová osa: DEC 1963 · CRASH (ztlumeně) → WITHIN A MONTH · FAA TECHNICAL COMMITTEE ON LIGHTNING PROTECTION FOR FUEL SYSTEMS. Na ose zatím volné místo pro 1967."
+    },
+    {
+      "id": "S41c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41c.png",
+      "pause": 0.5,
+      "note": "Parafráze, NE citace předpisu — bez uvozovek a bez čísla paragrafu.",
+      "diagram_generator": "nadrz",
+      "diagram": "Táž osa, přibyl bod 1967 · IN THE RULES a pod ním rámeček: LIGHTNING MUST NOT IGNITE THE VAPOUR IN A FUEL SYSTEM."
+    },
+    {
+      "id": "S41d",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41d.png",
+      "pause": 1.2,
+      "note": "Pokyn uživatele 4: tahle trojice se teď zavede a S42–S43 ji používají beze změny rozvržení — vždy jeden štítek ambrově, ostatní ztlumeně. Funkce tri_cesty(aktivni) v _kit.py.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř nadrz(). Nahoře tři štítky stejné velikosti na pevných místech: 1 THE WALL · 2 A SPARK INSIDE · 3 THE VENTS. Na řezu tři odpovídající místa očíslovaná 1, 2, 3 (stěna nahoře, spoj/víčko uvnitř, odvětrání na konci)."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "pause": 1.0,
+      "note": "„In exposed areas“ — silnější plech jen v místě 1, ne kolem celé nádrže.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř nadrz() + tri_cesty(1). Místo 1: blesk se dotýká horní stěny, malá roztavená prohlubeň. Vedle detail: THICK TANK SKIN · RESISTS MELTING THROUGH."
+    },
+    {
+      "id": "S42b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42b.png",
+      "note": "Callback na dobrý spoj z S25b — tatáž kresba spoje, ať divák pozná, že je to tentýž princip.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř nadrz() + tri_cesty(2). Místo 2: víčko a panel spojené s konstrukcí páskem a spojem (spoj() z S25b, dobrý). Popisky PANELS, CAPS, FITTINGS · BONDED."
+    },
+    {
+      "id": "S42c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42c.png",
+      "pause": 1.0,
+      "note": "Pořád cesta 2 (jiskra uvnitř), jen jiný vstup — štítek 2 zůstává aktivní.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř nadrz() + tri_cesty(2). Trubka a kabel vstupující do nádrže, na vstupu ambrové značky ochrany (stínění, pospojení). Popisek PIPES AND WIRES · PROTECTED TOO."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "pause": 2.2,
+      "note": "„Where necessary“ — pojistka proti plameni kreslená jako jedna součástka, ne v každé trubce.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř nadrz() + tri_cesty(3). Místo 3: odvětrání vedené dál od míst úderu (malá šipka k bezpečnému místu), v potrubí mřížka FLAME ARRESTOR. Popisky VENT OUTLET AWAY FROM STRIKE POINTS · FLAME ARRESTOR."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Bez trosek, bez fotky. Nádrž ve středu trupu, ne v křídle — jiné místo než u Pan Am, stejný nepřítel. Blesk se v obraze nekreslí.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř pudorys() ztlumeně, nádrž ve středu trupu (centre tank) ambrově. Nápis 1996 · TWA FLIGHT 800 · NOT LIGHTNING · VAPOUR IN A FUEL TANK."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Bez letopočtů (scénář je neuvádí; factcheck: 2001 a 2008).",
+      "diagram_generator": "nadrz",
+      "diagram": "Osa osa_pravidel() pokračuje: STAGE 1 · ELIMINATE IGNITION SOURCES → STAGE 2 · REDUCE HOW OFTEN THE VAPOUR IS FLAMMABLE."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "pause": 2.6,
+      "anim": "animace",
+      "note": "„Some airliners“ — ne všechna. Poměr teček není kvantitativní tvrzení, v note i v kódu bez procent. ANIMACE: dusík se vlévá do prostoru nad palivem a vytlačuje část kyslíkových teček.",
+      "diagram_generator": "nadrz",
+      "diagram": "Páteř nadrz(): prostor nad palivem vyplněný tečkami dvou barev — převážně N (ztlumeně modré) a málo O (ambrové). Popisek NITROGEN-RICH AIR · LOW IN OXYGEN · MUCH HARDER TO IGNITE."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "pause": 0.8,
+      "note": "Mřížka = klec, kterou hliník dává zadarmo; v S52 se vrátí.",
+      "diagram_generator": "kompozity",
+      "diagram": "Páteř pudorys() celý světle šedým kovovým tónem s jemnou mřížkou (klec). Nápis WORKED OUT FOR ALUMINIUM."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Mřížka mizí jen tam, kde je kompozit — obraz tím už tvrdí to, co řekne S50.",
+      "diagram_generator": "kompozity",
+      "diagram": "Táž páteř, velké části (trup, křídla) přebarvené tmavým kompozitním šrafováním, mřížka v nich zmizela. Nápis A NEW GENERATION · COMPOSITES."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "787 = 50 %; A350 jen SIMILAR bez čísla (scénář číslo neříká). assert na poměr pruhu 787.",
+      "diagram_generator": "kompozity",
+      "diagram": "Dva vodorovné pruhy hmotnosti: BOEING 787 s polovinou tmavě (≈ HALF BY WEIGHT: CARBON FIBRE COMPOSITE), AIRBUS A350 podobně s popiskem SIMILAR. Dole tři štítky LIGHT · STRONG · DOESN'T CORRODE."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Proud nesmí přeskakovat mezi vlákny přes pryskyřici — to je přesně ta vlastnost.",
+      "diagram_generator": "kompozity",
+      "diagram": "Velký výřez kompozitu: rovnoběžná vlákna (ink) v pryskyřici (ztlumená výplň). Modrobílý proud teče JEN po vláknech, napříč přes pryskyřici ne. Popisky CARBON FIBRES CONDUCT · THE RESIN DOESN'T."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "„Unprotected“ — ne každý kompozit. V nádrži zatím nic, to až S51b.",
+      "diagram_generator": "kompozity",
+      "diagram": "Řez nechráněným laminátem s nýtem: blesk do povrchu, horké místo (ambrově), vrstvy laminátu se rozvírají, u hrany a kolem nýtu malé oblouky. Popisky OVERHEATS, DAMAGES ITS LAYERS, ARCS AT EDGES AND FASTENERS."
+    },
+    {
+      "id": "S51b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51b.png",
+      "pause": 1.2,
+      "note": "Callback S25c a S42b: táž kresba oblouku.",
+      "diagram_generator": "kompozity",
+      "diagram": "Páteř nadrz(), tentýž nýt a oblouk z S51 teď uvnitř nádrže ve výparech. Popisek THE SPARK THE WHOLE DESIGN IS MEANT TO PREVENT."
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "pause": 1.6,
+      "anim": "animace",
+      "note": "Táž mřížka na týchž souřadnicích jako S47 (sdílená funkce, ne parametr). ANIMACE: mřížka se znovu kreslí přes kompozit od nosu k ocasu.",
+      "diagram_generator": "kompozity",
+      "diagram": "Páteř pudorys() s kompozitem z S48, mřížka (klec) z S47 se do něj vrací ambrově. Nápis THE CAGE HAD TO BE BUILT BACK IN."
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "pause": 1.0,
+      "note": "Pokyn uživatele 5: síťka je VRSTVA UVNITŘ, ne síť položená navrch — lak nad ní musí být vidět. Bez slova COPPER (nemá zdroj, viz notes v0.4).",
+      "diagram_generator": "kompozity",
+      "diagram": "Řez stěnou kompozitního křídla v perspektivě vrstev (rozložený sendvič): nahoře lak, pod ním KOVOVÁ SÍŤKA jako vlastní vrstva (ambrově), pod ní vrstvy uhlíkových vláken. Popisky FINE METAL MESH · INSIDE THE STRUCTURE · SPREADS THE CURRENT. Ztlumeně vpravo dole OTHER AREAS: METAL FOILS AND STRIPS."
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "pause": 2.6,
+      "note": "Tmel čárkovaně, protože jen „where necessary“. Žádný oblouk — tady je to vyřešené.",
+      "diagram_generator": "kompozity",
+      "diagram": "Řez spojovacím prvkem ve stěně nádrže (páteř nadrz() jako pozadí vlevo, detail vpravo): šroub v otvoru bez mezery (TIGHT TOLERANCES), na hlavě uvnitř nádrže čepička tmelu (PROTECTIVE SEALANT, čárkovaně „where necessary“)."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "pause": 1.2,
+      "dovetek": "And that is where we began.",
+      "note": "Callback S04 — pixelově stejné rozvržení (generuje se toutéž funkcí). DOVETEK: v draftu 1 uživatel slyšel za „start“ malý dovětek (krátká samostatná promluva), proto vynucená obětovaná věta i při pauze 1,2 s.",
+      "diagram_generator": "zaver",
+      "diagram": "Páteř profil() na souřadnicích S04 se dvěma jiskrami z konců (přesně S04). Nápis BACK TO THE START."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "pause": 0.6,
+      "note": "Vyhýbání se bouřce nestačí, protože jiskra vzniká na letadle i mimo bouřku (S20).",
+      "diagram_generator": "zaver",
+      "diagram": "Pohled shora na trasu: bouřkový mrak vpravo, čárkovaná trasa se mu obloukem vyhne. Ale v šedém mraku na trase je malá silueta letadla se dvěma jiskrami. Popisky AVOIDING STORMS HELPS a THE PLANE STARTS IT."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "pause": 1.6,
+      "anim": "animace",
+      "note": "Výplata páteře 2 a zón — rozvržení z S31 beze změny. ANIMACE: otázky a jejich místa se rozsvěcují v pořadí, jak zaznějí.",
+      "diagram_generator": "zaver",
+      "diagram": "Páteř pudorys() se zónami z S31. Čtyři otázky vpravo pod sebou, každá s čárou k místu: WHERE WILL IT TOUCH? (zóna 1), WHERE WILL IT BE DRAGGED? (zóna 2), WHERE WILL IT LEAVE? (ocas), WHAT MUST IT NEVER REACH? (nádrže ambrově)."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "pause": 2.8,
+      "note": "Posledních ~25 s: horní polovina obrazu PRÁZDNÁ pro závěrečnou obrazovku (dlaždice + kolečko patří nahoru). Letadlo proto zmenšené a níž než páteř — jediná výjimka z pevných souřadnic, protože jde o závěr.",
+      "diagram_generator": "zaver",
+      "diagram": "Celé letadlo pudorys() jako technický výkres (tenké čáry, kótovací šipky), přes něj čárkovaně vyznačená cesta proudu nos → trup → ocas. Vše v DOLNÍ části obrazu. Popisek A PATH DECIDED YEARS EARLIER."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "pause": 2.0,
+      "note": "Callback S06. Horní polovina prázdná (závěrečná obrazovka).",
+      "diagram_generator": "zaver",
+      "diagram": "Okno() z S06 zmenšené v dolní polovině, v něm záblesk. Pod ním NOT LUCK · BY DESIGN."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "pause": 3.0,
+      "note": "Otázka do komentářů. Posledních 20 s: horní polovina prázdná pro dlaždici a kolečko odběru, nic, o co by divák přišel.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska: v dolní polovině otázka WOULD YOU WANT THE PILOT TO TELL YOU? a menší okno() vedle. Horní polovina prázdná."
+    }
+  ]
+}

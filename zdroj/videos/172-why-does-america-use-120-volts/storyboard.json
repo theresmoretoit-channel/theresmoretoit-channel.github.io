@@ -1,0 +1,723 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "diagram_generator": "uvod",
+   "diagram": "Páteř konvice: jen LONDON vlevo (konvice, šňůra, britská zásuvka vně), stopky ~2 MIN, 1 LITRE.",
+   "note": "První obrazovka nese myšlenku (tvrdé číslo), ne atmosféru. Pravá polovina zůstává prázdná pro New York v S02 — páteř `konvice()` na pevných souřadnicích."
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "diagram_generator": "uvod",
+   "diagram": "Obě konvice, LONDON ~2 MIN, NEW YORK ~4 MIN (stopky, plný kruh = 5 min).",
+   "note": "Stopky jsou data: podíl = minuty/5, hlídá assert. „about twice as long“ = 4 proti 2."
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "diagram_generator": "uvod",
+   "diagram": "Obě konvice ztlumené, zásuvky ambrově; uprostřed SAME KETTLE / SAME WATER / DIFFERENT WALL.",
+   "note": "Ambrová = o tomhle je teď řeč: zeď, ne konvice."
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "diagram_generator": "uvod",
+   "diagram": "Dvě zásuvky zblízka na místech konvic: britská 230 V, americká 120 V.",
+   "note": "Zásuvky leží na x konvic, aby se čtení vlevo/vpravo nezměnilo.",
+   "pause": 0.5
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "diagram_generator": "uvod",
+   "diagram": "Obě konvice, nad každou sloupec MAX POWER se stropem; londýnský 2× vyšší (3 000 vs 1 500 W, bez čísel).",
+   "note": "Kvalitativní, ale poměr 2:1 je skutečný (S09, S12); assert."
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "diagram_generator": "uvod",
+   "diagram": "Řada čísel 120 · 230 · 400? · 1 000? — první dvě plně, další čárkovaně s otazníky.",
+   "note": "Čárkovaně = neplatí/nedoloženo (konvence). Žádná osa, aby divák nečetl prázdný graf."
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "diagram_generator": "uvod",
+   "diagram": "Tři ikony zleva doprava: konvice → stožáry vedení → žárovka 1882 (ambrově), šipka zpátky.",
+   "note": "Slib výplaty: žárovka je páteř dějin (S58, S61, S64, S74).",
+   "pause": 2.4
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "diagram_generator": "konvice",
+   "diagram": "WATTS = VOLTS × AMPS, pod tím POWER = VOLTAGE × CURRENT.",
+   "note": "Jediný vzorec videa, velký a sám."
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "diagram_generator": "konvice",
+   "diagram": "Páteř: londýnská konvice svítí, 3 000 W ÷ 230 V ≈ 13 A; uprostřed britská vidlice s pojistkou 13 A. NY ztlumená.",
+   "note": "Čísla jsou ze scénáře; 3000/230 = 13,04 hlídá assert."
+  },
+  {
+   "id": "S10",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "diagram_generator": "konvice",
+   "diagram": "Páteř: NY konvice svítí, 3 000 W ÷ 120 V = 25 A. Londýn ztlumený.",
+   "note": "assert 3000/120 == 25."
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "diagram_generator": "konvice",
+   "diagram": "Páteř: NY, jistič 15 A uprostřed; 25 A přeškrtnuto; 15 A × 120 V = 1 800 W FOR THE WHOLE CIRCUIT.",
+   "note": "Škrtá se požadavek 25 A, ne konvice.",
+   "pause": 0.5
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "diagram_generator": "konvice",
+   "diagram": "Obě konvice: LONDON 3 000 W · ~2 MIN, NEW YORK ~1 500 W · ~4 MIN; HALF THE POWER · TWICE THE WAIT.",
+   "note": "Výplata úvodu, stopky jako v S02.",
+   "pause": 2.4
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "diagram_generator": "drat",
+   "diagram": "Dva průřezy drátu (tenký a tlustý, páteř `prurez()`), THICKER WIRE = MORE COPPER; CURRENT HAS A COST.",
+   "note": "Průřezy se vrátí v S60 u Edisona na týchž souřadnicích."
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "diagram_generator": "drat",
+   "diagram": "Drát s proudem (ambrové tečky) a nad ním vlnky tepla (TEPLO); RESISTANCE · PART OF THE ENERGY → HEAT.",
+   "note": "Barva TEPLO znamená jen teplo/ztráty.",
+   "pause": 0.5
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "diagram_generator": "drat",
+   "diagram": "Graf: osa CURRENT, osa HEAT; parabola plně, přímka „in step“ čárkovaně.",
+   "note": "Data od prvního snímku. Čárkovaná přímka = to neplatí (konvence)."
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "diagram_generator": "drat",
+   "diagram": "Tři řádky: proud ×1 → teplo ×1; ×2 → ×4; ×½ → ×¼, sloupce teplem.",
+   "note": "Výšky sloupců = druhá mocnina, assert."
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "diagram_generator": "drat",
+   "diagram": "Dva stejné dráty: 120 V proud 100 %, ztráty 100 %; 230 V proud 52 %, ztráty 27 % (≈ ¼).",
+   "note": "(120/230) = 0,52, na druhou 0,27 — assert."
+  },
+  {
+   "id": "S18",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "diagram_generator": "drat",
+   "diagram": "HIGHER VOLTAGE a pod ním THINNER WIRES · LESS HEAT · MORE POWER PER CIRCUIT.",
+   "note": "Shrnutí bloku ztrát, bez nových čísel. Za scénou výzva k odběru (odhad ~2:07, pásmo 1:30–2:15): bez svgkit.title(), levý dolní roh prázdný i v S19.",
+   "vyzva": true,
+   "pause": 2.2
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "diagram_generator": "drat",
+   "diagram": "Dva sloupce: USA 15 A × 120 V = 1 800 W, kontinentální Evropa 16 A × 230 V ≈ 3 700 W.",
+   "note": "Výška ∝ watty, assert 16×230=3680. Výzva z S18 sem přechází: levý dolní roh prázdný.",
+   "pause": 0.6
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "diagram_generator": "drat",
+   "diagram": "Sloupce z S19, Evropa ambrově s razítkem ON PAPER; vpravo otazník.",
+   "note": "„Except America has a twist“ — otazník je zvrat, ne odpověď.",
+   "pause": 1.4
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř `dum()`: dům a trafo na sloupu, tři vodiče; nad domem 240 V ambrově, ALMOST EVERY HOUSE.",
+   "note": "Dům se stejnou geometrií se vrátí pro Evropu v S35–S37 (rým „Europe's version of America's 240“)."
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř: LIVE · NEUTRAL · LIVE; u každého živého 120 V proti nulovému; malé sinusovky v protifázi.",
+   "note": "Protifáze kreslená obrácenou sinusovkou."
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř: mezi oběma živými závorka 240 V ambrově.",
+   "note": "Napětí se sčítají."
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř: v domě zásuvka 120 V (živý + nulový) a velké spotřebiče 240 V (oba živé): DRYER, OVEN, WATER HEATER, AIR CONDITIONER, CAR CHARGER.",
+   "note": "Výčet nese text, scéna má `vycet`.",
+   "vycet": 0.3
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "diagram_generator": "dum",
+   "diagram": "Dvě čísla: 120 V SOCKETS, 240 V HEAVY APPLIANCES; nahoře IT CHOSE TWO.",
+   "note": "",
+   "pause": 0.5
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř: zásuvka 120 V ambrově s otazníkem, 240 V v domě ztlumeně.",
+   "note": "Otázka zostřená, konec bloku.",
+   "pause": 2.2
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "Štít a SAFETY?",
+   "note": "Obvyklá odpověď, s otazníkem — ještě ji neuznáváme."
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "Postava, napětí mezi rukama, šipka proudu tělem; HIGHER VOLTAGE → MORE CURRENT (ALL ELSE BEING EQUAL).",
+   "note": "",
+   "pause": 0.5
+  },
+  {
+   "id": "S29",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S29.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "Srdce a EKG, které se rozpadne; A FRACTION OF AN AMP THROUGH THE CHEST.",
+   "note": ""
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "Dvě postavy: 120 V menší šipka proudu, 230 V větší; TENDS TO BE LESS SEVERE.",
+   "note": "Míra jistoty jako v hlase: „tends to“, žádná čísla.",
+   "pause": 0.5
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "LESS SEVERE ≠ SAFE; tři faktory WET OR DRY SKIN · PATH THROUGH THE BODY · DURATION; 120 V CAN KILL.",
+   "note": "",
+   "pause": 0.6
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "Čtyři karty: EARTHING, INSULATION, FUSES, LEAK CUT-OFF (RCD / GFCI).",
+   "note": "Obě kontinenty mají ochrany — žádná vlajka u karet."
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "diagram_generator": "bezpecnost",
+   "diagram": "Svislá osa napětí, šipka dolů SAFETY, šipka nahoru EFFICIENCY; otazník u EFFICIENCY.",
+   "note": "Konec bloku před „let efficiency win“.",
+   "pause": 2.4
+  },
+  {
+   "id": "S34",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S34.png",
+   "diagram_generator": "ctyrista",
+   "diagram": "Páteř: londýnská konvice, zásuvka čárkovaně 400 V (hypotéza), 3 000 W ÷ 400 V = 7,5 A; THINNER CABLES · LOWER LOSSES.",
+   "note": "Čárkovaně, protože 400 V v zásuvce neexistuje. Jen londýnská pozice — NY v páteři chybí schválně."
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř `dum()` evropská: nad domem 400 V ambrově; JUST NOT IN THE SOCKETS, zásuvka 230 V.",
+   "note": "Týž dům jako S21."
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř: PHASE 1–3 a NEUTRAL; fáze–nula 230 V, fáze–fáze 400 V; tři sinusovky posunuté.",
+   "note": ""
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "diagram_generator": "dum",
+   "diagram": "Páteř: v domě INDUCTION HOB, HEAT PUMP, CAR CHARGER na třech fázích; ≈ AMERICA'S 240 V; NOT EVERY HOME HAS ALL THREE.",
+   "note": ""
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "diagram_generator": "ctyrista",
+   "diagram": "Vlevo domácí zásuvka 230 V, vpravo průmyslová 400V zásuvka (5 kolíků), FACTORIES; IT CAN BE DONE · IT COSTS MORE.",
+   "note": "",
+   "pause": 0.6
+  },
+  {
+   "id": "S39",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S39.png",
+   "diagram_generator": "ctyrista",
+   "diagram": "Dva kontakty a oblouk mezi nimi; HIGHER VOLTAGE → HARDER TO PUT OUT.",
+   "note": "",
+   "pause": 0.5
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "diagram_generator": "ctyrista",
+   "diagram": "Šest karet SWITCH, PLUG, BREAKER, LAMP, CORD, PHONE CHARGER; pod nimi + INSULATION + SPACE + BETTER MATERIALS; EVERY SHOCK WORSE.",
+   "note": "",
+   "vycet": 0.3
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "diagram_generator": "ctyrista",
+   "diagram": "Váhy (páteř `vahy()`): lehká miska A LITTLE LESS LOSS, těžká REBUILD EVERY APPLIANCE.",
+   "note": "Tytéž váhy se vrátí v S68 (Amerika, měď proti přestavbě)."
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "diagram_generator": "ctyrista",
+   "diagram": "Schéma: přínos vyššího napětí v domě se zplošťuje, náklady rostou; průsečík INSIDE A HOME; nápis SCHEMATIC.",
+   "note": "Kvalitativní křivky bez čísel, proto SCHEMATIC.",
+   "pause": 2.6
+  },
+  {
+   "id": "S43",
+   "seed": 4301,
+   "source": "sdxl",
+   "effect": "pan_right",
+   "visual": "images/S43.png",
+   "prompt": "a long line of tall steel lattice transmission towers striding across rolling green hills into the distance, heavy power lines sagging between them, wide landscape, small village far away",
+   "note": "„towers striding across the countryside“ — atmosféra, první SDXL scéna (~4:30). Chlad počasím, ne denní dobou.",
+   "pause": 0.8
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "diagram_generator": "vedeni",
+   "diagram": "Logaritmická stupnice 100 V → 1 000 000 V; vlevo shluk 120/230/400 (HOMES), vpravo 400 000 V (MUCH OF EUROPE) a 765 000 V (SOME NORTH AMERICAN LINES).",
+   "note": "Log stupnice, jinak by se domácí napětí slila do bodu. 765 kV = AEP, factcheck."
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "diagram_generator": "vedeni",
+   "diagram": "Elektrárna a 100 MW = 100 000 000 W.",
+   "note": "Elektrárna je táž ikona jako v řetězu sítě (S50)."
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "diagram_generator": "vedeni",
+   "diagram": "Horní řádek: 400 V (EUROPEAN HOME, THREE-PHASE) → ≈ 144 000 A IN EACH WIRE, tlustá šipka; dolní řádek prázdný.",
+   "note": "1e8/(√3·400) = 144 338, assert."
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "diagram_generator": "vedeni",
+   "diagram": "Oba řádky: dole 400 000 V → ≈ 144 A ambrově, tenká šipka.",
+   "note": "assert."
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "diagram_generator": "vedeni",
+   "diagram": "Oba řádky a vpravo 1 000× LESS CURRENT, 1 000 000× LESS HEAT (SAME RESISTANCE).",
+   "note": "assert 1000² = 1e6."
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "diagram_generator": "vedeni",
+   "diagram": "Pruh 100 % vyrobené elektřiny, ~5 % ztraceno ambrově; TRANSMISSION + DISTRIBUTION, US; zdroj EIA.",
+   "note": "Délka úseku = 5 %, assert.",
+   "pause": 2.2
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "diagram_generator": "sit",
+   "diagram": "Páteř `retez()`: elektrárna → stožár → rozvodna → trafo u ulice → dům; pod tím schody napětí (log) od 400 000 V k zásuvce.",
+   "note": "Schody jsou páteř bloku, vrací se v S51, S56, S73."
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "diagram_generator": "sit",
+   "diagram": "Páteř s popisky: UP FOR THE LONG HAUL · TENS OF THOUSANDS · WHAT'S IN THE WALL.",
+   "note": "",
+   "pause": 0.6
+  },
+  {
+   "id": "S52",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S52.png",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "pole-mounted transformer United States",
+    "pick": 0,
+    "grade": {
+     "crop_y": 1.0,
+     "saturation": 70
+    }
+   },
+   "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU (2026-11-24, dotaz „pole-mounted transformer United States“): [0] Utility pole with transformer and power lines — dřevěný sloup s válcovým trafem, 6016×4016. Konkrétní předmět, dá se vyfotit → archiv. Zoom dovnitř na trafo („that last step“). Grade: crop_y 1.0 (jinak ořez 3:2 → 16:9 uřízne trafo dole), saturace 70 (sytě modrá obloha by vyčnívala z ocelové palety)."
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "diagram_generator": "ulice",
+   "diagram": "Páteř `ulice()`: 36 domků ve třech řadách, vysoké napětí (ambrově) vede podél ulice, na sloupech malá trafa, každé pro 3 domy; A FEW HOUSES PER TRANSFORMER.",
+   "note": "Počet domů na trafo je ilustrační, ale v pásmu factchecku (~2–10)."
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "diagram_generator": "ulice",
+   "diagram": "Páteř: tytéž domky, jedna rozvodna vlevo, nízkonapěťové kabely ke všem 36; ONE SUBSTATION · DOZENS TO HUNDREDS OF HOMES.",
+   "note": "Stejná geometrie domů jako S53, aby se srovnání četlo na první pohled."
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "diagram_generator": "ulice",
+   "diagram": "Dva panely nad sebou (zmenšené S53 a S54): HIGH VOLTAGE TO EVERY STREET × LONG LOW-VOLTAGE STREETS; TWO WAYS OF BUILDING A GRID.",
+   "note": ""
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "diagram_generator": "sit",
+   "diagram": "Páteř řetězu: HIGH WHERE POWER TRAVELS FAR nad vedením, LOW WHERE PEOPLE TOUCH IT nad domem.",
+   "note": "",
+   "pause": 1.4
+  },
+  {
+   "id": "S57",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S57.png",
+   "diagram_generator": "sit",
+   "diagram": "ONE PERFECT NUMBER přeškrtnuto, pod tím 230 V — A COMPROMISE THAT HAS WORKED.",
+   "note": "Za scénou druhá výzva k odběru (za fyzikální pointou, před dějinami): bez titulku, levý dolní roh prázdný.",
+   "pause": 2.6,
+   "vyzva": true
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Páteř `zarovka()` ambrově vpravo dole; vlevo 120 V a PHYSICS DIDN'T CHOOSE IT.",
+   "note": "Žárovka na pevných souřadnicích (S58, S61, S64, S74). Levý dolní roh prázdný (výzva z S57)."
+  },
+  {
+   "id": "S59",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S59.png",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Pearl Street Station",
+    "pick": 1
+   },
+   "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU (2026-11-24, dotaz „Pearl Street Station“): [1] Edision PowerPlant, Pearl Street NYC — dobová rytina dynam, PD, 2560×1440 (16:9). [0] je budova na výšku, [2] dynamo foto 640 px. Rytina, ne portrét → pomalý zoom.",
+   "pause": 0.6
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Průřezy z S13 na týchž souřadnicích: COPPER WAS EXPENSIVE · LOW VOLTAGE = THICK COPPER.",
+   "note": "Callback na S13: „the problem from this video“."
+  },
+  {
+   "id": "S61",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S61.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Stanice vlevo ≈110 V DC, vodiče se ztrátou (TEPLO), páteř žárovka ≈100 V; LOST ON THE WAY.",
+   "note": "Žádná fyzikální hranice vlákna (factcheck): žárovky NAVRŽENÉ na ~100 V."
+  },
+  {
+   "id": "S62",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Třívodičový systém: dva okruhy zády k sobě, +110 / 0 / −110, vnější 220 V; EDISON 1883.",
+   "note": "Kreslí se stejnou mřížkou vodičů jako dům v S22–S23, aby rým byl vidět."
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Vedle sebe: 1880s 110 + 110 = 220, TODAY 120 + 120 = 240; SAME IDEA.",
+   "note": "„same idea“, ne „přímý potomek“ (factcheck)."
+  },
+  {
+   "id": "S64",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S64.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Páteř žárovka a objímka (SAME LAMPS · SAME SOCKETS); schody 110 → 117 (1954) → 120 (1970).",
+   "note": "Roky z ANSI C84.1 (factcheck).",
+   "pause": 2.2
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "diagram_generator": "dejiny",
+   "diagram": "BERLIN 1899: dvě křivky, poptávka roste rychleji než položená měď; razítko 1899.",
+   "note": "Commons nemá použitelný snímek BEW z té doby (logo, dluhopis 1908) → kresba.",
+   "pause": 0.5
+  },
+  {
+   "id": "S66",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S66.png",
+   "diagram_generator": "dejiny",
+   "diagram": "110 V → 220 V; COPPER SAVED → PAYS FOR CONVERTING LAMPS AND MOTORS.",
+   "note": ""
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Malé sítě (kroužky s uzly) jedna po druhé ambrově 220.",
+   "note": "Ne mapa — nese počet a velikost sítí, ne zeměpis.",
+   "pause": 1.0
+  },
+  {
+   "id": "S68",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S68.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Váhy z S41 na týchž souřadnicích: lehká miska COPPER SAVED, těžká SWITCHING EVERY HOME AND APPLIANCE; AMERICA · 110.",
+   "note": "Rým s S41.",
+   "pause": 2.0
+  },
+  {
+   "id": "S69",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S69.png",
+   "diagram_generator": "dejiny",
+   "diagram": "BRITAIN 240 a CONTINENT 220, šipky do 230; BRITAIN 1995 … ON PAPER.",
+   "note": ""
+  },
+  {
+   "id": "S70",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S70.png",
+   "diagram_generator": "dejiny",
+   "diagram": "Pás tolerance 230 V −6 % / +10 % (216–253 V), uvnitř značky 220 a 240.",
+   "note": "Čísla z factchecku, assert.",
+   "pause": 2.2
+  },
+  {
+   "id": "S71",
+   "source": "sdxl",
+   "effect": "slow_zoom_out",
+   "visual": "images/S71.png",
+   "prompt": "an old town street seen from above, rooftops and chimneys, a tangle of overhead electric wires on wooden poles crossing between the houses, layers of old and newer wiring, quiet and empty",
+   "note": "„Each country stretched the system it had“ — reflexivní předěl před závěrem. Bez denní doby.",
+   "pause": 1.4
+  },
+  {
+   "id": "S72",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S72.png",
+   "diagram_generator": "zaver",
+   "diagram": "Tři řádky dvojic: JAPAN 100 / 200, AMERICA 120 / 240, EUROPE 230 / 400; sloupce SOCKETS a HEAVY APPLIANCES.",
+   "note": ""
+  },
+  {
+   "id": "S73",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S73.png",
+   "diagram_generator": "zaver",
+   "diagram": "Páteř řetězu: HUNDREDS OF THOUSANDS WHERE POWER TRAVELS · A FEW HUNDRED WHERE IT REACHES YOUR HANDS.",
+   "note": "Výplata řetězu sítě.",
+   "pause": 2.0
+  },
+  {
+   "id": "S74",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S74.png",
+   "diagram_generator": "zaver",
+   "diagram": "Jen dolní polovina: páteř žárovka ambrově, 1882, vlevo DECIDED BY A LIGHT BULB.",
+   "note": "Okno závěrečné obrazovky: kreslí se jen pod y = 720.",
+   "pause": 2.8
+  },
+  {
+   "id": "S75",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S75.png",
+   "diagram_generator": "zaver",
+   "diagram": "Jen dolní polovina: zásuvka s ? V a otázka WHAT VOLTAGE WOULD YOU PUT IN THE WALL?",
+   "note": "Okno závěrečné obrazovky: kreslí se jen pod y = 720."
+  }
+ ]
+}

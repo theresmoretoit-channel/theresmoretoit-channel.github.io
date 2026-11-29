@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (155)
+### Videos (157)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -171,3 +171,5 @@ Videos about questions that sound simple until you look closer.
 - [Why Do the Amish Use Chainsaws but Avoid Cars?](https://theresmoretoit-channel.github.io/videos/why-do-the-amish-use-chainsaws-but-avoid-cars/)
 - [What Would It Mean If Free Will Didn't Exist?](https://theresmoretoit-channel.github.io/videos/what-would-it-mean-if-free-will-didnt-exist/)
 - [Why Hasn't Anyone Walked on the Moon Since 1972?](https://theresmoretoit-channel.github.io/videos/why-hasnt-anyone-walked-on-the-moon-since-1972/)
+- [Why Do Neutrinos Pass Through Everything?](https://theresmoretoit-channel.github.io/videos/why-do-neutrinos-pass-through-everything/)
+- [What Happens When Lightning Hits a Plane?](https://theresmoretoit-channel.github.io/videos/what-happens-when-lightning-hits-a-plane/)

@@ -1,0 +1,868 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku (volba OS k jednomu PC), ne atmosféru. Karty na souřadnicích páteře `cenovka()`.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř cenovky: obě karty čárkovaně s „?“, uprostřed IBM PC, nahoře 1982."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Ceny z factchecku (PC DOS 40 $, CP/M-86 240 $).",
+      "diagram_generator": "uvod",
+      "diagram": "Cenovky $40 a $240 ambrově, PC ztlumené."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Ambrová = o čem je řeč.",
+      "diagram_generator": "uvod",
+      "diagram": "Levá karta ambrově BRAND NEW $40; pod ní MOSTLY ONE ENGINEER / SMALL COMPANY, SEATTLE."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "uvod",
+      "diagram": "Pravá karta ambrově THE STANDARD $240; pod ní ALREADY THE STANDARD ON BUSINESS MICROCOMPUTERS."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Bez poměru v obraze — scénář číslo nedává.",
+      "diagram_generator": "uvod",
+      "diagram": "Levá karta ambrově, pod ní ALMOST EVERYONE CHOSE THIS ONE.",
+      "pause": 1.0
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Ne „všechna PC“ (zpětná vazba k v0.2).",
+      "diagram_generator": "uvod",
+      "diagram": "PC DOS / ALSO SOLD AS MS-DOS, řada devíti PC s DOS na obrazovce, MOST IBM-COMPATIBLE PCs, FOR OVER A DECADE."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Páteř `pamet()` — vrací se v S65 a S66. Velikosti bloků jsou schematické, jen hranice 640 KB je skutečná.",
+      "diagram_generator": "uvod",
+      "diagram": "Tři omezení DOSu vlevo, vpravo páteř paměti: PROGRAMS v prvních 640 KB, nad tím MEMORY ABOVE 640 KB."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Ochrana paměti v tabulce schválně není — u Concurrent DOS ji scénář netvrdí.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř seznam: PC DOS ztlumeně, CONCURRENT DOS a XENIX ambrově, řádky PROGRAMS AT ONCE a USERS.",
+      "pause": 1.0
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Stejné rozvržení jako S82 (`otazka()`).",
+      "diagram_generator": "uvod",
+      "diagram": "WHY DID DOS WIN / WHEN BETTER SYSTEMS EXISTED?"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "uvod",
+      "diagram": "Levá karta PRICE $40 ambrově, PART OF THE ANSWER; pravá čárkovaně THE REST ?, BUT NOT ALL OF IT.",
+      "pause": 0.4
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Výzva k odběru za touto scénou (1:20–1:30, konec úvodu před „Let's start“). Bez nadpisu, levý dolní roh prázdný. Jméno DR DOS se tu schválně neprozrazuje.",
+      "diagram_generator": "uvod",
+      "diagram": "MS-DOS vs A RIVAL DOS: BETTER ✓, RAN THE SAME PROGRAMS ✓, STILL LOST.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Přes začátek scény běží výzva k odběru: bez nadpisu.",
+      "diagram_generator": "dri",
+      "diagram": "Pravá karta CP/M-86 $240 ambrově, levá ztlumeně; WHO MADE IT?"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Portrét Kildalla na Commons není (hledáno 2026-11-24), proto silueta.",
+      "diagram_generator": "dri",
+      "diagram": "Silueta GARY KILDALL, vpravo CP/M — AN OPERATING SYSTEM — 1970s."
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "24 = nejmenší „dozens“, hlídá assert. Stroje jsou schematické.",
+      "diagram_generator": "dri",
+      "diagram": "DIGITAL RESEARCH → CP/M → 24 strojů; MACHINES FROM DOZENS OF MAKERS, BY 1980."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "dri",
+      "diagram": "Program WRITTEN FOR CP/M → pět různých strojů s CP/M, všechny ✓; LITTLE OR NO CHANGE."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Pravá karta na souřadnicích páteře.",
+      "diagram_generator": "dri",
+      "diagram": "Čip INTEL 8086 / 8088, 16-BIT → pravá karta CP/M-86 $240."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Okna jsou textové panely, ne okna Windows.",
+      "diagram_generator": "dri",
+      "diagram": "CONCURRENT CP/M · EARLY 1983: monitor se třemi okny programů, klávesa ONE KEYSTROKE."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "dri",
+      "diagram": "CONCURRENT DOS, RAN DOS PROGRAMS TOO: jedno PC a čtyři terminály; SOME VERSIONS: SEVERAL USERS.",
+      "pause": 1.0
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "xenix",
+      "diagram": "Seznam: XENIX ambrově, pod sloupci firmy, MICROSOFT pod Xenixem ambrově."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "xenix",
+      "diagram": "UNIX (AT&T) → LICENCE → XENIX (MICROSOFT)."
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Ochrana paměti jen na PC AT (factcheck S21).",
+      "diagram_generator": "xenix",
+      "diagram": "Čtyři uživatelé, čtyři programy, mezi programy ambrové přepážky; ON THE PC AT: KEPT FROM CRASHING INTO EACH OTHER."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "xenix",
+      "diagram": "PC s XENIX na obrazovce; ONE OF THE MOST WIDELY INSTALLED VERSIONS OF UNIX, FOR A WHILE IN THE 1980s."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "xenix",
+      "diagram": "Seznam: PC DOS a XENIX ambrově, firmy MICROSOFT ambrově.",
+      "pause": 0.5
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Konec bloku konkurentů.",
+      "diagram_generator": "xenix",
+      "diagram": "Seznam: jen PC DOS ambrově.",
+      "pause": 2.4
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "stroj",
+      "diagram": "Čip INTEL 8088, THE ORIGINAL IBM PC."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Šipka míří z A do B — podmět věty je program, který zapisuje.",
+      "diagram_generator": "stroj",
+      "diagram": "Pás paměti, PROGRAM A zapisuje do oblasti PROGRAM B; NOTHING STOPS IT.",
+      "pause": 0.6,
+      "karta": "156-why-cant-one-program-take-over-your-computer"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Čárkovaně = hypotetický systém, poměr schematický (scénář číslo nedává).",
+      "diagram_generator": "stroj",
+      "diagram": "16 KB malý ambrový sloupec vs čárkovaný A MULTI-USER SYSTEM: MANY TIMES THAT."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "stroj",
+      "diagram": "LOAD A PROGRAM → HAND IT THE MACHINE → GET OUT OF THE WAY."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Páteř `obchvat()` — vrací se v S46 a S48.",
+      "diagram_generator": "stroj",
+      "diagram": "Páteř obchvat: MANY PROGRAMS jde kolem DOSu na SCREEN, KEYBOARD, DISKS.",
+      "pause": 0.5
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Nastražení na S46.",
+      "diagram_generator": "stroj",
+      "diagram": "Obchvat + FAST.",
+      "pause": 2.4
+    },
+    {
+      "id": "S31",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Archiv: IBM PC 5150, Ruben de Rijcke. PICK VYBRÁN Z KONTAKTNÍHO LISTU: celý počítač s monitorem a klávesnicí na bílém pozadí; fit, aby monitor nebyl uříznutý.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "IBM PC 5150",
+        "pick": 2,
+        "grade": {
+          "fit": 0.88
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Historka s letadlem a NDA je sporná, obraz ji nekreslí.",
+      "diagram_generator": "puvod",
+      "diagram": "IBM → DIGITAL RESEARCH, TALKS / NO DEAL; EXACTLY WHY IS STILL ARGUED ABOUT.",
+      "pause": 0.6
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Čárkovaně = neexistuje.",
+      "diagram_generator": "puvod",
+      "diagram": "IBM → MICROSOFT; pod Microsoftem čárkovaně NO PC OPERATING SYSTEM EITHER.",
+      "pause": 0.5
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Portrét Patersona na Commons není, proto silueta.",
+      "diagram_generator": "puvod",
+      "diagram": "SEATTLE COMPUTER PRODUCTS, silueta TIM PATERSON → AN OPERATING SYSTEM FOR INTEL'S NEW CHIP."
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "puvod",
+      "diagram": "QDOS, pod tím QUICK AND DIRTY OPERATING SYSTEM s ambrovými iniciálami.",
+      "pause": 0.6
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "puvod",
+      "diagram": "PROGRAM → SAME CALLS → CP/M a totéž → QDOS, mezi nimi =; CP/M PROGRAMS WERE EASY TO CONVERT.",
+      "pause": 1.2
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "puvod",
+      "diagram": "Osa DEC 1980 – AUG 1981: DEC 1980 LICENCE $25,000."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Koupě 27. 7. 1981, PC představeno 12. 8. 1981 (factcheck).",
+      "diagram_generator": "puvod",
+      "diagram": "Osa: JULY 1981 BOUGHT OUTRIGHT + $50,000; AUG 1981 IBM PC UNVEILED."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Čárkovaně = hrozba, žaloba se nepodala. Šipka míří na IBM, ne na Microsoft (factcheck S39).",
+      "diagram_generator": "puvod",
+      "diagram": "Silueta GARY KILDALL, SAW HIS OWN DESIGN IN IT, čárkovaná šipka LAWSUIT? → IBM."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "puvod",
+      "diagram": "Cenovky: PC DOS ztlumeně, CP/M-86 ambrově, NOW ALSO OFFERED BY IBM."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "assert 240 = 6 × 40.",
+      "diagram_generator": "puvod",
+      "diagram": "Cenovky $40 a $240, mezi nimi ×6.",
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Kdo cenu stanovil, není doložené (S42).",
+      "diagram_generator": "puvod",
+      "diagram": "Levá karta $40 ambrově, THE CHOICE LOOKED SIMPLE; pod pravou WHO SET THIS PRICE: ARGUED ABOUT.",
+      "pause": 1.6
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "puvod",
+      "diagram": "Smlouva MICROSOFT'S DEAL WITH IBM → FREE TO SELL THE SAME SYSTEM TO OTHER COMPUTER MAKERS."
+    },
+    {
+      "id": "S44",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Archiv: Compaq Portable (1983), Rama & Musée Bolo. PICK VYBRÁN Z KONTAKTNÍHO LISTU (2026-11-24): dotaz „Compaq Portable computer 1983“ vracel i brašnu a vnitřek skříně, proto zúžen na konkrétní soubor.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Compaq portable IMG 7222",
+        "pick": 0,
+        "grade": {
+          "fit": 0.88
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "puvod",
+      "diagram": "MICROSOFT → šest PC s MS-DOS; BEHAVES EXACTLY LIKE IBM'S.",
+      "pause": 1.2,
+      "karta": "076-how-did-windows-win-without-inventing-the-gui"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Callback na S29 na týchž souřadnicích.",
+      "diagram_generator": "lotus",
+      "diagram": "Obchvat: THOSE PROGRAMS kolem DOSu."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "LOTUS 1-2-3 · 1983, monitor s tabulkou; BUSINESSES BOUGHT PCs JUST TO RUN IT."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Soubory přes DOS, obrazovka napřímo (zpětná vazba k v0.2).",
+      "diagram_generator": "lotus",
+      "diagram": "Obchvat: LOTUS 1-2-3 kolem DOSu jen do VIDEO MEMORY, k DISKS přes DOS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Poměr schematický.",
+      "diagram_generator": "lotus",
+      "diagram": "Čtyři PC: dvě EXACTLY LIKE AN IBM PC s 1-2-3 ✓, dvě ALMOST LIKE ONE ✗."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Neoficiální test, ne certifikace.",
+      "diagram_generator": "lotus",
+      "diagram": "THE TOUGHEST TEST: LOTUS 1-2-3 a MICROSOFT FLIGHT SIMULATOR → klon.",
+      "pause": 0.4
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "Totéž, oba ✓.",
+      "pause": 1.2
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Páteř `smycka()` — vrací se v S63, S84, S85.",
+      "diagram_generator": "lotus",
+      "diagram": "Páteř smyčka: DEVELOPERS ↔ CUSTOMERS kolem DOS, ambrově dolní oblouk SALES (od zákazníků k vývojářům)."
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "Smyčka: ambrově horní oblouk PROGRAMS (od vývojářů k zákazníkům).",
+      "pause": 0.6
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "Smyčka, oba oblouky; dole řada 12 PC.",
+      "pause": 1.2
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "Seznam: PC DOS ambrově, Concurrent DOS a Xenix ztlumeně."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "A BETTER SYSTEM ≠ EVERYTHING PEOPLE HAD PAID FOR; ESPECIALLY THE FAST PROGRAMS THAT TALKED STRAIGHT TO THE HARDWARE."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Fakta ve factchecku (SCO).",
+      "diagram_generator": "lotus",
+      "diagram": "XENIX → FOLDED IN 1987 → AT&T's UNIX; SELLING: A PARTNER COMPANY.",
+      "pause": 2.2
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "lotus",
+      "diagram": "SO THAT'S OUR ANSWER? THE NETWORK EFFECT.",
+      "pause": 1.0
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Přebití dílčí odpovědi (~7 min).",
+      "diagram_generator": "lotus",
+      "diagram": "Totéž ztlumeně a NOT QUITE.",
+      "pause": 1.8,
+      "naveti": "Was it really the network effect alone?"
+    },
+    {
+      "id": "S60",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S60.png",
+      "note": "SDXL předěl: konec 80. let, DR přichází s něčím jiným. Kolo 1 (seed z ID) mělo ploché monitory, tedy anachronismus.",
+      "prompt": "a 1988 software office, a few desks with deep bulky boxy CRT monitors standing on top of flat horizontal beige desktop computer cases, 5.25 inch floppy disks and thick paper manuals, one CRT screen glowing amber, empty chairs, no people, no text",
+      "pause": 0.5,
+      "seed": 1988
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "drdos",
+      "diagram": "Přeškrtnuté A DIFFERENT SYSTEM → THE SAME ONE; A DOS OF ITS OWN, WRITTEN TO RUN MS-DOS PROGRAMS."
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Na obrazovce „DR DOS“ bez spojovníku (dobový zápis).",
+      "diagram_generator": "drdos",
+      "diagram": "1988, DR DOS velkým písmem, DIGITAL RESEARCH."
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Výplata páteře smyčky.",
+      "diagram_generator": "drdos",
+      "diagram": "Smyčka se středem MS-DOS / DR DOS, oba oblouky ambrově.",
+      "pause": 1.0
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "drdos",
+      "diagram": "1990: DR DOS 5 COULD vs MS-DOS COULDN'T."
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Callback S07.",
+      "diagram_generator": "drdos",
+      "diagram": "Paměť: DOS + DRIVERS ambrově dole, PROGRAMS nad tím; texty vlevo.",
+      "karta": "161-how-hard-was-it-to-make-a-dos-game"
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Schematické.",
+      "diagram_generator": "drdos",
+      "diagram": "Paměť: MUCH OF DR DOS nad 640 KB, PROGRAMS ambrově větší; texty vlevo."
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Poměr schematický.",
+      "diagram_generator": "drdos",
+      "diagram": "REVIEWERS LIKED IT ✓; osm PC, dvě s DR DOS; SOME COMPUTER MAKERS SHIPPED IT.",
+      "pause": 1.0
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Páteř `zdi()` — S69, S70, S72, S86.",
+      "diagram_generator": "zdi",
+      "diagram": "Páteř zdi: DR DOS vlevo, tři zdi 1 2 3.",
+      "pause": 1.0
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Ohlašováno výrobcům od dubna 1990, tedy před DR DOS 5 (factcheck S69).",
+      "diagram_generator": "zdi",
+      "diagram": "Zeď 1 ambrově MS-DOS 5 ANNOUNCED; nahoře MS-DOS 5 SHIPPED: JUNE 1991."
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Licence od 1988, ne reakce na DR DOS 5.",
+      "diagram_generator": "zdi",
+      "diagram": "Zeď 2 ambrově LICENCE FOR EVERY PC SHIPPED; MANY PC MAKERS, SINCE 1988."
+    },
+    {
+      "id": "S70b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70b.png",
+      "note": "Přidáno po poslechu draftu (2026-11-25): proč výrobci platili za každý počítač. „Nobody forced them“ schválně NENÍ — dobrovolnost je v soudním sporu tvrzení Microsoftu.",
+      "diagram_generator": "zdi",
+      "diagram": "FELT THEY HAD TO OFFER MS-DOS + THIN PROFIT MARGINS → THE ONLY LICENCE THAT MADE FINANCIAL SENSE (SEVERAL EXECUTIVES, IN TESTIMONY)."
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zdi",
+      "diagram": "PC s DR DOS, dvě mince: TO MICROSOFT (ANYWAY, UNDER THE LICENCE) a TO DIGITAL RESEARCH.",
+      "pause": 0.9
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zdi",
+      "diagram": "Zeď 3 ambrově WINDOWS."
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "note": "Záhlaví Windows, tlačítka vpravo.",
+      "diagram_generator": "zdi",
+      "diagram": "Okno WINDOWS 3.1 · TEST VERSION · LATE 1991 s lupou nad A HIDDEN CHECK."
+    },
+    {
+      "id": "S74",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S74.png",
+      "note": "Hláška přesně podle factchecku.",
+      "diagram_generator": "zdi",
+      "diagram": "ON DR DOS: textová obrazovka „Non-Fatal error detected: error #2726“."
+    },
+    {
+      "id": "S75",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S75.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zdi",
+      "diagram": "WINDOWS 3.1 → RUNNING ON MS-DOS? → YES: CARRY ON / NO: ERROR #2726; NOT A REAL FAULT."
+    },
+    {
+      "id": "S76",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S76.png",
+      "note": "Čárkovaně = ve finální verzi neexistuje.",
+      "diagram_generator": "zdi",
+      "diagram": "Totéž, větev NO čárkovaně WARNING SWITCHED OFF, kontrola STILL RAN.",
+      "pause": 2.2
+    },
+    {
+      "id": "S77",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S77.png",
+      "note": "SDXL předěl: soudní spis a vytištěné e-maily. Kolo 1 přijato.",
+      "prompt": "a wooden courtroom table covered with thick stacks of legal documents and printed papers in binders, empty courtroom behind, flat grey light from tall windows, no people, no text"
+    },
+    {
+      "id": "S78",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S78.png",
+      "note": "Citace doslova podle scénáře/factchecku.",
+      "diagram_generator": "zdi",
+      "diagram": "E-mail From: Brad Silverberg, Microsoft vice president; „feel uncomfortable“, „suspect that the problem is DR-DOS“."
+    },
+    {
+      "id": "S79",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S79.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zdi",
+      "diagram": "Osa 1988 DR DOS, 1991 NOVELL BUYS DIGITAL RESEARCH, 1996 CALDERA SUES MICROSOFT."
+    },
+    {
+      "id": "S80",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S80.png",
+      "note": "Notes: podpořit soudním dokumentem, ne jen číslem. Kresba spisu, ne sken.",
+      "diagram_generator": "zdi",
+      "diagram": "Spis CALDERA, INC. v. MICROSOFT CORPORATION, razítko SETTLED 2000; NO VERDICT, ABOUT $280 MILLION, SECRET UNTIL 2009.",
+      "pause": 0.6
+    },
+    {
+      "id": "S81",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S81.png",
+      "note": "Výzva k odběru za touto scénou (za výplatou, před shrnutím). Bez nadpisu.",
+      "diagram_generator": "zdi",
+      "diagram": "Okno WINDOWS 95 s DOS INSIDE; vpravo ztlumeně DOS ON ITS OWN — ALL BUT GONE.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S82",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82.png",
+      "note": "Callback S09, výzva k odběru přechází přes začátek.",
+      "diagram_generator": "zaver",
+      "diagram": "WHY DID DOS WIN / WHEN BETTER SYSTEMS EXISTED?",
+      "pause": 1.4
+    },
+    {
+      "id": "S83",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S83.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zaver",
+      "diagram": "Levá karta PC DOS $40 CHEAP; IBM PC, THE MOST IMPORTANT PC OF ITS DAY.",
+      "pause": 0.5
+    },
+    {
+      "id": "S84",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S84.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zaver",
+      "diagram": "Smyčka a řada PC jako v S54."
+    },
+    {
+      "id": "S85",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S85.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zaver",
+      "diagram": "Smyčka se středem MS-DOS / DR DOS, oblouky ztlumeně."
+    },
+    {
+      "id": "S86",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S86.png",
+      "note": "Diagram drží rozvržení bloku.",
+      "diagram_generator": "zaver",
+      "diagram": "Zdi 2 a 3 ambrově: THE DEALS, WINDOWS; zeď 1 (oznámení) a DR DOS ztlumeně; nadpis NOT HOW GOOD MS-DOS WAS.",
+      "pause": 2.8
+    },
+    {
+      "id": "S87",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S87.png",
+      "note": "Okno závěrečné obrazovky: kreslí se jen pod y = 720.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen dolní polovina: 1 RUN WHAT PEOPLE ALREADY USE, 2 REACH THEM THROUGH THE COMPANIES THAT SELL PCs."
+    },
+    {
+      "id": "S88",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S88.png",
+      "note": "Okno závěrečné obrazovky.",
+      "diagram_generator": "zaver",
+      "diagram": "Totéž: 1 ✓ DR DOS, 2 NOT ENOUGH.",
+      "pause": 1.4
+    },
+    {
+      "id": "S89",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S89.png",
+      "note": "Okno závěrečné obrazovky, otázka do komentářů.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen dolní polovina: DO YOU USE IT BECAUSE IT'S THE BEST... OR BECAUSE EVERYONE ELSE DOES?"
+    }
+  ]
+}

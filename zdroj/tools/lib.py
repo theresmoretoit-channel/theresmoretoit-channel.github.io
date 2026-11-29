@@ -235,6 +235,30 @@ def run(cmd, **kw):
     return r.stdout
 
 
+#: Zámek Inkscapu, společný pro celý stroj (`diagrams.py` i `_anim.py`
+#: všech videí a shortů). Dva Inkscapy naráz se perou o jméno na DBus:
+#: 2026-09-05 spadl `diagrams.py` na `Gio::DBus::Error`, 2026-11-27 spadla
+#: animace shortu 172/01 (SIGABRT), když souběžně kreslil short 172/02.
+INKSCAPE_ZAMEK = Path(__import__("os").environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) \
+    / "youtube-pipeline-inkscape.lock"
+
+
+@__import__("contextlib").contextmanager
+def inkscape_zamek(kdo="Inkscape"):
+    """Drží zámek po dobu bloku; druhý běh POČKÁ, místo aby spadl.
+    Animace ho berou po dávkách snímků, takže se souběžné běhy střídají
+    a `diagrams.py` se dostane na řadu mezi dvěma dávkami."""
+    import fcntl
+    INKSCAPE_ZAMEK.parent.mkdir(parents=True, exist_ok=True)
+    with open(INKSCAPE_ZAMEK, "w") as z:
+        try:
+            fcntl.flock(z, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            print(f"  čekám: Inkscape právě kreslí jinde ({kdo})", flush=True)
+            fcntl.flock(z, fcntl.LOCK_EX)
+        yield
+
+
 def duration(path: Path) -> float:
     return float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                       "-of", "csv=p=0", str(path)]).strip())
