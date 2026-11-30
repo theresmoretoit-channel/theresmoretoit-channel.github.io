@@ -381,6 +381,12 @@ def kdy_vychazi(x):
     if "stav" not in x:
         sys.exit("CHYBA: analytics/videa.json nemá stav videí — spusť `python tools/analytics.py --videa`")
     if x["stav"] == "public" and x.get("zverejneno"):
+        # Celý čas, když je: dvě videa vydaná týž den (16:00 a 21:00) se jinak
+        # řadila podle čísla, ne podle toho, které vyšlo později (2026-11-30).
+        c = x.get("zverejneno_cas", "")
+        if c[:10] == x["zverejneno"]:
+            return dt.datetime.fromisoformat(c.replace("Z", "+00:00")) \
+                .astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         return x["zverejneno"] + "T00:00:00Z"
     if x["stav"] == "private" and x.get("vychazi"):
         return dt.datetime.fromisoformat(x["vychazi"].replace("Z", "+00:00")) \
@@ -442,7 +448,7 @@ def nacti_videa(ted):
         cislo = vd.name.split("-", 1)[0]
         videa.append(dict(
             dir=vd, slug=vd.name, url_slug=vd.name.split("-", 1)[1] if cislo.isdigit() else vd.name,
-            cislo=cislo, id=info["id"], datum=info["_vychazi"][:10], titul=tit, popis=pop, scenar=scenar,
+            cislo=cislo, id=info["id"], datum=info["_vychazi"][:10], cas=info["_vychazi"], titul=tit, popis=pop, scenar=scenar,
             board={s["id"]: s for s in board}, pauza=proj.get("timing", {}).get("scene_pause", 0.8),
             timing=timing, sources=sources, odkazy=odkazy_factcheck(vd)))
     us = [v["url_slug"] for v in videa]
@@ -846,7 +852,7 @@ def kratky_titul(tema):
 def stranka_domu(lang, videa, temata, ob):
     t = T[lang]
     moje = [v for v in videa if lang in v["scenar"]]
-    moje.sort(key=lambda v: (v["datum"], v["cislo"]), reverse=True)
+    moje.sort(key=lambda v: (v["cas"], v["cislo"]), reverse=True)
     nej = moje[0]
     obr = img_nahledu(nej, ob, (640, 960, 1280), SIZES_PLNA, 'alt="" fetchpriority="high"')
     uvod = nej["popis"][lang]["uvod"][0] if nej["popis"][lang]["uvod"] else ""
@@ -952,7 +958,7 @@ def sitemapy(videa, temata):
 
 
 def feed(videa):
-    vs = sorted(videa, key=lambda v: (v["datum"], v["cislo"]), reverse=True)[:30]
+    vs = sorted(videa, key=lambda v: (v["cas"], v["cislo"]), reverse=True)[:30]
     pol = "".join(f"""
 <entry><title>{esc(v["titul"]["en"])}</title><link href="{SITE}{url_videa(v, "en")}"/>
 <id>{SITE}{url_videa(v, "en")}</id><updated>{v["datum"]}T12:00:00Z</updated>
@@ -989,7 +995,7 @@ def balik(cil):
     shutil.copy2(ROOT / "playlisty.json", cil / "playlisty.json")
     shutil.copytree(ROOT / "web", cil / "web")
     vybrana = seznam_videi()
-    pole = ("id", "titul", "zverejneno", "slug", "stav", "vychazi")
+    pole = ("id", "titul", "zverejneno", "zverejneno_cas", "slug", "stav", "vychazi")
     (cil / "analytics").mkdir()
     (cil / "analytics/videa.json").write_text(json.dumps(
         [{k: x.get(k, "") for k in pole} for x in vybrana], ensure_ascii=False, indent=1), encoding="utf-8")
