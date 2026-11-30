@@ -1,0 +1,749 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "První obrazovka nese myšlenku, ne atmosféru (ne SDXL): blesk je všude a pořád. PÁTEŘ 0 = zeme() v _kit.py, disk Země na pevných souřadnicích ZEME; vrací se v S55 (pointa, 45 za sekundu a otazník). BARVY: modrobílá BLESK = výhradně blesk a výboj; ambrová = o tomhle je řeč. ANIMACE: po disku blikají drobné záblesky v tempu 45 za sekundu (zpomalené nejde — je to počet, ne rytmus; kreslit skutečně ~45 nových teček za sekundu záznamu), čítač nahoře roste.",
+   "diagram_generator": "uvod",
+   "diagram": "Uprostřed tmavý disk Země s jemnými obrysy pevnin (jen naznačené, bez měst). Po něm drobné modrobílé záblesky. Nad diskem velké ~45 EVERY SECOND, pod ním ztlumeně IN CLOUDS AND TO THE GROUND."
+  },
+  {
+   "id": "S02",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S02.png",
+   "pause": 0.5,
+   "note": "Skutečný blesk, ne kresba: tady divák poprvé vidí věc samu. PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-11-29 (dotaz 'Lightning NOAA', [2] Lightning NOAA.jpg, PD): rozvětvený kanál na tmavém nebi, sedí k S23 (větve). Fotka se hýbe, diagramy ne.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Lightning NOAA",
+    "pick": 2,
+    "grade": {
+     "saturation": 95,
+     "vignette": false
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "pause": 0.8,
+   "anim": "animace",
+   "note": "Srovnání teplot jako dva sloupce na téže ose — poměr 5× musí vyjít z čísel (assert z factchecku: ~30 000 °C proti povrchu Slunce), ne od oka. ANIMACE: sloupec blesku vyroste během „in millionths of a second“ naráz, Slunce stojí od začátku.",
+   "diagram_generator": "uvod",
+   "diagram": "Vlevo nízký ztlumený sloupec SURFACE OF THE SUN, vpravo pětkrát vyšší modrobílý sloupec LIGHTNING CHANNEL, nad ním ~30,000 °C. Dole ambrově IN MILLIONTHS OF A SECOND."
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "pause": 0.8,
+   "note": "Zasadí háček videa: pole v bouřce nestačí ani na obyčejnou jiskru. Totéž měřidlo pole se vrací v S15–S17 (MERIDLO v _kit.py), tady jen naznačené: ručička daleko pod ryskou ORDINARY SPARK. Čísla tady ještě ne, ta přijdou v S15–S17.",
+   "diagram_generator": "uvod",
+   "diagram": "Měřidlo (vodorovná stupnice) ELECTRIC FIELD IN A STORM: ambrová ručička nízko, vysoko ryska ORDINARY SPARK. Mezera mezi nimi zvýrazněná, nápis FAR TOO WEAK?"
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "pause": 1.0,
+   "note": "Mapa videa: tři otázky, které se pak postupně zodpovídají. Třetí (start) zůstane otevřená až do S55 — proto jako jediná ambrová a s otazníkem, který se vrací v S43 a S55.",
+   "diagram_generator": "uvod",
+   "diagram": "Tři řádky pod sebou: 1 WHERE DOES THE CHARGE COME FROM?, 2 WHY DOES IT ZIGZAG?, 3 HOW DOES IT BEGIN? (třetí ambrově). Nadpis HOW DOES LIGHTNING ACTUALLY WORK?"
+  },
+  {
+   "id": "S06",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S06.png",
+   "pause": 1.4,
+   "note": "Jediný atmosférický předěl úvodu, a ne na začátku (pravidlo první scény). Věž mraku, do které se v S07 vstoupí řezem. Kolo 1 (seed z ID) vypadalo jako jaderný hřib (úzký sloup + plochá čepice) — zamítl uživatel 2026-11-29; nový prompt (široká základna, kovadlina stržená větrem, dešťový závěs), ze seedů 6061/6062 vybrán 6061.",
+   "prompt": "a towering cumulonimbus thunderstorm cloud seen from far away across a wide plain, its base as broad as the cloud itself, billowing cauliflower sides, flat anvil top sheared off to one side by high wind, dark rain shaft under part of the base, flat grey overcast surroundings, no text",
+   "seed": 6061
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "PÁTEŘ 1 = bourka() v _kit.py: mrak v řezu (věž) nad zemí, pevné souřadnice BOUREK; vrací se S07–S14, S18, S20–S33, S43, S45–S47, S50. Výška 10+ km jako svislé měřítko vlevo, číslo ze scénáře. ANIMACE: stoupavé šipky uvnitř věže plynou vzhůru.",
+   "diagram_generator": "naboj",
+   "diagram": "Páteř bourka(): obrys bouřkového mraku v řezu, země dole. Vlevo svislé měřítko 0–10+ km. Uvnitř svislé šipky stoupajícího vzduchu, popisek RISING AIR · OVER 100 KM/H."
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "pause": 0.5,
+   "note": "Izoterma 0 °C jako vodorovná čára přes páteř: všechno nad ní je pod bodem mrazu. Kapičky (kroužky) jsou i vysoko nad čárou — to je to tvrzení scény; u −20 °C štítek.",
+   "diagram_generator": "naboj",
+   "diagram": "Páteř bourka(), přes ni čárkovaná izoterma 0 °C a nad ní nápis BELOW FREEZING. Nad čárou drobné kroužky kapek s ambrovým štítkem LIQUID AT −20 °C."
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Přiblížení jedné krupky (výřez z páteře, rámeček ukazuje kde). Tvar krupky = krupka() v _kit.py, vrací se v S10–S12. ANIMACE: kapky narazí a přimrznou, krupka viditelně naroste.",
+   "diagram_generator": "naboj",
+   "diagram": "Vpravo zmenšená páteř s rámečkem přiblížení. Vlevo velká krupka (SOFT HAIL) a k ní letící kapky, které na ní ulpívají; popisek FREEZE ON CONTACT."
+  },
+  {
+   "id": "S10",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "Totéž přiblížení jako S09 (tytéž souřadnice krupky). Krystalky = krystal() v _kit.py, vrací se v S45 (callback „remember the ice“). ANIMACE: krystalky stoupají kolem krupky a odrážejí se od ní.",
+   "diagram_generator": "naboj",
+   "diagram": "Krupka z S09 klesá (šipka dolů), kolem ní stoupají drobné šestiúhelníkové krystalky (šipky nahoru), místa srážek označená krátkými záblesky čar. Popisky SOFT HAIL a ICE CRYSTALS."
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "Jedna srážka v detailu. Znaménka smí ukazovat jen to, co říká scénář: pod ~−15 °C krupka záporná, krystalek kladný, a „usually“ — štítek proto USUALLY. ANIMACE: náraz, odraz, znaménka naskočí po odrazu.",
+   "diagram_generator": "naboj",
+   "diagram": "Krupka a krystalek po odrazu od sebe; na krupce −, na krystalku +. Nahoře štítek BELOW ABOUT −15 °C, dole ztlumeně USUALLY."
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "Zpátky v páteři bourka(): třídění podle hmotnosti. ANIMACE: krystalky s + stoupají k vrcholu, krupky s − zůstávají ve střední výšce.",
+   "diagram_generator": "naboj",
+   "diagram": "Páteř bourka(). Šipky: LIGHT CRYSTALS nahoru k vrcholu, HEAVY HAIL dolů/střed. Znaménka na částicích."
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "pause": 0.6,
+   "note": "Výsledná struktura náboje: kladný vrch, záporná vrstva uprostřed pár km nad zemí — nic dalšího (scénář o malé kladné kapse u základny nic neříká, takže tam není). NABOJ v _kit.py = rozložení znamének, vrací se v S14, S18, S20–S30. Malý balon vpravo jen jako ikonka s popiskem.",
+   "diagram_generator": "naboj",
+   "diagram": "Páteř bourka(): nahoře shluk +, ve střední vrstvě shluk −. Vpravo malý balon se šňůrou a sondou, popisek MEASURED BY BALLOONS."
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "pause": 2.4,
+   "note": "Konec bloku náboje. VÝZVA K ODBĚRU za touto scénou: předěl „náboj vysvětlen“ → „But here's the problem“, odhad konce řeči 1:55 (S19 vycházela na 2:38, mimo okno 1:30–2:15); OVĚŘIT podle timing.json. Bez svgkit.title(), LEVÝ DOLNÍ ROH (x < 22 %, y > 75 %) PRÁZDNÝ — i v S15. Napětí mezi oblastmi jako svislé jemné čárky siločar mezi + a −, bez šipek — nic ještě nepraskne.",
+   "diagram_generator": "naboj",
+   "diagram": "Páteř bourka() s NABOJ, mezi kladnou a zápornou oblastí husté jemné svislé čárky pole. Nápis KILOMETRES APART · THE STRAIN KEEPS BUILDING. Nápis nahoře, levý dolní roh prázdný.",
+   "vyzva": true
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "MERIDLO z S04, teď s čísly: ryska ORDINARY SPARK na 3 MV/m (u země). Čísla jen ze scénáře/factchecku. ANIMACE: ryska se vysune na „three million volts“. LEVÝ DOLNÍ ROH PRÁZDNÝ (výzva z S14 přechází přes začátek této scény), měřidlo v pravé dvoutřetině.",
+   "diagram_generator": "naboj",
+   "diagram": "Měřidlo z S04: stupnice v MV/m, ambrová ryska 3 MV PER METRE · AT GROUND LEVEL. Nad ním AIR IS A VERY GOOD INSULATOR."
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Totéž měřidlo; ryska se posune na polovinu s nápisem A FEW KM UP. Nekreslit křivku závislosti na výšce s víc body, než doloží factcheck — jen dvě rysky (u země, pár km nahoře). ANIMACE: ryska sjede z 3 na ~1,5.",
+   "diagram_generator": "naboj",
+   "diagram": "Měřidlo: ztlumená ryska 3 MV/m AT GROUND, ambrová ryska ROUGHLY HALF · A FEW KM UP."
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "pause": 0.8,
+   "anim": "animace",
+   "note": "Jádro háčku. Ručička NAMĚŘENÉHO maxima daleko pod ryskou potřebného pole; poměr assert z factchecku („several times, often about ten“). Ikony balonu a letadla jen malé, šedé. ANIMACE: ručička vystoupá na naměřené maximum a zastaví se, mezera se zvýrazní.",
+   "diagram_generator": "naboj",
+   "diagram": "Měřidlo: ryska NEEDED · A FEW KM UP, níž ambrová ručička STRONGEST MEASURED. Mezi nimi závorka OFTEN ~10× TOO WEAK. Vlevo malé ikony balonu a letadla."
+  },
+  {
+   "id": "S18",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "pause": 1.2,
+   "note": "Rozpor nahlas: pole je slabé, a blesk stejně vzniká. Páteř bourka() s bleskem, vedle zmenšené měřidlo z S17. Blesk je tady ještě obecný tvar, ne páteř KANAL (ta se zavede v S21).",
+   "diagram_generator": "naboj",
+   "diagram": "Páteř bourka() s jedním modrobílým bleskem do země. Vpravo nahoře zmenšené měřidlo s ručičkou pod ryskou. Nápis AND YET: LIGHTNING."
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "pause": 2.2,
+   "note": "Odložení otázky startu: otazník z S05 se odsune stranou, ztlumeně, vrátí se v S43. Předěl náboj/problém → výklad blesku, proto delší pauza.",
+   "diagram_generator": "naboj",
+   "diagram": "Vpravo nahoře ztlumený ambrový otazník s popiskem HOW IT BEGINS · LATER. Uprostřed velkým písmem ONCE IT STARTS, WE KNOW IT IN DETAIL."
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "pause": 0.6,
+   "note": "Pokyn uživatele: divák musí VIDĚT rozdíl mezi leaderem, protivýboji ze země a zpětným výbojem (S20–S31). Tady jen dva ztlumené obrysy: přímý skok (přeškrtnutý) proti schodům.",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř bourka() zmenšená doprava. Dvě cesty z mraku: rovná čára přeškrtnutá (NOT IN ONE GO) a schodovitá ambrová (IN STEPS)."
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "PÁTEŘ 2 = kanal() v _kit.py: jedna klikatá dráha s pevným seedem na souřadnicích KANAL; tatáž v S21–S35 a S38–S39 (zvuk z jejích částí). VZHLED LEADERU (drží se S21–S28): TENKÁ, SLABÁ modrobílá čára (BLESK, op ~0,45), s drobnými příčnými ryskami na každém kroku, šipka DOLŮ. ANIMACE: leader se vysouvá po krocích ~50 m s pauzou, každý krok krátce problikne.",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř bourka(), z oblasti − pod mrakem visí tenká slabá modrobílá klikatá čára (horní část kanal()). Rysky kroků, štítek u jednoho kroku ~50 M. Popisek LEADER ↓ · FAINT, IN STEPS."
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Výřez špičky leaderu: z posledního kroku několik krátkých čárkovaných zkusmých směrů, jeden se prodlouží. Čárkovaně = možnost, která nenastala (konvence). ANIMACE: tři pokusy, vyhraje ten, kde „air gives way first“.",
+   "diagram_generator": "kanal",
+   "diagram": "Detail špičky leaderu, z ní tři čárkované krátké větve, jedna pokračuje plně. Popisek WHEREVER THE AIR GIVES WAY FIRST."
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Páteř kanal() celá shora skoro k zemi, i s pevnými (seedovanými) větvemi. ANIMACE: větve vyrostou z kroků, kde uspěly dva směry najednou.",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř bourka(), leader kanal() skoro až k zemi, se dvěma třemi větvemi (stejně slabé a tenké). Popisky ZIGZAG a BRANCHES."
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "pause": 1.2,
+   "note": "Doba sestupu jako popisek u svislého měřítka (pár km → pár setin sekundy), číslo jen ze scénáře.",
+   "diagram_generator": "kanal",
+   "diagram": "Totéž jako S23, vlevo měřítko výšky A FEW KM, vedle ambrově A FEW HUNDREDTHS OF A SECOND."
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "pause": 0.5,
+   "note": "Leader nízko nad zemí; země začne „odpovídat“ — pole u země zhoustne (krátké svislé čárky u terénu).",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř, leader kanal() kousek nad zemí. Na zemi stromy, střecha, stožár; nad nimi zhuštěné krátké čárky pole. Popisek THE GROUND ANSWERS."
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "vycet": 0.3,
+   "note": "VZHLED PROTIVÝBOJŮ (streamers): krátké, PERGAMENOVÉ (INK, ne BLESK), z vrcholků stromu, střechy, stožáru a postavy, šipka NAHORU — barvou i směrem jiné než leader. Protivýboje KRÁTKÉ (nejvýš ~1/4 výšky mezi zemí a hrotem leaderu), žádný se s leaderem ještě nespojí — spojení až v S28; nesmí vypadat jako samostatné blesky. ANIMACE: z každého předmětu vyrazí krátký protivýboj vzhůru.",
+   "diagram_generator": "kanal",
+   "diagram": "Jako S25, z vrcholků předmětů a z malé postavy krátké pergamenové jiskry nahoru. Popisek SPARKS ↑ FROM THE GROUND (slovo jako ve voiceoveru S26/S28, ne odborné „streamers“)."
+  },
+  {
+   "id": "S27",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S27.png",
+   "pause": 1.2,
+   "note": "Konkrétní místo, které se dá vyfotit → archiv. PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-11-29 (dotaz 'Empire State Building lightning'): [5] Wea00610, NOAA, PD — blesk do Empire State Building. Zamítnuto [0] (kreslená GIF ilustrace, CC BY-SA) a [1] (blesk za Manhattanem, ESB netrefuje). Na výšku a dole tištěný popisek → zoom ho usekne, fit vsadí snímek do rámu.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Empire State Building lightning",
+    "pick": 5,
+    "grade": {
+     "zoom": [
+      0,
+      0,
+      1,
+      0.86
+     ],
+     "fit": 0.94,
+     "saturation": 95,
+     "vignette": false
+    }
+   }
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "Spojení: jeden protivýboj (ze stožáru) se dotkne leaderu. Místo dotyku ambrový bod. ANIMACE: protivýboj a leader se k sobě přiblíží, v dotyku záblesk.",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř s leaderem kanal() a protivýboji; jeden z nich se spojí se špičkou leaderu, ambrový bod CONNECTED. Popisek THE CIRCUIT IS COMPLETE."
+  },
+  {
+   "id": "S29",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S29.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "VZHLED ZPĚTNÉHO VÝBOJE: TÁŽ dráha kanal(), ale TLUSTÁ, PLNĚ JASNÁ modrobílá se září — leader byl tenký a slabý. ANIMACE: jas postupuje OD ZEMĚ NAHORU (ne obráceně) během „surges through the channel“.",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř, kanal() zjasněný od země nahoru, tlustý se září. Štítek ~30,000 AMPS a RETURN STROKE ↑."
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Směr nahoru jednoznačně: velká šipka podél kanálu ze země do mraku, ~1/3 rychlosti světla. ANIMACE: světelná vlna znovu vystoupá, šipka se dokreslí.",
+   "diagram_generator": "kanal",
+   "diagram": "Kanál kanal() plně jasný, vedle ambrová šipka nahoru UP, INTO THE CLOUD a ~⅓ THE SPEED OF LIGHT."
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "pause": 0.8,
+   "note": "Souhrn rozdílu pro diváka (pokyn uživatele), tři pruhy vedle sebe na téže dráze: LEADER tenký slabý ↓, STREAMER krátký pergamenový ↑, RETURN STROKE tlustý jasný ↑. Tvary jsou výřezy z kanal(), nekreslit je znovu ručně.",
+   "diagram_generator": "kanal",
+   "diagram": "Tři sloupečky vedle sebe: LEADER (tenký slabý, šipka dolů), UPWARD SPARK (krátký pergamenový, šipka nahoru), RETURN STROKE (tlustý jasný, šipka nahoru, ambrově THE BRIGHTEST PART). Dole TOO QUICK FOR YOUR EYES."
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Opakované výboje: týž kanal() ve 3–5 jasných okamžicích na časové ose dole. Počet a rozestup ze scénáře (3–5, setiny sekundy). ANIMACE: kanál se znovu rozsvítí 4×, na ose naskočí čárky.",
+   "diagram_generator": "kanal",
+   "diagram": "Páteř s kanal(); dole časová osa s ambrovými ryskami STROKE 1, 2, 3, 4 a popisek A FEW HUNDREDTHS OF A SECOND APART · THREE TO FIVE ON AVERAGE."
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "pause": 2.6,
+   "note": "Konec bloku blesku. Proč bliká: řada pěti malých políček (snímků) s týmž kanálem, ve třech svítí. Konec tematického bloku → dlouhá pauza.",
+   "diagram_generator": "kanal",
+   "diagram": "Řada pěti zmenšených políček s kanal(), v políčkách 1, 3, 4 jasný kanál, ve 2 a 5 tma. Nápis NOT ONE FLASH · SEVERAL."
+  },
+  {
+   "id": "S34",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S34.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Přiblížení úseku kanálu v řezu (rámeček na kanal() ukazuje kde). Molekuly vzduchu jako tečky, které se nestihnou pohnout. ANIMACE: kanál se rozžhaví, tečky zůstanou na místě.",
+   "diagram_generator": "hrom",
+   "diagram": "Vlevo zmenšený kanal() s rámečkem přiblížení. Vpravo úsek kanálu jako svislý pruh, kolem tečky vzduchu. Popisek HEATED TOO FAST TO MOVE."
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "Tlak: ukazatel PRESSURE vyskočí na MANY TIMES NORMAL (bez čísla, scénář číslo neříká). ANIMACE: ukazatel vyskočí, pak tečky odletí ven.",
+   "diagram_generator": "hrom",
+   "diagram": "Týž úsek kanálu, vedle sloupcový ukazatel PRESSURE · MANY TIMES NORMAL, tečky vzduchu se rozestupují ven."
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "pause": 1.0,
+   "anim": "animace",
+   "note": "Jedna věta, jeden obraz: tlaková vlna. Soustředné kruhy od úseku kanálu. ANIMACE: kruhy se šíří ven.",
+   "diagram_generator": "hrom",
+   "diagram": "Úsek kanálu uprostřed, kolem soustředné ambrové kruhy tlakové vlny. Velký nápis THUNDER."
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "pause": 0.5,
+   "note": "Otázka, jen typografie: RUMBLE proti BANG. Bez obrázku, ať je to předěl.",
+   "diagram_generator": "hrom",
+   "diagram": "Dvě slova vedle sebe: BANG (krátká ostrá značka) a RUMBLE (dlouhá vlnovka), mezi nimi WHY?"
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "pause": 0.4,
+   "anim": "animace",
+   "note": "PÁTEŘ kanal() (tytéž souřadnice) a posluchač na zemi vpravo, POSLUCHAC v _kit.py (vrací se v S39–S41). Zvuk z nejbližší části (spodek kanálu) a ze vzdáleného konce (vrch). Vzdálenosti se počítají geometricky z kanal(), ne od oka. ANIMACE: dvě vlnoplochy — z nejbližšího a z nejvzdálenějšího bodu — postupují k posluchači, bližší dorazí dřív.",
+   "diagram_generator": "hrom",
+   "diagram": "Páteř bourka() s kanal(), vpravo dole postavička. Od spodku kanálu krátká ambrová šipka NEAREST PART · FIRST, od vrchu dlouhá ztlumená FAR END · SECONDS LATER."
+  },
+  {
+   "id": "S39",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S39.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Pokyn uživatele: NEKRESLIT každý ohyb jako samostatný výbuch. Kanál se rozdělí na ÚSEKY (střídavě ambrové/ztlumené), od každého úseku vyjde zvuk a dorazí k posluchači v jiném čase; dole u posluchače časová osa, na které se příchody slévají do nepravidelného pásu (víc úseků ve stejné vzdálenosti = silnější náraz; to je Ribner & Roy 1982, viz factcheck). Časy na ose spočítat ze vzdáleností úseků od POSLUCHAC, ne od oka. Pás je JEDEN spojitý (histogram příchodů), ne řada oddělených výbuchů; svislá osa bez jednotek, žádný výpočet hlasitosti. ANIMACE: vlnoplochy postupně dorážejí, na ose roste nepravidelný pás.",
+   "diagram_generator": "hrom",
+   "diagram": "Páteř kanal() rozdělená na úseky, posluchač vpravo dole. Dole časová osa ARRIVING AT YOUR EAR s nerovnoměrným pásem (vyšší tam, kde dorazí víc úseků naráz). Popisek UNEVEN BURSTS → A ROLLING ROAR."
+  },
+  {
+   "id": "S40",
+   "source": "sdxl",
+   "effect": "slow_zoom_out",
+   "visual": "images/S40.png",
+   "pause": 0.6,
+   "note": "Atmosférický předěl uprostřed fyziky hromu: vzdálená bouřka nad plání, odkud dolehne jen dunění. Žádný text, žádní lidé.",
+   "prompt": "a distant thunderstorm on the far horizon of a wide empty plain, low dark storm cell with a faint flicker of light inside, rain curtain, quiet foreground grass, flat grey overcast sky, no text"
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Praktické pravidlo jako jednoduchý výpočet: blesk, počítání, ÷3 = km. Příklad s čísly, které sedí (např. 6 s → 2 km), spočítat v kódu a assert. ANIMACE: počítadlo sekund běží od záblesku k hromu, pak ÷3.",
+   "diagram_generator": "hrom",
+   "diagram": "Vodorovně: ikonka záblesku, řada teček sekund 1–6, ikonka hromu. Pod tím 6 s ÷ 3 = 2 KM. Nahoře ~1 KM EVERY 3 SECONDS."
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "pause": 2.4,
+   "anim": "animace",
+   "note": "Konec bloku hromu. Lom zvuku: paprsky zvuku od kanálu se ohýbají nahoru (teplý vzduch u země) a posluchač daleko (za ~15 km) zůstane pod nimi. Teplejší vrstva u země jako jemný přechod. ANIMACE: paprsky se postupně ohnou nad hlavu vzdáleného posluchače.",
+   "diagram_generator": "hrom",
+   "diagram": "Zleva kanál, doprava dlouhá země s posluchačem na ~15 KM. Paprsky zvuku se ohýbají vzhůru nad něj. Popisek WARMER AIR NEAR THE GROUND BENDS SOUND UP."
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "pause": 1.2,
+   "note": "Návrat k otázce startu. Páteř bourka() a kanal() ztlumené (všechno, co jsme vysvětlili), ambrově jen místo úplně prvního kroku s otazníkem z S05/S19. Otazník je tentýž tvar (OTAZNIK v _kit.py), vrací se v S55.",
+   "diagram_generator": "start",
+   "diagram": "Ztlumená páteř s kanálem, v místě prvního kroku pod mrakem ambrový otazník. Popisek THE VERY FIRST STEP · TOO WEAK A FIELD."
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "pause": 0.6,
+   "note": "Dvě vysvětlení jako dvě čárkované karty (čárkovaně = hypotéza, konvence). Ikony: krystalek (z S10) a částice z vesmíru. Druhá karta zatím ztlumená.",
+   "diagram_generator": "start",
+   "diagram": "Dvě čárkované karty vedle sebe: 1 ICE (krystalek), 2 SPACE (šipka částice shora), druhá ztlumená. Nadpis TWO MAIN IDEAS."
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Callback na led: protáhlý krystal() a protažená kapka v homogenním poli. Siločáry se počítají, ne od oka — zhuštění na hrotech musí vyjít samo. Led NENÍ vodič: krystal = DIELEKTRICKÝ protáhlý sféroid se statickou permitivitou ledu (pole v mraku je kvazistatické, takže platí statická ε, ne vysokofrekvenční ~3; hodnotu ověřit při psaní generátoru), kapka = vodič (voda). Vzorec z 176 S14 je jen limita ε → ∞. assert: zesílení na hrotu krystalu < než u vodiče téhož tvaru. Malý hromosvod vedle jen jako ikonka. ANIMACE: siločáry se ke hrotům postupně zhušťují.",
+   "diagram_generator": "start",
+   "diagram": "Uprostřed protáhlý krystal, kolem siločáry zhuštěné na obou hrotech (hroty ambrově). Vedle menší protažená kapka. Vpravo malá ikonka hromosvodu. Popisek THE FIELD CROWDS AT THE TIPS."
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Detail hrotu: drobná jiskra (BLESK, malá), čárkovaně naznačené, že by mohla růst (hypotéza). ANIMACE: jiskra naskočí, čárkovaná prodloužení se objeví.",
+   "diagram_generator": "start",
+   "diagram": "Velký hrot krystalu, z něj drobná modrobílá jiskra a za ní čárkovaná prodloužení. Popisek A TINY SPARK · AND IT CAN GROW?"
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "pause": 2.0,
+   "note": "Slabina: zesílení pole jen na nepatrné vzdálenosti. Graf síly pole proti vzdálenosti od hrotu — špička u hrotu, pak rychle dolů pod rysku NEEDED. Tvar křivky spočítaný ze STEJNÉHO dielektrického modelu jako S45, ne kreslený; osa FIELD bez jednotek (schéma, ne měření skutečného krystalu). Hodnocení „still argued over“ = karta 1 zůstane čárkovaná.",
+   "diagram_generator": "start",
+   "diagram": "Graf: vodorovně DISTANCE FROM THE TIP, svisle FIELD; křivka vysoko u nuly a rychle klesá pod čárkovanou rysku NEEDED. Popisek ONLY OVER A TINY DISTANCE · STILL ARGUED OVER."
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "pause": 0.6,
+   "note": "Karta 2 z S44 se rozsvítí; přechod do vesmíru: okraj atmosféry shora jako oblouk Země, hvězdy.",
+   "diagram_generator": "start",
+   "diagram": "Nahoře hvězdy, dole oblouk Země s tenkou vrstvou atmosféry. Malá karta 2 SPACE vlevo nahoře plně. Popisek MUCH FURTHER AWAY."
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Částice z vesmíru narazí do horní atmosféry a vyrazí rychlé elektrony (spršky). Původ částic se NEKRESLÍ ani nepojmenuje (rozhodnutí v notes.md: jen „particles from deep space“). ANIMACE: částice dopadají, z místa nárazu vyletí elektrony.",
+   "diagram_generator": "start",
+   "diagram": "Oblouk atmosféry, shora šikmé čáry PARTICLES FROM DEEP SPACE; v místě nárazu molekula a z ní rychlé elektrony (e⁻) s ocásky. Popisek ALL THE TIME."
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Uvnitř mraku (páteř bourka() výřez): pole urychluje elektron, ten vyrazí další. Lavina jako NEPRAVIDELNÁ sprška (pevný seed): každý elektron vyrazí 0–3 další, ne přesně dva — RREA je statistické násobení, pravidelný binární strom by tvrdil mechanismus, který neexistuje. Žádné počty generací v obraze; assert jen na to, že počet elektronů roste. ANIMACE: sprška houstne v rytmu vět.",
+   "diagram_generator": "start",
+   "diagram": "Výřez mraku s šipkou FIELD; zleva jeden e⁻, za ním nepravidelně větvená sprška, která směrem doprava houstne. Popisky KNOCK LOOSE MORE · THOSE SPEED UP TOO."
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "pause": 1.2,
+   "note": "Výsledek: lavina a srovnání potřebného pole — na MERIDLO z S15–S17 přibude nižší ryska RUNAWAY AVALANCHE (o kolik níž, jen podle factchecku), ručička naměřeného maxima je teď nad ní nebo u ní. Pozor na míru jistoty: scénář říká jen „much weaker field“.",
+   "diagram_generator": "start",
+   "diagram": "Měřidlo z S17: ryska ORDINARY SPARK vysoko, nová ambrová ryska AVALANCHE · MUCH WEAKER FIELD nízko, ručička STRONGEST MEASURED. Vlevo zmenšená lavina e⁻."
+  },
+  {
+   "id": "S52",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S52.png",
+   "pause": 0.6,
+   "note": "Skutečná družice NASA (CGRO, nesla BATSE) → archiv, NASA PD. PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-11-29: [3] Gamma Ray Observatory grasped by Atlantis' Canadarm (S37-99-0098), fotka, ne kresba ([0]–[2] jsou ilustrace, [1] s popisky). Čtvercová → fit. Ve scénáři družice není jmenovaná, takže popisek v obraze žádný.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Compton Gamma Ray Observatory",
+    "pick": 3,
+    "grade": {
+     "fit": 0.94,
+     "saturation": 95,
+     "vignette": false
+    }
+   }
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "pause": 1.4,
+   "anim": "animace",
+   "note": "Překvapení: záblesky zespodu. Družice nahoře (ikonka), čekané záblesky shora čárkovaně ztlumené, skutečné zdola z bouřky ambrově. ANIMACE: záblesk z bouřky vystoupá k družici.",
+   "diagram_generator": "start",
+   "diagram": "Nahoře ikonka družice, nad ní ztlumeně čárkované šipky EXPECTED: FROM DEEP SPACE, pod ní oblouk Země s malou bouřkou a ambrová šipka nahoru FROM THUNDERSTORMS · GAMMA RAYS FROM RUNAWAY ELECTRONS."
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "pause": 0.6,
+   "note": "Otevřená otázka jako rozcestí: lavina → START? (čárkovaně) nebo lavina jako VEDLEJŠÍ PRODUKT. Žádná větev barevně (nevyhrála žádná).",
+   "diagram_generator": "start",
+   "diagram": "Uprostřed lavina e⁻, dvě čárkované stejně ztlumené šipky: STARTS LIGHTNING? a JUST SOMETHING LIGHTNING DOES?"
+  },
+  {
+   "id": "S54b",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54b.png",
+   "pause": 1.6,
+   "note": "Stav výzkumu: dvě karty z S44 vedle sebe, obě ČÁRKOVANÉ (návrh, ne konsenzus — rozhodnutí v notes.md). Karta 2: 2025 · ONE TEAM · X-RAYS FROM RUNAWAY ELECTRONS; karta 1: STREAMERS · FAINT SPARKS FROM ICE (callback S46). Ani jedna ambrová.",
+   "diagram_generator": "start",
+   "diagram": "Dvě čárkované karty: vlevo STREAMERS · FAINT SPARKS GROWING FROM ICE (krystal), vpravo 2025 PROPOSAL · X-RAYS FROM RUNAWAY ELECTRONS (lavina). Nad nimi STILL OPEN."
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "pause": 3.0,
+   "vyzva": true,
+   "anim": "animace",
+   "note": "POINTA. Výplata páteře 0: zeme() z S01 na týchž souřadnicích ZEME se záblesky, a uprostřed OTAZNIK z S05/S19/S43. DRUHÁ VÝZVA K ODBĚRU za touto scénou (za hlavní pointou, před novou otázkou). LEVÝ DOLNÍ ROH PRÁZDNÝ i v S56. ANIMACE: záblesky jako v S01, otazník naskočí na „what“.",
+   "diagram_generator": "start",
+   "diagram": "Disk Země ze S01 se záblesky, přes něj velký ambrový otazník. Nahoře 45 TIMES A SECOND, dole WE STILL CAN'T SAY FOR CERTAIN WHAT. Levý dolní roh prázdný."
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "pause": 1.4,
+   "note": "Předěl k nové otázce. Ne SDXL kvůli výzvě z S55 (levý dolní roh musí být prázdný). Jen jedna zářící koule (PÁTEŘ 3 = koule() v _kit.py, vrací se S58, S59, S62, S64, S66, S67) v prázdném obraze.",
+   "diagram_generator": "koule",
+   "diagram": "Prázdné tmavé pole, vpravo od středu malá zářící koule koule(). Nápis THE STRANGEST THING LIGHTNING DOES. Levý dolní roh prázdný."
+  },
+  {
+   "id": "S57",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S57.png",
+   "pause": 0.5,
+   "note": "Atmosféra nočního letu bouřkou, bez letadla (negativ ho zakazuje a SDXL letadlo nezná). Pohled na vrcholky bouřkových mraků v noci s vnitřní září. Kolo 1 (seed z ID) dalo denní modrou oblohu s kupami — proti „night flight“, zamítnuto 2026-11-29.",
+   "prompt": "thunderstorm cloud tops at night seen from high altitude, almost black night sky without moon or stars, the clouds lit dimly from within by a cold blue-white glow of distant lightning, dark slate and navy tones, wide calm composition, no text",
+   "seed": 57001
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "pause": 0.6,
+   "anim": "animace",
+   "note": "Uvnitř kabiny v podélném řezu: kokpit vpředu (vpravo), ulička, sedadla, Jennisonovo sedadlo ambrově. koule() ~20 cm v měřítku sedadel (assert: průměr koule / výška opěradla odpovídá ~20 cm proti ~1 m), vzdálenost od sedadla ½ m. Kresba okna ve stylu Windows se tu neuplatní (není to okno programu). ANIMACE: záblesk venku, pak koule vypluje z kokpitu a pomalu plyne uličkou.",
+   "diagram_generator": "koule",
+   "diagram": "Podélný řez kabinou: vpravo dveře kokpitu, uličkou se pohybuje zářící koule ~20 CM, u jednoho sedadla ambrově HIS SEAT a závorka ½ M. Nahoře 1963 · NEW YORK → WASHINGTON · NIGHT FLIGHT."
+  },
+  {
+   "id": "S59",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S59.png",
+   "pause": 2.0,
+   "note": "Doklad a pojmenování: citace článku (rok a časopis ze scénáře, nic víc), vedle několik koulí jako popis jevu v čase. Přesný název článku jen z factchecku.",
+   "diagram_generator": "koule",
+   "diagram": "Vlevo karta NATURE · 1969 · R. C. JENNISON. Vpravo tři koule() v různé výšce (DRIFT, HOVER, VANISH ztlumeně). Velký nápis BALL LIGHTNING."
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "pause": 0.6,
+   "note": "Chybějící spektrum: prázdný pruh spektra s otazníkem. Tentýž pruh (SPEKTRUM v _kit.py) se v S63 vyplní čarami.",
+   "diagram_generator": "koule",
+   "diagram": "Vodorovný prázdný čárkovaný pruh spektra, nad ním koule(), popisek NO SPECTRUM RECORDED YET (voiceover říká „for a long time“, v S61–S63 se spektrum zaznamená — NEVER by tvrdilo víc)."
+  },
+  {
+   "id": "S61",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S61.png",
+   "pause": 0.6,
+   "note": "Měřicí stanoviště: náhorní plošina (horizont), přístroj, který rozkládá světlo (hranol a duha), mířící na vzdálený blesk. Bez jména Qinghai (rozhodnutí v notes.md, a v obraze taky ne).",
+   "diagram_generator": "koule",
+   "diagram": "Plochý horizont s popiskem 2012 · A PLATEAU IN NORTH-WEST CHINA; vpravo přístroj s hranolem rozkládajícím paprsek na barvy, míří na vzdálený blesk."
+  },
+  {
+   "id": "S62",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "pause": 1.4,
+   "anim": "animace",
+   "note": "Úder a koule: blesk do země, z místa úderu koule() pluje nad zemí. Doba ~1,5 s jako časová osa dole. ANIMACE: úder, koule se vynoří a posouvá se, osa se plní, po ~1,5 s ztlumí.",
+   "diagram_generator": "koule",
+   "diagram": "Blesk do země, z místa úderu se vynoří koule() a posune se vodorovně (čárkovaná stopa). Dole osa ABOUT 1.5 SECONDS."
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "pause": 0.5,
+   "anim": "animace",
+   "note": "SPEKTRUM z S60 se vyplní: čáry Si, Fe, Ca ambrově a štítek THE ELEMENTS OF SOIL. Polohy čar jen orientačně (nejde o vlnové délky, osa bez čísel), ale aspoň pořadí podle skutečných vlnových délek z factchecku. ANIMACE: čáry naskočí jedna po druhé.",
+   "diagram_generator": "koule",
+   "diagram": "Pruh spektra z S60, v něm ambrové čáry se štítky SILICON, IRON, CALCIUM. Pod tím THE ELEMENTS OF SOIL."
+  },
+  {
+   "id": "S64",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S64.png",
+   "pause": 0.6,
+   "note": "Hypotéza odpařené půdy (čárkovaně = hypotéza): blesk → pára z půdy → částice → pomalu hořící koule. Tři kroky zleva doprava. ZÁVĚREČNÉ OKNO může začínat už tady — kreslit jen v DOLNÍ polovině (y > 720).",
+   "diagram_generator": "koule",
+   "diagram": "V dolní polovině tři kroky v čárkovaném rámu: SOIL VAPORISED → PARTICLES → SLOWLY BURNING BALL (koule()). Horní polovina prázdná."
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "pause": 1.6,
+   "note": "Rozpor: kabina z S58 zmenšená, v uličce koule a přeškrtnutý symbol půdy. Závěrečné okno: jen dolní polovina.",
+   "diagram_generator": "koule",
+   "diagram": "V dolní polovině zmenšený řez kabinou z S58 s koulí v uličce, vedle přeškrtnutý štítek NO SOIL HERE. Horní polovina prázdná."
+  },
+  {
+   "id": "S66",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S66.png",
+   "pause": 1.2,
+   "note": "Jedna věc, nebo několik: jedna koule proti trojici různých koulí s otazníkem. Žádná varianta barevně. Závěrečné okno: jen dolní polovina.",
+   "diagram_generator": "koule",
+   "diagram": "V dolní polovině: vlevo jedna koule() ONE THING?, vpravo tři různě velké koule SEVERAL THINGS?. Horní polovina prázdná."
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "pause": 3.0,
+   "note": "Otázka do komentářů, výplata obou otevřených otázek videa: OTAZNIK startu (S05/S43/S55) vedle koule() (S56–S66). Posledních 20 s: horní polovina prázdná pro dlaždici a kolečko odběru, nic, o co by divák přišel.",
+   "diagram_generator": "zaver",
+   "diagram": "Klidná deska v dolní polovině: vlevo ambrový otazník HOW LIGHTNING STARTS, vpravo koule() WHAT BALL LIGHTNING IS, mezi nimi WHICH FIRST? Horní polovina prázdná."
+  }
+ ]
+}
