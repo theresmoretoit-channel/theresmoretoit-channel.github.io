@@ -927,12 +927,18 @@ def sitemapy(videa, temata):
 
     Index a jazykové soubory vznikly 2026-11-18, když GSC u /sitemap.xml dva dny
     hlásil „Nelze načíst" bez pokusu o čtení: nová adresa k odeslání a v GSC
-    pokrytí po jazycích. /sitemap.xml zůstává, je už odeslaný."""
+    pokrytí po jazycích. /sitemap.xml zůstává, je už odeslaný.
+
+    /sitemap.txt (prostý seznam adres) vznikl 2026-12-01: GSC u sitemapů na
+    *.github.io hlásí „Nelze načíst" i u bezvadného XML, kdežto textový sitemap
+    podle jednoho hlášení přečte (docs/web.md)."""
     radky = {l: [] for l in LANGS}
+    adresy = []
 
     def url(lang, cesta, alts, lastmod):
         a = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{u}"/>' for l, u in alts)
         radky[lang].append(f"<url><loc>{SITE}{cesta}</loc><lastmod>{lastmod}</lastmod>{a}</url>")
+        adresy.append(SITE + cesta)
 
     dnes = dt.date.today().isoformat()
     homes = [(l, prefix(l) + "/") for l in LANGS]
@@ -945,7 +951,8 @@ def sitemapy(videa, temata):
         alts = [(l, url_videa(v, l)) for l in LANGS if l in v["scenar"]]
         for l, u in alts:
             url(l, u, alts, v["datum"])
-    out = {"/sitemap.xml": URLSET + "\n".join(r for l in LANGS for r in radky[l]) + "\n</urlset>\n"}
+    out = {"/sitemap.txt": "\n".join(adresy) + "\n",
+           "/sitemap.xml": URLSET + "\n".join(r for l in LANGS for r in radky[l]) + "\n</urlset>\n"}
     idx = []
     for l in LANGS:
         if radky[l]:
@@ -1062,7 +1069,7 @@ def main():
     for cesta, obsah in sitemapy(videa, temata).items():
         zapis(out, cesta, obsah)
     zapis(out, "/feed.xml", feed(videa))
-    zapis(out, "/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap_index.xml\n")
+    zapis(out, "/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap_index.xml\nSitemap: {SITE}/sitemap.txt\n")
     # Podle tohohle pozná hodinová kontrola na GitHubu, jestli od minula něco vyšlo.
     # Stejná množina jako --vydana (ne `videa`: z těch se vynechává video bez popisu
     # a kontrola by pak stavěla každou hodinu znovu).

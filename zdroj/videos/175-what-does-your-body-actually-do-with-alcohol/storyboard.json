@@ -1,0 +1,876 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "První obrazovka nese myšlenku: jedno pivo a tvář zrudne. Žádné SDXL. PÁTEŘ 1 = tvar() v _kit.py (hlava z profilu, dívá se doprava) na pevných souřadnicích, parametr `ruda` 0..1. Vrací se v S02–S08, S20, S26–S27, S57–S58, S70, S75. ANIMACE: červená stoupá od krku k tvářím během věty, sklenice stojí.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo od středu velká hlava z profilu (obrys, bez rysů kromě nosu a ucha), před ní na úrovni brady sklenice piva, ambrová náplň. Tvář se postupně barví ACET červenou (ruda 0 → 0,6). Vpravo nahoře malým písmem ONE GLASS."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Táž hlava, ruda = 1. Tlukot a nevolnost jako dvě malé značky, ne jako obličej nemocného (v negativu stylu jsou opilí lidé). Text v obraze jen to, co říká hlas.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř tvar(ruda=1). U hrudi malá EKG křivka s hustými kmity a popisek RACING HEART, u žaludku malá vlnovka NAUSEA. Nahoře ztlumeně MINUTES."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Dvanáct postaviček, jedna má červenou tvář = nositel varianty. POZOR: hlas říká „carry the gene variant“, ne „flush“ — popisek CARRY THE VARIANT. Počet hlídá assert (12, právě 1). „Not an allergy, not embarrassment“ ztlumeně jako dvě odmítnuté nálepky, NE přeškrtnuté (škrt přes text ho znečitelní).",
+      "diagram_generator": "uvod",
+      "diagram": "Nahoře ztlumeně dvě nálepky NOT AN ALLERGY · NOT EMBARRASSMENT. Uprostřed řada 12 postav (postava()), jedna s ACET červenou hlavou, pod ní 1 IN 12 PEOPLE CARRY THE VARIANT. Vpravo malý rodokmen o třech generacích, červené tečky ve dvou z nich (RUNS IN FAMILIES)."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "pause": 0.8,
+      "note": "Mapa světa ze svet.json (Natural Earth 110 m, public domain, převzít ze 174). POZOR na míru jistoty: „in PARTS of East Asia, UP TO a third“. Šrafa NEPRAVIDELNÁ A LOKÁLNÍ (skvrny uvnitř východní Asie), NIKDY nevyplňovat celé státy — plná plocha Číny, Japonska, Koreje by tvrdila „týká se všech obyvatel“ (ZV storyboard 1). Evropa ztlumená s EXTREMELY RARE. Barva = varianta (acetaldehyd), ne „nebezpečí“.",
+      "diagram_generator": "uvod",
+      "diagram": "Mapa Eurasie, ztlumená. Uvnitř východní Asie několik nepravidelných lokálních skvrn jemné červené šrafy (ne celé státy), popisek PARTS OF EAST ASIA: UP TO 1 IN 3. Evropa bez šrafy, popisek EUROPE: EXTREMELY RARE."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "PÁTEŘ 2 se zavádí: molekula acetaldehydu = molekula('acetaldehyd'), vždy ACET červená, vždy týž tvar. Červená tvář je REAKCE na chemikálii (v0.2 S05), proto molekula a tvář nejsou totéž: molekula v cévě u krku, šipka k tváři s popiskem VISIBLE REACTION. „Isn't cleared fast enough“ = molekul přibývá, malý přítok větší než odtok.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř tvar(ruda=0,8). Na krku průhled do cévy, v ní čtyři červené molekuly acetaldehydu. Tenká šipka od cévy k tváři, popisek VISIBLE REACTION. Vpravo malá molekula zvětšená s popiskem A CHEMICAL YOUR BODY MAKES."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "pause": 1.4,
+      "anim": "animace",
+      "note": "Jméno chemikálie a hlavní obrat úvodu: dělá ho KAŽDÝ, kdo pije. Pět hlav, jen jedna zčervenalá, ale červenou molekulu mají všechny. ANIMACE: na „everyone who drinks makes it“ se molekula rozsvítí postupně ve všech pěti; tváře se nemění.",
+      "diagram_generator": "uvod",
+      "diagram": "Nahoře velký nápis ACETALDEHYDE a vedle něj páteřní molekula. Pod tím řada pěti malých hlav z profilu, jedna s červenou tváří; u každé na krku malá červená molekula. Popisek EVERYONE WHO DRINKS MAKES IT."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "pause": 0.6,
+      "note": "Otázka videa jako karta. Další scéna začíná „And why…“ — krátká pauza, je to jedna myšlenka ve dvou krocích.",
+      "diagram_generator": "uvod",
+      "diagram": "Sklenice piva uprostřed, nad ní dvouřádkově WHAT DOES YOUR BODY / ACTUALLY DO WITH ALCOHOL?"
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "pause": 2.4,
+      "note": "Konec háčku. Druhá otázka videa: proč nám zčervenalí řeknou něco o ostatních. Zčervenalá hlava vlevo, dav ztlumených postav vpravo, mezi nimi čárkovaná šipka s otazníkem (čárkovaně = zatím nevíme, výplata v S75).",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř tvar(ruda=1) vlevo, menší. Vpravo hlouček 20 ztlumených postav s popiskem EVERYONE ELSE. Mezi nimi čárkovaná šipka s otazníkem."
+    },
+    {
+      "id": "S09",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S09.png",
+      "pause": 0.6,
+      "note": "Předěl: z úvodu k cestě jedné pinty. Atmosféra, ne informace, proto SDXL (první SDXL scéna až v 0:54). Žádné etikety ani značky (negativ).",
+      "prompt": "a single full pint glass of pale lager standing alone on a dark wooden bar counter, empty pub after closing, chairs upturned on tables in the background, flat grey overcast daylight from a window, the beer is the only amber accent"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "pause": 0.5,
+      "note": "PÁTEŘ 2 poprvé jako ethanol: molekula('ethanol') — týž styl jako acetaldehyd, ale INK, ne červená. Číslo 18 g ze scénáře (factcheck: 568 ml × 4 % × 0,789 = 17,9 g; „about“). Dvě vlastnosti molekuly jako dvě malé ikonky: kapka vody a dvojvrstva membrány, kterou molekula prochází. Další scéna „That's why…“ navazuje.",
+      "diagram_generator": "pinta",
+      "diagram": "Vlevo pinta (obrys sklenice, ambrová náplň), v ní ~18 malých molekul, popisek ≈ 18 g ETHANOL. Vpravo zvětšená molekula ethanolu, pod ní dvě ikonky: MIXES WITH WATER (kapka) a SLIPS THROUGH FAT (molekula prochází dvojitou čárou membrány)."
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Vstřebávání: pětina žaludek, zbytek tenké střevo. Podíl hlídá assert (0,2). Zjednodušený trávicí trakt, ne anatomický atlas. ŽALUDEK leží divákovi VPRAVO (je na levé straně těla postavy čelem k divákovi) — stejně jako v páteři telo().",
+      "diagram_generator": "pinta",
+      "diagram": "Obrys žaludku a kličky tenkého střeva. Žaludek s ambrovou výsečí 1/5 a popiskem STOMACH ~1/5, střevo s popiskem SMALL INTESTINE: THE REST."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "PÁTEŘ 3 = telo(): silueta těla čelem k divákovi na pevných souřadnicích, orgány podle skutečné polohy (játra divákovi VLEVO, žaludek vpravo, ledviny v zádech po obou stranách páteře). Vrací se v S13, S16, S39, S52, S82. ANIMACE: tečky ethanolu se z krve rozlévají do svalů, orgánů a nakonec do mozku, v pořadí hlasu.",
+      "diagram_generator": "pinta",
+      "diagram": "Páteř telo(), uvnitř stovky drobných INK teček rozptýlených po celém těle. Tři popisky po straně: MUSCLES, ORGANS, THE BRAIN (mozek u hlavy)."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "pause": 1.2,
+      "note": "Citlivé místo, kreslit klidně a schematicky, žádná anatomie plodu. Placenta jako čárkovaná hranice, kterou tečky ethanolu procházejí beze změny hustoty (= nebrání). Žádná dramatická barva.",
+      "diagram_generator": "pinta",
+      "diagram": "Schematický oblý obrys dělohy se siluetou plodu, oddělený čárkovanou křivkou PLACENTA. Tečky ethanolu jsou stejně husté na obou stranách. Popisek DOESN'T KEEP IT OUT."
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "pause": 0.5,
+      "note": "Mozek jako brzda a plyn: GABA = brzda (signál „ztiš se“) je zesílená, glutamát = plyn (signál „pal“) je otupený. Metafora místo synapse, ať se S14–S15 nepřehltí. Velikost ikony = síla signálu.",
+      "diagram_generator": "pinta",
+      "diagram": "Neuron uprostřed, dva vstupy. Vlevo GABA: QUIET DOWN se zvětšenou ikonou brzdy a šipkou nahoru. Vpravo GLUTAMATE: FIRE s menší, ztlumenou ikonou plynu a šipkou dolů."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "pause": 1.2,
+      "anim": "animace",
+      "note": "Uvolnění není lepší mozek, je to zpomalený mozek. Tři posuvníky stahované v pořadí hlasu (judgement první). ANIMACE: posuvníky sjíždějí jeden po druhém na slova judgement / reaction time / balance.",
+      "diagram_generator": "pinta",
+      "diagram": "Nahoře NOT WORKING BETTER — SLOWED DOWN. Tři svislé posuvníky jako na mixážním pultu: JUDGEMENT, REACTION TIME, BALANCE, každý níž než výchozí ryska."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "pause": 2.4,
+      "vyzva": true,
+      "note": "Konec bloku „první doušek“. VÝZVA K ODBĚRU za touto scénou (odhad ~2:00, okno 1:30–2:15). Bez svgkit.title(), levý dolní roh (x < 22 %, y > 75 %) prázdný — i v S17. Páteř telo() s jedním rozsvíceným orgánem, další blok začíná játry.",
+      "diagram_generator": "pinta",
+      "diagram": "Páteř telo(), tečky ztlumené, JÁTRA ambrově (divákovi vlevo). Vpravo od těla pruh 100 %: > 90 % ambrově s popiskem BROKEN DOWN, zbytek ztlumeně. Žádný nadpis."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "pause": 0.5,
+      "vycet": 0.3,
+      "note": "Výčet krátkými větami, proto vycet. Tři zásobníky: cukr a tuk plné, alkohol prázdný čárkovaný (čárkovaně = neexistuje). Bez nadpisu a s prázdným levým dolním rohem — výzva z S16 přes začátek této scény přejíždí.",
+      "diagram_generator": "chemie",
+      "diagram": "Tři nádoby vedle sebe uprostřed obrazu: SUGAR (plná), FAT (plná), ALCOHOL (čárkovaný obrys, prázdná, popisek NO WAY TO STORE IT)."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "pause": 1.4,
+      "note": "Játra zpracují alkohol, jak přichází (v0.2: NE „přednost před vším“). Druhá věta připravuje NADH (S31–S33): uvnitř jater ztlumený symbol „chemie se mění“, zatím bez jména. Tvar jater jednoduchý; když vyjde jako hrouda, požádat uživatele o plochou ilustraci (art/).",
+      "diagram_generator": "chemie",
+      "diagram": "Velká silueta jater. Zleva do nich vtéká řada molekul ethanolu, popisek PROCESSED AS IT ARRIVES. Uvnitř jater ztlumená vlnka s popiskem ITS OWN CHEMISTRY CHANGES."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "PÁTEŘ 4 = cesta(): tři pozice molekul na pevných souřadnicích (ETHANOL vlevo, ACETALDEHYDE uprostřed, ACETATE vpravo) a dvě brány enzymů mezi nimi. Tady jen první krok. Dva atomy vodíku odletí — chemicky hydrid na NAD⁺ a proton, divák vidí „dva vodíky“ jako hlas. Vodíky si pamatovat: vrátí se v S31. ANIMACE: ethanol projde branou ADH, odpadnou dvě H, vznikne červená molekula.",
+      "diagram_generator": "chemie",
+      "diagram": "Páteř cesta(krok=1): ethanol vlevo → brána ALCOHOL DEHYDROGENASE → acetaldehyd uprostřed ACET červeně; dvě malé kuličky H odlétají nahoru. Třetí pozice ztlumená a prázdná."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Odkaz zpět na tvář (páteř 1 malá v rohu) — „that's the chemical from the red faces“. Srovnání reaktivity BEZ čísla (scénář číslo nemá, v0.4: „far more reactive and damaging“): dvě molekuly, acetaldehyd s výraznými háčky reaktivity, ethanol hladký.",
+      "diagram_generator": "chemie",
+      "diagram": "Vlevo nahoře malá zčervenalá hlava, tenká linka k velké červené molekule acetaldehydu uprostřed. Vedle ní menší ztlumený ethanol. Popisek FAR MORE REACTIVE AND DAMAGING THAN ETHANOL."
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "pause": 0.5,
+      "note": "PÁTEŘ 2 se zachytává: acetaldehyd na bílkovině a na DNA. DNA jako stylizovaný žebřík, poškozené místo malým zlomem, opravné ikonky nekreslit (stačí popisek). Tentýž žebřík DNA se vrátí v S53 — jedna funkce dna() v _kit.py.",
+      "diagram_generator": "chemie",
+      "diagram": "Vlevo ztlumený klubíčkovitý tvar PROTEIN s jednou přichycenou červenou molekulou. Vpravo dvojšroubovice DNA (dna()) s přichycenou červenou molekulou a zlomem příčky, popisek DAMAGE THE CELL HAS TO REPAIR."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "anim": "animace",
+      "note": "Druhý krok cesty. POZOR: acetát je „close relative of acetic acid“, ne totéž (v0.2) — u ikonky octa znak ≈ a popisek RELATIVE OF, ne „=“. ANIMACE: acetaldehyd projde branou ALDH a změní se na acetát.",
+      "diagram_generator": "chemie",
+      "diagram": "Páteř cesta(krok=2): ethanol ztlumeně, acetaldehyd → brána ALDEHYDE DEHYDROGENASE → acetát vpravo (INK). Pod acetátem malá láhev octa bez etikety a popisek ≈ RELATIVE OF ACETIC ACID (VINEGAR)."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "pause": 1.0,
+      "note": "Acetát opouští játra a spálí se jinde. Páteř telo() by tu byla moc; stačí játra vlevo, šipka ven do svalu a CO₂ + H₂O. „Most of it“ = většina šipek ven, ne všechny.",
+      "diagram_generator": "chemie",
+      "diagram": "Vlevo ztlumená silueta jater s acetátem, šipka doprava ke svalu (stylizovaný sval), za ním CO₂ + H₂O. Popisek FAR LESS HARMFUL nad acetátem."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "pause": 1.6,
+      "vycet": 0.3,
+      "note": "Shrnutí cesty, výčet tří jmen, proto vycet. Celá páteř cesta() najednou, prostřední molekula jediná v barvě (ACET červená) — „the dangerous part is the one in the middle“. Tentýž obraz se vrátí v S48 a S83.",
+      "diagram_generator": "chemie",
+      "diagram": "Páteř cesta(krok=3): ETHANOL → ACETALDEHYDE → ACETATE, krajní ztlumeně, prostřední červeně a v rámečku. Nadpis THE WHOLE ROUTE."
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "METAFORA místo dalšího schématu (pokyn uživatele 2): PÁTEŘ 5 = umyvadlo(): kohoutek = první enzym (přítok acetaldehydu), odtok = druhý enzym. Hladina = množství acetaldehydu, vždy ACET červená. Normálně odtok stačí a hladina je nízko.",
+      "diagram_generator": "chemie",
+      "diagram": "Páteř umyvadlo(odtok=1): kohoutek FIRST ENZYM, nádrž s nízkou červenou hladinou ACETALDEHYDE, široký odtok SECOND ENZYME. Popisek STAYS LOW."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Jméno ALDH2 se v obraze objeví u odtoku. Zúžený odtok, hladina zatím nízko (vzestup až v S27). Malá zčervenalá hlava vedle (páteř 1) spojuje metaforu s háčkem.",
+      "diagram_generator": "chemie",
+      "diagram": "Páteř umyvadlo(odtok=0,35), odtok popsaný ALDH2 a zúžený. Vpravo malá hlava tvar(ruda=0,3), popisek PEOPLE WHO FLUSH."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "pause": 1.4,
+      "anim": "animace",
+      "note": "Dvě nádrže vedle sebe: jedna vadná kopie a dvě. Šířka odtoku z factchecku: heterozygot ~25–40 % aktivity, homozygot ~1–4 % — hlídá assert (0,25 ≤ jedna ≤ 0,40, dvě ≤ 0,04). Čísla v obraze NEJSOU (scénář říká „a fraction“, „hardly at all“). ANIMACE: hladina stoupá a tvář se barví.",
+      "diagram_generator": "chemie",
+      "diagram": "Dvě menší umyvadla: ONE FAULTY COPY (odtok ~1/3, hladina vyšší) a TWO FAULTY COPIES (odtok skoro zavřený, hladina vysoko). Nad nimi malé hlavy, druhá víc zčervenalá."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "pause": 0.6,
+      "note": "Krátký beat před tempem. Páteř cesta() ztlumeně se značkou pevné rychlosti (ikona ciferníku, ne značka rychlosti silnice — ta by nesla „zákon“).",
+      "diagram_generator": "chemie",
+      "diagram": "Páteř cesta(krok=3) ztlumeně, nad ní ciferník s jednou ručičkou a popisek CAN'T BE HURRIED."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "anim": "animace",
+      "note": "Hodiny a jednotky: jedna UK jednotka = 8 g za hodinu, ORIENTAČNĚ. Nekreslit „pinta = dvě hodiny“ (vypuštěno ve v0.2, rychlost se liší). Rozptyl mezi lidmi = rozmazaný pás kolem rysky, ne jedna čára. ANIMACE: ručička se točí, každou otočkou zmizí jedna kostka.",
+      "diagram_generator": "chemie",
+      "diagram": "Ciferník vlevo, vedle řada kostek 8 g, jedna kostka za hodinu ubývá. Popisek RULE OF THUMB: ≈ 1 UK UNIT (8 g) AN HOUR. Pod tím šedý rozmazaný pás THE REAL RATE VARIES."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "pause": 2.6,
+      "note": "Konec bloku metabolismu. Tři mýty jako ikonky, dva sloupce: FEEL MORE AWAKE (ano, ztlumeně) a LESS DRUNK (ne). Křížek jen u ikon v druhém sloupci, ne přes text.",
+      "diagram_generator": "chemie",
+      "diagram": "Tři řádky: COFFEE (šálek), COLD SHOWER (sprcha), WATER (sklenice). Sloupec MORE AWAKE s fajfkami, sloupec LESS DRUNK s křížky."
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "anim": "animace",
+      "note": "Blok jater, METAFORA (pokyn 2): NAD = prázdný vozík, NADH = vozík s vodíkem. Vodíky jsou tytéž kuličky H jako v S19 (callback). Páteř cesta() ztlumeně nahoře, vozíky přijíždějí k oběma branám. ANIMACE: vozík přijede prázdný, odjede naložený.",
+      "diagram_generator": "jatra",
+      "diagram": "Nahoře ztlumeně páteř cesta(). Pod každou branou enzymu vozík: přijíždí prázdný s popiskem NAD, odjíždí s kuličkou H a popiskem NADH."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "vycet": 0.3,
+      "note": "Výčet dvou úloh krátkými větami, proto vycet. Tytéž prázdné vozíky NAD jsou potřeba jinde: spalování tuku a výroba glukózy. Ikonky jednoduché.",
+      "diagram_generator": "jatra",
+      "diagram": "Uprostřed hromádka prázdných vozíků NAD. Dvě šipky k úlohám: BURNING FAT (kapka tuku s plamínkem) a MAKING GLUCOSE (kostka cukru), pod druhou malým WHEN BLOOD SUGAR RUNS LOW."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Všechny vozíky naložené (NADH), úlohy čekají. POZOR (v0.3): spalování tuku se ZPOMALÍ, nezastaví — fronta se zpomalí, ne stopka. Tuk se hromadí jako kapky v siluetě jater. ANIMACE: vozíky se plní, kapek tuku přibývá.",
+      "diagram_generator": "jatra",
+      "diagram": "Vlevo řada vozíků, všechny s H (FULL OF NADH). Vpravo silueta jater, v ní přibývají světlé kapky tuku, popisek FAT BURNING SLOWS · FAT ACCUMULATES."
+    },
+    {
+      "id": "S34",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S34.png",
+      "note": "KONKRÉTNÍ OBRAZ uprostřed schémat (pokyn 2): mikrofotografie ztučnělých jater (bílé vakuoly tuku v růžové tkáni). Číslo říká hlas, obraz ho nenese. DOTAZ JE NÁVRH, napřed `archive.py --search`, pick až z kontaktního listu. Gore ne (negativ stylu) — histologie ano, makroskopický preparát ne.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Fatty change liver Lipid steatosis 10X",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 90,
+          "vignette": false,
+          "popisek": "FATTY LIVER UNDER A MICROSCOPE"
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "pause": 0.5,
+      "note": "Dobrá zpráva: ztučnění je vratné. Tři siluety jater na časové ose, kapek ubývá. Žádné číslo týdnů v obraze (hlas říká „within weeks“).",
+      "diagram_generator": "jatra",
+      "diagram": "Časová osa STOP DRINKING → WEEKS. Tři siluety jater, kapek tuku ubývá zleva doprava, poslední čistá. Popisek THIS STAGE IS REVERSIBLE."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "pause": 2.6,
+      "note": "Konec bloku jater. Stadia: fatty → inflammation → scarring → cirrhosis. Zpětná šipka JEN od ztučnění (S35), u cirhózy MAY BE PERMANENT ztlumeně, NE „permanent“. U mezistadií nic — scénář o jejich vratnosti nemluví. Cirhóza = rozsáhlé jizvení (v0.3), takže poslední dvě políčka spojit závorkou.",
+      "diagram_generator": "jatra",
+      "diagram": "Čtyři políčka v řadě: FATTY (zpětná šipka REVERSIBLE), INFLAMMATION, SCARRING, CIRRHOSIS; SCARRING a CIRRHOSIS spojené závorkou EXTENSIVE SCARRING. Pod cirhózou MAY BE PERMANENT. Nad řadou YEARS OF HEAVY DRINKING."
+    },
+    {
+      "id": "S37",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S37.png",
+      "pause": 0.6,
+      "note": "Předěl k ledvinám a kocovině, oddech po blocích jater. Atmosféra: stůl po druhém, třetím pití. Žádní lidé ani etikety.",
+      "prompt": "loose painterly brushwork illustration, a wooden pub table seen from above at an angle, on it three tall pint glasses: two empty pint glasses with traces of foam and one half-full pint of amber beer, a folded coat on a chair, flat grey overcast light through a rain-streaked window, nobody present",
+      "seed": 17537
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "pause": 1.2,
+      "note": "Krátký vtipný beat („A lot.“). Jedna ikona dveří záchodu s čárkami počítání. Nic víc, beat nese pauza.",
+      "diagram_generator": "kocovina",
+      "diagram": "Uprostřed obrys dveří s piktogramem WC, vedle čtyři čárky jako při počítání."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "pause": 1.2,
+      "note": "PÁTEŘ 3 telo(): od hlavy (hypofýza) k ledvinám jde signál vasopresinu HOLD ON TO WATER; alkohol ho tlumí (signál čárkovaně / ztlumeně). Ledviny v zádech po stranách páteře, ne v břiše. Šipka směřuje z mozku DO ledvin.",
+      "diagram_generator": "kocovina",
+      "diagram": "Páteř telo() ztlumeně, rozsvícená hypofýza a ledviny. Šipka VASOPRESSIN: HOLD ON TO WATER z hlavy k ledvinám, přes ni ztlumeně ALCOHOL SUPPRESSES IT; pod ledvinami kapky MORE WATER LET GO."
+    },
+    {
+      "id": "S40",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S40.png",
+      "note": "Stará standardní odpověď (dehydratace) jako tichý obraz: sklenice vody na nočním stolku. Nesmí to vypadat jako rada (zdravotní téma). Ráno žádat počasím, ne denní dobou (dawn = zlaté světlo).",
+      "prompt": "a glass of water and an empty pint glass on a small wooden bedside table standing on the floor next to a bed, the table legs visible on the wooden floorboards, rumpled pillow on the bed behind, small bedroom, flat grey overcast daylight through thin curtains, no sun, quiet still life, nobody present",
+      "seed": 17543
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Obrat: časování nesedí. Prázdný graf NE (prázdné osy čte divák jako rozbitý graf) — ukázat už osu s hladinou alkoholu ztlumeně a nadpis DOESN'T FIT THE TIMING. Výplata v S42.",
+      "diagram_generator": "kocovina",
+      "diagram": "Časová osa EVENING → NEXT MORNING, ztlumená křivka hladiny alkoholu (stoupá a klesá k nule). Nahoře YOU'RE JUST DEHYDRATED? čárkovaně orámované."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "Tatáž osa jako S41 (stejné souřadnice, jedna funkce). Druhá křivka KOCOVINA vrcholí, když se hladina BLÍŽÍ nule (v0.4: approaches zero), ne až dlouho po nule. ANIMACE: svislá ryska času jede doprava, kocovinová křivka se kreslí za ní.",
+      "diagram_generator": "kocovina",
+      "diagram": "Osa jako S41: INK křivka ALCOHOL IN BLOOD klesá k nule, ambrová křivka HANGOVER vrcholí těsně u jejího konce. Popisek u vrcholu THE DRINK IS ALREADY GONE."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "pause": 0.8,
+      "note": "Měření: markery dehydratace NESPOLEHLIVĚ sledují tíži — mrak bodů se slabým, ne nulovým trendem (v0.3: „didn't reliably track“; „part of it“). Body bez čísel os. Malý dílek koláče DEHYDRATION: PART OF IT, ne celý koláč.",
+      "diagram_generator": "kocovina",
+      "diagram": "Bodový graf: osa x DEHYDRATION MARKERS, osa y HOW BAD THEY FELT, rozptýlený mrak bodů. Vpravo kruh s jedním ambrovým dílkem DEHYDRATION: PART OF IT, zbytek ztlumeně NOT THE MAIN STORY."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "„Nobody knows exactly“ — míra jistoty v obraze: zbytek koláče z S43 se rozdělí na dva pojmenované dílky (IMMUNE SYSTEM, SLEEP, rozvedou S45–S46) a čárkovaný dílek „…“. Žádné procenta.",
+      "diagram_generator": "kocovina",
+      "diagram": "Kruh z S43 větší: dílek DEHYDRATION ztlumeně, dílky IMMUNE SYSTEM a SLEEP, čárkovaný dílek s výpustkou. Nahoře NOBODY KNOWS EXACTLY."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Zánětlivé signály v krvi rostou — cytokiny jako malé ikonky v cévě, malý teploměr jako srovnání „same kind as a fever“. Žádné jméno cytokinu (scénář je nejmenuje).",
+      "diagram_generator": "kocovina",
+      "diagram": "Podélný průřez cévou, v ní přibývá malých hvězdicovitých ikonek INFLAMMATION SIGNALS. Vpravo teploměr s popiskem THE SAME KIND AS IN A FEVER."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "pause": 1.0,
+      "note": "Hypnogram: první půlka noci hlubší a rychlé usnutí (u vyšší dávky — v0.3), druhá půlka rozbitá s probuzeními, konec dřív. Jedna křivka, ne srovnání dvou nocí (zbytečně hutné).",
+      "diagram_generator": "kocovina",
+      "diagram": "Schodovitá křivka spánku přes noc: rychle dolů do hlubokého spánku, ve druhé půlce zubatá s několika probuzeními, končí dřív. Popisky FALL ASLEEP FASTER a SECOND HALF BROKEN UP, na konci WAKE UP EARLY — AND TIRED."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "pause": 2.6,
+      "note": "Konec bloku kocoviny. Zázračné léky jako ztlumená polička bez značek a BEZ přeškrtnutí (škrt by tvrdil „prokázaně nefunguje“, scénář říká „no convincing evidence“). Ambrově přesýpací hodiny TIME.",
+      "diagram_generator": "kocovina",
+      "diagram": "Vlevo ztlumená polička s obecnými ikonami (tableta, sklenice, šálek, lahvička), popisek NO REMEDY WITH CONVINCING EVIDENCE. Vpravo ambrově přesýpací hodiny, popisek TIME."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "pause": 1.0,
+      "note": "Návrat k páteři cesta() — přesně obraz z S24 (prostřední molekula červeně), k tomu malá sklenka vína. Spojuje blok rakoviny s chemií.",
+      "diagram_generator": "rakovina",
+      "diagram": "Páteř cesta(krok=3) jako v S24, prostřední molekula červeně. Nad ní malá sklenka vína (obrys)."
+    },
+    {
+      "id": "S49",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S49.png",
+      "note": "Konkrétní instituce, má jméno = archiv: budova IARC v Lyonu. Klasifikace Group 1 v popisku. DOTAZ JE NÁVRH, napřed --search; pozor, Lyon má starou věž i novou budovu (2022), obojí je IARC. Logo na budově nevadí, je to místo, ne branding videa.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "IARC Nouveau Centre Exterieur 2",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 90,
+          "vignette": false,
+          "popisek": "IARC, LYON · GROUP 1: CARCINOGENIC TO HUMANS"
+        }
+      }
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "vycet": 0.3,
+      "note": "Výčet, proto vycet. Čtyři položky téže skupiny jako ikony stejné velikosti (velikost = důležitost, tady má být rovná). Název „tobacco smoking“ a „solar radiation“ přesně podle klasifikace (v0.2, v0.3).",
+      "diagram_generator": "rakovina",
+      "diagram": "Rámeček GROUP 1, v něm čtyři stejně velké ikony v řadě: ALCOHOLIC DRINKS (sklenice), TOBACCO SMOKING (cigareta), PROCESSED MEAT (párek), SOLAR RADIATION (slunce)."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "pause": 1.6,
+      "note": "Jádro výhrady: skupina 1 říká JISTOTU, ne VELIKOST. Dva ukazatele: HOW SURE plný, HOW DANGEROUS čárkovaný a prázdný s popiskem NOT WHAT GROUP 1 MEASURES. U alkoholu SURE ambrově.",
+      "diagram_generator": "rakovina",
+      "diagram": "Dva vodorovné ukazatele: HOW SURE THEY ARE (plný až nahoru, ambrově), HOW DANGEROUS (čárkovaný obrys, prázdný) s popiskem NOT WHAT GROUP 1 SAYS."
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "PÁTEŘ 3 telo() se sedmi místy. Barva míst AMBROVÁ (o tomhle je řeč), NE červená — červená je jen acetaldehyd. Prs s popiskem IN WOMEN. Polohy anatomicky: jícen za hrudní kostí, játra divákovi vlevo, tlusté střevo kolem břicha. Dlouhá scéna, výčet čárkami, vycet ne.",
+      "diagram_generator": "rakovina",
+      "diagram": "Páteř telo() ztlumeně, sedm ambrových teček s popisky: MOUTH, THROAT, VOICE BOX, OESOPHAGUS, LIVER, BOWEL, BREAST (IN WOMEN). Nahoře SEVEN CANCERS."
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "Tatáž DNA (dna()) jako v S21, acetaldehyd na ní. Poškození, které se neopraví, se stane mutací — druhý žebřík s jinou příčkou (ztlumeně ambrově). ANIMACE: molekula se zachytí, příčka se zlomí a změní.",
+      "diagram_generator": "rakovina",
+      "diagram": "Vlevo DNA s přichycenou červenou molekulou a zlomenou příčkou DAMAGE, šipka NOT REPAIRED → vpravo DNA se změněnou příčkou MUTATION."
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "pause": 0.5,
+      "note": "Další dvě cesty, ať obraz netvrdí „jen acetaldehyd“ (nuance ze zdroje). Tři šipky z ETHANOLU: acetaldehyd (červeně, ztlumeně — už bylo), OESTROGEN ↑ (k BREAST CANCER), REACTIVE OXYGEN (ke buňce). Tři rovnocenné větve, žádná barevně „vítězná“.",
+      "diagram_generator": "rakovina",
+      "diagram": "Vlevo molekula ethanolu, tři šipky doprava: ACETALDEHYDE (ztlumená červená), RAISES OESTROGEN → BREAST CANCER, REACTIVE OXYGEN MOLECULES → poškozená buňka. Nadpis NOT THE ONLY ROUTE."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "pause": 0.8,
+      "note": "Klíčová nuance (notes.md: IARC řadí ethanol v nápojích I acetaldehyd). Dvě položky v rámečku vedle sebe, stejně velké. Nepsat nic jako „harmless“ ani to přeškrtávat.",
+      "diagram_generator": "rakovina",
+      "diagram": "Rámeček THE AGENCY LISTS BOTH, v něm dvě stejně velké molekuly: ETHANOL IN DRINKS (INK) a ACETALDEHYDE IT PRODUCES (červeně)."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "pause": 1.4,
+      "vycet": 0.3,
+      "note": "Výčet, proto vycet. Tři sklenice (pivo, víno, panák) bez etiket, z každé šipka k téže molekule ethanolu.",
+      "diagram_generator": "rakovina",
+      "diagram": "Nahoře tři obrysy sklenic BEER, WINE, SPIRITS. Tři šipky se sbíhají do jedné molekuly ethanolu dole, popisek THE SAME ETHANOL."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "pause": 0.6,
+      "note": "Návrat páteře 1 — zčervenalá tvář na původních souřadnicích z S01. Krátká scéna.",
+      "diagram_generator": "rakovina",
+      "diagram": "Páteř tvar(ruda=1) na souřadnicích z S01, nic dalšího kromě malé molekuly acetaldehydu u krku."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "pause": 1.0,
+      "note": "POZOR na míru jistoty: „several times“ je KVALITATIVNÍ, přesný násobek scénář nemá a factcheck neověřil (ZV storyboard 2). Dva stejně široké bloky BEZ osy, měřítka a číselných značek; vyšší má přerušení (zubatý vršek / dvojitý zlom), takže poměr výšek nejde odečíst jako „čtyřikrát“. Obě skupiny „drink the same amount“ — stejná sklenice nad oběma. Bloky ambrově (riziko), NE červeně.",
+      "diagram_generator": "rakovina",
+      "diagram": "Nad oběma bloky stejná sklenice SAME AMOUNT. Blok WITHOUT THE VARIANT nízký, blok WITH THE VARIANT vysoký s přerušením, bez osy a bez čísel. Popisek OESOPHAGEAL CANCER RISK: SEVERAL TIMES. Malá zčervenalá hlava nad druhým blokem."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "pause": 1.2,
+      "note": "Konec bloku rakoviny: řetěz GEN → ACETALDEHYD ↑ → RIZIKO ↑. Šipky plné (doloženo), ne čárkované. Nadpis NOT JUST A THEORY.",
+      "diagram_generator": "rakovina",
+      "diagram": "Tři prvky v řadě se šipkami: A GENE (dvojšroubovice) → MORE ACETALDEHYDE (červená molekula) → HIGHER RISK. Nadpis NOT JUST A THEORY."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "pause": 1.0,
+      "note": "Předěl k pointě: „the most famous claim“. Karta s uvozovkami, prázdná — znění přijde v S61 obrazem.",
+      "diagram_generator": "vino",
+      "diagram": "Velké ztlumené uvozovky uprostřed, pod nimi THE MOST FAMOUS CLAIM ABOUT ALCOHOL AND HEALTH."
+    },
+    {
+      "id": "S61",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S61.png",
+      "pause": 1.4,
+      "note": "Mýtus jako tichý obraz, ať si ho divák „přijme“ dřív, než se rozebere. Jediná sklenka červeného, šedé světlo. Žádná lahev s etiketou.",
+      "prompt": "a single glass of red wine on a small round wooden table by a window, flat grey overcast daylight, empty quiet room, still life, the wine is the only warm accent"
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "J-křivka: riziko vs. pití, u trochy pití důlek pod úrovní nepijících. Plná ztlumená čára, je to skutečně naměřené (zkreslené až v S63–S65). PÁTEŘ 6 = graf_j() na pevných souřadnicích, vrací se v S63–S65, S72–S74. Bod NON-DRINKERS vlevo zvýrazněný.",
+      "diagram_generator": "vino",
+      "diagram": "Osa x HOW MUCH PEOPLE DRANK, osa y HEART ATTACKS AND STROKES. Křivka tvaru J s důlkem u A LITTLE. Bod nalevo DIDN'T DRINK AT ALL, popisek WHAT STUDIES SEEMED TO SHOW."
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "pause": 1.0,
+      "note": "Otázka: kdo jsou nepijící? Graf_j ztlumeně, bod nepijících ambrově se zvětšovacím kroužkem a otazníkem.",
+      "diagram_generator": "vino",
+      "diagram": "Páteř graf_j() ztlumeně, bod DIDN'T DRINK AT ALL ambrově v kroužku s otazníkem."
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Rozpad skupiny nepijících: část nikdy nepila, část PŘESTALA (nemoc, léky, problémy s alkoholem). Postavičky, ne procenta (scénář říká „many“).",
+      "diagram_generator": "vino",
+      "diagram": "Hlouček postav NON-DRINKERS rozdělený na dvě části: NEVER DRANK (ztlumeně) a STOPPED (ambrově) se třemi štítky ILL, ON MEDICATION, PROBLEMS WITH ALCOHOL."
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "pause": 1.2,
+      "anim": "animace",
+      "note": "Proč tím vznikne důlek: nemocní „přestálí“ zvednou bod nepijících, takže mírní pijáci vedle vypadají zdravě. Pokyn uživatele 3: divák musí VIDĚT mechanismus. ANIMACE: postavy STOPPED vklouznou do bodu nepijících a bod se zvedne; křivka vpravo se nehne. ZV storyboard: změna VÝŠKY BODU nepijících je to vysvětlení — nestačí přesunout postavy pod graf; ve statickém PNG i v animaci musí být bod viditelně výš než v S62 (assert na rozdíl y).",
+      "diagram_generator": "vino",
+      "diagram": "Páteř graf_j(): bod nepijících zvednutý, pod ním hlouček postav s popiskem SICK QUITTERS. Šipka od mírných pijáků: LOOK HEALTHY BY COMPARISON."
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Otázka metody: co dělá alkohol SÁM, bez zkreslení. Dvě skupiny lišící se jen pitím, ostatní čárkovaně (= co bychom chtěli).",
+      "diagram_generator": "vino",
+      "diagram": "Dvě skupiny postav proti sobě, mezi nimi jen sklenice; nahoře WHAT DOES ALCOHOL ITSELF DO? a ztlumeně WITHOUT THAT BIAS."
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "pause": 0.5,
+      "note": "Nemožný experiment: čárkovaně (= neexistuje). Mřížka postav, mince losu, 20 YEARS. Nepřeškrtávat, čárkovaný obrys stačí.",
+      "diagram_generator": "vino",
+      "diagram": "Čárkovaný rámeček s mřížkou drobných postav rozdělenou mincí na dvě poloviny DRINK / DON'T, popisek RANDOMLY ASSIGN 500,000 PEOPLE · 20 YEARS? Pod tím YOU CAN'T."
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "pause": 1.0,
+      "note": "Příroda los udělala: geny přidělené při narození. Dvojšroubovice a kostka. Krátká scéna, jeden obraz.",
+      "diagram_generator": "vino",
+      "diagram": "Uprostřed dvojšroubovice DNA, vedle ní hrací kostka, popisek NATURE ALREADY DID SOMETHING CLOSE."
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Mapa Číny ze svet.json. Čísla z factchecku: 512 715 sledováno, 161 498 GENOTYPOVÁNO (31,5 %) — jde o LIDI, ne o geny (ZV storyboard 3: „160,000 genes“ byla chyba popisku). V obraze zaokrouhleně, ať sedí s „more than half a million“ a „many of them“. Assert na poměr. Bez statistické přednášky: dvě čísla, žádná tabulka.",
+      "diagram_generator": "cina",
+      "diagram": "Obrys Číny ztlumeně. Vedle dva bloky postav: MORE THAN 500,000 ADULTS FOLLOWED a menší ambrový ≈ 160,000 PEOPLE GENOTYPED."
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Dvě varianty (ALDH2 a ADH1B, scénář je nejmenuje jménem — v obraze jen ALDH2 u té zčervenávající, druhá SECOND VARIANT). Muži seřazení podle genů, sloupec pití klesá. Důvod: drinking feels worse, NE zdraví. Malá zčervenalá hlava (páteř 1) u ALDH2.",
+      "diagram_generator": "cina",
+      "diagram": "Tři skupiny mužů podle genů: NO VARIANT, ONE VARIANT, MORE; nad každou sloupec HOW MUCH THEY DRINK, klesající doprava. U variant štítky ALDH2 · FLUSHING a SECOND VARIANT. Popisek NOT BECAUSE OF HEALTH — DRINKING FEELS WORSE."
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "pause": 1.0,
+      "note": "PROČ to funguje (pokyn 3, jádro): časová osa života. Varianty jsou zděděné UŽ PŘI POČETÍ (ZV storyboard 4: ne „při narození“ — neměnnost genů je argument celé studie, musí být přesně), nemoc o desítky let později; šipka od nemoci k pití existuje (sick quitters), ale ke genům NEDOSÁHNE. Hlas říká „fixed at birth“ — obraz je přesnější, ne v rozporu (při narození už pevné jsou). Přirozený experiment, ne randomizovaná studie — popisek NOT A RANDOMISED TRIAL ztlumeně.",
+      "diagram_generator": "cina",
+      "diagram": "Vodorovná osa života CONCEPTION → BIRTH → DECADES. U početí dvojšroubovice INHERITED AT CONCEPTION. Později ILLNESS, z ní šipka zpět k pití CAN CHANGE DRINKING, a čárkovaná šipka ke genům, která končí před nimi: CAN'T CHANGE GENES. Nahoře A KIND OF NATURAL EXPERIMENT."
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "pause": 1.0,
+      "note": "Hypotéza ČÁRKOVANĚ: kdyby trocha alkoholu chránila, muži s „méně pijícími“ geny by měli víc mrtvic. Nová osa x = GENE-PREDICTED DRINKING (ne skutečné pití) — páteř graf_j() s jiným popiskem osy, aby rým s S62 byl vidět.",
+      "diagram_generator": "cina",
+      "diagram": "Páteř graf_j(): osa x HOW MUCH THE GENES PREDICT, osa y STROKES. Čárkovaná J-křivka IF A LITTLE ALCOHOL PROTECTED s důlkem; levý konec (geny → méně pití) výš."
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "pause": 1.0,
+      "anim": "animace",
+      "note": "Výsledek: riziko mrtvice stoupá plynule, důlek tam není. Plná ambrová čára (doloženo), čárkovaná J z S72 ztlumeně a bez důlku zmizí. ANIMACE: plná čára se kreslí zleva doprava, na „simply wasn't there“ se čárkovaný důlek rozplyne.",
+      "diagram_generator": "cina",
+      "diagram": "Osa jako S72. Plná ambrová stoupající čára STROKE RISK. Ztlumený čárkovaný důlek s popiskem THE PROTECTIVE DIP: NOT THERE."
+    },
+    {
+      "id": "S74",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S74.png",
+      "pause": 1.4,
+      "note": "Poctivost (v0.2): u infarktu výsledek neprůkazný — široký šedý pás bez trendu, NE plochá čára (plochá čára by tvrdila „žádný vliv“). U mrtvice stoupající čára z S73. Dva malé grafy vedle sebe, stejné osy. ZV storyboard: šedý pás je rozdíl mezi „neprůkazné“ a „nulový účinek“ — hlídat při kreslení, ať pás nesplaskne na čáru.",
+      "diagram_generator": "cina",
+      "diagram": "Dva malé grafy: HEART ATTACKS — široký šedý pás NOT CLEAR EITHER WAY; STROKE — ambrová stoupající čára, popisek THE HEALTHY GLASS DIDN'T SURVIVE."
+    },
+    {
+      "id": "S75",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S75.png",
+      "pause": 3.0,
+      "vyzva": true,
+      "note": "POINTA, odpověď na S08. Páteř 1 (tvář) na souřadnicích z S08, čárkovaná šipka s otazníkem z S08 je teď PLNÁ a vede ke stoupající čáře mrtvice. DRUHÁ VÝZVA K ODBĚRU za touto scénou (~10:05). Bez svgkit.title(), levý dolní roh prázdný — i v S76.",
+      "diagram_generator": "cina",
+      "diagram": "Rozvržení z S08: zčervenalá hlava vlevo, plná šipka doprava k malému grafu se stoupající čárou mrtvice. Nahoře A QUESTION ORDINARY STUDIES STRUGGLED TO ANSWER. Žádný nadpis dole."
+    },
+    {
+      "id": "S76",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S76.png",
+      "pause": 1.0,
+      "note": "Otázka jednoho piva. Pinta z S10 (týž tvar). Bez nadpisu a s prázdným levým dolním rohem — výzva z S75 sem přejíždí.",
+      "diagram_generator": "pivo",
+      "diagram": "Uprostřed pinta (stejný tvar jako S10), nad ní ONE BEER: DANGEROUS?"
+    },
+    {
+      "id": "S77",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S77.png",
+      "pause": 1.0,
+      "note": "Dávka a riziko: čára z nuly stoupá. U jednoho pití občas malý, ale NENULOVÝ přírůstek — šipka k malé mezeře nad nulou: SMALL, NOT ZERO. PÁTEŘ 7 = graf_davka() na pevných souřadnicích, vrací se v S80.",
+      "diagram_generator": "pivo",
+      "diagram": "Osa x DOSE, osa y EXTRA RISK; stoupající čára od nuly. U levého konce zvýrazněná malá výška s popiskem ONE NOW AND THEN: SMALL, NOT ZERO."
+    },
+    {
+      "id": "S78",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S78.png",
+      "anim": "animace",
+      "note": "Pokyn uživatele 4: POPULAČNÍ odhad, ne osud. Mřížka 100 drobných teček (ne postav s tvářemi, ne červeně), 17 ztlumeně ambrových ROZESETÝCH náhodně (ne v bloku — blok vypadá jako „ty první“). Pevný seed rozmístění, totéž v S79. Assert 17. Zdroj v obraze: AUSTRALIAN DATA, US DRINK SIZES. ANIMACE: tečky se rozsvítí jedna po druhé, klidně. ZV storyboard: pozice 17 teček generuje JEDNA funkce v _kit.py se seedem a S79 ji volá s 19 — prvních 17 pozic se nesmí změnit (assert, že S79 ⊇ S78 a rozdíl jsou právě 2).",
+      "diagram_generator": "pivo",
+      "diagram": "Mřížka 10 × 10 drobných teček, 17 ambrově rozesetých. Nahoře 100 WOMEN · LESS THAN ONE DRINK A WEEK, vpravo ≈ 17. Dole drobně AUSTRALIAN DATA, RECALCULATED FOR US DRINK SIZES (NCI)."
+    },
+    {
+      "id": "S79",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S79.png",
+      "pause": 0.8,
+      "note": "Táž mřížka a táž rozmístění, přibudou PŘESNĚ dvě tečky (19, assert) — rozdíl má vypadat malý, protože je malý. Vedle jedna samostatná ztlumená postava NO FORECAST FOR ONE WOMAN, oddělená svislou čarou: populace vlevo, jednotlivec vpravo.",
+      "diagram_generator": "pivo",
+      "diagram": "Mřížka z S78, 19 ambrových teček (dvě nové s tenkým kroužkem). Nahoře ONE DRINK A DAY, vpravo ≈ 19. Svislá čára, za ní jedna ztlumená postava s popiskem AN AVERAGE FOR A POPULATION — NOT A FORECAST FOR ONE WOMAN."
+    },
+    {
+      "id": "S80",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S80.png",
+      "pause": 0.6,
+      "note": "Páteř graf_davka() z S77: čára jde od nuly bez rovného úseku. Čárkovaná vodorovná prahová „bezpečná zóna“ u nuly s popiskem NOT SHOWN (= hypotéza, kterou nikdo nedoložil). NEpsat „no safe level“ jako tvrzení o škodě sklenky — to rozvede S81.",
+      "diagram_generator": "pivo",
+      "diagram": "Graf z S77. U levého konce čárkovaný vodorovný úsek A RISK-FREE LEVEL? s popiskem NOT SHOWN FOR CANCER."
+    },
+    {
+      "id": "S81",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S81.png",
+      "pause": 2.6,
+      "note": "Konec bloku: co znamená „no safe level“. Dvě věty pod sebou: ztlumeně NOT: A GLASS WILL HURT YOU (bez škrtu, škrt přes text ho znečitelní), ambrově BUT: NOBODY CAN PROMISE IT WON'T.",
+      "diagram_generator": "pivo",
+      "diagram": "Nahoře „NO SAFE LEVEL“ v uvozovkách. Pod tím dva řádky: ztlumeně NOT: A GLASS OF WINE WILL HURT YOU, ambrově BUT: NOBODY CAN PROMISE IT WON'T."
+    },
+    {
+      "id": "S82",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82.png",
+      "pause": 0.5,
+      "note": "Shrnutí 1/3: páteř telo() s rozlitými tečkami a ztlumeným mozkem (callback S12, S15). Kreslit jen v dolní části nad titulkem (pod ZAVER_Y), horní polovina prázdná — kdyby S82 zasáhla do posledních 20 s. Po draftu ověřit snímkem z draftu, že prvky závěrečné obrazovky nepřekryjí žádný text (zaver_check + pohled).",
+      "diagram_generator": "zaver",
+      "diagram": "Páteř telo() zmenšená do dolní poloviny, tečky všude, mozek ztlumený s malým posuvníkem dolů. Horní polovina prázdná."
+    },
+    {
+      "id": "S83",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S83.png",
+      "pause": 1.0,
+      "note": "Shrnutí 2/3: páteř cesta() přesně jako S24, zmenšená do dolní poloviny. Prostřední molekula červeně. „More damaging than what you drank“ (v0.4, soulad se S20). ZÁVĚREČNÁ OBRAZOVKA: kreslit jen pod ZAVER_Y. Po draftu ověřit snímkem z draftu, že prvky závěrečné obrazovky nepřekryjí žádný text (zaver_check + pohled).",
+      "diagram_generator": "zaver",
+      "diagram": "Páteř cesta(krok=3) v dolní polovině, prostřední molekula červeně, popisek MORE DAMAGING THAN WHAT YOU DRANK. Horní polovina prázdná."
+    },
+    {
+      "id": "S84",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S84.png",
+      "pause": 1.4,
+      "note": "Klidná deska bez moralizování: jedna sklenice na lince stolu, nic víc. Žádná výstraha, žádný křížek. ZÁVĚREČNÁ OBRAZOVKA: jen pod ZAVER_Y. Po draftu ověřit snímkem z draftu, že prvky závěrečné obrazovky nepřekryjí žádný text (zaver_check + pohled).",
+      "diagram_generator": "zaver",
+      "diagram": "Ve spodní třetině vodorovná linka stolu a na ní jedna sklenice piva. Pod ní drobně AFTER THE FIRST SIP. Horní polovina prázdná."
+    },
+    {
+      "id": "S85",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S85.png",
+      "pause": 1.6,
+      "note": "Poslední věta videa jako tři kroky (v0.3: NE „not food“). Vrací zásobníky z S17 (prázdný čárkovaný ALCOHOL). ZÁVĚREČNÁ OBRAZOVKA: jen pod ZAVER_Y. Po draftu ověřit snímkem z draftu, že prvky závěrečné obrazovky nepřekryjí žádný text (zaver_check + pohled).",
+      "diagram_generator": "zaver",
+      "diagram": "V dolní polovině tři prvky v řadě: čárkovaná prázdná nádoba CAN'T STORE IT → ikona jater PROCESS IT AS IT ARRIVES → ambrově A JOB. Horní polovina prázdná."
+    },
+    {
+      "id": "S86",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S86.png",
+      "note": "Otázka do komentářů. Po poslechu draftu (uživatel): otázka změněna na „no healthy amount + Group 1“; regál pryč, zůstala lahev bez etikety s otazníkem na podložce. Text otázky v obraze, ať ji divák může přečíst. ZÁVĚREČNÁ OBRAZOVKA: celá scéna je v posledních 20 s, jen pod ZAVER_Y. Po draftu ověřit snímkem z draftu, že prvky závěrečné obrazovky nepřekryjí žádný text (zaver_check + pohled).",
+      "diagram_generator": "zaver",
+      "diagram": "Dole čára podložky, uprostřed lahev bez etikety s ambrovým otazníkem. Nad ní dvouřádkově NO HEALTHY AMOUNT OF ALCOHOL — / A GROUP 1 CARCINOGEN. DID YOU KNOW?"
+    }
+  ]
+}

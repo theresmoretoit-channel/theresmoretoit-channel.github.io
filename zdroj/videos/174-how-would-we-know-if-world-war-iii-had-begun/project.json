@@ -1,0 +1,115 @@
+{
+  "title": "How Would We Know If World War III Had Already Begun?",
+  "slug": "174-how-would-we-know-if-world-war-iii-had-begun",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly editorial illustration, quiet early twentieth century landscapes, harbours and city streets, muted olive, slate grey and parchment tones, flat grey overcast sky, no sun, one small amber accent of a lit window, calm contemplative mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, brand, faces, close-up of people, oversaturated, neon, blurry, low quality, deformed, sunrise, sunset, soldiers, weapons, explosions, fire, blood, gore"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 174,
+    "music_sections": [
+      [
+        "S01",
+        "S10"
+      ],
+      [
+        "S50",
+        "S52"
+      ],
+      [
+        "S70",
+        "S82"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "1750s": "seventeen fifties",
+    "1914": "nineteen fourteen",
+    "1917": "nineteen seventeen",
+    "1931": "nineteen thirty-one",
+    "1937": "nineteen thirty-seven",
+    "1939": "nineteen thirty-nine",
+    "1940": "nineteen forty",
+    "1941": "nineteen forty-one",
+    "2022": "twenty twenty-two",
+    "2024": "twenty twenty-four",
+    "2025": "twenty twenty-five",
+    "2026": "twenty twenty-six",
+    "USS": "U S S",
+    "US": "U S",
+    "IISS": "I-I-S-S"
+  },
+  "archive_grade": {
+    "saturation": 95,
+    "tint_amount": 0,
+    "vignette": false
+  }
+}
