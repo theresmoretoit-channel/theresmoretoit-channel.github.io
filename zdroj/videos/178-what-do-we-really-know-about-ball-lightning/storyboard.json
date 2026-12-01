@@ -1,0 +1,594 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "pause": 0.6,
+      "note": "První obrazovka nese myšlenku, ne atmosféru (ne SDXL): plný kostel a bouře přímo nad ním — divák tuší, co přijde. MOTIV `kostel()` v _kit.py na pevných souřadnicích KOSTEL (S01, S02, S10 vedle dřevorytu ne — S10 je archiv). Jen OCTOBER, bez dne: scénář den neříká.",
+      "diagram_generator": "uvod",
+      "diagram": "Kostel v řezu: věž vlevo, loď s řadami lavic plnými drobných siluet (plný kostel), nad střechou těžký bouřkový mrak (bourka z kitu). Vpravo v boku lodi gotické okno. Nápis DARTMOOR · OCTOBER 1638."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "pause": 1.0,
+      "anim": "animace",
+      "note": "Kostel na týchž souřadnicích jako S01, mění se jen koule a čísla. Čísla jen ze scénáře (factcheck S02). Koule = KOULE (teplá bílá se svatozáří, konvence ze 177), NE modrobílá — není to kanál blesku. ANIMACE: koule vletí oknem na „coming in through a window“ a pluje lodí; čísla naskočí na „four“ a „sixty“.",
+      "diagram_generator": "uvod",
+      "diagram": "Týž kostel() ze S01. Oknem v boku lodi vletí koule() a projde lodí nad lavicemi (čárkovaná stopa). Pod kostelem dvě čísla: AT LEAST 4 DEAD · ABOUT 60 INJURED."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "anim": "animace",
+      "note": "Definice jevu obrazem: objeví se, pluje, zmizí. Štítky jsou tvrzení scénáře v jeho pořadí, žádná čísla. ANIMACE: koule se rozsvítí na „appear“, pluje na „float“, zhasne na „vanish“; štítky se rozsvěcují současně (text se nehýbe, jen objeví).",
+      "diagram_generator": "uvod",
+      "diagram": "Prázdné tmavé pole s nízkým mrakem nahoře. koule() se objeví, pluje po mírném oblouku (čárkovaná stopa) a zmizí. Pod drahou tři ztlumené štítky v pořadí APPEARS · FLOATS · VANISHES. Nahoře FOR CENTURIES."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "pause": 0.8,
+      "note": "Jméno jevu a pochybnost vědců. Otazník, ne škrt — scénář říká „doubted“, ne „denied“. Míra jistoty: pochybnost.",
+      "diagram_generator": "uvod",
+      "diagram": "Uprostřed koule() s nápisem BALL LIGHTNING. Pod ní ztlumeně DOES IT EVEN EXIST? s otazníkem."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "pause": 2.4,
+      "note": "Zavádí PÁTEŘ videa: tři druhy doložení, ke kterým se video vrací (S12–S13 COUNTED, S19 a S21 MEASURED a LAB, S28 LAB, S33 MEASURED, S48–S50 výplata). BELIEVED se škrtá `text_skrtnuty()` (ne křížkem — nápis musí jít přečíst). Karty se nikdy nekreslí ručně, jen `dukazy()`; smí se pohnout jedině v závěrečném okně.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ: řada čtyř karet dukazy() na pevných souřadnicích DUKAZY: BELIEVED (ztlumeně, přeškrtnuto vodorovnou čarou) | COUNTED | MEASURED | MADE IN A LAB. Nad řadou WHAT DO WE ACTUALLY KNOW?"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "pause": 0.6,
+      "note": "První výplata do 1:10: konkrétní průzkum. Mřížka je obrazová (nemusí mít 16 000 postav), ale číslo je ze scénáře. Postava `postava()` z kitu.",
+      "diagram_generator": "svedci",
+      "diagram": "Vlevo štítek OAK RIDGE, TENNESSEE · AROUND 1960. Vpravo velký blok drobných ztlumených postav (mřížka), nad ním ~16,000 EMPLOYEES ASKED a otázka HAVE YOU EVER SEEN IT?"
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "pause": 0.5,
+      "note": "Poměr vyjde z kódu: 30 postav, právě jedna ambrová (assert 500/16 000 ≈ 1/32 → „roughly one in thirty“). Ambrová = o téhle postavě je řeč, ne „dobře“.",
+      "diagram_generator": "svedci",
+      "diagram": "Řada 30 postav, jedna z nich ambrově. Nahoře ABOUT 500 SAID YES, dole 1 IN 30."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "pause": 1.2,
+      "note": "Tři shodné rysy jako tři bloky vedle sebe, stejně velké (žádný není důležitější). Čísla ze scénáře: 25 cm, few seconds, nearly three in four. Blesk modrobílý (konvence BLESK).",
+      "diagram_generator": "svedci",
+      "diagram": "Koule() s měřítkem průměru ~25 CM (kótovací čára), vedle hodiny/časová osa A FEW SECONDS a blesk s popiskem 3 IN 4 JUST AFTER A FLASH. Nadpis WHAT THEY DESCRIBE."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "pause": 0.6,
+      "note": "Dva konce rovnocenně, žádný barevně zvýrazněný. Prasknutí = `vybuch()` z kitu v barvě KOULE, ne BLESK.",
+      "diagram_generator": "svedci",
+      "diagram": "Dvě koule() vedle sebe: levá postupně bledne (FADES QUIETLY), pravá praskne do drobných paprsků (VANISHES WITH A BANG)."
+    },
+    {
+      "id": "S10",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S10.png",
+      "pause": 0.5,
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-11-30: File:Great Storm Widecombe woodcut.gif, PD, dobový dřevoryt z pamfletu 1638 — kostel, věž, bouře a letící ďábel. Sedí na „sulphurous smell“: tehdy to přičítali ďáblu, odtud síra. Callback na S01–S02. Malý GIF → fit 0.94, okolí plnou barvou pozadí (`fit_bg`), ne rozostřenou kopií: bílý dřevoryt dal světlou šmouhu přes celý rám (kontaktní list 2026-11-30).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Great Storm Widecombe woodcut",
+        "pick": 0,
+        "grade": {
+          "fit": 0.94,
+          "fit_bg": "#0d1218",
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "pause": 1.0,
+      "note": "Výčet scénáře jako tři rovnocenné ikony. Scéna má výčet s tečkami → `vycet`.",
+      "diagram_generator": "svedci",
+      "diagram": "Tři malé ikony v řadě: popálenina (dlaň se skvrnou), ohořelý rukáv, rozbité okno. Popisky BURNS · SCORCHED CLOTHING · BROKEN WINDOWS.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "pause": 0.6,
+      "note": "Výplata prvního druhu doložení: počítat se dá. Ostatní karty ztlumené (teď o nich není řeč, ne „špatně“).",
+      "diagram_generator": "svedci",
+      "diagram": "Páteř dukazy() ze S05, karta COUNTED ambrově, pod ní ~5,000 REPORTS BY 2003. Kolem karty rozházené drobné kartičky hlášení."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "pause": 2.4,
+      "note": "„A story isn't a measurement“ a „didn't necessarily see the same thing“ — příprava závěru S49 (víc věcí pod jedním jménem). Čárkovaně = to, co chybí. VÝZVA K ODBĚRU za touto scénou: konec bloku svědků, odhad konce řeči 1:56 (okno 1:30–2:15; OVĚŘIT podle timing.json). LEVÝ DOLNÍ ROH (x < 22 %, y > 75 %) PRÁZDNÝ i v S14 (portrét s fit: okolí je rozostřená kopie, ne kresba — zkontrolovat, že tam není světlá skvrna).",
+      "diagram_generator": "svedci",
+      "diagram": "Páteř dukazy(): COUNTED ztlumeně s popiskem STORIES, MEASURED ambrově s prázdným čárkovaným obsahem. Mezi nimi mezera. Pod tím tři různé tvary (koule, záblesk, mlhavá skvrna) pod jedním štítkem SAME WORDS?",
+      "vyzva": true
+    },
+    {
+      "id": "S14",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "pause": 0.6,
+      "note": "PICK Z KONTAKTNÍHO LISTU 2026-11-30: File:Richmann Georg Wilhelm.jpg (rytina Stenglin/Fedosejev, PD). Portrét: celá hlava s odstupem, žádný zoom (zpětná vazba diváků).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Georg Wilhelm Richmann",
+        "pick": 1,
+        "grade": {
+          "saturation": 95,
+          "vignette": false,
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S15.png",
+      "pause": 0.6,
+      "note": "PICK Z KONTAKTNÍHO LISTU 2026-11-30: File:Richmanns Tod 1753.jpg (PD) — koule od tyče k hlavě, přesně to, co popisuje dobový účet. Alternativa ‚Mort du Richmann‘ (pick 0) ukazuje až ležícího Richmanna. Je to ILUSTRACE ÚČTU, ne doklad — scénář to říká („according to the account“) a S16 to vyvrací. Svislý snímek → fit.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Georg Wilhelm Richmann",
+        "pick": 2,
+        "grade": {
+          "saturation": 95,
+          "vignette": false,
+          "fit": 0.9
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "pause": 0.6,
+      "note": "Nákres zařízení, které NĚCO DĚLÁ — ověřit funkčně: tyč a drát izolované od země, přístroj (elektrometr) na konci drátu uvnitř, žádný vodič do země. Přeškrtnutí jen značky uzemnění, ne celého obrazu. Na nadpis „most famous victim of ball lightning“ ztlumeně nahoře v uvozovkách. KLÍČOVÁ POINTA PŘÍPADU (recenze): z obrazu musí být bez čtení poznat, že tyč a drát nemají spojení se zemí a že výboj přeskočil vzduchem na člověka. Ověřit na kontaktním listu cíleně.",
+      "diagram_generator": "richmann",
+      "diagram": "Řez místností a střechou: na střeše železná tyč, drát vede dovnitř k přístroji u stolu; tyč stojí na izolátoru (štítek INSULATED), uzemnění přeškrtnuté NO PATH TO EARTH. Postava Richmanna u přístroje."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Táž místnost na týchž souřadnicích. Výboj je modrobílý = blesk (konvence), NE koule — obraz tvrdí totéž co S18: obyčejný úraz. ANIMACE: úder na „lightning hit the rod“, výboj přeskočí na „jumped“. KLÍČOVÁ POINTA PŘÍPADU (recenze): z obrazu musí být bez čtení poznat, že tyč a drát nemají spojení se zemí a že výboj přeskočil vzduchem na člověka. Ověřit na kontaktním listu cíleně.",
+      "diagram_generator": "richmann",
+      "diagram": "Týž řez jako S16. Blesk (BLESK) udeří do tyče na střeše, výboj přeskočí z konce drátu na čelo postavy. Kóta ~30 CM mezi přístrojem a hlavou."
+    },
+    {
+      "id": "S17b",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S17b.png",
+      "pause": 0.8,
+      "note": "PICK Z KONTAKTNÍHO LISTU 2026-11-30: File:Mikhail Lomonosov (1757).jpg (Wortmann/Fessard, PD). Portrét se stolem a přístroji, fit 0.84, žádný zoom.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Mikhail Lomonosov portrait",
+        "pick": 0,
+        "grade": {
+          "saturation": 95,
+          "vignette": false,
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "pause": 2.2,
+      "note": "Přerámování případu: z koule na úraz. Šipka = „čteno pozorně vychází jako“, ne příčina. Míra jistoty: „looks like“ — LIGHTNING ACCIDENT bez razítka „PROVEN“.",
+      "diagram_generator": "richmann",
+      "diagram": "Vlevo ztlumený štítek „BALL LIGHTNING“ v uvozovkách, šipka k pravému štítku LIGHTNING ACCIDENT. Pod tím THE MOST FAMOUS CASES ARE OFTEN THE WEAKEST EVIDENCE."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "pause": 0.8,
+      "note": "Návrat k páteři po Richmannovi: příběhy nestačí, potřeba měření.",
+      "diagram_generator": "mereni",
+      "diagram": "Páteř dukazy(): COUNTED ztlumeně (STORIES), MEASURED ambrově s nápisem WE NEED THIS. LAB ztlumeně."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "„You can't point an instrument at it before it exists.“ ANIMACE: kužel přístroje stojí, koule se rozsvítí mimo něj na „appears“ a zhasne; přístroj se natočí pozdě (jen tvar, text stojí).",
+      "diagram_generator": "mereni",
+      "diagram": "Pohled na bouřkovou krajinu (horizont, mrak). Vlevo přístroj (kamera se spektrografem) míří úzkým kuželem doprava; koule() se rozsvítí jinde, mimo kužel, a zhasne. Nápis A FEW SECONDS · NO WARNING."
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "pause": 0.5,
+      "note": "Rozcestí, které nese zbytek videa: S23–S28 je „make one“, S29–S34 „get lucky“. Obě volby stejně (ambrově), žádná nevyhrála.",
+      "diagram_generator": "mereni",
+      "diagram": "Páteř dukazy(): MADE IN A LAB ambrově s popiskem MAKE ONE, MEASURED ambrově s popiskem GET LUCKY. COUNTED ztlumeně. Nahoře TWO OPTIONS."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "pause": 1.2,
+      "note": "Most k hypotéze půdy. Čárkovaně = zatím jen idea.",
+      "diagram_generator": "mereni",
+      "diagram": "Karta MADE IN A LAB z páteře, vedle ní čárkovaný prázdný rámeček s otazníkem FIRST: AN IDEA OF WHAT IT IS."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Hypotéza = čárkovaně (konvence). Řez zemí tentýž jako krok 1 tří kroků v S24.",
+      "diagram_generator": "puda",
+      "diagram": "Blesk (BLESK) udeří do půdy (řez zemí s vrstvou), z místa úderu stoupá čárkovaná pára. Štítky SOIL · SILICON VAPOUR. Nahoře 2000 · ABRAHAMSON & DINNISS · NEW ZEALAND."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "pause": 0.8,
+      "note": "Převzato ze 177/S64 (tři kroky), tady ve plné ploše. Koule v posledním kroku je z teček (prach), aby obraz tvrdil „volná koule prachu“.",
+      "diagram_generator": "puda",
+      "diagram": "Tři kroky zleva doprava v čárkovaném rámu: SILICON VAPOUR → TINY PARTICLES → SLOWLY BURNING BALL (koule() složená z teček). Dole A LOOSE BALL OF GLOWING DUST."
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Test hypotézy. Mikrovlny ztlumenou vlnovkou, ne modrobílou (BLESK je výhradně blesk). Ověřit funkčně: mikrovlny jdou do destičky, koule stoupá z roztaveného bodu. ANIMACE: vlny naskočí, bod se rozžhaví, koule vystoupá na „rose“.",
+      "diagram_generator": "puda",
+      "diagram": "Laboratorní sestava: vlnovod soustředí mikrovlny (ztlumené vlnovky) na destičku SILICON; nad destičkou stoupá malá koule(). Štítek 2006 · TEL AVIV UNIVERSITY · MICROWAVES."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "pause": 0.6,
+      "note": "Čísla ze scénáře a factchecku (3 cm, setiny sekundy). Osa ukazuje „svítí, dokud jsou zapnuté“.",
+      "diagram_generator": "puda",
+      "diagram": "Táž sestava. Koule() s kótou ~3 CM, vedle časová osa: MICROWAVES ON (plná) / OFF a za ní zlomek A FEW HUNDREDTHS OF A SECOND, kdy koule zhasne."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Elektrický oblouk JE výboj → modrobílá BLESK (konvence 1). Koule KOULE. Měřítko proti pingpongovému míčku (~4 cm). ANIMACE: oblouk zablikne, koule odlétají.",
+      "diagram_generator": "puda",
+      "diagram": "Elektrody s modrobílým obloukem nad tenkou destičkou SILICON WAFER; odlétají z ní koule() různé velikosti, největší vedle pingpongového míčku. Štítky 2007 · BRAZIL · UP TO 8 SECONDS."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "pause": 2.4,
+      "note": "Výsledek laboratoře: kousky ano, celek ne. Zaškrtnutí ztlumeně-pergamenově, ne zeleně (žádná nová barva).",
+      "diagram_generator": "puda",
+      "diagram": "Páteř dukazy(): MADE IN A LAB ambrově, pod ní dva zaškrtnuté kousky LIFETIME (BRAZIL) · GLOW (TEL AVIV) a čárkovaně nevyplněné SIZE · MADE BY LIGHTNING."
+    },
+    {
+      "id": "S29",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S29.png",
+      "pause": 1.0,
+      "note": "„Luck.“ Jediná SDXL scéna videa, předěl do druhé půlky: obrovská bouřková pláň, ve které se nedá předvídat, kde se co objeví. Náhorní plošina předznamenává S30. Žádná koule (SDXL ji nezná a nesmí tvrdit, kde je).",
+      "prompt": "a vast high grassland plateau under a huge dark thunderstorm, rain curtains in several places across the horizon, a thin distant lightning bolt far away, tiny scale of the land, wide empty foreground, flat grey overcast sky, no text"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "pause": 0.6,
+      "note": "Převzato ze 177/S61 (táž kresba stanoviště), bez jména Qinghai. Duha za hranolem je jediné místo s barevným spektrem — to JE rozklad světla, ne význam barvy.",
+      "diagram_generator": "stesti",
+      "diagram": "Plochý horizont náhorní plošiny s popiskem JULY 2012 · A PLATEAU IN NORTH-WEST CHINA; vlevo kamery a přístroj s hranolem rozkládajícím paprsek na barvy. Nadpis STUDYING ORDINARY LIGHTNING."
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "ANIMACE (převzato ze 177/S62): úder na „bolt hit“, koule se rozsvítí na „ball of light appeared“.",
+      "diagram_generator": "stesti",
+      "diagram": "Týž horizont. Daleko vpravo udeří blesk do země, kóta ~900 M od přístroje. Hned po něm v místě úderu koule()."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Jediná scéna, kde koule mění barvu — to je měřený fakt (bílá → načervenalá), ne konvence. ANIMACE: pohyb a barva synchronně s „drifted“ a „white to a reddish glow“, na „faded“ zhasne.",
+      "diagram_generator": "stesti",
+      "diagram": "Detail: koule() se posouvá doprava a mírně nahoru (čárkovaná stopa), kóta ~10 M SIDEWAYS, časová osa ~1.5 SECONDS. Barva koule přechází z bílé do načervenalé."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "pause": 0.8,
+      "note": "Výplata druhého druhu doložení. „Seems to be the first“ → v obraze FIRST bez razítka „PROVEN“.",
+      "diagram_generator": "stesti",
+      "diagram": "Páteř dukazy(): MEASURED ambrově, pod ní ONCE · 2012 · FIRST SPECTRUM. Ostatní karty ztlumené."
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "pause": 1.2,
+      "anim": "animace",
+      "note": "Převzato ze 177/S63, pořadí čar podle vlnových délek z factchecku, osa bez čísel. ANIMACE: čáry naskočí jedna po druhé na jména prvků.",
+      "diagram_generator": "stesti",
+      "diagram": "Pruh spektra (SPEKTRUM ze 177), v něm ambrové čáry SILICON, IRON, CALCIUM. Pod tím THE ELEMENTS OF SOIL a malý zaškrtnutý odkaz na hypotézu půdy (čárkovaný rámeček ze S24)."
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "Převzato ze 177/S58 a S65 (kabina). Přeškrtnutá je jen značka půdy, ne kabina. ANIMACE: koule pluje uličkou.",
+      "diagram_generator": "okno",
+      "diagram": "Podélný řez kabinou letadla (kabina ze 177/S58), uličkou pluje koule(). Nahoře 1963 · IN FLIGHT. Vedle přeškrtnutá značka půdy NO SOIL HERE."
+    },
+    {
+      "id": "S36",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S36.png",
+      "pause": 0.6,
+      "note": "PICK Z KONTAKTNÍHO LISTU 2026-11-30: File:Ball lightning.png (PD), rytina z 19. století „Le globe de feu dans la salle“ — koule oknem do místnosti mezi lidi. Ilustrace svědectví, ne doklad (sedí na „some witnesses describe“). Popisek „Fig. 2 — Le globe de feu dans la salle“ dole ořezán přes grade zoom.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "ball lightning engraving",
+        "pick": 0,
+        "grade": {
+          "saturation": 95,
+          "vignette": false,
+          "fit": 0.92,
+          "zoom": [
+            0,
+            0,
+            1,
+            0.93
+          ]
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "pause": 1.2,
+      "note": "„Hard to fit“, ne „impossible“: rámeček ztlumený s otazníkem, nepřeškrtnutý.",
+      "diagram_generator": "okno",
+      "diagram": "Zavřené okno (rám se sklem) a za ním uvnitř koule(). Vedle čárkovaný rámeček hypotézy půdy (ze S24) s otazníkem HARD TO FIT."
+    },
+    {
+      "id": "S38",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "pause": 0.6,
+      "note": "PICK Z KONTAKTNÍHO LISTU 2026-11-30: File:Pyotr L Kapitsa Russian physicist 1964.jpg (PD). Portrét, fit 0.84, žádný zoom. Vlny a „air starts to glow“ nese S39 diagram.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Pyotr Kapitsa",
+        "pick": 2,
+        "grade": {
+          "saturation": 95,
+          "vignette": false,
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "Kapicova hypotéza: vlny ztlumeně (ne BLESK), čárkovaně celý zdroj (hypotéza). Ověřit funkčně: vlny projdou sklem, koule vznikne až za ním, kde se vlny potkají. ANIMACE: vlny postupují, koule se rozsvítí na „pile up“ (S38 text, tady na „pass through glass“). Nesmí vypadat jako naměřený mechanismus: vlny i koule za sklem čárkovaně/ztlumeně, štítek IDEA, nic plně a ambrově (recenze storyboardu).",
+      "diagram_generator": "okno",
+      "diagram": "Celý obraz je hypotéza (štítek KAPITSA'S IDEA nahoře): zleva přicházejí od bouře rádiové vlny (ztlumené ČÁRKOVANÉ vlnovky), procházejí sklem okna; za oknem se v místě, kde se vlny skládají, rozsvítí koule(). Pod tím čárkovaně STRONG SOURCE OF WAVES? NOT CONVINCINGLY FOUND."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "pause": 3.0,
+      "note": "Shrnutí bez vítěze: obě karty stejně, žádná barevně. ✓ ztlumeně pergamen, ✗ ztlumeně šedě. „Might fit the windows“ → otazník u WINDOWS. Pauza 3,0 s je ticho ZA touto scénou, tedy před obratem „Then, in 2010“ v S41 (klíč `pause` platí za scénou, ne před ní).",
+      "diagram_generator": "okno",
+      "diagram": "Dvě čárkované karty hypotéz vedle sebe: BURNING SOIL (pod ní ✓ SPECTRUM, ✗ AIRLINER) a RADIO WAVES (✓ WINDOWS?, ✗ NO SOURCE). Uprostřed NEITHER FITS EVERYTHING."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "pause": 0.8,
+      "note": "Obrat videa. Čárkovaný prázdný obrys = hypotéza „koule tam není“.",
+      "diagram_generator": "hlava",
+      "diagram": "Prázdné tmavé pole, uprostřed obrys koule() čárkovaně a prázdný (žádná svatozář). Nahoře 2010 · UNIVERSITY OF INNSBRUCK, dole WHAT IF THERE'S NO BALL AT ALL?"
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "pause": 0.5,
+      "anim": "animace",
+      "note": "Nákres zařízení: cívka u TÝLA (zraková kůra), ne u čela — ověřit funkčně. Záblesky KOULE-tónem, ne BLESK. ANIMACE: pole pulzuje, záblesky naskakují.",
+      "diagram_generator": "hlava",
+      "diagram": "Hlava z profilu, u týla cívka (osmičková cívka TMS), z ní siločáry do zadní části mozku; v oku/před očima drobné záblesky. Štítek A STANDARD TECHNIQUE IN BRAIN RESEARCH."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "pause": 0.6,
+      "anim": "animace",
+      "note": "Dlouhý úder = opakované záblesky téhož kanálu (stejná dráha, seed pevný). Pole ztlumeně. ANIMACE: kanál bliká, kruhy pole pulzují v témž rytmu.",
+      "diagram_generator": "hlava",
+      "diagram": "Blesk (BLESK) do země, který bliká týmž kanálem (několik záblesků za sebou), kolem kanálu soustředné kruhy magnetického pole. Časová osa A SECOND OR MORE."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "pause": 0.5,
+      "note": "Koule existuje jen v hlavě: plná koule výhradně v bublině, venku prázdný čárkovaný obrys (konzistentní s S41).",
+      "diagram_generator": "hlava",
+      "diagram": "Postava vedle blikajícího blesku, z hlavy bublina s koulí() — koule jen v bublině, v prostoru před postavou čárkovaný prázdný obrys. Štítky EVEN INDOORS · EVEN ON A PLANE."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "pause": 0.8,
+      "note": "Výplata: obě záhady ze S35–S37 na týchž kresbách, koule teď jen čárkovaně (nic tam není). „Could explain“ — hypotetický rejstřík nese čárkování.",
+      "diagram_generator": "hlava",
+      "diagram": "Vlevo zmenšená kabina ze S35 s čárkovaným obrysem koule v uličce, vpravo zavřené okno ze S37 s čárkovaným obrysem za sklem. Dole NOTHING WOULD BE THERE."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "pause": 0.6,
+      "note": "Poměr >10× musí vyjít z kódu (assert na polohy rysek, logaritmická stupnice popsaná). Číslo jen „more than ten times“ (factcheck S46).",
+      "diagram_generator": "hlava",
+      "diagram": "Měřítko síly pole (vodorovná stupnice): ryska NEEDED a ryska TYPICAL STRIKE víc než desetkrát níž; pod tím postava a blesk s kótou A FEW METRES. Štítek CORRECTED BY THE AUTHORS."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "pause": 2.6,
+      "note": "„Survived, but weaker“: karta menší. Spálenina, kamera a spektrum jako tři věci, které halucinace nevysvětlí (pořadí podle voiceoveru). DRUHÁ VÝZVA K ODBĚRU za touto scénou, odhad 7:32 (mimo posledních 20 s) (za Innsbruckem, před závěrem). LEVÝ DOLNÍ ROH PRÁZDNÝ i v S48.",
+      "diagram_generator": "hlava",
+      "diagram": "Karta hypotézy HALLUCINATION čárkovaně, menší než v S41, s razítkem UNTESTED (ztlumeně). Vpravo pod sebou spálenina (BURNS), kamera (CAMERA) a pruh spektra ze S34 (SPECTRUM), pod nimi CAN'T EXPLAIN THESE.",
+      "vyzva": true
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "pause": 0.8,
+      "note": "Výplata páteře ze S05 na pevných souřadnicích. Ambrová jen MEASURED (o tom je věta). Pokud S48 padne do posledních 20 s, kreslit jen do dolní poloviny — ověřit zaver_check po TTS. Nápis EVENTS, ne „some are real“: potvrzujeme skutečné události, ne jeden fyzikální jev (recenze storyboardu).",
+      "diagram_generator": "zaver",
+      "diagram": "VÝPLATA PÁTEŘE: dukazy() na týchž souřadnicích jako S05. BELIEVED přeškrtnuté, COUNTED ✓ ~5,000 REPORTS, MEASURED ✓ FILMED · MEASURED ONCE, MADE IN A LAB čárkovaně ONLY PIECES. Nad tím SOME EVENTS ARE REAL."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "pause": 1.0,
+      "note": "Návrat k S13 (různé věci, stejná slova). Převzato ze 177/S66. ZÁVĚREČNÉ OKNO: kreslit jen v dolní polovině (y > 720).",
+      "diagram_generator": "zaver",
+      "diagram": "V dolní polovině: jeden štítek BALL LIGHTNING a pod ním tři různé koule (různá velikost a jas) s otazníkem ONE THING?"
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "pause": 1.2,
+      "note": "„Nobody has made one that does everything“ — vyplněná políčka odpovídají S28 (LIFETIME, GLOW). Páteř se smí pohnout až tady (závěrečné okno). Jen dolní polovina.",
+      "diagram_generator": "zaver",
+      "diagram": "V dolní polovině karta MADE IN A LAB z páteře (zmenšená) a vedle ní pět čárkovaných políček toho, co svědci popisují (SIZE · FLOATING · SECONDS · INDOORS · AFTER A FLASH), vyplněná nejvýš dvě. Nápis NOT ALL AT ONCE."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "pause": 3.0,
+      "note": "Otázka do komentářů. Žádná karta barevně — otázka nemá odpověď. Posledních 20 s: horní polovina volná pro dlaždici a kolečko odběru, nic, o co by divák přišel.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska v dolní polovině: čtyři čárkované karty vedle sebe BURNING SOIL · RADIO WAVES · A TRICK OF THE EYE · SOMETHING NEW?, žádná zvýrazněná. Horní polovina prázdná."
+    }
+  ]
+}

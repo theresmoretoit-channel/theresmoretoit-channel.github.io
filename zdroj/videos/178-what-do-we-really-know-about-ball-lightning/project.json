@@ -1,0 +1,122 @@
+{
+  "title": "What Do We Really Know About Ball Lightning?",
+  "slug": "178-what-do-we-really-know-about-ball-lightning",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly editorial illustration, towering cumulonimbus storm clouds over wide dark plains, rain curtains under flat grey overcast sky, no sun, rolling cloud layers seen from below, muted slate blue, steel grey and parchment tones, one small cold blue-white accent of light, calm contemplative mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, brand, faces, close-up of people, aircraft, airplane, fire, explosion, oversaturated, neon, purple glow, blurry, low quality, deformed, sunrise, sunset, dawn, dusk, golden light"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 178,
+    "music_sections": [
+      [
+        "S01",
+        "S05"
+      ],
+      [
+        "S18",
+        "S19"
+      ],
+      [
+        "S28",
+        "S30"
+      ],
+      [
+        "S40",
+        "S41"
+      ],
+      [
+        "S47",
+        "S51"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "1638": "sixteen thirty-eight",
+    "1753": "seventeen fifty-three",
+    "1955": "nineteen fifty-five",
+    "1960s": "nineteen sixties",
+    "1963": "nineteen sixty-three",
+    "2000": "two thousand",
+    "2006": "two thousand and six",
+    "2007": "two thousand and seven",
+    "2010": "twenty ten",
+    "2012": "twenty twelve",
+    "2003": "two thousand and three",
+    "Pyotr": "Peeyotr",
+    "Kapitsa": "Kuh-peetsa",
+    "Innsbruck": "Innsbrook"
+  },
+  "archive_grade": {
+    "saturation": 95,
+    "tint_amount": 0,
+    "vignette": false
+  }
+}
