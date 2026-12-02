@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (162)
+### Videos (163)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -175,6 +175,7 @@ Videos about questions that sound simple until you look closer.
 - [Venus Is Hell. So Why Could We Live There?](https://theresmoretoit-channel.github.io/videos/venus-is-hell-so-why-could-we-live-there/)
 - [Why Is There Something Instead of Nothing?](https://theresmoretoit-channel.github.io/videos/why-is-there-something-instead-of-nothing/)
 - [Why Aren't Planes Faster Than in the 1970s?](https://theresmoretoit-channel.github.io/videos/why-arent-planes-faster-than-in-the-1970s/)
+- [Why Do Hospitals Still Use Pagers?](https://theresmoretoit-channel.github.io/videos/why-do-hospitals-still-use-pagers/)
 - [What Happens When Lightning Hits a Plane?](https://theresmoretoit-channel.github.io/videos/what-happens-when-lightning-hits-a-plane/)
 - [How Does Lightning Actually Work?](https://theresmoretoit-channel.github.io/videos/how-does-lightning-actually-work/)
 - [What Do We Really Know About Ball Lightning?](https://theresmoretoit-channel.github.io/videos/what-do-we-really-know-about-ball-lightning/)
