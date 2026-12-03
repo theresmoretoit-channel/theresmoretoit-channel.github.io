@@ -1,0 +1,469 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku, ne atmosféru (ne SDXL): pokyn, který si divák splní sám, a prázdné místo pro to, co uvidí. PÁTEŘ 1 (`hlava()` + `ramec()` na pevných souřadnicích HLAVA_*, RAMEC_*) se zavádí tady a výplatu má v S41–S43. KONVENCE (hlavička _kit.py): (1) VĚDOMÝ OBRAZ = kresba UVNITŘ rámečku představy `ramec()` — jen tam, kde člověk říká, že ho vidí; (2) AKTIVITA MOZKU = mřížka bodů `aktivita()`, nikdy obrázek, nikdy v rámečku; (3) VÝPOVĚĎ = bublina s uvozovkami. Prázdný rámeček = žádný vědomý obraz. Čárkovaně = výklad/hypotéza.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1: `hlava()` z profilu se zavřeným okem vlevo, napojená na `ramec()` (rámeček představy) vpravo nahoře. V rámečku jen ambrový otazník. Nadpis PICTURE AN APPLE."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "„Maybe faint“ — jablko záměrně mdlé, ne fotorealistické. Konvence 1: obraz je v rámečku, protože ho ti lidé vidí.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1. V rámečku slabé, rozmazané jablko (nízká sytost, měkké okraje) — tvar a barva tušené, ne ostré. Štítky SHAPE · COLOUR."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Beat videa: prázdný rámeček je od teď znak „žádný vědomý obraz“. Žádné rozmazané ani tmavé jablko — scénář je výslovně škrtá. `vycet` kvůli „Not a blurry apple. Not a dark one. Nothing.“",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1. Rámeček prázdný a tmavý, jen obrys. Uvnitř nic, ani otazník. Pod ním malý nápis NOTHING.",
+      "pause": 1.4,
+      "vycet": 0.3
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Ross je ilustrace, ne důkaz (zpětná vazba 0.1) — proto bez fotky, jen kontrast slova × obraz. Ovečky v rámečku jen u „other people“ (konvence 1). Firefox se v obraze nejmenuje, nese to hlas.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě hlavy (`hlava()` zmenšeně) vedle sebe. Vlevo BLAKE ROSS: rámeček prázdný, vedle bublina “COUNTING SHEEP” = jen slova (figure of speech). Vpravo OTHER PEOPLE: v rámečku tři ovečky. Malý štítek AGE 30."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Fact check S05: 1–4 %. Rozpětí, ne číslo: plná jedna tečka + tři obrysem = „někde mezi“. Počty hlídá assert (100 teček, 1 plná, 3 obrysem). Konec úvodu, blokový předěl.",
+      "diagram_generator": "uvod",
+      "diagram": "Velké slovo APHANTASIA. Pod ním mřížka 10 × 10 teček; 1 až 4 ambrově (plná 1, další tři obrysem) se štítkem 1 IN 100 – 1 IN 25.",
+      "pause": 1.8
+    },
+    {
+      "id": "S06",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Galton, kolem 1890 (Graham's Art Studios, PD). PICK OVĚŘEN OKEM 2026-12-02 (dotaz má jediný výsledek): profil na vizitce, dole drobný nápis ateliéru — historická vizitka, nechat. Portrét: fit 0.84, bez zoomu. 1880 je dotazník, snímek je z doby, ne ze dne.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Sir Francis Galton, circa 1890",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Galtonův paradox nese otázku videa. Text popisu se NEVYMÝŠLÍ (fact check S07: „life-like descriptions“ je obecná věta) — proto abstraktní řádky, ne citace.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo bublina “NOTHING AT ALL” (konvence 3), pod ní PRÁZDNÝ `ramec()`. Vpravo karta s několika řádky abstraktního textu (šedé čárky) a štítkem A DETAILED DESCRIPTION. Mezi nimi ambrový otazník.",
+      "pause": 1.0
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Konec bloku „jen slova“; další scéna začne měřit. Obě bubliny stejně velké a stejnou barvou — obraz nesmí rozhodnout, kdo měl pravdu.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě bubliny vedle sebe: “AS BRIGHT AS THE REAL THING” a “NOTHING AT ALL”. Nad nimi WHO WAS RIGHT?, pod nimi tenká linka a nápis THE ONLY EVIDENCE: WORDS.",
+      "pause": 2.2
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Začátek placení (~1:08). PÁTEŘ 2 `oko(r_zornice)` se kreslí jen funkcí — poloměr zornice je jediná proměnná, ať se rozdíly mezi scénami dají porovnat.",
+      "diagram_generator": "zornice",
+      "diagram": "PÁTEŘ 2: dvě oči `oko()` na pevných souřadnicích OKO_*. Vlevo nad okem ambrové slunce, zornice malá (SUN). Vpravo tma, zornice velká (DARK ROOM)."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "„narrow a little“ — rozdíl poloměrů schválně malý (assert: menší než rozdíl ve S09). Jinak by kresba tvrdila, že představa působí jako skutečné světlo.",
+      "diagram_generator": "zornice",
+      "diagram": "PÁTEŘ 1 malá `hlava()` + `ramec()` vlevo: v rámečku představené slunce (konvence 1: obraz je, ti lidé ho vidí). Vpravo `oko()` se zornicí o MÁLO menší než klidová (srovnávací čárkovaný kruh klidové velikosti). Pod tím druhý řádek: v rámečku tmavá plocha, zornice o málo větší."
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Kay et al. 2022 (fact check S11). Škrt jde přes slova výpovědi, ne přes oko — měření je platné, neplatí jen spoléhání na slova.",
+      "diagram_generator": "zornice",
+      "diagram": "`oko()` uprostřed, štítek AUTOMATIC. Vedle přeškrtnutá bublina (text_skrtnuty na “I SEE IT”) = výpovědí to neobejdeš. Malý štítek SYDNEY · 2022."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Schéma bez čísel — studie uvádí efekt, ne velikost, kterou bychom chtěli v obraze tvrdit. Data jsou v obraze od začátku (žádné prázdné osy).",
+      "diagram_generator": "zornice",
+      "diagram": "Vlevo šedá plocha obrazovky PLAIN SCREEN. Vpravo dva sloupce velikosti zornice: IMAGINE BRIGHT (nižší), IMAGINE DARK (vyšší), ambrově. Bez čísel na ose.",
+      "pause": 0.5
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Fact check S13: živost koreluje se zornicí PO POKUSECH; škála samotná se opírá o širší rozložení (zpětná vazba 0.4, bod 1). Kresba proto ukazuje trend v síle odezvy, ne dvě skupiny lidí. PÁTEŘ 3 na pevné výšce SKALA_Y, vrací se v S14 a S15.",
+      "diagram_generator": "zornice",
+      "diagram": "PÁTEŘ 3 `skala()`: vodorovný pruh od NO IMAGE vlevo po VIVID vpravo (tlumený → ambrový). Nad ním řada pěti malých dvojic sloupců (bright/dark), rozdíl roste zleva doprava. Nápis IT'S A SCALE.",
+      "pause": 1.2
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "„may be more common“ se v obraze NEKRESLÍ velikostí ani počtem — žádná čísla prevalence (notes 0.2). Jen poloha na škále.",
+      "diagram_generator": "zornice",
+      "diagram": "PÁTEŘ 3 `skala()`, pravý konec zvýrazněný: HYPERPHANTASIA, nad ním `ramec()` s ostrým, sytým jablkem. Levý konec ztlumený.",
+      "pause": 0.6
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "„almost no difference“, ne nula: sloupce se liší o pixel či dva (assert: rozdíl < 10 % rozdílu ze S12).",
+      "diagram_generator": "zornice",
+      "diagram": "PÁTEŘ 3 `skala()`, levý konec zvýrazněný: APHANTASIA, nad ním prázdný `ramec()`. Vedle dva STEJNĚ vysoké sloupce IMAGINE BRIGHT / IMAGINE DARK. Štítek ALMOST NO DIFFERENCE."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Kontrola studie: reagují normálně na světlo i zátěž. Fajfky ambrově = „tohle funguje“, ne „dobře“.",
+      "diagram_generator": "zornice",
+      "diagram": "Dva řádky s `oko()`: REAL LIGHT (vlevo slunce) → zornice malá ✓, HARDER TASK (vlevo čtyři kroužky = představit si čtyři tvary místo jednoho, fact check S16) → zornice větší ✓. Nadpis EYES WORKING FINE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Konec bloku zornic → PRVNÍ VÝZVA K ODBĚRU (docs/cta.md). Odhad ~2:29, tedy o 14 s za oknem 1:30–2:15 — dřívější místo leží uprostřed myšlenky (S11–S16 je jeden pokus), a mezi dvě myšlenky má přednost. LEVÝ DOLNÍ ROH (x < 22 %, y > 75 %) PRÁZDNÝ, totéž na začátku S18.",
+      "diagram_generator": "zornice",
+      "diagram": "V HORNÍ polovině: bublina “I SEE NOTHING” → šipka → plochý graf zornice (dva stejné sloupce ze S15) se štítkem A MEASURABLE TRACE. Nadpis krátký a vycentrovaný.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Keogh & Pearson 2018 (fact check). Začátek nového pokusu.",
+      "diagram_generator": "rivalita",
+      "diagram": "PÁTEŘ 4 `dve_oci()`: dvě oči vedle sebe zepředu, nad každým prázdné pole. Nadpis A TRICK WITH BOTH EYES, štítek 2018. Levý dolní roh prázdný (výzva doznívá)."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Zelená a červená tu nesou význam (podnět pokusu), proto výjimka z palety. Proužky různě natočené, jak v pokusu — „can't merge them“.",
+      "diagram_generator": "rivalita",
+      "diagram": "PÁTEŘ 4: nad levým okem zelené proužky šikmo jedním směrem, nad pravým červené druhým. Mezi nimi dvojšipka ⇄ a nápis THE BRAIN FLIPS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Bez čísel — jen nad úrovní náhody. Čárkovaná čára je tu referenční úroveň, ne hypotéza; v `note` generátoru to zmínit.",
+      "diagram_generator": "rivalita",
+      "diagram": "PÁTEŘ 4 se zelenými a červenými proužky. Vlevo malá `myslenka()` se ZELENÝMI proužky v rámečku (představa, konvence 1). Vpravo sloupec GREEN FIRST nad čárkovanou úrovní CHANCE. Nadpis A HEAD START.",
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Stejné souřadnice jako S20, ať je rozdíl vidět bez čtení.",
+      "diagram_generator": "rivalita",
+      "diagram": "Totéž jako S20, ale rámeček prázdný a sloupec skoro na úrovni CHANCE (assert). Nadpis CLOSE TO NOTHING.",
+      "pause": 1.4
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Předěl k mozku. PÁTEŘ 5 `mozek()` na pevných souřadnicích MOZEK_*, oblast V1 (týl) je pojmenovaná konstanta.",
+      "diagram_generator": "mozek",
+      "diagram": "PÁTEŘ 5 `pater5()` vlevo se slabou mřížkou aktivity ve V1. Vpravo dvě ztlumená oči, EYE TESTS: SOMETHING MISSING, pod tím ambrově NOT SILENT.",
+      "pause": 1.4
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Chang et al. 2025. ZPĚTNÁ VAZBA 0.4: S23–S28 musí odlišit aktivitu od vědomého obrazu. Vzory jsou ZADÁNÍ pokusu, kreslí se mimo hlavu, ne v ní.",
+      "diagram_generator": "mozek",
+      "diagram": "PÁTEŘ 5 `mozek()`, týl (V1) ambrově se štítkem FIRST VISUAL AREA. Vlevo nahoře tři malé vzory (proužky různého natočení) = SIMPLE PATTERNS. Štítek 2025.",
+      "pause": 0.6
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "KLÍČOVÉ: dekódovat jde vzor AKTIVITY, ne obrázek. Vzor se objeví až na výstupu počítače, nikdy v hlavě (konvence 2).",
+      "diagram_generator": "mozek",
+      "diagram": "PÁTEŘ 5 `mozek()`, ve V1 `aktivita()` — mřížka bodů různého jasu. Šipka do jednoduché ikony počítače, z něj vybraný jeden ze tří vzorů (ambrově) ✓. Žádný rámeček, žádný obraz v hlavě.",
+      "pause": 0.6
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Křížové dekódování (fact check S25). Podobnost mřížek se počítá v kódu a hlídá assertem (korelace vlevo vysoká, vpravo nízká).",
+      "diagram_generator": "mozek",
+      "diagram": "Dva sloupce. OTHER PEOPLE: dvě mřížky `aktivita()` IMAGINING a LOOKING, skoro stejné, mezi nimi ≈ SIMILAR. APHANTASIA: tytéž dvě mřížky, zjevně jiné, mezi nimi ≠ DIFFERENT."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Výklad je otevřený: čárkovaná šipka (hypotéza), rámeček prázdný. NESMÍ se z toho stát „vidí, jen o tom neví“ (zpětná vazba 0.1).",
+      "diagram_generator": "mozek",
+      "diagram": "PÁTEŘ 5 `mozek()` s ambrovou `aktivita()` ve V1 → čárkovaná šipka → prázdný `ramec()` s otazníkem. Štítek NOBODY KNOWS YET.",
+      "pause": 1.6
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Liu et al. 2025. Zrakové oblasti v obou stejně jasné — „lit up much as they do in anyone else“.",
+      "diagram_generator": "mozek",
+      "diagram": "Dvě menší `mozek()` vedle sebe. V obou ambrová zadní zrakové oblasti (VISUAL AREAS) a přední oblast ATTENTION. OTHER PEOPLE: spojení silná čára. APHANTASIA: spojení tenká, ztlumená PLNÁ čára (ne čárkovaná — slabší spojení je měřené, ne hypotéza).",
+      "pause": 0.6
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Shrnutí tří rovin ze zpětné vazby 0.4. Konec bloku → DRUHÁ VÝZVA K ODBĚRU (~4:08). LEVÝ DOLNÍ ROH PRÁZDNÝ, i na začátku S29.",
+      "diagram_generator": "mozek",
+      "diagram": "JÁDRO VIDEA v HORNÍ polovině: vlevo `mozek()` s `aktivita()` (ACTIVITY), uprostřed velké ≠, vpravo `ramec()` s jablkem (A PICTURE YOU CAN SEE). Krátký vycentrovaný nadpis.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Uvede blok „a přesto fungují“. Tři fajfky bez popisků jsou příslib, nic víc — S30–S33 na ně neodkazují.",
+      "diagram_generator": "zivot",
+      "diagram": "PÁTEŘ 1 `hlava()` s prázdným `ramec()`, vedle tři ambrové fajfky bez textu na řádcích. Nadpis STILL POSSIBLE. Levý dolní roh prázdný (výzva doznívá)."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Zeman et al. 2010 (fact check S30). Jméno se nedomýšlí, MX je jediné označení.",
+      "diagram_generator": "zivot",
+      "diagram": "Karta případu MX: nahoře MX, pod tím osa věku s bodem 60s a štítkem AFTER A HEART PROCEDURE. Před bodem `ramec()` s jablkem, za ním prázdný.",
+      "pause": 0.6
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Úloha (Shepard–Metzler). Scénář 0.7: S31 rozdělena na úlohu (S31) a odpověď (S31b), aby scéna nebyla 17 s. Tělesa na týchž souřadnicích v obou, mění se jen zvýraznění a nápis (beat, ne nový obraz). Další scéna začíná „But“ → krátká pauza.",
+      "diagram_generator": "zivot",
+      "diagram": "Dvě izometrická tělesa z kostek, mezi nimi ambrový otazník, nahoře SAME OBJECT, TURNED?",
+      "pause": 0.6
+    },
+    {
+      "id": "S31b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31b.png",
+      "pause": 1.2,
+      "note": "Odpověď (Zeman 2010, plný text: „match individual blocks and angles perceptually“, pomalejší, přesnost v normě). Tělesa na týchž souřadnicích jako S31; odpovídající KONCOVÉ kostky ambrově v obou (prostřední by v levém pohledu byla zakrytá). Rámeček prázdný = bez obrazu.",
+      "diagram_generator": "zivot",
+      "diagram": "Tatáž tělesa jako S31, oba konce ambrově v obou, mezi nimi fajfka. Dole prázdný rámeček a BLOCK BY BLOCK, pod tím SLOWER, BUT RIGHT."
+    },
+    {
+      "id": "S32",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Catmull, Web Summit 2015 (CC BY 2.0 — atribuce do popisku). PICK OVĚŘEN OKEM 2026-12-02: [1] pod tímto dotazem = nevyříznutá verze, výška na výšku, rozmazané logo konference v pozadí nevadí. Ilustrace, ne primárně ověřený fakt (zpětná vazba 0.4); obraz tvrdí jen „tohle je Ed Catmull“. Portrét: fit 0.84, bez zoomu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Ed Catmull at Web Summit 2015 (cropped)",
+        "pick": 1,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 95,
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S33",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S33.png",
+      "note": "Sny. KOLO 2 PŘIJATO 2026-12-02 (seed 33186): noc, měsíc, krajina za oknem — čte se snově. Kolo 1 (výchozí seed) zamítnuto: denní světlo, bez náznaku snu. Konec bloku.",
+      "prompt": "night, a dark bedroom lit only by pale blue moonlight, a person asleep in bed seen from behind, above the sleeper a soft glowing hazy cloud with a faint dreamlike landscape inside it, deep blue shadows, quiet and calm, no text",
+      "pause": 2.2,
+      "seed": 33186
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "První druh vzpomínání = fakta. Karta (slova), ne obraz — konvence se drží i tady.",
+      "diagram_generator": "pamet",
+      "diagram": "Karta paměti: tři řádky s ikonami — špendlík WHERE, dvě postavy WHO, hvězdička WHAT HAPPENED. Nadpis KNOWING.",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S35.png",
+      "note": "Druhý druh vzpomínání = znovuprožití: světlo, barvy, „být tam“. Tohle SDXL umí a diagram ne. Bez dawn/dusk (zlaté světlo by přebilo kotvu) — teplo nese lampa, ne denní doba.",
+      "prompt": "a quiet room remembered, warm lamplight falling across a wooden table and a chair, one figure seen from behind by a window, soft colours, gentle glow, the feeling of being there, no text"
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "„seem to come apart“ — karta faktů u obou STEJNÁ (vědí, co se stalo), liší se jen rámeček.",
+      "diagram_generator": "pamet",
+      "diagram": "Dva řádky. MOST PEOPLE: karta KNOWING (z S34) a `ramec()` RE-LIVING s teplou plochou, překryté. APHANTASIA: karta stejná, rámeček prázdný a odsunutý stranou.",
+      "pause": 0.6
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Dawes et al. 2020, sebehodnocení (fact check S37). Bez čísel; počet bodů jen „méně“, nevyjadřuje poměr.",
+      "diagram_generator": "pamet",
+      "diagram": "Osa PAST ← NOW → FUTURE. Nad osou OTHERS: hustší body detailů na obou stranách; pod osou APHANTASIA: řidší. Štítky FEWER DETAILS · LESS SENSE OF BEING THERE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "slow_zoom_in",
+      "visual": "images/S38.png",
+      "note": "Kresba z ChatGPT (art/S38-cteni.png, původ v art/PUVOD.md), vložená přes celý obraz. SDXL dal dvakrát prosvětlený pokoj; diagram kódem byl funkční, ale řídký. Ilustrace = pohyb povolen (pravidlo „fotka se hýbe“). Čidla na PRSTECH, ne na hlavě — obraz tvrdí totéž měření jako studie.",
+      "diagram_generator": "pamet",
+      "diagram": "Plná kresba art/S38-cteni.png: čtenář zezadu ve tmě, lampa na knihu, dvě čidla na prstech s vodičem k přístroji.",
+      "pause": 0.6
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Fact check S39: časový průběh v textu studie není → SLOUPCE, ne křivka v čase (křivka by tvrdila víc než scénář).",
+      "diagram_generator": "pamet",
+      "diagram": "Dva sloupce SKIN RESPONSE · READING: MOST READERS (vyšší, ambrový), APHANTASIA (skoro nulový). Žádná časová osa.",
+      "pause": 0.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Fact check S40: u fotek nebyl mezi skupinami významný rozdíl — to NENÍ „stejně vysoké“ (zpětná vazba ke storyboardu). Fotky: dva podobné sloupce + SIMILAR RESPONSE; příběhy: rozdíl zůstává. Výklad autorů = čárkovaně, „seemed“ ze scénáře se drží i v obraze.",
+      "diagram_generator": "pamet",
+      "diagram": "Seskupené sloupce: STORIES (others vysoký / aphantasia nízký) a PHOTOS (dva PODOBNÉ sloupce, nápis SIMILAR RESPONSE — nemusí být stejně vysoké a nesmí tvrdit absolutní výšku). Pod tím čárkovaně WHAT SEEMED TO BE MISSING: THE IMAGE FROM THE WORDS.",
+      "pause": 2.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Návrat páteře z S01 — představa jako plátno, které video teď zpochybní. Otazník v nadpisu: tvrdí to „we tend to think“, ne video.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ 1 `hlava()` + `ramec()`: z hlavy kužel projektoru na rámeček, v rámečku jablko. Nadpis A SCREEN INSIDE YOUR HEAD?",
+      "pause": 1.0
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Výplata páteře: jablko z S01 je v hlavě jako vlastnosti (slova), rámeček zůstal prázdný (konvence 1 a 3).",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ 1: `ramec()` PRÁZDNÝ. Uvnitř hlavy tři štítky COLOUR: RED · SHAPE: ROUND · ON THE TABLE. Titulek NO PICTURE NEEDED, podtitul THINK · REMEMBER · SOLVE PROBLEMS.",
+      "pause": 1.0
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Pointa: obraz je displej, ne stroj. Rámeček ztlumený (je skutečný, ale druhotný), stroj ambrově (o něm je řeč). Před závěrem delší ticho.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ 1: tytéž štítky v hlavě (MACHINERY, ambrově) a nad nimi `ramec()` s jablkem ztlumeně (DISPLAY). Tenká čára od štítků k rámečku.",
+      "pause": 2.4
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Dramaturgické pravidlo videa (notes 0.3): stejná slova, jiný vnitřní zážitek. OKNO ZÁVĚREČNÉ OBRAZOVKY (posledních 20 s) — horní polovina volná pro dlaždici a kolečko.",
+      "diagram_generator": "zaver",
+      "diagram": "DOLNÍ polovina: dvě malé `hlava()` vedle sebe, nad oběma stejná bublina “I CAN PICTURE IT”. U levé `ramec()` s jablkem, u pravé prázdný. Štítek SAME WORDS. HORNÍ POLOVINA PRÁZDNÁ.",
+      "pause": 1.2
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Otázka do komentářů (docs/cta.md) jako klidná deska. Okno závěrečné obrazovky.",
+      "diagram_generator": "zaver",
+      "diagram": "DOLNÍ polovina: otázka WHAT ELSE MIGHT WE EXPERIENCE DIFFERENTLY WITHOUT EVER REALISING IT? HORNÍ POLOVINA PRÁZDNÁ."
+    }
+  ]
+}

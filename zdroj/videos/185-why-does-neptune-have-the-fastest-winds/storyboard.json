@@ -1,0 +1,604 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku (ne SDXL): nejvzdálenější planeta, skoro bez světla. PÁTEŘ 1 `neptun()` se zavádí tady: kotouč s pruhy oblačnosti na NEP_C, nikdy se nekreslí ručně. Číslo 1/904 = fact check S01 (1361/30,07²); v obraze zaokrouhleno jako ve scénáři.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo malé ambrové Slunce, vpravo PÁTEŘ 1 `neptun()` na pevných souřadnicích. Mezi nimi několik tenkých paprsků, které k Neptunu dojdou slabé (ztlumené). Štítek u Neptunu: 1/900 OF EARTH'S SUNLIGHT."
+    },
+    {
+      "id": "S02",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S02.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-02: Voyager 2, celý kotouč Neptunu, sytě modrý, bez nápisů (NASA/JPL, PD). Skutečná fotka hned na začátku: „cold, dim, distant world“. Teplotu nese hlas, ne obraz. Pozadí fitu černé (fit_bg): rozostřená kopie dělala z vesmíru šmouhy.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA01492",
+        "pick": 0,
+        "grade": {
+          "fit": 0.98,
+          "fit_bg": "#000000",
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Kontrast k S01–S02: tatáž planeta, teď s pohybem. Šipky po rovnoběžkách, ne radiálně — vítr obíhá planetu.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1 `neptun()`. Přes kotouč a kolem okraje ambrové zahnuté šipky podél pruhů mraků. Štítek UP TO 2,000 km/h."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Délky z čísel fact checku (416,5 vs 2 000 km/h = 4,8×), poměr hlídá assert. Rekord Země je naměřený tryskový proud, proto popisek JET STREAM, ne „wind“. Tvar `sloupce_vitr()` se vrací v S25, S27, S29 — tytéž souřadnice.",
+      "diagram_generator": "uvod",
+      "diagram": "Dva vodorovné sloupce na společné ose km/h: EARTH'S JET STREAM ~416 (ztlumeně), NEPTUNE 2,000 (ambrově). Svorka „MORE THAN 4×“.",
+      "pause": 1.0
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Zavádí metaforu energetické bilance: přítok = motor, hladina = vítr. Odtok (brzdy) je schválně vynechaný — divák ho uvidí až v S32, kde se otázka otočí. To je celá výplata videa, proto vana na pevných souřadnicích (VANA_*), jedna funkce v `_kit.py`. Konec háčku, blokový předěl.",
+      "diagram_generator": "uvod",
+      "diagram": "MOTIV 2 `vana()` poprvé: kohoutek nahoře (ENGINE · SUNLIGHT, ambrově), pod ním vana, hladina s popiskem WIND. Odtok se NEKRESLÍ. Vedle malý Neptun z páteře s otazníkem u kohoutku: WHERE DOES THE ENERGY COME FROM?",
+      "pause": 1.8
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Fact check S06: start 20. 8. 1977, průlet 25. 8. 1989. Plná čára = doloženo (konvence 1).",
+      "diagram_generator": "uvod",
+      "diagram": "Časová osa 1977 → 1989, vlevo LAUNCH, vpravo NEPTUNE, nad ní 12 YEARS. Malá silueta sondy na plné čáře dráhy."
+    },
+    {
+      "id": "S07",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S07.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-02: „Model of Voyager Artist Concept“ (NASA/JPL, PD) — sonda na černém pozadí, bez nápisů. PIA22915 zamítnut (popisky přístrojů). Je to model, ne fotka z vesmíru; v obraze netvrdíme nic víc než „Voyager 2“ hlasem. Pozadí fitu černé (fit_bg): rozostřená kopie dělala z vesmíru šmouhy.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA14111",
+        "pick": 0,
+        "grade": {
+          "fit": 0.96,
+          "fit_bg": "#000000",
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Fact check S08: vyzářeno/pohlceno 2,61 ± 0,28. Poměr součtu délek OUT/IN hlídá assert (> 2, < 2,9). Obraz nesmí tvrdit, že vnitřní zdroj je 2,6× sluneční.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1 `neptun()`. Zleva vstupuje jedna tenká šipka IN · FROM THE SUN, z planety ven na všechny strany šipky OUT, ambrově a dohromady víc než dvakrát delší. Štítek MORE THAN 2×."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Krátký beat (jedna věta). Jádro bez vnitřní stavby — nitro je téma Kurzgesagtu, nekreslíme vrstvy.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1 `neptun()` v řezu: uprostřed teplé ambrové jádro, které prosvítá ven. Nápis STILL WARM.",
+      "pause": 1.0
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "„Probably“ ve scénáři → čárkovaně (hypotéza, konvence 1) a slovo PROBABLY v obraze. Míra jistoty se musí shodovat.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo malý žhavý zárodek planety (4.5 BILLION YEARS AGO), vpravo dnešní Neptun z páteře; mezi nimi slábnoucí čárkované vlnky tepla odcházející ven. Nápis PROBABLY · LEFTOVER HEAT.",
+      "pause": 0.6
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Zdánlivá odpověď. Řetěz s plnou šipkou, protože ho scénář tady tvrdí; v S31 se tatáž šipka vrátí s otazníkem.",
+      "diagram_generator": "uvod",
+      "diagram": "MOTIV 2 `vana()`: kohoutek teď s popiskem INTERNAL HEAT (ambrově), hladina WIND. Nahoře řetěz INTERNAL HEAT → WINDS. Stále bez odtoku.",
+      "pause": 1.2
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Přebití dílčí odpovědi: nejdřív je potřeba změřit vítr. Pravidlo „do 1:10 začni platit“ splněno v S08 (~0:55).",
+      "diagram_generator": "vitr",
+      "diagram": "PÁTEŘ 1 `neptun()`, přes něj ambrový rychloměr s ručičkou a velkým otazníkem: HOW FAST, REALLY?"
+    },
+    {
+      "id": "S13",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S13.png",
+      "note": "Atmosféra „no ground to stand on“. První SDXL scéna videa (~1:25), ne na začátku.",
+      "prompt": "view from just above the cloud tops of an ice giant planet, endless deep blue cloud deck stretching to a curved horizon, long streaks of thin white high clouds, layered haze, no ground, no surface, dark sky above, vast empty scale"
+    },
+    {
+      "id": "S14",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S14.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-02: Voyager 2, Velká tmavá skvrna s bílými mraky a „Scooter“ (NASA/JPL, PD). PIA00052 (detail skvrny) je druhá volba — bez okraje planety se nepozná velikost. Fact check S14: ~13 000 × 6 600 km, Země 12 742 km. Bez fitu: snímek je výřez planety bez černého okolí, vyplní rám.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA01142",
+        "pick": 0,
+        "grade": {
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Konec úvodního bloku → PRVNÍ VÝZVA K ODBĚRU (docs/cta.md, odhad ~1:50). LEVÝ DOLNÍ ROH (x < 22 %, y > 75 %) PRÁZDNÝ na konci S15 i na začátku S16, nadpis krátký a vycentrovaný.",
+      "diagram_generator": "vitr",
+      "diagram": "Dva snímky vedle sebe (rámečky) se stejným výsekem planety: v prvním mrak v místě A, ve druhém posunutý do B; pod nimi DISTANCE ÷ TIME = WIND SPEED. Vše v horních dvou třetinách, levý dolní roh prázdný.",
+      "pause": 1.6,
+      "vyzva": true
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Otázka „compared to what?“. Anemometr = měření vůči zemi.",
+      "diagram_generator": "vitr",
+      "diagram": "Vlevo Země: kus terénu s anemometrem na stožáru, šipka větru vůči zemi (AGAINST THE GROUND). Vpravo Neptun z páteře bez povrchu: NO GROUND + otazník. Levý dolní roh prázdný (výzva přechází přes začátek scény)."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Rotace z rádiových záblesků (Voyager PRA, fact check S17). Záblesky pravidelně rozestoupené — „regular“.",
+      "diagram_generator": "vitr",
+      "diagram": "PÁTEŘ 1 `neptun()` s osou rotace a šipkou otáčení. Z pólů magnetického pole pravidelné záblesky (RADIO BURSTS) jako tikání hodin."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Výhrada z fact checku (Helled 2010, 17,46 h) jako čárkovaný oblouk BEZ čísla — scénář číslo neuvádí. Plná = přijatá hodnota, čárkovaná = sporná alternativa.",
+      "diagram_generator": "vitr",
+      "diagram": "Ciferník: plná ručička na 16 h (16.1 HOURS, ambrově) a čárkovaný oblouk dál k delšímu dni (LONGER DAY = SLOWER WINDS, ztlumeně)."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Fact check S19: rovník až 325–400 m/s na západ, tedy proti rotaci. Ve středních šířkách se proud obrací — kreslit, jinak by obraz tvrdil, že celá atmosféra jde pozpátku. ZKONTROLOVAT SMĚR ŠIPEK proti SPIN.",
+      "diagram_generator": "vitr",
+      "diagram": "PÁTEŘ 1 `neptun()`: velká šipka rotace planety (SPIN) a na rovníku ambrové šipky mraků mířící OPAČNĚ (BACKWARDS · HUNDREDS OF m/s). Ve vyšších šířkách šipky po směru rotace."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Hubbleův snímek z NASA knihovny je z 1995 a má vypálený text, proto kresba. Fact check S20: v roce 1994 skvrnu nenašel.",
+      "diagram_generator": "vitr",
+      "diagram": "Dva kotouče Neptunu z páteře zmenšené vedle sebe: 1989 se skvrnou (ztlumeně kreslený ovál), 1994 · HUBBLE bez skvrny, na jejím místě čárkovaný prázdný obrys."
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Shrnutí bloku měření a návrat k energii. Blokový předěl.",
+      "diagram_generator": "vitr",
+      "diagram": "Dva štítky vedle sebe: FAST a CHANGES WITHIN YEARS; pod nimi šipka zpět k MOTIV 2 `vana()` (malá, ztlumená) → BACK TO THE ENERGY.",
+      "pause": 2.4
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Sčítání vstupů. Poměr tlouštěk ~0,27 : 0,43 W/m² (pohlceno : vnitřní, z fact checku S08/S55) — assert, ať kresba netvrdí, že vnitřní teplo je slabší.",
+      "diagram_generator": "energie",
+      "diagram": "MOTIV 2 `vana()` s kohoutkem, do kterého vedou dva přítoky: SUNLIGHT (tenký) + INTERNAL HEAT (o něco silnější). Plus mezi nimi."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Fact check S22–S25: σ·59,3⁴ = 0,70 W/m². Žádná analogie s lampičkou (vyřazena, nešla doložit).",
+      "diagram_generator": "energie",
+      "diagram": "Čtverec 1 × 1 m (rámeček s kótou 1 m²), uprostřed velký nápis LESS THAN 1 WATT."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Lineární osa schválně: proužek Neptunu má být skoro nic (0,7/240 = 0,3 % délky). Assert na poměr. Neptunův proužek aspoň 3 px, jinak není vidět vůbec — popisek to vysvětlí.",
+      "diagram_generator": "energie",
+      "diagram": "Dva sloupce na společné lineární ose W/m²: EARTH ~240 (dlouhý, ztlumený) a NEPTUNE < 1 (skoro neviditelný ambrový proužek, šipka a popisek k němu). Svorka HUNDREDS OF TIMES MORE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Paradox na jedné obrazovce: dvě osy jdou proti sobě. Pravá polovina je tentýž tvar a čísla jako S04.",
+      "diagram_generator": "energie",
+      "diagram": "Vlevo malé zopakování S24 (energie: Země ≫ Neptun), vpravo `sloupce_vitr()` z S04 (vítr: Neptun > 4× Země). Mezi nimi ambrové YET.",
+      "pause": 2.2
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Ve scénáři padnou jen Jupiter a Uran; Saturn je v řadě kvůli pořadí, ale ztlumený a bez čísel. Velikosti z poloměrů (assert na poměr).",
+      "diagram_generator": "energie",
+      "diagram": "Řada čtyř obřích planet v měřítku (JUPITER, SATURN, URANUS, NEPTUNE), Jupiter a Uran ambrově zvýrazněné, Saturn ztlumený."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Fact check S27: 13,6–14,1 W/m² → 19–20×, vítr 655 km/h. Osa větru je táž jako v S04.",
+      "diagram_generator": "energie",
+      "diagram": "JUPITER: dva sloupce proti Neptunu — energie na m² (~20×, Jupiter delší) a `sloupce_vitr()` (Jupiter 650 km/h, kratší než Neptun 2,000)."
+    },
+    {
+      "id": "S28",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S28.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-02: Uran z Voyageru 2 (1986), bledý kotouč bez rysů (NASA/JPL, PD). Bezvýraznost sama „říká“ klidnou planetu bez tepla. Pozadí fitu černé (fit_bg): rozostřená kopie dělala z vesmíru šmouhy.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA18182",
+        "pick": 0,
+        "grade": {
+          "fit": 0.98,
+          "fit_bg": "#000000",
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Fact check / zpětná vazba: Uran ve scénáři bez čísla (jiná metoda a výška měření), proto sloupec bez popisku hodnoty, jen pořadí. Délka orientačně z 900 km/h.",
+      "diagram_generator": "energie",
+      "diagram": "`sloupce_vitr()`: JUPITER (ztlumeně) a URANUS (ambrově, delší). Bez čísla u Uranu.",
+      "pause": 1.0
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Neplatí VZTAH, ne pojmy — škrtá se spojnice, ne nápisy. Žádný graf (vzorec „víc energie = pomaleji“ vyvrací Saturn, viz fact check S30).",
+      "diagram_generator": "energie",
+      "diagram": "Text-diagram: MORE ENERGY a FASTER WIND spojené šipkou, šipka přeškrtnutá (`skrtla_spojnice`). Pod tím menší: STRONG WINDS WITHOUT MUCH HEAT.",
+      "pause": 1.2
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Tatáž poloha jako v S11 (callback). Nepřeškrtávat — scénář říká „not the whole answer“, ne „wrong“.",
+      "diagram_generator": "energie",
+      "diagram": "Řetěz z S11 INTERNAL HEAT → WINDS, šipka teď čárkovaná s otazníkem a nápis NOT THE WHOLE ANSWER.",
+      "pause": 2.0
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "HLAVNÍ OBRAT VIDEA. Odtok, který ve vaně od S05 chyběl, je tady výplata — vana na týchž souřadnicích. Škrt jen přes starou otázku (text_skrtnuty).",
+      "diagram_generator": "brzdy",
+      "diagram": "MOTIV 2 `vana()`: poprvé se objeví ODTOK (BRAKES, ambrově), kohoutek ENGINE ztlumený. Nahoře přeškrtnutá menší otázka WHAT MAKES IT SO STRONG? a pod ní ambrová WHY DOESN'T ANYTHING SLOW IT DOWN?",
+      "pause": 2.8
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Země na souřadnicích páteře — divák vidí „totéž místo, jiná planeta“. Krátký přechod.",
+      "diagram_generator": "brzdy",
+      "diagram": "Na místě Neptunu (NEP_C) teď Země (stejná velikost kotouče, jiné barvy: oceán, pevnina obrysem). Nápis HERE ON EARTH."
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Zjednodušená Hadleyho představa: šipky jen naznačují přenos tepla k pólům, žádné buňky s čísly.",
+      "diagram_generator": "brzdy",
+      "diagram": "Země z S33: rovník ambrově teplý, póly ztlumeně studené, šipky vzduchu od rovníku k pólům a zpět. Nápis HEAT ENGINE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Fact check S34–S35: ~2/240 = 0,8 % ≈ 1 %. Assert na podíl proužku. Mezikrok TEMPERATURE DIFFERENCES jako štítek mezi sloupcem a proužkem.",
+      "diagram_generator": "brzdy",
+      "diagram": "Sloupec 100 % SUNLIGHT (ztlumený), z něj ambrový proužek ~1 % → MOVING AIR.",
+      "pause": 0.6
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Výčet s čárkami, ne tečkami → `vycet` by nic nezměnil (tts.jako_vycet mění jen věty ukončené tečkou). Při poslechu ověřit, že výčet neslévá.",
+      "diagram_generator": "brzdy",
+      "diagram": "Vodorovná ambrová šipka větru nad krajinou: hory, les, město, vlny (čárové siluety). Pod šipkou drobné vírky tření u každé překážky."
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "„Much of“ ve scénáři → pás bez čísla (podíl nedohledán, fact check S37).",
+      "diagram_generator": "brzdy",
+      "diagram": "Profil větru: svislá osa výška, šipky větru dole krátké, nahoře dlouhé; u země ambrový pás NEAR THE GROUND · ENERGY LOST."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Země: tlačeno silně, brzděno silně. Hladina Země nižší než pozdější hladina Neptunu (S48) — souhlasí s S25. Blokový předěl.",
+      "diagram_generator": "brzdy",
+      "diagram": "MOTIV 2 `vana()` pro Zemi: velký proud z kohoutku (ENGINE), velký odtok (BRAKES), hladina WIND střední. Nápis CONSTANTLY.",
+      "pause": 2.4
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Callback S33/S36: tytéž překážky, teď chybí. Text bez škrtu (slovo NO stačí), aby šel přečíst.",
+      "diagram_generator": "vrstva",
+      "diagram": "PÁTEŘ 1 `neptun()` zpět na NEP_C. Vlevo sloupec přeškrtnutých slov: NO MOUNTAINS, NO COASTLINE, NO FORESTS (jako text, ne ikonky)."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Atmosféra „hotter and denser with depth“. Původně SDXL; dvě kola (různé prompty, týž seed) daly hory a řeku, tedy povrch, který scéna popírá → kresba. Nitro nekreslíme.",
+      "diagram_generator": "vrstva",
+      "diagram": "Svislý sloupec atmosféry: mraky nahoře, částice dolů houstnou, spodek se rozplyne do pozadí (žádné dno, žádná čára plyn/tekutina). Vlevo CLOUDS / GAS / DENSE FLUID, vpravo ambrová šipka dolů HOTTER, DENSER.",
+      "pause": 0.5
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Úvod do měření hloubky. Pod pruhem nic nekreslit — tvrdíme jen, že vítr nesahá hluboko.",
+      "diagram_generator": "vrstva",
+      "diagram": "PÁTEŘ 1 `neptun()` v řezu: ambrové šipky větru jen v tenkém vnějším prstenci, dovnitř otazník."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Kaspi et al. 2013 (Nature) — jméno nepíšeme, ve scénáři není.",
+      "diagram_generator": "vrstva",
+      "diagram": "PÁTEŘ 1 `neptun()` s jemnými siločarami gravitace kolem a štítkem 2013 · GRAVITY.",
+      "pause": 0.6
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Hypotetický stav → celé čárkovaně (konvence 1). Musí být na první pohled odlišné od S44.",
+      "diagram_generator": "vrstva",
+      "diagram": "Varianta „kdyby“: řez Neptunem s větry až hluboko dovnitř (čárkovaně) a čárkovaně deformované siločáry: IF THE WINDS RAN DEEP."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Horní mez (fact check: „no more than“) → kóta se znakem ≤. Tloušťka prstence v poměru 1 000/24 622 = 4,1 % poloměru, assert.",
+      "diagram_generator": "vrstva",
+      "diagram": "Řez Neptunem: siločáry pravidelné (plné), vítr jen ve vnějším prstenci, kóta tloušťky ≤ 1,000 km. Nápis NO SUCH CHANGE."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Stejná geometrie slupky jako S44 (4,1 % poloměru), funkce v `_kit.py`. Blokový předěl.",
+      "diagram_generator": "vrstva",
+      "diagram": "PÁTEŘ 1 `neptun()` velký: tenká ambrová slupka po obvodu, kóta < 5 % OF THE WAY TO THE CENTRE. Nápis A THIN, FAST SKIN.",
+      "pause": 2.4
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "„There may be one more factor… can help“ → spoj na brzdu čárkovaně (hypotéza pro Neptun). Sluneční víření na Zemi samo je doložené.",
+      "diagram_generator": "vrstva",
+      "diagram": "Země: slunce nad krajinou rozvíří vzduch do vírů (GUSTS AND EDDIES), víry ubírají ambrové šipce větru — čárkovaná spojka TURBULENCE → LOST ENERGY."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "„Some scientists suspect“ → čárkovaně a s otazníkem. Fact check S46–S47: hypotéza (CSMonitor 2013, Hammel).",
+      "diagram_generator": "vrstva",
+      "diagram": "Vedle sebe: Země (hodně vírů pod sluncem) a Neptun (skoro žádné víry, slabé světlo). U Neptunu čárkovaně WEAKER BRAKES?"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Pointa videa. Odtok čárkovaně, protože scénář říká „may“. Hladina Neptunu nad hladinou Země z S38 (assert na VANA_HLADINA), jinak by obraz tvrdil opak S25.",
+      "diagram_generator": "stopa",
+      "diagram": "MOTIV 2 `vana()` pro Neptun: z kohoutku jen tenký pramínek (ENGINE, ztlumeně), odtok malý a čárkovaný (BRAKES, ambrově), hladina WIND vysoko — výš než u Země v S38. Nahoře BEST CLUE.",
+      "pause": 1.6
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Princip ustáleného stavu: hladina = přítok × doba zdržení. Kresba netvrdí víc než věta scénáře.",
+      "diagram_generator": "stopa",
+      "diagram": "Táž vana jako S48, přibude kóta mezi přítokem a odtokem: LITTLE IN, LITTLE LOST → hladina drží."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Konec bloku pointy → DRUHÁ VÝZVA K ODBĚRU (odhad ~6:00). V notes stálo „za S48“; posunuto o dvě scény, protože S48–S50 je jedna myšlenka a S51 „But that's a clue“ je první volné místo mezi dvěma myšlenkami. LEVÝ DOLNÍ ROH PRÁZDNÝ na konci S50 i na začátku S51.",
+      "diagram_generator": "stopa",
+      "diagram": "Dvě vany vedle sebe zmenšené (EARTH ze S38, NEPTUNE ze S48) na stejném měřítku, nad nimi VERY LITTLE ENERGY ≠ VERY LITTLE MOTION. Kresba jen v horních dvou třetinách, levý dolní roh prázdný.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Okamžitá výhrada za pointou. Razítko jen rámeček s textem, ne přeškrtnutí pointy.",
+      "diagram_generator": "stopa",
+      "diagram": "Vana Neptunu z S48 ztlumená, přes ni razítkový rámeček A CLUE, NOT A SOLVED CASE. Levý dolní roh prázdný (výzva doběhne přes začátek).",
+      "pause": 1.0
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Uvádí dvě konkurenční hypotézy. Karty čárkovaně — jsou to návrhy.",
+      "diagram_generator": "stopa",
+      "diagram": "Odtok vany (BRAKES) s ambrovým otazníkem: NOT MEASURED DIRECTLY. Vpravo tři prázdné karty OTHER IDEAS (vyplní se v S53–S54).",
+      "pause": 0.8
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Model hluboké konvekce → čárkovaně. Poměr sloupců NESMÍ nést „10×“ (z fact checku vypadlo) — jen zjevně „mnohem víc“, assert, že poměr není přesně 10.",
+      "diagram_generator": "hypotezy",
+      "diagram": "Řez Neptunem: z hloubky stoupají čárkované šipky plynu, rotace je stáčí do pásů větru. Pod tím štítek NEEDS FAR MORE HEAT a vedle malá dvojice sloupců HEAT NEEDED (dlouhý, čárkovaný) vs NEPTUNE (krátký)."
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "„Other scientists point to“ → čárkovaně (hypotéza).",
+      "diagram_generator": "hypotezy",
+      "diagram": "Výsek atmosféry: z hloubky stoupá pára, kondenzuje v mraky a uvolňuje ambrové teplo VYSOKO. Štítek CONDENSING CLOUDS · HEAT HIGH UP.",
+      "pause": 1.4
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Fact check S55: Wang 2025 1,125–1,13×, Irwin 2025 ~1,15×. Rozdíl délek jako ambrový úsek 12–15 % (assert).",
+      "diagram_generator": "hypotezy",
+      "diagram": "URANUS 2025: sloupec IN (od Slunce) a sloupec OUT o 12–15 % delší; štítek TWO TEAMS · 2025.",
+      "pause": 0.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Poměr vyzářeno/pohlceno 1,13 vs 2,61 — assert. Blokový předěl.",
+      "diagram_generator": "hypotezy",
+      "diagram": "Srovnání přebytku: URANUS +12–15 % (krátký ambrový úsek) vs NEPTUNE ~2.6× (dlouhý). Nápis THE PUZZLE SHRINKS — IT DOESN'T GO AWAY.",
+      "pause": 2.2
+    },
+    {
+      "id": "S57",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S57.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-02: „Crescents of Neptune and Triton“, Voyager 2 při odletu 1989 (NASA/JPL, PD). Pohled sondy, která odlétá a už se nevrátila — přesně věta scény. Mimo okno závěrečné obrazovky (odhad), ale klidná. Pozadí fitu černé (fit_bg): rozostřená kopie dělala z vesmíru šmouhy.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA02215",
+        "pick": 0,
+        "grade": {
+          "fit": 0.98,
+          "fit_bg": "#000000",
+          "vignette": false
+        }
+      },
+      "pause": 2.0
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Okno závěrečné obrazovky (posledních 20 s): prvky YouTube patří do HORNÍ poloviny, kresba jen pod ZAVER_Y. Páteř se smí pohnout jedině tady.",
+      "diagram_generator": "zaver",
+      "diagram": "VÝPLATA: PÁTEŘ 1 `neptun()` a MOTIV 2 `vana()` (verze S48) vedle sebe ve SPODNÍ polovině, zmenšené. Pod nimi NOT A STRONGER ENGINE · WEAKER BRAKES. Horní polovina prázdná.",
+      "pause": 2.0
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Otázka do komentářů (docs/cta.md), za pointou. Text ze scénáře, bez „Let me know in the comments“. Kresba jen pod ZAVER_Y.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska: ve spodní polovině otázka WHAT IF EARTH'S ATMOSPHERE HAD FAR FEWER WAYS TO LOSE ITS ENERGY? a malá vana Země s čárkovaně zmenšeným odtokem. Horní polovina prázdná."
+    }
+  ]
+}

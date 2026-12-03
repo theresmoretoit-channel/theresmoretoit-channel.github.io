@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (163)
+### Videos (164)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -179,3 +179,4 @@ Videos about questions that sound simple until you look closer.
 - [What Happens When Lightning Hits a Plane?](https://theresmoretoit-channel.github.io/videos/what-happens-when-lightning-hits-a-plane/)
 - [How Does Lightning Actually Work?](https://theresmoretoit-channel.github.io/videos/how-does-lightning-actually-work/)
 - [What Do We Really Know About Ball Lightning?](https://theresmoretoit-channel.github.io/videos/what-do-we-really-know-about-ball-lightning/)
+- [Why Don't We Send Messages Through the Earth?](https://theresmoretoit-channel.github.io/videos/why-dont-we-send-messages-through-the-earth/)
