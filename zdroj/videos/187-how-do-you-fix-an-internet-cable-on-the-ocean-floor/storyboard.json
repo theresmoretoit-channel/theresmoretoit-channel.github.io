@@ -1,0 +1,575 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku, ne atmosféru (ne SDXL). PÁTEŘ 1 `profil()` se zavádí tady: řez oceánem na pevných souřadnicích (hladina PROFIL_HLADINA, dno PROFIL_DNO, loď vždy nad týmž místem). Výplata v S42–S44 (smyčka vystoupá k lodi a vrátí se) a S54 (recept z roku 1866 v témž řezu). KONVENCE (hlavička _kit.py): plná čára = skutečnost, ČÁRKOVANĚ = to, co by se stalo / plán; ambrová = o tomhle je řeč (zlom, hák, řez), NE „dobré“.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1: řez oceánem, nahoře tenká čára hladiny, dole dno, mezi nimi tmavá voda. Na dně kabel, uprostřed ambrová mezera = zlom. Svislá kóta vpravo 5 KM. Bez lodi (ještě nevyplula). Nadpis UNDER THE ATLANTIC."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "PÁTEŘ 2 `pudorys()` se zavádí tady: kabel shora jako vodorovná čára od pobřežní stanice vlevo, na pevných souřadnicích PUD_Y. Výplata v S45–S46 (smyčka kolmo k trase). Puls je ambrová tečka se šipkou tam, ozvěna čárkovaná šipka zpět. Kóta vzdálenosti až ke zlomu — vzdálenost PODÉL kabelu (S11 na to navazuje).",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 2 (půdorys): vlevo pobřeží a stanice SHORE, kabel doprava, na něm ambrový křížek zlomu. Ambrová šipka PULSE tam, čárkovaná ECHO zpět. Kóta od stanice ke zlomu s popiskem HOW FAR ALONG THE CABLE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Páteř 1 s lodí. Hák táhne po dně naslepo: čárkovaná stopa za hákem. „Blind.“ jako jediné slovo v obraze.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1: loď na hladině, z ní dlouhé lano šikmo dolů k háku na dně. Za hákem čárkovaná stopa po dně. Zlom na kabelu ztlumený (loď ho nevidí). Štítek BLIND."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Konec háčku, blokový předěl. Dvě poloviny: vlevo připomínka přesnosti (kóta z S02 zmenšená), vpravo hák. Pod tím paradox: ambrový řez na kabelu. Kresba nesmí naznačit, PROČ se řeže — to je otázka videa.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo malý půdorys s kótou PRECISION, vpravo hák na laně (… AND A HOOK). Dole hák zachycený na kabelu a přes kabel ambrové nůžky/řez s otazníkem: CUT IT?",
+      "pause": 2.4
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Do 1:10 začni platit: první tvrdé číslo v 0:33. Čísla jen ze scénáře (≈200 ročně, téměř čtyři týdně).",
+      "diagram_generator": "poruchy",
+      "diagram": "Velké ~200 a pod ním FAILURES A YEAR. Pod tím řádek týdne: čtyři ambrové značky zlomu, popisek NEARLY 4 A WEEK."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Třetí tvar `pobrezi()`: profil od pobřeží přes šelf do hlubiny (S06–S08). Poruchy jako ambrové tečky nahuštěné na šelfu. Žádná procenta v obraze — scénář říká jen „most“.",
+      "diagram_generator": "poruchy",
+      "diagram": "Profil dna zleva: pobřeží, mělký šelf, svah, hlubina. Na šelfu vlečná síť a kotva (ikony), většina ambrových teček poruch tam. Štítky FISHING GEAR, ANCHORS, SHALLOW WATER."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Dva průřezy kabelem: u pobřeží pancéřovaný a zahrabaný, v hlubině tenký. Bez čísel průměru — scénář říká jen „about as thick as a garden hose“. Poměr velikostí jen kvalitativní (pancéřový zřetelně větší).",
+      "diagram_generator": "poruchy",
+      "diagram": "`pobrezi()` ztlumené v pozadí. Vlevo na šelfu kabel pod vrstvou sedimentu (BURIED) a jeho průřez s věncem ocelových drátů (STEEL WIRE). Vpravo v hlubině kabel volně na dně a menší průřez bez pancíře, popisek ≈ GARDEN HOSE."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Konec bloku poruch. Hlubina rozsvícená, šelf ztlumený. Sesuv je šipka po svahu dolů — kresba nesmí tvrdit, že sesuv začíná v hlubině.",
+      "diagram_generator": "poruchy",
+      "diagram": "`pobrezi()`: šelf ztlumený, hlubina zvýrazněná. Ambrová šipka sesuvu po svahu dolů ke kabelu (UNDERSEA LANDSLIDES), značka otřesu (EARTHQUAKES). Štítek HARDEST TO FIX.",
+      "pause": 2.2
+    },
+    {
+      "id": "S09",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S09.png",
+      "note": "„So let's follow a deep-sea repair“ — první skutečná fotka: kabelová loď. Dá se to vyfotit a má to jméno, takže archiv, ne SDXL. PICK VYBRAT Z KONTAKTNÍHO LISTU: kandidáti CABLE INNOVATOR (CC BY 4.0), ILE DE BREHAT (CC BY 4.0), SUBARU v Keelungu (CC BY-SA 4.0).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "cable ship",
+        "pick": 2
+      },
+      "pause": 1.2
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Jak funguje C-OTDR, věcně: zpětný rozptyl z KAŽDÉHO místa vlákna (drobné šipky zpět po celé délce), v místě zlomu se ozvěna změní. Pod tím stopa reflektometru: pozvolna klesající čára, u zlomu skok a pak šum. Osa x = vzdálenost, ne čas (čas se na vzdálenost přepočítá) — popisek TIME → DISTANCE.",
+      "diagram_generator": "ozvena",
+      "diagram": "Nahoře vlákno vodorovně, ambrová tečka pulsu, po celé délce drobné šipky zpět (SCATTERS BACK), vpravo zlom. Dole graf ECHO: klesající přímka, u zlomu změna a pak šum; svislá čárkovaná čára od zlomu dolů na osu. Osa TIME → DISTANCE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Rozdíl vzdálenosti podél kabelu a polohy na mapě. Kabel se v půdorysu vlní, takže kóta podél kabelu (ambrová, sleduje křivku) ≠ bod na mapě. Špendlík s otazníkem.",
+      "diagram_generator": "ozvena",
+      "diagram": "PÁTEŘ 2 (půdorys), kabel ale zvlněný. Ambrová kóta vedená PODÉL křivky kabelu: ALONG THE CABLE. Vedle ztlumený mapový špendlík s otazníkem: NOT A SPOT ON THE MAP.",
+      "pause": 0.6
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Páteř 2: položená trasa čárkovaně (kde měl kabel být), skutečný kabel plně a odsunutý do strany. Konvence: čárkovaně = položená trasa, ne hypotéza — popisek LAID HERE to musí říct.",
+      "diagram_generator": "ozvena",
+      "diagram": "PÁTEŘ 2: čárkovaná rovná trasa LAID HERE, plná ambrová čára kabelu vybočená do strany v oblouku. Dvě šipky příčin: ANCHOR (táhne do strany), LANDSLIDE (odnáší)."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Tonga 2022 jako doklad S12, stejná kresba konkrétně. Kóta ~5 KM mezi položenou trasou a nálezem. Fotka erupce patří až do S49, kde je o ní řeč.",
+      "diagram_generator": "ozvena",
+      "diagram": "PÁTEŘ 2 jako v S12, nadpis TONGA · 2022. Čárkovaně LAID, ambrově FOUND, mezi nimi kóta ≈ 5 KM.",
+      "pause": 0.6
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Měřítko problému: páteř 1, voda skoro černá, kabel na dně tenká čára s výřezem-lupou ≈ 2 CM. Konec bloku „kde je“ → PRVNÍ VÝZVA K ODBĚRU (docs/cta.md), odhad ~2:05, okno 1:30–2:15. LEVÝ DOLNÍ ROH (x < 22 %, y > 75 %) PRÁZDNÝ, totéž na začátku S15; nadpis krátký a vycentrovaný.",
+      "diagram_generator": "hledani",
+      "diagram": "PÁTEŘ 1 ztmavená: loď nahoře, kóta 5 KM DOWN, dno skoro neviditelné. Kruhová lupa na kabelu vpravo dole od středu (ne v levém dolním rohu) s popiskem ≈ 2 CM. Nadpis COMPLETELY DARK.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Mělčina × hloubka v PÁTEŘI 3 `pobrezi()` (jen tam je mělko i hlubina v jednom obraze). Hloubka svahu je 0–5 km, čárkovaná hranice dosahu robota v půli (≈ 2,5 km) jen pro tu jednu loď (scénář: „on one Japanese repair ship“). Tón je vlnka podél kabelu jen na šelfu. LEVÝ DOLNÍ ROH prázdný (výzva přechází přes začátek scény).",
+      "diagram_generator": "hledani",
+      "diagram": "`pobrezi()`: na šelfu vlnky podél kabelu (TONE) a robot s kamerou na laně (ROBOT). Přes hlubinu čárkovaná vodorovná čára v půli hloubky: ROBOT LIMIT ≈ 2.5 KM · ONE SHIP. Pod ní ztlumeno."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Kotvička (grapnel) jako tvar: dřík a čtyři zahnuté hroty na laně. Kreslená kódem — archiv na obecný předmět bez jména nevrací nic použitelného (CLAUDE.md). Tvar `kotvicka()` je v _kit.py, opakuje se v S17–S20, S26–S28, S52.",
+      "diagram_generator": "hledani",
+      "diagram": "Uprostřed velká kotvička na laně (dřík, zahnuté hroty, oko). Popisek GRAPNEL, pod ním A HEAVY STEEL HOOK ON A LONG ROPE."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Páteř 2 (půdorys): dráha lodi kolmo přes trasu kabelu. Pravý úhel vyznačený značkou.",
+      "diagram_generator": "hledani",
+      "diagram": "PÁTEŘ 2: kabel vodorovně, loď (shora) jede svisle přes něj, za ní čárkovaná dráha a tečka kotvičky. Značka pravého úhlu, štítek AT RIGHT ANGLES."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Graf tahu v laně: rovně, pak vzroste a ZŮSTANE nahoře. Žádná čísla na ose (scénář žádná nemá). „Probably“ — ambrový štítek s otazníkem, ne fajfka.",
+      "diagram_generator": "hledani",
+      "diagram": "Graf TENSION v čase: plochá čára, pak skok nahoru a vodorovně nahoře. Ambrová oblast u skoku se štítkem CAUGHT SOMETHING?"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Páteř 1: kotvička na cestě dolů, lano svisle. Hodiny jako `stopky()` s popiskem > 6 HOURS.",
+      "diagram_generator": "hledani",
+      "diagram": "PÁTEŘ 1: loď, svislé lano, kotvička v polovině hloubky (šipka dolů). Vpravo stopky MORE THAN 6 HOURS · JUST TO REACH THE BOTTOM.",
+      "pause": 1.4
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Klíčové pro pochopení paradoxu (zpětná vazba 0.4): hák drží CELÝ kabel kousek od zlomu, ne volný konec. Zlom je ztlumeně vedle. Lift-up je čárkovaně (plán, ne skutečnost).",
+      "diagram_generator": "rez",
+      "diagram": "PÁTEŘ 1: kotvička na dně drží kabel; kousek vedle ztlumená mezera zlomu (THE BREAK). U háku štítek STILL INTACT. Čárkovaná šipka od háku nahoru k lodi: LIFT IT UP?"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Dva malé řezy vedle sebe: mělko (kabel vyzdvižený k lodi, fajfka) × hloubka (křížek). Kresba nesmí ukazovat proč — to je S22–S24.",
+      "diagram_generator": "rez",
+      "diagram": "Vlevo malý mělký řez: loď, kabel vytažený k lodi, SHALLOW ✓. Vpravo hluboký řez, totéž čárkovaně a přeškrtnuté: DEEP ✗."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Kabel položený těsně po kopcích a údolích dna. Žádné procento rezervy (fact check: 2–3 % se nedalo doložit, scénář říká jen „very little slack“).",
+      "diagram_generator": "rez",
+      "diagram": "Detail dna s kopci a údolími, kabel kopíruje terén těsně, bez smyček. Štítek VERY LITTLE SLACK."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Geometrie: zvednout jeden bod o 5 km znamená odloupnout kabel ze dna na obě strany. ČÁRKOVANĚ, protože to se nestane. Měřítko vodorovně NENÍ věrné (25 km na stranu by se do obrazu nevešlo) — proto kóta KILOMETRES, ne číslo, a šipky ven za okraj.",
+      "diagram_generator": "rez",
+      "diagram": "PÁTEŘ 1: z háku pod lodí čárkovaný tvar V — kabel vytažený k lodi, ramena se odlupují ode dna daleko na obě strany, šipky ven za okraj obrazu: KILOMETRES EACH WAY. Štítek THE SPARE LENGTH ISN'T THERE."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Totéž V jako S23, ambrově přetržené uprostřed cesty nahoru. Jediná změna proti S23 — beat.",
+      "diagram_generator": "rez",
+      "diagram": "Jako S23, ale V přetržené u háku (ambrová mezera, roztřepené konce). Štítek WON'T COME UP IN ONE PIECE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Hlavní obrat videa. Páteř 1 klidná, ambrový řez kabelu přímo na dně pod lodí. Dlouhá pauza za ním.",
+      "diagram_generator": "rez",
+      "diagram": "PÁTEŘ 1: loď, lano, hák na dně, přes kabel u háku ambrová čára řezu. Velký štítek ON PURPOSE.",
+      "pause": 2.6
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Řezací kotvička: detail. Kabel přitlačený na čepel tahem lana (šipka nahoru). Funkčně: čepel je mezi rameny háku, kabel se do ní tlačí, když lano táhne.",
+      "diagram_generator": "rez",
+      "diagram": "Velká `kotvicka()` s ambrovou čepelí v rozsoše. Kabel ležící v rozsoše, šipka lana nahoru HAULED IN. Popisky CUTTING GRAPNEL, BLADE."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Páteř 1: dva volné konce na dně, každý se svou kotvičkou (ztlumené, čárkovaně = budoucí). „One length of cable, one hook.“",
+      "diagram_generator": "konce",
+      "diagram": "PÁTEŘ 1: kabel na dně rozdělený na dvě části, mezi nimi řez a starý zlom. Nad každým koncem čárkovaná kotvička. Štítek ONE END, ONE HOOK."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Druhá kotvička je jiná: drží, neřeže (bez čepele). Kreslí se táž `kotvicka()` s `cepel=False`.",
+      "diagram_generator": "konce",
+      "diagram": "Vlevo menší řezací kotvička ztlumeně (CUTS), vpravo držící kotvička plně (GRIPS). Pod tím páteř 1 malá: držící kotvička jde dolů k prvnímu konci (FIRST END)."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Ocean Link 2011: konkrétní čísla ze scénáře (≈3 m/min, 19 h). Páteř 1, konec kabelu stoupá po laně. Nadpis s rokem, jméno lodi ve scénáři není → v obraze taky ne.",
+      "diagram_generator": "konce",
+      "diagram": "PÁTEŘ 1: lano napjaté, konec kabelu visí v půli cesty nahoru. Vpravo dva štítky ≈ 3 M A MINUTE a 19 HOURS. Nadpis JAPAN · 2011.",
+      "pause": 0.6
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Zmrzačený konec na palubě → odhozený zpět. Konec bloku tahání. Zpětná vazba ke storyboardu: scénář říká MANGLED (zdeformovaný tahem), ne zamotaný — žádné klubko ani `splet()`.",
+      "diagram_generator": "konce",
+      "diagram": "Nahoře paluba lodi, na ní konec kabelu zalomený a zdeformovaný, vrstvy na konci rozrušené a roztřepené, štítek MANGLED. Čárkovaná šipka dolů do vody: CUT LOOSE. Dole FIRST REPAIR: A MONTH.",
+      "pause": 2.2
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Páteř 2: test ze strany lodi zpět k pobřeží. Fajfka = projde, tedy tahle strana je zdravá.",
+      "diagram_generator": "konce",
+      "diagram": "PÁTEŘ 2: loď (shora) na konci levé části kabelu, ambrový puls k pobřežní stanici SHORE, u lodi fajfka THIS SIDE IS HEALTHY."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Bóje drží první konec na hladině. Páteř 1.",
+      "diagram_generator": "konce",
+      "diagram": "PÁTEŘ 1: vlevo bóje na hladině, z ní lano ke kabelu (SEALED END · BUOY). Loď odplouvá doprava (šipka), nad druhým koncem čárkovaná kotvička: THE OTHER END.",
+      "pause": 1.2
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Páteř 2: dva zdravé konce a MEZERA mezi nimi (vyříznutý úsek pryč). Kóta mezery bez čísla.",
+      "diagram_generator": "spoj",
+      "diagram": "PÁTEŘ 2: kabel zleva a zprava, uprostřed prázdno s ztlumeným obrysem vyříznutého úseku. Kóta GAP, štítky TWO GOOD ENDS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Nový kus ambrově přes mezeru, dva spoje jako značky. Ambrová = o tomhle je řeč (nový kus), ne „lepší“.",
+      "diagram_generator": "spoj",
+      "diagram": "PÁTEŘ 2 jako S33, mezeru přemosťuje ambrový nový kus (NEW CABLE), na obou koncích kroužek JOINT 1 a JOINT 2.",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Spoj není konektor: dva průřezy proti sobě, vlákna spárovaná čarami jedno po druhém. Počet vláken schematický, bez čísla (scénář žádné nemá).",
+      "diagram_generator": "spoj",
+      "diagram": "Dva konce kabelu proti sobě, z každého vějíř vláken; vlákna spojená páry, jeden pár ambrově (právě se svařuje). Přeškrtnutá ikona zástrčky NOT A PLUG, štítek ONE BY ONE."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Tři kroky přípravy vlákna (`kroky()`): strip, clean, cleave — poslední krok s detailem rovného čela. Bez „clean room“ (fact check), scénář říká sealed, dust-free room.",
+      "diagram_generator": "spoj",
+      "diagram": "Nahoře SEALED, DUST-FREE ROOM. Řada tří kroků STRIP → CLEAN → CUT FLAT, u posledního detail vlákna s dokonale rovným čelem (ambrově)."
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Svářečka: dvě jádra proti sobě v drážkách, dvě elektrody, oblouk mezi nimi přes styk. Funkčně správně: oblouk je NAPŘÍČ styku vláken, ne podél. Srovnání s vlasem kvalitativně (kroužek vlasu vedle jádra, poměr ~1:10).",
+      "diagram_generator": "spoj",
+      "diagram": "Dvě vlákna zleva a zprava se setkávají uprostřed, nad a pod stykem elektroda, ambrový oblouk přes styk: ELECTRIC ARC. Vpravo dole srovnání: kruh HUMAN HAIR a malý kruh jádra, poměr 10:1, CORE ≈ 1/10."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Spojka a obnova vrstev. Průřez HLUBINNÉHO kabelu: ocel je UVNITŘ (pevnostní dráty kolem trubičky s vlákny), pod mědí — ne vnější věnec pancíře jako u pobřežního kabelu v S07 (zpětná vazba ke storyboardu). Schematicky, bez tvrzení o přesném uspořádání. Bez tahové zkoušky (fact check).",
+      "diagram_generator": "spoj",
+      "diagram": "Vlevo kovová spojková krabice s navinutými svary (JOINT BOX). Vpravo schematický průřez soustředných vrstev zevnitř: FIBRES, STEEL (tenký vnitřní prstenec), COPPER (POWER), silná INSULATION navrch."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Loď drží pozici, kabel visí přes příď. Páteř 1. Konec bloku spoje.",
+      "diagram_generator": "spoj",
+      "diagram": "PÁTEŘ 1: loď na hladině, z přídě visí kabel dolů do tmy. Stopky 12–24 HOURS, štítek HOLD POSITION.",
+      "pause": 2.2
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Páteř 2 (půdorys): první spoj u lodi, loď pokládá nový kus a pluje zpět k bóji. Logistika obou konců musí sedět se scénářem (S32: první konec na bóji, na palubě druhý).",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 2: pravý konec spojený s ambrovým novým kusem (JOINT 1), loď pluje doleva a odvíjí ho, vlevo bóje s prvním koncem (THE FIRST END IS WAITING)."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Páteř 1: dva kabely visí přes příď naráz, finální spoj na palubě.",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 1: loď nad bójí, z přídě visí DVA kabely dolů ke dnu. Na palubě ambrový kroužek FINAL JOINT.",
+      "pause": 1.0
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "slow_zoom_in",
+      "visual": "images/S42.png",
+      "note": "Atmosférický předěl: smyčka se spouští do tmy. SDXL až tady, daleko od začátku. Chlad počasím, ne denní dobou. SDXL 2× netrefil funkci (fotka bez kabelu; nepořádná loď) → kreslí ChatGPT do art/S42.png (2026-12-03).",
+      "diagram_generator": "vraceni",
+      "diagram": "Celoplošná ilustrace z art/S42.png (ChatGPT): loď, lano z přídě spouští smyčku kabelu s ambrovým spojem ke dnu."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "VÝPLATA PÁTEŘE 1: nový kus musí vést ode dna k lodi a zpátky — tvar U visící z lodi. Geometrie musí odpovídat S44 (délka ≈ 2× hloubka).",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 1: z lodi visí ambrová smyčka tvaru U, oba konce na dně navazují na starý kabel. Šipky UP a DOWN AGAIN podél ramen."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Čísla jen ze scénáře: >12 km navíc v 5 km vody, kvůli zlomu „a few metres“. Smyčka z S43 položená na dno.",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 1: ambrová smyčka z S43 leží na dně. Vlevo kóta 5 KM OF WATER, velký štítek + MORE THAN 12 KM OF CABLE. Malá lupa na zlomu: A FEW METRES.",
+      "pause": 0.6
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "VÝPLATA PÁTEŘE 2: v půdorysu smyčka kolmo k původní trase, na straně. Proti S17 (loď jela kolmo) rým pravého úhlu.",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 2: rovná trasa kabelu, z ní kolmo do strany dlouhá ambrová smyčka (tvar protáhlého U). Značka pravého úhlu, štítek A LONG LOOP, OFF TO ONE SIDE. Čárkovaně škrtnutá hromádka: NOT IN A HEAP."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Jizvy: páteř 2 se třemi staršími smyčkami (ztlumeně) a jednou novou. Konec bloku opravy → DRUHÁ VÝZVA K ODBĚRU za hlavní pointou opravy (~6:35). LEVÝ DOLNÍ ROH PRÁZDNÝ, i na začátku S47 — smyčky jen nad trasou nebo vpravo.",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 2: trasa s několika smyčkami různého stáří (starší ztlumené, nejnovější ambrová), všechny směřují nahoru, ne do levého dolního rohu. Štítek EVERY REPAIR LEAVES A SHAPE.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Páteř 2 přes celý oceán: stanice na obou březích, test, provoz zpět. LEVÝ DOLNÍ ROH prázdný (výzva přechází přes začátek).",
+      "diagram_generator": "vraceni",
+      "diagram": "PÁTEŘ 2 roztažená: SHORE vlevo i vpravo, kabel s malou smyčkou. Ambrové pulsy oběma směry, fajfka TRAFFIC IS BACK."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "RECEPT (`kroky()` na pevných souřadnicích RECEPT_Y) — šest sloves ze scénáře. Rým v S54, kde se ukáže, že je to postup z roku 1866.",
+      "diagram_generator": "historie",
+      "diagram": "Řada šesti kroků SAIL · SEARCH · CUT · HAUL · JOIN · LAY. Pod tím DAYS, čárkovaně SOMETIMES WEEKS."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Původně archiv (satelitní snímek erupce), ale ISS i GOES-17 vyšly jako obyčejné mraky a erupci nenesly. Scéna je o izolaci a vzdálenosti, ne o výbuchu, takže mapa. Čísla jen ze scénáře (5 týdnů, 2 500 km). Konec bloku opravy.",
+      "diagram_generator": "historie",
+      "diagram": "Schematická mapa: ostrovy Tongy vpravo, přerušený kabel k ostatnímu světu (ambrová mezera), štítek ALMOST CUT OFF · 5 WEEKS. Daleko vlevo loď, mezi ní a Tongou čárkovaná kóta ≈ 2,500 KM.",
+      "pause": 2.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Recept z S48 na týchž souřadnicích, ztlumený, s nápisem NOT NEW. Krátká scéna, beat před historií.",
+      "diagram_generator": "historie",
+      "diagram": "RECEPT z S48 ztlumeně, přes něj ambrový nápis NONE OF THIS IS NEW.",
+      "pause": 1.4
+    },
+    {
+      "id": "S51",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S51.png",
+      "note": "1865: kabel praskl a konec klesl. Dudleyho litografie „In the Bows of the Great Eastern: The Cable Broken and Lost“ (CC0) — právě ta chvíle. Ověřit na kontaktním listu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "In the Bows of the Great Eastern The Cable Broken and Lost",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S52",
+      "source": "archive",
+      "effect": "pan_right",
+      "visual": "images/S52.png",
+      "note": "1866, kotvičky a lano — Dudleyho litografie vylovení kabelu z paluby Great Eastern. PICK Z KONTAKTNÍHO LISTU.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Grappling for the Lost Cable Dudley",
+        "pick": 0
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S53",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S53.png",
+      "note": "Září 1866, kabel z roku 1865 dotažen k Newfoundlandu: Dudley „September 8th at Heart's Content…“ (CC0). Pozor: „Landing of the Atlantic Cable of 1866“ je ČERVENCOVÝ kabel 1866, ne ten vylovený — sem nepatří. Ověřit na kontaktním listu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "September 8th at Heart's Content Dudley",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0.05,
+            0.03,
+            0.88,
+            0.94
+          ]
+        }
+      },
+      "pause": 2.2
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "VÝPLATA RECEPTU: tytéž kroky na RECEPT_Y, nadepsané 1866 a TODAY, oba sloupce shodné. Text kroků jen z S54 scénáře. `vycet` kvůli výčtu krátkých vět.",
+      "diagram_generator": "historie",
+      "diagram": "Pět kroků receptu svisle: DRAG A HOOK · FEEL THE STRAIN · BRING UP THE END · JOIN ON NEW CABLE · LAY IT BACK DOWN. Nad nimi dva sloupce 1866 a TODAY, v obou fajfky. Štítek STILL THE RECIPE.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Co se změnilo: spoj (měď → sklo) a držení pozice (satelity, trysky).",
+      "diagram_generator": "historie",
+      "diagram": "Dvě dvojice THEN → NOW: COPPER WIRE → GLASS FIBRE, a ikona satelitu + trysky lodi: SATELLITES AND THRUSTERS."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Problém se nezměnil: páteř 1 z S14 znovu, ztmavená. Začátek okna závěrečné obrazovky (posledních 20 s) může padnout sem → kresba jen v DOLNÍ polovině.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ 1 posunutá do DOLNÍ poloviny (jediný povolený pohyb páteře, závěr): tmavá voda, kabel s lupou ≈ 2 CM, kóta KILOMETRES DOWN. Štítek THE PROBLEM HASN'T CHANGED. Horní polovina prázdná.",
+      "pause": 1.4
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Pointa: nejmodernější stavba × rybaření. Okno závěrečné obrazovky → kresba jen v DOLNÍ polovině, horní volná pro dlaždici a kolečko. Diagram, ne SDXL: SDXL by kreslil přes celý rám.",
+      "diagram_generator": "zaver",
+      "diagram": "DOLNÍ polovina: vlevo tenká čára kabelu mezi dvěma kontinenty (MOST TRAFFIC BETWEEN CONTINENTS), vpravo loď s lanem a kotvičkou (GONE FISHING). HORNÍ POLOVINA PRÁZDNÁ.",
+      "pause": 2.4
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Otázka do komentářů (docs/cta.md), klidná deska. Okno závěrečné obrazovky: text jen v dolní polovině.",
+      "diagram_generator": "zaver",
+      "diagram": "DOLNÍ polovina: TONGA WAITED FIVE WEEKS FOR ONE SHIP. SHOULD EVERY COUNTRY HAVE A REPAIR SHIP OF ITS OWN, OR IS WAITING PART OF THE DEAL? HORNÍ POLOVINA PRÁZDNÁ."
+    }
+  ]
+}

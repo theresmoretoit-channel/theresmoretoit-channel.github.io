@@ -36,7 +36,7 @@ Geotermální tok ~0,09 W/m² proti ~240 W/m² pohlceného slunce (S, učebnice)
 ## S06 — 1989, „travelling for twelve years“ ✅
 Voyager 2 start 20. 8. 1977, průlet u Neptunu 25. 8. 1989 (S).
 
-## S08 — „radiates more than twice the energy it receives from the Sun“ ✅
+## S08 — „gives off more than twice the energy it receives from the Sun“ ✅
 Pearl & Conrath 1991, JGR 96: vyzářená / pohlcená = **2,61 ± 0,28** (P).
 Je to poměr celkem vyzářeno / pohlceno; scénář netvrdí, že vnitřní zdroj
 je 2,6× sluneční.

@@ -38,7 +38,7 @@ and measured how much heat
 the planet gives off.
 
 <!-- S08 -->
-Neptune radiates more than twice
+Neptune gives off more than twice
 the energy it receives from the Sun.
 
 <!-- S09 -->

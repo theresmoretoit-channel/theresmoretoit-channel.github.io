@@ -1,6 +1,6 @@
 # YouTube — 171 „Where Did the First Life Come From?“
 
-Stav: **naplánováno na zveřejnění** (2026-11-27). Přes API nastavení, popis, tagy, lokalizace 13, titulky 15 stop (ASR nebyl). Ručně ve Studiu hotovo: závěrečná obrazovka, americká stopa. Draft schválený, `script 0.6`.
+Stav: **naplánováno na 2026-12-09 21:00** (2026-11-27 nahráno; 2026-12-03 uživatel odsunul, slot dostalo 187). Přes API nastavení, popis, tagy, lokalizace 13, titulky 15 stop (ASR nebyl). Ručně ve Studiu hotovo: závěrečná obrazovka, americká stopa. Draft schválený, `script 0.6`.
 
 | | |
 |---|---|
