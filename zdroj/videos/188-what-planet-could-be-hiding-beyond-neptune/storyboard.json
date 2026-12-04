@@ -1,0 +1,737 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "note": "První obrazovka nese myšlenku: osm planet a prázdné deváté místo — celá otázka videa dřív, než padne. Ne SDXL. PÁTEŘ 1 se zavádí tady, výplata v S70 na TÝCHŽ souřadnicích. Řada leží celá pod ZAVER_Y, ať se v S70 vejde závěrečná obrazovka nahoru. KONVENCE (hlavička _kit.py): plná = pozorované, ČÁRKOVANÁ = hypotéza/model (X2, Planet Nine, Lowellova Planet X, Vulkán); ledová tělesa tyrkysově; ambrová = o tomhle je řeč.",
+   "diagram_generator": "uvod",
+   "diagram": "PÁTEŘ 1 `rada()`: osm kotoučů planet v řadě na RADA_Y (pod ZAVER_Y, kvůli výplatě v S70), za Neptunem mezera a devátý ČÁRKOVANÝ prázdný kruh s ambrovým otazníkem. Nadpis EIGHT PLANETS.",
+   "pause": 0.6
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "note": "„something is wrong“ — dráhy jsou podivné, ne „chybné“; oblouky schematické (skutečné dráhy přijdou v ÚROVNI B od S12).",
+   "diagram_generator": "uvod",
+   "diagram": "PÁTEŘ 1 ztlumená, Neptun plný. Za Neptunem pět drobných tyrkysových teček na protáhlých, různě skloněných obloucích. Nadpis BEYOND NEPTUNE."
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "note": "Hmotnost 1–2 M⊕ je ROZSAH: dvě čárkované obrysové kružnice, žádná plná. Velikost kruhu z hmotnosti při hustotě Země (r ∝ m^(1/3)), assert. Jména a časopis z factchecku.",
+   "diagram_generator": "uvod",
+   "diagram": "Vlevo karta studie: NOVEMBER 2026 · MNRAS (nadpis) a jména LYKAWKA · BERNARDINELLI · HORNER. Vpravo kotouč Země a vedle čárkovaný kotouč planety o poloměru 1–2× (dva čárkované kruhy = rozsah), popisek 1–2 × EARTH'S MASS."
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "note": "Kontrast pozorování × model. Planeta jen v monitoru a čárkovaně.",
+   "diagram_generator": "uvod",
+   "diagram": "Vlevo dalekohled s otazníkem místo cíle (NOBODY HAS SEEN IT). Vpravo monitor, v něm schéma drah a čárkovaná dráha planety, štítek GRAVITY · IN A COMPUTER.",
+   "pause": 1.0
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "note": "Odlišení dvou podezřelých hned v úvodu, ať se v S27 nepletou. Planet Nine se NEŠKRTÁ celý (není vyvrácená, viz S31), jen se odsune stranou.",
+   "diagram_generator": "uvod",
+   "diagram": "Dva čárkované prázdné kruhy vedle sebe: PLANET NINE (ztlumený, škrtnutá spojnice „to není on“) a PLANET X2 (ambrový).",
+   "pause": 1.0
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "note": "Otázka videa, kterou splatí S64–S65 na TÝCHŽ souřadnicích (tam dostane pravý kruh jméno VULCAN a nahoru LE VERRIER). Vulkán se tu nejmenuje, scénář ho zavádí až v S60. Konec úvodu.",
+   "diagram_generator": "uvod",
+   "diagram": "PÁTEŘ 4 `dva_osudy()`: vlevo plný kotouč NEPTUNE (FOUND), vpravo čárkovaný prázdný kruh přeškrtnutý (NEVER EXISTED), mezi nimi čárkovaný X2 s otazníkem. Jméno Vulkánu tu NENÍ.",
+   "pause": 2.4
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "note": "PÁTEŘ 2 se zavádí tady: skutečné měřítko 10 px/au, Slunce na SLUNCE_A. Dráhy kruhové (výstřednosti planet jsou v tomhle měřítku pod tloušťkou čáry). Kandidát na ANIMACI: oddálení od dráhy Země k Neptunu.",
+   "diagram_generator": "pas",
+   "diagram": "ÚROVEŇ A (`uroven_a()`, páteř 2): Slunce uprostřed, dráhy Země (1 au), Jupiteru, Saturnu, Uranu tence, Neptunova dráha ambrově. Popisek u Neptunu 30 × EARTH'S DISTANCE.",
+   "anim": "animace"
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "note": "Tečky jsou ilustrace hustoty, ne katalog. Pás 30–50 au podle Wikipedie (factcheck).",
+   "diagram_generator": "pas",
+   "diagram": "ÚROVEŇ A (`uroven_a()`, páteř 2) + Kuiperův pás 30–50 au jako prstenec tyrkysových teček, PLUTO zvlášť (39 au). Štítky KUIPER BELT, PLUTO."
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "note": "Neptun je PODMĚT všech šipek — šipky začínají u tělesa v Neptunově blízkosti a míří od Neptunu, ne k němu.",
+   "diagram_generator": "pas",
+   "diagram": "ÚROVEŇ A (`uroven_a()`, páteř 2): pás, u Neptunu několik teček s krátkými šipkami (postrkuje), jedna tečka se šipkou ven za okraj (odhozená).",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S10",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "note": "Jediný boční pohled ve videu, proto ohraničený jiným rámem a se štítkem SIDE VIEW, ať si ho divák nesplete s pohledem shora. Retrográdní dráhy doložené ve factchecku.",
+   "diagram_generator": "pas",
+   "diagram": "BOČNÍ POHLED: vodorovná čára roviny planet (THE PLANE OF THE PLANETS), Slunce uprostřed. Několik drah prudce skloněných nad rovinu, jedna s šipkou proti směru oběhu planet (BACKWARDS).",
+   "pause": 0.6
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "note": "Skutečná dráha Sedny (JPL SBDB + q 76, Q 937 au z factchecku) promítnutá do ekliptiky, natočená tak, aby odsluní mířilo doprava — přísluní je pak VLEVO v obraze úrovně A. Most do úrovně B. Kandidát na ANIMACI: oddálení S11 → S12.",
+   "diagram_generator": "pas",
+   "diagram": "ÚROVEŇ A (`uroven_a()`, páteř 2): přísluní Sedny (76 au) vstupuje do obrazu zleva, oblouk Sedniny dráhy odchází za okraj. Mezera mezi Neptunem a Sednou zvýrazněná."
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "note": "PÁTEŘ 3 se zavádí tady: měřítko ~1,25 px/au, Slunce na SLUNCE_B, rámeček úrovně A spočítaný z jejího měřítka (assert). Tohle je ta „druhá úroveň přiblížení s rámečkem“ (rozhodnuto 2026-12-03).",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): Neptunova dráha jako malý kruh u Slunce, kolem něj RÁMEČEK = výřez úrovně A (štítek PREVIOUS VIEW). Celá dráha Sedny tyrkysově, u přísluní 76 ×, nahoře 11,000+ YEARS.",
+   "anim": "animace"
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "note": "Číslo ~900 podle scénáře (barycentricky 937, factcheck). Kreslí se Q = 937.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): totéž, ambrově odsluní Sedny se štítkem ~900 ×."
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "note": "Skutečné dráhy z JPL SBDB (oskulační, heliocentrické), promítnuté do ekliptiky. Tři odsluní jsou za okrajem (1 580–2 630 au) — ořez je pravdivý, nepřitahovat. Jména drah se nepíšou (šest popisků by se nevešlo, scénář je nejmenuje).",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3) + pět dalších drah s q > 50 au (2023 KQ14, 2012 VP113, 2013 SY99, 2021 RR205, Leleakuhonua) tyrkysově, oříznuté rámem obrazu. Štítek 11 EXTREME OBJECTS · 6 NEVER NEAR NEPTUNE."
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "note": "VÝZVA k odběru za touto scénou (~2:05). Levý dolní roh VYZVA_ROH prázdný v S15 i S16 (assert `v_rohu_vyzvy`).",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): Neptunův kruh ambrově, od něj čárkovaná šipka k drahám končící otazníkem. Nadpis SO WHAT DID?",
+   "pause": 2.4,
+   "vyzva": true
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "note": "Šipka tahu míří od neviditelného tělesa — ono je podmět. Roh VYZVA_ROH prázdný (výzva přejíždí přes začátek scény).",
+   "diagram_generator": "neptun",
+   "diagram": "Schéma: viditelné těleso na plné dráze, čárkovaně „očekávaná“ dráha, vedle ČÁRKOVANÉ neviditelné těleso, které ho od ní odtahuje (šipka od neviditelného k viditelnému)."
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "note": "Odchylka v obraze ZVĚTŠENÁ (skutečně obloukové minuty), proto štítek NOT TO SCALE. Úroveň A, ať je jasné, kde Uran je.",
+   "diagram_generator": "neptun",
+   "diagram": "ÚROVEŇ A (`uroven_a()`, páteř 2) jen do Uranu: Uranova dráha, čárkovaně PREDICTED poloha, plně OBSERVED, mezi nimi odchylka. Štítek 1840s."
+  },
+  {
+   "id": "S18",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "note": "Portrét, celá hlava s odstupem, bez zoomu (pravidlo portrétů). PICK OVĚŘIT NA STAŽENÉM SNÍMKU. Týž snímek znovu v S58 (callback „same astronomer“).",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Urbain Le Verrier",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84,
+     "popisek": "URBAIN LE VERRIER"
+    }
+   }
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "note": "Vzdálenost křížek–Neptun odpovídá < 1° v měřítku zorného pole se štítkem (assert), ne od oka.",
+   "diagram_generator": "neptun",
+   "diagram": "Hvězdné pole, ambrový křížek PREDICTED, kousek vedle kotouček NEPTUNE a kóta < 1°. Nahoře SEPTEMBER 1846 · GALLE."
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "note": "Konec bloku o Neptunu.",
+   "diagram_generator": "neptun",
+   "diagram": "List papíru s výpočtem (jen linky, žádný pseudotext) a z něj šipka k Neptunu. Nadpis FOUND WITH PEN AND PAPER.",
+   "pause": 2.2
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "note": "Rozdíl mezi Neptunem (jeden blízký průlet) a X2 (pomalé působení).",
+   "diagram_generator": "stopy",
+   "diagram": "Čárkovaná vzdálená planeta vpravo nahoře, malé těleso na protáhlé dráze; místo jednoho prudkého ohybu (přeškrtnutý ostrý zlom ONE ENCOUNTER) jemné opakované přitažení."
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "note": "Kandidát na ANIMACI (dráha se pomalu zvedá a naklání). Planeta čárkovaně.",
+   "diagram_generator": "stopy",
+   "diagram": "Sled ztlumených drah: přísluní se krok za krokem vzdaluje od Neptunova kruhu (LIFTED), vedle bočním pohledem dráha, která se postupně naklání (TILTED). Štítek BILLIONS OF YEARS.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "note": "Společný rys drah, ne planeta; planeta se tu nekreslí vůbec. Přepracováno podle zpětné vazby ke storyboardu: celé elipsy kolem Slunce se četly jako atom, proto jen výseky, bez Slunce a se znakem v řadě.",
+   "diagram_generator": "stopy",
+   "diagram": "Vodorovná Neptunova dráha dole (NEPTUNE'S ORBIT, Slunce mimo obraz dole), nad ní pět VÝSEKŮ drah u přísluní různého tvaru; přísluní všech na stejné výšce (ambrová tečka), od každého čárkovaná ambrová mezera k Neptunově dráze a vodicí linka přes všechna přísluní. Nahoře SAME FINGERPRINT: FAR FROM NEPTUNE.",
+   "pause": 2.0
+  },
+  {
+   "id": "S24",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "note": "Portrét Lowella (Purdy, PD). PICK OVĚŘIT NA STAŽENÉM SNÍMKU. Krátký blok (S24–S26), záměrně BEZ toho, že odchylky Uranu byly chyba v hmotnosti Neptunu (notes, rozhodnutí 0.2).",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Percival Lowell",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84,
+     "popisek": "PERCIVAL LOWELL"
+    }
+   }
+  },
+  {
+   "id": "S25",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "note": "Desky, na kterých Tombaugh Pluto našel (Lowell Observatory Archives, PD), verze s vepsaným nadpisem DISCOVERY OF THE PLANET PLUTO, daty 23. a 29. 1. 1930 a šipkami — popisek proto nepřidáván. Ověřeno na staženém snímku 2026-12-03.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Pluto discovery plates",
+    "pick": 1,
+    "grade": {
+     "fit": 0.9
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "note": "Poměr průměrů Pluto/Země 2 377/12 742 km (assert). Škrtá se jen Lowellova planeta X, ne „planeta za Neptunem“ obecně.",
+   "diagram_generator": "lov",
+   "diagram": "Kotouč Země a vedle drobné PLUTO ve skutečném poměru průměrů; čárkovaný větší kruh PLANET X (Lowell) přeškrtnutý, štítek NEVER FOUND.",
+   "pause": 1.6
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "note": "Planet Nine čárkovaně = hypotéza (konvence).",
+   "diagram_generator": "lov",
+   "diagram": "Karta 2016 · BATYGIN & BROWN a čárkovaný kotouč PLANET NINE."
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "note": "Poloměry z hmotnosti r ∝ m^(1/3) jako u S03 — aby šlo X2 a Planet Nine později srovnat, stejná funkce `hmotnost_kruh()`.",
+   "diagram_generator": "lov",
+   "diagram": "Kotouč Země a vedle dva čárkované kruhy 5× a 10× hmotnosti (rozsah), štítek SUPER-EARTH · 5–10 × EARTH'S MASS."
+  },
+  {
+   "id": "S29",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S29.png",
+   "note": "Batyginova a Brownova šestice je JINÁ než šest objektů studie v ÚROVNI B, proto tady schéma a ne páteř 3 — jinak by obraz tvrdil, že shlukování platí pro naše dráhy.",
+   "diagram_generator": "lov",
+   "diagram": "SCHÉMA (ne skutečné dráhy): Slunce, šest protáhlých drah, jejichž odsluní míří zhruba stejným směrem, vějíř zvýrazněný ambrově. Štítek SCHEMATIC.",
+   "pause": 0.6
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "note": "Formulace „no clear sign“, ne „vyvráceno“ (scénář 0.2).",
+   "diagram_generator": "lov",
+   "diagram": "Obloha s pásem DARK ENERGY SURVEY, v něm dráhy už bez společného směru; štítek BERNARDINELLI ET AL. · NO CLEAR SIGN.",
+   "pause": 0.6
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "note": "Míra jistoty: oslabený argument, ne vyvrácení — kresba nesmí Planet Nine škrtat.",
+   "diagram_generator": "lov",
+   "diagram": "Dalekohled se dvěma výsečemi pozorování; dráhy viditelné jen v nich se zdají shodně natočené (selekce). Vpravo PLANET NINE čárkovaně, NEPŘEŠKRTNUTÁ, štítek NOT RULED OUT.",
+   "pause": 1.4
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "note": "Spojka mezi bloky; táž osoba na obou stranách.",
+   "diagram_generator": "lov",
+   "diagram": "Jméno BERNARDINELLI uprostřed a dvě větve: 2020 · DES CHECK OF PLANET NINE a 2026 · PLANET X2 STUDY."
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "note": "Přísluní 200 au je PEVNÉ (studie), odsluní rozsah → v S34. Natočení dráhy X2 studie neurčuje; zvoleno mimo šest drah, ať se nekryjí, a note to říká, kresba to neříká (štítek POSITION UNKNOWN až v S51).",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): šest drah ztlumeně, PLANET X2 čárkovaně ambrově, přísluní 200 × se štítkem, u planety 1–2 × EARTH'S MASS."
+  },
+  {
+   "id": "S34",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S34.png",
+   "note": "Pás = rozsah a = 350–500 au při q = 200 (factcheck: Q = 500–800). Kontrast 30 vs 800 je důvod dvou úrovní.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): odsluní X2 jako pás mezi dvěma čárkovanými elipsami 500 a 800, Neptunův kruh ambrově se štítkem 30."
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "note": "Oběh z Keplera (factcheck, počítáno). Konec bloku.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): šipka po dráze X2, štítek ONE LAP · 6,000–11,000 YEARS.",
+   "pause": 2.4
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "note": "„didn't just draw a planet“ — škrt jen na náčrtu, ne na planetě.",
+   "diagram_generator": "simulace",
+   "diagram": "Monitor (okno ve stylu Windows), v něm prázdná soustava a kurzor; vedle přeškrtnutý ruční náčrt planety (DRAW A PLANET).",
+   "pause": 0.6
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "note": "Kandidát na ANIMACI (Neptun se posouvá ven, tečky se rozprchávají). Počet teček v obraze není 100 000 — štítek to říká slovy.",
+   "diagram_generator": "simulace",
+   "diagram": "V monitoru: Slunce, čtyři obří planety, Neptun se šipkou ven (MIGRATING), mrak drobných teček ~100,000 ICY BODIES.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "note": "Kandidát na ANIMACI (ukazatel jede po ose).",
+   "diagram_generator": "simulace",
+   "diagram": "Časová osa 0 → 4.5 BILLION YEARS přes celou šířku, ambrový ukazatel na konci.",
+   "pause": 1.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S39",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S39.png",
+   "note": "Stejný seznam v S41 a S43 s jiným zvýrazněným řádkem (`behy()`).",
+   "diagram_generator": "simulace",
+   "diagram": "Tři řádky běhů: NO EXTRA PLANET (ambrově) · PLANETS THROWN OUTWARD · A DISTANT PLANET (ztlumeně).",
+   "pause": 0.6
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "note": "Kontrolní model (factcheck): bez planety ani jeden ze šesti objektů s q > 50 au.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): šest drah jen čárkovaně jako prázdné obrysy (cíl), bez planety; štítek NO PLANET · 0 OF 6 REPRODUCED.",
+   "pause": 1.0
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "note": "Pořadí řádků jako v S39.",
+   "diagram_generator": "simulace",
+   "diagram": "Seznam běhů s druhým řádkem ambrově; malé čárkované planety se šipkami od obřích planet ven."
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "note": "Délka výseku poměrem 38 mil. / 4,5 mld. (assert, ~0,8 % délky) — je to skoro nic a má to tak vypadat.",
+   "diagram_generator": "simulace",
+   "diagram": "Tytéž malé planety přeškrtnuté a pod nimi osa 4,5 mld. let s nepatrným ambrovým výsekem na začátku: TENS OF MILLIONS OF YEARS.",
+   "pause": 0.8
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "note": "Navazuje na S40 ve stejném rámu.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): seznam běhů zmenšený vlevo nahoře s třetím řádkem ambrově; dráha X2 čárkovaně, štítek 4.5 BILLION YEARS.",
+   "pause": 0.6
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "note": "Simulované dráhy čárkovaně (model), skutečné plně. Kandidát na ANIMACI (simulované dráhy postupně dorůstají).",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): kolem šesti skutečných drah (ztlumeně) přibydou simulované dráhy tyrkysově čárkovaně: přísluní daleko od Neptunu, štítky LIFTED, TILTED.",
+   "anim": "animace"
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "note": "Fajfka = „model vyrobil podobnou dráhu“, ne „planeta potvrzena“.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): šest skutečných drah s ambrovými fajfkami, Sedna zvýrazněná; štítek 11 OF 11 EXTREME OBJECTS.",
+   "pause": 0.8
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "note": "VÝZVA k odběru za touto scénou (~6:10, po hlavním výsledku studie). Levý dolní roh prázdný v S46 a S47.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3) ztlumeně, nahoře čárkovaná X2 a od ní tři čáry ke štítkům LIFTED ORBITS · TILTED ORBITS · SEDNA-LIKE ORBITS.",
+   "pause": 2.6,
+   "vyzva": true
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "note": "Otázka „proč ji nikdo nevyfotil?“. Původně SDXL; dvě kola zamítnuta (1: světlý rám a postavy lidí na ledovém tělese, 2: jasně viditelná velká planeta nad krajinou — tvrdila opak scény). Model funkci netrefil dvakrát → kresba. Výsledkem video NEMÁ žádnou SDXL scénu. Levý dolní roh VYZVA_ROH prázdný (výzva za S46 přejíždí přes začátek).",
+   "pause": 0.6,
+   "diagram_generator": "tma",
+   "diagram": "Hledáček (rohové značky) nad tmavým hvězdným polem, uprostřed prázdný čárkovaný kruh s ambrovým otazníkem. Nadpis WHY HAS NOBODY PHOTOGRAPHED IT?"
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "note": "1/200² = 1/40 000 (assert). Pás jasu se nekreslí poměrem ploch (nebyl by vidět), číslo nese štítek.",
+   "diagram_generator": "tma",
+   "diagram": "Slunce vlevo, dva body: EARTH s plným kolečkem světla a 200 × se stejným kolečkem ztlumeným na 1/40,000 (sloupec jasu jako číslo).",
+   "pause": 0.6
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "note": "2² · 2² = 16 (assert). Šipky světla: od Slunce k planetě a od planety k nám.",
+   "diagram_generator": "tma",
+   "diagram": "Planeta ve vzdálenosti d a 2d; světlo tam (1/4) a zpět (1/4) → 1/16. Šipky TAM a ZPĚT."
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "note": "(200/30)⁴ = 1 975 ≈ 2 000 (assert). X2 čárkovaně, velikost z hmotnosti 2 M⊕ proti Neptunu 17 M⊕.",
+   "diagram_generator": "tma",
+   "diagram": "Neptun přenesený na 200 au, štítek 2,000 × FAINTER; vedle čárkovaná X2 menší než Neptun."
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "note": "Konec bloku.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): dráha X2 čárkovaně, na ní několik prázdných koleček s otazníky (možné polohy) a štítek POSITION UNKNOWN; pomalá tečka.",
+   "pause": 2.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S52",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S52.png",
+   "note": "Začátek bloku výhrad; studie je model.",
+   "diagram_generator": "opatrnost",
+   "diagram": "Dvě karty: SIMULATION (monitor) ≠ OBSERVATION (dalekohled)."
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "note": "Míra jistoty přesně jako ve scénáři: „could“ ano, „does“ neví se.",
+   "diagram_generator": "opatrnost",
+   "diagram": "Dva řádky: COULD SHAPE THE ORBITS ✓ / DOES ? (otazník ambrově).",
+   "pause": 0.6
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "note": "Studie: rozložení velkých poloos nesedí (p < 0,1 %), modely dávají málo objektů na velkých drahách. Bez čísel na ose — schéma, ne data.",
+   "diagram_generator": "opatrnost",
+   "diagram": "Schematický sloupcový graf počtu objektů podle velikosti dráhy: DARK ENERGY SURVEY vs MODELS, u největších drah sloupce modelu nižší. Štítek SCHEMATIC.",
+   "pause": 0.6
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "note": "„fit the models without the planet too“ — ne „just as well“ (scénář 0.2).",
+   "diagram_generator": "opatrnost",
+   "diagram": "Dvě krabice modelů: WITH PLANET ✓ a WITHOUT PLANET ✓ nad týmiž daty; dole SO THESE MATCHES PROVE NOTHING.",
+   "pause": 0.6
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "note": "Výběrový efekt pozorování.",
+   "diagram_generator": "opatrnost",
+   "diagram": "Obloha z výseků pozorování (kde se dívaly dalekohledy), objekty jen jasné a jen ve výsecích; ostatní místa prázdná a ztlumená.",
+   "pause": 0.6
+  },
+  {
+   "id": "S57",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S57.png",
+   "note": "Konec bloku výhrad.",
+   "diagram_generator": "opatrnost",
+   "diagram": "Jedenáct drobných drah a dvě možnosti: A PATTERN? / OUR OWN SEARCH?",
+   "pause": 2.4
+  },
+  {
+   "id": "S58",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "note": "TÝŽ snímek a grade jako S18 (callback „same astronomer“ chystá S64).",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Urbain Le Verrier",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84,
+     "popisek": "URBAIN LE VERRIER"
+    }
+   }
+  },
+  {
+   "id": "S59",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S59.png",
+   "note": "Stočení v obraze ZVĚTŠENÉ (skutečně 43″ za století navíc), štítek NOT TO SCALE. Kandidát na ANIMACI (dráha se pomalu otáčí).",
+   "diagram_generator": "vulkan",
+   "diagram": "Slunce a Merkurova dráha, několik ztlumených kopií natočených postupně (rozeta stočení přísluní), štítek A LITTLE TOO FAST.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "note": "Vulkán čárkovaně = hypotéza (konvence), jméno poprvé.",
+   "diagram_generator": "vulkan",
+   "diagram": "Slunce, Merkurova dráha, uvnitř čárkovaná planeta VULCAN · 1859."
+  },
+  {
+   "id": "S61",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S61.png",
+   "note": "Kreslené, ne archiv: hledání na snímcích by vyžadovalo konkrétní expedici, kterou scénář nejmenuje.",
+   "diagram_generator": "vulkan",
+   "diagram": "Zatmění Slunce (černý kotouč s korónou) a kolem něj hledací kroužky s otazníky; štítek DECADES OF ECLIPSES."
+  },
+  {
+   "id": "S62",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "note": "Portrét (Schmutzer 1921, PD). PICK OVĚŘIT NA STAŽENÉM SNÍMKU. Snímek je z roku 1921, popisek datuje teorii, ne fotku.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Albert Einstein 1921",
+    "pick": 1,
+    "grade": {
+     "fit": 0.84,
+     "popisek": "ALBERT EINSTEIN · GENERAL RELATIVITY, 1915"
+    }
+   }
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "note": "Škrtá se Vulkán celý — tady to platí doslova (neexistuje).",
+   "diagram_generator": "vulkan",
+   "diagram": "Čárkovaný VULCAN přeškrtnutý, Merkurova dráha plná; štítek THE GAP WAS IN OUR THEORY OF GRAVITY.",
+   "pause": 1.6
+  },
+  {
+   "id": "S64",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S64.png",
+   "note": "Výplata S06: stejné souřadnice, pravý kruh teď dostal jméno.",
+   "diagram_generator": "vulkan",
+   "diagram": "PÁTEŘ 4 `dva_osudy()` na souřadnicích S06: nahoře LE VERRIER · SAME METHOD, vlevo NEPTUNE (FOUND), vpravo čárkovaný VULCAN přeškrtnutý (NEVER EXISTED).",
+   "pause": 0.6,
+   "vycet": 0.3
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "note": "Hlavní otázka videa.",
+   "diagram_generator": "vulkan",
+   "diagram": "PÁTEŘ 4: mezi Neptunem a Vulkánem čárkovaná PLANET X2 ambrově s otazníkem; nadpis A NEW NEPTUNE, OR A NEW VULCAN?",
+   "pause": 3.0
+  },
+  {
+   "id": "S66",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S66.png",
+   "note": "NOIRLab „Night Light“ (iotw2229a), CC BY 4.0 — atribuce povinná. Dotaz zúžen na ID snímku: obecný dotaz „Vera C. Rubin Observatory“ vrátil mezi dvěma voláními jiné pořadí (render z 2013 místo fotky).",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Vera C. Rubin Observatory iotw2229a",
+    "pick": 0,
+    "grade": {
+     "fit": 0.9,
+     "popisek": "VERA C. RUBIN OBSERVATORY · CHILE"
+    }
+   }
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "note": "Bez čísel (scénář 0.3 je škrtl). Poměr teček jen ilustrativní, štítek nic nekvantifikuje.",
+   "diagram_generator": "zaver",
+   "diagram": "Dva výřezy téhož kusu oblohy: EARLIER SURVEYS (pár teček) a RUBIN (mnohem víc slabých teček).",
+   "pause": 0.6
+  },
+  {
+   "id": "S68",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S68.png",
+   "note": "Poslední výskyt páteře 3.",
+   "diagram_generator": "drahy",
+   "diagram": "ÚROVEŇ B (`uroven_b()`, páteř 3): nové dráhy tyrkysově a čárkovaná X2; ambrově FINGERPRINTS?; drobný kroužek na dráze X2 (RUBIN MIGHT SEE IT).",
+   "pause": 0.6
+  },
+  {
+   "id": "S69",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S69.png",
+   "note": "Obě možnosti rovnocenné, ani jedna ambrově.",
+   "diagram_generator": "zaver",
+   "diagram": "PÁTEŘ 4 bez Le Verriera: X2 se rozdvojí — vlevo plná (REAL), vpravo čárkovaná přeškrtnutá vedle Vulkánu; štítek EITHER WAY, WE LEARN.",
+   "pause": 1.0
+  },
+  {
+   "id": "S70",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S70.png",
+   "note": "Výplata S01. Poslední ~20 s: nad ZAVER_Y nic (assert `pod_zaverem`), ať se vejde dlaždice a kolečko odběru.",
+   "diagram_generator": "zaver",
+   "diagram": "PÁTEŘ 1 `rada()` na souřadnicích S01: osm planet a deváté čárkované místo s otazníkem; nadpis EIGHT PLANETS, OR ONE MORE? Všechno pod ZAVER_Y.",
+   "pause": 2.0
+  },
+  {
+   "id": "S71",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S71.png",
+   "note": "Otázka do komentářů (docs/cta.md). Závěrečná obrazovka nahoře: nic nad ZAVER_Y.",
+   "diagram_generator": "zaver",
+   "diagram": "Karta otázky dole: IF RUBIN FINDS NOTHING… a dvě možnosti DEAD / BETTER HIDDEN; horní polovina prázdná."
+  }
+ ]
+}

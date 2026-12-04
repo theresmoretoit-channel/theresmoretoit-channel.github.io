@@ -1,0 +1,734 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese paradox, ne atmosféru: oznámení o zrychlení vedle okna, které se točí. Žádné SDXL. PÁTEŘ 2 = okno() na pevných souřadnicích OKNO (obecný správce souborů se záhlavím Windows: vpravo _ □ ×, žádné puntíky macOS). Text na kartě BEZ uvozovek — „substantially faster“ je souhrn (fact check S01 ⚠️), ne citace. ANIMACE: v okně se točí kolečko načítání, karta naskočí na „substantially faster“.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo páteřní okno se složkami, uprostřed obsahu kolečko načítání. Vpravo karta zprávy: NOVEMBER 2026 / MICROSOFT: FILE EXPLORER IS NOW SUBSTANTIALLY FASTER.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Totéž okno, tři příznaky. Pauza 0,5: S03 začíná „And the fix?“ (spojka).",
+      "diagram_generator": "uvod",
+      "diagram": "Páteřní okno; kolem něj tři štítky se značkou: FREEZING (zamrzlý kurzor), LAGGING (rozmazané kliknutí), ENDLESS LOADING (kolečko).",
+      "pause": 0.5
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "PÁTEŘ 1 se zavádí: vlakno() = UI vlákno jako jediná vodorovná dráha na VLAKNO_Y, vlevo vstup (kurzor = kliknutí), vpravo výstup (malá obrazovka = překreslení). Pod ní na VLAKNO2_Y dráha BACKGROUND THREAD, ztlumená. Úloha = zaoblený blok; pomalá práce (síť, disk) = blok barvy CEKA s přesýpacími hodinami. Fact check S03: „work that MIGHT need the network or the disk“, ne „všechno“. ANIMACE: dva bloky CEKA (NETWORK CHECK, DISK CHECK) sjedou z horní dráhy na spodní na „moved off the thread“.",
+      "diagram_generator": "uvod",
+      "diagram": "Dráha UI THREAD s bloky CLICK, DRAW, NETWORK CHECK, DISK CHECK, CLICK. Pod ní dráha BACKGROUND THREAD. Nahoře ztlumeně THE FIX.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Beat nedůvěry. Stav PŘED opravou: oba bloky CEKA stojí na UI dráze, nad nimi ambrový otazník. Žádný další text než to, co říká hlas.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteřní dráha UI THREAD, bloky NETWORK CHECK a DISK CHECK na ní, ambrově zvýrazněné, nad nimi velký otazník. Popisek ON THE UI THREAD?",
+      "pause": 1.0
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Konkrétní případ z citace LeGrowa (S28): kontrola OneDrive drží vlákno, které kreslí okno. Mrak = motiv mrak(), obecný, NE logo OneDrive. Šipka míří od okna k mraku (okno se ptá), hodiny na dráze.",
+      "diagram_generator": "uvod",
+      "diagram": "Nahoře páteřní okno, u jednoho souboru otazník a tenká čára k mraku vpravo (IS IT ON ONEDRIVE?). Dole páteřní dráha, blok CEKA s mrakem drží celou dráhu; popisek THE THREAD THAT DRAWS THE WINDOW AND ANSWERS YOUR CLICKS."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Uživatel: není to video o Windows, ale o principu návrhu. Proto žádné okno Windows: otevřená učebnice GUI programování, kapitola 1. Obecná, bez názvu skutečné knihy.",
+      "diagram_generator": "uvod",
+      "diagram": "Otevřená kniha, na levé straně CHAPTER 1, na pravé jedno pravidlo velkým písmem DON'T BLOCK THE UI THREAD. Pod knihou ONE OF THE FIRST RULES.",
+      "pause": 0.6
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Dvě otázky videa = osnova. První ambrově (teď o ní je řeč), druhá ztlumeně (přijde v S21). Konec úvodního bloku.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě karty pod sebou: HOW DOES THIS HAPPEN IN 2026? a ztlumeně WHY ISN'T „JUST USE ANOTHER THREAD“ ENOUGH?",
+      "pause": 2.4
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Základ výkladu: páteřní dráha poprvé celá a v klidu. Uživatel ve zpětné vazbě: divák musí vidět, že JEDNO vlákno přijímá kliky, kreslí okno i čeká.",
+      "diagram_generator": "vlakno",
+      "diagram": "Páteřní dráha UI THREAD přes celou šířku, vlevo kurzor, vpravo obrazovka. Popisek ONE MAIN THREAD FOR THE USER INTERFACE."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Čtyři druhy práce na téže dráze. Text jen z hlasu.",
+      "diagram_generator": "vlakno",
+      "diagram": "Páteřní dráha, na ní za sebou bloky MOUSE, KEYBOARD, WINDOW EVENTS, REDRAW; šipka od posledního k obrazovce vpravo."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Jedno kliknutí od začátku do konce. ANIMACE: klik na složku v malém okně → blok CLICK jede po dráze → OPEN FOLDER → SHOW CONTENTS → okno ukáže obsah → READY.",
+      "diagram_generator": "vlakno",
+      "diagram": "Nahoře zmenšené páteřní okno, kurzor na složce. Dole páteřní dráha s bloky CLICK → OPEN FOLDER → SHOW CONTENTS → READY, ambrový je ten, který se právě zpracovává.",
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "„One thing at a time“: jediné místo zpracování na dráze, ostatní bloky čekají ve frontě.",
+      "diagram_generator": "vlakno",
+      "diagram": "Páteřní dráha, na ní jedno ambrové okénko zpracování s jedním blokem uvnitř, ostatní bloky ve frontě vlevo. Popisek ONE THING AT A TIME.",
+      "pause": 0.5
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Pomalá práce v čele dráhy. ANIMACE: blok CEKA vjede do okénka zpracování a zůstane, za ním se hromadí kliky; okno nahoře se nehýbe.",
+      "diagram_generator": "vlakno",
+      "diagram": "Páteřní dráha, v okénku zpracování blok CEKA s hodinami (WAITING), za ním fronta CLICK bloků. Nahoře páteřní okno beze změny, popisek STILL THERE, NOT REACTING.",
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Beat rozdělený na čtyři scény po poslechu draftu 1: s `vycet` Kokoro zadrhl „kli…k“, bez něj slil čtyři věty do 3 s bez mezer. Jeden obraz, mění se jen počet kliknutí a popisek (vzor S02 ze staršího videa). `naveti` „You click. Nothing happens.“ se uřízlo uvnitř „happens“ (poslech draftu 2: „hapns pns“), proto totéž návětí jako S13b.",
+      "diagram_generator": "vlakno",
+      "diagram": "Velké páteřní okno, kurzor nad složkou s kroužkem kliknutí, vpravo blok CEKA a kliky ve frontě. Kurzor kliknul, ve frontě CLICK 1.",
+      "pause": 0.45,
+      "naveti": "The window is still there, but it stops reacting."
+    },
+    {
+      "id": "S13b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13b.png",
+      "note": "Beat rozdělený na čtyři scény po poslechu draftu 1: s `vycet` Kokoro zadrhl „kli…k“, bez něj slil čtyři věty do 3 s bez mezer. Jeden obraz, mění se jen počet kliknutí a popisek (vzor S02 ze staršího videa). `naveti` otestováno whisperem (návětí končící krátkou větou se uřízlo pozdě a „you click“ zůstalo ve zvuku; S13d bez návětí = „It's still nothing, eh?“).",
+      "diagram_generator": "vlakno",
+      "diagram": "Velké páteřní okno, kurzor nad složkou s kroužkem kliknutí, vpravo blok CEKA a kliky ve frontě. Totéž + NOTHING HAPPENS.",
+      "pause": 0.6,
+      "naveti": "The window is still there, but it stops reacting."
+    },
+    {
+      "id": "S13c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13c.png",
+      "note": "Beat rozdělený na čtyři scény po poslechu draftu 1: s `vycet` Kokoro zadrhl „kli…k“, bez něj slil čtyři věty do 3 s bez mezer. Jeden obraz, mění se jen počet kliknutí a popisek (vzor S02 ze staršího videa). `naveti` „You click. Nothing happens.“ se uřízlo uvnitř „happens“ (poslech draftu 2: „hapns pns“), proto totéž návětí jako S13b.",
+      "diagram_generator": "vlakno",
+      "diagram": "Velké páteřní okno, kurzor nad složkou s kroužkem kliknutí, vpravo blok CEKA a kliky ve frontě. Druhé kliknutí, ve frontě CLICK 2, NOTHING HAPPENS.",
+      "pause": 0.45,
+      "naveti": "The window is still there, but it stops reacting."
+    },
+    {
+      "id": "S13d",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13d.png",
+      "note": "Beat rozdělený na čtyři scény po poslechu draftu 1: s `vycet` Kokoro zadrhl „kli…k“, bez něj slil čtyři věty do 3 s bez mezer. Jeden obraz, mění se jen počet kliknutí a popisek (vzor S02 ze staršího videa). `naveti` otestováno whisperem (návětí končící krátkou větou se uřízlo pozdě a „you click“ zůstalo ve zvuku; S13d bez návětí = „It's still nothing, eh?“).",
+      "diagram_generator": "vlakno",
+      "diagram": "Velké páteřní okno, kurzor nad složkou s kroužkem kliknutí, vpravo blok CEKA a kliky ve frontě. Totéž, popisek STILL NOTHING.",
+      "pause": 0.5,
+      "naveti": "So you click again, and you wait."
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Fact check S14 ✅: DWM po ~5 s bez zpracování zpráv přidá do záhlaví „(Not Responding)“ a okno zbělá (ghost). „About“ = časový limit se může měnit. ANIMACE: kruhový časovač se plní do ≈5 s, pak se v záhlaví objeví (Not Responding) a obsah okna zesvětlí.",
+      "diagram_generator": "vlakno",
+      "diagram": "Páteřní okno, záhlaví se jménem složky, vedle kruhový časovač ≈ 5 s. Po naplnění záhlaví: Documents (Not Responding), obsah okna zbledlý.",
+      "anim": "animace"
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Tři ukazatele: procesor skoro nečinný, SSD v pořádku, jediné vlákno čeká. Je to ilustrace, ne měření (fact check S15) — proto bez čísel.",
+      "diagram_generator": "vlakno",
+      "diagram": "Tři svislé ukazatele vedle sebe: CPU (nízký sloupec, ALMOST IDLE), SSD (fajfka, FINE), UI THREAD (ambrové přesýpací hodiny, BUSY WAITING).",
+      "pause": 1.0
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Pravidlo jako deska. VÝZVA K ODBĚRU za touto scénou: bez svgkit.title(), levý dolní roh (x < 563, y > 1080) prázdný i v následující scéně po dobu ~4 s.",
+      "diagram_generator": "vlakno",
+      "diagram": "Uprostřed nahoře velké pravidlo NEVER MAKE THE UI THREAD WAIT FOR ANYTHING THAT MIGHT BE SLOW. Pod ním páteřní dráha bez jediného bloku CEKA.",
+      "pause": 1.4,
+      "vyzva": true
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Výčet čtyř pomalých věcí, `vycet`. Začátek scény překrývá výzva k odběru z S16: levý dolní roh prázdný. ANIMACE: čtyři bloky CEKA se objeví na UI dráze jeden po druhém s výčtem a na „belongs somewhere else“ sjedou na spodní dráhu (BACKGROUND THREAD · ASYNC CALL).",
+      "diagram_generator": "vlakno",
+      "diagram": "Páteřní dráha UI THREAD a pod ní BACKGROUND THREAD · ASYNC CALL. Bloky SLOW DISK, NETWORK DRIVE, REMOTE SERVER, LARGE CALCULATION skončí na spodní dráze.",
+      "anim": "animace",
+      "vycet": 0.3
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Fact check S18 ⚠️ ponecháno záměrně (uživatel). Jen názvy jako text, žádná loga. U všech tří týž malý znak pravidla = zmenšená dráha bez bloku CEKA.",
+      "diagram_generator": "vlakno",
+      "diagram": "Tři štítky vedle sebe: C++ BUILDER, QT, ANDROID; pod každým stejná malá ikonka dráhy s fajfkou. Popisek SAME RULE, EARLY ON.",
+      "pause": 0.6
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Fact check S19 ✅: ANR po ~5 s bez reakce na vstup, dialog nabídne zavřít. Dialog obecný (text dle Androidu: „isn't responding“, Close app / Wait), bez loga. Pauza 0,5: S20 začíná „Because“. ANIMACE: dotek na displeji, časovač ≈5 s, pak dialog.",
+      "diagram_generator": "vlakno",
+      "diagram": "Obrys telefonu, prst na displeji, časovač ≈ 5 s. Dialog: APP ISN'T RESPONDING s tlačítky CLOSE APP a WAIT, CLOSE APP ambrově.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Pohled uživatele: důležitost práce za oknem není vidět. Konec bloku o UI vlákně.",
+      "diagram_generator": "vlakno",
+      "diagram": "Kurzor, kliknutí, okno bez reakce. Za oknem ztlumeně velká karta IMPORTANT WORK, kterou uživatel nevidí. Popisek A CLICK THAT DOES NOTHING FEELS BROKEN.",
+      "pause": 2.4
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Naivní řešení jako otázka: všechny bloky CEKA na spodní dráze, nad tím otazník. Pauza 0,6: S22 začíná „Because“ jako odpověď.",
+      "diagram_generator": "predani",
+      "diagram": "Páteřní dráhy, všechny bloky CEKA na BACKGROUND THREAD, UI dráha prázdná. Nahoře JUST USE ANOTHER THREAD?",
+      "pause": 0.6
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Uživatel: animace s požadavkem a odpovědí. Kresba nesmí tvrdit, že pozadí kreslí do okna: přímá šipka pozadí → okno je přeškrtnutá, platná cesta vede přes UI dráhu (HAND BACK). Pauza 0,5: S23 „And by the time“. ANIMACE: blok na pozadí doběhne a změní se v RESULT, zkusí přímo do okna (křížek), pak jede nahoru na UI dráhu a teprve ta překreslí okno.",
+      "diagram_generator": "predani",
+      "diagram": "Nahoře zmenšené páteřní okno, pod ním obě dráhy. Na spodní blok RESULT, přeškrtnutá šipka přímo do okna, platná šipka nahoru na UI dráhu s popiskem HAND IT BACK.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Zastaralá odpověď. ANIMACE: okno ukazuje složku PHOTOS, požadavek odjede na pozadí, uživatel klikne na WORK, okno ukáže WORK; odpověď pro PHOTOS dojede, UI dráha ji porovná (STILL PHOTOS? NO) a odhodí do koše.",
+      "diagram_generator": "predani",
+      "diagram": "Okno s cestou WORK, vedle něj dorazivší blok ANSWER FOR PHOTOS, porovnání STILL PHOTOS? — NO, šipka do koše THROW IT AWAY.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Výčet tří věcí, `vycet`. Zástupné tvary jsou obecné. ANIMACE: na každou položku výčtu se v okně objeví ta věc.",
+      "diagram_generator": "predani",
+      "diagram": "Páteřní okno: šedé zástupné řádky souborů (PLACEHOLDER), kolečko (SPINNER), u okna malé menu s položkou Loading…",
+      "anim": "animace",
+      "vycet": 0.3
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "MOTIV mezera(): časová osa REQUEST ●——● ANSWER, mezera mezi nimi ambrově = to těžké. Vrací se v S26 a S34. Konec bloku.",
+      "diagram_generator": "predani",
+      "diagram": "Vodorovná osa času: vlevo REQUEST, vpravo ANSWER, úsek mezi nimi ambrově se štítkem YOU DON'T KNOW YET. Nad tím ztlumeně MOVING THE WORK: EASY, ambrově DESIGNING FOR THIS: HARD.",
+      "pause": 2.4
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Most k Exploreru: tatáž mezera, do ní malé okno.",
+      "diagram_generator": "predani",
+      "diagram": "Motiv mezera() zmenšený, do ambrového úseku vsazené malé páteřní okno. Popisek THAT'S WHERE FILE EXPLORER STRUGGLED.",
+      "pause": 1.0
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Jmenovka bez fotky: volný portrét není a scéna ho nepotřebuje. Zdroj = Ignite 2026, session BRK396, oficiální přepis.",
+      "diagram_generator": "explorer",
+      "diagram": "Karta jmenovky: IAN LEGROW / CORPORATE VICE PRESIDENT, CORE OS, MICROSOFT / Q&A, MICROSOFT IGNITE 2026.",
+      "pause": 0.6
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Doslovná citace z oficiálního přepisu BRK396, slovo od slova jako ve scénáři. Pod ní atribuce. Malý soubor + mrak jako ilustrace otázky.",
+      "diagram_generator": "explorer",
+      "diagram": "Citát: “OH, IS THAT ONEDRIVE FILE AVAILABLE OR NOT? I'LL DO A NETWORK CHECK.” — IAN LEGROW. Vedle malá ikona souboru s otazníkem a mrak."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Obyčejná složka, část souborů jen v cloudu (ikona mráčku). Text jen z hlasu.",
+      "diagram_generator": "explorer",
+      "diagram": "Páteřní okno se seznamem souborů, u tří z nich ikonka mráčku. Popisek SOME FILES MAY ONLY EXIST IN THE CLOUD."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Podmínka „IF that check runs on the UI thread“ — kresba ukazuje ten případ, ne tvrzení, že každá kontrola tak běžela. ANIMACE: dotaz odjede z UI dráhy k mraku, pomalé pulsy po čáře, okno zešedne, dokud odpověď nepřijde.",
+      "diagram_generator": "explorer",
+      "diagram": "Okno nahoře, mrak vpravo, UI dráha s blokem NETWORK CHECK (CEKA) spojeným čárou s mrakem. Okno ztlumené, popisek THE WHOLE WINDOW WAITS.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "LeGrowův výčet, bez dalších příkladů, které neřekl.",
+      "diagram_generator": "explorer",
+      "diagram": "UI dráha se třemi bloky CEKA: NETWORK CHECK, DISK CHECK, OTHER STORAGE / NETWORK OPERATIONS.",
+      "pause": 0.8
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Uživatel: nejsilnější vizuální sekvence. PÁTEŘ 3 = menu() na pevných souřadnicích MENU (S32–S34, S52, S57). Čtyři položky Loading… = čtyřikrát „loading“ v citaci (assert). ANIMACE: pravý klik, menu se rozbalí, čtyři položky Loading… s tečkami, od nich čárky k mraku.",
+      "diagram_generator": "explorer",
+      "diagram": "Kurzor, pod ním kontextové menu: OPEN, COPY, RENAME a čtyři položky Loading…, tenké čáry k mraku vpravo.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Fact check S33 ⚠️: popis Windows Latest, proto malá atribuce v obraze. ANIMACE: položky Loading… se jedna po druhé doplní, menu roste a posouvá se pod nehybným kurzorem; ve chvíli kliku je pod kurzorem jiná položka (ambrově s křížkem).",
+      "diagram_generator": "explorer",
+      "diagram": "Menu po doplnění delší, kurzor na místě, pod ním jiná položka, než na kterou mířil, s křížkem. Drobně AS DESCRIBED BY WINDOWS LATEST.",
+      "anim": "animace"
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Callback S25: tatáž mezera() a do ní menu. Divák má poznat „to těžké z předchozího“.",
+      "diagram_generator": "explorer",
+      "diagram": "Motiv mezera(): vlevo MENU SHOWN, vpravo CONTENTS KNOWN, v ambrovém úseku malé menu s Loading…",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Pointa bloku dvěma slovy. Konec bloku.",
+      "diagram_generator": "explorer",
+      "diagram": "Zmenšené menu s chybným kliknutím, vedle dva řádky: NOT JUST SLOW (ztlumeně), UNPLEASANT TO USE (ambrově).",
+      "pause": 2.6
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "„Hygiene sweep“ = slova LeGrowa. ANIMACE: na UI dráze víc bloků CEKA, vlna zleva doprava je smete na několik spodních drah (SEPARATE THREADS).",
+      "diagram_generator": "oprava",
+      "diagram": "UI dráha čistá, pod ní tři tenké dráhy SEPARATE THREADS s bloky NETWORK a DISK. Nahoře HYGIENE SWEEP.",
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Uživatel: 80 % jasně jako ODSTRANĚNÉ PŘÍČINY, ne zrychlení. ZV storyboard: deset bloků je VIZUÁLNÍ PŘEVOD PROCENTA, ne inventář — bloky jsou stejné a bez jmen, žádné pojmenované závady; nad řadou drobně = 100 %. Osm zmizí (assert 10 a 8). Atribuce MICROSOFT SAYS. ANIMACE: osm bloků se rozplyne, dva zůstanou.",
+      "diagram_generator": "oprava",
+      "diagram": "Řada deseti stejných bezejmenných bloků (celek = všechny příčiny zasekávání), osm se rozplyne, dva zůstanou. Popisek ≈ 80 % OF THE HANG-CAUSING THINGS — GONE / MICROSOFT SAYS.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Dvě čtení vedle sebe. Špatné čtení přeškrtnuté text_skrtnuty() (je to opravdu neplatné), správné ambrově s týmiž deseti bloky jako S37.",
+      "diagram_generator": "oprava",
+      "diagram": "Vlevo ztlumeně přeškrtnuto 80 % FASTER. Vpravo ambrově 80 % OF THE CAUSES OF HANGS — GONE a pod tím řada deseti bloků (8 pryč, 2 zbývají).",
+      "pause": 0.5
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Fact check S39 ❌ opraveno: „nobody outside Microsoft has measured“. Prázdný čárkovaný ukazatel = konvence: čárkovaně = to, co zatím neexistuje.",
+      "diagram_generator": "oprava",
+      "diagram": "Vlevo dva zbylé bloky HANG CAUSE se štítkem SOME HANGS REMAIN. Vpravo prázdný čárkovaný ukazatel INDEPENDENT MEASUREMENT: NOT YET.",
+      "pause": 1.4
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Dvě krátké věty „Not a new…“ = `vycet`. Konec bloku o opravě.",
+      "diagram_generator": "oprava",
+      "diagram": "Tři karty: NEW RENDERING ENGINE a NEW FILE SYSTEM ztlumeně (NOT), třetí ambrově MOVING SLOW WORK OFF THE UI THREAD se zmenšenou dráhou.",
+      "pause": 2.4,
+      "vycet": 0.3
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Otázka; pauza 0,5, protože hlas končí dvojtečkou a S42 je citace.",
+      "diagram_generator": "dluh",
+      "diagram": "UI dráha plná bloků CEKA, nad ní HOW DID IT GET THERE?",
+      "pause": 0.5
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Doslovná citace LeGrowa z BRK396. Text stojí, hýbe se jen kresba. ANIMACE: pod citací na UI dráhu přibývají bloky jeden po druhém během věty.",
+      "diagram_generator": "dluh",
+      "diagram": "Citát: “WHAT HAPPENED OVER TIME WAS THINGS GOT ADDED TO THE UI THREAD THAT SHOULDN'T HAVE BEEN THERE.” — IAN LEGROW. Pod ním UI dráha, na které přibývají bloky.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "„Nobody decided“ = na časové ose není žádný bod rozhodnutí, jen drobné přírůstky.",
+      "diagram_generator": "dluh",
+      "diagram": "Časová osa s mnoha drobnými přírůstky. Nahoře OVER TIME. Ztlumeně prázdný čárkovaný rámeček NO SINGLE DECISION.",
+      "pause": 0.8
+    },
+    {
+      "id": "S43b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43b.png",
+      "note": "Zostření paradoxu po poslechu draftu (uživatel 2026-11-30): zkušená a bohatá firma pravidlo nezapomněla, odplula od něj po přírůstcích. ANIMACE: odbočující schodovitá cesta s bloky CEKA přibývá během „one small addition at a time“.",
+      "diagram_generator": "dluh",
+      "diagram": "Nahoře DRIFTED AWAY FROM THE RULE. Rovná čárkovaná ambrová linka = pravidlo NEVER MAKE THE UI THREAD WAIT; od ní se schodovitě odklání plná cesta, na každém schodu malý cihlový blok s přesýpacími hodinami. Dole ONE SMALL ADDITION AT A TIME.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S44",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S44.png",
+      "note": "Atmosférický předěl po šesti minutách diagramů. Ne S01, ne konkrétní objekt; obrazovky prázdné nebo odvrácené, žádné UI.",
+      "prompt": "a dim office corner where desks from different decades stand side by side, a beige CRT computer, a later grey tower, a modern laptop, stacks of floppy disks and manuals, screens dark or turned away, quiet, no people",
+      "pause": 0.8
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Šest věcí, se kterými Explorer pracuje — přesně výčet z hlasu.",
+      "diagram_generator": "dluh",
+      "diagram": "Uprostřed zmenšené páteřní okno, kolem něj šest satelitů spojených čarou: NETWORK LOCATIONS, CLOUD STORAGE, PREVIEWS, FILE DETAILS, CONTEXT MENUS, OTHER PARTS OF WINDOWS."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "S46–S48 jsou OBECNÝ popis stárnutí softwaru, ne doložená historie Exploreru (scénář: „probably looked harmless“). Proto obecné komponenty A, B, C…, žádné názvy částí Windows.",
+      "diagram_generator": "dluh",
+      "diagram": "Řada malých postav, každá přidává jeden blok do stavby. U bloků ztlumeně LOOKED HARMLESS."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Tři kroky výčtu, `vycet` (věty po 4–5 slovech). Komponenta s deseti úkoly: assert 10.",
+      "diagram_generator": "dluh",
+      "diagram": "Tři panely: A SHORTCUT (zkratka přes roh), A PERMANENT DEPENDENCY (spojení se zámkem), TEN UNRELATED JOBS (jeden blok s deseti štítky).",
+      "vycet": 0.3
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Řetěz volání, obecné komponenty. ANIMACE: volání jede z UI dráhy A → B → C → mrak; poslední čeká (hodiny), čekání se šíří zpět a UI dráha se zastaví.",
+      "diagram_generator": "dluh",
+      "diagram": "Vlevo UI dráha, z ní řetěz A → B → C → mrak. U mraku přesýpací hodiny, popisek AN INNOCENT-LOOKING CALL.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S49",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S49.png",
+      "note": "„Nobody wants to risk touching it“: klidný obraz staré spleti. Konec bloku.",
+      "prompt": "a tangle of old cables and patch cords behind an open server cabinet, dusty, a single amber desk lamp in the background, quiet room, nobody there",
+      "pause": 2.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Fact check S50 ❌ opraveno: srpen 2021, Insider build 22000.132, PŘED vydáním (5. 10. 2021), mrzly SLOŽKY OneDrive. V obraze shrnutí BEZ uvozovek, ne citace. ZV storyboard: jeden příspěvek, ne souhrn hlášení → A TESTER REPORTED.",
+      "diagram_generator": "pokusy",
+      "diagram": "Karta příspěvku na fóru (obecná, bez loga): AUGUST 2021 · BEFORE WINDOWS 11 WAS RELEASED / A TESTER REPORTED: ONEDRIVE FOLDERS IN EXPLORER SLOW TO OPEN, SOMETIMES FROZE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Fact check S51: preloading jen TEST v Insideru (11/2025), do stabilní verze se nedostal; červen 2026 rychlejší spuštění (KB5095093). ZV storyboard: dvě NEZÁVISLÉ události, žádná společná šipka ani společný cíl — nemáme doklad, že druhá vyšla z první.",
+      "diagram_generator": "pokusy",
+      "diagram": "Časová osa se dvěma samostatnými značkami bez šipek mezi nimi: 2025 INSIDER TEST — BACKGROUND PRELOADING se štítkem TEST ONLY (čárkovaně) a JUNE 2026 FASTER LAUNCH — KB5095093.",
+      "pause": 0.5
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "ZV storyboard: S39 říká, že účinek opravy nikdo mimo Microsoft nezměřil, takže obraz NESMÍ tvrdit, že pravý klik pořád čeká. Kresba říká jen, že rychlejší spuštění a oprava menu jsou dvě různé věci. Menu = páteř 3.",
+      "diagram_generator": "pokusy",
+      "diagram": "Vlevo okno se značkou FASTER LAUNCH, vpravo páteřní menu (bez Loading…, bez mraku), mezi nimi velké ≠. Popisek FASTER LAUNCH ≠ FIXED CONTEXT MENU.",
+      "pause": 0.6
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Pointa: vypadat rychleji × opravit příčinu. VÝZVA K ODBĚRU za touto scénou: bez svgkit.title(), levý dolní roh (x < 563, y > 1080) prázdný i v následující scéně po dobu ~4 s.",
+      "diagram_generator": "pokusy",
+      "diagram": "Dvě karty: LOOK FASTER (ztlumeně, okno se zrychleným spuštěním) a FIX WHY IT GETS STUCK (ambrově, UI dráha bez bloku CEKA).",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Začátek překrývá výzva z S53: levý dolní roh prázdný. Explorer o OneDrive vědět smí.",
+      "diagram_generator": "cloud",
+      "diagram": "Okno vpravo nahoře, mrak vedle, tenká klidná čára mezi nimi. Popisek KNOWING ABOUT ONEDRIVE: FINE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Integrace = ikonka mráčku u souboru. Ambrová = o tomhle je řeč.",
+      "diagram_generator": "cloud",
+      "diagram": "Řádek souboru zvětšený, vedle něj ikonka mráčku. Popisek INTEGRATION."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Uživatel: závěrečný kontrast integrace a závislosti. Dvě vazby nad sebou: integrace (okno se ptá a jede dál) × závislost (odpověď okna visí na odpovědi mraku).",
+      "diagram_generator": "cloud",
+      "diagram": "Nahoře INTEGRATION: okno → mrak, okno dál reaguje. Dole DEPENDENCY: okno s hodinami čeká na mrak, ambrově.",
+      "pause": 1.0
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Správce souborů pracuje s cloudem (fajfka), ale otevřít složku a ukázat menu musí i bez něj (čárkovaná, přerušená čára k mraku).",
+      "diagram_generator": "cloud",
+      "diagram": "Okno a páteřní menu, mrak vpravo, čára k němu přerušená. Popisky OPEN A FOLDER ✓ a SHOW A MENU ✓ bez mraku."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Recept: zeptej se, nečekej. ANIMACE: dotaz odjede po spodní dráze k mraku, okno hned ukáže známé soubory, ikonky mráčků se doplní, až odpověď dorazí.",
+      "diagram_generator": "cloud",
+      "diagram": "Okno se soubory, u části z nich prázdná místa pro ikonky; spodní dráha s dotazem k mraku. Popisky SHOW WHAT YOU KNOW a FILL IN THE REST LATER.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Uživatel: ikona mraku smí přijít později, okno se zastavit nesmí. Dvě časové stopy. ANIMACE: okno naskočí hned, ikonky mráčků o chvilku později.",
+      "diagram_generator": "cloud",
+      "diagram": "Dvě vodorovné stopy: WINDOW (blok hned na začátku), CLOUD ICON (blok o kus dál). Popisek THE ICON CAN BE LATE. THE WINDOW SHOULDN'T.",
+      "pause": 2.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Pauza 0,5: S61 pokračuje touž myšlenkou. Neplatné vysvětlení přeškrtnuté text_skrtnuty().",
+      "diagram_generator": "zaver",
+      "diagram": "Ztlumeně přeškrtnuto: MICROSOFT DIDN'T KNOW HOW.",
+      "pause": 0.5
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Fact check S61: dokumentace scénář parafrázuje; V OBRAZE doslovná věta z Microsoft Learn (UWP, Keep the UI thread responsive): „Write event handlers to return quickly.“",
+      "diagram_generator": "zaver",
+      "diagram": "Tři prvky: WINDOWS, THE TOOLS, THE DOCUMENTATION; u dokumentace citace “WRITE EVENT HANDLERS TO RETURN QUICKLY.” — MICROSOFT LEARN.",
+      "pause": 0.6
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Pravidlo na začátku osy, s růstem software ho přestává hlídat (čára pravidla slábne).",
+      "diagram_generator": "zaver",
+      "diagram": "Časová osa: vlevo ambrová čára RULE, software doprava roste bloky, čára pravidla slábne. Popisek A BASIC RULE, NOT CONSISTENTLY ENFORCED.",
+      "pause": 1.0
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Brána na UI dráze: každá nová funkce musí projít kontrolou odezvy.",
+      "diagram_generator": "zaver",
+      "diagram": "Vlevo ztlumeně štítek ANNOUNCED AS AN IMPROVEMENT. Vpravo UI dráha s bránou RESPONSIVE? a bloky NEW FEATURE před ní, ambrově REQUIRED FOR EVERY NEW FEATURE."
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Fact check S64: rétorika; obecné panely, žádné logo Copilota.",
+      "diagram_generator": "zaver",
+      "diagram": "Tři ztlumené panely: ANOTHER ASSISTANT, ANOTHER RECOMMENDATION PANEL, ANOTHER REDESIGNED MENU.",
+      "pause": 0.6
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Opak S10–S14. ANIMACE: klik na složku, obsah naskočí hned; ztlumený přeškrtnutý ukazatel 3 S WAITING FOR THE NETWORK.",
+      "diagram_generator": "zaver",
+      "diagram": "Páteřní okno, kurzor na složce, obsah ukázaný hned. Vedle ztlumeně přeškrtnuto 3 SECONDS WAITING FOR THE NETWORK.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Fact check S66: „Microsoft says“, nasazení postupné. Čárkovaně = ještě se neví. ZÁVĚREČNÁ OBRAZOVKA: kreslit jen v dolní polovině (y > ZAVER_Y), horní polovina prázdná. Po draftu ověřit snímkem z draftu, ne jen zaver_check.",
+      "diagram_generator": "zaver",
+      "diagram": "Dole: fajfka MUCH OF IT DONE — MICROSOFT SAYS a vedle čárkovaný pruh REACHING EVERYONE: GRADUALLY.",
+      "pause": 1.0
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "VÝPLATA PÁTEŘE 1: tatáž brána jako v S63 a přes ni projde FEATURE #1 i FEATURE #100 stejně. Bez animace, protože scéna leží v posledních 20 s (poučení z 121). ZÁVĚREČNÁ OBRAZOVKA: kreslit jen v dolní polovině (y > ZAVER_Y), horní polovina prázdná. Po draftu ověřit snímkem z draftu, ne jen zaver_check.",
+      "diagram_generator": "zaver",
+      "diagram": "Dole zmenšená UI dráha s bránou RESPONSIVE?, za ní FEATURE #1 a FEATURE #100 obě s fajfkou. Popisek THE SAME RULES FOR THE HUNDREDTH FEATURE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Otázka do komentářů v obraze, ať ji divák přečte. ZÁVĚREČNÁ OBRAZOVKA: kreslit jen v dolní polovině (y > ZAVER_Y), horní polovina prázdná. Po draftu ověřit snímkem z draftu, ne jen zaver_check.",
+      "diagram_generator": "zaver",
+      "diagram": "Dole malé přesýpací hodiny a dvouřádkově WHICH PROGRAM STILL FREEZES WHEN IT SHOULDN'T? / WHAT DO YOU THINK IT'S WAITING FOR?"
+    }
+  ]
+}

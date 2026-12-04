@@ -1,0 +1,581 @@
+{
+  "total": 604.311,
+  "scenes": [
+    {
+      "id": "S01",
+      "start": 0.15,
+      "speech_end": 9.987,
+      "end": 10.587,
+      "dur": 10.437,
+      "text": "In November 2026, Microsoft had some good news for Windows 11 users. File Explorer, it said, had become substantially faster."
+    },
+    {
+      "id": "S02",
+      "start": 10.587,
+      "speech_end": 16.795,
+      "end": 17.295,
+      "dur": 6.708,
+      "text": "The company had finally found out why it kept freezing, lagging, and showing endless loading indicators."
+    },
+    {
+      "id": "S03",
+      "start": 17.295,
+      "speech_end": 24.763,
+      "end": 25.563,
+      "dur": 8.269,
+      "text": "And the fix? A lot of the work that might need the network or the disk was moved off the thread that runs the user interface."
+    },
+    {
+      "id": "S04",
+      "start": 25.563,
+      "speech_end": 28.635,
+      "end": 29.635,
+      "dur": 4.072,
+      "text": "Wait. They were running those on the user interface thread?"
+    },
+    {
+      "id": "S05",
+      "start": 29.635,
+      "speech_end": 38.299,
+      "end": 39.099,
+      "dur": 9.463,
+      "text": "Apparently, yes. Checking whether a file was available on OneDrive could hold up the very thread that draws the window and responds to your clicks."
+    },
+    {
+      "id": "S06",
+      "start": 39.099,
+      "speech_end": 44.987,
+      "end": 45.587,
+      "dur": 6.488,
+      "text": "For most programmers who build graphical applications, this is one of the first rules they ever learn."
+    },
+    {
+      "id": "S07",
+      "start": 45.587,
+      "speech_end": 57.137,
+      "end": 59.537,
+      "dur": 13.95,
+      "text": "So how does one of the largest software companies in the world end up fixing it in 2026, in one of its most used programs? And why isn't the fix as simple as \"just use another thread\"?"
+    },
+    {
+      "id": "S08",
+      "start": 59.537,
+      "speech_end": 65.96,
+      "end": 66.76,
+      "dur": 7.223,
+      "text": "Let's start with the basics. Most graphical applications have one main thread for the user interface."
+    },
+    {
+      "id": "S09",
+      "start": 66.76,
+      "speech_end": 72.861,
+      "end": 73.661,
+      "dur": 6.901,
+      "text": "It handles mouse clicks, keyboard input and window events, and it keeps what you see on the screen up to date."
+    },
+    {
+      "id": "S10",
+      "start": 73.661,
+      "speech_end": 82.218,
+      "end": 83.018,
+      "dur": 9.357,
+      "text": "You click on a folder. The application has to notice the click, open the folder, show its contents, and stay ready for whatever you do next."
+    },
+    {
+      "id": "S11",
+      "start": 83.018,
+      "speech_end": 88.439,
+      "end": 88.939,
+      "dur": 5.921,
+      "text": "All of that goes through the UI thread. And a thread can only do one thing at a time."
+    },
+    {
+      "id": "S12",
+      "start": 88.939,
+      "speech_end": 97.154,
+      "end": 97.954,
+      "dur": 9.015,
+      "text": "If it starts waiting for something slow, it can't respond to your mouse while it waits. The window is still there, but it stops reacting."
+    },
+    {
+      "id": "S13",
+      "start": 97.954,
+      "speech_end": 98.807,
+      "end": 99.257,
+      "dur": 1.303,
+      "text": "You click."
+    },
+    {
+      "id": "S13b",
+      "start": 99.257,
+      "speech_end": 100.659,
+      "end": 101.259,
+      "dur": 2.002,
+      "text": "Nothing happens."
+    },
+    {
+      "id": "S13c",
+      "start": 101.259,
+      "speech_end": 102.373,
+      "end": 102.823,
+      "dur": 1.563,
+      "text": "You click again."
+    },
+    {
+      "id": "S13d",
+      "start": 102.823,
+      "speech_end": 103.847,
+      "end": 104.347,
+      "dur": 1.524,
+      "text": "Still nothing."
+    },
+    {
+      "id": "S14",
+      "start": 104.347,
+      "speech_end": 110.768,
+      "end": 111.568,
+      "dur": 7.221,
+      "text": "After about five seconds, Windows decides the window isn't responding, and says so in its title bar."
+    },
+    {
+      "id": "S15",
+      "start": 111.568,
+      "speech_end": 121.985,
+      "end": 122.985,
+      "dur": 11.417,
+      "text": "Your processor might be almost idle. Your SSD might be perfectly fine. It doesn't matter. The one thread that talks to you is busy waiting."
+    },
+    {
+      "id": "S16",
+      "start": 122.985,
+      "speech_end": 130.601,
+      "end": 132.001,
+      "dur": 9.016,
+      "text": "That's why one of the first rules of building a graphical interface is: never make the UI thread wait for anything that might be slow."
+    },
+    {
+      "id": "S17",
+      "start": 132.001,
+      "speech_end": 143.398,
+      "end": 144.198,
+      "dur": 12.197,
+      "text": "A slow disk. A network drive. A remote server. A large calculation. That work belongs somewhere else, in a background thread, or behind an asynchronous call."
+    },
+    {
+      "id": "S18",
+      "start": 144.198,
+      "speech_end": 150.043,
+      "end": 150.643,
+      "dur": 6.445,
+      "text": "Whether you started with C++ Builder, Qt, or an Android app, you ran into this rule early."
+    },
+    {
+      "id": "S19",
+      "start": 150.643,
+      "speech_end": 159.456,
+      "end": 159.956,
+      "dur": 9.313,
+      "text": "Android even watches for it. If an app's main thread doesn't respond to input for about five seconds, the system offers to close the app."
+    },
+    {
+      "id": "S20",
+      "start": 159.956,
+      "speech_end": 167.146,
+      "end": 169.546,
+      "dur": 9.59,
+      "text": "Because users don't care how important the work is. If a click doesn't do anything, the application feels broken."
+    },
+    {
+      "id": "S21",
+      "start": 169.546,
+      "speech_end": 173.663,
+      "end": 174.263,
+      "dur": 4.717,
+      "text": "So why not simply move all the slow work to another thread and be done with it?"
+    },
+    {
+      "id": "S22",
+      "start": 174.263,
+      "speech_end": 183.503,
+      "end": 184.003,
+      "dur": 9.739,
+      "text": "Because the background thread can find the answer, but it can't just reach into the window and change it. It has to hand the result back to the UI thread."
+    },
+    {
+      "id": "S23",
+      "start": 184.003,
+      "speech_end": 194.695,
+      "end": 195.295,
+      "dur": 11.292,
+      "text": "And by the time the answer arrives, it may no longer be needed. You might already be in a different folder. The program has to notice that, and throw the old answer away."
+    },
+    {
+      "id": "S24",
+      "start": 195.295,
+      "speech_end": 202.979,
+      "end": 203.779,
+      "dur": 8.485,
+      "text": "Meanwhile, the interface has to show something. A placeholder. A spinner. A menu item that says \"loading\"."
+    },
+    {
+      "id": "S25",
+      "start": 203.779,
+      "speech_end": 211.279,
+      "end": 213.679,
+      "dur": 9.9,
+      "text": "Moving work to another thread is the easy part. The hard part is designing for the moment when you don't know the answer yet."
+    },
+    {
+      "id": "S26",
+      "start": 213.679,
+      "speech_end": 217.882,
+      "end": 218.882,
+      "dur": 5.203,
+      "text": "Keep that in mind, because that's exactly where File Explorer struggled."
+    },
+    {
+      "id": "S27",
+      "start": 218.882,
+      "speech_end": 227.735,
+      "end": 228.335,
+      "dur": 9.453,
+      "text": "The explanation came from Ian LeGrow, Microsoft's corporate vice president for the core of Windows, answering questions at Microsoft Ignite."
+    },
+    {
+      "id": "S28",
+      "start": 228.335,
+      "speech_end": 238.409,
+      "end": 239.209,
+      "dur": 10.873,
+      "text": "One example was a question Explorer kept asking. In LeGrow's words: \"Oh, is that OneDrive file available or not? I'll do a network check.\""
+    },
+    {
+      "id": "S29",
+      "start": 239.209,
+      "speech_end": 245.911,
+      "end": 246.711,
+      "dur": 7.503,
+      "text": "Think about what that means. You open a folder. Some of the files in it may only exist in the cloud."
+    },
+    {
+      "id": "S30",
+      "start": 246.711,
+      "speech_end": 254.116,
+      "end": 255.516,
+      "dur": 8.805,
+      "text": "Finding out might need the network. And if that check runs on the UI thread, the whole window waits for the answer."
+    },
+    {
+      "id": "S31",
+      "start": 255.516,
+      "speech_end": 261.66,
+      "end": 262.46,
+      "dur": 6.944,
+      "text": "LeGrow also mentioned disk checks and other operations that might have to touch storage or the network."
+    },
+    {
+      "id": "S32",
+      "start": 262.46,
+      "speech_end": 271.955,
+      "end": 272.555,
+      "dur": 10.095,
+      "text": "The same thing happened in the right-click menu. Some of its items would say \"loading, loading, loading, loading\", because they were fetching things from the network."
+    },
+    {
+      "id": "S33",
+      "start": 272.555,
+      "speech_end": 281.409,
+      "end": 282.209,
+      "dur": 9.653,
+      "text": "As the tech site Windows Latest described it, the menu grew and shifted under the cursor as those items filled in, so people clicked the wrong item."
+    },
+    {
+      "id": "S34",
+      "start": 282.209,
+      "speech_end": 290.061,
+      "end": 290.661,
+      "dur": 8.453,
+      "text": "That's the hard part from earlier. The menu appeared before it knew what was in it, and then rearranged itself under your hand."
+    },
+    {
+      "id": "S35",
+      "start": 290.661,
+      "speech_end": 293.927,
+      "end": 296.527,
+      "dur": 5.866,
+      "text": "It's not just slow. It's unpleasant to use."
+    },
+    {
+      "id": "S36",
+      "start": 296.527,
+      "speech_end": 305.361,
+      "end": 306.161,
+      "dur": 9.634,
+      "text": "LeGrow described the fix as a hygiene sweep. A lot of the things that might need the network or a disk check were moved off onto separate threads."
+    },
+    {
+      "id": "S37",
+      "start": 306.161,
+      "speech_end": 311.089,
+      "end": 311.689,
+      "dur": 5.528,
+      "text": "Microsoft says this got rid of about eighty per cent of the hang-causing things in Explorer."
+    },
+    {
+      "id": "S38",
+      "start": 311.689,
+      "speech_end": 321.016,
+      "end": 321.516,
+      "dur": 9.827,
+      "text": "Notice what that number means. It doesn't mean Explorer is eighty per cent faster. It means eighty per cent of the causes of hangs are gone."
+    },
+    {
+      "id": "S39",
+      "start": 321.516,
+      "speech_end": 328.387,
+      "end": 329.787,
+      "dur": 8.271,
+      "text": "So some hangs remain. And so far, nobody outside Microsoft has measured how much it actually helps."
+    },
+    {
+      "id": "S40",
+      "start": 329.787,
+      "speech_end": 339.837,
+      "end": 342.237,
+      "dur": 12.45,
+      "text": "Still, look at what the fix is. Not a new rendering engine. Not a new file system. It's moving slow work off the thread that keeps the window alive."
+    },
+    {
+      "id": "S41",
+      "start": 342.237,
+      "speech_end": 349.281,
+      "end": 349.781,
+      "dur": 7.544,
+      "text": "So how did that work end up there in the first place? We don't have to guess. LeGrow said it directly:"
+    },
+    {
+      "id": "S42",
+      "start": 349.781,
+      "speech_end": 354.795,
+      "end": 356.195,
+      "dur": 6.413,
+      "text": "\"What happened over time was things got added to the UI thread that shouldn't have been there.\""
+    },
+    {
+      "id": "S43",
+      "start": 356.195,
+      "speech_end": 361.658,
+      "end": 362.458,
+      "dur": 6.263,
+      "text": "Over time. Nobody sat down and decided to make the interface wait for the network."
+    },
+    {
+      "id": "S43b",
+      "start": 362.458,
+      "speech_end": 372.615,
+      "end": 373.615,
+      "dur": 11.157,
+      "text": "A company with this much money and experience didn't simply forget a rule that beginners learn early on. It drifted away from that rule, one small addition at a time."
+    },
+    {
+      "id": "S44",
+      "start": 373.615,
+      "speech_end": 380.123,
+      "end": 380.923,
+      "dur": 7.309,
+      "text": "File Explorer has decades of history. It isn't just a window showing the files on your SSD."
+    },
+    {
+      "id": "S45",
+      "start": 380.923,
+      "speech_end": 388.987,
+      "end": 389.787,
+      "dur": 8.864,
+      "text": "It deals with network locations, cloud storage, previews, file details and context menus, and many other parts of Windows."
+    },
+    {
+      "id": "S46",
+      "start": 389.787,
+      "speech_end": 395.547,
+      "end": 396.347,
+      "dur": 6.56,
+      "text": "Each of those was added by someone, at some point, and each addition probably looked harmless on its own."
+    },
+    {
+      "id": "S47",
+      "start": 396.347,
+      "speech_end": 405.673,
+      "end": 406.473,
+      "dur": 10.125,
+      "text": "A shortcut is taken. A dependency becomes permanent. A component that started simple ends up responsible for ten unrelated things."
+    },
+    {
+      "id": "S48",
+      "start": 406.473,
+      "speech_end": 415.245,
+      "end": 415.845,
+      "dur": 9.372,
+      "text": "One component calls another. That one asks something else. And somewhere down the chain, an innocent-looking call waits for the network."
+    },
+    {
+      "id": "S49",
+      "start": 415.845,
+      "speech_end": 420.405,
+      "end": 423.005,
+      "dur": 7.16,
+      "text": "Everything still works most of the time, so nobody wants to risk touching it."
+    },
+    {
+      "id": "S50",
+      "start": 423.005,
+      "speech_end": 436.511,
+      "end": 437.311,
+      "dur": 14.306,
+      "text": "And people did notice. In 2021, before Windows 11 was even out, a tester on Microsoft's own forums said OneDrive folders in Explorer took ages to open, and sometimes froze."
+    },
+    {
+      "id": "S51",
+      "start": 437.311,
+      "speech_end": 451.693,
+      "end": 452.193,
+      "dur": 14.883,
+      "text": "Microsoft did try to make Explorer feel faster. In 2025, it started testing loading Explorer in the background, before you even open it. And in June 2026, an update sped up its launch."
+    },
+    {
+      "id": "S52",
+      "start": 452.193,
+      "speech_end": 460.558,
+      "end": 461.158,
+      "dur": 8.965,
+      "text": "That makes the window appear sooner. But it doesn't help when you right-click a file, and a menu item goes looking for something on the network."
+    },
+    {
+      "id": "S53",
+      "start": 461.158,
+      "speech_end": 467.098,
+      "end": 469.498,
+      "dur": 8.34,
+      "text": "There's a difference between making an application look faster, and fixing the reason it keeps getting stuck."
+    },
+    {
+      "id": "S54",
+      "start": 469.498,
+      "speech_end": 476.689,
+      "end": 477.489,
+      "dur": 7.991,
+      "text": "And this is where it gets more interesting than threads. There's nothing wrong with File Explorer knowing about OneDrive."
+    },
+    {
+      "id": "S55",
+      "start": 477.489,
+      "speech_end": 484.702,
+      "end": 485.502,
+      "dur": 8.013,
+      "text": "Showing a little cloud icon next to a file is integration. That's what you'd expect from a modern file manager."
+    },
+    {
+      "id": "S56",
+      "start": 485.502,
+      "speech_end": 494.765,
+      "end": 495.765,
+      "dur": 10.263,
+      "text": "The problem starts when whether OneDrive answers decides whether Explorer can answer you. That's not integration any more. That's dependency."
+    },
+    {
+      "id": "S57",
+      "start": 495.765,
+      "speech_end": 503.148,
+      "end": 503.948,
+      "dur": 8.183,
+      "text": "A file manager can work with a cloud service. It shouldn't need that service just to open a folder, or show a menu."
+    },
+    {
+      "id": "S58",
+      "start": 503.948,
+      "speech_end": 511.739,
+      "end": 512.339,
+      "dur": 8.391,
+      "text": "Ask the cloud, by all means. But don't wait for it. Show what you already know, and fill in the rest when the answer arrives."
+    },
+    {
+      "id": "S59",
+      "start": 512.339,
+      "speech_end": 518.179,
+      "end": 520.979,
+      "dur": 8.64,
+      "text": "If the network is slow, the cloud icon can appear a moment later. The window shouldn't."
+    },
+    {
+      "id": "S60",
+      "start": 520.979,
+      "speech_end": 525.843,
+      "end": 526.343,
+      "dur": 5.364,
+      "text": "So the real problem wasn't that Microsoft didn't know how to make File Explorer fast."
+    },
+    {
+      "id": "S61",
+      "start": 526.343,
+      "speech_end": 534.556,
+      "end": 535.156,
+      "dur": 8.813,
+      "text": "It makes Windows, the tools people use to build Windows applications, and the documentation that tells them not to block the UI thread."
+    },
+    {
+      "id": "S62",
+      "start": 535.156,
+      "speech_end": 541.065,
+      "end": 542.065,
+      "dur": 6.909,
+      "text": "The problem was that a basic engineering rule wasn't consistently enforced as the software evolved."
+    },
+    {
+      "id": "S63",
+      "start": 542.065,
+      "speech_end": 550.387,
+      "end": 551.187,
+      "dur": 9.122,
+      "text": "A responsive interface shouldn't be something you announce as a performance improvement. It should be a requirement that every new feature has to meet."
+    },
+    {
+      "id": "S64",
+      "start": 551.187,
+      "speech_end": 560.192,
+      "end": 560.792,
+      "dur": 9.605,
+      "text": "Sometimes the best improvement isn't another feature. Not another assistant, another recommendation panel, or another redesigned menu."
+    },
+    {
+      "id": "S65",
+      "start": 560.792,
+      "speech_end": 568.707,
+      "end": 570.107,
+      "dur": 9.315,
+      "text": "Sometimes it's simply making sure that when someone clicks a folder, the application doesn't spend the next three seconds waiting for the network."
+    },
+    {
+      "id": "S66",
+      "start": 570.107,
+      "speech_end": 579.284,
+      "end": 580.284,
+      "dur": 10.177,
+      "text": "Microsoft says it has now done much of that for Explorer. If it holds up, that's good news. We'll see how it feels once it reaches everyone."
+    },
+    {
+      "id": "S67",
+      "start": 580.284,
+      "speech_end": 592.043,
+      "end": 593.443,
+      "dur": 13.159,
+      "text": "But the lesson is bigger than one file manager. Software doesn't stay good just because each feature works. It stays good when the rules apply to the hundredth feature as much as to the first."
+    },
+    {
+      "id": "S68",
+      "start": 593.443,
+      "speech_end": 603.111,
+      "end": 604.311,
+      "dur": 10.868,
+      "text": "So here's a question for you. Which program on your computer still freezes when it shouldn't, and what do you think it's waiting for? Let me know in the comments."
+    }
+  ]
+}
