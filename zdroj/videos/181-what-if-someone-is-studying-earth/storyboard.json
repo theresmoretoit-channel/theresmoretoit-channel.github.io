@@ -1,0 +1,872 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku (naše sonda k cizí hvězdě), žádné SDXL. Konvence celého videa (hlavička _kit.py): PLNÁ čára = doložené, TEČKOVANÁ = neobjasněné, ČÁRKOVANÁ = hypotéza. Každá sonda ve videu je hypotetická, proto je sonda() VŽDY čárkovaná. Souřadnice Slunce, hvězdy a dráhy jsou páteřní (CESTA), vrací se v S77. ANIMACE: sonda pluje po dráze od Slunce.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo naše Slunce s tečkou Země, vpravo vzdálená hvězda. Mezi nimi ČÁRKOVANÁ dráha (tenčí a tlumenější než sonda, cesta je hypotéza) a na ní ČÁRKOVANÁ sonda. Bez štítku — legenda přijde až v S07.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "PÁTEŘ se zavádí: hledáček = „pohled sondy“. Výplata v S86 (Země v hledáčku). Štítky výčtu: ✕ jako tvar vedle textu, ne přes text. `vycet` (tři krátké věty). ANIMACE: skenovací linka přejíždí planetu, štítky naskočí na slova land / hello / watches.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ: hledacek() (rohové závorky a záměrný kříž) na pevných souřadnicích HLEDACEK, v něm cizí živá planeta (oceány, mraky). Čárkovaná sonda na oběžné dráze vpravo nahoře. Postupně: NO LANDING ✕, NO HELLO ✕, WATCHES · MEASURES.",
+      "anim": "animace",
+      "vycet": 0.3
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Obrat celého videa. Zemi kreslí zeme() na týchž souřadnicích jako planetu v S02 (vizuální rým). ANIMACE: cizí planeta v hledáčku přejde do Země, šipka se otočí o 180°.",
+      "diagram_generator": "uvod",
+      "diagram": "Tentýž hledáček, v něm teď ZEMĚ (zjednodušené kontinenty). Uprostřed nahoře otočná šipka ⟲ a TURN IT AROUND.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Cizí sonda NEMÁ tvar talíře ani naší sondy: nevíme, jak by vypadala, proto čárkovaný obrys a „?“. ANIMACE: obrys připluje k Zemi.",
+      "diagram_generator": "uvod",
+      "diagram": "Země v hledáčku; k ní z temnoty připlouvá cizí sonda jako ČÁRKOVANÝ obrys s otazníkem uvnitř (tvar neznámý). SOMEONE ELSE'S · LONG AGO.",
+      "anim": "animace"
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Otázka videa jako deska. Ztlumení nese tvrzení „možná bychom ji nepoznali“, ne „je tu“. Konec úvodního beatu.",
+      "diagram_generator": "uvod",
+      "diagram": "Totéž, ale cizí obrys je ztlumený skoro do pozadí mezi hvězdy. WOULD WE EVEN RECOGNISE IT?",
+      "pause": 2.4
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "„Not a video about flying saucers“. Křížek přes kresbu talíře, ne přes nápis. S06 končí dvojtečkou a S07 je její pokračování → krátká pauza.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo jednoduchá silueta létajícího talíře, přes ni křížek (tvar, ne text). Vpravo A THOUGHT EXPERIMENT.",
+      "pause": 0.4
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Legenda celého videa: zavádí čárové styly, které pak nesou míru jistoty v každé scéně, a štítek kategorie v levém horním rohu (stitek_kat(), jen jako orientační značka na předělech: S08, S10, S27, S34, S50, S52, S64, S68 — ne jako trvalé záhlaví; v posledních 20 s žádný, kvůli závěrečné obrazovce). ANIMACE: sloupce naskočí postupně na observed / unexplained / hypothesis.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 2: tri_police() — tři sloupce vedle sebe: OBSERVED (vzorek plné čáry), UNEXPLAINED (tečkované), HYPOTHESIS (čárkované).",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Plné čáry: incidenty s drony jsou doložené (AARO FY2024/FY2025). Drony jako kvadrokoptéry, ne neurčitá světla — to by tvrdilo víc. Začíná „Because“ za S07. ANIMACE: drony krouží kolem plotu.",
+      "diagram_generator": "uvod",
+      "diagram": "Schematický jaderný areál (plot, chladicí věž, budova reaktoru) a kolem něj několik malých dronů (kvadrokoptéry). DRONE INCIDENTS · U.S. NUCLEAR SITES. Štítek OBSERVED.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Tvrdý fakt do první minuty. assert 50 teček. Mřížka se VRACÍ v S30 na týchž souřadnicích (rým). Scénář říká „listed“ — AARO hlášení od NNSA a NRC uvádí, nesbíralo (factcheck [1]). ANIMACE: tečky naskočí po řádcích.",
+      "diagram_generator": "uvod",
+      "diagram": "Mřížka 10 × 5 = 50 teček (PADESAT_MRIZKA, pevné souřadnice) a velké 50. Pod tím ONE ANNUAL REPORT · PENTAGON (AARO, FY2025).",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "„Imagine you're designing one“ — divák je konstruktér. sonda() je táž funkce jako v S01, jen větší. ANIMACE: obrys sondy se kreslí čarou, popisky naskočí.",
+      "diagram_generator": "cil",
+      "diagram": "Plánek (blueprint) čárkované sondy: popisky SENSORS, ANTENNA, POWER, MEMORY. Nahoře MISSION: FIND TECHNOLOGICAL CIVILISATIONS. Štítek HYPOTHESIS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Pohled sondy. ANIMACE: odečty naskočí na water / atmosphere / life, v hledáčku se na to místo krátce rozsvítí značka.",
+      "diagram_generator": "cil",
+      "diagram": "Hledáček se Zemí, vedle odečty: LIQUID WATER ✓, COMPLEX ATMOSPHERE ✓, EXTRAORDINARY VARIETY OF LIFE ✓.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Pět ikon = pět položek věty (assert 5). Ikony kreslené kódem, obecné. ANIMACE: ikony naskočí na slova, světla měst se rozsvítí.",
+      "diagram_generator": "cil",
+      "diagram": "Hledáček se Zemí na noční straně (světla měst). Pod ním řada ikon: RADIO, INDUSTRY, AVIATION, NUCLEAR, SPACECRAFT.",
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "„No longer JUST a biological world“ — biologický svět se NEŠKRTÁ (pořád jím je), jen se k němu přidává. Konec bloku.",
+      "diagram_generator": "cil",
+      "diagram": "Nahoře ztlumeně BIOLOGICAL WORLD, pod ním ambrově TECHNOLOGICAL CIVILISATION se značkou +.",
+      "pause": 1.6
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Zápisník se plní v S15–S18 a jeho tvar se vrací v S72 jako WHAT WOULD IT TAKE (rým: co by chtěla vědět sonda × co potřebujeme vědět my).",
+      "diagram_generator": "cil",
+      "diagram": "PÁTEŘ 3: zapisnik() — zápisník sondy na pevných souřadnicích ZAPISNIK, nadpis WHAT TO LEARN, tři prázdné řádky."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "ANIMACE: přes Zemi se táhne mapovací síť (map), pak vrstva vzduchu (air), řádek se dopíše.",
+      "diagram_generator": "cil",
+      "diagram": "Zápisník, řádek 1: THE PLANET — SURFACE · AIR · CLIMATE · ENERGY. Vedle hledáček se Zemí, přes ni mapovací síť.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Otázky, ne odpovědi. S17 začíná „And“ → krátká pauza. Homograf „live“ ve scénáři hlídat při poslechu.",
+      "diagram_generator": "cil",
+      "diagram": "Zápisník, řádek 2: THE CIVILISATION — WHERE IT LIVES · HOW IT COMMUNICATES · HOW IT MAKES ELECTRICITY.",
+      "pause": 0.5
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "„Perhaps most importantly“ — jediný ambrový řádek.",
+      "diagram_generator": "cil",
+      "diagram": "Zápisník, řádek 3 ambrově: HOW IT REACTS TO THE UNKNOWN."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "VÝZVA K ODBĚRU za touto scénou (~1:55): levý dolní roh (x < 563, y > 1080 z 2560×1440) prázdný v S18 i na začátku S19, bez dlouhého svgkit.title() začínajícího vlevo.",
+      "diagram_generator": "cil",
+      "diagram": "Zápisník kompletní, pod ním NO CONTACT NEEDED a čárkovaná sonda v dálce.",
+      "pause": 2.2,
+      "vyzva": true
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Začátek překrývá výzva k odběru: levý dolní roh prázdný. ANIMACE: rovnoměrná síť se rozpustí a pozornost se stáhne do skvrn.",
+      "diagram_generator": "cil",
+      "diagram": "Hledáček se Zemí, místo rovnoměrné sítě několik zaostřených skvrn (tepelná mapa pozornosti). NOT EVERY KILOMETRE EQUALLY.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "`vycet`. Pět popisků = pět položek (assert). ANIMACE: popisky naskočí na slova. S21 je samostatný beat.",
+      "diagram_generator": "cil",
+      "diagram": "Tytéž skvrny dostanou popisky: CITIES, FACTORIES, COMMUNICATION HUBS, MILITARY BASES, SPACEPORTS.",
+      "anim": "animace",
+      "vycet": 0.3,
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Krátký beat, jediný ambrový prvek.",
+      "diagram_generator": "cil",
+      "diagram": "Ostatní popisky ztlumené, nový ambrový: NUCLEAR FACILITIES s ikonou atomu."
+    },
+    {
+      "id": "S22",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S22.png",
+      "note": "Jaderná elektrárna jako fotka (dá se vyfotit a má jméno). Dukovany = český odkaz bez tvrzení o nich; jakákoli elektrárna funkci nese. PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-01 (Jiří Sedláček, CC BY-SA 4.0, chladicí věže s párou); pod tímhle dotazem je všech prvních šest výsledků chladicí věže Dukovan, takže posun pořadí nevadí.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Cooling towers of Dukovany Nuclear Power Plant",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S23",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S23.png",
+      "note": "Jaderné zbraně = Minuteman III v silu (1989, public domain). Bez výbuchu a bez startu: scéna říká „learned to use the same energy to destroy“, ne katastrofu. PICK Z KONTAKTNÍHO LISTU 2026-12-01: dotaz „Minuteman III launch facility“ vracel hlavně starty a výkresy, proto zúžen na jediný snímek (dotaz vrací jen jeden výsledek).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Minuteman III in silo 1989",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Návrat do pohledu sondy po dvou fotkách. Konec bloku.",
+      "diagram_generator": "cil",
+      "diagram": "Hledáček se Zemí, v něm dvě značky (elektrárna, zbraně) a pod ním HOW FAR A CIVILISATION HAS COME.",
+      "pause": 2.4
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "„But we have to be careful“ — scéna ukazuje úsudek, který S26 rozbije. Šipka ČÁRKOVANÁ (je to jen domněnka).",
+      "diagram_generator": "cil",
+      "diagram": "Hledáček s jaderným areálem; vedle něj malý neurčitý objekt (tečkovaný) a od něj čárkovaná šipka k areálu s otazníkem WATCHING?",
+      "pause": 0.6
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Kresba nesmí tvrdit, že objekt sleduje: šipka je přeškrtnutá (tvar), nápis čitelný.",
+      "diagram_generator": "cil",
+      "diagram": "Totéž, čárkovaná šipka přeškrtnutá; pod tím INTERESTING PLACE ≠ SOMETHING NEAR IT IS WATCHING."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Přechod z hypotézy (čárkované) do doložených zpráv (plné). Štítek OBSERVED.",
+      "diagram_generator": "cil",
+      "diagram": "Hledáček se rozplyne, zbude stoh plně kreslených složek REAL REPORTS.",
+      "pause": 1.4
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Zavedení zkratek, plně. Bez znaku a loga ministerstva (generická karta). Výslovnost AARO ověřit při TTS.",
+      "diagram_generator": "aaro",
+      "diagram": "Karta úřadu: ALL-DOMAIN ANOMALY RESOLUTION OFFICE · AARO · PENTAGON → investigates → UAP = UNIDENTIFIED ANOMALOUS PHENOMENA."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Data od prvního snímku (ztlumené obrysy sloupců), nic prázdného. Výšky úměrné (assert 50/18). FY2024 s. 11, FY2025 kap. F (factcheck [1]). ANIMACE: sloupce se vyplní na eighteen / fifty.",
+      "diagram_generator": "aaro",
+      "diagram": "Dva sloupce: FY2024 REPORT = 18, FY2025 REPORT = 50. Nadpis DRONE INCIDENTS NEAR U.S. NUCLEAR INFRASTRUCTURE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Fact check S30 ⚠️: zpráva říká 47 z 50 mezi 17:00 a 05:00, proto v obraze přesně 5 PM – 5 AM, ne NIGHT. assert 47 a 50. ANIMACE: 47 teček se přesune do večerního pásu, pak naskočí kvadrokoptéra a 0 OF 50.",
+      "diagram_generator": "aaro",
+      "diagram": "Tatáž mřížka 50 teček jako v S09 (PADESAT_MRIZKA): 47 teček v pásu 5 PM – 5 AM, 3 mimo. Vedle ikona kvadrokoptéry MOST COMMON: QUADCOPTERS. Dole UAP: 0 OF 50.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "„That doesn't make them spacecraft“.",
+      "diagram_generator": "aaro",
+      "diagram": "Vlevo plně DRONE INCIDENTS ✓ REAL, vpravo ztlumeně SPACECRAFT? a mezi nimi ≠.",
+      "pause": 0.5
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "ZV 0.3: obecná vysvětlení, NE zjištění AARO o těch 50 — bez atribuce AARO. Větve stejně velké a bez šipky na jednu (žádná nevyhrává). ANIMACE: větve naskočí na slova.",
+      "diagram_generator": "aaro",
+      "diagram": "Tečkovaný neurčitý objekt u areálu, od něj se větví čtyři možnosti: HOBBY DRONE · SURVEILLANCE · AIRCRAFT AT AN ODD ANGLE · DATA NOT GOOD ENOUGH.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Krátká deska. S34 pokračuje „It's whether“ → krátká pauza.",
+      "diagram_generator": "aaro",
+      "diagram": "EVERY SUCH OBJECT = ALIEN? a pod tím NO.",
+      "pause": 0.5
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Trychtýř nesmí tvrdit konkrétní poměr: bez čísel, tečky jen ilustrativní. Konec bloku.",
+      "diagram_generator": "aaro",
+      "diagram": "Trychtýř: nahoře mnoho hlášení, dole málo tečkovaných GENUINELY UNEXPLAINED → ?. Štítek UNEXPLAINED.",
+      "pause": 2.4
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Orientace pro diváka (70 % USA). Obrys zjednodušený, poloha Suffolku věrná.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Obrys Velké Británie, tečka ve východní Anglii (Suffolk): ONE OF THE BEST-DOCUMENTED CASES NEAR A MILITARY BASE."
+    },
+    {
+      "id": "S36",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S36.png",
+      "note": "Les Rendlesham jako fotka (má jméno). PICK Z KONTAKTNÍHO LISTU 2026-12-01: vysoké borovice a průhled na pole (Simon Leatherdale, geograph, CC BY-SA 2.0), bez cedulí „UFO trail“; název souboru zmiňuje „supposed UFO landing site“, ale v obraze nic takového není. Dotaz vrací jediný výsledek. Popisek DECEMBER 1980 · RAF WOODBRIDGE se nekreslí do fotky — nese ho hlas a S37.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Supposed UFO landing site Rendlesham Forest",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Mapa v měřítku podle souřadnic (Woodbridge ~52,09 N 1,41 E; Bentwaters ~52,13 N 1,44 E; maják Orford Ness ~52,08 N 1,57 E) — OVĚŘIT v generátoru z Commons/OSM, ne z paměti. Mapa se vrací v S44 a S50 na týchž souřadnicích. Zbraně čárkovaně: Hansard 1997 „neither confirm nor deny“.",
+      "diagram_generator": "rendlesham",
+      "diagram": "PÁTEŘ BLOKU: mapa_rendlesham() — schematická mapa: RAF WOODBRIDGE, RAF BENTWATERS, les RENDLESHAM FOREST mezi nimi a pobřežím, čára pobřeží. U obou základen ČÁRKOVANÝ symbol NUCLEAR WEAPONS? a WIDELY REPORTED · NEVER CONFIRMED OR DENIED."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Fact check S38: měřák obsluhoval sgt. Nevels → ikony patří k výpravě (pod datem), NE do Haltových rukou. Data podle Ridpatha (memo je má posunutá o den).",
+      "diagram_generator": "rendlesham",
+      "diagram": "Časová osa: 26 DEC 1980 · FIRST NIGHT · PATROL → 27/28 DEC · TWO NIGHTS LATER. U druhého data LT COL CHARLES HALT · DEPUTY BASE COMMANDER a ikony radiation meter a tape recorder."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Memo kreslené (sken by byl ve 1080p nečitelný), citace v S40–S41 doslovně z přepisu [4]. „Forwarded to“, ne „sent to“: adresováno RAF/CC, předal Moreland.",
+      "diagram_generator": "rendlesham",
+      "diagram": "PÁTEŘ BLOKU: memo() — list papíru UNEXPLAINED LIGHTS · 13 JAN 1981 · CHARLES I. HALT, šipka FORWARDED TO → MINISTRY OF DEFENCE."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Fact check S40 ⚠️: trojúhelník je Haltovo shrnutí výpovědí → atribuce ACCORDING TO THE MEMO v obraze, ne kresba trojúhelníkového objektu.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Memo, zvýrazněný odstavec 1: “METALLIC IN APPEARANCE AND TRIANGULAR IN SHAPE” · “A PULSING RED LIGHT”. Nad tím ACCORDING TO THE MEMO · THE FIRST PATROL."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Citace doslovně z přepisu [4]. Tři ztlumené ikonky vedle (důlky, měřák, světla) — tytéž se v S44–S47 rozeberou jednotlivě.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Memo, zvýrazněné odstavce 2–3: “THREE DEPRESSIONS” · “0.1 MILLIROENTGENS” · LIGHTS HALT SAW ON THE SECOND NIGHT."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "„Not a story told decades later“ — kratičká osa nese tvrzení. Plně (doloženo).",
+      "diagram_generator": "rendlesham",
+      "diagram": "Časová osa 26 DEC 1980 → 13 JAN 1981 (memo) WITHIN WEEKS; vedle kazeta HALT'S TAPE · STILL EXISTS.",
+      "pause": 1.2
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Rámečky se plní v S44–S47 (lighthouse, fireball, readings, depressions).",
+      "diagram_generator": "rendlesham",
+      "diagram": "Memo vlevo, od čtyř detailů vedou čáry doprava do čtyř prázdných rámečků ORDINARY EXPLANATION?"
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Fact check S44: maják navrhl lesník (Vince Thurkettle), Ridpath rozvedl → popisek A LOCAL FORESTER · LATER IAN RIDPATH. JEDEN interval na pásce, ne všechny. ANIMACE: maják blikne každých 5 s, na stopě pásky ve stejném rytmu naskočí značky.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Mapa Rendlesham (týchž souřadnic jako S37): vpravo na pobřeží maják ORFORD NESS, mezi lesem a majákem kóta ABOUT 5 MILES. Dole stopa pásky: “THERE IT IS AGAIN” … “THERE IT IS” s intervalem 5 S.",
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Původně sdxl: 5 pokusů (seed odvozený + 4501–4504), model bolid nenakreslil (měsíc / slabá čárka) → překresleno kódem. Fact check S45 ⚠️: „at about the time“, ne „minutes before“ (02:50 UT ±5 vs ~03:00) — proto žádná časová osa s pořadím. ANIMACE (volitelně): f = průlet bolidu.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Noční nebe, jasný bolid s ohonem šikmo zleva nahoře, dole tmavá linie borovic. A BRIGHT FIREBALL (pevně, doloženo) + čárkovaný štítek IT MAY EXPLAIN THE LIGHTS (hypotéza). Bez časové osy."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Fact check S46: nikdy nepřipisovat MoD (jejich interní memo to četlo opačně). Atribuce NRPB / výrobce měřáku (1997). ANIMACE: ručička cukne u dna stupnice a zůstane.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Ručičkový měřák: stupnice, ručička se sotva zvedne nad nulu na nejnižším dílku, 0.1 mR. Vedle “OF LITTLE OR NO SIGNIFICANCE” — EXPERTS (NRPB, METER MAKER).",
+      "anim": "animace"
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Policejní deník a Thurkettle (factcheck [11][17]). Králík jednoduchá silueta kódem.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Tři mělké důlky v zemi, od nich POLICE (26 DEC): “COULD HAVE BEEN MADE BY AN ANIMAL” → FORESTER: “RABBIT DIGGINGS”. Silueta králíka."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Bez konkrétních nových tvrzení v bublinách (binární kód apod. ve scénáři není). ANIMACE: bubliny rostou podél osy.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Vodorovná osa 1980 → 2010s; nad ní řada bublin výpovědí, které s časem rostou. SOME STORIES GREW. Vlevo ztlumeně SOME WITNESSES STILL DISAGREE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Pointa bloku. Počty rámečků nesmí tvořit tvrzení („přesně 4 ze 6“): rámečky bez čísel, jen dva druhy. Konec bloku.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Memo s detaily z S43: u několika plný rámeček ORDINARY EXPLANATION, u zbytku tečkovaný UNCERTAIN.",
+      "pause": 2.4
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Spojení páteře s blokem: pohled sondy na základnu. Čárkovaně — jen „if“.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Hledáček (páteř) nad mapou Rendlesham, čárkovaná sonda. Štítek HYPOTHESIS. AN OBVIOUS PLACE TO LOOK.",
+      "pause": 0.6
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Past jako obraz. Váhy se vracejí v S71 (rým: zajímavé místo přidá dojem, nepřidá důkaz). VÝZVA K ODBĚRU za touto scénou (~6:40): levý dolní roh prázdný v S51 i na začátku S52.",
+      "diagram_generator": "rendlesham",
+      "diagram": "Váhy (vahy() z _kit): na misce EXTRAORDINARY EXPLANATION, na ni tlačí prst/závaží INTERESTING PLACE; pod tím FEELS MORE LIKELY THAN IT IS.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Začátek čistě hypotetického bloku, štítek HYPOTHESIS. Začátek překrývá výzva: levý dolní roh prázdný.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Čárkovaný rámeček PURELY HYPOTHETICALLY, uvnitř WHAT WOULD THEY HAVE TO DO? a čtyři prázdné čárkované karty."
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "ANIMACE: karty naskočí na slova.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Karty se plní: OPERATE IN A PLANETARY SYSTEM · MOVE THROUGH AN ATMOSPHERE · WORK FOR AN EXTRAORDINARILY LONG TIME.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Jediný ambrový prvek.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Čtvrtá karta ambrově: AVOID BEING NOTICED.",
+      "pause": 0.6
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Zorný kužel oka sondu míjí — kresba tvrdí přesně „lépe by se jí dařilo, kdyby zůstala neviděna“.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Vlevo velké oko (pozorovaná civilizace), vpravo daleko malá čárkovaná sonda mimo jeho zorný kužel. STAY UNSEEN."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Tři „perhaps“ = tři panely. ANIMACE: v každém panelu se sonda postupně ztratí (vzdálí, zmenší, splyne).",
+      "diagram_generator": "hypoteza",
+      "diagram": "Tři panely: FAR AWAY (sonda daleko za Měsícem), VERY SMALL (tečka), HARD TO TELL APART (sonda mezi družicemi a ptáky).",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "S58 začíná „But“ a je pokračováním myšlenky → krátká pauza.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Dvě čárkované karty ANTIGRAVITY a HIDDEN EXTRA DIMENSIONS, lákavě rozsvícené.",
+      "pause": 0.5
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Míra jistoty: karty čárkovaně = ani hypotéza s oporou.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Tytéž karty ztlumené, přes ně razítko NO EVIDENCE (vedle, ne přes nápis)."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "„Unknown physics is not a blank cheque“ jako předmět. Konec bloku exotické fyziky.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Šek: PAY TO: ANY TECHNOLOGY YOU LIKE, podpis UNKNOWN PHYSICS, přes prázdnou částku razítko NOT VALID.",
+      "pause": 2.2
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Uvedení Bracewella.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Čárkovaná sonda a přesýpací hodiny: NO HURRY."
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Fact check S61: Nature 186, 670–671 (28. 5. 1960), Stanford. Bez portrétu (licence nejistá).",
+      "diagram_generator": "hypoteza",
+      "diagram": "Karta odkazu: RONALD BRACEWELL · NATURE · 1960 a od ní čárkované sondy rozlétající se ke hvězdám."
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Podle článku: obíhá, naslouchá, opakuje signály. Zpětná vlna je tentýž tvar (assert shodné body). ANIMACE: sonda obíhá, vlna dorazí, za chvíli se táž vlna vrátí k planetě.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Hvězda s oběžnou dráhou, na ní Bracewellova sonda; od planety přichází vlna signálu, sonda vysílá TOUTÉŽ vlnu zpět: REPEATS ITS SIGNALS BACK.",
+      "anim": "animace"
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "`vycet`. ANIMACE: sonda obíhá dál, počitadlo let běží.",
+      "diagram_generator": "hypoteza",
+      "diagram": "Sonda na oběžné dráze, vedle NO TRIP HOME ✕ · NO CREW ✕ · IT WAITS a počitadlo let.",
+      "anim": "animace",
+      "vycet": 0.3,
+      "pause": 2.6
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Krátký předěl, přepnutí míry jistoty.",
+      "diagram_generator": "dukaz",
+      "diagram": "Štítek v rohu se mění z HYPOTHESIS na OBSERVED, čárkovaná sonda mizí. BACK TO REALITY.",
+      "pause": 0.6
+    },
+    {
+      "id": "S65",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S65.png",
+      "note": "„People report unidentified objects in the sky.“ Postavy malé, zezadu (žádné tváře). Na obloze NIC jako talíř — jen světýlko.",
+      "prompt": "two small distant figures standing in a dark open field at night looking up at a wide starry sky, a faint distant town on the horizon, one tiny ordinary light among the stars, calm"
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Bez poměrů a čísel (scénář žádné nemá).",
+      "diagram_generator": "dukaz",
+      "diagram": "Tři ikony v řadě: PHOTOGRAPHS · RADAR DATA · MILITARY SENSORS; pod nimi ikona oka MANY: ONLY WHAT SOMEONE SAW.",
+      "pause": 0.6
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "✕ jako tvar vedle textu.",
+      "diagram_generator": "dukaz",
+      "diagram": "Slovo UNIDENTIFIED a od něj dvě větve: WHAT WE KNOW ✓ · WHERE IT CAME FROM ✕."
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Tečkovaný obrys (neobjasněné).",
+      "diagram_generator": "dukaz",
+      "diagram": "Rámeček fotky s rozmazanou tečkou a tři štítky INCOMPLETE · UNRELIABLE · NOT ENOUGH TO TELL. Štítek UNEXPLAINED."
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Fact check: „žádné šetření nepotvrdilo“ (užší než „nenašla důkaz“) — proto CONFIRMED v obraze. Bez letopočtů začátku (ve scénáři nejsou).",
+      "diagram_generator": "dukaz",
+      "diagram": "Řada složek DECADES OF U.S. GOVERNMENT INVESTIGATIONS a nad nimi AARO · HISTORICAL RECORD REPORT · 2024 → CONFIRMED ALIEN TECHNOLOGY: NONE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "S70 začíná „And“ → krátká pauza za S69 není nutná, S69 má výchozí.",
+      "diagram_generator": "dukaz",
+      "diagram": "Složka AARO'S OWN CASES → EVIDENCE OF ALIEN TECHNOLOGY: NONE FOUND.",
+      "pause": 0.6
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "Rým s S51. Váhy nesmí ukazovat, že by neobjasněné případy tvrzení „vyvážily“.",
+      "diagram_generator": "dukaz",
+      "diagram": "Váhy na týchž souřadnicích jako v S51: na jedné misce UNEXPLAINED SIGHTINGS, na druhé EXTRAORDINARY CLAIM; nepřeváží. Nahoře NOT EVERY SIGHTING EXPLAINED.",
+      "pause": 2.2
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "note": "Rým: v S14 si sonda psala, co chce vědět o nás; teď my, co potřebujeme vědět o ní.",
+      "diagram_generator": "dukaz",
+      "diagram": "Zápisník na souřadnicích ZAPISNIK (rým s S14): WHAT WOULD IT TAKE? a prázdné řádky."
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "note": "ANIMACE: paprsky tří senzorů se postupně sbíhají na tentýž objekt.",
+      "diagram_generator": "dukaz",
+      "diagram": "Jeden objekt, k němu míří tři nezávislé senzory (radar, kamera, družice); řádek zápisníku RELIABLE MEASUREMENTS · SEVERAL INDEPENDENT SENSORS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S74",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S74.png",
+      "note": "ANIMACE: vzorek putuje po řetězu a rozdělí se do tří laboratoří.",
+      "diagram_generator": "dukaz",
+      "diagram": "Řetěz: vzorek → zapečetěný sáček → tři laboratoře LAB A · LAB B · LAB C; nahoře CHAIN OF CUSTODY, dole NO PLAUSIBLE EXPLANATION FROM EARTH.",
+      "anim": "animace"
+    },
+    {
+      "id": "S75",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S75.png",
+      "note": "Konec bloku.",
+      "diagram_generator": "dukaz",
+      "diagram": "Zápisník doplněný; pod ním dvě ztlumené položky COMPELLING STORY ✕ · EXTRAORDINARY EYEWITNESS ✕.",
+      "pause": 2.4
+    },
+    {
+      "id": "S76",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S76.png",
+      "note": "Předěl k závěru.",
+      "diagram_generator": "dukaz",
+      "diagram": "Prázdné místo pro důkaz (tečkovaný rámeček NO PROOF), vedle čárkovaná sonda — THE THOUGHT EXPERIMENT STAYS.",
+      "pause": 1.4
+    },
+    {
+      "id": "S77",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S77.png",
+      "note": "ANIMACE: sonda pluje, počitadlo staletí běží, štítky naskočí na slova.",
+      "diagram_generator": "zaver",
+      "diagram": "Rým s S01: Slunce, čárkovaná dráha a hvězda na souřadnicích CESTA (táž kresba jako S01), čárkovaná sonda na cestě; štítky TRAVELS FOR CENTURIES · REPAIRS ITSELF · MAKES ITS OWN DECISIONS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S78",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S78.png",
+      "note": "ANIMACE: rozsvítí se města (cities), elektrárny (power stations), raketa vystoupá (first steps into space).",
+      "diagram_generator": "zaver",
+      "diagram": "Rým s S02: hledáček, v něm cizí planeta se světly měst, elektrárnami a malou raketou při startu.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S79",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S79.png",
+      "note": "„The people of that planet have no idea“ — záměrně obyčejné město, které může být naše. Bez postav zblízka.",
+      "prompt": "an ordinary small town at night seen from a hill, warm windows, quiet streets, a wide starry sky above, nobody looking up, calm",
+      "pause": 0.5
+    },
+    {
+      "id": "S80",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S80.png",
+      "note": "„Not because the probe is invisible“ — sonda je kreslená zřetelně, nepoznaná.",
+      "diagram_generator": "zaver",
+      "diagram": "Čárkovaná sonda jasně vidět mezi hvězdami nad siluetou města; vedle VISIBLE ✓ · RECOGNISED ✕.",
+      "pause": 2.2
+    },
+    {
+      "id": "S81",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S81.png",
+      "note": "`vycet`. Klišé čárkovaně = představa, ne pozorování.",
+      "diagram_generator": "zaver",
+      "diagram": "Dva ztlumené čárkované obrázky klišé: A SHIP LANDING (silueta lodi nad zemí) · A SIGNAL FROM THE STARS (anténa a vlna).",
+      "vycet": 0.3,
+      "pause": 0.6
+    },
+    {
+      "id": "S82",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82.png",
+      "note": "Tichý protipól S81.",
+      "diagram_generator": "zaver",
+      "diagram": "Malá čárkovaná sonda a svitek INSTRUCTIONS WRITTEN THOUSANDS OF YEARS AGO."
+    },
+    {
+      "id": "S83",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S83.png",
+      "note": "Konec bloku.",
+      "diagram_generator": "zaver",
+      "diagram": "Tři řádky: TALK TO US ✕ · CONQUER US ✕ · BE NOTICED ✕ pod nadpisem IT DOESN'T NEED TO.",
+      "pause": 2.2
+    },
+    {
+      "id": "S84",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S84.png",
+      "note": "Ocas videa: od S84 kreslit JEN do dolní poloviny kvůli závěrečné obrazovce (prvky patří nahoru). Žádný štítek kategorie.",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: malá Země, vedle ztlumeně PERHAPS WE'RE ALONE · PERHAPS EVERY OBJECT HAS AN ORDINARY EXPLANATION. Horní polovina prázdná.",
+      "pause": 0.6
+    },
+    {
+      "id": "S85",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S85.png",
+      "note": "Okno závěrečné obrazovky: horní polovina téměř prázdná (jen hvězdy).",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: Země a na ní drobné postavy hledící vzhůru; nahoře jen pár hvězd a velmi slabá čárkovaná sonda.",
+      "pause": 1.2
+    },
+    {
+      "id": "S86",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S86.png",
+      "note": "Páteř se smí pohnout jedině v závěrečné desce: hledáček je zmenšený a posunutý dolů, aby horní polovina zůstala volná. Bez animace (posledních 20 s).",
+      "diagram_generator": "zaver",
+      "diagram": "VÝPLATA PÁTEŘE: hledáček (zmenšený, v dolní polovině) a v něm Země; pod ním THE NEXT ONE BEING LOOKED AT.",
+      "pause": 2.0
+    },
+    {
+      "id": "S87",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S87.png",
+      "note": "Otázka do komentářů (docs/cta.md). Bez animace, bez štítku. Po draftu ověřit snímkem z draftu, ne jen zaver_check.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska, v dolní polovině otázka: IF A MACHINE LIKE THAT WERE WATCHING US, WHAT WOULD IT FIND MOST INTERESTING? Horní polovina prázdná."
+    }
+  ]
+}

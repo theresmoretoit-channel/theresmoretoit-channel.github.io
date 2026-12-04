@@ -1,0 +1,732 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku — cizí svět, o kterém skoro nic nevíme. Žádné SDXL. PÁTEŘ 1 = planeta() v _kit.py, vždy na PLANETA (S01–S03, S26–S27, S30, S32, S43, S58–S59, S62, S67). Čárkovaně = možné, neověřené (konvence celého videa). ANIMACE: planeta pomalu obíhá kus dráhy, štítky naskočí na „atmosphere“ a „liquid water“.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1: hvězda vlevo, planeta s modrým lemem atmosféry na pevných souřadnicích PLANETA. Štítky ATMOSPHERE (plný) a LIQUID WATER? (čárkovaný).",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Život jen jako otázka, čárkovaně. Nic zeleného na povrchu — obraz nesmí tvrdit víc než „could“.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž planeta, na ní malá čárkovaná značka LIFE? — jen otazník, žádná kresba života."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "ANIMACE: otázky naskakují postupně na slova scénáře.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž planeta, kolem ní čtyři čárkované otázky: AIR? OCEANS? ANYTHING LIVING? (a nadpis WE WOULD WANT TO KNOW).",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Problém je VZDÁLENOST, ne technika letu — proto přerušená dráha, ne havárie.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo malá Země, vpravo daleko páteřní planeta jako tečka. Mezi nimi přerušená čárkovaná dráha a přeškrtnutá kabina s posádkou."
+    },
+    {
+      "id": "S05",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S05.png",
+      "note": "Atmosféra vzdálenosti, první SDXL až v páté scéně. Žádná loď, žádná planeta. Kdyby model nakreslil cokoli umělého, zahodit. Kolo 1 přijato: pustá krajina pod hvězdami bez lidí — nese „první průzkumníci takového světa nebudou lidé“, i když prompt chtěl hvězdné pole.",
+      "prompt": "a vast deep starfield seen from far outside any solar system, countless faint distant stars, one slightly brighter warm star far away, immense empty darkness, faint cold dust"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Zavádí sonda() — sdílený tvar celého videa, vždy z _kit.py. Konec úvodu.",
+      "diagram_generator": "uvod",
+      "diagram": "Uprostřed sonda() (anténa, tělo, rameno se zdrojem). Od ní čárkovaná linka k malé Zemi, na Zemi otazník bez odpovědi; nadpis NO ONE TO ASK.",
+      "pause": 2.4
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "PÁTEŘ 2 = draha() v _kit.py (S07, S08, S11, S20–S21, S35–S36). Měřítko jen schematické, nadpis to neříká. Fact check: α Cen 4,37 ly, Proxima 4,24 — kóta jen „just over 4“. ANIMACE: dráha se natáhne zleva doprava, kóta naskočí.",
+      "diagram_generator": "vzdalenost",
+      "diagram": "PÁTEŘ 2: vodorovná dráha na DRAHA_Y, vlevo SUN, vpravo ALPHA CENTAURI, mezi nimi kóta JUST OVER 4 LIGHT-YEARS.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "ANIMACE: impulz přejede celou dráhu, sonda se posune o pixel — kontrast rychlostí.",
+      "diagram_generator": "vzdalenost",
+      "diagram": "Páteřní dráha, po ní jede světelný impulz s popiskem LIGHT: MORE THAN 4 YEARS; u Slunce stojí skoro nehybně malá sonda.",
+      "anim": "animace"
+    },
+    {
+      "id": "S09",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S09.png",
+      "note": "DOTAZ ZE --search (titul ověřen), obraz ověřit okem: Voyager in Deep Space (Artist Concept). PIA17046 zamítnut: logaritmická stupnice plná nápisů. Voyager 1 — fotka sondy v montáži nebo NASA ilustrace v mezihvězdném prostoru. Fact check: v mezihvězdném prostoru od 25. 8. 2012; obraz nesmí tvrdit „právě dorazil“. Nejrychlejší z UNIKAJÍCÍCH (Parker Solar Probe je rychlejší, ale obíhá Slunce).",
+      "archive": {
+        "provider": "nasa",
+        "query": "Voyager in Deep Space Artist Concept",
+        "pick": 0,
+        "grade": {
+          "fit": 0.92,
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "assert 40*40 == 1600 a 4,37 × 365,25 ≈ 1 596. ANIMACE: rozsvítí se jeden čtvereček, pak se postupně vyplní celá mřížka ztlumeně.",
+      "diagram_generator": "vzdalenost",
+      "diagram": "Mřížka 40 × 40 čtverečků; jeden ambrový v rohu = 1 LIGHT-DAY (VOYAGER 1, NOV 2026), celá mřížka ≈ 1,600 LIGHT-DAYS = ALPHA CENTAURI.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Fact check: 77 400 let při 16,92 km/s; „70,000+“ odpovídá „more than seventy thousand“. Hypoteticky — Voyager k α Cen neletí, popisek proto „at Voyager's speed“, ne „Voyager will arrive“. ANIMACE: sonda se plíží, počitadlo let běží.",
+      "diagram_generator": "vzdalenost",
+      "diagram": "Páteřní dráha, sonda kousek od Slunce, kóta AT VOYAGER'S SPEED: 70,000+ YEARS.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Délky počítané z čísel, assert poměru ~15×.",
+      "diagram_generator": "vzdalenost",
+      "diagram": "Dvě vodorovné úsečky ve stejném měřítku: RECORDED HISTORY ≈ 5,000 YEARS (krátká, ambrová) a TRIP AT VOYAGER'S SPEED 70,000+ YEARS (dlouhá).",
+      "pause": 1.0
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Tři kroky z textu, nic navíc. Konec bloku vzdálenosti (~1:36). VÝZVA K ODBĚRU za touto scénou: levý dolní roh (x < 22 %, y > 75 %) prázdný v S13 i S14, bez dlouhého svgkit.title() vlevo.",
+      "diagram_generator": "vzdalenost",
+      "diagram": "Sonda u cílové hvězdy, vedle tři kroky: SLOW DOWN → STUDY THE SYSTEM → SEND RESULTS HOME; nad nimi ARRIVING IS ONLY THE BEGINNING.",
+      "pause": 2.2,
+      "vyzva": true
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Příprava na výčet v S15 — tentýž obraz. Levý dolní roh prázdný (výzva přechází přes začátek scény).",
+      "diagram_generator": "posadka",
+      "diagram": "Kabina se třemi postavami, kolem ní zatím prázdné místo pro seznam.",
+      "pause": 0.6
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "ANIMACE: štítky naskakují po jednom na slova výčtu.",
+      "diagram_generator": "posadka",
+      "diagram": "Táž kabina, kolem štítky FOOD, WATER, OXYGEN, RADIATION, MEDICAL CARE, MENTAL HEALTH; pod tím THOUSANDS OF YEARS → GENERATIONS? / TECHNOLOGY WE DON'T HAVE (čárkovaně).",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Otázka, ne odpověď — kabina se nepřeškrtává.",
+      "diagram_generator": "posadka",
+      "diagram": "Velká otázka WHY SEND PEOPLE AT ALL? nad ztlumenou kabinou.",
+      "pause": 1.4
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Srovnání potřeb, ne „roboti jsou lepší“.",
+      "diagram_generator": "posadka",
+      "diagram": "Vlevo postava s potřebami AIR, FOOD, 20 °C; vpravo sonda() bez nich (štítky přeškrtnuté textem text_skrtnuty), nad ní SURVIVES WHERE PEOPLE CAN'T.",
+      "pause": 0.6
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "ANIMACE: sonda se plynule zmenší.",
+      "diagram_generator": "posadka",
+      "diagram": "Sonda() se zmenší na zlomek, popisek ONE PURPOSE: COLLECT DATA.",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Fact check: Starshot je KONCEPT — vše čárkovaně, slovo PROPOSAL v obraze. Žádná fotka.",
+      "diagram_generator": "starshot",
+      "diagram": "Čárkovaně kreslená plachta s čipem uprostřed, kóta ≈ 1 GRAM; nadpis BREAKTHROUGH STARSHOT (2016) · PROPOSAL.",
+      "pause": 0.5
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Fact check: 20 % c (dnes web uvádí ~15 %), 4,37/0,2 = 21,9 roku → „just over twenty“. ANIMACE: paprsek, plachta zrychluje po páteřní dráze.",
+      "diagram_generator": "starshot",
+      "diagram": "Páteřní dráha: u Země laserové pole, paprsek tlačí čárkovanou plachtu; kóty 1/5 OF LIGHT SPEED a ≈ 20+ YEARS.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Konkrétní dobu průletu scénář neříká (fact check: ~42 min na 1 au), proto v obraze není. ANIMACE: průlet, krátké bliknutí měření u planety.",
+      "diagram_generator": "starshot",
+      "diagram": "Soustava α Cen s planetami, plachta jimi proletí po přímce a pokračuje dál; popisek NO WAY TO STOP.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Chybějící díl jako prázdné místo. Konec bloku Starshot.",
+      "diagram_generator": "starshot",
+      "diagram": "Plachta a vedle prázdný čárkovaný rámeček s nápisem A WAY TO SLOW DOWN.",
+      "pause": 2.6
+    },
+    {
+      "id": "S23",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S23.png",
+      "note": "DOTAZ ZE --search (titul ověřen), obraz ověřit okem: Perseverance's Selfie with Ingenuity. Rover na Marsu (Perseverance nebo Curiosity selfie). Fact check: žádnou „dnešní“ sondu u Jupiteru (Juno nejasná). Archivní předěl po řadě diagramů.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA24542",
+        "pick": 0,
+        "grade": {
+          "fit": 0.92,
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Obrat bloku.",
+      "diagram_generator": "dalka",
+      "diagram": "Malý dalekohled na Zemi míří na vzdálenou hvězdu; nadpis SOMETIMES WE DON'T NEED TO GO THERE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S25",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S25.png",
+      "note": "DOTAZ ZE --search (titul ověřen), obraz ověřit okem: zlaté zrcadlo JWST rozložené (NASA, Commons). NASA „Primary Mirror Fully Assembled“ zamítnut: zrcadlo zezadu, šedé. JWST — fotka zrcadla nebo NASA ilustrace v prostoru. „Watching their light“.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "James Webb Space Telescope Mirror Seen in Full Bloom",
+        "pick": 0,
+        "grade": {
+          "fit": 0.92,
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Fact check: hloubka = velikost vůči hvězdě, perioda z opakování — popisky přesně tak. ANIMACE: planeta přejde, křivka se kreslí současně, pokles dvakrát.",
+      "diagram_generator": "dalka",
+      "diagram": "Hvězda, před ní přechází páteřní planeta; pod tím světelná křivka s poklesem; popisky DEPTH → SIZE a TIME BETWEEN DIPS → LENGTH OF ITS YEAR.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "ANIMACE: paprsek projde, v duze se objeví tmavé čáry.",
+      "diagram_generator": "dalka",
+      "diagram": "Paprsek hvězdy prochází lemem atmosféry páteřní planety a dopadá na spektrum (duha) s tmavými čarami.",
+      "anim": "animace"
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Fact check ⚠️ obraz: molekuly jsou z horkých plynných obrů (WASP-39 b, -96 b, -80 b) — nesmí se spojit s modrozelenou planetou z úvodu.",
+      "diagram_generator": "dalka",
+      "diagram": "Spektrum se třemi poklesy H₂O, CO₂, CH₄; vlevo PLYNNÝ OBR (pruhovaný), ne páteřní planeta; malá ikona JWST; drobně HOT GAS GIANTS.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Koncept → čárkovaně a PROPOSED.",
+      "diagram_generator": "dalka",
+      "diagram": "Čárkovaný dalekohled s clonou (HABITABLE WORLDS OBSERVATORY · PROPOSED), míří na malou páteřní planetu; dva cíle: SEE EARTH-LIKE PLANETS DIRECTLY / SEARCH THEIR AIR FOR SIGNS OF LIFE."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Fact check: HWO uvidí planetu jako bod.",
+      "diagram_generator": "dalka",
+      "diagram": "Vlevo páteřní planeta jako rozmazaný bod pár pixelů (WHAT A TELESCOPE SEES), vpravo prázdný rámeček SURFACE UP CLOSE s otazníkem.",
+      "pause": 0.5
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Konec bloku dálkového průzkumu.",
+      "diagram_generator": "dalka",
+      "diagram": "Sonda() vyráží z levého okraje vpravo; nadpis FOR THAT, WE'D HAVE TO SEND SOMETHING.",
+      "pause": 2.6
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Návrat páteře 1 — divák pozná planetu z úvodu. ANIMACE: sonda dorazí, planety naskočí, páteřní se zvýrazní.",
+      "diagram_generator": "autonomie",
+      "diagram": "Cizí hvězda se čtyřmi planetami, jedna z nich páteřní planeta s atmosférou (ambrově zvýrazněná); vlevo přilétá sonda().",
+      "anim": "animace"
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "`dovetek` vynucený (pauza < 1,5): bez něj schwa/hhh na konci (poslech draftu 1, 2026-12-01).",
+      "diagram_generator": "autonomie",
+      "diagram": "Totéž, nad každou planetou malý otazník; nadpis WHAT FIRST?",
+      "pause": 1.4,
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Výčet povelů.",
+      "diagram_generator": "autonomie",
+      "diagram": "Vlevo Země, od ní seznam povelů jako lístky: TAKE A PICTURE / MEASURE THE TEMPERATURE / POINT THE ANTENNA AT EARTH, šipka ke sondě.",
+      "pause": 0.6,
+      "vycet": 0.3
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "ANIMACE: impulz jede celou dráhu.",
+      "diagram_generator": "autonomie",
+      "diagram": "Páteřní dráha, signál od Země ke sondě u α Cen; kóta MORE THAN 4 YEARS · ONE WAY.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Fact check: tam a zpět 8,5–8,7 roku. ANIMACE: dva impulzy, počitadlo let.",
+      "diagram_generator": "autonomie",
+      "diagram": "Páteřní dráha: u sondy vykřičník, impulz-otázka k Zemi a odpověď zpátky; kóta ANSWER: 8+ YEARS LATER.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Konec beatu.",
+      "diagram_generator": "autonomie",
+      "diagram": "U sondy ztlumený obrys toho, co viděla (rozplývající se oblak), popisek GONE.",
+      "pause": 2.2
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "",
+      "diagram_generator": "autonomie",
+      "diagram": "Sonda() se třemi kartami: WHICH TARGETS / WHAT NEXT / WHAT TO AVOID; nadpis IT HAS TO DECIDE FOR ITSELF.",
+      "pause": 1.0,
+      "vycet": 0.3
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Fact check: max ~22,3 min.",
+      "diagram_generator": "autonomie",
+      "diagram": "Země a Mars, mezi nimi kóta UP TO 22 LIGHT-MINUTES; u Marsu rover a přeškrtnutý ovladač NO LIVE DRIVING.",
+      "pause": 0.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Fact check: AutoNav plánuje trasu, CÍL zadávají lidé — v obraze cílový praporek od lidí (EARTH: GO HERE), cesta od roveru. ANIMACE: rover proskenuje terén, nakreslí cestu, popojede.",
+      "diagram_generator": "autonomie",
+      "diagram": "Rover shora mezi kameny, před ním mapa terénu a ambrová vybraná cesta; popisek PERSEVERANCE · AUTONAV.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S41.png",
+      "note": "DOTAZ ZE --search (titul ověřen), obraz ověřit okem: Curiosity, Buckskin selfie — představuje Curiosity, laser nese text. Kresba S40 (Perseverance) je diagram, tady fotka. Curiosity / ChemCam (ilustrace laseru nebo fotka stožáru). Fact check: AEGIS vybírá NĚKTERÉ cíle. Když archiv nic použitelného nedá, kresba: rover, kámen, laserový paprsek, popisek AEGIS.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA19808",
+        "pick": 0,
+        "grade": {
+          "fit": 0.92,
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "",
+      "diagram_generator": "autonomie",
+      "diagram": "Stupnice samostatnosti: vlevo malá značka MARS ROVERS, daleko vpravo INTERSTELLAR PROBE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S42b",
+      "source": "svg",
+      "effect": "static",
+      "diagram_generator": "autonomie",
+      "visual": "images/S42b.png",
+      "diagram": "Vlevo sonda(), čárkované spojnice k rámečku vpravo; v něm síť uzlů 3-4-4-2, rozsvěcí se po vrstvách (animace na „decisions“); pod rámečkem otazka FAR MORE ADVANCED THAN TODAY'S; dole MAKES ITS OWN DECISIONS.",
+      "note": "Přidáno po poslechu draftu 1 na přání uživatele (2026-12-01): sondu musí řídit AI, bez ní by autonomně nefungovala. Obraz: Sonda napojená na neuronovou síť v rámečku ARTIFICIAL INTELLIGENCE; čárkovaný štítek FAR BEYOND TODAY'S (domněnka); dole bez AI žádná samostatnost.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "ANIMACE: skvrna blikne, sonda se natočí, kroky naskakují.",
+      "diagram_generator": "autonomie",
+      "diagram": "Sonda u páteřní planety: v atmosféře ambrová skvrna, řetěz SPOT → DECIDE → TURN → PLAN NEW MEASUREMENTS.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Odpověď na „how“, DRUHÁ VÝZVA K ODBĚRU za touto scénou (~5:30): levý dolní roh prázdný v S44 i S45. Konec bloku.",
+      "diagram_generator": "autonomie",
+      "diagram": "Sonda() v řezu: uvnitř malé laboratorní ikony (spektrometr, kamera, procesor); nadpis AN AUTONOMOUS SCIENTIFIC LABORATORY.",
+      "pause": 2.8,
+      "vyzva": true
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Krátká scéna, obrat. Levý dolní roh prázdný (výzva).",
+      "diagram_generator": "preziti",
+      "diagram": "Velký nápis CLEVER ISN'T ENOUGH, pod ním sonda().",
+      "pause": 1.0
+    },
+    {
+      "id": "S46",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S46.png",
+      "note": "Osamění na desetiletí. Žádná loď (SDXL by nakreslil talíř) — jen záblesk. Když vyjde rozpoznatelné plavidlo, zahodit. Kolo 1 (prázdný šedý gradient jako plátno, prompt s „void“) zamítnuto — nenese hloubku prostoru.",
+      "prompt": "deep black outer space far from any star, dense field of tiny sharp distant stars, faint band of the Milky Way crossing diagonally, cold blue-grey dust, profound darkness and isolation",
+      "pause": 0.8,
+      "seed": 46046
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "ANIMACE: jeden blok selže, tok pokračuje dalšími dvěma.",
+      "diagram_generator": "preziti",
+      "diagram": "Tři rovnoběžné bloky SYSTEM A / B / C se stejnou funkcí, jeden zčervená a vypadne, výstup jede dál.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Bracewell 1960 píše „armoured against meteorites and radiation“ — stojí to za zmínku v notes, ne v obraze.",
+      "diagram_generator": "preziti",
+      "diagram": "Sonda() se štítem, na štít dopadají čárky RADIATION a tečky DUST; zdroj energie s popiskem MUST LAST.",
+      "pause": 1.2
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Fact check: 3 RTG × 158 W na startu, −4 W/rok. Křivku spočítat (assert), ne odhadnout tvar. ANIMACE: křivka se kreslí.",
+      "diagram_generator": "preziti",
+      "diagram": "Graf výkonu Voyageru klesající v čase (od startu k dnešku), popisek PLUTONIUM HEAT → POWER · ~4 W LESS EACH YEAR.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Fact check: z 10 přístrojů 7 vypnuto (2026). Bez jmen přístrojů. ANIMACE: bloky zhasínají jeden po druhém, sedm zhasne.",
+      "diagram_generator": "preziti",
+      "diagram": "Řada deseti bloků přístrojů a další systémy (HEATERS…), postupně zhasínají; ručička OFF.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Konec bloku Voyageru.",
+      "diagram_generator": "preziti",
+      "diagram": "Sonda u cizí hvězdy, vlevo dole ztlumená Země s přeškrtnutým štítkem ENGINEERS.",
+      "pause": 2.4
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "ANIMACE: kontrolka zčervená, přepínač přeskočí na zálohu.",
+      "diagram_generator": "preziti",
+      "diagram": "Sonda() s kontrolkami HEALTH CHECK ✓, jeden díl selže → přepnutí na BACKUP.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Čárkovaně = zatím neexistuje.",
+      "diagram_generator": "preziti",
+      "diagram": "Schody: malý stupeň SWITCH TO BACKUP, velký stupeň REPAIR REAL DAMAGE, ALONE (čárkovaně).",
+      "pause": 0.8
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Celé čárkovaně — spekulace.",
+      "diagram_generator": "preziti",
+      "diagram": "Čárkovaný řetěz: kus horniny → malá továrna → náhradní díl; nadpis A MORE RADICAL IDEA."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Konec bloku přežití.",
+      "diagram_generator": "preziti",
+      "diagram": "Týž řetěz ztlumený, přes něj WE ARE NOWHERE NEAR; dole menším písmem A MISSION LASTING CENTURIES MIGHT NEED ONE.",
+      "pause": 2.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Rekapitulace tří bloků. `dovetek` vynucený (pauza < 1,5): bez něj schwa/hhh na konci (poslech draftu 1, 2026-12-01).",
+      "diagram_generator": "mise",
+      "diagram": "Tři ikony vedle sebe: TRAVELS ALONE / DECIDES ALONE / SURVIVES ALONE.",
+      "pause": 1.0,
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "ANIMACE: sondy se rozletí po vějíři.",
+      "diagram_generator": "mise",
+      "diagram": "Vlevo domovská planeta HOME (ne Země — obecná civilizace), od ní vějíř čárkovaných drah k pěti hvězdám.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Páteř 1 se vrací. ANIMACE: sonda letí, kužel průzkumu přejede planety, zastaví u páteřní.",
+      "diagram_generator": "mise",
+      "diagram": "Jedna sonda dorazí k soustavě, prohledá planety a zastaví u páteřní planety.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "ANIMACE: sonda obíhá, štítky naskakují.",
+      "diagram_generator": "mise",
+      "diagram": "Sonda obíhá páteřní planetu, štítky AIR / SURFACE / SIGNS OF TECHNOLOGY? (poslední čárkovaně) a DECADES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "",
+      "diagram_generator": "mise",
+      "diagram": "Od sondy čárkovaná linka k uzlu RELAY a dál k HOME; u HOME nic neodlétá — popisek THE CIVILISATION STAYS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Nejsilnější myšlenka videa — prázdné místo po tvůrcích. ANIMACE: domovská planeta pomalu vybledne.",
+      "diagram_generator": "mise",
+      "diagram": "Tentýž obraz, HOME se ztlumí do obrysu, sonda zůstává jasná.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Vrchol videa, páteř 1 jako pozadí.",
+      "diagram_generator": "mise",
+      "diagram": "Sonda() velká uprostřed před páteřní planetou, bez nápisu kromě THE MACHINE IS THE EXPLORER.",
+      "pause": 3.0
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "",
+      "diagram_generator": "bracewell",
+      "diagram": "Nápis ONLY HUMANS? nad malou Zemí a obrysy dalších planet.",
+      "pause": 1.2
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Fact check ⚠️: protiklad je VYSÍLAČ DOMA × SONDA U CÍLE (sonda taky vysílá), ne rádio × sondy — obě strany mají vlny, liší se místem. Portrét Bracewella zkusit v archivu jen s jasnou licencí; jinak bez.",
+      "diagram_generator": "bracewell",
+      "diagram": "Dva sloupce: vlevo domovská planeta s rádiovými vlnami ztlumenými na dlouhou vzdálenost (CALL OUT FROM HOME), vpravo sonda s vysílačem u cizí hvězdy (SEND A PROBE THERE); nahoře RONALD BRACEWELL · 1960.",
+      "pause": 0.8
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Fact check: žádná „fotka“, žádné UFO — jen čárkovaný obrys.",
+      "diagram_generator": "bracewell",
+      "diagram": "Čárkovaný obrys sondy, nadpis BRACEWELL PROBES, pod ním NO CONFIRMED EXAMPLE · AN IDEA, NOT AN OBSERVATION.",
+      "pause": 1.6
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "ZÁVĚREČNÁ OBRAZOVKA: S66–S67 jsou v posledních 20 s — horní polovina obrazu PRÁZDNÁ, kresba v pásu 45–78 % výšky, bez svgkit.title() nad 80 %. Žádná animace přes celý rám.",
+      "diagram_generator": "zaver",
+      "diagram": "Dole uprostřed jednoduchá spirála galaxie, naše malá sonda a daleko jiná čárkovaná sonda; horní polovina prázdná.",
+      "pause": 2.0
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Výplata páteře 1. ZÁVĚREČNÁ OBRAZOVKA: horní polovina prázdná, static.",
+      "diagram_generator": "zaver",
+      "diagram": "Dole páteřní planeta a malá sonda u ní (návrat k S01), mezi nimi otázka WHAT WOULD YOU LET IT DECIDE ALONE?; horní polovina prázdná."
+    }
+  ]
+}
