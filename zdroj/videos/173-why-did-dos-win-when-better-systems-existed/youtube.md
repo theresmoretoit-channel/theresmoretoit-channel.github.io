@@ -1,6 +1,6 @@
 # YouTube — 173 „Why Did DOS Win When Better Operating Systems Existed?“
 
-Stav: **naplánováno na zveřejnění 5. 12. 2026.** Ručně ve Studiu hotovo (uživatel 2026-11-28): zbylých 13 titulkových stop, americká stopa, závěrečná obrazovka, 3 karty. Přes API 2026-11-28: nastavení, popis, tagy, náhled, lokalizace 13, titulky jen `en` + `en-US`, playlist `legacy`. **Zbylých 13 titulkových stop nahraje uživatel ručně ve Studiu** (šetří kvótu); automatický přepis nesmazán. Draft schválený (2026-11-27), `script 0.6`.
+Stav: **naplánováno na zveřejnění 14. 12. 2026 21:00** (přesunuto z 5. 12. uživatelem 2026-12-05, na 5. 12. šlo 189). Ručně ve Studiu hotovo (uživatel 2026-11-28): zbylých 13 titulkových stop, americká stopa, závěrečná obrazovka, 3 karty. Přes API 2026-11-28: nastavení, popis, tagy, náhled, lokalizace 13, titulky jen `en` + `en-US`, playlist `legacy`. **Zbylých 13 titulkových stop nahraje uživatel ručně ve Studiu** (šetří kvótu); automatický přepis nesmazán. Draft schválený (2026-11-27), `script 0.6`.
 
 | | |
 |---|---|

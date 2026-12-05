@@ -1,0 +1,676 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku (měřítko: tuny každou sekundu), ne SDXL. PÁTEŘ 1 se zavádí tady a vrací se v S02, S41, S63 na TÝCHŽ souřadnicích. KONVENCE (hlavička _kit.py): AMBROVÁ = konvertor / cesta z roku 1952 (předmět videa), OCELOVĚ MODRÁ = elektrická pec, šedá = ostatní; plná = doloženo, čárkovaná = plán / nepřesné. Animace: ingoty přibývají po řadách během „every second“.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1 `ingoty()`: mřížka 59 malých ingotů (svět 2025: 1 848,9 Mt / 31,536 mil. s = 58,6 t/s, assert), všechny INK. Nad ní čítač EVERY SECOND · ~59 TONNES. Pod mřížkou drobně ikony BRIDGES · SHIPS · CARS · RAILS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "„About forty“ = 41 ingotů z 59 (0,694 × 58,6 = 40,7). Konvertor se zavádí tady a drží souřadnice v S03, S04, S06, S12, S22, S28–S34, S61. Animace: ingoty se přebarvují, pak se zvedne obrys konvertoru.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 1: táž mřížka, 41 ingotů zrudne do ambrové (69,4 % z 59, assert), zbytek ztlumený. Vpravo PÁTEŘ 2 `konvertor()` poprvé: naklopená nádoba hruškovitého tvaru a nad ní svislá trubka (kopí). Štítek ONE KIND OF VESSEL.",
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Kresba nesmí ukázat hořák ani přívod paliva — tvrzení scény je „žádné palivo“. Kopí se kovu NEDOTÝKÁ (fakt z S22, tady ať to nekazí). Funkční průchod: kyslík jde dolů kopím, plyn ven hrdlem, nic jiného dovnitř.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 2 v řezu: nádoba stojí, kopí sjede dovnitř, z hrotu ambrový proud O₂ (šipky, štítek PURE OXYGEN · SUPERSONIC). Vedle ikona plamene přeškrtnutá: NO FUEL. Lázeň kovu se rozžhaví z tmavě červené do ambrové.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "„took its modern form“ — ne „vynalezen“ (Bessemer kyslík patentoval, viz factcheck S04). Nadpis proto MODERN FORM, nikoli INVENTED.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 2 ztlumená, nad ní velký nápis 1952 a pod ním LINZ · AUSTRIA. Drobná tečka na schematickém obrysu Rakouska jen pokud obrys vyjde čistě, jinak bez mapy.",
+      "pause": 0.5
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Pořadí ikon na ose je tvrzení — drž chronologii (ve scénáři je jiné pořadí slov, obraz se řídí časem, ne větou). Konvertor jako nepřerušená ambrová čára = „pořád stejný“. Opraveno po zpětné vazbě ke storyboardu (pořadí ikon bylo obráceně).",
+      "diagram_generator": "uvod",
+      "diagram": "Vodorovná časová osa 1952 → TODAY. Na ose ikony v tomto pořadí zleva: MICROCHIP, JUMBO JET, INTERNET (čip 1958–59, jumbo 1969–70, internet 1983+; jen pořadí, bez letopočtů). Ambrová linka konvertoru vede po celé ose beze změny až k nápisu STILL."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Otázka videa. Konec háčku.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 2 sama uprostřed, nad ní velký otazník. Nadpis WHY HASN'T IT BEEN REPLACED?",
+      "pause": 1.2
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Dílčí odpověď hned v 0:42 (pravidlo „do 1:10 začni platit“). Ztlumený nadřazený štítek říká, že je to ta zjevná odpověď, ne skutečná.",
+      "diagram_generator": "rychlost",
+      "diagram": "Nápis THE OBVIOUS ANSWER (ztlumený, menší) a pod ním velké BECAUSE IT'S BRILLIANT.",
+      "pause": 0.5
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Otevřená pec = plyn hoří NAD lázní (proto plameny z boků nad vanou, ne pod ní). Funkční kontrola nákresu.",
+      "diagram_generator": "rychlost",
+      "diagram": "Vlevo schéma otevřené (Siemens-Martinovy) pece: mělká vana, nad ní plameny plynu z boků (GAS). Pod ní hodiny a štítek 8+ HOURS PER BATCH. Nadpis OPEN HEARTH · 1952."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Pruhy času ve skutečném poměru (8 h : 1 h, assert), jinak by kresba tvrdila jiný poměr než scénář. Animace: pruhy rostou současně, konvertorový se zastaví dřív.",
+      "diagram_generator": "rychlost",
+      "diagram": "Vlevo ztlumená otevřená pec z S08 s pruhem času 8 h, vpravo PÁTEŘ 2 s pruhem < 1 HOUR, uvnitř něj ambrový úsek BLOWING ~20 MIN. Pod konvertorem 300 TONNES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Přebití dílčí odpovědi. Řádek 1 je odpovězený, řádek 2 je otázka zbytku videa.",
+      "diagram_generator": "rychlost",
+      "diagram": "Dva řádky pod sebou: TOOK OVER THE WORLD ✓ (INK) a STILL HERE ? (ambrová, s otazníkem).",
+      "pause": 0.4
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "„cleaner“ závisí na elektřině (factcheck S11) — hvězdička nebo malé DEPENDS ON THE GRID pod CLEANER, ať kresba netvrdí víc než scénář. Elektrická pec se tu jen ukáže, pojmenuje se až v S36.",
+      "diagram_generator": "rychlost",
+      "diagram": "PÁTEŘ 2 vlevo ztlumená. Vpravo ocelově modrý obrys elektrické pece (víko se třemi elektrodami), štítky CLEANER* a 100+ YEARS OLD. Pod ní USA: ALREADY WON."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "VÝZVA k odběru za touto scénou (~1:27, beat „so let's find out“). Levý dolní roh (x < 22 %, y > 75 %) musí být prázdný v S12 i S13, nadpis krátký a vystředěný. Notes zmiňují S26, jenže ta podle odhadu padá až na ~3:17, mimo okno 1:30–2:15.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ 2 uprostřed, do hrdla vede šipka zvenku s otazníkem. Nadpis WHAT DOES IT EAT?",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Šířka proužku C odpovídá ~0,5 % (assert < 1 %), ne symbolicky tlustá.",
+      "diagram_generator": "chemie",
+      "diagram": "Ingot oceli a pod ním pruh složení: Fe téměř celý, uhlík jako tenounký proužek < 1 % (ambrový). Nadpis STEEL."
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Pruh složení ve stejném měřítku jako v S13, takže 4 % vs < 1 % je vidět bez čtení (assert).",
+      "diagram_generator": "chemie",
+      "diagram": "Vedle ingotu z S13 hrouda surového železa (PIG IRON · FROM A BLAST FURNACE), pod ní pruh: C ~4 %, Si a další nečistoty. Hrouda má prasklinu, štítek HARD BUT BRITTLE."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Nepsat CO ani CO₂ konkrétně, scénář říká jen „burn it“ (rozlišení přijde v S29 a S52).",
+      "diagram_generator": "chemie",
+      "diagram": "Rovnice v obrazech: C + O₂ → plyn odchází nahoru. Nadpis GETTING CARBON OUT = BURNING IT."
+    },
+    {
+      "id": "S16",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S16.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU (2026-12-05): rytina „Fig. 30 — Bessemer Converter while Blowing“ (PD, 1633×1275). Dotaz je jméno souboru, pick 0 ověřen přes --search. Popisek pod rytinou ořezat (crop), pokud v obraze vadí.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Bessemer converter Blowing",
+        "pick": 0
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Poměr bublin z 78 % N₂ (assert). Animace: bubliny stoupají, část N₂ uvízne.",
+      "diagram_generator": "chemie",
+      "diagram": "Lázeň, do ní zespodu bubliny vzduchu: 4 z 5 bublin šedé N₂, 1 ambrová O₂ (78 : 21). Několik N₂ zůstane uvězněno v ingotu vpravo, ten má prasklinu (BRITTLE).",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S18",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S18.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: Viktor Mácha, *Práce na martinské peci* (CC BY-SA 4.0, 952×719 — malé, ale jediná barevná otevřená pec s lidmi; PD alternativa LOC „Slag run-off from open hearth furnace, Republic Steel“).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Práce na martinské peci",
+        "pick": 0
+      },
+      "pause": 1.0
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Bez data patentu na listu (factcheck neověřil rok jednoznačně).",
+      "diagram_generator": "kyslik",
+      "diagram": "Láhev kyslíku s cenovkou TOO EXPENSIVE (ambrová). Vedle list patentu se štítkem BESSEMER'S PATENT. Nadpis THE FIX: PURE OXYGEN.",
+      "pause": 0.5
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Linde/Fränkl — jména ve scénáři nejsou, do obrazu nepatří.",
+      "diagram_generator": "kyslik",
+      "diagram": "Schéma: AIR → zkapalnění (sněhová vločka / chladič) → dvě větve O₂ (ambrová) a N₂ (šedá). Cenovka se škrtne a nahradí CHEAP. Štítek BETWEEN THE WARS."
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Odlišit od PÁTEŘE 2 (ta se fouká shora): jiná nádoba, ať divák nepřenese vadu na LD.",
+      "diagram_generator": "kyslik",
+      "diagram": "Nádoba foukaná ZESPODU: trysky ve dně, kyslík nahoru. Dno a vyzdívka kolem trysek ambrově propálené, štítek BURNED THROUGH."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Funkční průchod: voda proudí v plášti kopí a vrací se, do lázně nejde. Animace: kopí sjíždí a zastaví se.",
+      "diagram_generator": "kyslik",
+      "diagram": "PÁTEŘ 2 v řezu: kopí sjíždí shora, hrot se zastaví NAD hladinou (kóta mezery, NEVER TOUCHING). V kopí šipky vody tam a zpět (WATER-COOLED).",
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Bez map, jen karty. Plná šipka = doložený vývoj.",
+      "diagram_generator": "linec",
+      "diagram": "Dvě karty spojené šipkou: vlevo 1948 · SWITZERLAND · ROBERT DURRER (ztlumeně, IT WORKS), vpravo LINZ + DONAWITZ (ambrově, INDUSTRIAL SCALE)."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Malá hromádka šrotu se tu zavádí, ať S31 (šrot jako chladivo) a S44 navazují na tentýž tvar `srot()`.",
+      "diagram_generator": "linec",
+      "diagram": "Rakousko jako karta: AUSTRIA, pod ní WAR-DAMAGED INDUSTRY a malá hromádka šrotu se štítkem VERY LITTLE SCRAP."
+    },
+    {
+      "id": "S25",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S25.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: LD-Tiegel z roku 1952 v Technickém muzeu Vídeň (Wolfgang Sauber, CC BY-SA 3.0, 2560×1920) — přímo ten první linecký konvertor. Pozor na barevné bannery muzea v horní části (crop).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "TMW LD-Tiegel",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Konec historického bloku. 2/5 z factchecku (literatura 40 %, ne „polovina“).",
+      "diagram_generator": "linec",
+      "diagram": "PÁTEŘ 1 v menší řadě: 5 ingotů, 2 ambrové. Štítek 1970: TWO IN FIVE. Nad tím BASIC OXYGEN STEELMAKING.",
+      "pause": 2.6
+    },
+    {
+      "id": "S27",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S27.png",
+      "note": "Atmosférický předěl do bloku „uvnitř“. První SDXL scéna ve 3:26, ne v úvodu.",
+      "prompt": "molten iron pouring from a huge ladle in a dark steelworks hall, bright orange stream of metal, sparks, smoke, workers in silhouette far away, no text"
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Pořadí v kresbě = pořadí ve scénáři (šrot v S31 je PŘED železem — tady se neukazuje, scénář to dovypráví). Animace celé sekvence, časovat ze words.json.",
+      "diagram_generator": "uvnitr",
+      "diagram": "PÁTEŘ 2: nádoba naklopená, z pánve teče ambrové tekuté železo dovnitř; pak se nádoba narovná, kopí sjede, kyslík zapne.",
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "„Most of the carbon“ — v lázni zůstává pár teček C. Animace: plyn proudí, tečky C ubývají.",
+      "diagram_generator": "uvnitr",
+      "diagram": "PÁTEŘ 2 při foukání: z hrdla šlehá plyn CO (CARBON MONOXIDE) nahoru do odsávání, které vede do zásobníku CAUGHT AS FUEL. V lázni drobné štítky C a Si hasnou.",
+      "anim": "animace",
+      "pause": 0.4
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Jen konečná teplota (factcheck: 1 650/1 700 °C). Výchozí teplota se nečísluje (rozhodnuto po zpětné vazbě ke storyboardu; scénář v S27 říká jen „well over a thousand“). Animace: sloupec stoupá.",
+      "diagram_generator": "uvnitr",
+      "diagram": "PÁTEŘ 2 a vedle teploměr: sloupec stoupá od spodní značky BEZ čísla k ~1 650 °C. Přeškrtnutý plamen NO FUEL.",
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Šrot jde dovnitř PŘED železem (so before the iron goes in). Animace: šrot sklouzne.",
+      "diagram_generator": "uvnitr",
+      "diagram": "PÁTEŘ 2 naklopená, ze žlabu do ní padá šrot (tvar `srot()` z S24). Štítek s přeškrtnutým RAW MATERIAL ONLY a ambrovým IT'S A COOLANT.",
+      "anim": "animace"
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "1/5 z factchecku (Holappa 15–25 %), assert 0,2.",
+      "diagram_generator": "uvnitr",
+      "diagram": "Pruh vsázky: šrot ~1/5 (šedý), tekuté železo ~4/5 (ambrové). Pod tím varianta s příliš velkým šrotem a teploměrem pod čarou NOT ENOUGH HEAT."
+    },
+    {
+      "id": "S33",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S33.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: odpich oceli z konvertoru do pánve (Mohanrajnp, CC BY-SA 3.0, 2048×1536).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Tapping of liquid steel from BOF",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Vysoká pec se tu poprvé objevuje jako tvar `vysoka_pec()` — v PÁTEŘI 3 od S35 musí mít týž tvar.",
+      "diagram_generator": "uvnitr",
+      "diagram": "Pruh vsázky z S32, ambrový díl tekutého železa zvýrazněný a od něj šipka doleva k ikoně vysoké pece: FRESH FROM A BLAST FURNACE. Přeškrtnutý plamen u konvertoru."
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "PÁTEŘ 3 se zavádí tady a vrací se v S37, S50, S53, S54, S64 na TÝCHŽ souřadnicích; ve S64 se vyplatí. Konec bloku.",
+      "diagram_generator": "retez",
+      "diagram": "PÁTEŘ 3 `retez()`: vodorovně ORE → BLAST FURNACE → CONVERTER → STEEL, konvertor menší na konci (THE LAST STEP), vysoká pec ambrově (WHAT FEEDS IT).",
+      "pause": 2.6
+    },
+    {
+      "id": "S36",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S36.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: elektrická oblouková pec ProfilARBED Differdange (ECSC 1996, CC BY-SA 4.0). Dotaz vrací dva snímky téže série — po stažení ověřit, že je to ten se žhnoucí pecí (jinak pick 1).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "ProfilARBED Differdange Electric arc furnace 2",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Druhá větev se připravuje pro S57–S58 (DRI). Vysoká pec ve spodní větvi NENÍ (ani přeškrtnutá, prostě chybí).",
+      "diagram_generator": "retez",
+      "diagram": "PÁTEŘ 3 nahoře ztlumená. Pod ní druhá větev modře: SCRAP → ELECTRIC FURNACE a ORE → NEW IRON (bez vysoké pece) → ELECTRIC FURNACE. U pece blesk ELECTRICITY."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Hodnota z factchecku (USA ~71 % EAF), assert. Animace: ingoty se přebarvují jeden po druhém.",
+      "diagram_generator": "svet",
+      "diagram": "USA: řada 10 ingotů, 7 modrých (EAF), 3 ambrové. Štítek UNITED STATES · 7 IN 10 ELECTRIC.",
+      "anim": "animace"
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "„biggest steelmakers“ — popisek BIG US STEELMAKERS, ne „USA“, factcheck to rozlišuje.",
+      "diagram_generator": "svet",
+      "diagram": "USA: drobný konvertor 1950s se štítkem SLOW TO ADOPT, šipka ke dnešku MOVED PAST IT (7 modrých z 10 z S38 ztlumeně)."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Podíly z factchecku (Čína „just over half“, 89,4 % BOF), assert. Animace: pruh se rozdělí, ingoty se přebarví.",
+      "diagram_generator": "svet",
+      "diagram": "Pruh světa rozdělený: CHINA ~53 % / REST. Pod čínskou částí řada 10 ingotů, 9 ambrových.",
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Návrat páteře na TÝCHŽ souřadnicích. 27/41 = 0,66 (859/1283), assert.",
+      "diagram_generator": "svet",
+      "diagram": "PÁTEŘ 1: 41 ambrových ingotů z S02, z nich 27 označeno CHINA (2/3), zbytek ztlumeně. Vedle malá mřížka WITHOUT CHINA: JUST UNDER HALF (48 %)."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Uvozovky v obraze odpovídají uvozovkám ve scénáři.",
+      "diagram_generator": "svet",
+      "diagram": "Nápis „MOST OF THE WORLD'S STEEL“ v uvozovkách a pod ním = A FACT ABOUT CHINA.",
+      "pause": 1.6
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Čárkovaná = plán, plná = skutečnost (konvence). 15 a 10,6 % ze stejné metriky (factcheck).",
+      "diagram_generator": "srot",
+      "diagram": "Čína: sloupec TARGET 15 % (čárkovaný, BY 2025) a vedle REACHED ~11 % (plný, modrý)."
+    },
+    {
+      "id": "S43b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43b.png",
+      "note": "Doplněno po draftu na žádost uživatele (2026-12-05): divákovi nebylo jasné, že konvertor šrot zpracovává, jen málo. Pruhy vsázky ve stejném tvaru jako S32 (šrot ~1/5, assert), elektropec celý pruh šrotu. Bez nového čísla — „about a fifth“ zaznělo v S32.",
+      "diagram_generator": "srot",
+      "diagram": "Vlevo malý konvertor, pod ním pruh vsázky: šrot ~1/5 (šedý) + tekuté železo (ambrové), štítek ONLY A LITTLE SCRAP. Vpravo modrá elektropec, pod ní pruh celý šedý, štítek ALMOST ALL SCRAP. Nadpis THE MAIN REASON IS SCRAP."
+    },
+    {
+      "id": "S44",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S44.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: hromada sešrotovaných aut (Carolyn Williams, CC BY 2.0, 3456×2304) — „old cars“ ze scénáře.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Pile of scrap cars 2143225359",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Tvary ploch kvalitativní, BEZ číselné osy (scénář nedává čísla) — v note generátoru to říct a nepřidávat osu Y. Animace: plochy narůstají zleva.",
+      "diagram_generator": "srot",
+      "diagram": "Dvě plochy v čase 1900 → TODAY: USA (ocel v užívání roste plynule od 1900), CHINA (skoro celá plocha po 2000). Štítek STILL IN USE nad čínskou.",
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Commons nedal použitelný snímek (Hongkong luxusní věže, Čchung-čching s vlakem skrz dům — vyvolá jinou otázku). Kresba kódem; zpětná vazba scénu chválila, obraz musí říct „lidé tu bydlí“. Pauza 1,2 s za pointou zůstává.",
+      "pause": 1.2,
+      "diagram_generator": "srot",
+      "diagram": "Kreslený panelový věžák, v oknech svítí, v několika oknech siluety lidí. Vedle šedá ikona recyklace se štítkem NOT YET."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Měděná barva je NOVÁ a jen pro měď; nesmí splývat s ambrovou (konvertor). Animace: drát se rozpustí do teček.",
+      "diagram_generator": "srot",
+      "diagram": "Šrot (`srot()`) s měděným drátem (měděná barva — jediné použití), šipka do ingotu, v ingotu měděné tečky zůstávají, štítek CAN'T GET IT BACK OUT.",
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Mechanismus „čím častěji, tím hůř“ je kvalitativní, kola bez čísel.",
+      "diagram_generator": "srot",
+      "diagram": "Smyčka recyklace: ingot → výrobek → šrot → ingot; s každým kolem víc měděných teček. Vedle válcovaný pás s prasklinou HOT ROLLING · CRACKS."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "1/3 z IEA (kovová vsázka), assert. Čárkovaná = budoucnost.",
+      "diagram_generator": "srot",
+      "diagram": "Pruh kovové vsázky odvětví: ~1/3 OLD STEEL (šedá), ~2/3 NEW IRON (ambrová). Pod tím čárkovaně delší šedý díl EVEN WITH FAR MORE RECYCLING, pořád ne celý pruh.",
+      "pause": 0.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Konec bloku. DRUHÁ VÝZVA k odběru za touto scénou (~6:55, za pointou „that's the real answer“, mezi dvěma myšlenkami). Levý dolní roh prázdný v S50 i S51.",
+      "diagram_generator": "retez",
+      "diagram": "PÁTEŘ 3: ORE a BLAST FURNACE ambrově, nadpis NEW IRON FROM ORE · THE REAL ANSWER.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Bez vzorce Fe₂O₃ (scénář ho neříká). Animace: C se připojí k O a odplyne.",
+      "diagram_generator": "ruda",
+      "diagram": "Atomy: Fe (velké šedé) spojené s O (malé). Přijde C a odtrhne O. Štítek IRON ORE = IRON + OXYGEN.",
+      "anim": "animace"
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Mrak bez čísel, scénář říká jen „most“. Konvertor bez mraku odpovídá „Not in the converter“.",
+      "diagram_generator": "ruda",
+      "diagram": "PÁTEŘ 3: nad vysokou pecí (a koksovnou) velký mrak CO₂ MOST OF THE EMISSIONS, nad konvertorem nic a štítek NOT HERE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Animace: vůz převeze tekuté železo z pece do konvertoru.",
+      "diagram_generator": "retez",
+      "diagram": "PÁTEŘ 3 přiblížená na dvojici: vysoká pec a konvertor vedle sebe, mezi nimi pánev / torpédový vůz s tekutým železem.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Rámeček kolem obou = „one half of a system“.",
+      "diagram_generator": "retez",
+      "diagram": "Dvojice z S53: konvertor se štítkem 1952, vysoká pec CENTURIES OLDER. Kolem obou jeden rámeček ONE SYSTEM.",
+      "pause": 1.4
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Hodnoty 2,34 a 0,69 z factchecku, výšky v poměru (assert).",
+      "diagram_generator": "co2",
+      "diagram": "Dva sloupce CO₂ na tunu oceli: BLAST FURNACE ROUTE 2,3 t (ambrová), SCRAP + ELECTRICITY 0,7 t (modrá). Zdroj drobně: WORLDSTEEL."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Čárkovaný díl NESMÍ mít výšku, která by tvrdila konkrétní číslo — jen otevřený nástavec se šipkou nahoru.",
+      "diagram_generator": "co2",
+      "diagram": "Sloupce z S55, nad modrým čárkovaný přírůstek bez čísla: RELEASED WHEN THE SCRAP WAS FIRST MADE. Nadpis NOT QUITE FAIR."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Callback na S37 — tvar spodní větve se musí shodovat. Animace: plyn proudí, molekula H₂ odnese O jako H₂O.",
+      "diagram_generator": "ruda",
+      "diagram": "Šachta přímé redukce: ruda shora, zespodu plyn NATURAL GAS (dnes) → přeškrtnuto a nahrazeno HYDROGEN; nahoře vychází H₂O · WATER. Spodní větev PÁTEŘE 3 (z S37) drobně v rohu.",
+      "anim": "animace"
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Commons má jen HBI brikety, které jsou rezavě hnědé a tvrdily by opak „grey sponge“. Proto kresba. vycet 0,3 zůstává kvůli „No blast furnace. No converter.“",
+      "vycet": 0.3,
+      "diagram_generator": "ruda",
+      "diagram": "Šachta přímé redukce z S57 dole vysype šedé porézní pelety (železná houba, GREY SPONGE IRON) a pás je veze do modré elektrické pece. Vedle PÁTEŘ 3 ztlumená: vysoká pec i konvertor chybí (prázdná místa s obrysy), štítky NO BLAST FURNACE · NO CONVERTER."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Bez jmen projektů a let (rozhodnutí scénáře 0.2/0.4). Čárkovaně, protože jsou to plány.",
+      "diagram_generator": "ruda",
+      "diagram": "Dvě karty SWEDEN a GERMANY se stavbami (čárkovaně = staví se). Nad nimi blesk ENORMOUS CLEAN ELECTRICITY. Šipky termínů se posouvají doprava (SLIPPING).",
+      "pause": 0.4
+    },
+    {
+      "id": "S60",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S60.png",
+      "note": "„the entire system around it“ — celá huť, ne jeden stroj. Počasí místo denní doby (overcast), ať se nepřebije kotva stylu. Konec bloku.",
+      "prompt": "vast integrated steelworks seen from a distance, blast furnaces, coke oven batteries, conveyors and pipes, flat grey overcast sky, no sun, drifting smoke, no text",
+      "pause": 2.6
+    },
+    {
+      "id": "S61",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S61.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: plynojem voestalpine Linec v noci, 2026, s bannerem greentec steel „Unser Weg in eine grüne Zukunft“ (Aciarium, CC BY 4.0). Přesně „Linec dnes a přechod na elektropec“.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Koksgasometer bei Nacht voestalpine Linz",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S62",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU: LD konvertor jako pomník před voestalpine Stahl Donawitz s velkými písmeny LD (Aciarium, CC BY 4.0, 2023). „the other half of LD“ doslova. Nahrazuje svg z návrhu, takže štítky 2027 odpadly; rok nese hlas v S61.",
+      "pause": 0.5,
+      "archive": {
+        "provider": "wikimedia",
+        "query": "DSC02321 LD Converter Donawitz",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Hodnoty čáry z research.md / factchecku (2022 nárůst, pak tři poklesy — čára začíná 2022). Animace: čára se dokreslí.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ 1 jako řada 10 ingotů, 7 ambrových (STILL ~7 IN 10). Nad ní krátká klesající čára podílu BOF 2022 → 2025 (tři poklesy), konec 69,4 %.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Výplata páteře 3. Horní polovina klidná, scéna je těsně před oknem závěrečné obrazovky.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ 3 na TÝCHŽ souřadnicích: vysoká pec a konvertor spojené řetězem (článek řetězu místo šipky), štítek CHAINED TO THE BLAST FURNACE. Pod tím vahy NEW IRON NEEDED > OLD STEEL GIVEN BACK.",
+      "pause": 2.0
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Okno závěrečné obrazovky (posledních 20 s): všechno pod 50 % výšky. Kyslík není palivo → proud z kopí, ne plamínek (zpětná vazba ke storyboardu).",
+      "diagram_generator": "zaver",
+      "diagram": "Dole časová osa TODAY → 2060s+: ingoty dneška se v 2060s mění v šrot (`srot()`). Pod osou malá PÁTEŘ 2 s kopím a proudem kyslíku (jako v S03), ŽÁDNÝ plamen. HORNÍ POLOVINA PRÁZDNÁ.",
+      "pause": 1.6
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Otázka do komentářů (docs/cta.md). Okno závěrečné obrazovky — horní polovina volná pro dlaždici a kolečko.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska, otázka v dolní polovině: CLEANER STEEL COSTS MORE. WHO SHOULD PAY? a pod ní tři štítky STEELMAKERS · GOVERNMENTS · ALL OF US. Horní polovina prázdná."
+    }
+  ]
+}

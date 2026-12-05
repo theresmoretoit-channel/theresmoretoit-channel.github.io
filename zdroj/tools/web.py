@@ -1028,6 +1028,15 @@ def main():
     if a.vydana:
         print(json.dumps(sorted(x["id"] for x in seznam_videi(a.ted))))
         return
+
+    # work/ může být symlink na externí disk (docs/archiv-disk.md). Když disk
+    # není připojený, `tp.exists()` v nacti_videa vrátí False a web by POTICHU
+    # přišel o časy scén a kapitoly u všech přesunutých videí — a balík by
+    # tu ztrátu odnesl i na GitHub, kde se web staví každou hodinu.
+    visi = [p.parent.name for p in (ROOT / "videos").glob("*/work") if p.is_symlink() and not p.exists()]
+    if visi:
+        sys.exit(f"CHYBA: work/ u {len(visi)} videí vede na nepřipojený externí disk "
+                 f"(např. {visi[0]}). Bez work/timing.json by web přišel o časy — připoj disk.")
     if a.balik:
         balik(a.balik.resolve())
         return

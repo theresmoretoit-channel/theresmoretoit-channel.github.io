@@ -1,0 +1,126 @@
+{
+  "title": "Why Does Windows Still Call Your Hard Drive C:?",
+  "slug": "183-why-is-your-hard-drive-still-called-c",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly editorial illustration, 1980s and 1990s offices and home desks, beige personal computers, stacks of floppy disks, quiet interiors lit by a warm desk lamp, muted teal, slate grey and cream tones, one small amber accent, calm nostalgic mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, screen text, keyboard legends, faces, close-up of people, oversaturated, neon, blurry, low quality, deformed, sunrise, sunset, dawn, dusk, cyberpunk, futuristic"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 183,
+    "music_sections": [
+      [
+        "S01",
+        "S09"
+      ],
+      [
+        "S25b",
+        "S27"
+      ],
+      [
+        "S47",
+        "S51"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "A:": "eh colon",
+    "drive A": "drive eh",
+    "A and B": "eh and B",
+    "was A": "was eh",
+    "A wasn't": "eh wasn't",
+    "CP/M-86": "C P M eighty-six",
+    "CP/M": "C P M",
+    "MS-DOS": "em ess doss",
+    "86-DOS": "eighty-six doss",
+    "DOS": "doss",
+    "lives": "livs",
+    "C:": "C colon",
+    "B:": "B colon",
+    "\\Device\\HarddiskVolume3": "Device, Hard Disk Volume Three",
+    "1970s": "nineteen seventies",
+    "1974": "nineteen seventy-four",
+    "1980": "nineteen eighty",
+    "1980s": "nineteen eighties",
+    "1981": "nineteen eighty-one",
+    "1983": "nineteen eighty-three",
+    "1990s": "nineteen nineties",
+    "1993": "nineteen ninety-three",
+    "2000": "two thousand",
+    "8080": "eighty eighty",
+    "8086": "eighty eighty-six",
+    "1969": "nineteen sixty-nine"
+  },
+  "archive_grade": {
+    "saturation": 95,
+    "tint_amount": 0,
+    "vignette": false
+  }
+}

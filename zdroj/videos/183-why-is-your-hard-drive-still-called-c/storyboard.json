@@ -1,0 +1,522 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese paradox (seznam začíná u C, A a B chybí), ne atmosféru. PÁTEŘ 1 `rada()` se zavádí tady: dlaždice písmen na pevných souřadnicích RADA, prázdná = čárkovaně. Žádné logo Windows (ochranná známka).",
+      "diagram_generator": "uvod",
+      "diagram": "Okno Windows „This PC“ (záhlaví vpravo _ □ ×), sekce DEVICES AND DRIVES. Pod ním PÁTEŘ: řada dlaždic A: B: C: D:. A: a B: čárkovaně prázdné, C: ambrově (LOCAL DISK), D: tlumeně."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Tři místa ze scénáře (notebook, datové centrum, stůl) a otázka „where did A and B go?“. Otazník ambrově = o tom je řeč.",
+      "diagram_generator": "uvod",
+      "diagram": "Tři zařízení vedle sebe: nový notebook, serverová skříň, stolní PC; u každého štítek C:. Nad nimi dvě čárkované prázdné dlaždice A: B: s ambrovým otazníkem.",
+      "pause": 1.0
+    },
+    {
+      "id": "S03",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S03.png",
+      "note": "IBM PC 5150 (1981) se dvěma disketovými mechanikami. PICK OVĚŘEN NA KONTAKTNÍM LISTU 2026-12-02: obě mechaniky vidět (PD, Vintageibmmt). Fact check S03: tisková zpráva IBM 1981.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "IBM Personal Computer 5150",
+        "pick": 5
+      }
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Dvě mechaniky = dvě písmena. Dlaždice z PÁTEŘE `rada()` na TÝCHŽ souřadnicích jako v S01 (registr invariantů), skříň se kreslí pod ně. Disketa 5,25\" (IBM PC 1981).",
+      "diagram_generator": "diskety",
+      "diagram": "Skříň IBM PC zepředu se dvěma šachtami. Nad levou dlaždice A: (PROGRAM), nad pravou B: (DATA). Mezi nimi ambrová šipka COPY A: → B:."
+    },
+    {
+      "id": "S05",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S05.png",
+      "note": "IBM PC XT (1983) s vestavěným diskem. PICK 0 OVĚŘEN NA KONTAKTNÍM LISTU 2026-12-02 (CC0, phreakindee): jedna disketová mechanika + disk. S05 rozdělena od S05a jen značkou (text beze změny): vcelku ~19 s a dvě myšlenky. Pauza 0,5, protože S05a začíná „And“.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "IBM PC XT 5160",
+        "pick": 0
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S05a",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05a.png",
+      "note": "Pokyn ChatGPT: A: a B: vedou do JEDNÉ fyzické mechaniky — jinak to vypadá jako zvláštní kopírovací funkce DOSu. Žádná citace hlášky DOSu (není ve fact checku). Pauza 0,6: S05b začíná „So“.",
+      "diagram_generator": "diskety",
+      "diagram": "Skříň XT: JEDNA disketová mechanika a pevný disk. Dlaždice A: a B: z páteře, z obou šipka do TÉŽE mechaniky. Vedle dvě diskety DISK 1 / DISK 2 se šipkami výměny SWAP.",
+      "pause": 0.6
+    },
+    {
+      "id": "S05b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05b.png",
+      "note": "Beat „C.“: C: je jediná ambrová věc v obraze.",
+      "diagram_generator": "diskety",
+      "diagram": "PÁTEŘ `rada()`: A: a B: tlumeně (obě šipkou k jedné disketové mechanice), C: ambrově nad pevným diskem. Nápis NEXT LETTER.",
+      "pause": 1.4
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "„Explains 1983 perfectly“: fajfka patří k roku 1983, ne k dnešku (ten přijde v S07).",
+      "diagram_generator": "uvod",
+      "diagram": "Karta 1983 s fajfkou; pod ní tlumeně disketa a pevný disk.",
+      "pause": 0.6
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Přebití otázky kolem 1:15 (druhá branka). Disketa ČÁRKOVANĚ = neexistuje (konvence 2).",
+      "diagram_generator": "uvod",
+      "diagram": "Moderní tenký notebook, nad ním THIS YEAR; na displeji seznam disků začínající C:. Vedle disketa čárkovaně a přeškrtnutá."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Dvě otázky scénáře: proč se písmena neposunula (šipka C → A čárkovaně = nestalo se) a proč vůbec písmena.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `rada()`: A: B: prázdné čárkované, C: plné; čárkovaná oblouková šipka z C: na místo A: s ambrovým otazníkem. Pod tím tlumeně WHY LETTERS AT ALL?"
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Teaser hlavní pointy (C: je převlek, S41–S43). VÝZVA K ODBĚRU ZA S09 (konec úvodního bloku, ~1:35): levý dolní roh prázdný, žádný svgkit.title().",
+      "diagram_generator": "uvod",
+      "diagram": "Velká dlaždice C: uprostřed; pod ní obrys disku, ke kterému štítek nedoléhá (čárkovaná vazba). Ambrově otazník.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Přechod do historie. Běží přes ni výzva k odběru (4 s) → levý dolní roh prázdný.",
+      "diagram_generator": "cpm",
+      "diagram": "Časová osa 1969 … 1983: ambrová značka 1974, šipka zpět od 1981 (IBM PC) do 1974."
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Kildallova fotka na Commons není (hledáno 2026-12-02: jen budova DRI), proto kresba.",
+      "diagram_generator": "cpm",
+      "diagram": "Čip INTEL 8080 uprostřed, vlevo malý mikropočítač; ambrově CP/M · 1974, pod tím GARY KILDALL."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Písmena vznikají tady — tytéž dlaždice jako v S01, aby se divák chytil.",
+      "diagram_generator": "cpm",
+      "diagram": "Dvě disketové mechaniky s dlaždicemi A: a B: z PÁTEŘE `rada()`; vedle okno terminálu s monospace A> A: — první mechanika ambrově."
+    },
+    {
+      "id": "S13",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S13.png",
+      "note": "Atmosféra „standard business system“; SDXL nezná konkrétní stroj, takže žádný model. Ne první scéna.",
+      "prompt": "a small late 1970s business office, an early microcomputer with a separate monitor and two floppy drives on a wooden desk, binders and boxes of floppy disks on shelves, warm desk lamp, quiet afternoon"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Čárkovaně = to, co ještě neexistuje. Pauza 0,5: S15 začíná „So“.",
+      "diagram_generator": "cpm",
+      "diagram": "Čip 8086 vlevo; vpravo čárkovaný rámeček CP/M-86 s přesýpacími hodinami (LATE). Nahoře TIM PATERSON · SEATTLE COMPUTER PRODUCTS · 1980.",
+      "pause": 0.5
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Pointa: podobnost je záměrná, kvůli převodu programů.",
+      "diagram_generator": "cpm",
+      "diagram": "Vlevo krabička CP/M PROGRAM, šipka do nového systému vpravo (zatím bez jména); nad šipkou WORKS LIKE CP/M."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Krátký beat, jen název.",
+      "diagram_generator": "cpm",
+      "diagram": "Velké QDOS, pod ním QUICK AND DIRTY OPERATING SYSTEM."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "„Drive letters came along with everything else“: dlaždice jedou s řetězem, tlumeně.",
+      "diagram_generator": "cpm",
+      "diagram": "Řetěz QDOS → MS-DOS → PC DOS (IBM PC, 1981); pod řetězem putují dlaždice A: B:."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Pokyn ChatGPT: „It was there from day one“ vypíchnout jako předěl. Konec bloku CP/M.",
+      "diagram_generator": "cpm",
+      "diagram": "Řetěz CP/M → QDOS → MS-DOS se znakem ≈ mezi články; přes obraz ambrově a velkým písmem COMPATIBLE FROM DAY ONE.",
+      "pause": 2.6
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Fotka Thompsona a Ritchieho pod dotazem na Commons nevyšla; kresba nese tvrzení „no drive letters“.",
+      "diagram_generator": "strom",
+      "diagram": "Vlevo minipočítač (skříň s páskovými cívkami), nápis UNIX · BELL LABS · 1969; vpravo přeškrtnutá dlaždice C:."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Jeden strom, jeden kořen. Druhý disk ambrově, protože o něm je řeč. Názvy složek ilustrační.",
+      "diagram_generator": "strom",
+      "diagram": "Strom od kořene /: větve home, usr, data; druhý disk (ambrově) připojený jako složka /data/disk2."
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Dvě odpovědi na tutéž otázku. Konec bloku.",
+      "diagram_generator": "strom",
+      "diagram": "Dva panely: LETTERS (dlaždice C: a D:) a ONE TREE (/ se dvěma disky ve stromu). Pod nimi WINDOWS / LINUX, MACOS.",
+      "pause": 2.4
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Písmeno je dohoda, ne vlastnost hardwaru — čárkovaná vazba (konvence 2).",
+      "diagram_generator": "konvence",
+      "diagram": "Pevný disk bez písmene; nad ním dlaždice C: zavěšená na čárkované čáře s popiskem CONVENTION. Pod diskem NOTHING IN THE HARDWARE."
+    },
+    {
+      "id": "S23",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S23.png",
+      "note": "NEC PC-98 (CC0, Darklanlan). Dotaz zúžen 2026-12-02: „NEC PC-9801“ s pick 5 vrátil napodruhé zvukovou kartu (pořadí Commons se mění).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "PC-9801 computer set",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Fact check S24 (manuál NEC k Win 95): boot z diskety → disketa A:, disk B:; boot z disku → disk A:, disketa C:. Disketě při bootu z disku písmeno NEDÁVÁME (scénář říká jen „came after it“).",
+      "diagram_generator": "konvence",
+      "diagram": "Dva řádky: BOOT FROM FLOPPY → disketa A:, disk B:; BOOT FROM HARD DISK → disk A: ambrově, disketa až za ním (AFTER IT, bez písmene)."
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "„Late 1990s“ je rozsah, ne datum → přechod pruhů čárkovaně.",
+      "diagram_generator": "konvence",
+      "diagram": "Časová osa 1985–2000: pruh PC-98 slábne koncem 90. let, pruh IBM-COMPATIBLE PCS sílí; na konci dlaždice C: ambrově nad diskem."
+    },
+    {
+      "id": "S25b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25b.png",
+      "note": "Shrnutí bloku konvence a nová otázka. Pauza 1,2: S26 začíná „And the answer“.",
+      "diagram_generator": "konvence",
+      "diagram": "PÁTEŘ `rada()`: A: B: tlumeně, C: ambrově s nápisem NEXT FREE LETTER; vpravo otazník WHY DID IT STAY?",
+      "pause": 1.2
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "„Everything written afterwards“ — software se hromadí.",
+      "diagram_generator": "zavislost",
+      "diagram": "Hromádka krabiček PROGRAMS rostoucí doprava, nad ní osa 1980s → 1990s."
+    },
+    {
+      "id": "S27",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S27.png",
+      "note": "Atmosféra: lidé, kteří psali programy v 80. a 90. letech. Obrazovka bez čitelného textu (negativ).",
+      "prompt": "a cluttered 1980s home office at night, a beige personal computer with a glowing green monochrome monitor, printed program listings and manuals stacked beside the keyboard, boxes of floppy disks, warm desk lamp",
+      "pause": 0.6
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Tři pokyny scénáře = tři napevno zapsané cesty. Monospace. Cesty ilustrační.",
+      "diagram_generator": "zavislost",
+      "diagram": "Okno editoru (záhlaví Windows) se třemi řádky cest: C:\\PROGRAM, C:\\SETTINGS, C:\\WINDOWS\\FILE.DLL — C: v každém ambrově."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "SystemDrive od NT (fact check S29). Pauza 0,5: S30 začíná „But“.",
+      "diagram_generator": "zavislost",
+      "diagram": "Program se ptá bublinou WHERE IS THE SYSTEM? → Windows odpovídá SYSTEMDRIVE = C:.",
+      "pause": 0.5
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Fajfka u obou — oba fungují, dokud je odpověď C.",
+      "diagram_generator": "zavislost",
+      "diagram": "Dva programy: jeden se ptá, druhý má C:\\ napevno. Oba s fajfkou, pod nimi AS LONG AS THE ANSWER IS C:."
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Každý program přidává jednu vazbu. Pauza 1,0: S32 začíná „And when“.",
+      "diagram_generator": "zavislost",
+      "diagram": "Dlaždice C: uprostřed, k ní vedou tenké čáry od mnoha krabiček programů kolem; nápis HABIT → DEPENDENCY.",
+      "pause": 1.0
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Windows na druhém oddílu = D nebo E (fact check S32).",
+      "diagram_generator": "zavislost",
+      "diagram": "Pruh disku se dvěma oddíly: první C: tlumeně, druhý D: ambrově s WINDOWS; nahoře WINDOWS XP YEARS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Šipka míří od programu na špatné místo — cíl odpovídá větě „installed themselves in the wrong place“.",
+      "diagram_generator": "zavislost",
+      "diagram": "Týž pruh: program míří čárkovanou šipkou na C:\\WINDOWS a netrefí; Windows sedí na D:. Ikona souboru s otazníkem."
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Fact check S34: platí pro instalaci z DVD/USB, ne vždy — proto v obraze DVD OR USB.",
+      "diagram_generator": "zavislost",
+      "diagram": "Pruh disku se třemi oddíly; Windows instalováno na třetí a právě ten nese dlaždici C: ambrově. Nahoře SINCE WINDOWS VISTA · DVD OR USB.",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Konec bloku: Microsoft konvenci vynucuje.",
+      "diagram_generator": "zavislost",
+      "diagram": "Dlaždice C: s razítkem ENFORCED.",
+      "pause": 2.4
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Zážitek uživatele (B: pro zálohy). Pauza 0,5: S37 začíná „But“.",
+      "diagram_generator": "zavislost",
+      "diagram": "PÁTEŘ `rada()`: A: prázdné čárkované, B: přiřazené externímu disku BACKUP (ambrově), C: systém.",
+      "pause": 0.5
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Mount Manager drží A/B pro diskety (fact check S37). Před hlavním obratem dlouhá pauza.",
+      "diagram_generator": "zavislost",
+      "diagram": "PÁTEŘ `rada()`: A: B: drží čárkované ikony disket (HELD FOR FLOPPIES), nové disky dostávají D: E: F: — šipka FROM C: ONWARDS.",
+      "pause": 3.0
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Začátek hlavní pointy.",
+      "diagram_generator": "nt",
+      "diagram": "Časová osa s ambrovou značkou 1993 WINDOWS NT, pod ní NEW, FROM THE GROUND UP."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "„Built on it“ = stoh na základu; disky ve spodní vrstvě bez dlaždic.",
+      "diagram_generator": "nt",
+      "diagram": "Sloupec verzí XP, VISTA, 7, 8, 10, 11 stojí na základové desce NT. Pod deskou disky bez písmen."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Pevné souřadnice ZARIZENI; táž geometrie v S40–S43. Pauza 0,6: S41 začíná „And C:?“.",
+      "diagram_generator": "nt",
+      "diagram": "PÁTEŘ 2 `zarizeni()`: rámeček zařízení s ikonou disku a monospace jménem \\Device\\HarddiskVolume3.",
+      "pause": 0.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Pokyn ChatGPT: nakreslit vztah štítek → zařízení, ne terminál. Šipka míří OD písmene K zařízení.",
+      "diagram_generator": "nt",
+      "diagram": "Dlaždice C: vlevo → ambrová šipka SYMBOLIC LINK → zařízení (PÁTEŘ 2). Nad tím malá tabulka INTERNAL LIST OF NAMES s řádkem C: → \\Device\\HarddiskVolume3."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "„Label stuck on the outside“: dlaždice C: překrývá okraj rámečku.",
+      "diagram_generator": "nt",
+      "diagram": "Program s cestou C:\\… → štítek C: → zařízení. Štítek leží přes okraj rámečku zařízení, nalepený zvenku. Nápis THE LETTER IS NOT THE DISK."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Hlavní pointa. VÝZVA K ODBĚRU ZA S43: levý dolní roh prázdný, žádný svgkit.title().",
+      "diagram_generator": "nt",
+      "diagram": "Zařízení (PÁTEŘ 2) a před ním dlaždice C: jako kostým; vedle tlumeně okno programu FROM THE 1980s. Nápis A COSTUME.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Rým se S20 (Unix). 26 dlaždic = „twenty six letters weren't enough“ (assert na 26). Běží přes ni výzva → levý dolní roh prázdný.",
+      "diagram_generator": "nt",
+      "diagram": "Vlevo strom C:\\ → DATA → DISK2 s druhým diskem připojeným do složky (ambrově, jako v S20). Vpravo mřížka 26 dlaždic A … Z — všechny plné."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "„Never quite fits in“.",
+      "diagram_generator": "nt",
+      "diagram": "Složka s připojeným diskem a program s otazníkem: EVERY DISK HAS A LETTER?"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Bez konkrétních čísel (nejsou doložená). Zkušenost uživatele; fact check S46.",
+      "diagram_generator": "nt",
+      "diagram": "Program zapisuje do C:\\DATA\\DISK2 (šipka WRITES → druhý disk), ale volné místo čte z C: (šipka FREE SPACE? → měřák C:). Dva měřáky: C: skoro plný, DISK 2 volný.",
+      "pause": 2.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Diskety vysvětlují původ, ne důvod.",
+      "diagram_generator": "zaver",
+      "diagram": "Dvě karty: WHERE IT CAME FROM → disketa (fajfka), WHY IT STAYED → ? (ambrově)."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Váhy: porušit slib váží víc.",
+      "diagram_generator": "zaver",
+      "diagram": "Váhy: na jedné misce KEEPING THE PROMISE (malé), na druhé hromada programů BREAKING IT; váhy nakloněné k BREAKING IT. Nahoře 40 YEARS OF SOFTWARE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S49",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S49.png",
+      "note": "Atmosféra „staré věci přežívají“; poslední SDXL, mimo posledních 20 s.",
+      "prompt": "an old beige personal computer on a desk in a quiet modern room, soft daylight from a window, plants and books around it, the old machine still switched on and working",
+      "pause": 1.4
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Výplata páteře: „seats saved for guests“. Posledních 20 s: kreslí se jen pod ZAVER_Y, horní polovina pro závěrečnou obrazovku.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ `rada()` (výplata): A: a B: jako dvě prázdné židle s cedulkou RESERVED, C: D: obsazené. Vše POD ZAVER_Y.",
+      "pause": 1.4
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Otázka do komentářů: A:/B: čárkované s otazníkem | C: ztlumené, D: svítí, nad ním okno WINDOWS a otazník. Posledních 20 s: horní polovina volná.",
+      "diagram_generator": "zaver",
+      "diagram": "Dva panely: LETTERS (C:\\) a ONE TREE (/) s otazníkem mezi nimi; vše pod ZAVER_Y."
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+1
+00:00:00,000 --> 00:00:03,220
+Open almost any Windows computer
+and look at its drives.
+
+2
+00:00:03,540 --> 00:00:05,500
+There is no drive A.
+
+3
+00:00:05,660 --> 00:00:07,260
+There is no drive B.
+
+4
+00:00:07,720 --> 00:00:09,620
+The list simply starts at C.
+
+5
+00:00:10,257 --> 00:00:12,377
+It's like that on a brand new laptop.
+
+6
+00:00:12,997 --> 00:00:15,967
+It's like that on a server
+in a data centre.
+
+7
+00:00:16,137 --> 00:00:19,897
+It's probably like that
+on the computer on your desk right now.
+
+8
+00:00:20,317 --> 00:00:22,557
+So where did A and B go?
+
+9
+00:00:23,401 --> 00:00:25,581
+The short answer is floppy disks.
+
+10
+00:00:26,201 --> 00:00:31,681
+When IBM launched its Personal Computer
+in 1981, there was no hard disk at all.
+
+11
+00:00:32,201 --> 00:00:35,101
+Programs and files lived on floppy disks.
+
+12
+00:00:35,768 --> 00:00:38,108
+The machine could take two floppy drives.
+
+13
+00:00:38,508 --> 00:00:41,908
+The first was A. The second was B.
+
+14
+00:00:42,128 --> 00:00:46,528
+One for your program, one for your data,
+and you could copy from one to the other.
+
+15
+00:00:47,091 --> 00:00:53,851
+Then, in 1983, came the IBM PC XT,
+with a ten megabyte hard disk built in.
+
+16
+00:00:54,098 --> 00:00:56,358
+And here's a detail most people miss.
+
+17
+00:00:57,198 --> 00:00:59,938
+The basic XT had just one floppy drive.
+
+18
+00:01:00,098 --> 00:01:02,538
+But DOS pretended there were two.
+
+19
+00:01:03,218 --> 00:01:05,078
+A and B pointed to the very same drive,
+
+20
+00:01:05,308 --> 00:01:09,318
+and to copy between two disks,
+DOS simply asked you to swap them.
+
+21
+00:01:09,659 --> 00:01:13,019
+So the hard disk got the next letter. C.
+
+22
+00:01:14,346 --> 00:01:16,526
+That's the story most people know.
+
+23
+00:01:16,726 --> 00:01:19,906
+And it explains 1983 perfectly.
+
+24
+00:01:20,495 --> 00:01:23,335
+What it doesn't explain
+is why a laptop bought this year,
+
+25
+00:01:23,415 --> 00:01:27,475
+which has never seen a floppy disk
+and never will, still starts at C.
+
+26
+00:01:28,313 --> 00:01:33,033
+Floppy drives started disappearing from
+new computers more than twenty years ago.
+
+27
+00:01:33,793 --> 00:01:35,713
+So why didn't the letters move up?
+
+28
+00:01:36,073 --> 00:01:37,833
+Why are there letters at all?
+
+29
+00:01:38,397 --> 00:01:40,257
+And here's the strange part.
+
+30
+00:01:40,877 --> 00:01:43,457
+Windows itself
+doesn't really believe in them.
+
+31
+00:01:45,687 --> 00:01:47,507
+To see where the letters came from,
+
+32
+00:01:47,587 --> 00:01:51,787
+we have to go back
+before the IBM PC, to 1974.
+
+33
+00:01:52,738 --> 00:01:54,858
+That year, a programmer
+called Gary Kildall
+
+34
+00:01:55,088 --> 00:01:57,158
+wrote an operating system
+for small computers
+
+35
+00:01:57,388 --> 00:02:00,218
+built around Intel's 8080 chip.
+
+36
+00:02:01,138 --> 00:02:02,698
+He called it CP/M.
+
+37
+00:02:03,439 --> 00:02:06,359
+CP/M named its disk drives with letters.
+
+38
+00:02:07,239 --> 00:02:10,239
+The first drive was A, the second B,
+and so on.
+
+39
+00:02:10,819 --> 00:02:13,859
+Type A:, and you were working
+on the first drive.
+
+40
+00:02:14,547 --> 00:02:18,447
+By the end of the 1970s,
+CP/M was the standard system
+
+41
+00:02:18,677 --> 00:02:20,567
+for business microcomputers,
+
+42
+00:02:20,647 --> 00:02:24,087
+and a large library of programs
+grew up around it.
+
+43
+00:02:24,605 --> 00:02:27,925
+In 1980, Tim Paterson
+at Seattle Computer Products
+
+44
+00:02:28,155 --> 00:02:31,645
+needed an operating system for the 8086.
+
+45
+00:02:31,865 --> 00:02:34,485
+CP/M for that chip was running late.
+
+46
+00:02:34,812 --> 00:02:38,632
+So he wrote his own,
+and made it work like CP/M on purpose,
+
+47
+00:02:39,012 --> 00:02:42,492
+so that CP/M programs
+could be moved over with little effort.
+
+48
+00:02:43,207 --> 00:02:47,007
+He called it QDOS:
+the Quick and Dirty Operating System.
+
+49
+00:02:47,719 --> 00:02:51,089
+Microsoft bought it
+and turned it into MS-DOS.
+
+50
+00:02:51,659 --> 00:02:56,479
+IBM offered it with its new PC in 1981,
+as PC DOS.
+
+51
+00:02:56,879 --> 00:02:59,799
+Drive letters came along
+with everything else.
+
+52
+00:03:00,405 --> 00:03:01,965
+So the first thing to know about DOS
+
+53
+00:03:02,195 --> 00:03:05,505
+is that it was built to be compatible
+with something older.
+
+54
+00:03:06,325 --> 00:03:09,565
+Compatibility wasn't a burden
+it picked up later in life.
+
+55
+00:03:10,145 --> 00:03:11,965
+It was there from day one.
+
+56
+00:03:14,575 --> 00:03:18,215
+Meanwhile, a different idea
+had already been around for years.
+
+57
+00:03:18,635 --> 00:03:23,935
+Unix, born at Bell Labs in 1969,
+had no drive letters at all.
+
+58
+00:03:24,465 --> 00:03:27,825
+Everything hung from a single tree,
+starting at one root.
+
+59
+00:03:28,265 --> 00:03:30,885
+A second disk didn't get a new name.
+
+60
+00:03:31,185 --> 00:03:34,105
+It was simply attached
+somewhere inside the tree,
+
+61
+00:03:34,185 --> 00:03:35,945
+as if it were just another folder.
+
+62
+00:03:36,683 --> 00:03:39,503
+Linux and macOS still work this way.
+
+63
+00:03:40,063 --> 00:03:43,623
+Two different answers to the same
+question, and both are still with us.
+
+64
+00:03:46,103 --> 00:03:48,983
+So by 1983, the hard disk was C.
+
+65
+00:03:49,623 --> 00:03:51,403
+But that was only a convention.
+
+66
+00:03:52,163 --> 00:03:55,143
+Nothing in the hardware said
+the hard disk had to be C.
+
+67
+00:03:55,760 --> 00:03:57,860
+In Japan, you can see the proof.
+
+68
+00:03:58,800 --> 00:04:02,400
+NEC's PC-98 computers
+dominated the Japanese market
+
+69
+00:04:02,630 --> 00:04:06,070
+from the 1980s until the mid-1990s.
+
+70
+00:04:06,620 --> 00:04:10,960
+They ran their own version of MS-DOS,
+and later of Windows.
+
+71
+00:04:11,796 --> 00:04:15,116
+On a PC-98, A wasn't kept for floppies.
+
+72
+00:04:15,296 --> 00:04:18,556
+Start the computer from a floppy,
+and the floppy was A.
+
+73
+00:04:18,756 --> 00:04:22,156
+Start it from the hard disk,
+and the hard disk was A.
+
+74
+00:04:22,796 --> 00:04:24,696
+The floppies came after it.
+
+75
+00:04:25,231 --> 00:04:27,391
+In the end, Japan switched too.
+
+76
+00:04:28,351 --> 00:04:31,551
+As the PC-98 gave way
+to IBM-compatible PCs
+
+77
+00:04:31,781 --> 00:04:36,411
+in the late 1990s,
+the hard disk became C there as well.
+
+78
+00:04:36,977 --> 00:04:39,277
+So C was never a law of nature.
+
+79
+00:04:39,937 --> 00:04:43,097
+It was just the next free letter
+on one American computer.
+
+80
+00:04:43,997 --> 00:04:46,517
+The real question is why it stayed there.
+
+81
+00:04:47,483 --> 00:04:50,443
+And the answer is everything
+that was written afterwards.
+
+82
+00:04:51,163 --> 00:04:53,463
+Through the 1980s and 1990s,
+
+83
+00:04:53,543 --> 00:04:56,543
+countless programs, installers
+and scripts were written
+
+84
+00:04:56,773 --> 00:04:59,323
+by people who knew
+that the hard disk was C.
+
+85
+00:05:00,203 --> 00:05:02,843
+So they wrote C: straight into the code.
+
+86
+00:05:03,285 --> 00:05:04,985
+Install yourself here.
+
+87
+00:05:05,285 --> 00:05:06,785
+Keep your settings there.
+
+88
+00:05:07,125 --> 00:05:09,825
+Look for this file
+in the Windows folder on C.
+
+89
+00:05:10,467 --> 00:05:13,787
+Windows actually has a way
+to ask where the system lives.
+
+90
+00:05:14,487 --> 00:05:17,347
+In Windows NT, a setting
+called SystemDrive
+
+91
+00:05:17,427 --> 00:05:20,427
+has been there since the early 1990s.
+
+92
+00:05:20,569 --> 00:05:25,389
+But a program that never asks still works
+perfectly, as long as the answer is C.
+
+93
+00:05:26,249 --> 00:05:28,109
+And for nearly everyone, it was.
+
+94
+00:05:28,795 --> 00:05:31,095
+That's how a habit becomes a dependency.
+
+95
+00:05:32,135 --> 00:05:35,295
+Every program that assumed C
+made it a little more expensive
+
+96
+00:05:35,525 --> 00:05:38,295
+for the system drive to be anything but C.
+
+97
+00:05:39,141 --> 00:05:41,401
+And when it wasn't C, things broke.
+
+98
+00:05:42,421 --> 00:05:45,261
+In the Windows XP years,
+people who installed Windows
+
+99
+00:05:45,491 --> 00:05:49,021
+on a second partition
+often ended up with it on D or E.
+
+100
+00:05:49,407 --> 00:05:51,287
+Windows itself coped.
+
+101
+00:05:51,647 --> 00:05:53,767
+Plenty of other software didn't.
+
+102
+00:05:53,987 --> 00:05:58,547
+Programs installed themselves in the wrong
+place, or couldn't find their own files.
+
+103
+00:05:59,385 --> 00:06:03,425
+Since Windows Vista,
+when you install from a disc or USB stick,
+
+104
+00:06:03,505 --> 00:06:06,065
+the installer quietly avoids all that.
+
+105
+00:06:06,665 --> 00:06:11,725
+Whichever partition Windows goes onto,
+Windows will see that partition as C.
+
+106
+00:06:12,147 --> 00:06:16,927
+In other words, Microsoft stopped fighting
+the convention and started enforcing it.
+
+107
+00:06:19,437 --> 00:06:22,877
+And the letters A and B?
+They aren't forbidden.
+
+108
+00:06:23,537 --> 00:06:26,777
+Windows will let you give them
+to almost any disk you like.
+
+109
+00:06:27,317 --> 00:06:30,657
+Some people quietly use B:
+for their backup drive.
+
+110
+00:06:31,100 --> 00:06:34,400
+But on its own, Windows
+still holds them for floppy drives,
+
+111
+00:06:34,500 --> 00:06:36,440
+just in case one turns up after all,
+
+112
+00:06:36,670 --> 00:06:39,560
+and gives every other disk
+a letter from C onwards.
+
+113
+00:06:42,850 --> 00:06:44,650
+Now for the strange part.
+
+114
+00:06:45,310 --> 00:06:48,910
+In 1993, Microsoft released
+a new operating system,
+
+115
+00:06:48,990 --> 00:06:52,590
+designed from the ground up. Windows NT.
+
+116
+00:06:53,467 --> 00:06:55,567
+Every version of Windows since XP,
+
+117
+00:06:55,647 --> 00:06:58,607
+including the one you use today,
+is built on it.
+
+118
+00:06:59,247 --> 00:07:02,807
+And deep inside NT,
+disks don't have letters at all.
+
+119
+00:07:03,336 --> 00:07:05,616
+To the system itself,
+your disk is a device
+
+120
+00:07:05,846 --> 00:07:08,676
+with a long, dull name, something like
+\Device\HarddiskVolume3.
+
+121
+00:07:10,912 --> 00:07:14,612
+And C:? C: is just a shortcut.
+
+122
+00:07:15,512 --> 00:07:19,732
+A symbolic link, kept in an internal list
+of names, that points to that device.
+
+123
+00:07:20,505 --> 00:07:23,165
+It's there so that programs
+expecting DOS-style paths
+
+124
+00:07:23,395 --> 00:07:25,685
+still find what they're looking for.
+
+125
+00:07:26,345 --> 00:07:28,415
+The letter isn't the disk.
+
+126
+00:07:28,525 --> 00:07:30,545
+It's a label stuck on the outside.
+
+127
+00:07:31,485 --> 00:07:33,985
+In a sense, C: is a costume.
+
+128
+00:07:34,545 --> 00:07:37,745
+Windows wears it
+for programs written in the 1980s,
+
+129
+00:07:37,825 --> 00:07:39,805
+and for everything that copied them.
+
+130
+00:07:42,135 --> 00:07:45,455
+And because it's only a label,
+Windows can do without it.
+
+131
+00:07:46,015 --> 00:07:51,595
+Since Windows 2000, you can attach a disk
+inside a folder, just like Unix does.
+
+132
+00:07:52,215 --> 00:07:55,975
+Partly because twenty six letters
+simply weren't enough for some machines.
+
+133
+00:07:56,806 --> 00:07:59,246
+It works. But it never quite fits in.
+
+134
+00:07:59,846 --> 00:08:03,066
+Some software still assumes
+that every disk has a letter.
+
+135
+00:08:03,709 --> 00:08:05,789
+Ask such a program how much space is left
+
+136
+00:08:06,019 --> 00:08:08,869
+in that folder,
+and it looks at the start of the path.
+
+137
+00:08:09,469 --> 00:08:10,729
+It sees C.
+
+138
+00:08:10,809 --> 00:08:15,529
+So it reports the free space on C,
+not on the disk it's actually writing to.
+
+139
+00:08:18,159 --> 00:08:20,879
+So why is your hard drive still called C?
+
+140
+00:08:21,479 --> 00:08:23,299
+Not because of floppy disks.
+
+141
+00:08:23,819 --> 00:08:26,359
+They only explain
+where the letter came from.
+
+142
+00:08:26,857 --> 00:08:28,397
+It's still C because forty years
+
+143
+00:08:28,627 --> 00:08:31,597
+of software was written by people
+who assumed it would be.
+
+144
+00:08:32,057 --> 00:08:35,577
+Keeping that promise
+costs Microsoft almost nothing.
+
+145
+00:08:35,997 --> 00:08:38,477
+Breaking it would cost everyone something.
+
+146
+00:08:39,653 --> 00:08:42,113
+That's how old things survive
+in computing.
+
+147
+00:08:42,993 --> 00:08:45,613
+Not because nobody could build
+something better,
+
+148
+00:08:45,853 --> 00:08:47,453
+but because so much was built on top
+
+149
+00:08:47,683 --> 00:08:50,993
+that the old thing quietly became
+part of the foundation.
+
+150
+00:08:52,319 --> 00:08:54,219
+Floppy drives are long gone.
+
+151
+00:08:54,839 --> 00:08:57,959
+But their places, A and B,
+are still kept free,
+
+152
+00:08:58,059 --> 00:09:01,599
+like seats saved for guests
+who stopped coming a generation ago.
+
+153
+00:09:02,745 --> 00:09:04,625
+So here's a question for you.
+
+154
+00:09:05,225 --> 00:09:07,925
+Does any of your drives use A: or B:?
+
+155
+00:09:08,605 --> 00:09:12,405
+And have you ever had Windows installed
+on a drive other than C:?
+
+156
+00:09:13,285 --> 00:09:14,755
+Let me know in the comments.
