@@ -934,11 +934,13 @@ def sitemapy(videa, temata):
     podle jednoho hlášení přečte (docs/web.md)."""
     radky = {l: [] for l in LANGS}
     adresy = []
+    prosty = []
 
     def url(lang, cesta, alts, lastmod):
         a = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{u}"/>' for l, u in alts)
         radky[lang].append(f"<url><loc>{SITE}{cesta}</loc><lastmod>{lastmod}</lastmod>{a}</url>")
         adresy.append(SITE + cesta)
+        prosty.append(f"<url>\n<loc>{SITE}{cesta}</loc>\n<lastmod>{lastmod}T00:00:00+00:00</lastmod>\n</url>")
 
     dnes = dt.date.today().isoformat()
     homes = [(l, prefix(l) + "/") for l in LANGS]
@@ -953,7 +955,15 @@ def sitemapy(videa, temata):
             url(l, u, alts, v["datum"])
     # /sitemap/ (adresář) zkouška 2026-12-06: jiná adresa k odeslání v GSC.
     vse = URLSET + "\n".join(r for l in LANGS for r in radky[l]) + "\n</urlset>\n"
+    # /sitemap-basic.xml (2026-12-06): přesná napodobenina funkčního sitemapu
+    # fjalla.eu (GitHub Pages, GSC ho načetl): xsi:schemaLocation, bez hreflang,
+    # prvek na řádek, lastmod s časem a zónou.
+    basic = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
+             'xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 '
+             'http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" '
+             'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(prosty) + "\n</urlset>\n")
     out = {"/sitemap.txt": "\n".join(adresy) + "\n",
+           "/sitemap-basic.xml": basic,
            "/sitemap/index.xml": vse,
            "/sitemap.xml": URLSET + "\n".join(r for l in LANGS for r in radky[l]) + "\n</urlset>\n"}
     idx = []
