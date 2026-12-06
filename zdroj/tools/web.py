@@ -951,7 +951,10 @@ def sitemapy(videa, temata):
         alts = [(l, url_videa(v, l)) for l in LANGS if l in v["scenar"]]
         for l, u in alts:
             url(l, u, alts, v["datum"])
+    # /sitemap/ (adresář) zkouška 2026-12-06: jiná adresa k odeslání v GSC.
+    vse = URLSET + "\n".join(r for l in LANGS for r in radky[l]) + "\n</urlset>\n"
     out = {"/sitemap.txt": "\n".join(adresy) + "\n",
+           "/sitemap/index.xml": vse,
            "/sitemap.xml": URLSET + "\n".join(r for l in LANGS for r in radky[l]) + "\n</urlset>\n"}
     idx = []
     for l in LANGS:
