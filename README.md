@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (171)
+### Videos (172)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -186,4 +186,5 @@ Videos about questions that sound simple until you look closer.
 - [How Do You Fix an Internet Cable on the Ocean Floor?](https://theresmoretoit-channel.github.io/videos/how-do-you-fix-an-internet-cable-on-the-ocean-floor/)
 - [What Planet Could Be Hiding Beyond Neptune?](https://theresmoretoit-channel.github.io/videos/what-planet-could-be-hiding-beyond-neptune/)
 - [Why Is Most of the World's Steel Still Made the 1952 Way?](https://theresmoretoit-channel.github.io/videos/why-is-most-of-the-worlds-steel-still-made-the-1952-way/)
+- [What Happened to the Kids Taught a Different Alphabet?](https://theresmoretoit-channel.github.io/videos/what-happened-to-the-kids-taught-a-different-alphabet/)
 - [How Close Is AI to Breaking the Internet's Encryption?](https://theresmoretoit-channel.github.io/videos/how-close-is-ai-to-breaking-the-internets-encryption/)

@@ -1,6 +1,6 @@
 # YouTube — 174 „How Would We Know If World War III Had Already Begun?“
 
-Stav: **naplánováno na zveřejnění 6. 12. 2026.** Ručně ve Studiu hotovo (uživatel 2026-11-30): zbylých 11 titulkových stop, americká stopa, závěrečná obrazovka, karta, playlist `spolecnost`. Nahráno 2026-11-30 (MP4 ručně ve Studiu). Přes API 2026-11-30: nastavení, popis, tagy, náhled, lokalizace 13, titulky jen `en`, `en-US`, `cs`, `sv` (automatický přepis už nebyl). **Zbylých 11 titulkových stop nahraje uživatel ručně ve Studiu** (šetří kvótu).
+Stav: **naplánováno na zveřejnění 7. 12. 2026 21:00** (posunul uživatel 2026-12-06). Ručně ve Studiu hotovo (uživatel 2026-11-30): zbylých 11 titulkových stop, americká stopa, závěrečná obrazovka, karta, playlist `spolecnost`. Nahráno 2026-11-30 (MP4 ručně ve Studiu). Přes API 2026-11-30: nastavení, popis, tagy, náhled, lokalizace 13, titulky jen `en`, `en-US`, `cs`, `sv` (automatický přepis už nebyl). **Zbylých 11 titulkových stop nahraje uživatel ručně ve Studiu** (šetří kvótu).
 Draft 2 schválený (2026-11-30), `script 0.4` + opravy z poslechu; překlady 13 jazyků, Codex zapracován.
 
 | | |

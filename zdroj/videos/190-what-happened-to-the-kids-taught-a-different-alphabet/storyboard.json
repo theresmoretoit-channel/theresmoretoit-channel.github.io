@@ -1,0 +1,668 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku: divák zkusí číst a zarazí se. KRESBA, NE SKEN: skutečné čítanky z roku 1963 jsou chráněné a na Commons nejsou; VO proto říká „This is what a page… looked like“ (rekonstrukce, schválil uživatel 2026-12-05). Přepis do i.t.a. OVĚŘIT znak po znaku proti tabulce `File:Initial Teaching Alphabet ITA chart.svg` (PD), nehádat. Písmo serifové (i.t.a. vycházela z Monotype Ehrhardt), ligatury se kreslí kódem.",
+      "diagram_generator": "uvod",
+      "diagram": "MOTIV i.t.a. `stranka()`: dětská čítanka na střed obrazu — krémový list s jednoduchou kresbou nahoře (strom, kluk, kreslené čárou) a pod ní tři řádky velkého písma i.t.a. (návrh: „look at the tree. it is big and green. the boy sat by it.“). Většina písmen je obyčejná latinka, ligatury (ðe, ee, ᴎ-like obrácené z, oi, ie, krátké oo) jsou nakreslené SPOJENÍM dvou písmen. Vpravo dole drobně BRITAIN · 1963. Žádný nadpis.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Animace: ambrové zvýraznění nových znaků postupně během „aren't in your alphabet at all“. Ambrová = i.t.a. (předmět videa) celým videem.",
+      "diagram_generator": "uvod",
+      "diagram": "MOTIV: tatáž stránka na TÝCHŽ souřadnicích. Obyčejná písmena ztlumená (MUTED), znaky, které v latince nejsou, se rozsvítí ambrově jeden po druhém.",
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Mřížka se zavádí tady a vrací se v S31 na TÝCHŽ souřadnicích (`tabulka()` v _kit). assert: 24 + 20 = 44, žádné q ani x.",
+      "diagram_generator": "uvod",
+      "diagram": "Mřížka 44 políček (11 × 4): 24 obyčejných písmen v INK, 20 nových znaků ambrově. Nahoře velké 44 CHARACTERS. Pod mřížkou drobně FOR FIVE-YEAR-OLDS."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Konvence: plná = doložené, čárkovaná = odhad. Rozsah je odhad z research.md 1.5 (půl milionu až milion); plná část schválně jen „statisíce“, ne konkrétní číslo. assert na počty. Animace: plné tečky se nasypou, čárkované obrysy doběhnou až s „Maybe a million“. Poměr 500/500 = spodní hranice odhadu (půl milionu); 300 by do obrazu vneslo číslo pod odhadem (zpětná vazba 2026-12-05).",
+      "diagram_generator": "uvod",
+      "diagram": "Pole teček (každá = 1 000 dětí). 500 teček plných INK (HUNDREDS OF THOUSANDS), dalších 500 čárkovaně obtažených (MAYBE A MILLION?). Nad tím drobně NOBODY COUNTED.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "PÁTEŘ 1 se zavádí tady a drží souřadnice v S06–S10, S44–S45, S47, S50, S56, S58, S60–S64. Měřítko osy: věk 5 → 11 lineárně, pak zlom „//“ a pravý konec ADULT. Animace: čára se kreslí zleva, ambrová přejde v INK na značce SWITCH.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1 `osa()` poprvé: vodorovná čára života dítěte v y = 760 (OSA_Y), x 360 → 2200. Vlevo štítek AGE 5, úsek 5 → ~6,5 ambrový (i.t.a.), pak přepnutí: svislá značka SWITCH a dál INK s nápisem abc (obyčejné písmo).",
+      "anim": "animace"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Krátká otázka, pauza za ní nechá divákovi čas.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: celá osa včetně zlomu // a pravého konce GROWN UP. Na pravém konci velký ambrový otazník.",
+      "pause": 1.4
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Plná závorka = změřeno. Pozor na tvrzení: měřilo se ČTENÍ s porozuměním a obecná angličtina, ne pravopis (factcheck S07) → štítek nesmí říkat SPELLING. Animace: závorka se natáhne zleva během „in their fifth year“.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: nad osou plná závorka od 5 let do konce 5. školního roku (~10 let), štítek STUDY · TESTED 1965–68 · REPORTED 1969 a pod ní STILL AHEAD ✓ (reading comprehension, general English). Za závorkou osa pokračuje.",
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Rozpor obou konců osy, ale ještě bez obsahu vzpomínek.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: závorka STUDY ze S07 ztlumená, na pravém konci (GROWN UP) se objeví štítek MEMORIES.",
+      "pause": 1.0
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Bubliny jsou anekdoty, ne data → bez čísel a bez grafu.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: u pravého konce tři mluvní bubliny „I STILL CAN'T SPELL“ (různé velikosti, INK). Závorka STUDY dál ztlumená vlevo."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Konec úvodního bloku.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: obě strany naráz — vlevo STUDY ✓, vpravo MEMORIES ✗, mezi nimi na ose dlouhý čárkovaný úsek se štítkem ?. Nadpis BOTH TRUE?",
+      "pause": 2.4
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "assert 40 a 26. „around forty“ → číslo 40 je v pořádku jako zaokrouhlení, štítek ~40 SOUNDS. Animace: kroužky hledají písmena, 14 zůstane bez páru.",
+      "diagram_generator": "pravopis",
+      "diagram": "Dva sloupce teček: vlevo 40 SOUNDS (40 kroužků), vpravo 26 LETTERS (26 písmen a–z). Rozdíl 14 kroužků zůstane bez písmene (MUTED, čárkovaně).",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Vizuálně musí být vidět, že ty čtyři koncovky jsou STEJNÁ písmena (zarovnaný sloupec). Zvuky psát jednoduchým přepisem, ne IPA. Animace: zvuky naskočí po jednom s mluveným výčtem.",
+      "diagram_generator": "pravopis",
+      "diagram": "Čtyři slova pod sebou: THOUGH / THROUGH / TOUGH / COUGH, koncovka OUGH ambrově ve sloupci zarovnaném pod sebou; vpravo od každého jiný zvuk: “oh”, “oo”, “uff”, “off”.",
+      "vycet": 0.3,
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "PÁTEŘ 2 se drží v S21, S27–S29, S36, S38–S40. VÝZVA k odběru za touto scénou (~1:38, předěl před Rooseveltem). Levý dolní roh (x < 22 %, y > 75 %) musí být prázdný v S13 i S14.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2 `pokusy()` poprvé: tři sloupce na pevných souřadnicích, první dva obrysem (1 · ? a 2 · ?), třetí jen čárkovaně a prázdný. Nadpis TWO FAMOUS ATTEMPTS krátký, na střed.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Levý dolní roh prázdný (doběh výzvy ze S13). assert 300 čárek.",
+      "diagram_generator": "roosevelt",
+      "diagram": "Vlevo štítek 1906 · NEW YORK · SIMPLIFIED SPELLING BOARD, pod ním FUNDED BY ANDREW CARNEGIE. Vpravo seznam: mřížka 300 krátkých čárek (= slova), nad ní 300 WORDS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S15",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU (2026-12-05). Portrét → `fit` 0,84 a STATIC, žádný zoom (pravidlo kanálu). Pach Bros., PD. Ideálně portrét z let kolem 1904–1906.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Theodore Roosevelt by the Pach Bros",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Krátká scéna (~1 s řeči) → pauza za ní. Animace: původní tvar se scvrkne do nového.",
+      "diagram_generator": "roosevelt",
+      "diagram": "Čtyři slova velkým písmem vedle sebe: THRU · THO · KIST · DROPT; nad každým drobně a přeškrtnutě původní tvar (through, though, kissed, dropped).",
+      "vycet": 0.3,
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S17",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S17.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU (2026-12-05): karikatura z Collier's 1906 „A few shots at the king's English. Theodore Roosevelt spelling…“ (PD) — nese „the newspapers loved it“. Alternativa: „Teaching Teddy Bear To Spell“ (Bartholomew, PD). Polovina seznamu (Color, Center, Labor) jde jen hlasem.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "A few shots at the king's English",
+        "pick": 0
+      },
+      "vycet": 0.3
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Šipka je řečnická hypotéza kongresmana, ne fakt → ČÁRKOVANÁ. assert poměr ploch 100. Animace: blok nabobtná.",
+      "diagram_generator": "roosevelt",
+      "diagram": "Vlevo blok 300 čárek (ze S14), vpravo obří blok 30 000 (100× větší plocha, čárky splývají v šedou plochu). Šipka 300 → 30,000? a štítek CONGRESS · DECEMBER 1906.",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "assert výšky sloupců v poměru 142:25. Animace: sloupce vyrostou.",
+      "diagram_generator": "roosevelt",
+      "diagram": "Dva sloupce hlasování: 142 (INK, vysoký) proti 25 (MUTED). Nad nimi HOUSE OF REPRESENTATIVES. Pod tím NEXT DAY: RESOLUTION → STICK TO THE DICTIONARIES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Škrt přes jedno slovo = vodorovná čára (`text_skrtnuty`), ne křížek. Animace: osa doběhne a THRU se přeškrtne.",
+      "diagram_generator": "roosevelt",
+      "diagram": "Časová osa AUGUST → DECEMBER 1906 (méně než 4 měsíce, plná čára), na konci přeškrtnutá ambrová THRU. Drobně NOT BINDING u rezoluce.",
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Konec bloku Roosevelt.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: první sloupec dostane nápis 1906 · FROM THE TOP a narazí do zdi POLITICS (tlustá svislá čára přes vršek sloupce).",
+      "pause": 2.6
+    },
+    {
+      "id": "S22",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU (2026-12-05): Alvin Langdon Coburn, PD. Portrét → fit 0,84, STATIC.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "George Bernard Shaw by Coburn, 1908",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Znaky v mřížce jsou HOTOVÝ shavian (1960), ne to, co stálo v závěti — závěť žádala jen „nejméně 40 písmen“. Proto mřížka čárkovaně (zadání), ne jako hotová abeceda. assert 40. PROVEDENÍ: mřížka 40 políček je PRÁZDNÁ a čárkovaná (zadání závěti), skutečný shavian až v S26 — jinak by obraz tvrdil, že v roce 1950 abeceda existovala.",
+      "diagram_generator": "shaw",
+      "diagram": "Vlevo svitek WILL · 1950, šipka k mřížce nových znaků (skutečné znaky shavianu Noto Sans Shavian, 40 políček) se štítkem AT LEAST 40 LETTERS · ONE PER SOUND.",
+      "pause": 0.6
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Čísla z factchecku S24 (Time 1957). Animace: sloupec vyroste, pak škrt.",
+      "diagram_generator": "shaw",
+      "diagram": "Sloupec hodnoty pozůstalosti roste (MY FAIR LADY · $2,000 A WEEK), nahoře ≈ $2,000,000. Vedle štítek 1957 · JUDGE: ALPHABET TRUSTS INVALID přes svitek závěti (škrt přes řádek ALPHABET).",
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Spočteno ve factchecku (S25): 8 300 / 714 000 = 1,2 %. assert šířka řezu = 1,2 % proužku. Animace: řez se vysune.",
+      "diagram_generator": "shaw",
+      "diagram": "Proužek celé pozůstalosti (~£714,000) a v něm úzký ambrový řez £8,300 = 1.2 %.",
+      "anim": "animace"
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Ukázka shavianu PŘEPSANÁ kódem (sken Penguinu nepoužívat, viz research.md 5). Text: první věta hry je volná (Shaw je v UK volný od 2021), přepis ověřit. PROVEDENÍ: jen titul ·𐑨𐑯𐑛𐑮𐑩𐑒𐑤𐑰𐑟 𐑯 𐑞 𐑤𐑲𐑩𐑯 (and/the = standardní zkratky 𐑯/𐑞), text hry šedými řádky — přepis celé věty od stolu by riskoval chybu.",
+      "diagram_generator": "shaw",
+      "diagram": "Dvojstrana knihy: vlevo řádky shavianem (Noto Sans Shavian, skutečný přepis krátké věty), vpravo tatáž věta latinkou. Nad ní ANDROCLES AND THE LION · 1962; nahoře drobně 400+ ENTRIES → KINGSLEY READ."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: druhý sloupec 1950 · PRIVATE MONEY narazí do zdi LAW.",
+      "pause": 1.2
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Konec části o dvou neúspěšných pokusech.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: oba první sloupce ztlumené se zdmi, nad nimi FOR EVERYBODY, pod nimi BOTH FAILED.",
+      "pause": 2.8
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Ambrová = i.t.a., poprvé v pátéři 2.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: třetí sloupec se rozsvítí ambrově: 1961 · ONLY FOR BEGINNERS · ONLY FOR A WHILE."
+    },
+    {
+      "id": "S30",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S30.png",
+      "note": "Atmosférický předěl: start pokusu, září 1961. Ne první scéna, ne fakt (počet škol jde hlasem). Bez tváří (negativ). Chlad počasím, ne denní dobou.",
+      "prompt": "a small 1960s English infant school classroom in early autumn, low wooden tables, tiny chairs, an open picture reading book on a table, coat pegs by the door, soft overcast window light"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Callback na S03; assert počty.",
+      "diagram_generator": "abeceda",
+      "diagram": "MOTIV: mřížka 44 ze S03 na TÝCHŽ souřadnicích. Obyčejná písmena INK s popiskem 24 ORDINARY LETTERS, mezery po Q a X přeškrtnuté (NO Q · NO X), 20 nových ambrově s popiskem 20 NEW."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Kresba musí odpovídat skutečným tvarům i.t.a. (ověřit proti PD tabulce). Animace: písmena se k sobě přisunou a spojí.",
+      "diagram_generator": "abeceda",
+      "diagram": "Dvě ukázky fúze: T + H se posunou k sobě a spojí v jeden znak; E + E se slijí v jeden. Pod tím ONE CHARACTER = ONE SOUND.",
+      "anim": "animace"
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Ukazuje NÁPAD (bude to snadné), ne výsledek → nadpis THE PLAN, ne IT WORKED. Animace: ligatury se rozpojí.",
+      "diagram_generator": "abeceda",
+      "diagram": "Věta ze S01 v i.t.a. nahoře, pod ní tatáž věta běžným pravopisem; ligatury se rozpadnou na dvojice písmen (šipky dolů).",
+      "anim": "animace"
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Citace doslova (factcheck S34). Animace: lešení se rozebere a odletí, slovo zůstane v běžném pravopisu.",
+      "diagram_generator": "abeceda",
+      "diagram": "Slovo v i.t.a. obklopené lešením (žebřík, trámky); citáty “A LADDER OR SCAFFOLDING” · “THROW AWAY LATER” a drobně “LITERALLY A MATTER OF MINUTES”.",
+      "anim": "animace",
+      "pause": 1.2
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "KRESBA místo fotky: „Jim-pitman“ na Commons má 132×184 px a licenci PD-self od účtu „User:University of Bath“ bez doložení autora → nepoužito (2026-12-05). Jiný volný portrét nenalezen.",
+      "diagram_generator": "pitman",
+      "diagram": "Jmenovka uprostřed: SIR JAMES PITMAN, pod ní dva štítky s ikonami PUBLISHER (otevřená kniha) · MEMBER OF PARLIAMENT. Vlevo drobně ztlumená mřížka i.t.a. ze S03 jako odkaz na „the inventor“.",
+      "pause": 0.5
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Krátký beat před odhalením.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: všechny tři sloupce, nad nimi vodorovná ambrová linka se štítkem PITMAN, zatím jen nad třetím sloupcem, s otazníky nad prvními dvěma.",
+      "pause": 1.0
+    },
+    {
+      "id": "S37",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S37.png",
+      "note": "PICK Z KONTAKTNÍHO LISTU (2026-12-05): Isaac Pitman, „English Phonotypic Alphabet“ 1847 (PD, 596×875) — tabulka hlásek s vlastními znaky, doslova „extra letters of his own“. fit 0,92, ať je vidět celá stránka, pomalý nájezd.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "English Phonotypic Alphabet - 1847",
+        "pick": 0,
+        "grade": {
+          "fit": 0.92
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Animace: linka doběhne doleva.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: linka PITMAN se protáhne nad první sloupec (1906) a k ní citát “MR. PITMAN'S ADDITIONAL LETTERS” · CONGRESS 1906, drobně ISAAC.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "„One of the people he turned to“ → štítek nesmí tvrdit, že Pitman vybíral sám. Animace: napojení.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2: linka se napojí i na druhý sloupec (1950 · SHAW) se štítkem ADVISED THE TRUSTEE · JAMES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Konec bloku Pitman. PROVEDENÍ: místo dvou větví jsou obě abecedy přímo sloupce 2 (SHAW) a 3 (i.t.a.) s poznámkou 1962 — páteř zůstává na místě.",
+      "diagram_generator": "pokusy",
+      "diagram": "PÁTEŘ 2 výplata: všechny tři sloupce spojené linkou PITMAN; z prostředka dvě větve 1962 → SHAW ALPHABET (A PLAY) a → i.t.a. (A GENERATION OF CHILDREN), druhá ambrově.",
+      "pause": 2.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Podle factchecku 9,2 % (1 554 škol) → 1 z 11. assert 1/11 ≈ 9,1 %. Animace: ikony naskočí, jedna se rozsvítí.",
+      "diagram_generator": "sireni",
+      "diagram": "Jedenáct ikon školy v řadě, jedna ambrová: 1 IN 11 INFANT SCHOOLS · 1966. Pod tím 140 LOCAL EDUCATION AUTHORITIES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Šipka = zadal, ne „zaplatil“ (factcheck S42).",
+      "diagram_generator": "sireni",
+      "diagram": "Rámeček INDEPENDENT REVIEW, nad ním šipka od SCHOOLS COUNCIL (COMMISSIONED). Vedle drobně 1969."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Citát doslova včetně „It would appear“ (je ve VO). Konec bloku úspěchu, před hlavním obratem.",
+      "diagram_generator": "sireni",
+      "diagram": "Citát přes střed ve dvou řádcích: “THE BEST WAY TO LEARN TO READ IN TRADITIONAL ORTHOGRAPHY / IS TO LEARN TO READ IN THE INITIAL TEACHING ALPHABET.” Pod tím WARBURTON & SOUTHGATE, 1969.",
+      "pause": 3.0
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Návrat k páteři ohlašuje odpověď.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: celá osa, značka SWITCH ze S05 ambrově zvýrazněná s otazníkem.",
+      "pause": 1.0
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Animace: tečky jedou po ose a každá se přebarví v jiném místě.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: místo jedné značky SWITCH řada teček (děti) rozprostřená přes 1. až 2. školní rok, každá přechází z ambrové do INK jinde. Štítek WHEN THE TEACHER JUDGED THEM READY · USUALLY YEAR 2.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Parafráze, ne citát → bez uvozovek.",
+      "diagram_generator": "prechod",
+      "diagram": "Učitel (postava) u tabule s dvěma prázdnými rámečky HOW? a WHEN?. Drobně REVIEW, 1967: NO HELP PLANNING THE TRANSITION.",
+      "pause": 0.8
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Krátký beat; dělicí čára zůstává v S48 a S50.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: v 7 letech se přes osu objeví svislá dělicí čára a nad ní dvě budovy: INFANT SCHOOL | JUNIOR SCHOOL.",
+      "pause": 1.0
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "„Not every“ → přeškrtnuté jsou jen některé (ne většina, poměr nevíme): 2 ze 5 a drobně SOME, bez čísla.",
+      "diagram_generator": "prechod",
+      "diagram": "Dvě budovy vedle sebe (INFANT → JUNIOR, AGE 7), z pravé několik budov, část s ambrovým i.t.a. a část s přeškrtnutým i.t.a."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Zpráva Bullockova výboru (HMSO 1975).",
+      "diagram_generator": "prechod",
+      "diagram": "Polička junior school: knihy jen v běžném pravopisu, prázdné místo s čárkovaným obrysem i.t.a. BOOKS: NONE. Štítek GOVERNMENT REPORT, 1975."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Kolik teček zůstane ambrových, NEVÍME → malý podíl a bez čísla. Animace: přechod přes čáru.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: tečky ze S45 dojedou k dělicí čáře v 7 letech; část je ještě ambrová (nedokončený přechod) a za čarou všechny dostanou INK. Citát “WHETHER OR NOT THEY HAD MANAGED THE TRANSITION”.",
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Factcheck S51: vzpomínka psaná 2001 → drobný údaj WRITTEN 2001, ať obraz netvrdí dobový záznam.",
+      "diagram_generator": "prechod",
+      "diagram": "Citát v rámečku: “…SOME COULD NOT MAKE THE TRANSITION” · A TEACHER, LUTON, 1968 (WRITTEN 2001).",
+      "pause": 0.6
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Obrys Británie jen hrubý (nesmí být nepřesná mapa) — stačí dvě města nad sebou se štítky. Citát je parafráze z BBC 2001 → bez uvozovek, nebo doslova podle factchecku.",
+      "diagram_generator": "prechod",
+      "diagram": "Dva body na schématu Británie (svislý obrys jen tušený): LONDON → NEWCASTLE, ambrová šipka. U Newcastlu škola ONLY i.t.a. a bublina dítěte BEZ UVOZOVEK (parafráze BBC 2001): UP NORTH, A DIFFERENT LANGUAGE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S53",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S53.png",
+      "note": "Atmosféra „It just faded“: nikdo nezakázal, jen vybledlo. Výčet důvodů jde hlasem. Bez textu na hřbetech (SDXL text nekreslí, negativ to hlídá).",
+      "prompt": "a dusty shelf of old children's picture reading books in a quiet empty classroom, some books faded and pushed to the back, flat grey overcast light through the window"
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Factcheck S54: do 1973 NEklesalo → sloupec 1973 nesmí být nižší. 1980 jen čárkovaně, bez čísla. assert výšky. Animace: sloupce vyrostou, třetí jen obrys.",
+      "diagram_generator": "sireni",
+      "diagram": "Tři sloupce podílu škol: 1966 9.2 % · 1973 10.1 % (plné) · 1980 ? (čárkovaný obrys, štítek GOVERNMENT GUESSED: FALLEN).",
+      "anim": "animace"
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "VÝZVA k odběru za touto scénou (~8:05), mezi „neví se ani, kolik dětí“ a rozuzlením. Levý dolní roh prázdný v S55 i S56.",
+      "diagram_generator": "sireni",
+      "diagram": "Citát přes střed: “FIGURES ARE NOT AVAILABLE.” Nad ním drobně HOUSE OF LORDS · 1981. Nadpis krátký, na střed.",
+      "pause": 2.8,
+      "vyzva": true
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Callback na S10, stejné rozvržení. Levý dolní roh prázdný (doběh výzvy).",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: tytéž dva konce jako v S10 — STUDY vlevo, MEMORIES vpravo — a uprostřed WHO'S RIGHT?"
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Nadpis NO CLEAR EVIDENCE OF HARM. „Found“ nepsat silněji, než výbor psal.",
+      "diagram_generator": "vysledek",
+      "diagram": "Tři řádky výsledků: SOME STUDIES: STILL AHEAD · OTHERS: CAUGHT UP AFTER ~3 YEARS · 1975 REPORT: “NO EVIDENCE OF ADVERSE SIDE EFFECTS AT A LATER STAGE”. Ikona ✓ u každého, INK.",
+      "pause": 0.5
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Čárkovaná = nezměřeno (konvence). Animace: tečky ve vzorku postupně mizí.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: závorka STUDY končí v 5. roce (~9–10 let) s ambrovým štítkem “LATER” = 9–10. Tečky dětí ve vzorku cestou řídnou (dropout). Za závorkou osa čárkovaně až ke GROWN UP. U řídnoucích teček drobně SAMPLE SHRANK (ne RUN BY BELIEVERS — to říká hlas, obraz ukazuje jen metodologické omezení).",
+      "anim": "animace"
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Samovýběr je ÚVAHA, ne měření → žádná čísla, žádný graf; podíl svítících teček jen ilustrační a malý.",
+      "diagram_generator": "vysledek",
+      "diagram": "Dav teček (dospělí), ztlumený; jen menšina s mluvními bublinami (ti, kdo měli potíže) svítí. Vedle ENGLISH SPELLING TRIPS UP EVERYONE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Ilustrace mechanismu, ne data → osa bez čísel, štítek ILLUSTRATIVE. Animace: průměrová čára se usadí, pak se rozsvítí skupinka.",
+      "diagram_generator": "vysledek",
+      "diagram": "Řada teček (děti) kolem vodorovné čáry AVERAGE: průměr vypadá v pořádku, ale skupinka pod čarou svítí ambrově se štítkem NEXT SCHOOL TOOK THE SCAFFOLDING TOO EARLY.",
+      "anim": "animace",
+      "pause": 2.6
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Začátek závěru. Horní polovina obrazu se od S63 vyprazdňuje pro závěrečnou obrazovku.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1 v plné délce, nad ní hustý pás teček (hundreds of thousands) od 5 let."
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: plná závorka MEASURED přes primary school (5 → ~10).",
+      "pause": 0.6
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Ocas videa (posledních 20 s začíná zhruba tady) → HORNÍ polovina volná pro dlaždici a kolečko odběru.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1: na pravém konci (GROWN UP) dvě skupiny teček se štítky A DISASTER a BARELY REMEMBER. Horní polovina obrazu prázdná.",
+      "pause": 0.6
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Horní polovina volná. Animace: čárkovaný úsek se rozsvítí zleva doprava.",
+      "diagram_generator": "osa",
+      "diagram": "PÁTEŘ 1 výplata: celý čárkovaný úsek od ~10 let k GROWN UP se rozsvítí ambrově se štítkem NOBODY MEASURED. Závorka MEASURED vlevo zůstane ztlumená.",
+      "anim": "animace",
+      "pause": 3.0
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Otázka do komentářů (docs/cta.md). Posledních 20 s → horní polovina úplně prázdná, STATIC. Páteř se tady smí posunout (závěrečná deska).",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska: otázka v DOLNÍ polovině ve dvou řádcích podle hlasu, ne ostřeji (HAVE YOU EVER COME ACROSS A DIFFERENT ALPHABET FOR ENGLISH? / DO YOU THINK ENGLISH SPELLING WILL EVER BE REFORMED?), nad tím jen ztlumená páteř 1 nízko."
+    }
+  ]
+}

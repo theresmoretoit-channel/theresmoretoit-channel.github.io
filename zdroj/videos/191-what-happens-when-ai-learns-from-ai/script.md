@@ -1,0 +1,389 @@
+<!-- S01 -->
+This paragraph is about church towers.
+Who built them in medieval England,
+and how.
+
+<!-- S02 -->
+Researchers gave text like this
+to a small AI model
+and asked it to keep writing.
+
+<!-- S03 -->
+Then they trained a new model
+on what the first one had written.
+Then another,
+on what the second one wrote.
+
+<!-- S04 -->
+Nine generations later,
+given the same paragraph,
+the model wrote this.
+
+<!-- S05 -->
+Black-tailed jackrabbits.
+White-tailed jackrabbits.
+Blue-tailed jackrabbits.
+Red-tailed jackrabbits.
+Yellow...
+and there the excerpt ends, mid-word.
+
+<!-- S06 -->
+To be fair, the first model
+wasn't much good either.
+It's tiny,
+and it got its churches wrong
+right from the start.
+
+<!-- S07 -->
+But the mistakes aren't the story.
+The story is the drift.
+Each generation learnt
+from the one before,
+and every time,
+something went missing.
+
+<!-- S08 -->
+So why does a model forget
+what it once knew?
+And what does it forget first?
+
+<!-- S09 -->
+It doesn't go mad overnight.
+First, it quietly forgets
+the rare things.
+
+<!-- S10 -->
+Statisticians call the rare things
+at the edges of a distribution
+"the tails".
+With all those jackrabbits,
+that's a coincidence.
+But it's a good one.
+
+<!-- S11 -->
+To see how fast it happens,
+we ran a simple simulation
+of the same mechanism.
+Not the experiment from the paper.
+Just the idea behind it.
+
+<!-- S12 -->
+Take ten thousand words.
+A few are common,
+most of them are rare.
+Write a hundred thousand words of text,
+using each word as often
+as it really turns up.
+
+<!-- S13 -->
+Then build a new word list
+from that text alone,
+and write the next text from it.
+
+<!-- S14 -->
+After a single generation,
+fourteen per cent of the vocabulary
+was gone.
+Every word that vanished
+was a rare one.
+
+<!-- S15 -->
+And here's why nobody would notice.
+In ordinary text, the lost words
+add up to only about two per cent
+of all the words used.
+
+<!-- S16 -->
+In this simulation,
+once a word drops out of the data,
+it can't be passed on.
+The next generation never sees it,
+so it never learns it.
+
+<!-- S17 -->
+That's the whole problem
+in one sentence.
+A model only ever sees a sample,
+and a sample is never the full picture.
+
+<!-- S18 -->
+Here's the cleanest way to see it.
+The most famous shape in statistics,
+the bell curve.
+Most values sit in the middle,
+fewer and fewer towards the edges.
+
+<!-- S19 -->
+Draw a hundred points from it.
+Work out the curve those points suggest.
+Draw a hundred new points
+from that curve.
+And again.
+
+<!-- S20 -->
+Every time,
+the new curve comes out
+a little too wide,
+or a little too narrow.
+Pure chance.
+It should all even out.
+
+<!-- S21 -->
+It doesn't.
+After fifty generations,
+in a typical run,
+values far out from the middle
+had become over twenty times rarer
+than when we started.
+
+<!-- S22 -->
+After a hundred generations,
+the spread of the curve
+was down to a little over a third
+of what it started with.
+
+<!-- S23 -->
+Now here's the strange part.
+
+<!-- S24 -->
+We ran the whole thing
+ten thousand times.
+And if you average the spread
+across all those runs,
+it stays right where it started.
+
+<!-- S25 -->
+That isn't a quirk of our simulation.
+For this kind of repeated sampling,
+it's mathematically guaranteed.
+And yet almost every single run
+is collapsing.
+
+<!-- S26 -->
+Run by run,
+the curves get narrower.
+And each one drifts somewhere else.
+One ends up over here.
+Another, over there.
+
+<!-- S27 -->
+The average holds steady
+because a handful of runs
+blow up enormously wide,
+and they balance out
+all the ones that are shrinking.
+
+<!-- S28 -->
+After a thousand generations,
+ninety-six runs out of a hundred
+had shrunk below a tenth
+of the spread they started with.
+
+<!-- S29 -->
+For this simple model,
+researchers have proved
+where it ends.
+With probability one,
+the spread goes to zero.
+Every run becomes a single, narrow spike.
+Just a different spike each time.
+
+<!-- S30 -->
+So the average isn't lying, exactly.
+It's describing a world
+that none of the runs end up in.
+
+<!-- S31 -->
+And that's why this is so hard to spot.
+Each generation looks
+almost exactly like the last.
+Each step is tiny,
+and could go either way.
+
+<!-- S32 -->
+But the steps don't cancel out.
+They add up.
+And the edges go first.
+
+<!-- S33 -->
+So that's the mechanism.
+The real question is
+whether this loop is actually happening.
+
+<!-- S34 -->
+AI companies train their models
+on huge snapshots of the web.
+And the web is filling up
+with text written by AI.
+
+<!-- S35 -->
+One analysis took fifty-five thousand
+English articles
+from one of those public web archives.
+By 2025, about half of all new articles
+were mostly written by AI.
+
+<!-- S36 -->
+But it isn't climbing anymore.
+For about a year,
+it's been hovering around half.
+And AI detectors sometimes flag
+human writing too,
+so treat the exact number with care.
+
+<!-- S37 -->
+You may have heard a bigger number.
+Up to ninety per cent of everything online
+could be AI-generated by 2026.
+
+<!-- S38 -->
+That came from a 2022 report
+by Europol, the EU's police agency.
+Its source was a footnote
+pointing to a book.
+
+<!-- S39 -->
+In a revised version from 2024,
+the sentence is gone.
+The report only says
+that the chapter was updated.
+And it's 2026 now.
+
+<!-- S40 -->
+Here's another thing worth knowing.
+We couldn't find a single documented case
+of a commercial AI model
+getting worse because of AI text
+on the web.
+
+<!-- S41 -->
+And the experiment from the start
+of this video was small.
+A tiny model, retrained nine times.
+The full collapse to a single spike
+was shown in simpler mathematical models.
+
+<!-- S42 -->
+So model collapse is real
+as a mechanism.
+Whether it's happening
+to the AI you use today
+is still an open question.
+
+<!-- S43 -->
+So the obvious rule would be:
+keep AI-written text out of training.
+Except that some AI companies
+do the opposite.
+
+<!-- S44 -->
+In December 2024,
+Microsoft released a model called Phi-4.
+Forty per cent of the text
+it was trained on
+had been written by other AI models.
+
+<!-- S45 -->
+On purpose.
+And it worked.
+In their tests, extra passes
+through the AI-written text
+did better than adding fresh text
+from the web.
+
+<!-- S46 -->
+So AI can learn from AI.
+That isn't the problem.
+
+<!-- S47 -->
+It doesn't mean forty per cent
+is a safe number for everyone.
+It worked because of how
+that text was made.
+
+<!-- S48 -->
+It was written by a stronger model
+than the one being trained.
+It was filtered and checked.
+It started from human material.
+And the human data
+never left the mix.
+
+<!-- S49 -->
+Compare that with the loop
+in the Nature paper.
+There, every generation learnt
+from the one before.
+Nothing was checked,
+and in its harshest version,
+the original was thrown away.
+
+<!-- S50 -->
+And that last part
+turns out to matter most.
+
+<!-- S51 -->
+In 2024, another team
+ran the loop again with one change.
+Instead of replacing the old data
+with the new,
+they kept everything,
+and kept adding.
+
+<!-- S52 -->
+When the data was replaced,
+the errors kept growing,
+generation after generation.
+When it piled up,
+the errors levelled off.
+In their maths,
+the error could never even double.
+
+<!-- S53 -->
+Our little simulation agrees.
+Keep just ten fresh values
+in every hundred,
+and the curve still hasn't collapsed
+after a thousand generations.
+
+<!-- S54 -->
+How much AI-written data is safe
+is still being argued over.
+Some researchers say most of it can be,
+if it's filtered.
+One theoretical paper argues
+that in some settings,
+even one per cent can hurt.
+
+<!-- S55 -->
+But on one thing they agree.
+Throw away the original human data,
+and the edges disappear.
+
+<!-- S56 -->
+And the edges aren't just numbers.
+The authors of the Nature paper point out
+that rare events are often the ones
+that matter to marginalised groups.
+
+<!-- S57 -->
+AI-written text won't go away
+on its own.
+If the human part is going to last,
+someone has to keep it,
+and keep track of where it came from.
+
+<!-- S58 -->
+So if AI can learn
+from its own creations,
+how do we make sure
+it doesn't eventually forget
+the world that created it?
+
+<!-- S59 -->
+So here's a question for you.
+Should AI-generated data
+ever replace human-made data
+in training?
+And if so, where would you draw the line?
+Let me know in the comments.

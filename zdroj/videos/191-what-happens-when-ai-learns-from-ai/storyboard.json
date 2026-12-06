@@ -1,0 +1,572 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "note": "Páteř A = řada generací `generace()` (deset slotů GEN 0–9 na pevných souřadnicích ve spodní třetině), S01–S07, vrací se v S33 a S49. První obrazovka nese myšlenku (tenhle text se změní v něco jiného), ne atmosféru. Text vstupu doslova z research.md 1.4, nic nedomýšlet. Paleta: INK = lidský/původní text a data, TEAL (tmavě tyrkysová ze stylu) = text napsaný AI, AMBER = vzácné / okraje rozdělení — celým videem jen tohle, nic jiného.",
+   "diagram_generator": "uvod",
+   "diagram": "Kartička se SKUTEČNÝM vstupem z Nature (Example 1, doslova, serifové písmo, krémová na tmavém) nahoře uprostřed, nad ní drobně THE PROMPT. Pod ní páteř A: deset prázdných slotů GEN 0 … GEN 9, ztlumené, poslední s otazníkem. Vpravo dole drobně Shumailov et al., Nature 2024 · CC BY 4.0."
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. TEAL = napsala AI. Šipka model → GEN 0 = model píše pokračování.",
+   "diagram_generator": "uvod",
+   "diagram": "Táž kartička a sloty. Mezi nimi rámeček SMALL AI MODEL (pod ním drobně 125 MILLION PARAMETERS). Z modelu šipka do slotu GEN 0, který se vyplní tyrkysovým textem (začátek Gen 0 doslova).",
+   "anim": "animace",
+   "pause": 0.5
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Bez slova ONLY (fact check: nevíme, jestli příklad je z běhu s 0 % nebo 10 % původních dat). Assert: text jen u generací, které článek nebo Supplementary uvádí.",
+   "diagram_generator": "uvod",
+   "diagram": "Páteř A: sloty se plní zleva doprava, mezi nimi šipky TRAINS. Každý slot tyrkysový. Publikované generace (0, 1, 3, 5, 7, 9) mají v sobě zmenšený text, nepublikované (2, 4, 6, 8) jen šedé řádky bez textu.",
+   "anim": "animace"
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Fact check S04: model dostal TENTÝŽ vstup a napsal tohle; odstavec se nepřepisoval.",
+   "diagram_generator": "uvod",
+   "diagram": "Slot GEN 9 se zvětší na kartičku přes střed obrazu: doslovný výstup Gen 9 (zápis @-@ jako spojovník). Kartička vstupu zůstává malá vlevo nahoře, ztlumená, s popiskem SAME PROMPT."
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Konec uprostřed slova je pevná délka 64 tokenů, ne kolaps — popisek to říká, ať obraz netvrdí víc než hlas.",
+   "diagram_generator": "uvod",
+   "diagram": "Táž kartička Gen 9. Spojení BLACK-TAILED / WHITE-TAILED / BLUE-TAILED / RED-TAILED JACKRABBITS se postupně podtrhávají tyrkysově podle hlasu, poslední YELLOW- končí pomlčkou a drobným popiskem EXCERPT ENDS (FIXED LENGTH).",
+   "anim": "animace",
+   "vycet": 0.3
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Férovost (uživatel): i nultá generace blábolí. Podtrhnout jen ten vnitřní rozpor, ten je zjevný bez dalšího ověřování; St. John's Cathedral nehodnotit.",
+   "diagram_generator": "uvod",
+   "diagram": "Kartička Gen 0 (doslovný text). Vnitřní rozpor „18th-century church … which dates from the late 19th century“ čárkovaně podtržený, drobně nad ním GEN 0: ALREADY WRONG."
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Témata podle doslovných výstupů v research.md 1.4; nepublikované generace bez popisku.",
+   "diagram_generator": "uvod",
+   "diagram": "Páteř A celá: pod každým publikovaným slotem dvě tři slova tématu — GEN 0 PERPENDICULAR CHURCHES, GEN 1 ST. PETER'S BASILICA, GEN 3 THE SAME, AGAIN, GEN 5 A LIST OF LANGUAGES, GEN 7 AN INTERVIEW, GEN 9 JACKRABBITS. Mezi nimi tenká linka, která se stáčí pryč od tématu (drift).",
+   "pause": 1.2
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "note": "Otázka videa vysloveně. Žádný další prvek.",
+   "diagram_generator": "uvod",
+   "diagram": "Táž řada ztlumená, nad ní velkým písmem WHY DOES A MODEL FORGET?"
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "note": "Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. AMBER = vzácné. Křivka je obecná ilustrace pojmu, zatím bez čísel.",
+   "diagram_generator": "tails",
+   "diagram": "Páteř B poprvé: osa a zvonová křivka (INK). Uprostřed popisek COMMON, na obou okrajích RARE. Okraje (ocasy) ambrově, během „quietly forgets the rare things“ ztmavnou a zmizí.",
+   "anim": "animace"
+  },
+  {
+   "id": "S10",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "note": "Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Vtip s ocasy jen hlasem; v obraze žádný zajíc, ať to nevypadá jako záměr autorů.",
+   "diagram_generator": "tails",
+   "diagram": "Tatáž křivka s ambrovými okraji zpět, nad oběma složená závorka a nápis THE TAILS. Drobně vlevo dole nic (titulek).",
+   "pause": 1.4
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Rozlišení, o které uživatel výslovně žádal: obraz musí od první vteřiny říkat, že jde o naši simulaci.",
+   "diagram_generator": "slovnik",
+   "diagram": "Dva sloupce: vlevo ztlumeně THE PAPER — A REAL LANGUAGE MODEL, vpravo jasně OUR SIMULATION — JUST THE MECHANISM, čárkovaný rámeček."
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Data generuje generátor tou samou simulací (Zipf, seed 191, `research-sim/factcheck_sim.py`), nekreslí se od oka. Slova jsou abstraktní, neoznačovat skutečnými anglickými slovy — simulace neběžela na skutečném textu. Vizuální gramatika (uživatel): S11–S16 je DISKRÉTNÍ (sloupce, mezery, počty, pruh 100 %), žádná zvonová křivka; S18–S32 SPOJITÁ (křivka, vzorkování, odhad parametrů), žádné sloupce slov. S14 a S21 se nesmí podobat kompozicí.",
+   "diagram_generator": "slovnik",
+   "diagram": "Sloupcový graf četností 10 000 slov seřazených podle pořadí (logaritmická osa pořadí): pár vysokých sloupců vlevo (COMMON), dlouhý nízký ocas vpravo ambrově (RARE). Nad grafem 10,000 WORDS · 100,000 WORDS WRITTEN.",
+   "pause": 0.5
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Smyčka naší simulace; tvarem jiná než páteř A, ať se nepletou.",
+   "diagram_generator": "slovnik",
+   "diagram": "Kruh tří kroků: WORD LIST → WRITE 100,000 WORDS → COUNT THEM → NEW WORD LIST. Šipky po kruhu."
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Assert proti simulaci: 14,4 % (±0,5) slovníku, všechna ztracená z ocasu. Ztráta slov z DAT, ne z interního slovníku modelu (uživatel). Vizuální gramatika (uživatel): S11–S16 je DISKRÉTNÍ (sloupce, mezery, počty, pruh 100 %), žádná zvonová křivka; S18–S32 SPOJITÁ (křivka, vzorkování, odhad parametrů), žádné sloupce slov. S14 a S21 se nesmí podobat kompozicí.",
+   "diagram_generator": "slovnik",
+   "diagram": "Graf ze S12 na týchž souřadnicích; sloupce slov, která v 1. generaci nepadla ani jednou, zmizí (zůstanou mezery). Vpravo nahoře velké −14 % OF THE WORDS, pod ním ALL OF THEM RARE.",
+   "anim": "animace",
+   "pause": 0.6
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Fact check: 2,16 % je jejich podíl na běžném textu, ne na napsaném (tam se nevyskytla vůbec). Assert na šířku proužku z dat.",
+   "diagram_generator": "slovnik",
+   "diagram": "Jeden vodorovný pruh = veškerý běžný text (100 %). Ztracená slova jako tenký ambrový proužek 2 % na pravém konci, popisek LOST WORDS: ABOUT 2 % OF ORDINARY TEXT."
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Za scénou výzva k odběru (~2:00, konec úvodního bloku): levý dolní roh (x < 22 %, y > 75 %) musí být prázdný i v S17 a titulek krátký. Nadpis diagramu proto NE vlevo dole. Vizuální gramatika (uživatel): S11–S16 je DISKRÉTNÍ (sloupce, mezery, počty, pruh 100 %), žádná zvonová křivka; S18–S32 SPOJITÁ (křivka, vzorkování, odhad parametrů), žádné sloupce slov. S14 a S21 se nesmí podobat kompozicí.",
+   "diagram_generator": "slovnik",
+   "diagram": "Tři malé grafy vedle sebe GEN 1 · GEN 2 · GEN 3: mezery z S14 zůstávají a přibývají, nikdy se nezaplní. Nadpis CAN'T BE PASSED ON.",
+   "pause": 2.4,
+   "vyzva": true
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "note": "Obecný princip, ne simulace — bez odznaku. Levý dolní roh prázdný (doznívá výzva).",
+   "diagram_generator": "vzorek",
+   "diagram": "Velké pole 2 000 teček (celý svět dat, ztlumené INK). Jen 100 z nich v rámečku, jasně. Popisky FULL PICTURE a A SAMPLE."
+  },
+  {
+   "id": "S18",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "note": "Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Návrat k páteři, odtud do S32 se osa nehne. Vizuální gramatika (uživatel): S11–S16 je DISKRÉTNÍ (sloupce, mezery, počty, pruh 100 %), žádná zvonová křivka; S18–S32 SPOJITÁ (křivka, vzorkování, odhad parametrů), žádné sloupce slov. S14 a S21 se nesmí podobat kompozicí.",
+   "diagram_generator": "zvon",
+   "diagram": "Páteř B: zvonová křivka na týchž souřadnicích jako S09. Popisky MOST VALUES uprostřed, FEWER AND FEWER k okrajům, okraje ambrově."
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Odhad rozptylu NESTRANNÝ (ddof = 1) — jinak neplatí S24–S25.",
+   "diagram_generator": "zvon",
+   "diagram": "Pod křivkou 100 teček (vzorek, osa x), nad nimi nová křivka proložená ze vzorku (čárkovaně = odhad), pak druhý vzorek ze ztlumené nové křivky. Popisky DRAW 100 → FIT A CURVE → DRAW 100 → …",
+   "anim": "animace"
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. ",
+   "diagram_generator": "zvon",
+   "diagram": "Původní křivka INK a přes ni dvě sousední generace čárkovaně: jedna o kousek širší (TOO WIDE), jedna užší (TOO NARROW). Dole drobně PURE CHANCE."
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. POZOR (fact check + uživatel): hranice ocasu se posouvají se středem aktuální křivky; od pevných původních hranic je úbytek jen 3–4×. Assert: poměr ≥ 20 pro seed 191. Vizuální gramatika (uživatel): S11–S16 je DISKRÉTNÍ (sloupce, mezery, počty, pruh 100 %), žádná zvonová křivka; S18–S32 SPOJITÁ (křivka, vzorkování, odhad parametrů), žádné sloupce slov. S14 a S21 se nesmí podobat kompozicí.",
+   "diagram_generator": "zvon",
+   "diagram": "Jeden typický (mediánový) běh v generaci 50: původní křivka ztlumeně, aktuální křivka INK; ambrově plocha za ±3 směrodatnými odchylkami PŮVODNÍHO rozdělení, ale měřeno OD STŘEDU AKTUÁLNÍ KŘIVKY. Vpravo nahoře OVER 20× RARER."
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Kreslí se ROZPTYL, ne šířka (směrodatná odchylka) — uživatel: šířka křivky je s rozptylem nelineární a divák by viděl jiné číslo. Assert 0,33 < medián < 0,40.",
+   "diagram_generator": "zvon",
+   "diagram": "Spojnicový graf: osa x GENERATIONS 0–100, osa y SPREAD (VARIANCE) od 1. Čára mediánového běhu klesá na ~0,36; na konci popisek A LITTLE OVER A THIRD.",
+   "pause": 1.4
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Beat před paradoxem. Uživatel: nechat obraz dýchat, bez dalších popisků.",
+   "diagram_generator": "paradox",
+   "diagram": "Prázdná páteř B: jen osa, uprostřed drobně 10,000 RUNS.",
+   "pause": 1.6
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Jen PRŮMĚR ROZPTYLU, ne vzdálenost od originálu (ta podle Theorem 3.1 roste — fact check S24). Hodnoty ze simulace, assert |průměr − 1| < 0,05 do gen. 100.",
+   "diagram_generator": "paradox",
+   "diagram": "Graf rozptylu (osa y SPREAD (VARIANCE), x GENERATIONS 0–100): jediná silná čára AVERAGE OF 10,000 RUNS vodorovně u 1.",
+   "pause": 0.6
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Garance platí pro nestranný odhad (martingal) — v note generátoru citovat.",
+   "diagram_generator": "paradox",
+   "diagram": "Týž graf; přes průměrnou čáru 40 tenkých čar jednotlivých běhů (MUTED): většina klesá, pár vystřelí nahoru. Průměr zůstává. Drobně vpravo nahoře GUARANTEED FOR THIS MODEL.",
+   "anim": "animace"
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Animace: křivky se zužují a posouvají podle skutečných běhů simulace (6 vybraných seedů), ne od oka.",
+   "diagram_generator": "paradox",
+   "diagram": "Páteř B: šest běhů jako křivky v generacích 0 → 100 → 300: každá se zužuje a ujíždí jinam (jedna doleva, jedna doprava…). Popisky ONE ENDS UP HERE / ANOTHER, THERE.",
+   "anim": "animace"
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Ukazuje, proč průměr drží: pár obřích hodnot vyvažuje většinu. Data ze simulace. Uživatel: log. osa zůstává (na lineární by se většina slila u nuly), ale co nejčitelněji; ne „blow up“ (evokuje divergenci). Při prvním draftu ověřit, jestli to divák pochopí bez znalosti log. os — když ne, upravit graf, ne matematiku.",
+   "diagram_generator": "paradox",
+   "diagram": "Tečkový pás rozptylů 10 000 běhů v generaci 100 na logaritmické ose s JEN šesti značkami 0.01 · 0.1 · 1 · 10 · 100 · 1,000. Většina teček hustě vlevo od 1, pár výrazně vpravo. Výrazná svislá čára AVERAGE = 1. Popisek MOST RUNS SHRINK — A FEW GET HUGE AND KEEP THE AVERAGE UP."
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Assert proti simulaci: 96 % (±1) běhů pod 0,1 rozptylu; mřížka ukazuje zaokrouhlený počet ze 100.",
+   "diagram_generator": "paradox",
+   "diagram": "Mřížka 10 × 10 = 100 běhů v generaci 1 000: 96 ztlumených (BELOW A TENTH OF THE STARTING SPREAD), 4 jasné."
+  },
+  {
+   "id": "S29",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S29.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Jeden z nejvýraznějších obrazů videa (uživatel). Věta je dokázaná pro opakované vzorkování gaussovky s nestrannými odhady (Nature Theorem 3.1, důkaz podle Alemohammada a kol.) — popisek nesmí znít jako tvrzení o všech AI modelech. S29–S30 bez dalších popisků (uživatel).",
+   "diagram_generator": "paradox",
+   "diagram": "Páteř B: třicet úzkých špiček rozsetých po ose, každá jinde, ztlumeně; jedna jasná. Nahoře PROBABILITY 1: SPREAD → 0, pod tím menší PROVEN FOR THIS SIMPLE MODEL.",
+   "anim": "animace"
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Vizuální překlad „a world that none of the runs end up in“. NEKRESLIT směs všech běhů (ta je naopak širší) — jen křivku z průměrných parametrů. Uživatel: obraz musí dýchat, bez dalších popisků, delší pauza.",
+   "diagram_generator": "paradox",
+   "diagram": "Táž pole špiček (ztlumené) a přes ně INK čárkovaně jedna široká zvonová křivka se středem v průměru středů a rozptylem rovným průměru rozptylů, popisek THE CURVE THE AVERAGES DESCRIBE. Žádný jiný text.",
+   "pause": 2.8
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. ",
+   "diagram_generator": "paradox",
+   "diagram": "Páteř B: dvě skoro totožné křivky přes sebe, GEN 300 a GEN 301 (skutečný běh).",
+   "pause": 0.5
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Za scénou druhá výzva k odběru (konec hlavního bloku, ~4:10): levý dolní roh prázdný i v S33.",
+   "diagram_generator": "paradox",
+   "diagram": "Graf logaritmu rozptylu jednoho běhu přes 1 000 generací: drobné schodky nahoru i dolů, celkový trend dolů (čárkovaná přímka trendu). Popisek THE STEPS ADD UP.",
+   "pause": 2.6,
+   "vyzva": true
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "note": "Tvarem jiná než páteř A (ta je lineární řada); tady kruh. Levý dolní roh prázdný (výzva).",
+   "diagram_generator": "web",
+   "diagram": "Smyčka: WEB → TRAINING DATA → AI MODEL → AI-WRITTEN TEXT → zpět na WEB. Šipka z modelu na web tyrkysová, otazník nad ní IS THIS LOOP REAL?"
+  },
+  {
+   "id": "S34",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S34.png",
+   "note": "Atmosférický předěl k části „děje se to?“: obrovské snímky webu. Zoom in = zaostření. Druhá polovina videa, ne úvod.",
+   "prompt": "vast quiet archive hall with endless rows of shelves holding stacked printed pages and folders, some stacks crisp and some pale faded copies, long perspective, a few teal paper bundles among the white ones"
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "note": "Data přesně z tabulky nové studie Graphite [G26] ve factcheck.md (S35), nic neinterpolovat. Starou studii (43 tis.) nepoužívat — je překonaná.",
+   "diagram_generator": "web",
+   "diagram": "Sloupcový graf: podíl nových anglických článků psaných převážně AI podle čtvrtletí 2024–Q1 2026 (data Graphite 2026). Vodorovná čárkovaná čára 50 %. Nad grafem 55,400 ARTICLES FROM COMMON CRAWL · 3 DETECTORS. Sloupce tyrkysové.",
+   "pause": 0.5
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "note": "Míra falešně pozitivních z [G26]. Plató od Q1 2025.",
+   "diagram_generator": "web",
+   "diagram": "Týž graf, závorka nad posledními čtyřmi až pěti čtvrtletími HOVERING AROUND HALF. Pod grafem drobně DETECTORS ALSO FLAG 1.4–1.8 % OF HUMAN TEXTS.",
+   "pause": 1.2
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "note": "Citace doslova z [E22], i s výhradami, které hlas zmírňuje na „up to / could be“.",
+   "diagram_generator": "web",
+   "diagram": "Citace na kartičce: “AS MUCH AS 90 % OF ONLINE CONTENT MAY BE SYNTHETICALLY GENERATED BY 2026.” Slova AS MUCH AS a MAY podtržená. Pod tím EUROPOL, 2022.",
+   "pause": 0.5
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "note": "Žádné napodobení skutečné grafiky Europolu, jen schematický dokument.",
+   "diagram_generator": "web",
+   "diagram": "Obecná ikona dokumentu (bez loga a vzhledu Europolu) s popiskem EUROPOL REPORT · 2022; z citované věty vede tenká linka k poznámce pod čarou 4 → ikona knihy A BOOK (2020)."
+  },
+  {
+   "id": "S39",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S39.png",
+   "note": "Fact check: revizi tiráž přiznává, proto ne „quietly deleted“; obraz ukáže obojí.",
+   "diagram_generator": "web",
+   "diagram": "Dva dokumenty vedle sebe na týchž souřadnicích: vlevo 2022 s řádkem citace (zvýrazněný), vpravo REVISED 2024 — na tom místě mezera. Pod pravým drobně citace tiráže “UPDATES WERE MADE IN THE CHAPTER UNDERSTANDING DEEPFAKES.” Vpravo nahoře 2026."
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "note": "Míra jistoty: „we couldn't find“ = čárkovaně NONE FOUND, ne plné NONE.",
+   "diagram_generator": "web",
+   "diagram": "Lupa nad prázdným seznamem DOCUMENTED CASES OF A COMMERCIAL MODEL HARMED BY AI TEXT ON THE WEB, v seznamu NONE FOUND (čárkovaně).",
+   "pause": 0.6
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Férovost, kterou uživatel chtěl zachovat. Rozsah pokusu z research.md 1.3.",
+   "diagram_generator": "web",
+   "diagram": "Dva rámečky: THE NATURE PAPER — SMALL MODEL, FINE-TUNED, 9 GENERATIONS (malý tvar páteře A) a FULL COLLAPSE TO A SPIKE — SIMPLER MATHS MODELS (malá špička z páteře B)."
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "note": "Plná = doloženo, čárkovaná = otevřené.",
+   "diagram_generator": "web",
+   "diagram": "Dva řádky: MECHANISM — REAL (plný rámeček) a HAPPENING TO TODAY'S AI? — OPEN QUESTION (čárkovaný rámeček s otazníkem).",
+   "pause": 2.4
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "note": "Nepřeškrtávat pravidlo (škrt by tvrdil „neplatí vůbec“).",
+   "diagram_generator": "phi",
+   "diagram": "Kartička pravidla KEEP AI-WRITTEN TEXT OUT OF TRAINING, pod ní šipka, která se otočí opačným směrem, a popisek SOME COMPANIES DO THE OPPOSITE."
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "note": "Podíly přesně z Phi-4 reportu (tab. 5), assert součet 100. Šrafování ukazuje, že 40 % je spodní mez (fact check).",
+   "diagram_generator": "phi",
+   "diagram": "Vodorovný pruh = trénovací směs Phi-4 (100 %): SYNTHETIC 40 % (plná tyrkysová), WEB REWRITES 15 % (šrafovaná tyrkysová, popisek AI-REWRITTEN WEB), WEB 15 %, CODE 20 %, ACQUIRED SOURCES 10 % (INK odstíny). Nad tím PHI-4 · MICROSOFT · DECEMBER 2024."
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "note": "Jen kvalitativně, pokud report neuvádí jedno číslo k porovnání; když uvádí, kreslit z něj. Ablace podle factcheck.md S45.",
+   "diagram_generator": "phi",
+   "diagram": "Dvě šipky výsledku: MORE PASSES THROUGH SYNTHETIC TEXT (silnější) vs ADDING FRESH WEB TEXT (slabší) a popisek IN MICROSOFT'S TESTS."
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "note": "Zvrat videa — jediný prvek, klidně.",
+   "diagram_generator": "phi",
+   "diagram": "Velký nápis AI CAN LEARN FROM AI. Pod ním menší THAT ISN'T THE PROBLEM.",
+   "pause": 1.2
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "note": "Uživatel: Phi-4 nesmí vypadat jako důkaz, že syntetická data jsou automaticky bezpečná.",
+   "diagram_generator": "phi",
+   "diagram": "Pruh Phi-4 z S44 malý nahoře, pod ním 40 % ≠ SAFE FOR EVERYONE a IT DEPENDS HOW THE TEXT WAS MADE."
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "note": "Seznam `seznam_podminek()` v _kit — tytéž řádky na TÝCHŽ souřadnicích v S49 (vizuální rým).",
+   "diagram_generator": "phi",
+   "diagram": "Kontrolní seznam o čtyřech řádcích, odškrtávaných postupně podle hlasu: WRITTEN BY A STRONGER MODEL ✓ / FILTERED AND CHECKED ✓ / STARTED FROM HUMAN MATERIAL ✓ / HUMAN DATA NEVER LEFT THE MIX ✓. Nadpis PHI-4.",
+   "anim": "animace"
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "note": "Vlevo nahoře odznak NATURE 2024 (plný rámeček) u scén pokusu z článku. Fact check: „thrown away“ jen v jednom ze dvou režimů — proto HARSHEST VERSION.",
+   "diagram_generator": "phi",
+   "diagram": "Tentýž seznam na týchž souřadnicích, nadpis THE NATURE LOOP: SAME-SIZE MODEL ✗ / NOTHING CHECKED ✗ / LEARNT FROM THE PREVIOUS GENERATION ✗ / HARSHEST VERSION: ORIGINAL THROWN AWAY ✗. Vlevo malá páteř A.",
+   "pause": 0.5
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "note": "Most k hromadění.",
+   "diagram_generator": "phi",
+   "diagram": "Oba seznamy vedle sebe zmenšené, zvýrazněný jen poslední řádek obou (HUMAN DATA).",
+   "pause": 1.4
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "note": "Nádoba = trénovací data jedné generace.",
+   "diagram_generator": "hromadeni",
+   "diagram": "Dvě řady nádob přes generace 1–4: REPLACE — každá nádoba jen s novou vrstvou (stará vyhozená), ACCUMULATE — nádoba roste, vrstvy se vrší (dole INK původní data, nad nimi tyrkysové). Nahoře GERSTGRASSER ET AL., 2024.",
+   "pause": 0.5
+  },
+  {
+   "id": "S52",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S52.png",
+   "note": "Křivky z jejich vzorců (nahrazování ∝ n, hromadění = částečné součty Σ1/k²), ne od oka. Uživatel: neukazovat, že chyby zmizí — jen že jejich růst je omezený. Strop je mez konkrétního modelu, ne obecný slib — popisek THEIR MATHS: LINEAR REGRESSION povinný.",
+   "diagram_generator": "hromadeni",
+   "diagram": "Graf chyby přes iterace 1–10: REPLACE roste přímkou, ACCUMULATE se zplošťuje k čárkovanému stropu π²/6 ≈ 1.64× (NEVER EVEN DOUBLE). Drobně THEIR MATHS: LINEAR REGRESSION."
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "note": "Vlevo nahoře odznak OUR SIMULATION (`odznak()`), čárkovaný rámeček — u všech scén naší simulace (S11–S16, S19–S32, S53), ať se nikdy nesplete s pokusem z Nature. Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Data ze simulace (varianta B ve factcheck_sim.py).",
+   "diagram_generator": "hromadeni",
+   "diagram": "Páteř B: původní křivka a křivka generace 1 000 při 10 čerstvých hodnotách ze 100 — skoro se kryjí, ambrové okraje zůstávají. Popisek 10 FRESH IN EVERY 100 · GENERATION 1,000."
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "note": "Čárkovaná = otevřený spor; žádná barva „správné“ strany.",
+   "diagram_generator": "hromadeni",
+   "diagram": "Vodorovná stupnice HOW MUCH SYNTHETIC DATA IS SAFE?, čárkovaná (sporné): vlevo EVEN 1 % CAN HURT (ONE THEORETICAL PAPER, SOME SETTINGS), vpravo MOST OF IT, IF FILTERED (SOME RESEARCHERS), na stupnici značka PHI-4: 40 %.",
+   "pause": 0.6
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "note": "Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. ",
+   "diagram_generator": "hromadeni",
+   "diagram": "Páteř B: křivka, ze které se odebere spodní INK vrstva (ORIGINAL HUMAN DATA) — ambrové okraje během „the edges disappear“ zmizí.",
+   "anim": "animace",
+   "pause": 1.2
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "note": "Uživatel: menšiny NEzobrazovat jako body na okraji grafu. Proto jen citace, bez grafu. Americký pravopis marginalized je v originále, nechat.",
+   "diagram_generator": "zaver",
+   "diagram": "Citace na kartičce doslova: “PRESERVING THE ABILITY OF LLMS TO MODEL LOW-PROBABILITY EVENTS IS ESSENTIAL TO THE FAIRNESS OF THEIR PREDICTIONS: SUCH EVENTS ARE OFTEN RELEVANT TO MARGINALIZED GROUPS.” Pod ní SHUMAILOV ET AL., NATURE 2024."
+  },
+  {
+   "id": "S57",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S57.png",
+   "note": "Uživatel: ukázat, co je potřeba uchovávat, ne strašit. Uchování + evidence původu (kartotéka). Mimo posledních 20 s.",
+   "prompt": "quiet archive room, archivist's table with labelled boxes of original handwritten and printed documents being carefully stored, card index drawers, one warm amber desk lamp, sense of keeping and cataloguing",
+   "pause": 1.4
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "note": "Páteř B = osa rozdělení `osa()` + `zvon()` (vodorovná osa na pevné y, střed na x = 1280), S09–S10, S18–S32, vrací se v S53, S55 a S58. Závěrečná obrazovka: posledních 20 s = S58 + S59, horní polovina volná pro dlaždici a kolečko odběru. Žádný text.",
+   "diagram_generator": "zaver",
+   "diagram": "Klidná deska: páteř B ve spodní polovině, původní zvonová křivka s ambrovými okraji celými. Horní polovina prázdná.",
+   "pause": 2.4
+  },
+  {
+   "id": "S59",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S59.png",
+   "note": "Otázka do komentářů; závěrečná obrazovka nahoře.",
+   "diagram_generator": "zaver",
+   "diagram": "Klidná deska: ve spodní polovině otázka SHOULD AI-GENERATED DATA EVER REPLACE HUMAN-MADE DATA IN TRAINING? Horní polovina prázdná."
+  }
+ ]
+}
