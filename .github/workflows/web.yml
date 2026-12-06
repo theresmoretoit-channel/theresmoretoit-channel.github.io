@@ -55,6 +55,8 @@ jobs:
       - name: Stavba
         if: steps.kontrola.outputs.stavet
         run: |
+          # seznam adres živého webu PŘED nasazením, pro IndexNow níž
+          curl -sf https://theresmoretoit-channel.github.io/sitemap.txt -o /tmp/stary.txt || : > /tmp/stary.txt
           pip install --quiet pillow
           python zdroj/tools/web.py --out _site --predchozi obrazky
       - if: steps.kontrola.outputs.stavet
@@ -83,3 +85,31 @@ jobs:
       - id: nasazeni
         if: steps.kontrola.outputs.stavet
         uses: actions/deploy-pages@v4
+      # IndexNow (Bing, Seznam, Yandex; Google ne): po nasazení ohlásit nové
+      # adresy a titulní stránky jazyků (ty se mění s každým videem).
+      # Klíč je veřejný soubor web/<klíč>.txt — tak to protokol chce.
+      # Selhání nasazení neshodí, jen se vypíše.
+      - name: IndexNow
+        if: steps.kontrola.outputs.stavet
+        continue-on-error: true
+        run: |
+          python - <<'EOF'
+          import json, re, urllib.request
+          from pathlib import Path
+          SITE = "https://theresmoretoit-channel.github.io"
+          KEY = "b7e897a9f029467e38f604354908ac37"
+          nove = Path("_site/sitemap.txt").read_text().split()
+          stare = set(Path("/tmp/stary.txt").read_text().split())
+          titulni = [u for u in nove if re.fullmatch(re.escape(SITE) + r"/([a-z-]+/)?", u)]
+          posli = titulni + [u for u in nove if u not in stare and u not in titulni]
+          posli = posli[:10000]
+          data = json.dumps({"host": SITE.split("//")[1], "key": KEY,
+                             "keyLocation": f"{SITE}/{KEY}.txt", "urlList": posli}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=data,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  print(f"IndexNow: {len(posli)} adres ({len(posli) - len(titulni)} nových), HTTP {r.status}")
+          except urllib.error.HTTPError as e:
+              print(f"IndexNow: HTTP {e.code} {e.read()[:300]!r}")
+          EOF
