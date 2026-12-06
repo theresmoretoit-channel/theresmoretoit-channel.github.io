@@ -1,0 +1,772 @@
+1
+00:00:00,000 --> 00:00:03,420
+In November 2026, a rumour spread online.
+
+2
+00:00:04,140 --> 00:00:08,140
+One of the big AI labs, it said,
+had quietly broken RSA,
+
+3
+00:00:08,620 --> 00:00:11,300
+one of the oldest locks
+the internet still uses.
+
+4
+00:00:11,981 --> 00:00:15,721
+Elon Musk replied:
+"I've heard this from a few people."
+
+5
+00:00:16,241 --> 00:00:19,621
+A well-known computer scientist wrote
+that he was "virtually certain"
+
+6
+00:00:19,851 --> 00:00:23,161
+the labs were sitting on bombshells
+for cryptography.
+
+7
+00:00:23,727 --> 00:00:29,307
+Then, on December 2nd, the White House,
+the NSA and CISA issued a joint statement.
+
+8
+00:00:30,707 --> 00:00:33,687
+American AI companies, it said,
+had disclosed discoveries
+
+9
+00:00:33,917 --> 00:00:36,947
+that impact some cryptography
+currently in use.
+
+10
+00:00:37,585 --> 00:00:39,885
+Which cryptography? They didn't say.
+
+11
+00:00:40,561 --> 00:00:43,901
+So how close is AI
+to breaking the internet's encryption?
+
+12
+00:00:44,621 --> 00:00:47,581
+Let's start with the part
+we can actually measure.
+
+13
+00:00:48,832 --> 00:00:52,312
+In September 2026, a public record fell.
+
+14
+00:00:53,152 --> 00:00:55,892
+A researcher using Claude,
+Anthropic's AI model,
+
+15
+00:00:56,122 --> 00:00:57,112
+on Anthropic's computers,
+
+16
+00:00:57,342 --> 00:01:01,212
+cracked the biggest RSA number
+ever cracked in public.
+
+17
+00:01:03,782 --> 00:01:08,362
+To see what that record means,
+we need to see what RSA actually is.
+
+18
+00:01:08,977 --> 00:01:11,957
+Take two prime numbers
+and multiply them together.
+
+19
+00:01:12,657 --> 00:01:13,857
+That's easy.
+
+20
+00:01:14,377 --> 00:01:17,577
+A phone does it for huge numbers
+in a fraction of a second.
+
+21
+00:01:18,293 --> 00:01:21,093
+Now do it backwards. Here's the product.
+
+22
+00:01:21,173 --> 00:01:22,633
+Find the two primes.
+
+23
+00:01:23,233 --> 00:01:25,613
+For 15, it's 3 times 5.
+
+24
+00:01:25,953 --> 00:01:31,253
+For a number with 617 digits,
+nobody knows a fast way to do it.
+
+25
+00:01:31,737 --> 00:01:33,577
+Why does it have to be primes?
+
+26
+00:01:34,217 --> 00:01:38,177
+A prime can't be broken down
+into smaller numbers multiplied together.
+
+27
+00:01:38,897 --> 00:01:40,417
+So the product of two big primes
+
+28
+00:01:40,647 --> 00:01:44,197
+comes apart in only one way:
+back into those same two.
+
+29
+00:01:44,517 --> 00:01:47,217
+There's no small factor to find first.
+
+30
+00:01:47,709 --> 00:01:49,589
+And you can't just try them all.
+
+31
+00:01:50,129 --> 00:01:55,229
+The number of primes that size
+is roughly a 1 followed by 305 zeros.
+
+32
+00:01:55,869 --> 00:01:58,829
+That's far more than there are atoms
+in the whole universe.
+
+33
+00:01:59,564 --> 00:02:02,844
+That's the whole trick.
+The big number is public.
+
+34
+00:02:03,424 --> 00:02:05,204
+The two primes stay secret.
+
+35
+00:02:05,764 --> 00:02:09,204
+Whoever knows them can sign as you
+and read what was sent to you.
+
+36
+00:02:10,804 --> 00:02:16,424
+A 617-digit number like that
+is called RSA-2048.
+
+37
+00:02:17,904 --> 00:02:20,364
+Keys this size are still in everyday use,
+
+38
+00:02:20,484 --> 00:02:24,644
+for example in many of the certificates
+websites use to prove who they are.
+
+39
+00:02:24,974 --> 00:02:26,694
+So the most direct way to break RSA
+
+40
+00:02:26,924 --> 00:02:30,694
+is to split that public number
+back into its two primes.
+
+41
+00:02:31,134 --> 00:02:33,194
+That's what the records are about.
+
+42
+00:02:35,514 --> 00:02:38,014
+People have been trying
+for nearly fifty years.
+
+43
+00:02:38,094 --> 00:02:40,514
+And there's a running scoreboard:
+
+44
+00:02:40,714 --> 00:02:44,154
+a list of public challenge numbers,
+each one bigger than the last.
+
+45
+00:02:44,913 --> 00:02:51,533
+In February 2020, a team of six
+researchers split a number 829 bits long.
+
+46
+00:02:52,353 --> 00:02:54,413
+It took the equivalent
+of one computer core
+
+47
+00:02:54,643 --> 00:02:58,833
+running for 2,700 years,
+spread across many machines.
+
+48
+00:02:59,646 --> 00:03:02,506
+Then nothing. For six years,
+that record stood.
+
+49
+00:03:03,355 --> 00:03:06,415
+On September 3rd, 2026, it fell.
+
+50
+00:03:07,635 --> 00:03:13,895
+Eric Lu, working with an AI agent called
+Devin, split a number 862 bits long.
+
+51
+00:03:14,461 --> 00:03:16,761
+Sixteen days later, it fell again.
+
+52
+00:03:17,521 --> 00:03:22,141
+Steve Weis, working with Claude,
+split one 896 bits long.
+
+53
+00:03:22,751 --> 00:03:27,371
+Six years of nothing, then two
+records in sixteen days, both with AI.
+
+54
+00:03:28,159 --> 00:03:31,719
+If you just look at that,
+it seems obvious where this is going.
+
+55
+00:03:32,030 --> 00:03:34,610
+But look at what the AI actually did.
+
+56
+00:03:35,262 --> 00:03:39,782
+Both records used the same method:
+the general number field sieve.
+
+57
+00:03:40,082 --> 00:03:43,362
+It's the best way anyone knows
+to split a big number,
+
+58
+00:03:43,442 --> 00:03:45,982
+and it has been since the 1990s.
+
+59
+00:03:46,411 --> 00:03:47,971
+Neither AI found a new one.
+
+60
+00:03:48,201 --> 00:03:51,991
+Lu wrote that there were
+essentially no algorithmic advances.
+
+61
+00:03:52,221 --> 00:03:57,111
+Weis wrote that the work did not
+meaningfully improve the method itself.
+
+62
+00:03:58,281 --> 00:04:00,321
+What the AI did was engineering.
+
+63
+00:04:01,181 --> 00:04:05,461
+It rewrote the software to run on graphics
+chips instead of ordinary processors.
+
+64
+00:04:06,079 --> 00:04:08,999
+Then it ran the job
+in the gaps between other work,
+
+65
+00:04:09,079 --> 00:04:12,039
+on machines that would otherwise
+have been sitting idle.
+
+66
+00:04:12,703 --> 00:04:16,663
+Weis used up to 2,048 chips,
+for about ten days.
+
+67
+00:04:16,893 --> 00:04:22,263
+Lu's run would have cost
+roughly $400,000 at market prices.
+
+68
+00:04:22,999 --> 00:04:24,419
+That's real progress.
+
+69
+00:04:25,199 --> 00:04:28,739
+In both cases, a researcher and an AI
+adapted specialist software
+
+70
+00:04:28,969 --> 00:04:32,379
+for new hardware,
+and broke a six-year-old record.
+
+71
+00:04:35,019 --> 00:04:37,479
+But it's the same old method,
+running faster.
+
+72
+00:04:37,579 --> 00:04:40,139
+And faster runs into a wall.
+
+73
+00:04:40,791 --> 00:04:43,791
+Each extra bit
+doesn't add a fixed amount of work.
+
+74
+00:04:44,491 --> 00:04:47,171
+The work grows much faster
+than the number does.
+
+75
+00:04:47,823 --> 00:04:54,423
+Going from 896 bits to 1,024
+makes the job roughly 30 times harder.
+
+76
+00:04:54,653 --> 00:05:01,603
+Lu estimated that splitting a 1,024-bit
+number today would cost about $30 million.
+
+77
+00:05:02,298 --> 00:05:08,598
+And going from 1,024 to 2,048,
+the size that actually protects the web,
+
+78
+00:05:08,828 --> 00:05:12,018
+makes it roughly
+a billion times harder again.
+
+79
+00:05:12,291 --> 00:05:14,411
+A billion times $30 million.
+
+80
+00:05:14,731 --> 00:05:17,791
+That's hundreds of times
+the entire world economy.
+
+81
+00:05:19,174 --> 00:05:21,234
+Both researchers said it plainly.
+
+82
+00:05:22,034 --> 00:05:27,074
+Their records do not put
+today's standard 2,048-bit keys at risk.
+
+83
+00:05:27,499 --> 00:05:30,479
+So by this measure, AI isn't close at all.
+
+84
+00:05:33,129 --> 00:05:34,829
+But there are two catches.
+
+85
+00:05:35,499 --> 00:05:36,719
+The first is the old keys.
+
+86
+00:05:36,949 --> 00:05:39,639
+Weis wrote that his run shows
+
+87
+00:05:39,869 --> 00:05:44,239
+1,024-bit keys are now within reach
+of many organisations
+
+88
+00:05:44,859 --> 00:05:47,639
+with data-centre-sized fleets
+of graphics chips.
+
+89
+00:05:48,355 --> 00:05:50,615
+Those keys were retired years ago.
+
+90
+00:05:51,075 --> 00:05:53,395
+But retired isn't the same as gone.
+
+91
+00:05:54,035 --> 00:05:58,875
+Some old devices and systems still use
+them, and they can't always be updated.
+
+92
+00:05:59,655 --> 00:06:02,915
+If you still use a 1,024-bit key yourself,
+
+93
+00:06:03,275 --> 00:06:08,075
+say, an old SSH login key,
+now is a good time to replace it.
+
+94
+00:06:09,025 --> 00:06:12,545
+In November 2026, Google DeepMind reported
+
+95
+00:06:12,775 --> 00:06:17,065
+that AI agents had found new ways
+to attack exactly those keys.
+
+96
+00:06:17,783 --> 00:06:21,963
+One went after how RSA signs things,
+without splitting the number at all.
+
+97
+00:06:22,683 --> 00:06:24,723
+On paper, it made forging a signature
+
+98
+00:06:24,953 --> 00:06:28,943
+roughly 1,600 times cheaper,
+in one particular setting.
+
+99
+00:06:29,563 --> 00:06:34,343
+Actually run, on a known test, it cut
+the work by about three and a half times.
+
+100
+00:06:34,992 --> 00:06:36,892
+The other did go after the numbers.
+
+101
+00:06:37,672 --> 00:06:40,312
+Once you're already splitting
+many keys this size,
+
+102
+00:06:40,392 --> 00:06:43,272
+each extra one would be
+about 30 times cheaper.
+
+103
+00:06:44,172 --> 00:06:45,912
+Again, only on paper.
+
+104
+00:06:46,676 --> 00:06:49,816
+Neither touches 2,048-bit keys.
+
+105
+00:06:49,956 --> 00:06:51,916
+But notice what changed.
+
+106
+00:06:52,656 --> 00:06:55,956
+This time, the AI didn't just
+run an old method faster.
+
+107
+00:06:56,676 --> 00:07:00,416
+It came up with better maths.
+On paper, at least.
+
+108
+00:07:01,316 --> 00:07:03,036
+And that's the second catch.
+
+109
+00:07:03,926 --> 00:07:07,806
+Everything we've measured so far
+assumes the method stays the same.
+
+110
+00:07:08,026 --> 00:07:10,166
+Only the hardware improves.
+
+111
+00:07:10,657 --> 00:07:14,157
+Nobody has ever proved
+that splitting big numbers is hard.
+
+112
+00:07:14,757 --> 00:07:17,817
+We only know that nobody
+has found a fast way yet.
+
+113
+00:07:18,299 --> 00:07:20,239
+And we've been surprised before.
+
+114
+00:07:21,305 --> 00:07:27,625
+In 1977, the three inventors of RSA
+set a challenge in Scientific American:
+
+115
+00:07:28,105 --> 00:07:32,045
+a message locked with a number
+129 digits long.
+
+116
+00:07:32,622 --> 00:07:35,482
+One of them, Ron Rivest,
+estimated that splitting
+
+117
+00:07:35,712 --> 00:07:39,182
+a number about that size would take
+40 quadrillion years.
+
+118
+00:07:39,843 --> 00:07:42,243
+Seventeen years later, it was done.
+
+119
+00:07:43,105 --> 00:07:47,085
+In 1994,
+about 600 volunteers worked together.
+
+120
+00:07:47,805 --> 00:07:49,985
+The computing itself took eight months.
+
+121
+00:07:50,665 --> 00:07:54,045
+The hidden message read:
+"The magic words are squeamish ossifrage."
+
+122
+00:07:55,215 --> 00:07:57,375
+Computers had got faster, yes.
+
+123
+00:07:57,495 --> 00:08:00,095
+But mostly, the method had changed.
+
+124
+00:08:00,755 --> 00:08:03,155
+The estimate didn't fail by a few bits.
+
+125
+00:08:03,675 --> 00:08:06,375
+It failed
+because someone had a better idea.
+
+126
+00:08:06,987 --> 00:08:09,707
+So "how close"
+can't really be measured in bits.
+
+127
+00:08:10,567 --> 00:08:13,607
+A better method
+isn't a bit closer, or a bit further.
+
+128
+00:08:14,267 --> 00:08:16,627
+It either exists, or it doesn't.
+
+129
+00:08:19,277 --> 00:08:21,737
+And this is where the rumour comes back.
+
+130
+00:08:22,202 --> 00:08:24,682
+The scientist who said "virtually certain"
+
+131
+00:08:24,762 --> 00:08:26,622
+later added that the parts he was sure of
+
+132
+00:08:26,852 --> 00:08:30,002
+fell well short of a fast way
+to factor large numbers.
+
+133
+00:08:30,502 --> 00:08:33,822
+A rumour, he wrote,
+is a rumour is a rumour.
+
+134
+00:08:35,472 --> 00:08:40,032
+But on December 5th, Anthropic and OpenAI
+issued a joint statement.
+
+135
+00:08:40,509 --> 00:08:44,449
+Researchers at both companies,
+working separately, had found weaknesses
+
+136
+00:08:44,679 --> 00:08:47,849
+"in some of the cryptography
+that protects the internet",
+
+137
+00:08:48,189 --> 00:08:50,689
+while testing models
+that aren't public yet.
+
+138
+00:08:51,072 --> 00:08:53,692
+They had reported them
+to the US government.
+
+139
+00:08:54,432 --> 00:08:57,912
+These were the discoveries
+behind the December 2nd statement.
+
+140
+00:08:58,815 --> 00:09:01,895
+The weaknesses, they wrote,
+"are in the underlying mathematics
+
+141
+00:09:02,125 --> 00:09:04,015
+and have always existed."
+
+142
+00:09:04,735 --> 00:09:07,935
+They said the findings
+aren't an immediate threat to the public,
+
+143
+00:09:08,095 --> 00:09:11,195
+and that they don't affect
+the new post-quantum standards,
+
+144
+00:09:11,395 --> 00:09:15,555
+which "rely on different math principles
+that do not share the same weaknesses".
+
+145
+00:09:16,351 --> 00:09:19,131
+They didn't say
+which cryptography is affected.
+
+146
+00:09:19,211 --> 00:09:22,051
+And they won't publish how they did it.
+
+147
+00:09:23,172 --> 00:09:24,992
+They did say one more thing.
+
+148
+00:09:25,612 --> 00:09:27,252
+Both companies are bringing forward
+
+149
+00:09:27,482 --> 00:09:30,692
+the move of their own systems
+to post-quantum cryptography,
+
+150
+00:09:31,012 --> 00:09:33,512
+built to survive future quantum computers,
+
+151
+00:09:33,732 --> 00:09:37,552
+from several years away
+to the first half of 2027.
+
+152
+00:09:38,097 --> 00:09:40,297
+Where do quantum computers come in?
+
+153
+00:09:40,937 --> 00:09:46,597
+In 1994, a mathematician called Peter Shor
+found a fast way to split big numbers.
+
+154
+00:09:47,197 --> 00:09:52,357
+But it needs a large quantum computer,
+and nobody has built one big enough yet.
+
+155
+00:09:53,023 --> 00:09:57,303
+Post-quantum cryptography means new locks,
+built on different maths,
+
+156
+00:09:57,383 --> 00:10:00,963
+that no known method can pick quickly,
+on any kind of computer.
+
+157
+00:10:01,895 --> 00:10:04,275
+None of that says RSA is broken.
+
+158
+00:10:05,075 --> 00:10:08,635
+It only tells us what the two companies
+are doing with their own systems.
+
+159
+00:10:11,535 --> 00:10:14,995
+So, how close is AI
+to breaking the internet's encryption?
+
+160
+00:10:16,434 --> 00:10:18,774
+By brute force, impossibly far.
+
+161
+00:10:19,294 --> 00:10:21,974
+By a new idea,
+nobody outside the labs knows.
+
+162
+00:10:23,532 --> 00:10:26,872
+So the real question isn't
+how hard the lock is to pick today.
+
+163
+00:10:27,652 --> 00:10:31,872
+It's how fast we can change the locks,
+once someone finds the idea.
+
+164
+00:10:32,926 --> 00:10:34,786
+So here's a question for you.
+
+165
+00:10:35,466 --> 00:10:38,566
+If a lab found a way
+to break the encryption everyone uses,
+
+166
+00:10:38,646 --> 00:10:41,106
+should it publish the method,
+or keep it secret?
+
+167
+00:10:42,006 --> 00:10:43,276
+Let me know in the comments.

@@ -1,0 +1,696 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku (zámek internetu prý prolomen), ne atmosféru. Trhlina ČÁRKOVANĚ = nepotvrzené, konvence celého videa: plná = doložené, čárkovaná = fáma / jen na papíře / odhad. Animace: trhlina se dokreslí během „had quietly broken RSA“. Zámek se vrací v S08, S12 a S60 na TÝCHŽ souřadnicích.",
+      "diagram_generator": "uvod",
+      "diagram": "MOTIV `zamek()`: velký visací zámek na střed, na těle zámku drobně dlouhé číslo (začátek skutečného RSA-2048, oříznuté …), na štítku RSA. Přes zámek ČÁRKOVANÁ ambrová trhlina. Nad ním BROKEN? Vpravo dole drobně RUMOUR · NOVEMBER 2026.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Citáty jen doslovně podle factcheck.md (uvozovky jen u doslovného znění, „bombshells“ bez uvozovek, pokud není doslova). Jméno vědce VO neříká, obraz ho taky nejmenuje. Karty `karta_fama()` v _kit, vrací se na TÝCHŽ souřadnicích v S53–S54.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě karty příspěvků vedle sebe, obě ČÁRKOVANÝ obrys (fáma): vlevo ELON MUSK — “I’ve heard this from a few people.”; vpravo COMPUTER SCIENTIST — “virtually certain” … BOMBSHELLS FOR CRYPTOGRAPHY? Žádná loga sítí, žádné fotky. Zámek z S01 zmenšený nahoře uprostřed."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Plný obrys = doložený dokument (proti čárkované fámě v S02). Ambrový řádek jen jako parafráze bez uvozovek, dokud factcheck nepotvrdí doslovné znění (notes: S03 před TTS znovu ověřit). Dokument `prohlaseni()` se vrací v S04, S55–S58b.",
+      "diagram_generator": "uvod",
+      "diagram": "MOTIV `prohlaseni()`: list dokumentu s PLNÝM obrysem, záhlaví JOINT STATEMENT · DECEMBER 2, pod tím THE WHITE HOUSE · NSA · CISA (jen text, žádné pečeti ani loga). Několik šedých řádků textu (čáry), jeden řádek ambrově: SOME CRYPTOGRAPHY CURRENTLY IN USE."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Beat otázky: jediná změna proti S03 je WHICH?. Rým s S58b (tatáž otázka po prohlášení z 5. 12.).",
+      "diagram_generator": "uvod",
+      "diagram": "Týž dokument na TÝCHŽ souřadnicích, ambrový řádek SOME CRYPTOGRAPHY zůstává, vedle velké WHICH? ambrově.",
+      "pause": 0.8
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Páteř videa se zavádí tady: otázka z titulu jako VZDÁLENOST na pravítku. Pravítko leží ve VŠECH výskytech (S05, S06, S15–S22, S32, S34, S35, S37, S52, S63, S64) na týchž souřadnicích, jednou funkcí v _kit. Výplata v S52: „how close can't really be measured in bits“.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `pravitko()`: vodorovné pravítko velikosti klíče 0 → 2,048 BITS přes šířku obrazu (lineární), vpravo na konci 2,048 a zámek (malý `zamek()`). Nad pravítkem velké HOW CLOSE?",
+      "pause": 1.4
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Značka rekordu `znacka()` se v S16–S20 přidává po jedné. 896 bitů VO v S06 neříká, obraz ho ukázat smí (údaj z S19).",
+      "diagram_generator": "uvod",
+      "diagram": "Pravítko z S05, ambrová značka u 896 bitů s popiskem PUBLIC RECORD · SEPTEMBER 2026 a pod ním drobně CLAUDE (ANTHROPIC). Konec 2,048 ztlumený.",
+      "pause": 2.4
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Návrat zámku z S01 říká „teď se podíváme dovnitř toho, co prý padlo“.",
+      "diagram_generator": "rsa",
+      "diagram": "`zamek()` na TÝCHŽ souřadnicích jako v S01, bez trhliny, nad ním WHAT IS RSA?"
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Animace: prvočísla se přisunou k sobě a součin naskočí okamžitě (rychlost je pointa). assert: obě čísla jsou prvočísla (Miller–Rabin) a součin sedí. Žádná vymyšlená číslice.",
+      "diagram_generator": "rsa",
+      "diagram": "Dvě prvočísla (asi po 40 číslicích, skutečná prvočísla spočítaná v generátoru) vlevo, × , = a vpravo jejich součin ambrově. Pod tím ikona telefonu a FRACTION OF A SECOND.",
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Animace: šipka se obrátí, místo prvočísel naskočí otazníky. Táž čísla jako v S09.",
+      "diagram_generator": "rsa",
+      "diagram": "Týž součin ambrově na TÝCHŽ souřadnicích, šipka zpět a místo prvočísel ? × ?",
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Číslice RSA-2048 opsat z primárního zdroje (seznam RSA challenge numbers), assert len == 617. Zeď čísel je zároveň motiv S13.",
+      "diagram_generator": "rsa",
+      "diagram": "Nahoře malé: 15 = 3 × 5 (PLNĚ, hotovo). Pod tím zeď 617 číslic skutečného čísla RSA-2048 drobným písmem = ? × ? a 617 DIGITS."
+    },
+    {
+      "id": "S11b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11b.png",
+      "diagram_generator": "rsa",
+      "diagram": "WHY PRIMES? Dvě karty: vlevo ambrově TWO PRIMES 3 × 5 = 15, ONE WAY BACK: 3 × 5; vpravo ztlumeně NOT PRIMES 4 × 6 = 24, ALSO 2 × 12 · 3 × 8, SMALL FACTORS 2, 3: FOUND AT ONCE. assert: rozklady spočítané.",
+      "note": "Přidáno po draftu na žádost uživatele (proč prvočísla). Malá čísla jen jako ilustrace principu; hlas mluví o velkých prvočíslech.",
+      "pause": 0.5
+    },
+    {
+      "id": "S11c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11c.png",
+      "diagram_generator": "rsa",
+      "diagram": "Dvě zdi číslic se STEJNÝM řádkem (62 znaků): ambrově 1 a 305 nul (PRIMES WITH 1,024 BITS ≈), ztlumeně 1 a 80 nul (ATOMS IN THE UNIVERSE ≈). Dole FAR TOO MANY TO TRY THEM ALL. assert: 10^305 spočítané z věty o prvočíslech.",
+      "note": "Přidáno po draftu 2 na žádost uživatele (proč nejde zkusit všechna prvočísla). Délka zdi = řád velikosti, srovnatelná díky stejné šířce řádku."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "VÝZVA k odběru ZA touto scénou (konec výkladu triku, odhad ~1:55). Levý dolní roh (x < 22 %, y > 75 %) musí být prázdný v S12 i na začátku S13: kresba drží střed a vpravo, nadpis žádný.",
+      "diagram_generator": "rsa",
+      "diagram": "`zamek()`: na zámku štítek s velkým číslem PUBLIC, dvě prvočísla v klíči ambrově SECRET. Od klíče dvě šipky doprava: ikona pera SIGN AS YOU a obálka READ WHAT WAS SENT TO YOU.",
+      "pause": 1.6,
+      "vyzva": true
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Okno ve stylu Windows, ne puntíky macOS. Doména jen example.com, žádný skutečný web. Certifikát je PŘÍKLAD („for example“), ne tvrzení, že všechny weby.",
+      "diagram_generator": "rsa",
+      "diagram": "Vlevo zeď 617 číslic z S11 se štítkem RSA-2048. Vpravo okno prohlížeče (záhlaví ve stylu Windows, `tlacitka_okna()`), v adresním řádku ikona zámku a www.example.com, pod ním karta CERTIFICATE · PUBLIC KEY: RSA (2048 BITS).",
+      "pause": 0.6
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Konec bloku „co je RSA“.",
+      "diagram_generator": "rsa",
+      "diagram": "Velké číslo N se rozpadne na p × q, ambrová dělicí šipka, nad tím THE DIRECT ATTACK: FACTORING. Pod tím drobně THIS IS WHAT THE RECORDS MEASURE.",
+      "pause": 2.2
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "DATA: seznam soutěžních čísel s bitovými délkami a stavem opsat z primárního zdroje do _kit a assertovat; žádná čárka od oka. Stav „rozloženo“ k 2020 (před S16), rekordy 2026 se přidávají až v S18–S19.",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko z S05 na TÝCHŽ souřadnicích, na něm drobné svislé čárky veřejných soutěžních čísel (RSA challenge numbers) podle velikosti v bitech: rozložená PLNĚ (INK), nerozložená ZTLUMENĚ. Nad tím THE SCOREBOARD · ~50 YEARS."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Kresba musí říct to, co VO podle Codexu říká nejasně: 2 700 let je PRÁCE jednoho jádra, rozložená na mnoho strojů, ne jedno jádro na mnoha strojích. Proto „2,700 YEARS OF ONE CORE“ = mřížka strojů, ne jádro uvnitř mřížky.",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko, značka u 829 BITS · FEBRUARY 2020 (INK). Vedle karta: 6 RESEARCHERS a ≈ 2,700 YEARS OF ONE CPU CORE, pod tím mřížka mnoha malých strojů s nápisem SPREAD ACROSS MANY MACHINES."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Animace: letopočty na ose odtikají 2020…2026, značka se nehne. Ticho je pointa.",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko se značkou 829. Pod ním časová osa 2020 → 2026, plochá čára, NOTHING · 6 YEARS.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Animace: značka přeskočí z 829 na 862.",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko: 829 ztlumeně, nová ambrová značka u 862 BITS · SEPT 3, 2026, popisek ERIC LU + DEVIN (AI AGENT).",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Animace: značka přeskočí na 896. Táž značka jako v S06 (stejná poloha, stejný popisek).",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko: 829 a 862 ztlumeně, nová ambrová značka u 896 BITS · SEPT 19, 2026, popisek STEVE WEIS + CLAUDE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Poměr délek na časové ose změřit (6 let proti 16 dnům), ne nakreslit od oka: 16 dní na té škále je skoro nula, takže tečky se překrývají a štítek 16 DAYS je nese.",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko se všemi třemi značkami (829, 862, 896). Pod ním časová osa: dlouhá prázdná mezera 6 YEARS a pak dvě tečky těsně u sebe 16 DAYS, obě s malým štítkem AI.",
+      "pause": 0.8
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Čárkovaně = extrapolace diváka, ne tvrzení videa. Animace: šipka se protáhne ke 2 048.",
+      "diagram_generator": "rekordy",
+      "diagram": "Pravítko se značkami, od 896 vede ČÁRKOVANÁ ambrová šipka až k 2,048 a otazník.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Obrat bloku: jediná změna je ztlumení šipky a otázka.",
+      "diagram_generator": "rekordy",
+      "diagram": "Totéž pravítko, čárkovaná šipka ztlumená. Nahoře WHAT DID THE AI ACTUALLY DO?"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Rámeček metody se vrací v S42 na TÝCHŽ souřadnicích, kde vedle něj vyroste nový čárkovaný. Obě šipky vedou do TÉHOŽ rámečku = stejná metoda.",
+      "diagram_generator": "ai",
+      "diagram": "MOTIV `metoda()`: obdélník GENERAL NUMBER FIELD SIEVE · BEST KNOWN SINCE THE 1990s uprostřed. Do něj dvě šipky zleva: LU + DEVIN a WEIS + CLAUDE."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Uvozovky jen tam, kde factcheck.md má doslovné znění; jinak parafráze bez uvozovek. Přes text žádný křížek (`text_skrtnuty()` jen na ikonu).",
+      "diagram_generator": "ai",
+      "diagram": "Rámeček metody z S23 na TÝCHŽ souřadnicích, nad ním přeškrtnutá ikona „nová metoda“. Pod tím dva řádky: LU: ESSENTIALLY NO ALGORITHMIC ADVANCES · WEIS: METHOD NOT MEANINGFULLY IMPROVED.",
+      "pause": 1.2
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Pozor (zpětná vazba uživatele): AI software NEVYMYSLELA, jen přepsala pro jiný hardware. Proto je to tentýž blok, jen přenesený, a slovo ADAPTED, ne NEW.",
+      "diagram_generator": "ai",
+      "diagram": "Blok SOFTWARE (tentýž program) se přesune z čipu ORDINARY PROCESSORS (CPU, ztlumeně) na mřížku GRAPHICS CHIPS (GPU, ambrově), nad šipkou ADAPTED.",
+      "pause": 0.5
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Animace: ambrové bloky postupně vyplňují mezery zleva doprava. Ambrová = úloha rozkladu.",
+      "diagram_generator": "ai",
+      "diagram": "Časový diagram: řádky strojů (asi 12) jako vodorovné pásy, ztlumené bloky OTHER WORK, mezi nimi mezery. Ambrové bloky úlohy vyplní mezery. Popisek IDLE GAPS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "assert: počet čtverečků 2 048. Dvě čísla dvou různých lidí, proto dvě oddělené karty se jménem.",
+      "diagram_generator": "ai",
+      "diagram": "Vlevo mřížka 2,048 malých čtverečků (64 × 32) = UP TO 2,048 CHIPS · ~10 DAYS (WEIS). Vpravo karta LU: ≈ $400,000 AT MARKET PRICES."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Pokrok je skutečný a kresba to nemá shazovat: plné čáry, žádná ironie. Konec bloku.",
+      "diagram_generator": "ai",
+      "diagram": "Tok zleva doprava: RESEARCHER + AI → SPECIALIST SOFTWARE → NEW HARDWARE → 6-YEAR RECORD BROKEN (ambrově, PLNĚ). Nahoře REAL PROGRESS.",
+      "pause": 2.4
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Most k S30. Zeď `zed()` se vrací v S35.",
+      "diagram_generator": "zed",
+      "diagram": "Šipka SAME OLD METHOD, FASTER narazí do svislé zdi. "
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Křivka SPOČÍTANÁ podle heuristické složitosti GNFS L_N[1/3, (64/9)^(1/3)], ne nakreslená. Přímka je jen srovnávací (čárkovaně: hypotetické). Animace: křivka se dokreslí zleva doprava.",
+      "diagram_generator": "zed",
+      "diagram": "Graf: osa x KEY SIZE (BITS) 512…2,048, osa y WORK (logaritmicky). Ztlumená přímka FIXED AMOUNT PER BIT a ambrová křivka REAL WORK, která se zvedá mnohem rychleji.",
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Poměr ×30 ověřit výpočtem z L_N (factcheck), poměr výšek sloupců = 30 (assert). Číslo $30M je Luův odhad, popisek to říká.",
+      "diagram_generator": "zed",
+      "diagram": "Dva sloupce: 896 BITS a 1,024 BITS, druhý ≈ 30× vyšší, mezi nimi ×30. Pod 1 024 ambrově LU'S ESTIMATE: ≈ $30 MILLION.",
+      "pause": 0.5
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Rozpor pravítka a práce je pointa: v bitech dvojnásobek, v práci miliarda. Animace: odjezd kamerou z malého sloupce, dokud se 1 024 nescvrkne na tečku. Poměr ověřit výpočtem.",
+      "diagram_generator": "zed",
+      "diagram": "Nahoře pravítko z S05 (1 024 → 2 048 je jen „dvakrát dál“). Pod ním sloupec 1,024 jako tečka a sloupec 2,048 mimo obraz s ×1,000,000,000.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Poměr ploch spočítat z ověřeného světového HDP (factcheck), ne od oka.",
+      "diagram_generator": "zed",
+      "diagram": "Dva čtverce: maličký WORLD ECONOMY · 1 YEAR a obří $30M × 1,000,000,000. Ploché, plochy v poměru (assert), popisek ≈ HUNDREDS OF TIMES.",
+      "pause": 1.4
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Jen parafráze, ne citát.",
+      "diagram_generator": "zed",
+      "diagram": "Pravítko, konec 2,048 se zámkem PLNĚ a nepoškozený, nad ním BOTH RESEARCHERS: NO RISK TO 2,048-BIT KEYS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Konec první poloviny argumentu.",
+      "diagram_generator": "zed",
+      "diagram": "Pravítko se značkami a zámek na 2 048, mezi 896 a 2 048 zeď z S29. Nahoře BY THIS MEASURE: NOT CLOSE AT ALL.",
+      "pause": 2.6
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Rámečky `hacek()` se rozsvěcují: v S37 jednička, v S43 dvojka.",
+      "diagram_generator": "hacky",
+      "diagram": "Dva velké rámečky vedle sebe: 1 a 2, nadpis TWO CATCHES.",
+      "pause": 0.6
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Parafráze Weise, ne citát.",
+      "diagram_generator": "hacky",
+      "diagram": "Pravítko: úsek kolem 1,024 ambrově zvýrazněný, popisek 1,024-BIT KEYS: WITHIN REACH, pod ním drobně (WEIS) ORGANISATIONS WITH DATA-CENTRE FLEETS OF GPUs. Vlevo nahoře malý rámeček 1 z S36."
+    },
+    {
+      "id": "S38",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S38.png",
+      "note": "Zpětná vazba uživatele: STARÁ ZAŘÍZENÍ, ne dramatický průmysl. Proto zapomenutá krabička v komoře, ne továrna ani elektrárna. Žádná denní doba v promptu. Kolo 1 (výchozí seed) dalo kartotéky, nečetlo se jako elektronika → prompt zúžen na počítač a router, seed 3801.",
+      "prompt": "a dusty old beige computer tower and an old network router with small blinking amber lights on a cluttered metal shelf in a dark storage closet, tangled grey cables, forgotten but still running, dim light",
+      "seed": 3801
+    },
+    {
+      "id": "S38b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38b.png",
+      "diagram_generator": "hacky",
+      "pause": 1.2,
+      "diagram": "Okno TERMINAL (záhlaví Windows): $ ssh-keygen -l -f ~/.ssh/id_rsa.pub → 1024 SHA256:… (RSA) ambrově, OLD 1,024-BIT KEY; $ ssh-keygen -t ed25519, A NEW ONE. Dole STILL USING A 1,024-BIT KEY? REPLACE IT.",
+      "note": "Přidáno po draftu na žádost uživatele: praktický dopad pro diváka. Výpis ssh-keygen -l má tvar <bity> SHA256:<otisk> <komentář> (RSA); otisk vynechán (žádná vymyšlená data)."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Větve se rozvedou v S40 (podpisy) a S41 (rozklad). Notes: DeepMind před TTS znovu ověřit.",
+      "diagram_generator": "hacky",
+      "diagram": "Karta GOOGLE DEEPMIND · NOVEMBER 2026 (text, bez loga): AI AGENTS FOUND NEW ATTACKS ON 1,024-BIT KEYS. Pod tím dvě větve: SIGNATURES a FACTORING."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Plná × čárkovaná nese scénu: změřené 3,5× plně, teoretických 1 600× čárkovaně. Dvě karty místo jedné osy, protože obě čísla nemají společnou základnu (teoretická cena útoku × CPU čas na vyřešeném benchmarku RSA-1024) — jeden graf by sváděl je srovnávat (zpětná vazba ChatGPT, převzato). Animace: karty naskočí v pořadí VO, ve druhé se číslo dopočítá z 1 na 3.5.",
+      "diagram_generator": "hacky",
+      "diagram": "Nadpis WITHOUT SPLITTING THE NUMBER (podpisy, 1,024-BIT). Dvě SAMOSTATNÉ karty vedle sebe, ne jedna řada sloupců: vlevo ČÁRKOVANĚ THEORETICAL · ≈ 1,600× CHEAPER · ONE SETTING, vpravo PLNĚ ambrově MEASURED · ≈ 3.5× LESS CPU TIME · KNOWN TEST.",
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Všechny klíče v dávce mají STEJNÝ sloupec: jde o průměrnou cenu dalšího klíče v dávce, ne o geometrickou řadu, kde by každý byl 30× levnější než předchozí (zpětná vazba ChatGPT, převzato; factcheck S41: *„average cost of factoring each additional key“*). Čárkovaně = neimplementováno. Poměr výšek 30 (assert).",
+      "diagram_generator": "hacky",
+      "diagram": "Vlevo jeden klíč 1,024 BITS s plným sloupcem SINGLE KEY. Vpravo dávka mnoha stejných klíčů, každý se STEJNĚ nízkým čárkovaným sloupcem. Popisek BATCH FACTORIZATION · AVG COST PER EXTRA KEY ≈ 30× LOWER · ON PAPER."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Rým s S23: tam obě AI vedly do téhož rámečku, tady vedle něj poprvé vyroste nový. Čárkovaně, protože jen na papíře.",
+      "diagram_generator": "hacky",
+      "diagram": "Rámeček metody z S23 na TÝCHŽ souřadnicích (ztlumeně, OLD METHOD, FASTER), vedle něj nový ČÁRKOVANÝ ambrový rámeček BETTER MATHS · ON PAPER. Dole malý zámek 2,048 PLNĚ, nedotčený.",
+      "pause": 1.0
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Callback S36. Dovětek: Kokoro doříkával „catch“ jako „kačiii“ (draft 1).",
+      "diagram_generator": "metoda",
+      "diagram": "Dva rámečky z S36 na TÝCHŽ souřadnicích, rozsvícená dvojka.",
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Odhalit předpoklad, na kterém stojí S30–S35.",
+      "diagram_generator": "metoda",
+      "diagram": "Rámeček METHOD se zámkem FIXED (ztlumený), vedle šipka nahoru HARDWARE IMPROVES. Nadpis EVERYTHING SO FAR ASSUMES:",
+      "pause": 0.5
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Čárkovaně = neprokázané. Žádné škrtání (tvrzení není vyvrácené, jen nedokázané).",
+      "diagram_generator": "metoda",
+      "diagram": "Dva řádky: FACTORING IS HARD — ČÁRKOVANĚ se štítkem NEVER PROVED; pod tím PLNĚ NO FAST WAY FOUND — YET (YET ambrově).",
+      "pause": 0.6
+    },
+    {
+      "id": "S46",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S46.png",
+      "note": "Předěl do historie, jediná atmosféra v druhé polovině. Kotva stylu má šifrovací stroje. Žádná denní doba.",
+      "prompt": "an old mechanical cipher machine with brass rotors on a wooden desk in a dim archive room, scattered papers, one small amber lamp, quiet and still",
+      "pause": 1.0
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Skutečná obálka a článek jsou chráněné, proto kresba. Číslice RSA-129 a měsíc vydání ověřit v primárním zdroji (assert len == 129).",
+      "diagram_generator": "metoda",
+      "diagram": "Nakreslená stránka časopisu: SCIENTIFIC AMERICAN · AUGUST 1977 (jen text, žádná obálka ani logo), na ní výzva: zašifrovaná zpráva (řádek číslic) a číslo N o 129 číslicích (skutečné RSA-129) ambrově, štítek 129 DIGITS."
+    },
+    {
+      "id": "S48",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Portrét Rona Rivesta, celá hlava s odstupem, fit 0.84, ŽÁDNÝ zoom. PICK VYBRAT Z KONTAKTNÍHO LISTU (`archive.py --search`), ne od stolu; licence do sources.json. Číslo 40 quadrillion nese VO a S49.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Ron Rivest",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Animace: odhad se ztlumí a na ose naskočí 1994. Kvadrilion = 4 × 10^16 (ověřit Rivestovo znění ve factcheck).",
+      "diagram_generator": "metoda",
+      "diagram": "Časová osa 1977 → 1994. Nad 1977 ČÁRKOVANĚ ESTIMATE: 40 QUADRILLION YEARS. Nad 1994 ambrově PLNĚ DONE: 17 YEARS LATER.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "assert: 600 teček. Animace: zpráva se dešifruje znak po znaku z náhodných znaků. Zpráva v obraze anglicky ve všech jazycích (je to citát).",
+      "diagram_generator": "metoda",
+      "diagram": "Vlevo mřížka 600 teček ≈ 600 VOLUNTEERS · 8 MONTHS. Vpravo dešifrovaná zpráva THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Poměr tlouštěk = „mostly the method“; nekvantifikovat víc, než VO říká.",
+      "diagram_generator": "metoda",
+      "diagram": "Dvě šipky do cíle 1994: tenká ztlumená FASTER COMPUTERS a silná ambrová BETTER METHOD.",
+      "pause": 0.8
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "VÝPLATA PÁTEŘE: měřidlo celého videa přestane fungovat. Animace: pravítko vybledne, přepínač naskočí. VÝZVA k odběru ZA touto scénou (za hlavní pointou, odhad ~7:50): levý dolní roh prázdný v S52 i na začátku S53, pravítko proto končí vlevo nad 75 % výšky.",
+      "diagram_generator": "metoda",
+      "diagram": "Pravítko z S05 na TÝCHŽ souřadnicích, ale celé ztlumené, s popiskem BITS CAN'T MEASURE THIS. Nad ním ambrový dvoupolohový přepínač A BETTER METHOD: EXISTS / DOESN'T.",
+      "anim": "animace",
+      "pause": 2.8,
+      "vyzva": true
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Callback S02.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Karty fámy z S02 na TÝCHŽ souřadnicích, ztlumené, karta vědce zvýrazněná.",
+      "pause": 0.6
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Uvozovky jen u doslovného znění (factcheck; v originále nejspíš americky „rumor“ — psát podle zdroje).",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Karta vědce: pod “virtually certain” přibude WELL SHORT OF A FAST WAY TO FACTOR. Pod kartou ambrově “A RUMOUR IS A RUMOUR IS A RUMOUR.”",
+      "pause": 1.6
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Plný obrys = doložený dokument, proti čárkované fámě.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "MOTIV `prohlaseni()` na TÝCHŽ souřadnicích jako S03: JOINT STATEMENT · DECEMBER 5 · ANTHROPIC & OPENAI (jen text, bez log), PLNÝ obrys.",
+      "pause": 0.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Citát doslovně podle originálu prohlášení.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Týž dokument, ambrový řádek “IN SOME OF THE CRYPTOGRAPHY THAT PROTECTS THE INTERNET”, pod ním FOUND SEPARATELY · WHILE TESTING UNRELEASED MODELS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S56b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56b.png",
+      "note": "Šipka míří od FIREM K VLÁDĚ (*„We promptly reported these weaknesses to the US government“*), ne od dokumentu k dokumentu. Že jde o tytéž objevy jako 2. 12., tvrdí scénář i obraz: prohlášení z 5. 12. samo odkazuje na oznámení z 2. 12. jako na zmínku o nich (factcheck S56, [P]). Námitka ChatGPT („ani jedno prohlášení to nepotvrzuje“) neplatí, originál neviděl; neoslabovat.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Vlevo štítek ANTHROPIC & OPENAI, šipka REPORTED (plná) do rámečku US GOVERNMENT. Od vlády k menšímu dokumentu z S03 (DECEMBER 2 · WHITE HOUSE · NSA · CISA) vpravo. Dokument z 5. 12. zmenšený nad štítkem firem.",
+      "pause": 1.0
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Doslovně.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Dokument z 5. 12., ambrový citát “ARE IN THE UNDERLYING MATHEMATICS AND HAVE ALWAYS EXISTED.”"
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Doslovně (americké math v citátu).",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Dva řádky se zatržítkem: NOT AN IMMEDIATE THREAT TO THE PUBLIC a POST-QUANTUM STANDARDS: NOT AFFECTED, pod druhým drobně citát “RELY ON DIFFERENT MATH PRINCIPLES THAT DO NOT SHARE THE SAME WEAKNESSES”."
+    },
+    {
+      "id": "S58b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58b.png",
+      "note": "Rým s S04: po dvou prohlášeních tatáž nezodpovězená otázka.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Na TÝCHŽ souřadnicích jako S04: WHICH? ambrově a pod tím METHODS: NOT PUBLISHED.",
+      "pause": 1.4
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Pozor (zpětná vazba uživatele): NE „v roce 2027 se vymění všechno šifrování“. Štítek proto výslovně OWN SYSTEMS. Animace: značka sjede doleva.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "Časová osa 2026 → 2030+: štítek ANTHROPIC & OPENAI — OWN SYSTEMS → POST-QUANTUM se posune z ztlumeného SEVERAL YEARS AWAY na ambrové H1 2027.",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S59b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59b.png",
+      "diagram_generator": "prohlaseni",
+      "diagram": "WHERE QUANTUM COMPUTERS COME IN. Vlevo karta SHOR’S METHOD · 1994: SPLITS BIG NUMBERS FAST, NEEDS A LARGE QUANTUM COMPUTER, čárkovaně NOT BUILT YET. Pravá půlka prázdná.",
+      "note": "Přidáno po draftu 2 na žádost uživatele (co je postkvantová kryptografie a proč kvantové počítače). Metoda je doložená (plně), stroj neexistuje (čárkovaně). Rok 1994 = týž rok jako RSA-129 (S50)."
+    },
+    {
+      "id": "S59c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59c.png",
+      "diagram_generator": "prohlaseni",
+      "pause": 1.0,
+      "diagram": "TÝŽ obraz jako S59b, vpravo naskočí ambrová karta POST-QUANTUM CRYPTOGRAPHY: NEW LOCKS, DIFFERENT MATHS, NO KNOWN FAST ATTACK ON ANY KIND OF COMPUTER.",
+      "note": "Beat téhož obrazu, mění se jen pravá karta."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Callback S01: trhlina zůstává čárkovaná, nic ji nepotvrdilo.",
+      "diagram_generator": "prohlaseni",
+      "diagram": "`zamek()` z S01 na TÝCHŽ souřadnicích s čárkovanou trhlinou, vedle RSA BROKEN? — NOT SAID. Pod tím drobně ONLY: WHAT TWO COMPANIES DO WITH THEIR OWN SYSTEMS.",
+      "pause": 2.6
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Začíná okno závěrečné obrazovky (posledních ~20 s je S64–S66): horní polovina volná už odtud.",
+      "diagram_generator": "zaver",
+      "diagram": "Pravítko z S05 a nad ním HOW CLOSE? (rým s S05), obsah drží spodní dvě třetiny obrazu.",
+      "pause": 1.4
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Horní polovina VOLNÁ pro závěrečnou obrazovku, statické.",
+      "diagram_generator": "zaver",
+      "diagram": "Dva řádky ve spodní polovině: BY BRUTE FORCE — IMPOSSIBLY FAR (pravítko se zdí z S35, zmenšené) a BY A NEW IDEA — ? (ambrový otazník, NOBODY OUTSIDE THE LABS KNOWS).",
+      "pause": 1.4
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Horní polovina volná, statické. Zámek je týž motiv jako S01.",
+      "diagram_generator": "zaver",
+      "diagram": "Ve spodní polovině: starý zámek `zamek()` ztlumeně → šipka → nový zámek ambrově, popisek HOW FAST CAN WE CHANGE THE LOCKS?",
+      "pause": 1.2
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Otázka do komentářů, bez jednoznačné odpovědi. Horní polovina volná pro závěrečnou obrazovku, statické.",
+      "diagram_generator": "zaver",
+      "diagram": "Ve spodní polovině dvě možnosti vedle sebe: PUBLISH THE METHOD / KEEP IT SECRET, mezi nimi ambrové ?"
+    }
+  ]
+}
