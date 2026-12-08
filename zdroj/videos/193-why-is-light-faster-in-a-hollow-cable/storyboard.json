@@ -1,0 +1,712 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku: světlo ve skle zaostává za tím, kde by bylo ve vakuu. KONVENCE CELÉHO VIDEA (do hlavičky _kit.py): ambrová = o čem je řeč; ČÁRKOVANĚ = srovnávací poloha (kde by světlo bylo ve vakuu / bez skla), ne hypotéza; sklo = ztlumená tyrkysová výplň, vzduch = prázdno. Animace: oba pulzy jedou zleva, čárkovaný ujíždí; na „light is slow“ se ukáže popisek.",
+      "diagram_generator": "uvod",
+      "diagram": "Tenké skleněné vlákno vodorovně přes celý obraz (mírně svítivé, ztlumená tyrkysová výplň), vlevo drobná ikona obálky (zpráva). Uvnitř vlákna ambrový pulz světla s popiskem LIGHT IN GLASS. Nad vláknem na téže ose ČÁRKOVANÝ obrys pulzu o kus dál vpravo s popiskem IN A VACUUM. Mezi nimi drobná závorka bez čísla.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Zavádí se páteř. Měřítko leží ve VŠECH výskytech (S02–S05, S25, S26, S47, S70) na TÝCHŽ souřadnicích, jedinou funkcí v _kit. Výplata v S70: ztlumená třetina = „that missing third“. Hodnota 2/3 c: skupinový index SMF-28 1,468 → 204 000 km/s (factcheck); assert, že značka sedí na 0,68·šířky.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `meritko_c()`: vodorovné měřítko rychlosti 0 → 300,000 KM/S (lineární) přes šířku obrazu v y ≈ 900 z 1440; pravý konec c · VACUUM. Ambrová značka u 2/3 s popiskem GLASS ≈ 200,000 KM/S. Úsek od 2/3 do c ztlumený (zatím bez popisku)."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Animace: nová značka vyjede po měřítku od skla až k > 99 %. Ztlumená značka skla zůstává, aby bylo vidět o kolik. Průřez je tentýž motiv jako S40–S47, jen zmenšený.",
+      "diagram_generator": "uvod",
+      "diagram": "Nahoře průřez dutým vláknem (motiv `prurez('nanf')`, malý): prstenec tenkých trubiček kolem prázdného středu, střed popsán AIR. Na měřítku z S02 přibude druhá ambrová značka těsně u c: HOLLOW CORE · > 99 % OF c. Značka skla zůstane, ztlumená.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Beat otázky z titulu. Jediná změna proti S03 je závorka s otazníkem.",
+      "diagram_generator": "uvod",
+      "diagram": "Měřítko s oběma značkami (sklo ztlumeně, duté ambrově), mezi nimi závorka a velké ambrové ?. Nad tím WHY?",
+      "pause": 1.4
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Dílčí odpověď do 1:10 (pravidlo „začni platit“). Závorka kreslí přesně třetinu měřítka, ne odhadem.",
+      "diagram_generator": "uvod",
+      "diagram": "Měřítko, značka skla ambrově, nad úsekem od 2/3 do c závorka s popiskem SLOWED BY THE GLASS · ≈ 1/3. Značka duté zmizí.",
+      "pause": 0.6
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Přeostření otázky. Vyloučené představy ztlumeně, NE přeškrtnuté (scénář je jen odmítá jako obraz, nedokazuje).",
+      "diagram_generator": "uvod",
+      "diagram": "Blok skla (ztlumená tyrkysová výplň) uprostřed, zleva do něj vchází paprsek. Nad ním velké WHY DOES GLASS SLOW LIGHT DOWN? Pod blokem drobně a ztlumeně dvě vyloučené představy: NOT TIRED · NOT WADING."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Karty `karta_obraz()` v _kit se vracejí na TÝCHŽ souřadnicích v S10 (karta 1) a S12 (karta 2). Obě mají stejnou váhu, žádná není předem odsouzená.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě karty vedle sebe, každá s malou ikonou: 1 · A LONGER ZIGZAG PATH (paprsek cik-cak ve vlákně) a 2 · ABSORBED AND RE-EMITTED (řada atomů, šipky od atomu k atomu). U obou drobné ?.",
+      "pause": 1.0
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Animace: paprsek kreslí cik-cak zleva doprava. Úhel odrazu realistický pro jednovidové vlákno by byl nepatrný; tady je přehnaný, aby šel vidět, proto popisek s otazníkem a v S09 měření.",
+      "diagram_generator": "cikcak",
+      "diagram": "Vlákno z boku (dlouhé, jádro a plášť). Ambrový paprsek se v jádře odráží cik-cak. Pod tím ČÁRKOVANĚ rovná dráha téže délky vlákna. Popisek LONGER PATH?",
+      "anim": "animace"
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Kreslí DATA: skupinový index taveného křemene vs. hotového vlákna při 1550 nm podle factcheck.md (S09, rozdíl ~0,4 %). assert, že rozdíl délek pruhů odpovídá poměru, ne „pro názornost“ zvětšený; když vyjde neviditelný, dát lupu (výřez konců) místo zvětšení.",
+      "diagram_generator": "cikcak",
+      "diagram": "Dva vodorovné pruhy pod sebou, stejný počátek: GLASS ON ITS OWN (zpoždění proti vakuu ≈ 1/3) a FINISHED FIBRE. Konce pruhů skoro na stejném místě; rozdíl ambrově jako tenoučký proužek s popiskem < 0.5 %."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Konec bloku. Karta zůstává na týchž souřadnicích jako v S07.",
+      "diagram_generator": "cikcak",
+      "diagram": "Karta 1 z S07 ztlumená (ne škrtnutá) s popiskem BARELY MATTERS; vedle blok skla ambrově s popiskem THE GLASS DOES.",
+      "pause": 2.2
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Druhá populární představa, kreslená NEUTRÁLNĚ (notes: nestavět jako vyvrácený mýtus, výslovné vyvrácení má jen sekundární zdroj). Animace: balíček skáče od atomu k atomu, hodiny přibývají.",
+      "diagram_generator": "mytus",
+      "diagram": "Řada pěti až šesti atomů vodorovně. Ambrový balíček světla doletí k atomu, atom se rozsvítí, malé hodiny nad ním, pak balíček vyletí k dalšímu. Nad řadou drobně PICTURE 2 a pod ní MANY TINY DELAYS?",
+      "anim": "animace"
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "VÝZVA k odběru ZA touto scénou (konec úvodní části, než začne vlastní výklad v S13; odhad ze slabik konec řeči ~1:31, okno 1:30–2:15; po TTS ověřit v timing.json). Levý dolní roh (x < 22 %, y > 75 %) prázdný v S12 i na začátku S13, nadpis žádný.",
+      "diagram_generator": "mytus",
+      "diagram": "Karta 2 z S07 ztlumená (NE přeškrtnutá) vlevo nahoře; vpravo nová karta PHYSICISTS' VERSION a pod ní ambrově NOTHING EVER WAITS.",
+      "pause": 2.2,
+      "vyzva": true
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Zavádí motiv `vlna()` (osa, amplituda, perioda) pro celý blok S13–S24 na TÝCHŽ souřadnicích. 193 THz při 1550 nm (factcheck). Animace: vlna běží doprava. Levý dolní roh prázdný (dobíhá přes něj výzva z S12).",
+      "diagram_generator": "elektron",
+      "diagram": "Vodorovná osa, podél ní sinusovka elektrického pole se svislými šipkami (pole nahoru/dolů). Popisek ELECTRIC FIELD, vpravo nahoře ≈ 200 TRILLION TIMES A SECOND.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Animace: elektrony kmitají ve fázi s polem v místě, kam vlna dorazila. Elektrony jsou tečky, ne planetky na drahách.",
+      "diagram_generator": "elektron",
+      "diagram": "Vlna z S13 vstupuje zleva do bloku skla; v bloku mřížka atomů, u každého malý elektron. Elektrony kmitají nahoru a dolů v rytmu pole.",
+      "anim": "animace"
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Animace: závaží pruží. Poměr hustoty stop je ilustrační, popisek netvrdí číslo; vlastní rezonance je v UV (factcheck S15), takže hustá stopa musí být zřetelně rychlejší.",
+      "diagram_generator": "elektron",
+      "diagram": "Jeden atom zvětšený: jádro, elektron jako závaží na pružině. Vpravo dvě stopy pod sebou: ELECTRON'S OWN RHYTHM (hustá sinusovka) a LIGHT IN THE CABLE (řidší).",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Scénář říká doesn't keep (ne soak up). Šipka světla za atomem stejně silná jako před ním.",
+      "diagram_generator": "elektron",
+      "diagram": "Atom z S15, elektron se jen pohupuje, paprsek jím prochází a pokračuje vpravo stejně silný. Popisek ENERGY PASSES ON → GLASS IS CLEAR.",
+      "pause": 1.0
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Hlavní myšlenkový blok videa (notes: dát prostor animaci). Animace: vlnky se šíří z elektronu.",
+      "diagram_generator": "interference",
+      "diagram": "Elektron uprostřed jako malá anténa, kolem něj soustředné kruhové vlnky (ambrově), popisek SAME FREQUENCY.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Posun o ČTVRT PERIODY (90°), ne „trochu“ (factcheck S18: vlnka zaostává o čtvrt periody, mírné je až zpoždění součtu). Animace: obě vlny běží stejnou rychlostí, posun drží.",
+      "diagram_generator": "interference",
+      "diagram": "Dvě vlny na téže ose motivu `vlna()`: velká (INK) a malá ambrová posunutá o čtvrt periody dozadu. Mezi hřebeny značka posunu, popisek LAGS BEHIND.",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Animace: malá vlna se přisune k velké. Amplitudy totožné s S18.",
+      "diagram_generator": "interference",
+      "diagram": "Velká vlna nahoře, pod ní malá zpožděná, mezi nimi +, pod tím čára a prázdné místo pro součet.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "DATA: součet A·sin(x) + a·sin(x − 90°) má fázový posun atan(a/A) dozadu; assert, že nakreslený posun přesně tolik je. Čárkovaně = srovnávací poloha (konvence S01).",
+      "diagram_generator": "interference",
+      "diagram": "Součet ambrově, pod ním ČÁRKOVANĚ původní velká vlna (kde by hřeben byl). Značka posunu hřebenu dozadu, popisek NUDGED SLIGHTLY BACK.",
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Animace: hřeben postupně zaostává vrstva po vrstvě, odstup od čárkované polohy roste.",
+      "diagram_generator": "interference",
+      "diagram": "Několik vrstev atomů za sebou (svislé ztlumené pásy), nad nimi vlna; u každé vrstvy hřeben o kus dál za čárkovanou polohou. Popisek MILLIONS OF ATOMS IN EVERY MILLIMETRE.",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Fázová vs. skupinová rychlost (n_g 1,468 > n 1,444, factcheck S22). Animace: složky se proti sobě posunou, místo, kde se všechny sejdou (obálka), zaostane víc než hřebeny. Dlouhá scéna, ať animace má čas. assert poměr zpoždění obálky a hřebenů podle indexů: (n_g−1)/(n−1) = 0,468/0,444 ≈ 1,054, tedy obálka jen o ~5 % dál — NEZVĚTŠOVAT. Čitelnost nese pohyb (hřebeny v animaci předbíhají obálku) a případně zvětšený výřez u konců obou značek, ne deformace měřítka.",
+      "diagram_generator": "interference",
+      "diagram": "Tři až pět tenkých vln různých frekvencí nad sebou, pod nimi jejich součet: pulz s obálkou. Dvě značky zpoždění proti čárkované poloze: CRESTS (menší) a THE PULSE (větší, ambrově).",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Animace: všechny vlny běží stejnou rychlostí, nic nezpomaluje. Text v obraze netvrdí víc než VO (in this picture).",
+      "diagram_generator": "interference",
+      "diagram": "Dopadající vlna a vlnky elektronů, u každé malá šipka s c. Popisek EACH WAVE: FULL SPEED.",
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Vrchol hlavního bloku, dlouhá pauza.",
+      "diagram_generator": "interference",
+      "diagram": "Vlevo dvě šipky c (dopadající vlna, vlnky), vpravo ambrový součet zaostávající za čárkovanou polohou. Tři krátké řádky nahoře: NOTHING STOPS · NOTHING WAITS · THE SUM FALLS BEHIND (poslední ambrově).",
+      "pause": 2.8
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Páteř na týchž souřadnicích jako S02.",
+      "diagram_generator": "hustota",
+      "diagram": "Blok skla nahoře s hustou mřížkou atomů; dole měřítko `meritko_c()` se značkou GLASS ≈ 2/3 c ambrově."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Hustoty: křemen 2,2 g/cm³, vzduch ~1,2 kg/m³ → ~1 800× (factcheck S26). Tečky NEKRESLÍ poměr 1 : 2000 doslova (to by byla jedna tečka), proto číslo v popisku; note do _kit.",
+      "diagram_generator": "hustota",
+      "diagram": "Vedle bloku skla stejně velký blok vzduchu s několika řídkými tečkami, popisek AIR · ≈ 2,000× LESS DENSE. Na měřítku značka AIR těsně u c: SLOWER BY < 0.03 %.",
+      "pause": 2.4
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Krátký beat.",
+      "diagram_generator": "vedeni",
+      "diagram": "Vlákno z boku: jádro (ambrová výplň) se vysouvá ven šipkou doprava, popisek TAKE THE GLASS OUT.",
+      "pause": 1.0
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Beat proti S27, tentýž rám.",
+      "diagram_generator": "vedeni",
+      "diagram": "Totéž vlákno s jádrem zpátky, paprsek uvnitř jádra; popisek THE GLASS HOLDS THE LIGHT IN.",
+      "pause": 1.0
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Průřez leží na TÝCHŽ souřadnicích ve všech výskytech (S29, S31, S32, S35, S40, S45, S47). Rozdíl indexů je malý (~0,4 %), barevný rozdíl jádro/plášť jen jemný.",
+      "diagram_generator": "vedeni",
+      "diagram": "MOTIV `prurez('plne')`: průřez vláknem vlevo (jádro + plášť), vpravo podélný řez. Popisky CORE: SLOWS LIGHT SLIGHTLY MORE a CLADDING."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Totální odraz. Animace: paprsek letí a odráží se, žádný únik.",
+      "diagram_generator": "vedeni",
+      "diagram": "Podélný řez z S29: paprsek pod mělkým úhlem se od rozhraní jádra opakovaně odráží celý zpět. Popisek AGAIN AND AGAIN · FOR KILOMETRES.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Obrat podmínky. Vlevo `prurez('plne')`, vpravo `prurez('trubka')`.",
+      "diagram_generator": "vedeni",
+      "diagram": "Dva průřezy vedle sebe: SOLID CORE (jádro SLOWER, šipka světla dovnitř) a AIR CORE (jádro FASTER, šipka obráceně ven)."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Factcheck S32: neodráží se čistě, část uteče při každém odrazu. Animace: paprsek slábne odraz po odrazu.",
+      "diagram_generator": "vedeni",
+      "diagram": "Podélný řez prostou skleněnou trubkou: paprsek ve vzdušném jádru, při každém odrazu část odteče do skla a ven (slábnoucí šipky), paprsek po délce slábne. Popisek A PLAIN GLASS TUBE.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Konec bloku. Čárkovaný prstenec = co zatím chybí.",
+      "diagram_generator": "vedeni",
+      "diagram": "Průřez trubky, kolem vzdušného jádra ČÁRKOVANÝ prstenec s ? a popiskem A DIFFERENT KIND OF MIRROR.",
+      "pause": 2.4
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Kandidát na archiv (snímek z elektronového mikroskopu duté fotonické krystalické vlákno, Commons) — zkusit `archive.py --search` ve fázi obrázků; když nic s jasnou licencí, zůstane kresba. Snímek bere jen tehdy, když je v 1080p jasně vidět pravidelná šestiúhelníková mřížka otvorů a větší střed; efektní, ale nečitelný SEM → kresba. Factcheck S34: první celoskleněné vlákno se světlem ve vzduchu. ROZHODNUTO 2026-12-07: kresba. Commons na „hollow core photonic crystal fiber“ vrátil jediný snímek (DARPA, PD) — čitelná mřížka, ale jiné vlákno než Bath 1999 a se dvěma otvory navíc, pod popiskem BATH · 1999 by tvrdil nepravdu.",
+      "diagram_generator": "bandgap",
+      "diagram": "MOTIV `prurez('pbg')`: průřez se šestiúhelníkovou mřížkou otvorů a větším prázdným středem. Popisek UNIVERSITY OF BATH · 1999."
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Díry 3,5–7 µm, tedy pár vlnových délek (factcheck S35). Mřížka přesně pravidelná, generuje se, nekreslí ručně.",
+      "diagram_generator": "bandgap",
+      "diagram": "Výřez mřížky z S34 zvětšený: pravidelné otvory, mezi dvěma kóta A FEW WAVELENGTHS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Bandgap jako zakázané pásmo, ne odrazy od jednotlivých děr (notes 0.2). Animace: vlny se v mřížce utlumí a vrátí.",
+      "diagram_generator": "bandgap",
+      "diagram": "Průřez z S34: světlo ve středu, šipky do mřížky se odrazí zpět. Vedle drobný pruh frekvencí s ambrovým zakázaným pásmem a popiskem CAN'T TRAVEL THROUGH.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "⚠️ tři centimetry mají jediný zdroj (factcheck S37). Obraz tvrdí jen „about“.",
+      "diagram_generator": "bandgap",
+      "diagram": "Krátké vlákno s pravítkem ≈ 3 CM.",
+      "pause": 1.2
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Čísla pruhů podle factcheck.md (S38); bez čísla v obraze, jen poměr, protože VO říká far more. assert poměr pruhů z factchecku.",
+      "diagram_generator": "bandgap",
+      "diagram": "Zvětšená tenká skleněná stěna mřížky s jemným zvlněním povrchu, od zvlnění se rozptylují malé šipky. Dole dva pruhy útlumu: HOLLOW (1999 DESIGN) delší, ORDINARY FIBRE kratší.",
+      "pause": 2.2
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Krátký předěl.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Vlevo ztlumeně mřížka z S34, šipka, vpravo prázdný kruh s několika tenkými trubičkami. Popisek LESS GLASS, NOT MORE.",
+      "pause": 1.0
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "NESMÍ tu být tloušťka stěn (0,5 µm patří k modernímu DNANF, S41; notes). Průřez na týchž souřadnicích jako S29.",
+      "diagram_generator": "antirezonance",
+      "diagram": "MOTIV `prurez('nanf')`: prstenec tenkých skleněných trubic kolem velkého prázdného jádra, v každé trubici menší vnořená. Popisek FRANCESCO POLETTI · UNIVERSITY OF SOUTHAMPTON · 2014 DESIGN."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Měřítko poctivé: vlas ~70 µm vs stěna 0,5 µm → poměr ~140, assert. Popisek MODERN, aby tloušťka nepatřila návrhu 2014. Čitelnost: vlas široký aspoň ~1 100 px, ať stěna vyjde ≥ 8 px (a v 1080p ≥ 4 px); kdyby byla tenčí, zvětšit oba, poměr držet.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Výřez jedné stěny trubice jako tenká čára; vedle ní pruh šířky lidského vlasu ve stejném měřítku (široký). Popisky WALL ≈ 0.5 µM · MODERN FIBRES a HUMAN HAIR.",
+      "pause": 0.6
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Barva tu nese význam (barvy tenké vrstvy), jediná scéna s duhou.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Mýdlová bublina s barevnými pruhy tenké vrstvy, vedle drobně SOAP BUBBLE."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Interference v tenké bláně, NE „pět zrcadel“ (notes). Animace: obě odražené vlny vyjedou, sejdou se a sečtou/vyruší.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Řez tenkou blánou: dopadající paprsek, odraz od přední a od zadní plochy. Vpravo dvě dvojice odražených vln: u jedné barvy se sečtou (ADD), u druhé vyruší (CANCEL).",
+      "anim": "animace"
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Factcheck: turned back ponecháno. Animace: silná vlna zpět do jádra, slabá ven.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Stěna trubice z S41 mezi jádrem (vlevo, AIR) a okolím: světlo z jádra na stěnu, dva odrazy (přední, zadní plocha) se sečtou zpět do jádra silnou šipkou, ven jen tenká šipka. Popisek A POOR ROUTE OUT.",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Ne „pevnou stěnou“: stěny tenké, kreslené tenkou čarou.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Průřez `prurez('nanf')` se světlem ve středu, šipky od trubic dovnitř. Popisek HELD IN BY REFLECTIONS FROM THIN GLASS FILMS.",
+      "pause": 1.0
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Most mezi bloky videa. Factcheck S46: odraz od skla dělají tytéž sekundární vlny (Ewald–Oseen).",
+      "diagram_generator": "antirezonance",
+      "diagram": "Dvě poloviny: vlevo blok skla se zaostávajícím součtem (zmenšené S24), vpravo stěna s odrazem zpět (zmenšené S44). Uprostřed SAME WAVES FROM SHAKING ELECTRONS.",
+      "pause": 2.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Páteř na týchž souřadnicích. Podíl ve skle bez kreslení poměru teček (nešel by vidět), jen popisek.",
+      "diagram_generator": "antirezonance",
+      "diagram": "Nahoře průřez `prurez('nanf')`, světlo ve středu, ve stěnách drobné ambrové tečky s popiskem ≈ 1 PART IN 10,000 IN GLASS. Dole měřítko `meritko_c()` se značkou HOLLOW CORE > 99 % c.",
+      "pause": 2.4
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Předěl k druhému překvapení.",
+      "diagram_generator": "utlum",
+      "diagram": "Měřítko z S47 zmenšené nahoře se značkou SPEED ✓, pod ním nová ztlumená karta LOSS?",
+      "pause": 1.0
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "MOTIV `draha_km()`: vodorovná osa 0–35 km na týchž souřadnicích v S49–S53, s trvalým popiskem osy DISTANCE UNTIL HALF THE LIGHT IS GONE (délka pruhu = tahle vzdálenost, ve všech pěti scénách). 0,2 dB/km → 3 dB po 15 km (factcheck). Animace: světlo ubývá.",
+      "diagram_generator": "utlum",
+      "diagram": "Dlouhé vlákno vodorovně, světlo v něm po délce slábne; u 15 km značka HALF THE LIGHT GONE · ≈ 15 KM (STANDARD FIBRE).",
+      "anim": "animace"
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Bez konkrétního čísla, VO říká far more. Délka pruhu podle útlumu ze factchecku (S50).",
+      "diagram_generator": "utlum",
+      "diagram": "Na téže ose ztlumený pruh HOLLOW FIBRE, FOR YEARS — končí daleko před 15 km.",
+      "pause": 1.0
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "0,091 dB/km → 3 dB po 33 km (factcheck S51). Animace: pruh doroste. Bez log.",
+      "diagram_generator": "utlum",
+      "diagram": "Na ose `draha_km()` ambrový pruh HOLLOW · 2025 až k 33 km. Nad tím MICROSOFT & UNIVERSITY OF SOUTHAMPTON · 2025.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "0,1397 dB/km → 21,5 km (factcheck S52). Animace: pruh doroste a zastaví se dřív.",
+      "diagram_generator": "utlum",
+      "diagram": "Pod ambrovým pruhem přibude pruh BEST SOLID GLASS EVER · ≈ 21 KM (INK).",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Obrat videa. VÝZVA k odběru ZA touto scénou (mezi pointou a historií Kaa, odhad ~7:05). Levý dolní roh prázdný v S53 i S54: pruhy začínají až za x = 22 %, popisky nad pruhy.",
+      "diagram_generator": "utlum",
+      "diagram": "Oba pruhy, ambrový delší. Nad nimi HOLLOW FIBRE NOW LOSES LESS LIGHT / THAN THE BEST GLASS (dva řádky; srovnává se vlákno s vláknem, ne vzduch se sklem jako materiál).",
+      "pause": 3.0,
+      "vyzva": true
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Osa na TÝCHŽ souřadnicích v S54, S58. Levý dolní roh prázdný (dobíhá výzva z S53).",
+      "diagram_generator": "kao",
+      "diagram": "MOTIV `casova_osa()`: vodorovná časová osa 1960 → 2030, ambrová značka u 1966. Popisek 1966.",
+      "pause": 1.0
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "1966: ~1 000 dB/km (factcheck S55).",
+      "diagram_generator": "kao",
+      "diagram": "Krátké vlákno 20 M, světlo na konci skoro zhaslé, popisek 99 % OF THE LIGHT GONE.",
+      "pause": 1.0
+    },
+    {
+      "id": "S56",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Portrét Charlese Kaa. PICK VYBRÁN Z KONTAKTNÍHO LISTU (2026-12-07), dotaz „Charles K. Kao“, pick 0 = „Charles K. Kao cropped 2“ (David Dobkin, CC BY-SA 3.0): celá hlava s odstupem, pick 1 je užší ořez téže fotky. Fit 0,84, ŽÁDNÝ zoom. Fotka je z roku 2004, ne z 1966, proto to říká popisek.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Charles K. Kao",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84,
+          "popisek": "CHARLES KAO · PHOTOGRAPHED IN 2004"
+        }
+      }
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Kaův cíl 20 dB/km (factcheck S57). Měřítko délek NEodpovídá (1 km vs 20 m by bylo 50×), proto dvě samostatná vlákna, ne jedna osa.",
+      "diagram_generator": "kao",
+      "diagram": "Vlákno 1 KM, na konci ambrově 1 % LEFT. Vedle ztlumeně pro srovnání 20 M z S55."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Osa na týchž souřadnicích.",
+      "diagram_generator": "kao",
+      "diagram": "Časová osa z S54: 1966 ztlumeně, ambrově 1970 · CORNING, drobně 2009 · NOBEL PRIZE.",
+      "pause": 1.0
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Graf na TÝCHŽ souřadnicích v S59, S61, S62 a zmenšený v S69. Body ze factchecku (1966, 1970, 1979, 1985, 2024). Plná čára = doložené body.",
+      "diagram_generator": "kao",
+      "diagram": "MOTIV `graf_utlumu()`: graf útlumu (dB/km, logaritmicky) proti roku 1966 → 2025, křivka padá a pak se srovná. Popisek GLASS ITSELF BECOMES THE LIMIT u ploché části."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Rayleighův rozptyl. Modrá smí jen tady (nebe).",
+      "diagram_generator": "kao",
+      "diagram": "Výřez skla s jemně nestejnou hustotou teček (zamrzlé zvlnění), paprsek se od nich rozptyluje. Vedle drobně slunce a modré nebe se šipkami rozptylu: SAME AS THE BLUE SKY."
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "0,154 → 0,1397 dB/km = −9,3 % (factcheck ❌ S61 opraveno); assert.",
+      "diagram_generator": "kao",
+      "diagram": "Graf z S59, plochá část 1985–2024 ambrově se závorkou < 10 % IN 40 YEARS.",
+      "pause": 1.2
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Výplata grafu: duté vlákno pod stropem skla.",
+      "diagram_generator": "kao",
+      "diagram": "Graf z S59, pod plochou podlahou skla ambrový bod HOLLOW · 2025 · 0.091. Popisek LESS GLASS.",
+      "pause": 2.6
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "4,90 − 3,35 µs/km = 1,55 ms na 1 000 km (factcheck S63); assert. Animace: dva pulzy, duté dojede dřív.",
+      "diagram_generator": "obchod",
+      "diagram": "Dvě dráhy po 1 000 KM: STANDARD FIBRE ≈ 4.9 MS a HOLLOW ≈ 3.4 MS, rozdíl ambrově ≈ 1.5 MS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Krátký beat, neodbíhat (notes: HFT jen jako důsledek).",
+      "diagram_generator": "obchod",
+      "diagram": "Vlevo ztlumeně postava s telefonem, 1.5 MS · UNNOTICED; vpravo ambrově graf burzy, EVERYTHING.",
+      "pause": 1.4
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Schéma, ne mapa (bez hranic států). Mapa na TÝCHŽ souřadnicích v S65–S67. Čísla factcheck S65.",
+      "diagram_generator": "obchod",
+      "diagram": "MOTIV `mapa_trasy()`: schéma CHICAGO vlevo, NEW JERSEY vpravo, mezi nimi skoro rovná čára kabelu. Popisky 2010 · ≈ $300 MILLION a ROUND TRIP 13 MS."
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Animace: signál přeskakuje mezi věžemi a dojede dřív než pulz v kabelu.",
+      "diagram_generator": "obchod",
+      "diagram": "Na téže mapě přímá čára s ikonami mikrovlnných věží nad kabelem: MICROWAVE · ≈ 8 MS (ambrově).",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Výpočet 8,9 ms z factchecku (S67). Animace: tři pulzy, věže pořád první.",
+      "diagram_generator": "obchod",
+      "diagram": "Mapa se třemi trasami: kabel 13 MS (ztlumeně), HOLLOW FIBRE ON THE SAME ROUTE ≈ 8.9 MS, MICROWAVE ≈ 8 MS.",
+      "anim": "animace",
+      "pause": 2.4
+    },
+    {
+      "id": "S68",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S68.png",
+      "note": "Atmosféra datacentra bez log a bez lidí. Microsoft se v obraze nejmenuje (VO stačí). Mimo okno závěrečné obrazovky (zkontrolovat zaver_check). Seed 6802 (2026-12-07): bez malířského stylu v promptu vyšel SDXL fotorealisticky (seed 1976510083) — to by překlopilo odpověď „AI ano“; vybráno ze tří malovaných.",
+      "prompt": "painterly illustration with visible brush strokes, long aisle of server racks in a quiet data centre, bundles of thin optical fibre cables running overhead along trays, faint cyan glow along the fibres, one warm amber indicator light, flat cool lighting, no people",
+      "pause": 1.4,
+      "seed": 6802
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Okno závěrečné obrazovky: horní polovina volná, statické.",
+      "diagram_generator": "zaver",
+      "diagram": "Ve SPODNÍ polovině zmenšený graf z S59 (sklo se srovná) a ambrový bod dutého vlákna pod ním, popisek MOSTLY NOTHING. Horní polovina prázdná.",
+      "pause": 2.0
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Výplata páteře (zavedena v S02) a otázka do komentářů. Okno závěrečné obrazovky: horní polovina volná, statické.",
+      "diagram_generator": "zaver",
+      "diagram": "Páteř `meritko_c()` na svých souřadnicích (y ≈ 900, tedy spodní polovina): značka GLASS ≈ 2/3 c, poslední třetina ambrově se závorkou THE MISSING THIRD, pod ní WHERE DOES IT MATTER MOST? Horní polovina prázdná."
+    }
+  ]
+}

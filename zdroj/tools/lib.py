@@ -80,7 +80,10 @@ def load(video_dir: Path, scenar: str = "script.md"):
 #: Cizí fráze na začátku řádku: `{de} Ein rotes Auto.`
 #: Pro titulky a zarovnání je to obyčejný text, pro tts.py je to pokyn
 #: „tohle řekni nativním hlasem jako samostatnou promluvu".
-FOREIGN_TAG = re.compile(r"\{([a-z]{2})\}\s*")
+#: Přípona `-m`/`-f` (`{cs-f} Byla jsem unavená.`) volí hlas podle rodu
+#: MLUVČÍHO — od videa 195, kde věta „A woman says:" mužským hlasem
+#: tvrdila opak toho, co popisuje. Klíč v `foreign.voices` je pak `cs-f`.
+FOREIGN_TAG = re.compile(r"\{([a-z]{2}(?:-[mf])?)\}\s*")
 
 
 def strip_markdown(t: str) -> str:
