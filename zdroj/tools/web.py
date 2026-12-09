@@ -1036,10 +1036,15 @@ def main():
                     help="okamžik, ke kterému se web staví (UTC); 9999 = i všechna naplánovaná videa")
     ap.add_argument("--balik", type=Path, help="vyrobí podklady pro stavbu na GitHubu a skončí")
     ap.add_argument("--vydana", action="store_true", help="vypíše JSON s ID videí, která už mají být venku")
+    ap.add_argument("--casy", action="store_true",
+                    help="vypíše JSON {ID: čas zveřejnění} videí, která už mají být venku")
     a = ap.parse_args()
 
     if a.vydana:
         print(json.dumps(sorted(x["id"] for x in seznam_videi(a.ted))))
+        return
+    if a.casy:
+        print(json.dumps({x["id"]: x["_vychazi"] for x in seznam_videi(a.ted)}, sort_keys=True))
         return
 
     # work/ může být symlink na externí disk (docs/archiv-disk.md). Když disk
@@ -1095,7 +1100,12 @@ def main():
     # Podle tohohle pozná hodinová kontrola na GitHubu, jestli od minula něco vyšlo.
     # Stejná množina jako --vydana (ne `videa`: z těch se vynechává video bez popisu
     # a kontrola by pak stavěla každou hodinu znovu).
-    zapis(out, "/stav.json", json.dumps({"vydana": sorted(x["id"] for x in seznam_videi(a.ted)), "sestaveno": a.ted}) + "\n")
+    # casy: web_timer.sh podle nich pozná i video, které je venku se špatným
+    # datem (YouTube těsně po zveřejnění vrací čas NAHRÁNÍ, 171 2026-12-09)
+    vyd = seznam_videi(a.ted)
+    zapis(out, "/stav.json", json.dumps({"vydana": sorted(x["id"] for x in vyd),
+                                        "casy": {x["id"]: x["_vychazi"] for x in vyd},
+                                        "sestaveno": a.ted}, sort_keys=True) + "\n")
 
     jazyku = sum(len(v["scenar"]) for v in videa)
     print(f"web: {len(videa)} videí, {jazyku} stránek videí, celkem {stran} stránek -> {out}")
