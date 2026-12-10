@@ -55,8 +55,8 @@ still starts at C.
 
 <!-- S08 -->
 Floppy drives started disappearing
-from new computers
-more than twenty years ago.
+from new PCs
+back in 2003.
 So why didn't the letters move up?
 Why are there letters at all?
 

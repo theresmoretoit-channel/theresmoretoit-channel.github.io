@@ -55,8 +55,8 @@ sigue empezando en la C.
 
 <!-- S08 -->
 Las disqueteras empezaron a desaparecer
-de los ordenadores nuevos
-hace más de veinte años.
+de los PC nuevos
+ya en 2003.
 Entonces, ¿por qué no se volvió a empezar por la A?
 ¿Y por qué hay letras, para empezar?
 
@@ -214,8 +214,8 @@ Y para casi todo el mundo, lo era.
 <!-- S31 -->
 Así es como un hábito se convierte en dependencia.
 Cada programa que daba por hecha la C
-encarecía un poco más
-que la unidad del sistema fuera otra que la C.
+hacía un poco más caro
+que la unidad del sistema tuviera otra letra.
 
 <!-- S32 -->
 Y cuando no era la C, las cosas fallaban.
@@ -226,7 +226,7 @@ solía acabar con él en la D o en la E.
 
 <!-- S33 -->
 Windows se las arreglaba.
-Mucho otro software, no.
+Muchos otros programas, no.
 Los programas se instalaban
 en el sitio equivocado
 o no encontraban sus propios archivos.

@@ -1,4 +1,4 @@
-# YouTube — 179 „Why Did File Explorer Keep Freezing?“
+# YouTube — 179 „Why Did Windows File Explorer Keep Freezing?“
 
 Stav: **nahráno 2026-12-03** (`bnQZ13GRmZI`) — metadata, náhled, 13 lokalizací, 15 stop titulků (ASR nebyl), playlist `pocitace`. **Naplánováno na 2026-12-10.** Ručně ve Studiu hotovo (uživatel 2026-12-04): závěrečná obrazovka, americká stopa, termín. Komentář vloží `yt-komentare.timer` (21:15) po zveřejnění; připnout ručně. Draft 4 schválen 2026-12-03, `script 0.4.md` = `script.md`,
 72 scén, 10:04. Master hotový, náhled C1, playlist `pocitace` (potvrdil uživatel).
@@ -41,10 +41,10 @@ ssh vrana@192.168.0.207 'rm -rf /home/vrana/temp/render-179-why-did-file-explore
 ## 1. Titul
 
 ```
-Why Did File Explorer Keep Freezing?
+Why Did Windows File Explorer Keep Freezing?
 ```
 
-> Pracovní titul a slug sedí (wh-otázka, 36 znaků). Odpověď (UI vlákno) v titulu není.
+> Titul doplněn o „Windows“ (uživatel 2026-12-10, před zveřejněním); slug zůstal. Wh-otázka, 44 znaků. Odpověď (UI vlákno) v titulu není.
 
 ---
 

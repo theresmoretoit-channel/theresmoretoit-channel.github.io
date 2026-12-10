@@ -24,7 +24,7 @@ Nečerpali jsme z něj. Naše úhly navíc: DOS kompatibilní od prvního dne
 | S04 | dvě mechaniky A, B; program/data, kopírování | ✅ | tamtéž; DOS 1.0 podporuje A:–D: https://www.pagetable.com/?p=184 [S] |
 | S05 | XT 1983, 10 MB disk | ✅ | uveden 8. 3. 1983 s PC DOS 2.0 [S] https://en.wikipedia.org/wiki/IBM_Personal_Computer_XT ; https://www.os2museum.com/wp/?p=630 |
 | S05 | **nové:** základní XT jen jedna disketa, B: fantomové jméno téže mechaniky, DOS si řekne o výměnu disket (v 0.3 „The basic XT“ místo nedoloženého „Most XTs“) | ✅ přidáno | základní 5160-087 „one 360 KB floppy drive“; „drive B: will be assigned to a phantom floppy drive mapped to the same physical drive“ [S] https://en.wikipedia.org/wiki/Drive_letter_assignment |
-| S08 | diskety mizí z nových počítačů | ⚠️ → „started disappearing… more than twenty years ago“ | iMac 1998; Dell volitelná 2/2003, Dell/HP/Sun 3/2003 [S] https://www.eweek.com/pc-hardware/dell-to-the-floppy-your-days-are-numbered/ |
+| S08 | diskety mizí z nových počítačů | ⚠️ → „started disappearing from new PCs… back in 2003“ (rok místo „před dvaceti lety“ kvůli evergreen; u PC začal Dell 2/2003, iMac 1998 je Mac) | iMac 1998; Dell volitelná 2/2003, Dell/HP/Sun 3/2003 [S] https://www.eweek.com/pc-hardware/dell-to-the-floppy-your-days-are-numbered/ |
 | S11 | Kildall 1974, 8080, CP/M | ✅ | Computer History Museum [S] https://computerhistory.org/blog/gary-kildall-40th-anniversary-of-the-birth-of-the-pc-operating-system/ |
 | S12 | písmena A, B…, `A:` přepne disk | ✅ | manuál CP/M 2.2 [P]: „labeled A through P“ https://cpm.retropc.se/cpm/manuals/archive/cpm22htm/ch1.html |
 | — | odkud CP/M písmena má (DEC TOPS-10?) | nedoloženo → **do videa nedávat** | jediný zdroj je mrtvý odkaz |

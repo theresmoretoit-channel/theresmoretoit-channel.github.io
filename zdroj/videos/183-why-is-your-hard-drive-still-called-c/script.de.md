@@ -1,6 +1,6 @@
 <!-- S01 -->
-Öffne fast jeden Windows-Computer
-und sieh dir seine Laufwerke an.
+Schau dir auf fast jedem Windows-PC
+die Laufwerke an.
 Es gibt kein Laufwerk A.
 Es gibt kein Laufwerk B.
 Die Liste fängt einfach bei C an.
@@ -17,7 +17,7 @@ Wo sind also A und B geblieben?
 Die kurze Antwort: Disketten.
 Als IBM seinen Personal Computer
 1981 vorstellte, gab es gar keine Festplatte.
-Programme und Dateien lebten auf Disketten.
+Programme und Dateien lagen auf Disketten.
 
 <!-- S04 -->
 In den Rechner passten zwei Diskettenlaufwerke.
@@ -32,7 +32,7 @@ mit einer eingebauten Festplatte von zehn Megabyte.
 
 <!-- S05a -->
 Und hier ist ein Detail, das die meisten übersehen.
-Der einfache XT hatte nur ein Diskettenlaufwerk.
+In der Grundausstattung hatte der XT nur ein Diskettenlaufwerk.
 Aber DOS tat so, als gäbe es zwei.
 A und B zeigten auf genau dasselbe Laufwerk,
 und um zwischen zwei Disketten zu kopieren,
@@ -54,9 +54,9 @@ und nie eine sehen wird,
 immer noch bei C anfängt.
 
 <!-- S08 -->
-Diskettenlaufwerke begannen,
-aus neuen Computern zu verschwinden,
-schon vor mehr als zwanzig Jahren.
+Schon 2003
+begannen Diskettenlaufwerke,
+aus neuen PCs zu verschwinden.
 Warum sind die Buchstaben dann nicht nachgerückt?
 Warum gibt es überhaupt Buchstaben?
 
@@ -89,8 +89,8 @@ auf dem ersten Laufwerk.
 Ende der 1970er-Jahre
 war CP/M das Standardsystem
 für Mikrocomputer in Firmen,
-und eine große Programmbibliothek
-wuchs darum herum.
+und dafür entstand
+eine große Programmbibliothek.
 
 <!-- S14 -->
 1980 brauchte Tim Paterson

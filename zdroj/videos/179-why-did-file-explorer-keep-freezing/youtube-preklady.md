@@ -1,4 +1,4 @@
-# Lokalizace — 179 „Why Did File Explorer Keep Freezing?“
+# Lokalizace — 179 „Why Did Windows File Explorer Keep Freezing?“
 
 Třináct překladů titulu a popisu; anglický originál je v `youtube.md`. Nahrává `tools/lokalizace.py`.
 
@@ -26,7 +26,7 @@ fr *ne répond pas*, cs *nereaguje*…). Jediné číslo je *80 %* (v kapitole),
 ## Suomi (`fi`)
 
 ```
-Miksi Resurssienhallinta jumittui jatkuvasti?
+Miksi Windowsin Resurssienhallinta jumittui jatkuvasti?
 ```
 
 ```
@@ -58,7 +58,7 @@ LUVUT
 ## Français (`fr`)
 
 ```
-Pourquoi l'Explorateur de fichiers se figeait-il sans arrêt ?
+Pourquoi l'Explorateur de fichiers de Windows se figeait-il sans arrêt ?
 ```
 
 ```
@@ -90,7 +90,7 @@ CHAPITRES
 ## Bahasa Indonesia (`id`)
 
 ```
-Kenapa File Explorer Terus Macet?
+Kenapa File Explorer Windows Terus Macet?
 ```
 
 ```
@@ -122,7 +122,7 @@ BAB
 ## Italiano (`it`)
 
 ```
-Perché Esplora file continuava a bloccarsi?
+Perché Esplora file di Windows continuava a bloccarsi?
 ```
 
 ```
@@ -154,7 +154,7 @@ CAPITOLI
 ## Deutsch (`de`)
 
 ```
-Warum ist der Datei-Explorer ständig eingefroren?
+Warum ist der Datei-Explorer von Windows ständig eingefroren?
 ```
 
 ```
@@ -186,7 +186,7 @@ KAPITEL
 ## Polski (`pl`)
 
 ```
-Dlaczego Eksplorator plików ciągle się zawieszał?
+Dlaczego Eksplorator plików Windows ciągle się zawieszał?
 ```
 
 ```
@@ -218,7 +218,7 @@ ROZDZIAŁY
 ## Português (Brasil) (`pt-BR`)
 
 ```
-Por que o Explorador de Arquivos vivia travando?
+Por que o Explorador de Arquivos do Windows vivia travando?
 ```
 
 ```
@@ -250,7 +250,7 @@ CAPÍTULOS
 ## Türkçe (`tr`)
 
 ```
-Dosya Gezgini neden sürekli donuyordu?
+Windows Dosya Gezgini neden sürekli donuyordu?
 ```
 
 ```
@@ -282,7 +282,7 @@ BÖLÜMLER
 ## Українська (`uk`)
 
 ```
-Чому Провідник постійно зависав?
+Чому Провідник Windows постійно зависав?
 ```
 
 ```
@@ -314,7 +314,7 @@ BÖLÜMLER
 ## Tiếng Việt (`vi`)
 
 ```
-Vì sao File Explorer cứ bị đơ?
+Vì sao File Explorer của Windows cứ bị đơ?
 ```
 
 ```
@@ -346,7 +346,7 @@ CHƯƠNG
 ## Čeština (`cs`)
 
 ```
-Proč Průzkumník pořád zamrzal?
+Proč Průzkumník ve Windows pořád zamrzal?
 ```
 
 ```
@@ -378,7 +378,7 @@ KAPITOLY
 ## Español (`es`)
 
 ```
-¿Por qué el Explorador de archivos se congelaba una y otra vez?
+¿Por qué el Explorador de archivos de Windows se congelaba una y otra vez?
 ```
 
 ```
@@ -410,7 +410,7 @@ CAPÍTULOS
 ## Svenska (`sv`)
 
 ```
-Varför frös Utforskaren hela tiden?
+Varför frös Utforskaren i Windows hela tiden?
 ```
 
 ```

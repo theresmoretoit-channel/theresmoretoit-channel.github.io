@@ -1,6 +1,6 @@
 <!-- S01 -->
-Otevři skoro jakýkoli počítač s Windows
-a podívej se na jeho disky.
+Podívej se na skoro jakýkoli počítač s Windows
+a na jeho disky.
 Žádný disk A tam není.
 Žádný disk B tam není.
 Seznam prostě začíná u C.
@@ -55,8 +55,8 @@ pořád začíná u C.
 
 <!-- S08 -->
 Disketové mechaniky začaly mizet
-z nových počítačů
-už před víc než dvaceti lety.
+z nových PC
+už v roce 2003.
 Tak proč se písmena neposunula?
 Proč vůbec nějaká písmena jsou?
 
@@ -152,7 +152,7 @@ Nic v hardwaru neříkalo,
 že pevný disk musí být C.
 
 <!-- S23 -->
-V Japonsku je vidět důkaz.
+Důkaz najdeme v Japonsku.
 Počítače PC-98 od NEC
 ovládaly japonský trh
 od osmdesátých let do poloviny devadesátých.
@@ -160,7 +160,7 @@ Běžela na nich vlastní verze MS-DOS
 a později i Windows.
 
 <!-- S24 -->
-Na PC-98 se A nedrželo pro diskety.
+Na PC-98 nebylo A vyhrazené pro diskety.
 Spustil jsi počítač z diskety
 a disketa byla A.
 Spustil jsi ho z pevného disku
@@ -186,8 +186,8 @@ co se napsalo potom.
 
 <!-- S27 -->
 V osmdesátých a devadesátých letech
-nespočet programů, instalátorů
-a skriptů napsali
+napsali nespočet programů, instalátorů
+a skriptů
 lidé, kteří věděli,
 že pevný disk je C.
 Takže napsali C: rovnou do kódu.
@@ -218,7 +218,7 @@ zase o kousek prodražil
 jakékoli jiné písmeno systémového disku než C.
 
 <!-- S32 -->
-A když to C nebylo, věci se rozbíjely.
+A když to C nebylo, začaly potíže.
 V dobách Windows XP
 lidé, kteří instalovali Windows
 na druhý oddíl,
@@ -252,8 +252,8 @@ Někteří lidé nenápadně používají B:
 pro záložní disk.
 
 <!-- S37 -->
-Ale sám od sebe je systém Windows
-pořád drží pro disketové mechaniky,
+Ale sám od sebe systém Windows
+je pořád nechává pro disketové mechaniky,
 kdyby se nakonec přece jen nějaká objevila,
 a každému dalšímu disku dá
 písmeno od C dál.
@@ -281,7 +281,7 @@ něco jako
 
 <!-- S41 -->
 A C:?
-C: je jen zkratka.
+C: je jen odkaz.
 Symbolický odkaz,
 uložený ve vnitřním seznamu jmen,
 který ukazuje na to zařízení.
