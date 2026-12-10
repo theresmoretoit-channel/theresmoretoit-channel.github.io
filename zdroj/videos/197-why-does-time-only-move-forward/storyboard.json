@@ -1,0 +1,680 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "note": "KONVENCE CELÉHO VIDEA (do hlavičky _kit.py): 1) AMBER = o tomhle je řeč, ne „dobré“. 2) CYAN = barvivo a všechno, co se rozptyluje (kapka, opar, rozfázované spiny, molekuly druhého plynu); barva obsahu, ne zvýraznění. 3) Ztlumené = teď o tom není řeč. 4) ČÁRKOVANĚ = jen na papíře, nikdy neprovedeno (Loschmidtovo obrácení S12–S13, Borelův posun S17, návrh Aharonova a Elitzura S44–S52). Skutečné pokusy (nádoba, Hahn, MIT, Vídeň, CPLEAR) plnou čarou. Tím obraz nese rozdíl „skutečně provedeno × myšlenkový pokus“. 5) PÁTEŘE: `nadoba()` (S01–S04, S06, S19, S35–S36, S61), `signal()` (S22–S30), `zakony()` = obousměrná šipka LAWS ⇄ (S14, S56, S60, S63, S65). Pohled SHORA, protože jen tak je rozmazání na oblouk a návrat vidět; z boku by kapka zmizela za sklem. První obrazovka nese myšlenku (zvláštní předmět s kapkou), ne atmosféru. Animace: kapka dopadne do mezikruží.",
+   "diagram_generator": "uvod",
+   "diagram": "PÁTEŘ `nadoba()` poprvé: nádoba shora (pohled do válce), vnější kruh = sklenice, vnitřní kruh = válec, mezi nimi mezikruží sirupu (tlumená výplň). V mezikruží jedna kapka (CYAN). Popisky tenkou čárou: SYRUP, INNER CYLINDER, DYE. Vpravo dole malé počítadlo otáček TURNS 0.",
+   "anim": "animace"
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "note": "Animace: válec se točí (šipka), kapka se natahuje podél proudnic (azimutálně, NE náhodně do stran — laminární tok, factcheck S01). Fáze časovat na slova streak / ribbon / haze. Čtyři otáčky: Hellerův pokus nejvýš pět (factcheck S01, „a few times“).",
+   "diagram_generator": "uvod",
+   "diagram": "Táž `nadoba()`. Ambrová kruhová šipka po směru hodin kolem vnitřního válce. Kapka se postupně roztáhne na tenký oblouk, pak pásek, pak slabý CYAN opar po celém mezikruží. Počítadlo TURNS 1…4. Pod nádobou LOOKS MIXED.",
+   "anim": "animace"
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "note": "Statické: krátká scéna, napětí před S04. Šipka obrácená proti S02 na týchž souřadnicích, ať je zřejmé, že jde o tutéž otáčku zpět. S04 začíná „And“ → kratší pauza.",
+   "diagram_generator": "uvod",
+   "diagram": "Táž `nadoba()` s oparem. Ambrová kruhová šipka PROTI směru hodin, počítadlo 4 TURNS BACK.",
+   "pause": 0.5
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "note": "Animace: obrácené S02 (opar → pásek → kapka). „Almost exactly“: konečná poloha a tvar kapky o kousek vedle kroužku START a lehce rozmazaná — obraz nesmí tvrdit dokonalý návrat, který VO popírá (S35). Kroužek START plnou ztlumenou čarou, ne čárkovaně (čárkování = myšlenkový pokus).",
+   "diagram_generator": "uvod",
+   "diagram": "Táž `nadoba()`. Opar se stahuje zpátky do pásku a do kapky. Tenký ztlumený kroužek na původním místě (START), kapka skončí skoro v něm, ne přesně.",
+   "anim": "animace"
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "note": "Doklad, že to není trik. Heller 1960 je primární zdroj (factcheck S01); Taylorův film 1967 nezmiňovat. Škrt je na „film pozpátku“ = tohle to NENÍ, takže přeškrtnutí celého nápisu sedí.",
+   "diagram_generator": "uvod",
+   "diagram": "Vlevo filmový pás se šipkou zpět a nápisem FILM PLAYED BACKWARDS, ztlumený a přeškrtnutý (text_skrtnuty). Vpravo karta článku: J. P. HELLER · „AN UNMIXING DEMONSTRATION“ · AMERICAN JOURNAL OF PHYSICS · 1960 (AMBER rok). Pod ní menší: STILL SHOWN IN PHYSICS LECTURES.",
+   "pause": 0.6
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "note": "Otázka videa poprvé v obraze. Páteř se nehýbe. S07 je rekapitulace jiného videa → delší pauza.",
+   "diagram_generator": "uvod",
+   "diagram": "PÁTEŘ `nadoba()` na týchž souřadnicích, s kapkou zpět na místě a malým ambrovým ✓ UNDONE · IN THIS JAR. Kolem nádoby velký ztlumený kruh/obzor s nápisem EVERYWHERE? (AMBER otazník).",
+   "pause": 1.6
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "note": "Rekapitulace 008 (S33–S37 tam), jen jedna scéna. Mřížka je ilustrace „mnohem víc“, ne počet: žádné číslo do obrazu. Karta na 008 sem (nahraj.py vypíše čas).",
+   "diagram_generator": "rekap",
+   "diagram": "Vlevo celé vejce (obrys INK), vpravo rozbité vejce (skořápky). Pod celým: jeden rámeček s 1 uspořádáním; pod rozbitým: mřížka mnoha drobných teček (ztlumených) — VASTLY MORE WAYS. Nahoře malý štítek FROM AN EARLIER VIDEO · WHAT IS TIME, ACTUALLY?",
+   "karta": "008-what-is-time-actually"
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "note": "Otázka z titulu videa. Starou otázku NEŠKRTAT (platí, jen ji teď neklademe) — jen ztlumit. Konec úvodního bloku → dlouhá pauza. Výzva k odběru NE sem: S08 končí kolem 1:05, tedy v druhém útesu (docs/cta.md).",
+   "diagram_generator": "rekap",
+   "diagram": "Nahoře ztlumeně a menším písmem: WHY DOES TIME RUN FORWARD? (s malým štítkem 008). Pod tím velkým AMBER písmem: WHAT WOULD IT TAKE TO RUN IT BACKWARDS?",
+   "pause": 2.6
+  },
+  {
+   "id": "S10",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "note": "Boltzmann. Portrét → static + fit, bez zoomu. Z kontaktního listu 2026-12-08: dotaz „Ludwig Boltzmann“ [0] File:Boltzmann-Ludwig.jpg (PD, čistý portrét na světlém pozadí). Dotaz zúžen na název souboru, protože [2]–[5] jsou strany knih; PŘI STAŽENÍ OVĚŘIT okem. Jméno a rok 1872 do obrazu nedáváme, padnou ve VO.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Boltzmann-Ludwig",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "note": "Loschmidt. Portrét → static + fit. Z kontaktního listu [0] File:Johann Josef Loschmidt.jpg (PD, malba na tmavém pozadí s nápisem nahoře). Náhradník [2] pamětní deska (CC BY-SA 3.0). Krátká scéna, pokračuje S12 — pauza kratší.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Johann Josef Loschmidt",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "note": "Animace: srážka dvou molekul běží tam a zpět; pak se šipky rychlostí všech molekul otočí o 180°. Obrácené šipky ČÁRKOVANĚ = myšlenkový pokus (nikdo to neudělal). assert: každá šipka po otočení = −původní.",
+   "diagram_generator": "loschmidt",
+   "diagram": "Krabice plynu: dvě poloviny původně oddělené, teď promíchané — bílé (INK) a CYAN molekuly rozházené po celé krabici, u každé krátká šipka rychlosti. Vlevo nahoře drobná dvojice srážejících se molekul s obousměrnou šipkou (SAME LAWS IN REVERSE). V závěru se všechny šipky rychlostí otočí (AMBER, ČÁRKOVANĚ).",
+   "anim": "animace"
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "note": "Animace: přesně obrácený pohyb z S12 (tytéž dráhy, tytéž molekuly — generovat z jedné simulace, ne zvlášť). Dráhy ČÁRKOVANĚ (myšlenkový pokus).",
+   "diagram_generator": "loschmidt",
+   "diagram": "Táž krabice. Molekuly se po svých drahách vracejí, krabice se znovu rozdělí na INK polovinu a CYAN polovinu. Dole: NOTHING IN THE EQUATIONS FORBIDS IT.",
+   "anim": "animace",
+   "pause": 0.6
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "note": "Pointa Loschmidtova bloku. Rok námitky 1876 do obrazu NE: VO ho neříká a vedle 1872 z S10 by mátl. ZA tuto scénu patří VÝZVA k odběru (konec prvního bloku, odhad ~1:45; ověřit po TTS, okno 1:30–2:15). Levý dolní roh (x < 22 %, y > 75 %) PRÁZDNÝ, nadpis diagramu krátký a vystředěný, nebo žádný.",
+   "diagram_generator": "loschmidt",
+   "diagram": "PÁTEŘ `zakony()` poprvé: nahoře obousměrná šipka ⇄ s nápisem LAWS OF MOTION. Pod ní jednosměrná AMBER šipka → TIME s otazníkem NOT FROM HERE?.",
+   "pause": 2.4,
+   "vyzva": true
+  },
+  {
+   "id": "S15",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S15.png",
+   "note": "Atmosféra: nespočet molekul, které nikdo neobrátí. Jediná scéna bloku bez textu, oddech po výzvě. První SDXL scéna až kolem 1:50, ne v úvodu.",
+   "prompt": "countless tiny glowing particles suspended and swirling in every direction inside a sealed round glass flask, the particles fill the entire flask from top to bottom, dark laboratory, cold blue light",
+      "seed": 101
+  },
+  {
+   "id": "S16",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "note": "Borel. Portrét → static + fit. Z kontaktního listu [0] File:Emile Borel-1932.jpg (Agence Mondial Photo-Presse, PD); POZOR, na Commons je i jiný Émile Borel (1884–1928, lékař) — tenhle je matematik. Foto je z 1932, scéna mluví o 1913; VO netvrdí, odkdy je fotka.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Emile Borel-1932",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "note": "Borelův myšlenkový pokus → posun čárkovaně. Hvězda BEZ jména (Borel ji nejmenuje, factcheck S16–S18). Vzdálenost nekreslit v měřítku a nečíslovat.",
+   "diagram_generator": "borel",
+   "diagram": "Vpravo hvězda (AMBER), u ní drobné závaží 1 g s krátkou ČÁRKOVANOU šipkou posunu a popiskem 1 g · 1 cm. Vlevo Země a na ní malá sklenice vzduchu. Mezi nimi velmi dlouhá tenká ztlumená čára (gravitační vliv).",
+   "pause": 0.6
+  },
+  {
+   "id": "S18",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "note": "Animace: obě dráhy se kreslí současně, rozdíl roste srážku po srážce. NEDÁVAT do obrazu „10⁻¹⁰⁰“: Borel píše, že změna pole tu hodnotu PŘEVYŠUJE (dépasse de beaucoup), takže „< 10⁻¹⁰⁰“ by bylo opačně. Jen slovy. Miliontina sekundy ≈ tisíc srážek (factcheck), takže drah nakreslit jen pár srážek a nepsat počet.",
+   "diagram_generator": "borel",
+   "diagram": "Uvnitř sklenice vzduchu dvě dráhy molekuly z téhož bodu: INK (bez posunu) a AMBER (s posunem). Chvíli jdou spolu, po pár srážkách se rozejdou úplně jinam. Nahoře popisek GRAVITY CHANGE: ABSURDLY TINY, dole časová značka 1/1 000 000 s.",
+   "anim": "animace",
+   "pause": 0.6
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "note": "Konec Borelova bloku → dlouhá pauza. Spojnice nejsou šipky (nic nepůsobí jen jedním směrem v tomhle smyslu), jen čáry.",
+   "diagram_generator": "borel",
+   "diagram": "PÁTEŘ `nadoba()` na svých souřadnicích (tentokrát jako sklenice plynu). Kolem ní ztlumeně Země, hvězda, Měsíc, budova, člověk — všechno tenkými čarami spojené s nádobou. Nápis KNOWING EVERYTHING ELSE, TOO.",
+   "pause": 1.6
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "note": "Hahnův portrét na Commons není (hledáno 2026-12-08: „Erwin Hahn“ i „Erwin L. Hahn spin echo“ vrátily jiné lidi). Proto karta. Věk 28 a univerzita z factchecku (S20–S28).",
+   "diagram_generator": "hahn",
+   "diagram": "Karta: ERWIN HAHN · 1950 · UNIVERSITY OF ILLINOIS · AGE 28, a k tomu titulek článku „SPIN ECHOES“, PHYSICAL REVIEW. Vpravo ikona jádra (malá koule se šipkou spinu)."
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "note": "Animace: spiny krouží (precese) kolem B, zatím ne v jednom tempu — to ukáže S23. Tady všechny stejně rychle, ať S23 má proti čemu stát.",
+   "diagram_generator": "hahn",
+   "diagram": "Šipka magnetického pole B svisle. Řada pěti až sedmi jader jako malé káči/šipky spinu nakloněné od pole, každá s tenkou elipsou precese.",
+   "anim": "animace"
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "note": "Animace: puls, spiny se srovnají, signál v grafu se začne kreslit. ZAVEDENÍ `signal()`: osy a značka pulzu na pevných souřadnicích pro S22–S30 (registr invariantů). Data v grafu od prvního snímku (prázdné osy = rozbitý graf).",
+   "diagram_generator": "hahn",
+   "diagram": "Nahoře tytéž spiny, teď všechny natočené stejně (v kroku). Vedle cívka. Dole PÁTEŘ `signal()`: graf SIGNAL vs TIME, na začátku ambrová značka pulzu PULSE 1 a hned za ní vysoký kmitající signál.",
+   "anim": "animace",
+   "pause": 0.5
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "note": "Animace: rozfázování; obálka signálu klesá souběžně. Osu času nečíslovat (VO říká „fraction of a second“; Hahn měl milisekundy).",
+   "diagram_generator": "hahn",
+   "diagram": "Spiny se rozcházejí — každý krouží trochu jinak rychle, rozprostřou se do vějíře (CYAN). Pod nimi v `signal()` kmitání slábne s obálkou až k nule.",
+   "anim": "animace"
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "note": "Jednoslovný beat. Vizuální rým s oparem v nádobě (S02): mezikruží s CYAN rozptylem. Krátká samostatná promluva → `naveti` z předchozí scény.",
+   "diagram_generator": "hahn",
+   "diagram": "Spiny shora jako šipky ze středu kruhu, rovnoměrně rozprostřené dokola (CYAN opar šipek). Jen ten kruh šipek, tvarem záměrně připomínající opar z S02; nádobu nekreslit.",
+   "naveti": "and the signal fades away.",
+   "pause": 1.0
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "note": "Druhý puls na čase τ, ať S28 může dát echo přesně na 2τ (assert v kódu).",
+   "diagram_generator": "hahn",
+   "diagram": "`signal()`: utlumený signál, na čase τ druhá AMBER značka PULSE 2 (RADIO WAVES). Nad grafem rozfázované spiny z S24 a na ně dopadající vlna.",
+   "pause": 0.6
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "note": "Animace: všichni vyběhnou z jedné čáry a rozprostřou se. Analogie je Hahnova vlastní (titulní strana Physics Today/MIT, factcheck S20–S28). Rychlosti běžců = rychlosti precese z S23 (tytéž hodnoty, sdílet v _kit).",
+   "diagram_generator": "bezci",
+   "diagram": "Závodní dráha shora, startovní čára vlevo. Šest běžců (tečky s různě dlouhou stopou, bez popisků rychlosti), rychlí vpředu, pomalí vzadu. Startovní čára AMBER.",
+   "anim": "animace",
+   "pause": 0.5
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "note": "Animace: obrácený pohyb; assert, že všichni dorazí ve stejném snímku (čas zpět = čas tam). Rychlí mají delší stopu, ale jsou rychlí — žádný text navíc.",
+   "diagram_generator": "bezci",
+   "diagram": "Tatáž dráha. Všichni se otočí a běží zpět stejnou rychlostí; doběhnou na startovní čáru v jednom okamžiku.",
+   "anim": "animace",
+   "pause": 0.6
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "note": "Animace: echo vyroste z nuly („out of nothing“). Echo NIŽŠÍ než původní signál (S30 to vysvětlí), ne stejně vysoké. assert echo na 2τ.",
+   "diagram_generator": "hahn",
+   "diagram": "`signal()`: PULSE 1, signál zeslábne, PULSE 2 na τ, a na 2τ znovu vyroste vrchol (AMBER) — SPIN ECHO.",
+   "anim": "animace",
+   "pause": 2.2
+  },
+  {
+   "id": "S29",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S29.png",
+   "note": "Skutečný přístroj MRI. Z kontaktního listu [0] File:MRI-Philips.JPG (skener s lehátkem; licenci ověřit při stažení, atribuce do CREDITS). Fotka → mírný zoom je v pořádku. VO říká „many“, ne „all“.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "MRI-Philips",
+    "pick": 0,
+    "grade": {
+     "fit": 0.9
+    }
+   },
+   "pause": 0.8
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "note": "Echo nižší, protože interakce spinů Hahnův puls neobrací. Výška „bez interakce“ ztlumenou PLNOU čarou: je to model, ne neprovedený pokus, takže čárkování (konvence 4) by lhalo.",
+   "diagram_generator": "hahn",
+   "diagram": "Nahoře spiny spojené pružinkami (vzájemné působení), pružinky AMBER. Dole `signal()` s echem a ztlumená vodorovná linka ve výšce, kterou by echo mělo bez vzájemného působení. Popisek: PUSH AND PULL · NOT UNDONE.",
+   "pause": 0.6
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "note": "Afiliace MIT podle PRL 25, 218 (factcheck S31–S33). Jména do obrazu ano, VO je neříká (aby divák věděl, o kom je řeč). Výslovnost „MIT“ ověřit po TTS (notes).",
+   "diagram_generator": "mit",
+   "diagram": "Karta: MIT · 1970 · RHIM · PINES · WAUGH. Pod tím časová osa s hustou řadou krátkých AMBER pulzů (CAREFULLY TIMED PULSES) a spiny s pružinkami z S30, pružinky teď s obrácenou šipkou.",
+   "pause": 0.5
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "note": "Doklad pro „naming his paradox in their work“: abstrakt doslovně (factcheck S31–S33). Citát přesně, bez úprav.",
+   "diagram_generator": "mit",
+   "diagram": "Titulní řádek článku: „VIOLATION OF THE SPIN-TEMPERATURE HYPOTHESIS“ · PHYSICAL REVIEW LETTERS · 1970, pod ním citát z abstraktu „A ‘LOSCHMIDT DEMON’ IS EXHIBITED…“ s AMBER zvýrazněním LOSCHMIDT.",
+   "pause": 0.6
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "note": "Animace: body přibývají jeden po druhém, každý níž. Kvalitativně, osy BEZ čísel (factcheck: echa „substantial“ do 650 μs, přesná křivka nemáme). Už první bod pod FULL SIGNAL = „not completely“.",
+   "diagram_generator": "mit",
+   "diagram": "Graf: vodorovně WAIT BEFORE REVERSING, svisle ECHO. Řada pěti bodů klesajících zleva doprava (i první pod ztlumenou vodorovnou linkou FULL SIGNAL).",
+   "anim": "animace",
+   "vycet": 0.3,
+   "pause": 2.2
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "note": "Animace: molekuly ve výřezu se třesou po náhodných drahách. Hellerovo vlastní vysvětlení (factcheck S01). Lupa spojená s místem na kapce tenkými čarami.",
+   "diagram_generator": "kapka",
+   "diagram": "PÁTEŘ `nadoba()` s kapkou po návratu (jako konec S04). Vpravo výřez (lupa) z okraje kapky: jednotlivé molekuly barviva (CYAN tečky), každá s drobnou klikatou cestičkou — náhodná procházka.",
+   "anim": "animace"
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "note": "Shrnutí kapky. Ikony stejné jako v S02 (oblouk) a S35 (klikatice), nekreslit nové.",
+   "diagram_generator": "kapka",
+   "diagram": "Dva řádky vedle sebe: vlevo protažení kapky do oblouku → AMBER ✓ UNDONE; vpravo klikatá cestička molekuly → ztlumený ✗ NOT UNDONE.",
+   "pause": 1.2
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "note": "Obecné pravidlo z obou pokusů. Rámeček na souřadnicích, které S38 převezme.",
+   "diagram_generator": "kapka",
+   "diagram": "Ambrový rámeček UNDER YOUR CONTROL a v něm protažení kapky a obrácené spiny z S28 (malé ikony). Mimo rámeček tma."
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "note": "Pointa první půlky videa → dlouhá pauza. Únik jen ven z rámečku, nic nemíří dovnitř.",
+   "diagram_generator": "kapka",
+   "diagram": "Týž rámeček. Z něj ven do tmy unikají tenké CYAN čáry/tečky a mizí (LOST TO YOU).",
+   "pause": 2.8
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "note": "Skutečný pokus → plné čáry. „Neznámá“ jen pro METODU, experimentátoři ji nastavili sami (factcheck S40–S42) — proto ne holé UNKNOWN CHANGE.",
+   "diagram_generator": "viden",
+   "diagram": "Foton (AMBER tečka se šipkou polarizace) vstupuje do černé skříňky s otazníkem a popiskem UNKNOWN TO THE METHOD. Nahoře štítek VIENNA · 2023 · ONE PHOTON.",
+   "pause": 0.6
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "note": "Animace: smyčka, průchody skříňkou, šipka polarizace se nakonec vrátí. Kvantový „switch“ nekreslit doslovně, jen smyčka. Počet průchodů neuvádět číslem.",
+   "diagram_generator": "viden",
+   "diagram": "Táž skříňka; foton krouží smyčkou a prochází TOUŽ skříňkou znovu (stejný otazník, ne jiná skříňka), pak vyjde ven se šipkou polarizace natočenou zpět jako na začátku: AS BEFORE.",
+   "anim": "animace"
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "note": "Konec vídeňského bloku → pauza.",
+   "diagram_generator": "viden",
+   "diagram": "Vlevo malý foton s nápisem ONE PHOTON · AS SIMPLE AS IT GETS (ztlumeně), vpravo AMBER REAL REWIND · OF AN UNKNOWN CHANGE.",
+   "pause": 2.2
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "note": "Návrh, ne pokus — od teď do S52 všechno ČÁRKOVANĚ tam, kde se kreslí aparatura/procedura. Název článku doslovně.",
+   "diagram_generator": "ae",
+   "diagram": "List preprintu: arXiv:2611.12971 · NOVEMBER 2026, název „TIME RUNNING BACKWARDS, AND WHERE IT STOPS“, autoři Y. AHARONOV · A. C. ELITZUR.",
+   "pause": 0.6
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "note": "Animace: ručičky obou hodin běží, horní o něco rychleji (přehnaně, aby byl rozdíl vidět, a popisek EXAGGERATED). Gravitační dilatace: výš = rychleji, ověřit směr v kódu (assert rychlost_horni > rychlost_dolni).",
+   "diagram_generator": "ae",
+   "diagram": "Zakřivený povrch Země dole. Dvoje hodiny: jedny nízko u povrchu, druhé výš. Popisek A CLOCK RUNS AT A DIFFERENT RATE · HIGHER = FASTER. Nahoře drobně EINSTEIN.",
+   "anim": "animace",
+   "pause": 0.5
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "note": "Čárkovaně = návrh. Hodiny z S44 zůstávají ztlumené u každé krabice.",
+   "diagram_generator": "ae",
+   "diagram": "Tytéž dvě polohy z S44. V obou ČÁRKOVANÁ krabice s atomy (tečky) — tatáž krabice dvakrát naráz, spojená závorkou ONE BOX · TWO SITUATIONS AT ONCE.",
+   "pause": 0.5
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "note": "Animace: slití verzí, pak proud běhů přes branku; poměr v obraze jen naznačit („almost every run fails“), přesné číslo až S49. Post-selekce je to, co Sabine vynechala (notes) — musí být v obraze zřetelná.",
+   "diagram_generator": "ae",
+   "diagram": "Dvě čárkované verze krabice se slijí do jedné (INTERFERE). Pak branka FINAL CHECK: proud mnoha běhů (drobné tečky), téměř všechny končí ztlumeným ✗, jediný projde AMBER. Za brankou krabice s hodinami, jejichž ručička jde POZPÁTKU.",
+   "anim": "animace"
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "note": "Čárkovaná krabice (návrh). Hladiny pro to, aby S48 mohlo ukázat „víc excitované“.",
+   "diagram_generator": "ae",
+   "diagram": "Krabice s atomy; atomy AMBER (excitované), z několika vychází vlnovka světla. Diagram hladin vedle: horní hladina EXCITED, dolní GROUND, šipka dolů s vlnovkou.",
+   "pause": 0.5
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "note": "Animace: atomy na hladinách se přesunou nahoru. Kreslit počty atomů (např. IN 4 z 8 nahoře, OUT 6 z 8) a assert OUT > IN — obraz netvrdí „všechny“.",
+   "diagram_generator": "ae",
+   "diagram": "Vlevo IN: hladinový diagram, kde část atomů už spadla dolů. Vpravo OUT: víc atomů nahoře než v IN. Mezi nimi čárkovaná šipka procedury. Popisek A DECAY UNDONE.",
+   "anim": "animace"
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "note": "assert: v čísle přesně 23 nul (10²³, factcheck S49). Citát doslovně z článku. Výslovnost „twenty-three zeros“ ověřit po TTS.",
+   "diagram_generator": "ae",
+   "diagram": "Nahoře THOUGHT EXPERIMENT. Uprostřed velké číslo 1 IN 100 000 000 000 000 000 000 000 (AMBER jednička a nuly ve skupinách po třech). Dole citát „ALL OF THEM ARE ABSURD“ — AHARONOV & ELITZUR.",
+   "pause": 0.8
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "note": "Femtosekunda = 10⁻¹⁵ s = miliontina miliardtiny (factcheck S51). Osu nekreslit lineárně s čísly, okno zvýraznit.",
+   "diagram_generator": "ae",
+   "diagram": "Časová osa svícení atomu zleva doprava; na jejím úplném začátku úzké AMBER okno ≈ 1 FEMTOSECOND · SURROUNDINGS STILL REMEMBER. Zbytek osy ztlumený.",
+   "pause": 0.6
+  },
+  {
+   "id": "S52",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S52.png",
+   "note": "Animace: vějíř se rozrůstá, sloupec se zkracuje. Miliardtina sekundy ≈ 10⁶ větví doslovně z článku (factcheck S52). Sloupec kvalitativně, bez čísel.",
+   "diagram_generator": "ae",
+   "diagram": "Vlevo dvě čárkované verze, vpravo jich přibývá do širokého vějíře (MANY MORE VERSIONS). Pod tím sloupec RUNS THAT PASS, který se zkracuje exponenciálně. Dole 1 NANOSECOND ≈ 1 000 000 VERSIONS.",
+   "anim": "animace"
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "note": "Doslovná citace (factcheck S53). ENTROPY neškrtat (autoři netvrdí, že entropie neexistuje), jen ztlumit.",
+   "diagram_generator": "ae",
+   "diagram": "Citát přes střed: „THE OBSTACLE TO REVERSAL IS NOT ENTROPY, BUT BANDWIDTH.“ ENTROPY ztlumeně, BANDWIDTH AMBER. Podpis AHARONOV & ELITZUR, 2026."
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "note": "Šířka pásma = rozsah frekvencí, které okolí pohltí; čím širší, tím dřív zapomene (τc = 1/Λ, factcheck S54). Křivky jako exponenciály s τ ~ 1/šířka (assert).",
+   "diagram_generator": "ae",
+   "diagram": "Dva řádky: nahoře úzký pás frekvencí (NARROW) a vedle dlouhá klesající křivka paměti okolí; dole široký pás (WIDE) a krátká, rychle spadlá křivka. Popisek WIDER RANGE → FORGETS SOONER."
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "note": "Shrnutí bloku a druhá pointa videa → dlouhá pauza a ZA ní druhá VÝZVA k odběru (mezi dvěma myšlenkami; S56 otevírá novou). Levý dolní roh PRÁZDNÝ — škrtnutý text proto nahoru do levé půlky, ne dolů.",
+   "diagram_generator": "ae",
+   "diagram": "Vlevo ztlumeně a přeškrtnuto (text_skrtnuty): A LAW THAT FORBIDS GOING BACK. Vpravo stezka teček, která slábne do ztracena: A TRAIL TOO FAINT TO FOLLOW (AMBER).",
+   "pause": 2.8,
+   "vyzva": true
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "note": "Nová otázka za pointou (notes, blok 5). Šipka na týchž souřadnicích jako v S14.",
+   "diagram_generator": "kaony",
+   "diagram": "PÁTEŘ `zakony()`: obousměrná šipka LAWS OF PHYSICS ⇄ na svých souřadnicích, nad ní velký AMBER otazník."
+  },
+  {
+   "id": "S57",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S57.png",
+   "note": "Portréty: Cronin a Fitch na Commons jen zvlášť (Fitch PD, Cronin CC BY-SA), společná fotka HD.3F.010 je skupina pěti laureátů — nepoužít, tvrdila by účast dalších. Proto diagram. Žádné ZRCADLO: zrcadlo je parita P, ne CP (notes, v0.2 vyškrtnuto „mirror images“). Náklon vah malý, ať netvrdí velký efekt.",
+   "diagram_generator": "kaony",
+   "diagram": "Kaon (kulička K⁰) a vedle něj váhy symetrie s nápisem CP SYMMETRY · ASSUMED PERFECT, které se nepatrně nakloní (AMBER). Štítek BROOKHAVEN · 1964 · CRONIN & FITCH.",
+   "pause": 0.6
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "note": "Šipky stejně silné — rozdíl je < 1 % (S59), nakreslit ho tloušťkou by ho přehnalo.",
+   "diagram_generator": "kaony",
+   "diagram": "Dvě šipky: K⁰ → K̄⁰ a K̄⁰ → K⁰, každá s ukazatelem rychlosti (RATE). Štítek CERN · CPLEAR · 1998 · TESTING TIME DIRECTLY."
+  },
+  {
+   "id": "S59",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S59.png",
+   "note": "A_T = 0,66 % (factcheck S58–S59): sloupce v poměru 1 : 0,9934 (assert), aby obraz poctivě ukázal, jak malý rozdíl je. BaBar = SLAC, Menlo Park, Kalifornie; mezony B⁰.",
+   "diagram_generator": "kaony",
+   "diagram": "Dva vodorovné sloupce délky 100 a 99,34 (skoro stejné), vedle lupa na konce sloupců, kde je rozdíl vidět: LESS THAN 1 %. Dole menší: 2012 · CALIFORNIA · B MESONS · SAME KIND OF ASYMMETRY.",
+   "pause": 0.8
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "note": "Obousměrná šipka na týchž souřadnicích; drobná nesouměrnost je přesně ta „one place“.",
+   "diagram_generator": "kaony",
+   "diagram": "PÁTEŘ `zakony()`: obousměrná šipka, v jednom místě malá AMBER značka/zoubek s popiskem KAONS · B MESONS — jediné místo, kde se směry liší."
+  },
+  {
+   "id": "S61",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S61.png",
+   "note": "Callback na nádobu a vejce. Kaon jen ztlumeně, ať je zřejmé, že s tím nesouvisí.",
+   "diagram_generator": "zaver",
+   "diagram": "PÁTEŘ `nadoba()` uprostřed na svých souřadnicích, vlevo rozbité vejce z S07, vpravo obrazovka vyzařující světlo. U žádného není značka kaonu; nahoře ztlumeně KAONS? ✗.",
+   "pause": 0.6
+  },
+  {
+   "id": "S62",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "note": "Simulace = skutečně provedená → plné čáry. „for all practical purposes“ = (IN PRACTICE), factcheck S62.",
+   "diagram_generator": "zaver",
+   "diagram": "Monitor se simulací: krabice molekul (INK + CYAN) se promíchá. Štítek PERFECTLY REVERSIBLE LAWS a vedle ztlumeně STILL MIX · NEVER UNMIX (IN PRACTICE).",
+   "pause": 0.6
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "note": "Hlavní obrat videa → nejdelší pauza.",
+   "diagram_generator": "zaver",
+   "diagram": "PÁTEŘ `zakony()` nahoře: ⇄ LAWS ALLOW BOTH. Pod ní jednosměrná AMBER šipka → WHAT WE SEE a otazník WHY ONLY ONE?",
+   "pause": 3.0
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "note": "Odpověď videa. Únik do všech stran, nic nemíří dovnitř. Konec bloku → pauza.",
+   "diagram_generator": "zaver",
+   "diagram": "PÁTEŘ `zakony()`: ⇄ EQUATIONS: ALLOWED. Pod ní střed (tečka události), z něhož do všech stran odcházejí tenké CYAN čáry k okraji obrazu: CARRIED AWAY.",
+   "pause": 2.6
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "note": "Animace: čelo světla běží z obrazovky přes osu a zastaví se na 300 000 km. Poloha čela na ose ve správném poměru k 384 400 km (assert), ale ŽÁDNÉ procento v obraze: 384 400 km je průměr mezi středy Země a Měsíce, takže „78 %“ by byla falešná přesnost. Měsíc je měřítko navíc, VO ho neříká (rozhodnuto 2026-12-08: nechat, ChatGPT souhlasí). Mimo okno posledních 20 s.",
+   "diagram_generator": "svetlo",
+   "diagram": "Obrazovka a oko vlevo dole, Země malá; vodorovně dlouhá osa s Měsícem vpravo (MOON · 384,400 KM (AVERAGE)) a AMBER čelo světla s popiskem 300,000 KM · 1 SECOND.",
+   "anim": "animace"
+  },
+  {
+   "id": "S68",
+   "source": "svg",
+   "effect": "slow_zoom_out",
+   "visual": "images/S68.png",
+   "note": "Atmosféra: světlo, které minulo oči. Bez lidí. Pohled se rozšiřuje (světlo se šíří). Ilustrace z ChatGPT (art/PUVOD.md), SDXL sedmkrát nedal noc ani obrazovku. Bez textu, proto smí mít pohyb.",
+   "diagram_generator": "svetlo",
+   "diagram": "Celý rám: art/S68-svetlo.png roztažená na 2560×1440 (_kit.obrazek), žádný text ani popisek."
+  },
+  {
+   "id": "S69",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S69.png",
+   "note": "Začíná okno závěrečné obrazovky (posledních ~20 s) → horní polovina volná pro dlaždici a kolečko. Statické, ne animace (animace přes rám by se nedala ověřit zaver_check).",
+   "diagram_generator": "svetlo",
+   "diagram": "V DOLNÍ polovině: obrazovka a kolem ní řada AMBER šipek mířících ZPĚT k obrazovce ze všech stran. Popisek BRING IT ALL HOME. Horní polovina prázdná.",
+   "pause": 1.4
+  },
+  {
+   "id": "S70",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S70.png",
+   "note": "Pointa videa, okno závěrečné obrazovky → horní polovina volná. Výčet krátkých vět → `vycet`.",
+   "diagram_generator": "svetlo",
+   "diagram": "V DOLNÍ polovině: ztlumeně a přeškrtnuto A NEW LAW OF PHYSICS, pod tím velkým AMBER EVERYTHING. BACK. Horní polovina prázdná.",
+   "vycet": 0.3,
+   "pause": 2.0
+  },
+  {
+   "id": "S71",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S71.png",
+   "note": "Otázka do komentářů (docs/cta.md). Poslední deska závěrečné obrazovky: horní polovina prázdná, `zaver_check.py` po TTS.",
+   "diagram_generator": "svetlo",
+   "diagram": "V DOLNÍ polovině otázka do komentářů: A LAW OF NATURE — OR A LIMIT ON WHAT WE CAN KEEP TRACK OF? Horní polovina prázdná."
+  }
+ ]
+}
