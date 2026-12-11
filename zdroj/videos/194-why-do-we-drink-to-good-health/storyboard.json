@@ -1,0 +1,743 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku: slovo přípitku znamená ZDRAVÍ (paradox dopadne v S02). KONVENCE CELÉHO VIDEA (do hlavičky _kit.py): 1) ZLATÁ (svgkit.AMBER, tlumené zlato z kotvy stylu) = o tomhle je řeč, ne „dobré“. 2) BURGUNDSKÁ výplň = nápoj (víno v míse/sklenici); barva obsahu, ne zvýraznění. 3) Ztlumené = teď o tom není řeč. 4) ČÁRKOVANĚ = co se nestalo nebo není doložené: legenda (S20), nenaplněný plán (S65). 5) PÁTEŘ `osa()` = časová osa nahoře (viz S03). Animace: sklenice vyjede zespodu do zvednuté polohy, slova se objevují s hlasem.",
+      "diagram_generator": "uvod",
+      "diagram": "Sklenice na víno (obrys INK, burgundská výplň) zvednutá, mírně nakloněná, střed obrazu dole. Nad ní v řadě tři slova SALUD · SANTÉ · SLÁINTE (zlatě, velká), pod nimi jednou menším INK písmem = HEALTH. Nic víc.",
+      "anim": "animace",
+      "vycet": 0.3,
+      "pause": 0.6
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Paradox hned v druhé scéně. MOTIV `skupina1()` — rámeček GROUP 1 na týchž souřadnicích v S02, S51, S53, S55, S62 (registr invariantů). Klasifikují se NÁPOJE (factcheck S02), proto popisek ALCOHOLIC DRINKS, ne „wine“. Animace: sklenice z S01 (tytéž souřadnice) sjede do rámečku vedle tabáku.",
+      "diagram_generator": "uvod",
+      "diagram": "Rámeček s nadpisem GROUP 1 · CARCINOGENIC TO HUMANS. Uvnitř dvě ikony vedle sebe: sklenice (popisek ALCOHOLIC DRINKS) a cigareta s kouřem (TOBACCO SMOKE). Sklenice zlatě obtažená (o ní je řeč), cigareta INK.",
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "ZAVEDENÍ PÁTEŘE `osa()`: lineární časová osa −400 … 2030 v pevném y = OSA_Y v horní třetině, přes celou šířku; jedinou funkcí v _kit, v S03, S19, S22, S25, S30, S37, S45, S46, S50, S63, S65, S66 (výplata) na TÝCHŽ souřadnicích. Značky jen pro data, která zazní ve VO (Ílias ani Beowulf datum ve scénáři nemají → na osu NE). 24 století = 4. st. př. n. l. → dnes (factcheck S03); assert polohy značek z roku. Animace: závorka roste od TODAY doleva k 4. st. př. n. l. ZPĚTNÁ VAZBA: popisky stupnice (500 BC, AD 1, 500, 1000, 1500, 2000) jsou MĚŘÍTKO, ne událost: malé, ztlumené, bez zlaté. Pravidlo „jen data z VO“ platí pro zlaté značky událostí.",
+      "diagram_generator": "uvod",
+      "diagram": "Časová osa přes šířku se ztlumenými ryskami a malými popisky stupnice (500 BC, AD 1, 500, 1000, 1500, 2000). Vpravo zlatá značka TODAY. Pod osou závorka od 4TH CENTURY BC po TODAY, pod ní zlatě 24 CENTURIES. Dole pod osou malá sklenice z S01 ztlumená.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S04",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S04.png",
+      "note": "Řecké symposium na skutečné nádobě — „how a sensible party works“. Z kontaktního listu 2026-12-07: dotaz „symposium kylix“ vrátil na [5]/[6] Antiphon Painter, kylix, symposion, MCA 225416x (tři hodovníci na lehátkách, výřez zblízka). Dotaz zúžen, aby první šestice byla jen tahle kylix; PŘI STAŽENÍ OVĚŘIT na kontaktním listu (pick se může posunout). CC BY-SA 4.0 → atribuce povinná.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Antiphon Painter kylix symposion MCA",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S05",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S05.png",
+      "note": "Skutečný kratér, ať divák ví, co je „bowl“ v S06–S11. Z kontaktního listu: „Attic red figure bell krater around 390 BC“ (CC BY-SA 4.0) — doba Eubúla, na nádobě hodovníci. Celá nádoba v rámu (fit), nesmí se uříznout okraj ani noha.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Attic red figure bell krater around 390 BC",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "MOTIV `kratery()` — deset kráterů v řadě na pevných souřadnicích, S06–S11 (+ první mísa v S69). Pořadí a popisky přesně podle Eubúla (factcheck S06–S08). Animace: mísy se plní jedna po druhé s hlasem. vycet: krátké věty výčtu.",
+      "diagram_generator": "kratery",
+      "diagram": "Deset obrysů kráterů v řadě přes šířku. První tři plné (burgundská výplň): pod nimi HEALTH (zlatě), LOVE & PLEASURE, SLEEP. Zbylých sedm jen tenké ztlumené obrysy bez popisku. Nad řadou malým písmem THE GOD OF WINE · EUBULUS, 4TH CENTURY BC.",
+      "anim": "animace",
+      "vycet": 0.3
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "„After that, the bowls stop being his“ = plná (ne čárkovaná) tenká dělicí čára mezi 3. a 4. mísou: je to Eubúlův text, ne hypotéza. Náklon mís roste s pořadím (4.–10.), tvrdí „s každou mísou hůř“ — to scénář říká. Animace: mísy 4–6 se naplní a nakloní.",
+      "diagram_generator": "kratery",
+      "diagram": "Řada z S06: mísy 1–3 ztlumené. Mezi 3. a 4. tenká svislá dělicí čára. Mísy 4–6 plné a čím dál víc nakloněné, popisky INSOLENCE, SHOUTING, ROWDY PARTYING. Mísy 7–10 obrysy.",
+      "anim": "animace",
+      "vycet": 0.3
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Dokončení výčtu; desátá mísa leží převržená a vylitá (šílenství). Popisky jsou dlouhé — střídat nad/pod řadou, změřit sirka_textu, ne odhadem. Animace: mísy 7–10 se naplní a nakloní, desátá spadne.",
+      "diagram_generator": "kratery",
+      "diagram": "Celá řada: 1–6 ztlumené, 7–10 plné a nakloněné, popisky BLACK EYES, A SUMMONS TO COURT, ANGER, MADNESS (zlatě nejsou — o ničem z toho video není). Desátá na boku, louže.",
+      "anim": "animace",
+      "vycet": 0.3
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "„Notice where health is… goes downhill.“ Klesající čára je TA věta scénáře, nic víc (žádná osa, žádná čísla). Animace: čára se kreslí zleva doprava.",
+      "diagram_generator": "kratery",
+      "diagram": "Celá řada. Mísa 1 zlatě obtažená s popiskem HEALTH a nad ní FIRST BOWL. Ostatní ztlumené. Nad okraji mís klesající čára od 1. k 10. mise.",
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Eubúlos je komik, ne lékař (uživatel: „z Eubúla nedělat epidemiologa“). Rvačky = SHOUTING a ANGER, modřiny = BLACK EYES, soudy = A SUMMONS TO COURT; tyhle čtyři INK, zbytek ztlumený. Slovo CANCER se do obrazu NEdává (ani škrtnuté) — kresba by tvrdila, že o rakovině mluvil.",
+      "diagram_generator": "kratery",
+      "diagram": "Řada kráterů; mísy 5, 7, 8, 9 zvýrazněné INK s popisky, ostatní ztlumené. Vlevo nahoře malá komická divadelní maska s popiskem COMEDY.",
+      "pause": 0.5
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "„Tvar problému“: zdraví na začátku, potíže potom. Závorka nad 2–10 je přesně „everything after“.",
+      "diagram_generator": "kratery",
+      "diagram": "Řada kráterů: mísa 1 zlatá s popiskem HEALTH; nad mísami 2–10 jedna závorka s popiskem EVERYTHING AFTER (INK). Mísy 2–10 ztlumené.",
+      "pause": 1.2
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Hlavní otázka videa. VÝZVA k odběru ZA touto scénou (konec úvodu; odhad ze slabik konec řeči ~1:25, okno 1:30–2:15 — po TTS ověřit v timing.json; kdyby vyšlo pod 1:20, posunout za S21). Levý dolní roh (x < 22 %, y > 75 %) prázdný v S12 i na začátku S13, žádný nadpis.",
+      "diagram_generator": "uvod",
+      "diagram": "Sklenice z S01 (tytéž souřadnice), nad ní slovo HEALTH zlatě; vedle ztlumený rámeček GROUP 1 z S02. Mezi nimi velký otazník INK.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Přání bylo nejdřív POZDRAV, bez pití. Obraz: pozdrav bez poháru. Levý dolní roh prázdný (výzva přes začátek scény).",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě postavy (postava()) proti sobě, jedna zvedá ruku k pozdravu, bublina BE WELL (zlatě). Pohár stranou, ztlumený, nikdo ho nedrží. Vše v pravých dvou třetinách obrazu."
+    },
+    {
+      "id": "S14",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S14.png",
+      "note": "Odysseus u Achillea (Ílias 9) na skutečné váze. Z kontaktního listu: „Achilles embassy Louvre G264“ [0] — Fénix, Achilleus, Odysseus, PD. VO „hail, Achilles“ = χαῖρ᾽ Ἀχιλεῦ (factcheck S14); text do obrazu nedáváme.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Achilles embassy Louvre G264",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Slovo, ze kterého vznikne wassail (S21) — tytéž souřadnice WES HĀL v S15 a S21, ať se proměna pozná. Makron nad ā ověřit v renderu (písmo).",
+      "diagram_generator": "pozdrav",
+      "diagram": "Uprostřed velké WES HĀL (zlatě), nad ním malým OLD ENGLISH, pod ním BE WELL · BE WHOLE (INK)."
+    },
+    {
+      "id": "S16",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S16.png",
+      "note": "Rukopis Beowulfa jako doklad, že jde o skutečný text. Z kontaktního listu „Beowulf Cotton MS Vitellius A XV f. 132r“ [0], PD — první list (HWÆT WE GARDENA), ne místo s pozdravem; VO netvrdí, který list to je. Zoom k hornímu okraji.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Beowulf Cotton MS Vitellius A XV f. 132r",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S17.png",
+      "note": "Rowena podává králi pohár. Z kontaktního listu „Rowena Vortigern“ [6] Angelica Kauffmann, Vortigern, King of Britain, Enamoured with Rowena (PD) — předávka poháru je na obraze nejzřetelnější. Je to představa z 18. st., ne doklad; scénář říká „legend“ v S20. Obraz je tmavý — po stažení zkontrolovat jas proti ostatním archivním scénám. Náhradník: [5] Meeting of Vortigern and Rowena.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Angelica Kauffmann Vortigern Rowena",
+        "pick": 0
+      }
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Rowena (Geoffrey: „Lauerd King, wacht heil“), tlumočník, král odpovídá DRINC HAIL (factcheck S17–S18). Text Roweny v obraze jen anglicky (VO: „words meaning“), původní znění ne. Animace: pohár přejde od Roweny ke králi na „drinc hail“.",
+      "diagram_generator": "pozdrav",
+      "diagram": "Tři postavy: vlevo žena s pohárem (bublina LORD KING, BE WELL), uprostřed menší tlumočník, vpravo král s korunou (bublina DRINC HAIL zlatě, pod ní DRINK, AND BE WELL).",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Páteř: značka c. 1136 na osa(). „Still kept in his day“ = krátká šipka od 1136 doprava, NE až do dneška (to by tvrdilo víc).",
+      "diagram_generator": "pozdrav",
+      "diagram": "Osa nahoře se zlatou značkou c. 1136. Pod ní ikona knihy s popiskem HISTORY OF THE KINGS OF BRITAIN. Od značky krátká šipka doprava s popiskem STILL KEPT IN HIS DAY."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Legenda → čárkovaně (konvence 4). Satana nekreslit; stačí převržený pohár krále.",
+      "diagram_generator": "pozdrav",
+      "diagram": "Tytéž tři postavy z S18, ale ČÁRKOVANÝM obrysem; královský pohár převržený. Nahoře INK LEGEND, NOT HISTORY.",
+      "pause": 1.0
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Proměna slova: WES HĀL z S15 na týchž souřadnicích ztlumené, pod ním WASSAIL zlatě, mezi nimi šipka. Pozdrav se „přilepil k poháru“ = pohár vedle WASSAIL.",
+      "diagram_generator": "pozdrav",
+      "diagram": "Nahoře ztlumené WES HĀL (poloha z S15), šipka dolů, pod ní WASSAIL (zlatě, velké) a vedle něj pohár s burgundskou výplní. Dole INK A WISH FOR HEALTH, SAID OVER A DRINK.",
+      "pause": 1.4
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Nové je PÁLENÉ jako lék (víno lékem bylo už dřív — factcheck S22). Páteř: rozsah LATE MIDDLE AGES na ose (úsek, ne bod). Animace: kapky z chladiče.",
+      "diagram_generator": "voda",
+      "diagram": "Osa nahoře se zlatým úsekem LATE MIDDLE AGES. Pod ní jednoduchý destilační přístroj (kotlík, hlava, trubka, baňka), kapky padají do baňky. Popisek DISTILLED — AS MEDICINE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S23.png",
+      "note": "Dobový dřevoryt destilace (Brunschwig, Liber de arte distillandi, 1512; DPLA, PD). Z kontaktního listu [6] — dvě destilační aparatury přes celou stranu. POZOR: všech 12 výsledků má TÝŽ název (DPLA strany jedné knihy), takže pick je nestabilní — po stažení OVĚŘIT okem, přijatelná je každá strana s velkou aparaturou ([0], [3], [6]). Portrétní strana → fit.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Brunschwig distillation woodcut",
+        "pick": 6,
+        "grade": {
+          "fit": 0.9
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "„Water of life“ v pěti jazycích na regálu (factcheck S24). Lahve BEZ etiket a značek, jen tvary; jméno pod lahví. Výčet je přes čárky, ne tečky → `vycet` nedává smysl. Animace: lahve se objevují s hlasem.",
+      "diagram_generator": "voda",
+      "diagram": "Police se čtyřmi siluetami lahví. Pod nimi WHISKY (malým uisge beatha), EAU-DE-VIE, OKOWITA, AQUAVIT. Nad policí jednou zlatě WATER OF LIFE, vlevo nahoře ztlumeně AQUA VITAE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Páteř: značka c. 1350. Dva sliby Rupescissy (factcheck S25).",
+      "diagram_generator": "voda",
+      "diagram": "Osa nahoře, zlatá značka c. 1350 s popiskem JOHN OF RUPESCISSA. Pod ní lahvička a dva řádky slibů: CURES THE TROUBLES OF OLD AGE · BRINGS BACK LOST YOUTH."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Citát pseudo-Lulla (praeterquam naturali, factcheck S26) jako citační karta; uvozovky, bez jména autora (scénář ho nejmenuje).",
+      "diagram_generator": "voda",
+      "diagram": "Citační karta: „…YOU WILL DIE OF NOTHING BUT NATURAL CAUSES.“ zlatě; nad ní malým A BOLDER PROMISE. Vedle lahvička z S25.",
+      "pause": 0.5
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Žebříček nápojů dobových lékařů: víno nahoře, voda dole (Savonarola, factcheck S27). Jen dvě krajní položky — mezi nimi nic nevymýšlet. Zvířátko u vody nese „because even animals drink it“.",
+      "diagram_generator": "voda",
+      "diagram": "Svislý žebříček: nahoře sklenice vína s popiskem HEALTHIEST (zlatě), dole sklenice vody s popiskem VILEST a malá silueta krávy pijící z korýtka. Mezi nimi svislá šipka."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Konec bloku „voda života“: přání zdraví = recept. Konec tematického bloku → dlouhá pauza.",
+      "diagram_generator": "voda",
+      "diagram": "Lékařský předpis (lístek se symbolem ℞), na něm nakreslená sklenice. Pod ním INK NOT A PARADOX — zlatě A PRESCRIPTION.",
+      "pause": 2.4
+    },
+    {
+      "id": "S29",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "„But not everyone was convinced“ — ten, kdo nebyl přesvědčen. Portrét → static a fit (pravidlo kanálu). Z kontaktního listu „William Prynne“ [0] Wenceslas Hollar - Prynne cropped (PD). Krátká scéna (beat), jméno padne až v S30.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Wenceslas Hollar Prynne cropped",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      },
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Páteř: 1628. Titulní strana knihy jako kresba (originál na Commons není); titul v dobovém pravopisu HEALTHES: SICKNESSE (factcheck S30), VO říká moderně. Motiv `titulni_strana()` S30–S31.",
+      "diagram_generator": "prynne",
+      "diagram": "Osa nahoře se zlatou značkou 1628. Pod ní kresba titulní strany: velké HEALTHES: SICKNESSE (zlatě), pod tím WILLIAM PRYNNE, 1628. Vedle stránky INK A HEALTH = A TOAST."
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Podtitul (factcheck S31): sinful, utterly unlawful unto Christians — v obraze zkráceně moderním pravopisem, zlatě klíčová slova.",
+      "diagram_generator": "prynne",
+      "diagram": "Titulní strana z S30 (tytéž souřadnice); pod titulem zvýrazněný podtitul DRINKING OF HEALTHS … SINFUL, AND UTTERLY UNLAWFUL UNTO CHRISTIANS, slova SINFUL a UTTERLY UNLAWFUL zlatě."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Dvě Prynnovy námitky, obě náboženské/morální, ne zdravotní. Šipky = „vede k“ (on to tvrdil); v nadpisu PRYNNE'S CHARGES, aby kresba nevypadala jako náš závěr.",
+      "diagram_generator": "prynne",
+      "diagram": "Uprostřed pohár s popiskem THE TOAST. Šipka vlevo k ikoně úlitby (pohár lije na oltář) s popiskem AN OFFERING TO BACCHUS, šipka vpravo k nakloněné postavě s popiskem DRUNKENNESS. Nahoře malým PRYNNE'S CHARGES."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Citát z Prynna (factcheck S33, pravopis modernizován — notes). Citační karta; „their own“ zlatě.",
+      "diagram_generator": "prynne",
+      "diagram": "Citační karta: „…IN QUAFFING DOWN OTHER MEN'S HEALTHS, HAVE SWALLOWED DOWN THEIR OWN.“ — slova THEIR OWN zlatě. Pod kartou malým PRYNNE, 1628."
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Vizualizace pointy S33. Ukazatel zdraví je ikona (srdce/pruh), ne čísla. Animace: postava připíjí postupně pěti lidem, její ukazatel po každém přípitku ubude.",
+      "diagram_generator": "prynne",
+      "diagram": "Uprostřed postava se zvednutým pohárem, nad ní pruh HEALTH (zlatý). Kolem v půlkruhu šest dalších postav (nikdo přímo pod ní — šipka by vedla mezi nohama); od středu k nim šipky přípitku. Pruh nad středovou postavou skoro prázdný.",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S35",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S35.png",
+      "note": "Atmosféra: Anglie 17. st., kde se pije na zdraví krále. Bez tváří (negativ). První SDXL scéna až ve ~4:10.",
+      "prompt": "crowded seventeenth century English tavern interior, men standing at a long table raising pewter tankards together in a toast, seen from behind and from a distance, candlelight, dark wooden beams"
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Přechod přes Atlantik: schéma, ne mapa (pobřeží jen naznačené). Šipka = Puritáni odplouvají; přesné tvary pobřeží netvrdíme.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Vlevo naznačené pobřeží s popiskem MASSACHUSETTS BAY, vpravo ENGLAND, mezi nimi prázdné moře a obloukovitá šipka zprava doleva. U levého pobřeží zlatě PURITANS IN CHARGE."
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Páteř: 1639. Soud „zkoumá zvyk“ = lupa nad dvěma poháry.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Osa nahoře se zlatou značkou 1639. Pod ní jednoduchá budova (dům shromáždění) s popiskem GENERAL COURT OF MASSACHUSETTS BAY a vedle dva pozvednuté poháry pod lupou."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Citát ze záznamu soudu (factcheck S38). Citační karta, ve stylu S33 (táž funkce karty).",
+      "diagram_generator": "massachusetts",
+      "diagram": "Citační karta: „A MERE USELESS CEREMONY“ … „THE ABOMINABLE PRACTICE OF DRINKING HEALTHS“, slova DRINKING HEALTHS zlatě. Pod kartou malým GENERAL COURT, 1639.",
+      "pause": 0.5
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Zákaz: přesná čísla (12 pencí, týden) z factcheck S39; assert 12 mincí a 7 dní. Animace: mince padají do hromádky.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Vlevo dva ťukající poháry v kruhu se zákazovým pruhem, popisek BANNED. Vpravo nahoře dvanáct mincí s popiskem FINE: 12 PENCE, pod tím sedm políček kalendáře s popiskem NEWCOMERS: ONE WEEK'S GRACE.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S40",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "John Winthrop. Portrét → static + fit. Z kontaktního listu „John Winthrop portrait“ [4] John Winthrop Harvard portrait H8 (PD, s lodí v okně). Dotaz zúžen.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "John Winthrop Harvard portrait H8",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Důvod SOUDU z 1639 a týká se HOSTITELŮ (factcheck S41, dřív S44 — chybu má i research.md). Hostitel v čele stolu. Animace: hosté postupně zvednou poháry k hostiteli a nad ním přibývají vypité poháry.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Stůl shora/ze strany: v čele hostitel (zlatý obrys) s popiskem HOST, kolem šest hostů se zvednutými poháry, od každého šipka k hostiteli. Nad hostitelem řada malých prázdných pohárů (jeden za každý přípitek, assert = počet hostů).",
+      "pause": 0.5
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "„Very loath to give up this idle ceremony“ — citát (factcheck S42) a lidé, kteří se drží poháru. „Even godly ones“ se nekreslí (svatozář by byla vtip navíc).",
+      "diagram_generator": "massachusetts",
+      "diagram": "Skupina pěti postav, každá drží pohár u sebe. Nad nimi citát „VERY LOATH TO GIVE UP THIS IDLE CEREMONY“ (IDLE CEREMONY zlatě), malým WINTHROP.",
+      "pause": 0.8
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Beat před větou videa. MOTIV `ctyri_slova()` — karta se čtyřmi okénky na týchž souřadnicích v S43, S44 (a S70 posunutá do spodní půlky kvůli závěrečné obrazovce). Zde prázdná okénka.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Karta se čtyřmi prázdnými okénky (obdélníky) v řadě, uprostřed obrazu.",
+      "pause": 1.4
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Věta celého videa (Winthrop 1639). Táž karta, okénka vyplněná. Závěrečný motiv (S70).",
+      "diagram_generator": "massachusetts",
+      "diagram": "Karta z S43, v okénkách SUCH · POWER · HATH · CUSTOM zlatě. Pod kartou malým JOHN WINTHROP, 1639.",
+      "pause": 2.0
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Páteř: 1639 a 1645 jsou na celé ose 6 px od sebe → pod osou výřez (lupa) 1635–1650. Animace: pruh zákazu roste od 1639 do 1645 a utne se.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Osa nahoře se značkami 1639 a 1645; od nich dolů výřez (lupa) s detailní osou 1635–1650. Ve výřezu pruh BAN od 1639 do 1645, na konci zlatě REPEALED a citát „…IS HEREBY REPEALED“.",
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Zákaz ~6 let vs. zvyk trvá (factcheck S46: almost six years). ZPĚTNÁ VAZBA: linka zvyku NEZAČÍNÁ u Eubúla — ten nedokládá přípitek na zdraví, linka by tvrdila nepřerušenou tradici 24 století. Začíná u 1628 (Prynne píše proti rozšířenému zvyku, S35: odmítnout zdraví krále = cejch), prochází zákazem 1639–1645 a končí u TODAY. Ve výřezu pod osou, protože 1628–1645 je na celé ose ~15 px. Animace: linka zvyku se protáhne přes zákaz až do dneška.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Osa nahoře. Pod ní zlatá vodorovná linka THE CUSTOM od 1628 po TODAY; v místě 1639–1645 na ní krátký INK pruh BAN (≈ 6 YEARS), linka jím projde bez přerušení. Vlevo od 1628 nic (žádné prodloužení k Eubúlovi).",
+      "anim": "animace",
+      "pause": 1.2
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Hlavní pointa (první odpověď). Konec bloku. VÝZVA k odběru ZA touto scénou (za pointou, odhad ~5:35). Levý dolní roh prázdný v S47 i na začátku S48.",
+      "diagram_generator": "massachusetts",
+      "diagram": "Kruhová šipka (smyčka) kolem poháru, na smyčce zlatě HABIT. Vpravo od ní ztlumeně A GOOD REASON s otazníkem. Vše v pravých dvou třetinách.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Mez Prynna a Winthropa: viděli opilého, neviděli populaci (factcheck S48). MOTIV `populace()` — mřížka malých postav na týchž souřadnicích v S48, S49, S57. Levý dolní roh prázdný na začátku (výzva).",
+      "diagram_generator": "mereni",
+      "diagram": "Vlevo nahoře jedna nakloněná postava s pohárem, popisek WHAT THEY COULD SEE. Vpravo mřížka 10 × 10 malých postav, ztlumená, s popiskem WHAT THEY COULDN'T MEASURE."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Nová otázka za pointou (pravidlo „za pointou nová otázka“). Táž mřížka, teď plně viditelná s měřítkem.",
+      "diagram_generator": "mereni",
+      "diagram": "Mřížka postav z S48 (tytéž souřadnice) plně INK, vedle ní svislé pravítko se zlatým otazníkem.",
+      "pause": 1.2
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Páteř: 1987 (zasedání; svazek 44 vyšel 1988 — factcheck S50, VO říká 1987). IARC je součást WHO.",
+      "diagram_generator": "mereni",
+      "diagram": "Osa nahoře se zlatou značkou 1987. Pod ní rámeček INTERNATIONAL AGENCY FOR RESEARCH ON CANCER, malým PART OF THE WORLD HEALTH ORGANIZATION. Vedle stoh studií s popiskem EVIDENCE ON ALCOHOLIC DRINKS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Rámeček skupina1() z S02 (tytéž souřadnice). Animace: sklenice spadne do rámečku.",
+      "diagram_generator": "mereni",
+      "diagram": "Rámeček GROUP 1 · CARCINOGENIC TO HUMANS z S02, uvnitř zatím jen sklenice (ALCOHOLIC DRINKS), zlatě.",
+      "anim": "animace"
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Sedm druhů rakoviny (IARC, factcheck S52; kolorektum = jeden druh). assert 7. Polohy orgánů anatomicky správně (ústa, hltan, hrtan, jícen, játra, tlusté střevo + konečník, prs) — ověřit proti obrázku, ne od oka. KARTA na 175 na konci scény (VO „in our video about…“). Animace: místa se rozsvěcují s hlasem.",
+      "diagram_generator": "mereni",
+      "diagram": "Obrys horní poloviny těla (hlava až pánev), uvnitř sedm zlatých teček na místech orgánů, každá s popiskem vedle: MOUTH, THROAT, VOICE BOX, OESOPHAGUS, LIVER, COLON & RECTUM, BREAST. Nahoře 7 KINDS OF CANCER.",
+      "anim": "animace",
+      "vycet": 0.3,
+      "pause": 1.2,
+      "karta": "175-what-does-your-body-actually-do-with-alcohol"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Rámeček GROUP 1 a jeho častý chybný výklad; ten se škrtá jako text (text_skrtnuty), ne křížkem.",
+      "diagram_generator": "mereni",
+      "diagram": "Rámeček skupina1(); pod ním přeškrtnutý řádek GROUP 1 = THE MOST DANGEROUS (INK, škrt) a malým OFTEN MISREAD."
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Klasifikace IARC měří JISTOTU, ne sílu. Osa skupin 3 → 2B → 2A → 1 (skupina 4 zrušena 2019 — nekreslit). Svislý směr „how dangerous“ jen ztlumeně a bez dat. Animace: značka sjede po ose jistoty ke skupině 1.",
+      "diagram_generator": "mereni",
+      "diagram": "Vodorovná zlatá osa HOW SURE IT CAUSES CANCER se značkami 3, 2B, 2A, 1 (zleva doprava). Ztlumená svislá šipka HOW DANGEROUS? bez stupnice a bez dat, s poznámkou NOT MEASURED BY THE GROUPS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Čtyři obyvatelé skupiny 1 ze scénáře (factcheck S55: solar radiation). Rámeček z S02. Animace: ikony vjedou do rámečku.",
+      "diagram_generator": "mereni",
+      "diagram": "Rámeček skupina1(), uvnitř čtyři ikony stejně velké: sklenice (ALCOHOL, zlatě), cigareta (TOBACCO SMOKE), šunka/klobása (PROCESSED MEAT), slunce (SOLAR RADIATION).",
+      "anim": "animace"
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Stejná JISTOTA ≠ stejné nebezpečí. ŽÁDNÉ váhy (náklon by tvrdil poměr rizika, který scénář neříká).",
+      "diagram_generator": "mereni",
+      "diagram": "Sklenice a cigareta vedle sebe. Mezi nimi znak ≠ s popiskem SAME DANGER? NO. Pod oběma společná zlatá linka LINK TO CANCER: NO LONGER IN DOUBT."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "401 000 ročně (WHO) a ~46 za hodinu (401 000 / 8 766 h = 45,7; factcheck S57). assert 46 teček. Animace: tečky přibývají po obvodu ciferníku během scény.",
+      "diagram_generator": "mereni",
+      "diagram": "Ciferník hodin, po obvodu 46 zlatých teček. Vedle ≈ 400,000 A YEAR (INK) a ≈ 46 EVERY HOUR (zlatě). Malým WHO ESTIMATE.",
+      "anim": "animace",
+      "pause": 1.2
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Otázka k J-křivce. Srdce a sklenice, otazník.",
+      "diagram_generator": "krivka",
+      "diagram": "Sklenice vedle ikony srdce, mezi nimi zlatý otazník. Malým A GLASS A DAY?"
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "MOTIV `graf_j()` S59–S61 na týchž souřadnicích. Osa x BEZ čísel (NONE · LIGHT · MODERATE · HEAVY), osa y RISK OF DYING bez stupnice — scénář čísla neříká. „Tended to live a little longer“ = mělký důlek, ne hluboký. Animace: křivka se kreslí zleva.",
+      "diagram_generator": "krivka",
+      "diagram": "Graf: x NONE, LIGHT, MODERATE, HEAVY; y RISK OF DYING. Křivka ve tvaru J (mírný důlek u LIGHT/MODERATE, pak stoupá). Bod NONE zvýrazněný. Nadpis WHAT STUDIES NOTICED.",
+      "anim": "animace"
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "„Sick quitters“: mezi nepijícími jsou ti, kdo přestali kvůli nemoci (factcheck S60). Animace: tečky ve skupině NONE se rozdělí na NEVER DRANK a QUIT BECAUSE ILL; nemocní zlatě (o nich je řeč).",
+      "diagram_generator": "krivka",
+      "diagram": "Graf z S59 ztlumený; u bodu NONE shluk teček rozdělený na dvě skupiny: NEVER DRANK (INK) a QUIT BECAUSE ILL (zlatě).",
+      "anim": "animace"
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Zhao 2023: 107 studií, ~4,8 mil. lidí, po korekci přínos nejasný (P = .07; factcheck S61). NEJASNÝ ≠ nulový: nová křivka plochá se širokým pásem nejistoty. Stará křivka ztlumená plná. Animace: důlek se vyrovná, pás se objeví.",
+      "diagram_generator": "krivka",
+      "diagram": "Graf z S59: stará J-křivka ztlumená, nová zlatá bez důlku v LIGHT/MODERATE, kolem ní široký průsvitný pás. Popisek 2023 · 107 STUDIES · ~5 MILLION PEOPLE a BENEFIT: NO LONGER CLEAR.",
+      "anim": "animace"
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Uživatel chce kvůli důvěryhodnosti. Dvě oddělené otázky: srdce nad 40 (spor otevřený, GBD 2020) × rakovina (mimo spor). Konec bloku.",
+      "diagram_generator": "krivka",
+      "diagram": "Obraz rozdělený svislou čarou. Vlevo srdce, OVER 40 a STILL DEBATED (INK). Vpravo ikona sklenice s popiskem CANCER: NOT PART OF THAT ARGUMENT (zlatě).",
+      "pause": 2.4
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "„Old story repeats itself“: páteř; značky Eubúla a 1639–1645 ztlumené, zlatý oblouk od 1645 k dnešku.",
+      "diagram_generator": "irsko",
+      "diagram": "Osa nahoře se ztlumenými značkami 4TH CENTURY BC a 1639–1645; zlatý oblouk od 1645 nad osou až k TODAY s popiskem AGAIN."
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Irská varovná etiketa (S.I. 249/2023, factcheck S64), text přesně podle předpisu. Lahev bez značky.",
+      "diagram_generator": "irsko",
+      "diagram": "Silueta lahve, na ní velká etiketa; vedle zvětšený text etikety: THERE IS A DIRECT LINK BETWEEN ALCOHOL AND FATAL CANCERS. Nahoře IRELAND, 2023."
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Odklad (S.I. 423/2025, factcheck S65). Čárkovaně = nenaplněný plán (konvence 4). Výřez osy 2023–2028 pod páteří. Animace: značka START se přesune z MAY 2026 na 2028.",
+      "diagram_generator": "irsko",
+      "diagram": "Osa nahoře, výřez 2023–2029 pod ní: 2023 RULE MADE, čárkovaná značka MAY 2026 (původní start), šipka k zlaté značce 2028. Dole REASON GIVEN: UNCERTAINTY OVER TRADE.",
+      "anim": "animace",
+      "pause": 1.2
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "VÝPLATA PÁTEŘE: tři body na téže ose, kde byla zavedena v S03. Animace: body se rozsvěcují s hlasem.",
+      "diagram_generator": "irsko",
+      "diagram": "Osa nahoře se třemi zlatými značkami a popisky pod nimi: 4TH CENTURY BC — JOKED, 1628 — SAW, TODAY — MEASURED. Pod nimi malé ikony: maska, kniha, graf.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S67",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S67.png",
+      "note": "Emoční beat: pořád zvedáme sklenice. Ruce a sklenice, žádné tváře. Mimo okno závěrečné obrazovky (ověřit zaver_check po TTS). SEED z kontaktního listu 2026-12-07: výchozí seed dal sedící hodovníky bez zvednutých sklenic (funkci nenese), 6702 a 6703 skicovité; 6704 = paže se zvednutými poháry nad stolem, teplé světlo svící.",
+      "prompt": "many hands raising wine glasses and old tankards together above a long candlelit banquet table, glasses meeting in the middle, warm candlelight, no faces",
+      "pause": 1.4,
+      "seed": 6704
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Přípitek = totéž slovo jako po kýchnutí. ZPĚTNÁ VAZBA: dvojice musí být doložená PRO OBĚ situace, ne jen překladem. Nejsilněji doložená je italština: Treccani s.v. salute má přípitek („alla salute!“) i kýchnutí („salute e figli maschi!, a chi starnuta“). Španělské salud je ve factchecku jen z terciárních a novinových zdrojů, proto ne. Čeština „na zdraví“ obojí taky, ale pro anglického diváka je SALUTE čitelnější.",
+      "diagram_generator": "zaver",
+      "diagram": "Dvě dvojice: vlevo sklenice s bublinou SALUTE!, vpravo postava kýchající (ACHOO) a druhá s bublinou SALUTE!. Stejné slovo zlatě v obou bublinách, malým ITALIAN."
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "ZÁVĚREČNÁ OBRAZOVKA: S69–S71 kreslí jen ve SPODNÍ polovině (pod ZAVER_Y), horní polovina prázdná pro dlaždici a kolečko. Dvě sklenice se ťuknou; přání zlatě, obsah sklenic ztlumený = separate question.",
+      "diagram_generator": "zaver",
+      "diagram": "Ve spodní polovině dvě sklenice, které se dotýkají okraji; nad místem dotyku zlatě A WISH, pod sklenicemi ztlumeně WHAT'S IN THE GLASS: A SEPARATE QUESTION.",
+      "pause": 1.2
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Karta ctyri_slova() z S44 — jediná výjimka z pevných souřadnic: posunutá do spodní poloviny (závěrečná obrazovka).",
+      "diagram_generator": "zaver",
+      "diagram": "Karta SUCH · POWER · HATH · CUSTOM (zlatě) ve spodní polovině obrazu. Horní polovina prázdná.",
+      "pause": 2.0
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "Otázka do komentářů, krátce, ve spodní polovině; horní prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Ve spodní polovině ikona komentářové bubliny a dva řádky: STILL DRINKING TO HEALTH? (HEALTH zlatě) a DO YOU REALLY NEED ALCOHOL?"
+    }
+  ]
+}

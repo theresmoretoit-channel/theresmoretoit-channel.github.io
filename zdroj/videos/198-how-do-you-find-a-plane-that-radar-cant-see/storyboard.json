@@ -1,0 +1,733 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE CELÉHO VIDEA (do hlavičky _kit.py): 1) AMBER = o tomhle je řeč, ne „dobré“. 2) CYAN = radiová vlna — vysílaný pulz, svazek, vysílání rozhlasu i signál letadla; SLABÝ odraz = ztlumená cyan. 3) Ztlumené = teď o tom není řeč. 4) ČÁRKOVANĚ = NEDOLOŽENÉ: mýtus o upraveném radaru (S38), fáma o Tamaře (S63), pasivní radar na skutečné misi (S57). Všechno doložené plnou čarou — i to, co CHYBĚLO (rušičky S40), se kreslí jinak než čárkovaně. 5) PÁTEŘ = boční pohled `scena()`: zem ve stálé výšce (~66 % výšky rámu, NAD pásem titulku 83 %), radar vlevo na stálém místě, osa vzdálenosti po zemi 0–200 km (km lineárně, `km_x()`). Výskyt: S01, S04, S06, S07, S09, S14–S16, S28, S35–S37, S66, S69. Výplata v S69: na TÉŽE ose značky 200 / 20 / 13 km. 6) Silueta F-117 z boku `f117()` jen tam, kde jde o skutečný F-117; obecný stealth letoun ve výkladu (S12–S16) NE jako F-117 — poměr 10 000× je ilustrační (factcheck S12). 7) V obraze psát „S-125“, ne „S-125M“ ani „1961“ u varianty (factcheck S03). S01 nese myšlenku, ne atmosféru: radar a letoun na jednom obraze, mezi nimi ticho. Není SDXL (pravidlo první scény). „about twenty to nine“ → ≈ 20:40 (Zelko 2007: 20:40 místního, factcheck S01).",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř `scena()` v noci: zem, vlevo radar (anténa P-18 jako silueta), vysoko nad zemí malá silueta `f117()`. Nahoře vlevo štítek 27 MARCH 1999 · ≈ 20:40 · SERBIA. Mezi radarem a letadlem nic — žádná ozvěna."
+    },
+    {
+      "id": "S02",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S02.png",
+      "note": "Vybráno z kontaktního listu 2026-12-10: [0] F-117 Nighthawk Front (USAF, public domain), celý letoun za letu zepředu nad pouští.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "F-117 Nighthawk in flight",
+        "grade": {
+          "fit": 0.9
+        },
+        "pick": 0
+      }
+    },
+    {
+      "id": "S03",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S03.png",
+      "note": "Vybráno z kontaktního listu 2026-12-10: [4] S-125 vojni muzej (Bělehrad), čtyři dvoustupňové střely s velkými stabilizátory startovacího stupně, tedy S-125, ne S-75 ani S-200.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "S-125 Neva launcher",
+        "grade": {
+          "fit": 0.9
+        },
+        "pick": 4
+      }
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Animace: střela 1 vyletí a mine (ztlumí se), střela 2 vyletí a trefí — časovat na „Two missiles“ a „The second one hit“. Pauza 0,6: S05 příběh dopovídá.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř `scena()`: zdola od baterie dvě dráhy střel k F-117. První dráha ztlumená mine, druhá ambrová končí záblesku u letadla. Žádný text kromě drobného 1 / 2 u drah.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S05",
+      "source": "archive",
+      "effect": "pan_right",
+      "visual": "images/S05.png",
+      "note": "Vybráno z kontaktního listu 2026-12-10: [0] kryt kabiny F-117 v Muzeu letectví v Bělehradě (sestřel 1999). VO mluví o pilotovi, obraz o letadle — nevadí, obojí je týž sestřel.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "F-117 Belgrade museum",
+        "grade": {
+          "fit": 0.9
+        },
+        "pick": 0
+      },
+      "pause": 1.6
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Titulní deska. Rým se S66 — TÝŽ obraz, stejné souřadnice.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř `scena()`, F-117 ztlumený vysoko. Uprostřed nahoře titulní otázka HOW DO YOU FIND A PLANE / THAT RADAR CAN'T SEE?",
+      "pause": 1.4
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "První dílčí odpověď do 1:10 (začni platit): radar ho vidí, jen ne zdaleka. Obraz nesmí tvrdit „neviditelný daleko“ absolutně — ozvěna daleko je slabší, ne nulová; kreslit ji tečkovaně slábnoucí a končící před radarem.",
+      "diagram_generator": "uvod",
+      "diagram": "Páteř `scena()`: tentýž letoun nakreslený dvakrát — daleko (ztlumený, ozvěna k radaru nedojde, FAR: NOTHING) a blízko (ambrový, slabá cyan ozvěna dojde k radaru, NEAR: SEEN)."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Citát je mírně zkrácený (factcheck S08) — v obraze PŘESNĚ znění ze scénáře, ne delší originál. Konec úvodního bloku.",
+      "diagram_generator": "uvod",
+      "diagram": "Citátová deska: “THERE ARE NO INVISIBLE AIRCRAFT. / ONLY LESS VISIBLE ONES.” Pod tím ZOLTÁN DANI, S-125 BATTERY COMMANDER.",
+      "pause": 2.2
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Animace: pulz ven, ozvěna zpět, časovat na „sends out a pulse“ a „listens for the echo“.",
+      "diagram_generator": "ozvena",
+      "diagram": "Páteř: z radaru vyletí cyan pulz (oblouk) k letadlu, od letadla se vrací slabší ozvěna. Štítky PULSE a ECHO.",
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Animace: dvě fáze, tam a zpět, každá řídne s 1/D². Vzorec se objeví až s „fourth power“. assert: exponent 4 = 2 + 2.",
+      "diagram_generator": "ozvena",
+      "diagram": "Pulz se cestou rozšiřuje (soustředné oblouky, tenčí a tmavší), ozvěna se cestou zpět rozšiřuje taky. Dole vzorec ECHO ∝ 1 / DISTANCE⁴ a pod ním 1/D² × 1/D².",
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Krátká scéna, S12 pokračuje.",
+      "diagram_generator": "ozvena",
+      "diagram": "Tentýž vzorec otočený: RANGE ∝ ⁴√ECHO. Šipka „turn it around“ mezi ztlumeným ECHO ∝ 1/D⁴ a ambrovým RANGE ∝ ⁴√ECHO.",
+      "pause": 0.6
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "10 000× je ilustrační, ne RCS F-117 (factcheck S12, notes). assert: 10000**0.25 == 10. S13 navazuje „Not ten thousand…“ → krátká pauza.",
+      "diagram_generator": "ozvena",
+      "diagram": "Dva sloupce: ECHO ÷ 10,000 (ambrový sloupec smrštěný) → RANGE ÷ 10. Obecný letoun, NE silueta F-117.",
+      "pause": 0.5
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Škrt přes nápis vodorovnou čarou, ne křížkem.",
+      "diagram_generator": "ozvena",
+      "diagram": "Tentýž obraz; přeškrtnuté 10,000× NEARER (`text_skrtnuty`), vedle ambrové 10× NEARER."
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Animace: závorka se smrští z 200 na 20 km. Souřadnice osy z `km_x()` — S69 musí sedět na pixel. Letoun bez siluety F-117.",
+      "diagram_generator": "ozvena",
+      "diagram": "Páteř s osou 0–200 km: obyčejný letoun na 200 km se závorkou SEEN AT 200 KM; obecný stealth letoun (ECHO ÷ 10,000) se závorkou SEEN AT 20 KM. Táž osa jako výplata S69.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Hodiny jen poměrem (velký/malý), bez minut — scénář čas nevyčísluje, obraz ho vyčíslit nesmí.",
+      "diagram_generator": "ozvena",
+      "diagram": "Páteř, obě závorky (200 a 20 km) a pod nimi hodiny: velký ciferník u 200 km, malý u 20 km. Nápis DISTANCE = TIME."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "VÝZVA K ODBĚRU za touto scénou (odhad ~1:34). Levý dolní roh (x < 22 %, y > 75 %) PRÁZDNÝ: pod zemí vlevo žádný popisek osy, „0 km“ vynechat. Konec úvodního bloku.",
+      "diagram_generator": "ozvena",
+      "diagram": "Páteř, závorka 20 km a ambrová šipka, která ji tlačí ven: WINNING BACK DISTANCE.",
+      "vyzva": true,
+      "pause": 2.6
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Uvádí blok S17–S25.",
+      "diagram_generator": "stealth",
+      "diagram": "Dvě očíslované karty vedle sebe: 1 SHAPE, 2 COATINGS. Nad nimi WHAT WE'RE UP AGAINST."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Animace: paprsek dopadne, odrazí se pryč, k radaru se nevrátí nic. Úhel dopadu = úhel odrazu (assert). Tatáž geometrie se vrátí v S43 — sdílená funkce v _kit.",
+      "diagram_generator": "stealth",
+      "diagram": "Fasetovaný tvar (F-117 zepředu nebo z boku), cyan paprsek od radaru zleva, odražený nahoru pryč od radaru. Vpravo nahoře malá ikona nakloněného zrcadla se stejným odrazem.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Animace: odraz zeslábne. Nátěr pohltí ČÁST (soak up part), ne všechno — odraz zůstává.",
+      "diagram_generator": "stealth",
+      "diagram": "Tentýž tvar s tenkou vrstvou nátěru; odražený paprsek slabší (ztlumená cyan), část pohlcená ve vrstvě. Štítek COATING.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Pravítko vln `vlna()` v _kit — tatáž měřítka v S20–S25.",
+      "diagram_generator": "vlny",
+      "diagram": "Pravítko vln: krátká sinusovka, štítek A FEW CENTIMETRES (3 cm). Vedle ztlumeně oba triky (SHAPE, COATING) s fajfkou BEST HERE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "",
+      "diagram_generator": "vlny",
+      "diagram": "Tatáž krátká vlna, k ní střela s naváděcím radarem: MISSILE GUIDANCE RADAR.",
+      "pause": 0.6
+    },
+    {
+      "id": "S22",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S22.png",
+      "note": "Vybráno z kontaktního listu 2026-12-10: [3] P-18 air defense radar system-1 — anténní pole Yagi nad nákladním autem, auto dává měřítko prvků (vlna ~2 m). Přesně tenhle typ měla baterie (S32).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "P-18 radar",
+        "grade": {
+          "fit": 0.9
+        },
+        "pick": 3
+      }
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "",
+      "diagram_generator": "vlny",
+      "diagram": "Malá vlna dopadá na velké nakloněné zrcadlo a odrazí se čistě pod úhlem: MIRROR ≫ WAVE. Vedle ztlumeně velká vlna a malé zrcadlo s otazníkem."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Animace: rozkmitání a rozptyl, ambrový paprsek až s „back towards the radar“. Výška ocasu ~ řádová shoda (factcheck S24: F-117 vysoký 3,78 m, plochy menší) — číslo jen u vlny, u ploch SIMILAR SIZE, ať obraz netvrdí, že plocha měří přesně 2 m. Rezonance = rozptyl VŠEMI směry, ne cílený odraz k radaru.",
+      "diagram_generator": "vlny",
+      "diagram": "Svislé ocasní plochy F-117 (do V) vedle dvoumetrové vlny; vlna se štítkem λ ≈ 2 m, plochy jen SIMILAR SIZE (bez čísla). Plochy se rozkmitají a rozptylují cyan do všech směrů, jeden paprsek ambrově zpět k radaru: BACK TO THE RADAR.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "assert: 0.03/4 == 0.0075, 2/4 == 0.5. Konec bloku „dlouhé vlny vidí stealth“.",
+      "diagram_generator": "vlny",
+      "diagram": "Dva řezy nátěrem v měřítku k vlně: λ = 3 cm → λ/4 = 7.5 mm (tenký pruh), λ = 2 m → λ/4 = 50 cm (tlustý blok). Ambrově HALF A METRE OF PAINT.",
+      "pause": 1.2
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "S27 odpovídá „Because…“ → krátká pauza.",
+      "diagram_generator": "vlny",
+      "diagram": "Otázka: WHY DOESN'T EVERYONE USE LONG WAVES?",
+      "pause": 0.6
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Šířka svazku ≈ λ/D (factcheck): u dlouhé vlny širší. Stejná šířka antény v obou kresbách, jinak obraz tvrdí něco jiného.",
+      "diagram_generator": "vlny",
+      "diagram": "Dvě antény stejné šířky: s krátkou vlnou úzký ostrý svazek, s dlouhou vlnou široký rozmazaný. Štítek WIDTH ≈ MANY WAVELENGTHS."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Animace: vějíř se rozevře, ve 25 km se objeví šířka. assert: 2*25*tan(3°) = 2.62 km. Úhel v kresbě zvětšený (6° by na ose 200 km byl neviditelný) — napsat to do generátoru a štítek BEAM 6° musí zůstat.",
+      "diagram_generator": "vlny",
+      "diagram": "Páteř: od radaru vějíř 6°, na 25 km příčná ambrová úsečka > 2.5 KM. Štítek BEAM 6°.",
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "",
+      "diagram_generator": "vlny",
+      "diagram": "Rozmazaná skvrna: SOMETHING IS OUT THERE ✓. Vedle střela se zaměřovačem: STEER A MISSILE ✗."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Teze první půlky. „ONLY CLOSE“ odpovídá S14, krátké vlny stealth vidí, jen z blízka. Konec bloku.",
+      "diagram_generator": "vlny",
+      "diagram": "Tabulka dvou řádků: LONG WAVES — FIND ✓ AIM ✗; SHORT WAVES — FIND: ONLY CLOSE, AIM ✓.",
+      "pause": 2.6
+    },
+    {
+      "id": "S31",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S31.png",
+      "note": "Jediná SDXL scéna: návrat do noci 1999, předěl. Počasí, ne denní doba (overcast, žádné dawn/dusk). Žádná letadla ani střely — model je nezná.",
+      "prompt": "deep night, moonless, dark navy night sky with heavy low clouds, rural Serbian countryside in darkness, low rolling farmland hills barely visible, a distant lattice radar antenna silhouette on a hill against the clouds, a few small warm village lights far away, quiet and empty, no people, no text",
+      "pause": 1.0,
+      "seed": 31003
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Tytéž ikony radarů jako v S34–S36. Ne portrét Daniho (licence).",
+      "diagram_generator": "noc",
+      "diagram": "Rozložení baterie: vlevo P-18 (EARLY WARNING · 2 m WAVES), uprostřed SNR-125 (TARGETING · 3 cm WAVES), vpravo odpalovací zařízení S-125. Nahoře LT COL ZOLTÁN DANI."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Šipka střely míří NA RADAR (cíl = vysílač). „His crew reckoned“ — odhad posádky, štítek bez „ALWAYS“.",
+      "diagram_generator": "noc",
+      "diagram": "Zaměřovací radar se svazkem, stopky > 10 s a nad ním protiradarová střela mířící po svazku na radar.",
+      "pause": 0.6
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Animace: stopa obíhá, body se rozsvěcují postupně, slabé. assert: počet bodů 4 nebo 5.",
+      "diagram_generator": "noc",
+      "diagram": "Kruhový radarový displej (PPI) P-18 s rotující stopou; na poloměru 25 km 4–5 slabých ambrových bodů. Štítek 25 KM.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Animace: úzký svazek se zapíná a vypíná, vždy UVNITŘ vějíře. Úzký svazek kratší dosah než vějíř (stealth vidí jen zblízka).",
+      "diagram_generator": "noc",
+      "diagram": "Páteř: široký ztlumený vějíř P-18 a uvnitř něj úzký cyan svazek SNR-125, který blikne na pár sekund. Štítek A FEW SECONDS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Animace: tři bliknutí svazku, třetí najde. 13 km z `km_x()`, tatáž značka jako v S69.",
+      "diagram_generator": "noc",
+      "diagram": "Páteř: tři pokusy pod sebou nebo po sobě — 1 NOTHING, 2 NOTHING, 3 — FOUND, 13 KM. Ambrová značka 13 km na ose.",
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Animace jako S04 (rým), ale bez výsledku — ten už divák zná.",
+      "diagram_generator": "noc",
+      "diagram": "Páteř: dvě dráhy střel k letadlu na 13 km, druhá vyletí o kus později. Štítek SECONDS APART.",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Čárkovaně = nedoložené (konvence 4). Parafráze, ne citát → žádné uvozovky; obraz nesmí vypadat jako doslovný výrok.",
+      "diagram_generator": "noc",
+      "diagram": "Karta v ČÁRKOVANÉM rámečku, BEZ uvozovek: SECRETLY MODIFIED RADAR? — DANI, 2005: YES.",
+      "pause": 0.6
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Pořadí 2005 nahoře, 2018 dole.",
+      "diagram_generator": "noc",
+      "diagram": "Pod ní karta plnou čarou: DANI, 2018: NO MODIFICATION AT ALL. Karta 2005 se přeškrtne (`text_skrtnuty`).",
+      "pause": 1.0
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "NE čárkovaně — chybějící doprovod je doložený. Jen ŽE chyběl, ne PROČ (notes). S41 začíná „But“ → krátká pauza.",
+      "diagram_generator": "noc",
+      "diagram": "F-117 a vedle něj prázdné místo po doprovodném rušicím letounu (obrys plnou ztlumenou čarou, přes něj ×): NO JAMMING ESCORT.",
+      "pause": 0.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "VÝZVA K ODBĚRU za touto scénou (za hlavní pointou příběhu). Levý dolní roh PRÁZDNÝ — výčet uprostřed, nic pod 75 % výšky vlevo.",
+      "diagram_generator": "noc",
+      "diagram": "Tři řádky s ikonami pod sebou uprostřed: SECONDS OF RADAR · A BATTERY ON THE MOVE · 13 KM AWAY.",
+      "vyzva": true,
+      "vycet": 0.3,
+      "pause": 2.8
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Nová otázka druhé půlky (za pointou musí přijít otázka nová).",
+      "diagram_generator": "bistat",
+      "diagram": "Otázka: WITHOUT ALL OF THAT?",
+      "pause": 1.0
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Rým se S18 — stejná geometrie.",
+      "diagram_generator": "bistat",
+      "diagram": "Tentýž fasetovaný tvar a odraz jako S18 (sdílená funkce), odražený paprsek ambrově: IT GOES SOMEWHERE ELSE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "",
+      "diagram_generator": "bistat",
+      "diagram": "Tentýž obraz, na konci odraženého paprsku přibude přijímač: RECEIVER."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Animace: pulz z TX k letadlu, odraz do strany na RX. Na TX se nevrátí nic.",
+      "diagram_generator": "bistat",
+      "diagram": "Pohled shora: vysílač TX vlevo, přijímač RX daleko vpravo, letoun mezi nimi stranou; odražená vlna dopadne na RX.",
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "S47 začíná „And“ → kratší pauza.",
+      "diagram_generator": "bistat",
+      "diagram": "Dvě schémata vedle sebe: BISTATIC (1 TX + 1 RX) a MULTISTATIC (1 TX + mnoho RX rozesetých).",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "",
+      "diagram_generator": "bistat",
+      "diagram": "TX a RX, mezi nimi ambrová spojnice; otazník na spojnici.",
+      "pause": 0.5
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Animace: letoun přelétne, signál na RX klesne a vrátí se. Dopředný rozptyl — stín je za letadlem ve směru k RX.",
+      "diagram_generator": "bistat",
+      "diagram": "Letoun přelétá spojnici TX–RX, za ním rádiový stín. Vpravo malý graf signálu na RX s poklesem: SHADOW.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "„Outline“ = silueta při pohledu podél spojnice TX–RX, takže natočení letadla ji mění; obraz to nesmí popírat — oba obrysy kreslit ve stejné projekci a popisek FACET ANGLES, ne holé ANGLES. Natočení samo v obraze ani VO není, nepřidávat.",
+      "diagram_generator": "bistat",
+      "diagram": "Dva obrysy letadla ve STEJNÉ projekci (fasetovaný a hladký, stejná silueta) s tímže stínem: OUTLINE ✓ · FACET ANGLES ✗ · PAINT ✗.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Konec bloku.",
+      "diagram_generator": "bistat",
+      "diagram": "Úzký pruh podél spojnice TX–RX: TRIPWIRE. Letoun ho překročil: SOMETHING CROSSED ✓, WHERE EXACTLY? ?",
+      "pause": 2.4
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "",
+      "diagram_generator": "pasivni",
+      "diagram": "Přijímač s anténou, žádný vlastní vysílač (přeškrtnutá ikona vysílání): TRANSMIT NOTHING.",
+      "pause": 0.6
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Animace: kruhy se šíří.",
+      "diagram_generator": "pasivni",
+      "diagram": "Noční krajina: tři stožáry FM, TV, MOBILE, z každého cyan soustředné kruhy přes celé nebe.",
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Animace: obě cesty, ozvěna dorazí později. Funkčně: přijímač srovnává přímý signál s odrazem.",
+      "diagram_generator": "pasivni",
+      "diagram": "Vysílač FM vlevo, letoun, přijímač vpravo; přímá cesta vysílač→přijímač ztlumeně (ORIGINAL), cesta přes letadlo slabá cyan (ECHO). U přijímače COMPARE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Jen FM a TV, ne mobilní sítě (factcheck S54 v0.4). assert: c/100e6 ≈ 3 m, c/790e6 ≈ 0.38 m, c/174e6 ≈ 1.7 m.",
+      "diagram_generator": "pasivni",
+      "diagram": "Tři řádky: BISTATIC ✓ · vlny: FM ≈ 3 m, TV ≈ 0.4–1.7 m vs MISSILE RADAR 3 cm · NOTHING TO AIM AT."
+    },
+    {
+      "id": "S55",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S55.png",
+      "note": "Vybráno z kontaktního listu 2026-12-10: [0] F-35, ILA 2018, Schönefeld (Matti Blume) — skutečně F-35 na ILA 2018, na zemi; VO mluví o odletu, fotka je z téže akce.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "F-35 ILA 2018",
+        "grade": {
+          "fit": 0.9
+        },
+        "pick": 0
+      }
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "",
+      "diagram_generator": "pasivni",
+      "diagram": "F-35 s ikonami: RADAR REFLECTORS FITTED, TRANSPONDER ON."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Čárkovaně = nedoložené (konvence 4). Konec bloku.",
+      "diagram_generator": "pasivni",
+      "diagram": "Stopa stealth letounu na mapě ČÁRKOVANĚ: REAL MISSION — NOT SHOWN IN PUBLIC.",
+      "pause": 2.4
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Šipka/vlny od letadla k přijímači, ne obráceně.",
+      "diagram_generator": "poslech",
+      "diagram": "Letoun a od něj cyan vlny k přijímači na zemi (směr OD letadla): LISTEN TO THE PLANE."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "",
+      "diagram_generator": "poslech",
+      "diagram": "Letoun s rozpisem vysílání: RADIO · DATA LINK · TRANSPONDER · RADAR.",
+      "pause": 0.8
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Animace: kruh signálu roste, stanice se rozsvěcují postupně, pak hyperboly. assert: hyperbola = konstantní rozdíl vzdáleností k ohniskům-stanicím, průsečík = poloha letadla (spočítat, ne nakreslit od oka).",
+      "diagram_generator": "poslech",
+      "diagram": "Pohled shora: letoun vysílá, signál dorazí na tři stanice v různých časech (t₁, t₂, t₃); hyperboly ze dvojic stanic se protnou v letadle.",
+      "anim": "animace"
+    },
+    {
+      "id": "S61",
+      "source": "archive",
+      "effect": "pan_left",
+      "visual": "images/S61.png",
+      "note": "Vybráno z kontaktního listu 2026-12-10: [1] KRTP-86 Tamara, VTM Lešany — pasivní systém z Tesly Pardubice. VERA-NG má na Commons jen modely ve vitríně z ILA 2012, proto Tamara.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Tamara passive sensor",
+        "grade": {
+          "fit": 0.9
+        },
+        "pick": 1
+      }
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Šipky začínají v Pardubicích. S63 začíná „And“ → kratší pauza.",
+      "diagram_generator": "poslech",
+      "diagram": "Mapa: z Pardubic šipka do Číny přeškrtnutá (BLOCKED, 2004), šipka do USA: BOUGHT ONE TO TEST.",
+      "pause": 0.6
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Čárkovaně = nedoložené (konvence 4).",
+      "diagram_generator": "poslech",
+      "diagram": "Karta v ČÁRKOVANÉM rámečku: RUMOUR: TAMARA HELPED DOWN THE F-117.",
+      "pause": 0.6
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Rým s S59 — stejný rozpis, aby bylo vidět, co chybí.",
+      "diagram_generator": "poslech",
+      "diagram": "F-117 s rozpisem jako S59: RADAR: NONE, ostatní ztlumené QUIET. Karta s fámou přeškrtnutá."
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Animace: zbytkové vlny zmizí. Konec bloku.",
+      "diagram_generator": "poslech",
+      "diagram": "F-117, kolem něj vlny zhasnou: SILENCE.",
+      "anim": "animace",
+      "pause": 2.6
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Stejný obraz jako S06 na pixel.",
+      "diagram_generator": "zaver",
+      "diagram": "Rým se S06: TÁŽ titulní deska HOW DO YOU FIND A PLANE / THAT RADAR CAN'T SEE?",
+      "pause": 1.0
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Ikony tytéž jako v blocích (vlna, RX, stožár, letoun s vlnami).",
+      "diagram_generator": "zaver",
+      "diagram": "Čtyři ikony v řadě: LONG WAVES · RECEIVERS ELSEWHERE · BROADCASTS · THE PLANE'S OWN VOICE.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "",
+      "diagram_generator": "zaver",
+      "diagram": "Pod každou ikonou z S67: THERE ✓ (rozmazaná skvrna). Nad tím jeden zaměřovací kříž s otazníkem: A HIT?",
+      "pause": 1.4
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Souřadnice `km_x()` shodné s S14 a S36 (assert). Závěrečná obrazovka: horní polovina volná, popisky jen v pásu nad zemí ve spodní půlce, nic pod pásem titulku.",
+      "diagram_generator": "zaver",
+      "diagram": "VÝPLATA PÁTEŘE: táž osa 0–200 km jako S14, značky 200 KM (ordinary jet), 20 KM (stealth), ambrově 13 KM — THAT NIGHT. Horní polovina obrazu prázdná.",
+      "pause": 1.6
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Závěrečná obrazovka: horní polovina volná (dlaždice + kolečko).",
+      "diagram_generator": "zaver",
+      "diagram": "Otázka v dolní polovině: IF STEALTH ONLY BUYS DISTANCE AND TIME, / IS IT STILL WORTH WHAT IT COSTS? Nahoře prázdno.",
+      "pause": 2.0
+    }
+  ]
+}

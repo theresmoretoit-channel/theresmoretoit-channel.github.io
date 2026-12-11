@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (179)
+### Videos (180)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -195,3 +195,4 @@ Videos about questions that sound simple until you look closer.
 - [How Close Is AI to Breaking the Internet's Encryption?](https://theresmoretoit-channel.github.io/videos/how-close-is-ai-to-breaking-the-internets-encryption/)
 - [Why Is Light Faster in a Hollow Cable?](https://theresmoretoit-channel.github.io/videos/why-is-light-faster-in-a-hollow-cable/)
 - [What Would It Take to Run Time Backwards?](https://theresmoretoit-channel.github.io/videos/why-does-time-only-move-forward/)
+- [How Do You Find a Plane That Radar Can't See?](https://theresmoretoit-channel.github.io/videos/how-do-you-find-a-plane-that-radar-cant-see/)
