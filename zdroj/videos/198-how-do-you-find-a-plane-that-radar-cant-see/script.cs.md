@@ -51,31 +51,31 @@ dostanete zvláštní pravidlo.
 
 <!-- S12 -->
 Zeslabte ozvěnu letadla
-10 000krát
+desettisíckrát
 a radar ho pořád uvidí...
-z desetiny té vzdálenosti.
+z desetinové vzdálenosti.
 
 <!-- S13 -->
-Ne 10 000krát blíž.
+Ne desettisíckrát blíž.
 Desetkrát.
 
 <!-- S14 -->
 Radar, který běžný proudový letoun zachytí
-na 200 kilometrů,
-by tohle letadlo zachytil na 20.
+na dvě stě kilometrů,
+by tohle letadlo zachytil na dvacet.
 
 <!-- S15 -->
 Stealth tedy letadlo neviditelným nedělá.
-Kupuje mu odstup.
-A odstup je čas.
+Získává vzdálenost.
+A vzdálenost je čas.
 
 <!-- S16 -->
 Každý způsob, jak najít letoun stealth,
 je způsob, jak si zpátky vybojovat
-kus toho odstupu.
+kus té vzdálenosti.
 
 <!-- S17 -->
-Nejdřív: proti čemu vlastně stojíme.
+Nejdřív k tomu, co vlastně překonáváme.
 Letoun stealth dělá dvě věci.
 
 <!-- S18 -->
@@ -130,12 +130,12 @@ Proč je prostě nepoužívají všichni?
 <!-- S27 -->
 Protože dlouhé vlny vidí rozmazaně.
 Aby anténa viděla ostře, musí být
-mnohonásobně širší než vlnová délka.
+široká mnoho vlnových délek.
 
 <!-- S28 -->
 Jeden běžný radar s dlouhými vlnami
-měl paprsek široký 6 stupňů.
-Na vzdálenost 25 kilometrů
+měl paprsek široký šest stupňů.
+Ve vzdálenosti pětadvaceti kilometrů
 je to šmouha široká víc než
 dva a půl kilometru.
 
@@ -166,14 +166,14 @@ s třícentimetrovými vlnami.
 Zapnout zaměřovací radar
 bylo nebezpečné.
 Jeho lidé odhadovali, že kdyby vysílal
-déle než 10 sekund,
+déle než deset sekund,
 skoro jistě by si přivolal
 protiradarovou střelu.
 
 <!-- S34 -->
 Hledání proto obstaral radar s dlouhými vlnami.
 Čtyři nebo pět slabých ozvěn,
-asi 25 kilometrů daleko.
+asi pětadvacet kilometrů daleko.
 
 <!-- S35 -->
 Pak se zaměřovací radar zapínal
@@ -185,7 +185,7 @@ ukázal.
 Při prvním hledání nenašli nic.
 Při druhém taky ne.
 Při třetím tam byl.
-13 kilometrů daleko.
+Třináct kilometrů daleko.
 
 <!-- S37 -->
 Dvě rakety,
@@ -213,7 +213,7 @@ rušicích letounů.
 Ale podívejte se, co všechno to vyžadovalo.
 Radar vždy jen na pár sekund.
 Baterii, která se pořád přesouvala.
-A letadlo jen 13 kilometrů daleko.
+A letadlo jen třináct kilometrů daleko.
 
 <!-- S42 -->
 Dá se letoun stealth najít
@@ -282,7 +282,7 @@ a spočítat, odkud přišly.
 <!-- S54 -->
 To je pasivní radar.
 Je ze své podstaty bistatický.
-Rozhlas FM a televize vysílají na vlnách
+Rozhlas a televize vysílají na vlnách
 mnohem delších než naváděcí radary.
 A nepříteli nedává
 nic, na co by mohl zamířit.
@@ -329,7 +329,7 @@ v České republice.
 Nejdřív Tamara, pak VERA.
 
 <!-- S62 -->
-V roce 2004, na nátlak Washingtonu,
+V roce 2004, po tlaku z Washingtonu,
 česká vláda zablokovala
 prodej systému VERA do Číny.
 Spojené státy si pak jeden koupily,
@@ -370,13 +370,13 @@ Ale udělat z rozmazaného
 to je to těžké.
 
 <!-- S69 -->
-Stealth nikdy neznamenal neviditelnost.
+Stealth nikdy nebyl neviditelnost.
 Je to souboj o vzdálenost a čas...
 a té noci nad Srbskem
-bylo 13 kilometrů dost blízko.
+bylo třináct kilometrů dost blízko.
 
 <!-- S70 -->
 Takže otázka pro vás.
-Když stealth kupuje jen odstup a čas,
+Když stealth získává jen vzdálenost a čas,
 stojí pořád za to, co stojí?
 Napište mi to do komentářů.

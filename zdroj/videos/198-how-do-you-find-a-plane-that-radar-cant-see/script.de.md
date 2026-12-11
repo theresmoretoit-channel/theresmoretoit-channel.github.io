@@ -1,6 +1,6 @@
 <!-- S01 -->
 Am 27. März 1999,
-gegen 20:40 Uhr abends,
+gegen zwanzig vor neun am Abend,
 flog eine amerikanische F-117 über Serbien.
 
 <!-- S02 -->
@@ -35,7 +35,7 @@ sagte es Jahre später so:
 Nur weniger sichtbare.“
 
 <!-- S09 -->
-Um wie viel weniger?
+Wie viel weniger sichtbar?
 Ein Radar sendet einen Impuls aus
 und horcht auf das Echo.
 
@@ -51,18 +51,18 @@ erhält man eine seltsame Regel.
 
 <!-- S12 -->
 Machen Sie das Echo eines Flugzeugs
-10.000-mal schwächer,
+zehntausendmal schwächer,
 und das Radar sieht es immer noch...
 aus einem Zehntel der Entfernung.
 
 <!-- S13 -->
-Nicht 10.000-mal näher.
+Nicht zehntausendmal näher.
 Zehnmal.
 
 <!-- S14 -->
 Ein Radar, das einen gewöhnlichen Jet
-auf 200 Kilometer erfasst,
-würde dieses Flugzeug auf 20 erfassen.
+auf zweihundert Kilometer erfasst,
+würde dieses Flugzeug auf zwanzig erfassen.
 
 <!-- S15 -->
 Tarnkappentechnik macht ein Flugzeug also nicht unsichtbar.
@@ -95,20 +95,20 @@ nur wenige Zentimeter lang.
 
 <!-- S21 -->
 Und genau diese Art von Radar
-lenkt Raketen ins Ziel.
+lenkt Raketen.
 
 <!-- S22 -->
 Aber Radarwellen müssen nicht kurz sein.
 Manche Frühwarnradare nutzen Wellen
-von etwa 2 Metern Länge.
+von etwa zwei Metern Länge.
 
 <!-- S23 -->
 Ein gekippter Spiegel funktioniert nur,
 wenn er viel größer ist als die Welle.
 
 <!-- S24 -->
-Eine 2-Meter-Welle ist etwa so groß
-wie die Seitenleitwerke eines Tarnkappenflugzeugs.
+Eine Zwei-Meter-Welle ist etwa so groß
+wie die Leitwerke eines Tarnkappenflugzeugs.
 Bei dieser Größe verhalten sich die Leitwerke nicht mehr
 wie Spiegel.
 Sie schwingen mit der Welle mit,
@@ -120,8 +120,8 @@ auch zurück zum Radar.
 Und die Beschichtungen?
 Ein klassischer Absorber muss etwa
 eine Viertelwellenlänge dick sein.
-Bei einer 2-Meter-Welle
-ist das ein halber Meter Farbe.
+Bei einer Zwei-Meter-Welle
+sind das fünfzig Zentimeter Farbe.
 
 <!-- S26 -->
 Lange Wellen können Tarnkappenflugzeuge also sehen.
@@ -134,10 +134,10 @@ viele Wellenlängen breit sein.
 
 <!-- S28 -->
 Ein verbreitetes Radar mit langen Wellen
-hatte einen 6 Grad breiten Strahl.
-In 25 Kilometern Entfernung
+hatte einen sechs Grad breiten Strahl.
+In fünfundzwanzig Kilometern Entfernung
 ist das ein Fleck von mehr als
-2,5 Kilometern Breite.
+zweieinhalb Kilometern Breite.
 
 <!-- S29 -->
 Gut genug, um zu sagen:
@@ -158,34 +158,34 @@ Die Batterie befehligte
 Oberstleutnant Zoltán Dani.
 Er hatte beide Arten von Radar:
 ein Frühwarnradar
-mit 2-Meter-Wellen
+mit Zwei-Meter-Wellen
 und ein Feuerleitradar
-mit 3-Zentimeter-Wellen.
+mit Drei-Zentimeter-Wellen.
 
 <!-- S33 -->
 Das Feuerleitradar einzuschalten
 war gefährlich.
-Seine Mannschaft rechnete damit: Wer länger
-als 10 Sekunden sendete,
+Seine Leute schätzten: Wer länger
+als zehn Sekunden sendete,
 würde fast sicher
 eine Antiradarrakete anlocken.
 
 <!-- S34 -->
-Das Finden übernahm also das Meterwellenradar.
+Also übernahm das Radar mit den langen Wellen die Suche.
 Vier oder fünf schwache Echos,
-etwa 25 Kilometer entfernt.
+etwa fünfundzwanzig Kilometer entfernt.
 
 <!-- S35 -->
 Dann wurde das Feuerleitradar eingeschaltet,
 immer nur für ein paar Sekunden,
-und nur dorthin gerichtet, wohin das Meterwellenradar
+und nur dorthin gerichtet, wohin das Langwellenradar
 gewiesen hatte.
 
 <!-- S36 -->
 Bei der ersten Suche: nichts.
 Bei der zweiten auch nicht.
 Bei der dritten war es da.
-13 Kilometer entfernt.
+Dreizehn Kilometer entfernt.
 
 <!-- S37 -->
 Zwei Raketen,
@@ -193,8 +193,8 @@ im Abstand von wenigen Sekunden gestartet.
 
 <!-- S38 -->
 Jahrelang hieß es,
-Dani habe heimlich sein altes Radar
-umgebaut, damit es Tarnkappenflugzeuge sieht.
+Dani habe heimlich
+sein altes Radar umgebaut, damit es Tarnkappenflugzeuge erkennt.
 Das sagte er 2005 sogar selbst.
 
 <!-- S39 -->
@@ -204,7 +204,7 @@ Die normale Frequenz des Radars
 habe gereicht.
 
 <!-- S40 -->
-Ihm halfen auch andere Dinge.
+Anderes half ihm.
 In jener Nacht flogen die F-117
 ohne ihre übliche Eskorte
 aus Störflugzeugen.
@@ -213,7 +213,7 @@ aus Störflugzeugen.
 Aber sehen Sie, was dafür nötig war.
 Radar immer nur für Sekunden.
 Eine Batterie, die ständig den Standort wechselte.
-Und ein Flugzeug nur 13 Kilometer entfernt.
+Und ein Flugzeug nur dreizehn Kilometer entfernt.
 
 <!-- S42 -->
 Kann man ein Tarnkappenflugzeug finden,
@@ -226,7 +226,7 @@ die Radarwelle nicht.
 Es wirft sie woandershin.
 
 <!-- S44 -->
-Also stellen Sie einen Empfänger woandershin.
+Also stellen Sie den Empfänger woandershin.
 
 <!-- S45 -->
 Rücken Sie den Empfänger weg
@@ -260,8 +260,8 @@ Der Haken: Es funktioniert nur
 in einem schmalen Streifen
 direkt zwischen den beiden Stationen.
 Es ist ein Stolperdraht.
-Er verrät Ihnen, dass etwas ihn ausgelöst hat,
-aber nicht, wo genau es ist.
+Er sagt Ihnen, dass etwas ihn überquert hat,
+aber nicht genau, wo es ist.
 
 <!-- S51 -->
 Es gibt eine noch seltsamere Möglichkeit.
@@ -282,15 +282,15 @@ und berechnen, woher sie kamen.
 <!-- S54 -->
 Das ist Passivradar.
 Es ist von Natur aus bistatisch.
-UKW-Radio und Fernsehen nutzen Wellen,
-die viel länger sind als die von Raketenradaren.
+UKW und Fernsehen senden auf Wellen,
+die viel länger sind als bei Raketenradaren.
 Und es bietet dem Gegner
 nichts, worauf er zielen könnte.
 
 <!-- S55 -->
 2018 gab eine deutsche Firma an,
 ihr Passivradar habe zwei F-35 verfolgt,
-als sie von einer Luftfahrtmesse in Berlin abflogen.
+als sie von einer Luftfahrtausstellung in Berlin abflogen.
 
 <!-- S56 -->
 Lockheed Martin entgegnete,
@@ -301,7 +301,7 @@ damit man sie sieht.
 
 <!-- S57 -->
 Ob Passivradar ein Tarnkappenflugzeug
-bei einem echten Einsatz verfolgen kann,
+auf einem echten Einsatz verfolgen kann,
 wurde nie öffentlich gezeigt.
 
 <!-- S58 -->
@@ -341,7 +341,7 @@ eine tschechische Tamara habe geholfen,
 1999 die F-117 abzuschießen.
 
 <!-- S64 -->
-Das war gar nicht möglich.
+Das war unmöglich.
 Die F-117 hatte überhaupt kein Radar,
 und im Einsatz hielt sie alles andere
 so still wie möglich.
@@ -371,9 +371,9 @@ ist der schwierige Teil.
 
 <!-- S69 -->
 Tarnkappentechnik war nie Unsichtbarkeit.
-Sie ist ein Wettlauf um Entfernung und Zeit...
+Es ist ein Wettlauf um Entfernung und Zeit...
 und in jener Nacht über Serbien
-waren 13 Kilometer nah genug.
+waren dreizehn Kilometer nah genug.
 
 <!-- S70 -->
 Deshalb eine Frage an Sie.

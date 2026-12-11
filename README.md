@@ -177,6 +177,7 @@ Videos about questions that sound simple until you look closer.
 - [Why Aren't Planes Faster Than in the 1970s?](https://theresmoretoit-channel.github.io/videos/why-arent-planes-faster-than-in-the-1970s/)
 - [Why Do Hospitals Still Use Pagers?](https://theresmoretoit-channel.github.io/videos/why-do-hospitals-still-use-pagers/)
 - [Where Did the First Life Come From?](https://theresmoretoit-channel.github.io/videos/where-did-the-first-life-come-from/)
+- [Why Does America Use 120 Volts?](https://theresmoretoit-channel.github.io/videos/why-does-america-use-120-volts/)
 - [How Would We Know If World War III Had Already Begun?](https://theresmoretoit-channel.github.io/videos/how-would-we-know-if-world-war-iii-had-begun/)
 - [What Happens When Lightning Hits a Plane?](https://theresmoretoit-channel.github.io/videos/what-happens-when-lightning-hits-a-plane/)
 - [How Does Lightning Actually Work?](https://theresmoretoit-channel.github.io/videos/how-does-lightning-actually-work/)
@@ -195,4 +196,3 @@ Videos about questions that sound simple until you look closer.
 - [How Close Is AI to Breaking the Internet's Encryption?](https://theresmoretoit-channel.github.io/videos/how-close-is-ai-to-breaking-the-internets-encryption/)
 - [Why Is Light Faster in a Hollow Cable?](https://theresmoretoit-channel.github.io/videos/why-is-light-faster-in-a-hollow-cable/)
 - [What Would It Take to Run Time Backwards?](https://theresmoretoit-channel.github.io/videos/why-does-time-only-move-forward/)
-- [How Do You Find a Plane That Radar Can't See?](https://theresmoretoit-channel.github.io/videos/how-do-you-find-a-plane-that-radar-cant-see/)
