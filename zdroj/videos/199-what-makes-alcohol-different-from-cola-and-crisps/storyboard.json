@@ -1,0 +1,631 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py): 1) AMBER = o tomhle předmětu je teď řeč, ne „dobré/špatné“. 2) Ztlumené = teď se neřeší. 3) ČÁRKOVANĚ = hypotéza / výklad (stomach, drunken monkey), plně = změřeno. 4) Žádný žebříček: předměty se NIKDY neřadí podle škodlivosti, pořadí na stole je pevné a jen kompoziční. 5) Dvoje hodiny alkoholu (S54–S55) = dva ciferníky, pomalý MUTED a rychlý AMBER. První scéna nese myšlenku (celý stůl), ne atmosféru — žádné SDXL.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); všechno v INK, bez zvýraznění. Nadpis FRIDAY EVENING."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S02.png",
+      "note": "Tělo to zpracuje všechno naráz — šipky souběžně, stejně silné (žádné pořadí).",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); pod stolem tenká silueta těla (obrys), od každého předmětu vede tenká šipka do těla."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S03.png",
+      "note": "„Most effects faded, but something left behind“ — tečky jsou malé, ne alarmující.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž kompozice; šipky ztlumené, ale u každého předmětu zůstane malá ambrová tečka uvnitř siluety (něco zůstalo). Nápis vpravo nahoře TOMORROW MORNING."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Otázka videa. Konec háčku.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); nad stolem dvě otázky: WHAT MAKES THEM HARMFUL? a menší, ambrově: WHAT MAKES ALCOHOL DIFFERENT?",
+      "pause": 1.6
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S05.png",
+      "note": "Limit = 10 % energie při 2 000 kcal (factcheck S05). Žádné logo, plechovka čistě červená bez nápisu.",
+      "diagram_generator": "stul",
+      "diagram": "Zoom na předmět: plechovka COLA (bez potisku značky) vlevo, vpravo sloupec 35 g sugar a pruh denního limitu 50 g s vyplněnými 70 %. Popisek WHO DAILY LIMIT (ADULT)."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S06.png",
+      "note": "Data v obraze od začátku (prázdné osy = rozbitý graf, zpětná vazba). Křivka schematická, bez stupnice mmol/l.",
+      "diagram_generator": "stul",
+      "diagram": "Křivka glukózy v čase 0–2 h: vrchol ve 30 min (+⅓ a víc), návrat na výchozí hodnotu kolem 2 h. Ikonka slinivky a šipka INSULIN u vrcholu. Osa vyplněná od prvního snímku.",
+      "pause": 0.5
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Tloušťky šipek odpovídají factchecku (≈41 % glukóza, <1 % přímo na tuk) — tenká šipka k tuku nesmí vypadat jako hlavní cesta.",
+      "diagram_generator": "stul",
+      "diagram": "Rozdělení cukru na půl: GLUCOSE | FRUCTOSE. Z fruktózy šipka do GUT + LIVER, z ní tlustá šipka SOME → GLUCOSE a velmi tenká ONLY A SMALL FRACTION → FAT.",
+      "pause": 0.5
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Paradox „salt bomb“ obrazem: malá hromádka vedle limitu.",
+      "diagram_generator": "stul",
+      "diagram": "Sáček CRISPS (bez značky) a vedle lžička s hromádkou 0,3 g soli proti velké lžíci 5 g (limit WHO). Ledvina s malou šipkou ven."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S09.png",
+      "note": "Ocas křivky ZŮSTÁVÁ zvýšený — „for hours“. Bez čísel mmol/l.",
+      "diagram_generator": "stul",
+      "diagram": "Talíř CHIPS a křivka tuku v krvi 0–8 h s vrcholem ~3–4 h (označeno 3–4 H), plochý pomalý ocas."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S10.png",
+      "note": "Metabolismus jen jednou větou (175); proto žádné ADH/ALDH.",
+      "diagram_generator": "stul",
+      "diagram": "PINT a vedle ní 18 g ALCOHOL. Silueta jater; ostatní předměty na pozadí ztlumené se šipkou „WAIT“ (játra dávají alkoholu přednost). Hodiny 2–2½ H.",
+      "pause": 0.5
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S11.png",
+      "note": "„That's a difference we'll come back to.“ — hodinky jsou ten motiv, vrátí se v S54.",
+      "diagram_generator": "stul",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); PINT ambrově, ostatní ztlumené; nad pintou malé ambrové hodinky (předznamenání „dvou hodin“ ze S54).",
+      "pause": 1.0
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S12.png",
+      "note": "CO→hemoglobin, ne „na krvinky“ (factcheck S12).",
+      "diagram_generator": "stul",
+      "diagram": "CIGARETTE v popelníku, z kouře šipka na červenou krvinku s molekulou CO na hemoglobinu místo O2. Dole křivka CO s poločasem ~4–5 h, ráno skoro nula."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Konec bloku stolu. Výčet *Sugar. Salt. Fat. Alcohol. Smoke.* → `vycet`. VÝZVA K ODBĚRU ZA TOUTO SCÉNOU, pokud konec řeči padne do 1:30–2:15 (ověřit po TTS; jinak přesunout na S11). Levý dolní roh (x<22 %, y>75 %) PRÁZDNÝ → nápis DEALING ≠ UNDOING vystředit a výš.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); pod každým předmětem jeho systém: PANCREAS/LIVER, KIDNEYS, BLOOD FATS, LIVER, BLOOD. Dole nápis DEALING ≠ UNDOING.",
+      "pause": 2.4,
+      "vycet": 0.3,
+      "vyzva": true
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S14.png",
+      "note": "Ručička se kývá, ale drží pásmo = stabilita, ne nehybnost.",
+      "diagram_generator": "telo",
+      "diagram": "Homeostáze: silueta těla, uvnitř ručička na stupnici, která se kolem středu kývá a drží v pásmu; zvenku šipky (jídlo, kouř, teplo). Nápis HOMEOSTASIS.",
+      "pause": 0.5
+    },
+    {
+      "id": "S15",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S15.png",
+      "note": "„Our bodies weren't shaped in a world of clean water“ — předěl k evoluci a zároveň předzvěst historie s vodou. Šedá obloha, ne denní doba (dawn/dusk dávají zlato).",
+      "prompt": "an old village well with a wooden bucket beside a muddy lane, flat grey overcast sky, no sun, simple cottages in the distance, quiet and ordinary, no people",
+      "pause": 0.5
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "„began spending more time on the ground“ — Carrigan 2015.",
+      "diagram_generator": "evoluce",
+      "diagram": "Časová osa 10 MILLION YEARS AGO → TODAY; na začátku strom a pod ním na zemi spadlé ovoce s bublinkami kvašení. Postavička předka slézá ze stromu.",
+      "pause": 0.5
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S17.png",
+      "note": "Bez „40×“ (jen sekundární zdroj). Mutace = jeden bod, ne řetěz.",
+      "diagram_generator": "evoluce",
+      "diagram": "Táž osa; u 10 MYA enzym ADH4 jako tvar s malým přepínačem (jedna mutace) a šipka FAR BETTER AT BREAKING DOWN ALCOHOL."
+    },
+    {
+      "id": "S18",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S18.png",
+      "note": "Staženo 2026-12-12 pod dotazem „chimpanzee eating in tree“, pick 2: Commons pořadí přeházel a vrátil „Young chimpanzee eating“ (Warren Garst, CC BY-SA 4.0) místo zapsaného „…in tree“. OVĚŘENO OKEM: mládě jí na zemi mezi spadaným listím — funkci nese (ovoce kvasí na zemi). Doklad je .orig + SHA-256, ne pick. Sken diapozitivu má černý rámeček, ponecháno. Fotka → smí se hýbat.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "chimpanzee eating in tree",
+        "pick": 2,
+        "grade": {
+          "fit": 0.9
+        }
+      },
+      "pause": 0.4
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S19.png",
+      "note": "Pointa dávky a rychlosti; čísla z factchecku (Maro 2025: 4,5 kg ovoce). Žádné hodnocení, jen tvar expozice.",
+      "diagram_generator": "evoluce",
+      "diagram": "Srovnání dvou sloupců: vlevo hromada ovoce 4.5 KG / WHOLE DAY → 14 G; vpravo jedna pinta / HALF AN HOUR → 18 G. Stejná látka, osa času pod nimi ukazuje rozprostření vs. špička."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "„First clue“ — motiv se vrátí v S56 (HOW MUCH · HOW OFTEN · FOR HOW LONG) na týchž souřadnicích.",
+      "diagram_generator": "evoluce",
+      "diagram": "Tři slova ve sloupci: HOW MUCH · HOW FAST · HOW OFTEN (AMBER).",
+      "pause": 2.4
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Předěl k historii. „Better of two bad options“ — váhy jen mírně vychýlené, žádný triumf.",
+      "diagram_generator": "historie",
+      "diagram": "Váhy: dvě misky, na jedné BAD WATER, na druhé ALE; obě ztlumené, ne vítěz.",
+      "pause": 0.5
+    },
+    {
+      "id": "S22",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S22.png",
+      "note": "Mýtus, který se chystáme vyvrátit — atmosféra, ne doklad. Bez lidí (opilí v negativu).",
+      "prompt": "interior of a small medieval English alehouse, wooden benches, clay and wooden cups, a barrel, a small window with flat grey daylight, calm, empty of people"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Vodovod = Great Conduit (prameny 1237). „Myth“ škrtáme jen u bahnité vody, ne celý nápis.",
+      "diagram_generator": "historie",
+      "diagram": "Středověké město schematicky: studna s nápisem CLEAR WELL (AMBER) a bahnitá cisterna MUDDY CISTERN (ztlumená, přeškrtnutá), od pramene potrubí do kašny ve městě, popisek CONDUIT."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Rukopis na Commons nedohledán (Cotton Tiberius A III) → kresba. Jméno Ælfric jen v obraze, ne ve VO.",
+      "diagram_generator": "historie",
+      "diagram": "Pergamenová karta s citací ze školní knihy: Q: WHAT DO YOU DRINK? A: ALE IF I HAVE ANY, OR WATER IF I HAVE NO ALE. Drobně dole: Ælfric's Colloquy, c. 1000.",
+      "pause": 0.6
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "„Partly because it was food“ — kalorie největší, ale ne jediné.",
+      "diagram_generator": "historie",
+      "diagram": "Korbel ALE s rozpadem: CALORIES (AMBER) a menší TASTE; vedle postava s cepem/kosou (těžká práce)."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S26.png",
+      "note": "Bez chmele (středověké ale bývalo nechmelené, factcheck v0.5).",
+      "diagram_generator": "historie",
+      "diagram": "Tři bariéry jako tři ploty před bakterií: HEAT, ACIDITY, ALCOHOL (třetí AMBER).",
+      "pause": 0.6
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S27.png",
+      "note": "Çobo 2023: nealko pivo s doplněným ethanolem na 3,2 %. Tečky = počet, ne druh.",
+      "diagram_generator": "historie",
+      "diagram": "Dvě lahve vedle sebe: ALCOHOL-FREE (<0.5 %) s množícími se tečkami bakterií; +3 % ALCOHOL beze změny.",
+      "pause": 2.2
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Uživatel 2026-12-12: „co znázorňuje ta mapa?“ — holý archivní snímek to neřekl. Teď výřez kolem pumpy z Snowovy mapy (archive-raw/S28.orig, PD) převedený do palety (art/snow-mapa.png, viz art/PUVOD.md), ambrový kruh kolem pumpy a legenda: každá čárka = jedno úmrtí. Atribuce v sources.json/CREDITS zůstává, snímek ve videu je.",
+      "diagram_generator": "snow",
+      "diagram": "Výřez Snowovy mapy (Broad Street, pumpa uprostřed, čárky úmrtí), kruh kolem pumpy PUMP, legenda ▬ = ONE DEATH, titulek JOHN SNOW’S MAP · 1854."
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Schéma podle Snowovy mapy, pivovar „near the pump“ (č. 50 vs pumpa u č. 40), NE přímo vedle.",
+      "diagram_generator": "snow",
+      "diagram": "PÁTEŘ BLOKU `ulice()`: schéma Broad Street, pumpa (AMBER kroužek) a o kus dál budova BREWERY (70+ WORKERS), zatím bez výsledku; potom NONE SERIOUSLY ILL."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "„the owner believed“ → výrok majitele v uvozovkách, ne fakt: popisek „OWNER: NO WATER AT ALL“.",
+      "diagram_generator": "snow",
+      "diagram": "Táž `ulice()`; v pivovaru korbel s nápisem DAILY BEER ALLOWANCE a citace v uvozovkách OWNER: “NO WATER AT ALL”. Šipka od pumpy k pivovaru chybí.",
+      "pause": 0.6
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S31.png",
+      "note": "Plná šipka = doloženo (Snow: tubs supplied from the pump).",
+      "diagram_generator": "snow",
+      "diagram": "Táž `ulice()`; o pár domů od pumpy FACTORY se dvěma kádemi, plná šipka od pumpy do kádí. Popisek 18 DIED."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "„So was it the beer?“ — bez odpovědi Snowa, jen fakt o studni.",
+      "diagram_generator": "snow",
+      "diagram": "Táž `ulice()`; v pivovaru se rozsvítí DEEP WELL (AMBER), otazník u korbele.",
+      "pause": 0.6
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Bez zmínky o pivu (factcheck S33: Snow o pivu v chudobinci nepíše).",
+      "diagram_generator": "snow",
+      "diagram": "Táž `ulice()` oddálená; kus dál WORKHOUSE s vlastní studnou: OWN WELL · 535 PEOPLE · 5 DIED."
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S34.png",
+      "note": "Pointa bloku. Pivo i studna jsou dvě cesty k témuž (rovnocenně, stejně velké).",
+      "diagram_generator": "snow",
+      "diagram": "Táž `ulice()`: kolem pumpy ambrový kruh; budovy, které z pumpy nepily (BREWERY, WORKHOUSE), mají INK fajfku a pod sebou BEER resp. WELL. Nápis STAYING AWAY FROM THE PUMP.",
+      "pause": 1.8
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Přechod k čaji; krátké.",
+      "diagram_generator": "historie",
+      "diagram": "Šálek čaje na tmavém pozadí a nápis ON A LARGE SCALE."
+    },
+    {
+      "id": "S36",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S36.png",
+      "note": "Z --search 2026-12-10: [0] „The Tea Garden“, George Morland (PD, c. 1790 — po snížení daně 1784). Dotaz zúžen na autora. Daňová čísla (119 % → 12,5 %) padnou ve VO; když je potřeba, přidat v S37. Obraz → pomalý pohyb smí.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Morland tea garden",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Antman 2023: 25 % vs 7 % (pracovní verze) — čísla do obrazu NE, jen tvar, ať se nehádá s publikovanou verzí.",
+      "diagram_generator": "historie",
+      "diagram": "Konvice nad ohněm = BOILED WATER. Pod ní mapa Anglie s tečkami 404 PARISHES; graf úmrtnosti po 1784 dvě čáry: WORSE WATER klesá víc (AMBER) než BETTER WATER.",
+      "pause": 0.6
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Návyk, ne záměr.",
+      "diagram_generator": "historie",
+      "diagram": "Šálek čaje a nad ním dvě slova: HABIT → HEALTHIER (šipka), malým písmem BY ACCIDENT."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Konec historického bloku. VÝZVA K ODBĚRU č. 2 za touto scénou (mezi dvěma myšlenkami; S40 otevírá nový blok). Levý dolní roh PRÁZDNÝ.",
+      "diagram_generator": "historie",
+      "diagram": "Shrnutí: tři ikonky ALE (FOOD), ALE (SAFER THAN BAD WATER), a největší, AMBER: CLEAN WATER.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Návrat páteře. „From what builds up, and from the evenings that repeat“ — kalendář večerů naznačený řadou malých stolů v pozadí.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); znovu celý stůl (týž obraz jako S01) a pod ním dvě slova: BUILDS UP · REPEATS."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "„One can rarely makes you feel ill.“",
+      "diagram_generator": "riziko",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); COLA ambrově, ostatní ztlumené. Pod colou tři přeškrtnuté ikonky: ILL, HANGOVER, ACCIDENT.",
+      "pause": 0.5
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S42.png",
+      "note": "Imamura 2015 je souvislost (factcheck S42). Pruh relativního rizika malý, neděsit. Plechovky bez potisku.",
+      "diagram_generator": "riziko",
+      "diagram": "Řada 365 malých plechovek (YEAR AFTER YEAR) → T2D RISK ≈ +18 % jako tenký pruh nad základní linkou; nápis LINKED TO (ne CAUSES)."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Kumulace, ne jedna dávka.",
+      "diagram_generator": "riziko",
+      "diagram": "CRISPS a CHIPS: malé sáčky se skládají do vysokého sloupce CALORIES + SALT OVER YEARS; jeden sáček vedle NOT ONE BAG."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Pomalý ciferník = motiv z S11, vrátí se v S54. Výčet → `vycet`.",
+      "diagram_generator": "riziko",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); PINT ambrově; pod ní ztlumený pomalý ciferník a popisky LIVER DAMAGE · SEVERAL CANCERS.",
+      "vycet": 0.3,
+      "pause": 0.5
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S45.png",
+      "note": "Jediné na stole, co opije — rychlé hodiny poprvé vedle pomalých.",
+      "diagram_generator": "riziko",
+      "diagram": "Táž PINT; vedle se objeví druhý, rychlý ciferník (AMBER) a nápis DRUNK."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S46.png",
+      "note": "Plocha úměrná (724/2600 = 28 %), assert v generátoru. Rok 2019 do obrazu (zastarávání). Výčet → `vycet`.",
+      "diagram_generator": "riziko",
+      "diagram": "Číslo 2.6 MILLION DEATHS (2019) jako plocha teček; z ní ambrově vyčleněný díl 724,000 INJURIES a pod ním ROAD · VIOLENCE · SELF-HARM.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S47.png",
+      "note": "„doesn't always land on the person who was drinking“ — cíl šipek = jiní lidé (kontrola: šipka míří na OTHERS, ne na pijáka).",
+      "diagram_generator": "riziko",
+      "diagram": "Jeden večer (měsíc nad stolem) a od něj šipky nejen k pijákovi, ale i ke dvěma dalším postavám: OTHERS.",
+      "pause": 0.5
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Žádný kontrast s colou (kofein, factcheck v0.6).",
+      "diagram_generator": "riziko",
+      "diagram": "PINT a kolem ní smyčka (kruhová šipka) DEPENDENCE; malé varování WITHDRAWAL CAN BE DANGEROUS."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Opak alkoholu: rychlé hodiny chybí, pomalé jsou strmé. 1 z 2 = dvě postavičky, jedna ztlumená.",
+      "diagram_generator": "riziko",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); CIGARETTE ambrově; pod ní jen POMALÝ ciferník, žádný rychlý (NOTHING DRAMATIC TONIGHT). Strmá křivka a 1 IN 2 LONG-TERM SMOKERS; dole NO SAFE LEVEL."
+    },
+    {
+      "id": "S49b",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S49b.png",
+      "note": "Přidal uživatel 2026-12-12 po draftu: přeživší kuřák není argument (survivorship bias). Navazuje na „about half … killed“ z S49 — polovina, která přežije, je ta, o které slyšíš. Ztlumení = „teď o nich není řeč“, ne čárkovaně (čárkovaně = hypotéza).",
+      "diagram_generator": "riziko",
+      "diagram": "Řada deseti postav (dlouhodobí kuřáci): levých pět plných, jedna z nich ambrově MADE IT TO 90; pravých pět ztlumených. Pod skupinami: THE ONES YOU HEAR ABOUT / THE ONES YOU DON'T.",
+      "pause": 1.4
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Stejně velké = tak to vypadá (proti tomu S51–S52).",
+      "diagram_generator": "riziko",
+      "diagram": "Jedna police GROUP 1 a na ní tři předměty stejně velké: CIGARETTE, PINT, SAUSAGE (processed meat). Nápis EQUALLY DANGEROUS? s otazníkem."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "IARC Q&A vol. 114: síla důkazu, ne velikost rizika.",
+      "diagram_generator": "riziko",
+      "diagram": "Táž police; nad ní dva řádky: GROUP 1 = HOW SURE (AMBER, fajfka) a HOW MUCH (ztlumeně, křížek vedle, text NEškrtat)."
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Dva různé karcinomy → dva panely, ne jedna osa (žádný žebříček, zpětná vazba v0.4). Výčet na konci → `vycet`.",
+      "diagram_generator": "riziko",
+      "diagram": "Pod policí dva vizuálně oddělené panely: PROCESSED MEAT 50 G/DAY → BOWEL CANCER ×1.18; SMOKING → LUNG CANCER ×15–30. Nadpis DIFFERENT CANCERS. Žádná společná osa.",
+      "vycet": 0.3
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S53.png",
+      "note": "Doll 2004. Obraz nesmí říct „po třicítce zbytečné“ — čára pro 50 jasně klesá.",
+      "diagram_generator": "riziko",
+      "diagram": "Křivka rizika po přestání kouřit: QUIT AT 30 → téměř na úrovni nekuřáků; QUIT AT 50 → poloviční. Dvě čáry, obě klesají.",
+      "pause": 3.0
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Odpověď na titul. Ciferníky na týchž souřadnicích jako v S44/S45 (registr v _kit.py).",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); PINT ambrově a nad ní DVA ciferníky: pomalý MUTED (SLOW) a rychlý AMBER (FAST). Nadpis TWO CLOCKS."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S55.png",
+      "note": "„The slow one, like everything else on that table. And the fast one.“",
+      "diagram_generator": "zaver",
+      "diagram": "Táž kompozice; pomalý ciferník se objeví i nad ostatními předměty (jako u všech), rychlý zůstane jen u PINT. Nápis TONIGHT u rychlého.",
+      "pause": 1.2
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Rým se S20 — sdílená funkce v _kit.py.",
+      "diagram_generator": "zaver",
+      "diagram": "HOW MUCH · HOW OFTEN · FOR HOW LONG na souřadnicích S20 (motiv); vedle ztlumeně jedna sklenice, jedna plechovka, jeden sáček s NOT ONE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "„handling it without limit“ — totéž měřítko, jen zviditelněná hranice.",
+      "diagram_generator": "zaver",
+      "diagram": "Silueta těla s homeostázou ze S14 (ručička drží pásmo), ale okraj stupnice s nápisem LIMIT."
+    },
+    {
+      "id": "S58",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S58.png",
+      "note": "„People have never lived perfectly healthy lives. Their bodies made it work anyway.“ Smířlivý obraz, ne varování. Bez lidí. ZAČÍNÁ ZÁVĚREČNÉ OKNO (posledních ~20 s): horní polovina bez dominantní kresby → při přejímce ověřit zaver_check.",
+      "prompt": "a long rustic wooden table after a simple shared meal, bread, clay cups, a pot, warm grey light from a window, flat overcast daylight, ordinary everyday life in an old farmhouse, no people"
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Hlavní myšlenka videa (uživatel). Horní polovina VOLNÁ pro závěrečnou obrazovku.",
+      "diagram_generator": "zaver",
+      "diagram": "Jediná věta velkým písmem v DOLNÍ polovině: A HEALTHY LIFE ISN'T A LIFE WITHOUT RISK. Horní polovina prázdná.",
+      "pause": 1.2
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S60.png",
+      "note": "„Every body is clearing a table of its own.“ Jediné místo, kde se páteř smí pohnout (zmenšit). Horní polovina VOLNÁ.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ `stul()` v _kit.py: pět předmětů na pevných souřadnicích zleva BEER, COLA, CRISPS, CHIPS, CIGARETTE (v popelníku); zmenšený v dolní třetině, vedle dva další malé stoly s jinými předměty (káva, dort, steak) — EVERY TABLE. Horní polovina prázdná.",
+      "pause": 1.6
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Otázka do komentářů (docs/cta.md). Závěrečná obrazovka nahoře.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska: otázka v dolní polovině: WHICH HABIT DO WE JUDGE TOO HARSHLY? / AND WHICH TOO LIGHTLY? Horní polovina prázdná.",
+      "pause": 3.0
+    }
+  ]
+}
