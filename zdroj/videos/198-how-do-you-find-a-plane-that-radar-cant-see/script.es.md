@@ -1,6 +1,6 @@
 <!-- S01 -->
 El 27 de marzo de 1999,
-hacia las nueve menos veinte de la noche,
+hacia las 20:40,
 un F-117 estadounidense sobrevolaba Serbia.
 
 <!-- S02 -->
@@ -17,7 +17,7 @@ El segundo dio en el blanco.
 
 <!-- S05 -->
 El piloto se eyectó
-y lo rescataron en menos de ocho horas.
+y lo rescataron en menos de 8 horas.
 
 <!-- S06 -->
 Entonces, ¿cómo encuentras un avión
@@ -51,22 +51,22 @@ sale una regla muy rara.
 
 <!-- S12 -->
 Haz que el eco de un avión sea
-diez mil veces más débil,
+10 000 veces más débil,
 y el radar todavía puede verlo...
 a una décima parte de la distancia.
 
 <!-- S13 -->
-No diez mil veces más cerca.
-Diez veces.
+No 10 000 veces más cerca.
+10 veces.
 
 <!-- S14 -->
 Un radar que detecta un avión a reacción normal
-a doscientos kilómetros
-detectaría ese avión a veinte.
+a 200 kilómetros
+detectaría ese avión a 20.
 
 <!-- S15 -->
 Así que la tecnología furtiva no hace invisible a un avión.
-Gana distancia.
+Le compra distancia.
 Y la distancia es tiempo.
 
 <!-- S16 -->
@@ -81,7 +81,7 @@ Un avión furtivo hace dos cosas.
 <!-- S18 -->
 Su forma desvía la onda de radar
 hacia otras direcciones,
-como un espejo inclinado hacia otro lado.
+como un espejo inclinado para no apuntarte.
 
 <!-- S19 -->
 Y unos recubrimientos especiales
@@ -100,15 +100,15 @@ que guía los misiles.
 <!-- S22 -->
 Pero las ondas de radar no tienen por qué ser cortas.
 Algunos radares de alerta temprana usan ondas
-de unos dos metros.
+de unos 2 metros.
 
 <!-- S23 -->
 Un espejo inclinado solo funciona
 cuando es mucho más grande que la onda.
 
 <!-- S24 -->
-Una onda de dos metros tiene más o menos el tamaño
-de los estabilizadores de cola de un avión furtivo.
+Una onda de 2 metros tiene más o menos el tamaño
+de los estabilizadores verticales de un avión furtivo.
 A ese tamaño, los estabilizadores dejan de comportarse
 como espejos.
 Resuenan con la onda,
@@ -119,8 +119,8 @@ también de vuelta hacia el radar.
 <!-- S25 -->
 ¿Y los recubrimientos?
 Un absorbente clásico tiene que tener
-un grosor de aproximadamente un cuarto de longitud de onda.
-Contra una onda de dos metros,
+un grosor de aproximadamente un cuarto de la longitud de onda.
+Contra una onda de 2 metros,
 eso es medio metro de pintura.
 
 <!-- S26 -->
@@ -134,10 +134,10 @@ muchas longitudes de onda de ancho.
 
 <!-- S28 -->
 Un radar de ondas largas muy común
-tenía un haz de seis grados de ancho.
-A veinticinco kilómetros,
+tenía un haz de 6 grados de ancho.
+A 25 kilómetros,
 eso es una mancha de más de
-dos kilómetros y medio de ancho.
+2,5 kilómetros de ancho.
 
 <!-- S29 -->
 Suficiente para decir
@@ -158,34 +158,34 @@ La batería estaba al mando
 del teniente coronel Zoltán Dani.
 Tenía los dos tipos de radar:
 un radar de alerta temprana
-con ondas de dos metros,
+con ondas de 2 metros,
 y un radar de control de tiro
-con ondas de tres centímetros.
+con ondas de 3 centímetros.
 
 <!-- S33 -->
 Encender el radar de tiro
 era peligroso.
-Su equipo calculaba que dejarlo encendido
-más de diez segundos
+Su equipo calculaba que emitir
+más de 10 segundos
 casi seguro atraería
 un misil antirradiación.
 
 <!-- S34 -->
 Así que de buscar se encargó el radar de ondas largas.
 Cuatro o cinco ecos débiles,
-a unos veinticinco kilómetros.
+a unos 25 kilómetros.
 
 <!-- S35 -->
 Luego el radar de tiro se encendía
 unos pocos segundos cada vez,
-apuntando solo adonde el radar de onda larga
+apuntando solo adonde el radar de ondas largas
 le indicaba.
 
 <!-- S36 -->
 La primera búsqueda no encontró nada.
 La segunda tampoco.
 A la tercera, ahí estaba.
-A trece kilómetros.
+A 13 kilómetros.
 
 <!-- S37 -->
 Dos misiles,
@@ -207,13 +207,13 @@ bastaba.
 Le ayudaron otras cosas.
 Esa noche, los F-117 volaron
 sin su escolta habitual
-de aviones de interferencia.
+de aviones de interferencia electrónica.
 
 <!-- S41 -->
 Pero fíjate en lo que hizo falta.
 Radar encendido unos segundos cada vez.
 Una batería que no paraba de moverse.
-Y un avión a solo trece kilómetros.
+Y un avión a solo 13 kilómetros.
 
 <!-- S42 -->
 ¿Se puede encontrar un avión furtivo
@@ -290,7 +290,7 @@ nada a lo que apuntar.
 <!-- S55 -->
 En 2018, una empresa alemana afirmó
 que su radar pasivo había seguido a dos F-35
-cuando salían de una feria aeronáutica en Berlín.
+cuando salían del salón aeronáutico de Berlín.
 
 <!-- S56 -->
 Lockheed Martin respondió
@@ -300,9 +300,9 @@ y con los transpondedores encendidos...
 precisamente para que se les viera.
 
 <!-- S57 -->
-Nunca se ha demostrado en público
-que el radar pasivo pueda seguir a un avión furtivo
-en una misión real.
+Si el radar pasivo puede seguir
+a un avión furtivo en una misión real
+es algo que nunca se ha demostrado en público.
 
 <!-- S58 -->
 El último método
@@ -373,10 +373,10 @@ es lo difícil.
 La tecnología furtiva nunca fue invisibilidad.
 Es una competición de distancia y tiempo...
 y aquella noche sobre Serbia,
-a trece kilómetros, ya estaba lo bastante cerca.
+a 13 kilómetros ya estaba lo bastante cerca.
 
 <!-- S70 -->
 Así que aquí va una pregunta para ti.
-Si la tecnología furtiva solo permite ganar distancia y tiempo,
+Si la tecnología furtiva solo compra distancia y tiempo,
 ¿sigue valiendo lo que cuesta?
 Déjamelo en los comentarios.
