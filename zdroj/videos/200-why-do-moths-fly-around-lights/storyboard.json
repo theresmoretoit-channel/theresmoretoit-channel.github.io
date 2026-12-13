@@ -1,0 +1,744 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py): 1) AMBER = o tomhle je teď řeč (hlavně šipka ZÁDA), NE „dobré/špatné“. 2) SVETLO (bledě žlutá, ne AMBER) = zdroj světla: žárovka, její záře, jasná obloha. Světlo a „o tom je řeč“ se nesmí slít. 3) ČÁRKOVANĚ = hypotéza / odhad (tři podezřelí, spirála z teorie Měsíce, Eisenbeisova třetina), plně = natočeno / změřeno. 4) Ztlumené (OP_TLUM) = teď se o tom nemluví. 5) Hmyz se kreslí VŽDY z boku jednou funkcí `mura()`, hřbet nahoře v jeho vlastní soustavě; šipka ZÁDA (`zada()`) kolmo z hřbetu. Tím jde obrázek vždycky přečíst, kam má záda. 6) Data (sloupce, počty teček) se počítají v kódu a hlídají assertem. PÁTEŘ `lampa()`: žárovka se září na LAMPA_XY, na týchž souřadnicích v S01, S02, S04, S10, S11, S18, S21–S25, S30–S33, S40, S41, S65; v S71–S73 se kreslí níž (závěrečná deska) (závěrečná deska). VÝZVA k odběru za S13 a S34: S13, S14, S34, S35 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S71–S73 kreslí jen do dolní poloviny. První scéna nese myšlenku (hmyz kolem lampy jako hádanka), ne atmosféru — žádné SDXL.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `lampa()` na LAMPA_XY, kolem ní pět až šest hmyzích drah (tenké INK smyčky, různě velké, některé se kříží), na každé malá `mura()`. Tma kolem, žádný text."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S02.png",
+      "note": "Krouží „round and round the same bulb“ — dráhy se opakují, žádná nemíří ven.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž lampa; dráhy se kreslí (animace): můry krouží, jeden brouk (`mura(brouk=True)`) narazí do žárovky a odrazí se. Vpravo nahoře malé hodiny MIDNIGHT, ručička doběhne na 12."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Do 0:30 konkrétní číslo. Tečky jsou DATA, počet hlídá assert.",
+      "diagram_generator": "uvod",
+      "diagram": "Pouliční lampa vlevo, pod ní lapací past (trychtýř a nádoba). Vedle: 1 663 teček v mřížce ve tvaru nádoby (assert 1663 — ve scénáři „more than sixteen hundred“, Eisenbeis 1997, maximum jedné pasti za noc). Nápisy 1 663 INSECTS · ONE TRAP · ONE AUGUST NIGHT · GERMANY 1997."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S04.png",
+      "note": "Škrtá se tvrzení, ne lampa. Konec háčku.",
+      "diagram_generator": "uvod",
+      "diagram": "Lampa + nápis INSECTS LOVE LIGHT; na „not what's happening“ se nápis přeškrtne (`text_skrtnuty`, animace jen čáry).",
+      "pause": 1.6
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Čárkovaně = hypotézy, plně = natočeno. Karty drží pořadí, v jakém je video probere (S06, S08, S12).",
+      "diagram_generator": "uvod",
+      "diagram": "Tři karty vedle sebe, ČÁRKOVANĚ a s otazníkem: HEAT · THE MOON · A WAY OUT; pod nimi plná karta s ikonou kamery: 2024 · FILMED."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Hypotéza = čárkovaně.",
+      "diagram_generator": "podezreli",
+      "diagram": "Karta HEAT? (čárkovaně) zvětšená: plamen svíčky, kolem tří vlnovek INFRARED, k plameni čárkovaná šipka od můry."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "První vyřazený do 1:10 (odhad ~0:50).",
+      "diagram_generator": "podezreli",
+      "diagram": "Vlevo plamen s vlnovkami INFRARED, vpravo LED pouliční lampa: INFRARED ≈ 0, a přesto kolem ní hmyzí smyčky. Karta HEAT přeškrtnutá (`skrtnout` přes kartu, ne přes nápis).",
+      "pause": 1.2
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "„Some moths really do steer by the moon“ — měsíční navigace je doložená, sporné je jen vysvětlení lamp.",
+      "diagram_generator": "podezreli",
+      "diagram": "Měsíc vlevo nahoře (SVETLO), můra uprostřed letí doprava. Karta THE MOON? čárkovaně v rohu."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S09.png",
+      "note": "Rovnoběžné paprsky = Měsíc je daleko. Úhel se kreslí stejný ve všech polohách (assert).",
+      "diagram_generator": "podezreli",
+      "diagram": "Můra letí rovně zleva doprava; od Měsíce k ní pořád rovnoběžné paprsky a oblouček úhlu, který se nemění (např. 60°). Animace: můra se posouvá, úhel stojí.",
+      "pause": 0.6
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S10.png",
+      "note": "Spirála je spočítaná (stálý úhel mezi směrem letu a paprskem), ne od ruky.",
+      "diagram_generator": "podezreli",
+      "diagram": "PÁTEŘ lampa; dráha držící k lampě stálý úhel = logaritmická spirála do žárovky, ČÁRKOVANĚ (teorie). Animace: dráha se kreslí, paprsky od lampy už NEJSOU rovnoběžné."
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Předpověď, kterou S19 vyvrátí; zůstává čárkovaná.",
+      "diagram_generator": "podezreli",
+      "diagram": "PÁTEŘ lampa a hotová čárkovaná spirála z S10 + nápis PREDICTION: SPIRAL INWARDS.",
+      "pause": 1.4
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Třetí podezřelý.",
+      "diagram_generator": "podezreli",
+      "diagram": "Tmavé siluety korun stromů, mezi nimi světlá mezera oblohy (SVETLO); můra s čárkovanou šipkou do mezery. Karta A WAY OUT? čárkovaně."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Připravuje S16 a S24: nejde o dráhu, ale o polohu těla. VÝZVA za touto scénou: levý dolní roh prázdný.",
+      "diagram_generator": "podezreli",
+      "diagram": "Vlevo rozmazaná šmouha dráhy (A BLUR), vpravo táž můra ostře se zakreslenou osou těla a šipkou ZÁDA. Nahoře tři karty podezřelých malé, HEAT přeškrtnutá.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S14",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S14.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-12 (dotaz „Monteverde cloud forest“, [1]): Monteverde bosque (Haakon S. Krohn): mlha mezi kmeny = cloud forest; tmavý spodek snese výzvu k odběru přes začátek scény.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Monteverde cloud forest",
+        "pick": 1
+      }
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Infračervené = hmyz ho nevidí (natáčelo se bez rušení), ne „teplo“ z S06; nekreslit stejnými vlnovkami jako S06.",
+      "diagram_generator": "pokus",
+      "diagram": "Dvě vysokorychlostní kamery pod různým úhlem míří na jednu dráhu; z jejich dvou 2D pohledů vznikne 3D křivka v osách x y z. Nápisy 500 FRAMES / SECOND · INFRARED · TWO ANGLES → 3D."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Značky nesou polohu TĚLA, ne jen dráhy.",
+      "diagram_generator": "pokus",
+      "diagram": "Laboratoř: `mura()` s několika bílými tečkami-značkami na těle, kolem čtyři kamery motion capture; od značek čárky ke kamerám, osa těla a úhel náklonu."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Nuance uživatele: ne všechen hmyz. Siluety řádů vypuštěné — deset různých tvarů by tvrdilo víc, než víme o poměrech.",
+      "diagram_generator": "pokus",
+      "diagram": "Tři řádky: HUNDREDS OF FLIGHTS · 10 ORDERS OF INSECTS · MOSTLY MOTHS (poslední AMBER).",
+      "pause": 1.0
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Natočeno = plná dráha.",
+      "diagram_generator": "pokus",
+      "diagram": "PÁTEŘ lampa; čárkovaná přímka od můry do žárovky přeškrtnutá (STRAIGHT TO THE LIGHT ✗), skutečná dráha jde bokem.",
+      "pause": 0.5
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Všichni tři podezřelí jsou teď vyřazení.",
+      "diagram_generator": "pokus",
+      "diagram": "Karty A WAY OUT a THE MOON (spirála ze S11 zmenšená) přeškrtnuté, HEAT už přeškrtnutá ze S07.",
+      "pause": 0.6
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Krátký beat před výčtem.",
+      "diagram_generator": "pokus",
+      "diagram": "Tři prázdné rámečky 1 · 2 · 3 vedle sebe, ve kterých se v S21–S23 objeví chování.",
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S21.png",
+      "note": "„Like a plane in an endless turn“ — náklon vidět.",
+      "diagram_generator": "pokus",
+      "diagram": "PÁTEŘ lampa; můra obíhá kolem žárovky, nakloněná na bok (pohled zepředu: osa křídel skloněná k lampě). Nápis ORBITING. Animace: oběh."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S22.png",
+      "note": "Lampa je ZA hmyzem (stall vzniká, když se od světla odvrací, Fabian).",
+      "diagram_generator": "pokus",
+      "diagram": "PÁTEŘ lampa vlevo dole od můry; můra se zvedá čím dál strměji, až se skoro postaví a propadne (STALLING). Animace."
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S23.png",
+      "note": "Převrácení nad lampou.",
+      "diagram_generator": "pokus",
+      "diagram": "PÁTEŘ lampa; můra přelétá přímo nad žárovkou, převrátí se břichem nahoru a střemhlav dolů (INVERTING). Animace.",
+      "pause": 1.4
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Plán z v0.2: krátká pauza mezi S24 a S25, ať se divák stihne podívat (1,0 s, ne bloková).",
+      "diagram_generator": "pokus",
+      "diagram": "PÁTEŘ lampa; všechny tři můry ze S21–S23 v typické poloze kolem žárovky, ztlumené, každá s malým otazníkem u hřbetu. Nadpis WHICH WAY IS ITS BACK FACING?",
+      "pause": 1.0
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S25.png",
+      "note": "Odpověď na titul. Šipka ZÁDA je AMBER (o tom je řeč), žárovka SVETLO.",
+      "diagram_generator": "pokus",
+      "diagram": "Totéž, otazníky zmizí a od hřbetu každé můry naroste AMBER šipka ZÁDA — všechny tři míří k žárovce. Animace: šipky rostou postupně.",
+      "pause": 1.4
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Pojmenování reflexu.",
+      "diagram_generator": "reflex",
+      "diagram": "Velká `mura()` z boku, šipka ZÁDA nahoru; nadpis DORSAL LIGHT RESPONSE, pod ním DORSAL = BACK."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "„Largely from what it sees“ — nekreslit gravitaci ani přístroj.",
+      "diagram_generator": "reflex",
+      "diagram": "Můra ve vzduchu, pod ní nic (žádná zem, čárkovaný obrys chybějící podložky), u oka čárky pohledu; otazník WHICH WAY IS UP?",
+      "pause": 0.6
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "„Hundreds of millions of years“ = fosilie okřídleného hmyzu přes 300 mil. let (factcheck S28).",
+      "diagram_generator": "reflex",
+      "diagram": "Svislý přechod: nahoře světlá obloha (SVETLO, slabě), dole tmavá zem; nápis SKY > GROUND · EVEN AT NIGHT; vlevo časová osa 300 MILLION YEARS+ (okřídlený hmyz).",
+      "pause": 0.6
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S29.png",
+      "note": "„Built-in spirit level“, NE kompas — kompas nekreslit.",
+      "diagram_generator": "reflex",
+      "diagram": "Táž obloha a zem; můra letí vodorovně, šipka ZÁDA míří ke světlé obloze. Vedle vodováha (libela) s bublinou uprostřed. Animace: můra se nakloní, šipka se odkloní od oblohy a reflex ji vrátí, bublina se posune a vrátí.",
+      "pause": 1.0
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Lampa je teď jasnější než obloha.",
+      "diagram_generator": "reflex",
+      "diagram": "PÁTEŘ lampa; obloha nahoře ztlumená; tři polohy můry vůči žárovce: vedle, nad ní (lampa pod hmyzem). Nadpis A NEW BRIGHTEST POINT.",
+      "pause": 1.0
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S31.png",
+      "note": "Mapování reflexu na chování 1. Dráha a poloha z S21 beze změny (registr invariantů).",
+      "diagram_generator": "reflex",
+      "diagram": "PÁTEŘ lampa vedle můry; šipka ZÁDA se natočí k lampě, můra se tím nakloní a zatočí → oběh. Animace navazuje na S21 (táž dráha)."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S32.png",
+      "note": "Chování 2.",
+      "diagram_generator": "reflex",
+      "diagram": "PÁTEŘ lampa ZA můrou; šipka ZÁDA k lampě → můra se zakloní a stoupá do pádu. Animace navazuje na S22."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S33.png",
+      "note": "Chování 3.",
+      "diagram_generator": "reflex",
+      "diagram": "PÁTEŘ lampa POD můrou; šipka ZÁDA k lampě → můra se převrátí a letí břichem vzhůru. Animace navazuje na S23.",
+      "pause": 1.2
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Hlavní pointa. VÝZVA za touto scénou: levý dolní roh prázdný.",
+      "diagram_generator": "reflex",
+      "diagram": "Dva řádky uprostřed: THE REFLEX WORKS. (INK) · THE WORLD CHANGED. (AMBER); nad nimi malá obloha a pod nimi malá lampa.",
+      "pause": 2.8,
+      "vyzva": true
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S35.png",
+      "note": "Levý dolní roh prázdný (výzva přechází přes začátek scény).",
+      "diagram_generator": "reflex",
+      "diagram": "Bílá plachta napnutá NAHOŘE, lampa pod ní svítí nahoru, plachta září jako obloha (SVETLO). Animace: lampa se rozsvítí, plachta se rozzáří."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S36.png",
+      "note": "„Hardly any“ — údaje z tabulky 1 Fabiana (factcheck S35–S36), ne „žádný“.",
+      "diagram_generator": "reflex",
+      "diagram": "Pod zářící plachtou můry letí rovně, šipky ZÁDA nahoru k plachtě. Animace: průlety. Malý stůl údajů vpravo dole: 55 FLIGHTS · 1 ORBIT · 7 STALLS.",
+      "pause": 0.8
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S37.png",
+      "note": "Zrcadlo S35–S36: stejná plachta, jiná poloha.",
+      "diagram_generator": "reflex",
+      "diagram": "Plachta na ZEMI, lampa na ni svítí dolů; nad ní můry převrácené, kotrmelce, náraz do země. Údaje: 46 FLIGHTS · 42 INVERTED. Animace.",
+      "pause": 2.4
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Nuance uživatele.",
+      "diagram_generator": "cena",
+      "diagram": "Řada šesti různých siluet hmyzu; dvě míří k lampě, dvě ji míjejí lhostejně, dvě se od světla odvracejí (šipky pryč). Nadpis NOT EVERY SPECIES."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S39.png",
+      "note": "Data: 50 a 2 hlídá assert. Studie citovaná Fabianem.",
+      "diagram_generator": "cena",
+      "diagram": "Vodorovná měřítková osa 0–85 m; vlevo 50 teček (RELEASED: 50), vpravo lampa, k ní dojdou 2 tečky (REACHED THE LIGHT: 2). Animace: tečky se rozletí, dvě doletí."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Past, ne magnet: dosah je krátký.",
+      "diagram_generator": "cena",
+      "diagram": "Vlevo magnet přeškrtnutý (MAGNET ✗), vpravo PÁTEŘ lampa: většina drah ji míjí rovně, jen ty, které jdou těsně kolem, se stočí do oběhu (TRAP).",
+      "pause": 0.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S41.png",
+      "note": "Navazuje na S31: stejná geometrie oběhu.",
+      "diagram_generator": "cena",
+      "diagram": "PÁTEŘ lampa; můra se pokouší uletět, každá oprava ji stočí zpátky kolem lampy (smyčky se opakují). Animace."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "PŮVODNĚ SDXL, ale tři pokusy (seed z ID, 4201, 4202) funkci nenesly: chalupa bez můr, motýli za dne, zeď bez hmyzu. Podle pravidla „dvakrát netrefí → jiný zdroj“ kreslené. Navazuje na světlou zeď v S44.",
+      "diagram_generator": "cena",
+      "diagram": "Zeď (světlý obdélník) s lampou nahoře; pod ní osm můr shora v klidu (`mura_shora`): SOME SETTLE NEARBY UNTIL MORNING. Vlevo jedna uletí (SOME ESCAPE), vpravo smyčka kolem lampy (OTHERS CIRCLE UNTIL EXHAUSTED)."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Míra jistoty: čárkovaně = spekulativní odhad (Eisenbeis sám). Nesmí to vypadat jako graf úmrtnosti.",
+      "diagram_generator": "cena",
+      "diagram": "Kruh rozdělený na třetiny, jedna třetina ČÁRKOVANĚ a ztlumeně (odhad, ne měření). Nápisy ROUGH ESTIMATE · ~1/3 KILLED OR DISRUPTED · NOT A MEASURED DEATH RATE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Cena bez čísel — nic nevymýšlet.",
+      "diagram_generator": "cena",
+      "diagram": "Tři ikony v řadě, ztlumené: FEEDING · FINDING A MATE · LAYING EGGS, každá s malými hodinami NOT TONIGHT; vpravo světlá zeď s můrou a oko (EASY TO SPOT).",
+      "pause": 0.8
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Nová otázka za pointou (pravidlo „za pointou už nikdo nezůstane“). Bloková pauza.",
+      "diagram_generator": "cena",
+      "diagram": "Lampa a pod ní hromádka teček (hmyz) jako na talíři; velký otazník WHO'S EATING?",
+      "pause": 2.4
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Obecná zkušenost, kreslí se, ne fotka.",
+      "diagram_generator": "predatori",
+      "diagram": "Venkovní nástěnná lampa v rohu zdi a stropu, v rohu nad ní kruhová pavučina s několika chycenými tečkami.",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Čísla scénář nemá (Heiling jen z druhé ruky) — kreslit MANY × FEW bez stupnice, poměr jen naznačený.",
+      "diagram_generator": "predatori",
+      "diagram": "Most z boku: dvě stejná zábradlí, horní pod lampami (LIT), dolní bez lamp (UNLIT); na osvětleném hodně pavoučků (teček s nožkami), na neosvětleném málo. Nápis VIENNA · FOOTBRIDGE."
+    },
+    {
+      "id": "S48",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S48.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-12 (dotaz „Larinioides sclopetarius“, [1]): 20220713 Larinioides sclopetarius 03: mostní pavouk v síti pod trámem v noci — nejblíž zábradlí mostu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Larinioides sclopetarius",
+        "pick": 1
+      },
+      "pause": 1.2
+    },
+    {
+      "id": "S49",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S49.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-12 (dotaz „Hemidactylus frenatus“, [3]): Hemidactylus frenatus 9701: gekon na světlé zdi. Výsledek [2] je H. platyurus (jiný druh), nepoužít.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Hemidactylus frenatus",
+        "pick": 3
+      }
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "„Out of many towns“ — ne ze všech: jedno město nechat s residentem.",
+      "diagram_generator": "predatori",
+      "diagram": "Obrys ostrova s několika městy (tečky); u každého města gekon: původně MUTED (RESIDENT), pak AMBER (INVADER: COMMON HOUSE GECKO).",
+      "pause": 0.6
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Mechanismus: uhýbání menšího, ne boj (Petren 1993).",
+      "diagram_generator": "predatori",
+      "diagram": "Dva panely: vlevo lampa svítí, potrava (tečky) nahuštěná v jednom bodě, velký gekon (INVADER) u ní, menší gekon (RESIDENT) uhýbá stranou → INVADER WINS; vpravo bez světla potrava rozptýlená, oba gekoni jí → NO WINNER.",
+      "pause": 1.0
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Poměr sloupců přesně 10 : 1 (assert), „at least“ v nápisu.",
+      "diagram_generator": "predatori",
+      "diagram": "Dva sloupce: UNLIT (1) a LIT (≥ 10×, AMBER), nad sloupcem LIT nápis AT LEAST 10×; pod tím PIPISTRELLES · ENGLAND. Silueta rychlého netopýra.",
+      "pause": 0.6
+    },
+    {
+      "id": "S53",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S53.png",
+      "note": "„A buffet that opens every evening“ — netopýři nad osvětlenou vesnickou ulicí. Seed 5302 vybrán z kontaktního listu (proti seedu z ID a 5301: B/W mimo styl).",
+      "prompt": "a narrow village street at night seen from below, one tall old streetlamp in the centre of the picture casting a bright cone of light, small dark bats swooping inside the cone of lamplight chasing tiny moths, dark rooftops and hedges around, no text",
+      "pause": 0.8,
+      "seed": 5302
+    },
+    {
+      "id": "S54",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-12 (dotaz „Rhinolophus hipposideros“, [1]): Lesser horseshoe bat PT: jeden vrápenec visí celý v záběru; přes celý rám, static (netopýr je uprostřed s okrajem, `fit` by jen zmenšil záběr).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Rhinolophus hipposideros",
+        "pick": 1
+      }
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "„Dramatically“ — v abstraktu Stone 2009 bez jednoho čísla, takže sloupce bez stupnice a bez číselného popisku.",
+      "diagram_generator": "predatori",
+      "diagram": "Živý plot z boku s čárkovanou přeletovou trasou netopýrů podél něj; nad plotem pouliční lampy. Vpravo dva sloupce aktivity: DARK vysoký, LIT výrazně nižší, a hodiny: SET OFF LATER.",
+      "pause": 0.8
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "„Many of them“ = 44 %, ne všichni.",
+      "diagram_generator": "predatori",
+      "diagram": "Osa NIGHTS: aktivita u světla (LIT, AMBER) drží nízko pod čárkovanou úrovní UNLIT, nestoupá. Vpravo tlumená žárovka: EVEN DIM LED: 44 % OF PASSES TURNED AWAY (Stone 2012: 44 % přeletů se světlu vyhnulo, 56 % prošlo).",
+      "pause": 0.6
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Konec bloku predátorů.",
+      "diagram_generator": "predatori",
+      "diagram": "Jedna lampa uprostřed; vlevo rychlý netopýr ve světle (FEEDING GROUND), vpravo pomalý netopýr se odráží od svislé světelné stěny (A WALL). Nadpis WINNERS AND LOSERS.",
+      "pause": 2.6
+    },
+    {
+      "id": "S58",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S58.png",
+      "note": "Předěl: od lampy na louku. Pohyb ven = slow_zoom_out.",
+      "prompt": "a wide dark meadow at night with wildflowers in the foreground, a row of distant streetlamps along a country road casting a faint amber glow over the grass, deep blue night sky, no text",
+      "pause": 1.0
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S59.png",
+      "note": "Data Knop 2017, poměr hlídá assert.",
+      "diagram_generator": "dosah",
+      "diagram": "Louka s květy, nad ní LED lampa; dva sloupce NIGHT VISITS TO FLOWERS: DARK 100 → LIT 38 (−62 %). Animace: sloupec LIT klesne. Nápis SWITZERLAND."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "„Even though daytime pollinators still visited it“ — denní návštěvy nekreslit jako sníženě.",
+      "diagram_generator": "dosah",
+      "diagram": "Pcháč zelinný (kreslený, CABBAGE THISTLE); plody: 100 → 87 (−13 %); vedle slunce a včela: DAY VISITS: STILL.",
+      "pause": 1.2
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Boyes 2021: −47 % celkem, LED −52 %, sodíkové −41 %. Kreslit −47 % a LED −52 %, assert.",
+      "diagram_generator": "dosah",
+      "diagram": "Tři sloupce housenek v živých plotech: UNLIT 100 · UNDER STREETLIGHTS (průměr) 53 · WHITE LED 48 (−52 %). Nápis SOUTHERN ENGLAND.",
+      "pause": 0.6
+    },
+    {
+      "id": "S62",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S62.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-12 (dotaz „Parus major feeding caterpillar“, [1]): Great tit feeding a chick in a natural hole in an elder bush: koňadra se zelenou housenkou v zobáku u hnízdní dutiny.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Parus major feeding caterpillar",
+        "pick": 1
+      },
+      "pause": 1.2
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "„A hint“ — nadpis bez slova „evolved“; společný odchov = dědičné (Altermatt 2016).",
+      "diagram_generator": "dosah",
+      "diagram": "Dvě skupiny můr (Yponomeuta) vedle sebe ve stejné kleci: CITY a COUNTRYSIDE, RAISED SIDE BY SIDE; sloupce FLEW TO A LIGHT: 100 vs 70 (−30 %).",
+      "pause": 0.6
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S64.png",
+      "note": "Hvězdy mizí, protože obloha je jasnější — ne že by zmizely.",
+      "diagram_generator": "dosah",
+      "diagram": "Noční obloha s hvězdami nad siluetou obzoru; křivka jasu oblohy roste (+7–10 % A YEAR); hvězdy postupně mizí. Animace: hvězdy blednou s rostoucí křivkou. Pod tím VOLUNTEERS COUNTING STARS.",
+      "pause": 2.4
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Řešení plyne z reflexu — vizuálně z téhož obrazu.",
+      "diagram_generator": "reseni",
+      "diagram": "PÁTEŘ lampa a můra se šipkou ZÁDA k ní (zmenšené S31); otazník WHAT WOULD HELP?"
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Zrcadlí S35–S37, tytéž tvary.",
+      "diagram_generator": "reseni",
+      "diagram": "Dva panely: vlevo plachta nahoře, rozptýlené světlo jako obloha → ALMOST NOTHING TRAPPED (zmenšené S36); vpravo bodová žárovka vedle a pod hmyzem → THE TRAP (zmenšené S31/S33).",
+      "pause": 0.6
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S67.png",
+      "note": "Dietenberger 2024: 7,7× a 1,3× (assert).",
+      "diagram_generator": "reseni",
+      "diagram": "Lampa se stínítkem (světlo jen dolů, žárovka zboku neviditelná). Sloupce INSECTS vs DARKNESS: UNLIT 1× · LED 7.7× · SHIELDED 1.3×. Animace: stínítko se přiklopí, sloupec spadne. Nápis DARK-SKY RESERVE · GERMANY.",
+      "pause": 0.8
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Ztlumení nepomohlo (p = 0,812).",
+      "diagram_generator": "reseni",
+      "diagram": "Dvě lampy, jasná a 5× tlumená (DIMMED 5×), pod oběma stejně vysoké sloupce hmyzu. Nápis SURPRISINGLY, NO DIFFERENCE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Shrnutí bez moralizování.",
+      "diagram_generator": "reseni",
+      "diagram": "Checklist tří bodů: SHIELD THE BULB · NO UV, LESS BLUE · LIGHT ONLY WHAT NEEDS IT.",
+      "pause": 2.2
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Návrat k mechanismu.",
+      "diagram_generator": "zaver",
+      "diagram": "Můra z boku, šipka ZÁDA ke světlé obloze (jako S29), nahoře nápis A REFLEX, NOT A CHOICE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "Začátek závěrečné obrazovky: kreslit jen pod polovinou výšky.",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: žárovka (`zarovka()`, ne páteř) a můra se šipkou ZÁDA k ní. Nadpis THE BRIGHTEST THING IN ITS WORLD. Horní polovina prázdná.",
+      "pause": 0.8
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S72.png",
+      "note": "Závěrečná deska — lampa se smí posunout. Horní polovina pro prvky YouTube.",
+      "diagram_generator": "zaver",
+      "diagram": "Lampa (posunutá do dolní poloviny) zhasne; tma, nad obzorem se objeví pár hvězd, jen v dolní polovině. Animace: zhasnutí.",
+      "pause": 3.0
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "note": "Otázka do komentářů (docs/cta.md). Horní polovina volná pro dlaždici a kolečko odběru.",
+      "diagram_generator": "zaver",
+      "diagram": "Zhasnutá lampa malá vlevo dole; v dolní polovině otázka WHICH LIGHT WOULD YOU SWITCH OFF FIRST?"
+    }
+  ]
+}

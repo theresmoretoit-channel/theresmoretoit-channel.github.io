@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (183)
+### Videos (184)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -186,6 +186,7 @@ Videos about questions that sound simple until you look closer.
 - [How Will We Explore Alien Worlds?](https://theresmoretoit-channel.github.io/videos/how-will-we-explore-alien-worlds/)
 - [What If Someone Is Studying Earth?](https://theresmoretoit-channel.github.io/videos/what-if-someone-is-studying-earth/)
 - [Why Did America's Nuclear Arsenal Use Floppy Disks Until 2019?](https://theresmoretoit-channel.github.io/videos/why-did-americas-nuclear-arsenal-use-floppy-disks-until-2019/)
+- [Why Does Windows Still Call Your Hard Drive C:?](https://theresmoretoit-channel.github.io/videos/why-is-your-hard-drive-still-called-c/)
 - [Why Don't We Send Messages Through the Earth?](https://theresmoretoit-channel.github.io/videos/why-dont-we-send-messages-through-the-earth/)
 - [Why Does Neptune Have the Fastest Winds in the Solar System?](https://theresmoretoit-channel.github.io/videos/why-does-neptune-have-the-fastest-winds/)
 - [Why Can't Some People Picture Anything?](https://theresmoretoit-channel.github.io/videos/why-cant-some-people-picture-anything/)

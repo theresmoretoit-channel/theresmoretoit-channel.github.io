@@ -1,0 +1,110 @@
+{
+  "title": "Why Do Moths Fly Around Lights?",
+  "slug": "200-why-do-moths-fly-around-lights",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly natural history illustration, summer night, deep indigo and blue-black darkness, a single warm amber pool of lamplight, moths and small insects as soft motion streaks, hedgerows, meadows, garden walls and quiet village streets, calm observant mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, people, human figure, faces, cartoon insect faces, anthropomorphic, gore, oversaturated, neon, blurry, low quality, deformed, sunrise, sunset, dawn, dusk, daylight, lens flare"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 200,
+    "music_sections": [
+      [
+        "S01",
+        "S05"
+      ],
+      [
+        "S24",
+        "S29"
+      ],
+      [
+        "S40",
+        "S45"
+      ],
+      [
+        "S57",
+        "S58"
+      ],
+      [
+        "S70",
+        "S73"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "archive_grade": {
+    "saturation": 95,
+    "tint_amount": 0,
+    "vignette": false
+  },
+  "pronounce": {
+    "1997": "nineteen ninety-seven",
+    "2024": "twenty twenty-four"
+  }
+}

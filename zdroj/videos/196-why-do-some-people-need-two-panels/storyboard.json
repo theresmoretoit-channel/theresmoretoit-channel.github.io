@@ -1,0 +1,935 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "První obrazovka nese myšlenku (dvě klávesy, jedna akce), ne atmosféru; žádné SDXL. ZAVEDENÍ PÁTEŘE: `dva_panely()` a `lista()` jedinou funkcí v _kit na TÝCHŽ souřadnicích v S01, S10, S19, S22, S46, S84 (výplata). KONVENCE (do hlavičky _kit.py): ambrová = o tomhle je řeč (ne „lepší“); KOBALTOVÁ výplň panelu = dvoupanelový svět; čárkovaná čára = hypotéza/výklad (S76–S82); plná = doloženo. Lišta je stylizovaná podle NC, ne kopie konkrétní verze.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ: dva prázdné panely `dva_panely()` + lišta funkčních kláves `lista()` (1Help … 5Copy … 8Delete … 10Quit). F5 se rozsvítí ambrově a jeden soubor přejede z levého panelu do pravého; F8 se rozsvítí a soubor v pravém panelu zmizí.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Zdroj COMPUTE! č. 79, 12/1986 (factcheck S01–S02). Sken časopisu nepoužívat (licence), citace stačí. Doslovná citace = plné uvozovky.",
+      "diagram_generator": "uvod",
+      "diagram": "Karta citace: COMPUTE! · DECEMBER 1986; citát „pressing F8 can delete all of them, or pressing F5 will copy them all“; klávesy F5 a F8 ambrově.",
+      "pause": 0.5
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Jen programy doložené ve factcheck S03 (TC a DC vydání 2026, FAR CI build, mc commit). Neříkat „verze“, jen „updated in 2026“.",
+      "diagram_generator": "uvod",
+      "diagram": "Osa 1986 → 2026 přes celou šířku, nad ní „40 YEARS“; vpravo čtyři jména programů s vydáním/commitem v roce 2026: TOTAL COMMANDER, DOUBLE COMMANDER, FAR MANAGER, MIDNIGHT COMMANDER; pod osou tytéž klávesy F5 / F8.",
+      "pause": 0.5
+    },
+    {
+      "id": "S04",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Dnešní dvoupanelový správce (DC má vydání 2026, viz S03), aby „the same picture“ byla skutečná obrazovka. CC BY-SA 3.0. Text na snímku → static.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Double Commander running on Linux",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Většina lidí — neutrálně, bez hodnocení (ne přeškrtnout). Okno ve stylu Windows: `tlacitka_okna()` ze 134, žádné puntíky macOS.",
+      "diagram_generator": "uvod",
+      "diagram": "Jedno okno se SEZNAMEM jedné složky (stylizované, Windows záhlaví vpravo), pod ním velký dav ztlumených postav; popisek ONE FOLDER AT A TIME.",
+      "pause": 0.6
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "„For a lot of other people“ — skupina menší než v S05, ale ne drobná. Panely ve zmenšení nejsou páteř (páteř jen v plné velikosti na pevných souřadnicích).",
+      "diagram_generator": "uvod",
+      "diagram": "Totéž okno vlevo menší; vpravo menší skupina postav ambrově u dvou panelů `dva_panely()` ve zmenšení."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Termín přesně jak ve scénáři; ambrová = termín.",
+      "diagram_generator": "uvod",
+      "diagram": "Nápis ORTHODOX FILE MANAGERS velkým písmem, pod ním malé ikony dvou panelů."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Bezroukov tvrdí, že termín zavedl (VO: „says he coined“) — v obraze jen jméno, ne „inventor“. Sekty jen jako tvar, nevymýšlet jména sekt.",
+      "diagram_generator": "uvod",
+      "diagram": "Citace: „a paradigm… or even a religion“ — NIKOLAI BEZROUKOV; vedle drobný rozvětvený strom „sects“ (větve bez jmen)."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Kolorit sporu, ne válka (rozhodnutí uživatele) — žádné meče, blesky ani „VS“.",
+      "diagram_generator": "uvod",
+      "diagram": "Tři místa sporu vedle sebe: FORUMS (bubliny), BUG TRACKERS (ticket s číslem bez čísla), DESKTOP PROJECTS (okno desktopu); mezi nimi přeskakující bubliny."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Ústřední otázka č. 1.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `dva_panely()` na pevných souřadnicích, nad ní otázka WHY HAS IT REFUSED TO DIE?",
+      "pause": 0.6
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Jádro videa (uživatel). Obě větve stejně velké a stejně barevné — kresba nesmí napovědět odpověď (ta až S76–S82).",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě větve od páteře: IS IT BETTER? (plná) × OR DOES IT ONLY FEEL BETTER TO THOSE WHO LEARNED IT? (plná, stejná váha).",
+      "pause": 2.4
+    },
+    {
+      "id": "S12",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S12.png",
+      "note": "Jediná SDXL scéna, atmosférický předěl do historie (ne S01). Obrazovka bez čitelného textu (negativ `readable screen`).",
+      "prompt": "a beige personal computer on a cluttered desk in a dim room, glowing CRT monitor showing a dark empty screen with a single small cursor, mechanical keyboard, floppy disks, quiet night, wide shot, no text"
+    },
+    {
+      "id": "S13",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Holý DOS prompt (C:\\>_), Public domain (pod prahem původnosti). Lepší než SDXL: konkrétní, dá se vyfotit. Pozadí černé, ne rozostřená kopie (text).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "MS-DOS 5.00.409 Beta",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "fit_bg": "#000000"
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "SKUTEČNÁ OBRAZOVKA OD UŽIVATELE: art/dos-dir.png (+ art/PUVOD.md). Vkládá se _kit.obrazek() do rámu okna; textový režim zvětšovat bez vyhlazování (image-rendering: pixelated). Kdyby obrazovka nepřišla: překreslit kódem jako text-mode 80×25 (záloha).",
+      "diagram_generator": "obrazovky",
+      "diagram": "Skutečný DOSBox 80×25: výpis DIR, pak CD a COPY s úplnou cestou zdroje i cíle."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Čárkovaně = to, co uživatel neviděl (není to hypotéza — výjimka z konvence, zapsat do _kit). Levý dolní roh volný (výzva k odběru 4 s), titulek krátký.",
+      "diagram_generator": "dos",
+      "diagram": "Jedna obrazovka DOSu s jedním výpisem; vedle čárkovaně obrys druhého místa (cíl), který „není vidět“, se šipkou COPY mezi nimi.",
+      "pause": 1.6,
+      "vyzva": true
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Portrét Sochy na Commons není — nekreslit obličej. 1984 = začátek práce (factcheck S16).",
+      "diagram_generator": "dos",
+      "diagram": "Karta: 1984 · JOHN SOCHA; obrys monitoru, ve kterém začínají vznikat dva rámečky (náčrt)."
+    },
+    {
+      "id": "S17",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Skutečný Norton Commander (Yuri Samoilov, CC BY 2.0; snímek je z pozdější verze s daty 1994/97 — v obraze netvrdit „1986“). Dialog Drive Letter uprostřed pravého panelu: zkusit zoom na levý panel + lištu, nebo nechat. Atribuce povinná.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Dos with Norton Commander",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "fit_bg": "#000000"
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "„Not necessarily the first“ — dřívější nástroje čárkovaně = nejisté. Nevymýšlet jména předchůdců.",
+      "diagram_generator": "dos",
+      "diagram": "Časová osa s několika čárkovanými tečkami před 1986 (bez jmen, „earlier tools“) a jednou ambrovou plnou NORTON COMMANDER 1986 nad nimi větší."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Výklad principu, týž obraz jako S01 (callback).",
+      "diagram_generator": "dos",
+      "diagram": "PÁTEŘ `dva_panely()` + `lista()`: v levém panelu se označí tři soubory ambrově, šipka a soubory přejedou do pravého.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Táž skutečná obrazovka NC jako S17, výřez na spodek s lištou 5Copy / 8Delete (VO „labelled right there on the screen“). Zoom ověřit okem.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Dos with Norton Commander",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "fit_bg": "#000000",
+          "zoom": [
+            0.0,
+            0.45,
+            1.0,
+            0.55
+          ]
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "„A good fit, not a requirement“ — panely tence, ne jako nutnost. Doplněno 2026-12-13: „often had no mouse at all“.",
+      "diagram_generator": "dos",
+      "diagram": "Mřížka textové obrazovky 80 × 25 (popisky 80 COLUMNS, 25 ROWS), bez oken; dva panely se do ní vkreslí tence."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Assert: 40 + 40 = 80 a šířky sloupců NAME 8+3, SIZE, DATE se do 38 znaků (bez rámu) vejdou — tvrzení S22 „wide enough“ spočítat, ne nakreslit od oka.",
+      "diagram_generator": "dos",
+      "diagram": "Mřížka 80 sloupců rozdělená svisle napůl (40 | 40); v každé půlce sloupce NAME · SIZE · DATE; nad levou SOURCE, nad pravou DESTINATION. Přechází do PÁTEŘE `dva_panely()`.",
+      "anim": "animace",
+      "pause": 1.8
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Sídlo Peter Norton Computing (factcheck S23).",
+      "diagram_generator": "vychod",
+      "diagram": "Mapa světa (obrys z kanálu, Natural Earth jako u 117) ztlumeně, špendlík SANTA MONICA.",
+      "pause": 0.6
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Šipka = šíření nápadu, ne konkrétní cesta.",
+      "diagram_generator": "vychod",
+      "diagram": "Táž mapa, oblouková šipka ze Santa Moniky na východ do Evropy.",
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Bez hranic konkrétních států (v 80. letech jiné hranice než dnes) — jen region.",
+      "diagram_generator": "vychod",
+      "diagram": "Táž mapa přiblížená na Evropu a bývalý SSSR, region jemně ambrově."
+    },
+    {
+      "id": "S26",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Snímek nahrál sám Vsevolod Volkov (CC BY-SA 3.0), verze 4.99 beta z roku 2000 — v obraze netvrdit rok. Svislý formát 812×897 → fit s okolím.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Volkov Commander",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "fit_bg": "#000000"
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Assert poměru délek z čísel. Velikost fotky z telefonu ověřit ve factcheck (S27) a zapsat do kódu jako konstantu se zdrojem.",
+      "diagram_generator": "vychod",
+      "diagram": "Dva pruhy v měřítku: VOLKOV COMMANDER < 64 KB (tenký) × ONE PHONE PHOTO ~3 MB (dlouhý).",
+      "anim": "animace"
+    },
+    {
+      "id": "S28",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). DN/2 (pozdější port), CC BY-SA 4.0 — scéna říká jen „started DOS Navigator in 1991“, rok v obraze nedávat ke snímku.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "DOS Navigator",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "fit_bg": "#000000"
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Vzpomínka pamětníků, ne fakt (factcheck S29) — míra jistoty i v obraze.",
+      "diagram_generator": "vychod",
+      "diagram": "Modrý panel NC = „DOS“ (rovnítko), pod tím malým písmem „as remembered by people who used it“.",
+      "pause": 1.2
+    },
+    {
+      "id": "S30",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). FAR Manager 1.80 (BSD). Skutečná obrazovka.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "FAR manager",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Portrét na Commons není. Alexandr Rošal s FARem nesouvisí — jen Eugene. Doplněno 2026-12-13: věta o kompresi a svazcích na diskety (factcheck S31).",
+      "diagram_generator": "vychod",
+      "diagram": "Jméno EUGENE ROSHAL, z něj dvě šipky: FAR MANAGER a RAR (ikona archivu). Na „usually“ FAR ustoupí (OP_TLUM), RAR zambruje a pod ním naskočí TIGHTER THAN ZIP · SPLITS ONTO FLOPPIES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Bez rozpitvání pluginů (uživatel) — jedna scéna, tři příklady ze VO.",
+      "diagram_generator": "vychod",
+      "diagram": "PÁTEŘOVÉ panely ve zmenšení s obsahem: v levém ARCHIVE.RAR rozbalený jako složka, v pravém FTP:// a \\\\NETWORK; pod tím „hundreds of plugins“.",
+      "pause": 2.2
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Rusky psaný web — otázku v obraze anglicky (překlad), malým „translated“.",
+      "diagram_generator": "vychod",
+      "diagram": "Karta ankety: HABR · 2011 · „Which two-panel file manager do you use on Windows?“"
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Data z factcheck (43,7 / 19,8 / ~21 %; ve VO zaokrouhleno). Assert součtu ≤ 100 % a pořadí. Osy s daty od prvního snímku (prázdné osy = rozbitý graf).",
+      "diagram_generator": "vychod",
+      "diagram": "Sloupcový graf: TOTAL COMMANDER 44 %, FAR 20 %, ostatní, NONE 21 %; N ≈ 5 000.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Týž rozvrh jako S34, jen přesun zvýraznění.",
+      "diagram_generator": "vychod",
+      "diagram": "Týž graf, ambrově jen NONE ~1 in 5."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Výhrada vzorku musí být v obraze (míra jistoty).",
+      "diagram_generator": "vychod",
+      "diagram": "Týž graf, nad ním štítek „readers mostly work in IT“, slovo THE NORM.",
+      "pause": 2.4
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "SKUTEČNÁ OBRAZOVKA OD UŽIVATELE: art/salamander.png (+ art/PUVOD.md). Vkládá se _kit.obrazek() do rámu okna; textový režim zvětšovat bez vyhlazování (image-rendering: pixelated). ČVUT, 1997 (factcheck S37). Pod rámem malým PRAGUE · 1997.",
+      "diagram_generator": "obrazovky",
+      "diagram": "Skutečný Servant/Altap/Open Salamander, dva panely."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Historka o jméně ze zdroje (README Salamandera, factcheck S38). Škrt čárou, ne křížkem.",
+      "diagram_generator": "cesko",
+      "diagram": "Slovo COMMANDER přeškrtnuté vodorovně (`text_skrtnuty`), pod ním SERVANT SALAMANDER."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Anekdota z HN (factcheck S39–S40), anonymně — bez jména.",
+      "diagram_generator": "cesko",
+      "diagram": "Postava se šipkou z Anglie do Česka (malá mapa Evropy), štítek 2014."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Doslovná citace. Postavy bez obličejů.",
+      "diagram_generator": "cesko",
+      "diagram": "Kancelář: řada stolů, na každém monitoru modré panely; jedna postava s oknem Průzkumníku; citát „as if I said I chose to type with my feet“."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "SKUTEČNÁ OBRAZOVKA OD UŽIVATELE: art/tc.png (+ art/PUVOD.md). Vkládá se _kit.obrazek() do rámu okna; textový režim zvětšovat bez vyhlazování (image-rendering: pixelated). Pod rámem 1993 · CHRISTIAN GHISLER · SWITZERLAND. Snímek TC na Commons (CC BY-SA, Ghislerovo svolení) je německý a zakrytý prohlížečem — proto vlastní.",
+      "diagram_generator": "obrazovky",
+      "diagram": "Skutečný Total Commander, anglické rozhraní, oba panely."
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "V 062 je to hook — tady jen jedna věta, obraz jednoduchý.",
+      "diagram_generator": "cesko",
+      "diagram": "Nápis WINDOWS COMMANDER; slovo WINDOWS se přeškrtne a nahradí TOTAL; vedle obálka dopisu se štítkem LAWYERS.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Přechod; S43 začíná „Because“ → S42 má krátkou pauzu.",
+      "diagram_generator": "filozofie",
+      "diagram": "Okno ve stylu Windows 95 (záhlaví, tlačítka vpravo) vyroste přes ztlumené panely."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "SKUTEČNÉ OBRAZOVKY OD UŽIVATELE (art/PUVOD.md): na „Explorer“ okno Exploring (art/win95-explorer.png), na „one folder at a time“ prolnutí do procházení po oknech My Computer → (C:) (art/win95-pocitac.png) — „open it, look around, open the next one“. Pod rámem WINDOWS 95 · EXPLORER, stojí na místě.",
+      "diagram_generator": "obrazovky",
+      "diagram": "Skutečný Průzkumník Windows 95: okno se stromem, pak každá složka ve vlastním okně.",
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Filozofie č. 1, neutrálně.",
+      "diagram_generator": "filozofie",
+      "diagram": "Jedna složka jako MÍSTO: velký rámeček složky, uvnitř postava; popisek A PLACE YOU VISIT."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Filozofie č. 2; obě filozofie stejně velké a stejně barevné (S45 × S46) — nehodnotit.",
+      "diagram_generator": "filozofie",
+      "diagram": "PÁTEŘ `dva_panely()`: levý panel FROM, pravý TO, mezi nimi ambrová šipka cesty; popisek ONE END OF A JOURNEY.",
+      "anim": "animace",
+      "pause": 2.6
+    },
+    {
+      "id": "S47",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Portrét (CC BY 2.0), celá hlava s odstupem, jméno vedle; BEZ zoomu (pravidlo portrétů). Vybrat z kandidátů ten nejklidnější. Pick 2 (Jesús Corrius, CC BY 2.0): [0] nemá uvedeného autora.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Miguel de Icaza",
+        "pick": 2,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 100,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S48",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Skutečný Midnight Commander (GPL). Pod VO „MouseLess Commander → Midnight Commander“. Pick 1 (mc 4.7 na Ubuntu 11.04, autor uveden): [0] nemá uvedeného autora.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Midnight Commander (2005) en",
+        "pick": 1,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "fit_bg": "#000000"
+        }
+      },
+      "pause": 1.0
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Přechod ke sporu o design.",
+      "diagram_generator": "linux",
+      "diagram": "Spojnice od panelů k ikonám desktopů (okno desktopu s panelem úloh).",
+      "pause": 0.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Logo GNOME nekreslit (ochranná známka); stačí text. „co-found“ (factcheck S50).",
+      "diagram_generator": "linux",
+      "diagram": "Jméno MIGUEL DE ICAZA → šipka → GNOME (stylizovaná stopa, ne logo)."
+    },
+    {
+      "id": "S51",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Skutečný Nautilus s rozdělenými panely (GNOME, CC BY-SA 3.0, GNOME 2.30). Zoom na pravou část (vlevo překrývá terminál) — ověřit okem.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "GNOME 2.30 Nautilus split",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false,
+          "zoom": [
+            0.5,
+            0.17,
+            0.5,
+            0.8
+          ],
+          "fit_bg": "#0a0e19"
+        }
+      }
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Odstranění = škrt přes celý panel (plocha bez písma, křížek OK).",
+      "diagram_generator": "linux",
+      "diagram": "Okno Nautilu se dvěma panely; pravý panel se přeškrtne a zmizí; štítek 2012.",
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Doslovná citace (factcheck S53).",
+      "diagram_generator": "linux",
+      "diagram": "Citace „The combination of panes and tabs is just too much.“ nahoře; dole dvě okna přichycená vedle sebe (snap)."
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "„Loudly“ = počet bublin, ne červená barva ani blesky.",
+      "diagram_generator": "linux",
+      "diagram": "Mnoho bublin naráz (prázdných i s „!“) kolem jednoho okna."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Doslovná citace.",
+      "diagram_generator": "linux",
+      "diagram": "Bublina s citací „I use the Extra Pane feature all the time… This was a major mistake.“"
+    },
+    {
+      "id": "S56",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "PICK OVĚŘEN `--search` a kontaktním listem 2026-12-07 (pick od nuly). Skutečný Nemo (Linux Mint, GPL). Pod snímek malý štítek FORK OF NAUTILUS? → raději v generátoru nic, VO stačí.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Nemo 4.0.6 screenshot",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 100,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Formulace na kartě jen parafráze — bez uvozovek.",
+      "diagram_generator": "linux",
+      "diagram": "Karta požadavku (ticket): 2017 · „Bring back split view“."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Doslovná citace; razítko CLOSED (ne „WONTFIX“, VO říká Closed).",
+      "diagram_generator": "linux",
+      "diagram": "Na kartě z S57 odpověď „Split panel doesn't fit on our design for Nautilus.“ a razítko CLOSED.",
+      "pause": 1.8
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Logo PowerToys/Microsoft nekreslit.",
+      "diagram_generator": "spor",
+      "diagram": "Karta požadavku: 2026 · POWERTOYS · „two-panel File Explorer“."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "VO výslovně: ne oficiální Microsoft — štítek to musí říct taky.",
+      "diagram_generator": "spor",
+      "diagram": "Na kartě počítadlo 5 VOTES; vedle bublina spolupracovníka (štítek COLLABORATOR, ne MICROSOFT) s ikonami TABS a SNAP."
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "SKUTEČNÁ OBRAZOVKA OD UŽIVATELE: art/win11-snap.png (+ art/PUVOD.md). Vkládá se _kit.obrazek() do rámu okna; textový režim zvětšovat bez vyhlazování (image-rendering: pixelated). NEPOVINNÉ od uživatele; když nepřijde, nakreslit kódem dvě okna vedle sebe (záloha, generátor `spor`).",
+      "diagram_generator": "obrazovky",
+      "diagram": "Skutečná dvě okna Průzkumníku Windows 11 přichycená vedle sebe; nad nimi 2012 → 2026 a „You have windows.“",
+      "pause": 0.6
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Doslovná citace (factcheck S62).",
+      "diagram_generator": "spor",
+      "diagram": "Bublina s citací „don't replace a real, single-window dual-pane layout.“",
+      "pause": 0.5
+    },
+    {
+      "id": "S62b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62b.png",
+      "note": "Uživatel 2026-12-13: vysvětlit, že dvě okna vedle sebe nejsou dvoupanelový správce. Obě strany stejně velké (konvence 1); tvrzení je věcné (F5 kopíruje do protějšího panelu), ne hodnotící.",
+      "diagram_generator": "spor",
+      "diagram": "Vlevo dvě okna složek vedle sebe, mezi nimi nic (popisek TWO WINDOWS); vpravo ikona dvou panelů s ambrovou šipkou F5 z levého do pravého (popisek TWO PANELS · F5 → OTHER PANEL)."
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Dvě strany stejně velké.",
+      "diagram_generator": "spor",
+      "diagram": "Vlákno Hacker News (stylizované, bez loga): počítadlo 300+ COMMENTS, bubliny ve dvou sloupcích.",
+      "pause": 1.0
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Doslovná citace s výpustkou.",
+      "diagram_generator": "spor",
+      "diagram": "Bublina vlevo: „I never understood the fervent love…“"
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Levý dolní roh volný (výzva k odběru), titulek krátký.",
+      "diagram_generator": "spor",
+      "diagram": "Bublina vpravo: „is much better than Explorer at so many things“ — o Total Commanderu; obě bubliny z S64 a S65 na obrazovce proti sobě.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Ústřední otázka č. 2, přebití otázky lepší otázkou.",
+      "diagram_generator": "studie",
+      "diagram": "Otázka HAS ANYONE MEASURED IT? se stopkami."
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "„We couldn't find“ = naše rešerše, ne „neexistuje“.",
+      "diagram_generator": "studie",
+      "diagram": "Prázdná police se štítkem LARGE STUDIES, lupa.",
+      "pause": 1.2
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Studentský projekt — v obraze to musí být (míra jistoty).",
+      "diagram_generator": "studie",
+      "diagram": "Karta studie: UNIVERSITY OF REGENSBURG · STUDENT PROJECT · 30 PEOPLE · 8 TASKS."
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Pořadí jako ve VO.",
+      "diagram_generator": "studie",
+      "diagram": "Tři soupeři: BUILT-IN FILE MANAGER, TWO-PANEL MANAGER, COMMAND LINE (ikony oken)."
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Data z factcheck S70 (úlohy 1/7/8, 3, 5). Assert 5 z 8. Časy jen pokud jsou ve studii — jinak jen značky.",
+      "diagram_generator": "studie",
+      "diagram": "Tabulka 8 úloh × 3 nástroje; u 5 úloh (sorting ×3, deleting, searching subfolders) značka „significantly faster“ u BUILT-IN.",
+      "anim": "animace"
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "p = 0,066 (factcheck S71). Překryv úseček = nejistota v obraze.",
+      "diagram_generator": "studie",
+      "diagram": "Úloha COMPARING TWO FOLDERS: tři pruhy, TWO-PANEL nejkratší, chybové úsečky se překrývají, štítek „not significant (p = 0.066)“.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "note": "Otázka, ne verdikt.",
+      "diagram_generator": "studie",
+      "diagram": "Skóre: BUILT-IN vs TWO-PANEL s otazníkem.",
+      "pause": 1.0
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "note": "Obrat „Look at who was tested“.",
+      "diagram_generator": "studie",
+      "diagram": "Lupa na skupinu 30 postav."
+    },
+    {
+      "id": "S74",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S74.png",
+      "note": "Studie to nezjišťovala (factcheck S74) — „NOT ASKED“, ne „no“.",
+      "diagram_generator": "studie",
+      "diagram": "30 postav, každá u svého systému (tři skupiny podle OS); nad nimi otazník „used two panels before?“ — NOT ASKED.",
+      "pause": 0.6
+    },
+    {
+      "id": "S75",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S75.png",
+      "note": "Čárkovaně = domněnka (quite possibly).",
+      "diagram_generator": "studie",
+      "diagram": "Dvě ikony: BUILT-IN se štítkem FAMILIAR, TWO-PANEL se štítkem „possibly not“ čárkovaně.",
+      "pause": 1.6
+    },
+    {
+      "id": "S76",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S76.png",
+      "note": "Odtud výklad, ne měření → konvence čárkované čáry platí S77–S82.",
+      "diagram_generator": "studie",
+      "diagram": "Přechodová deska: obě ikony z S75 ztlumené, mezi nimi slovo ARGUABLY.",
+      "pause": 1.4
+    },
+    {
+      "id": "S77",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S77.png",
+      "note": "Kvalitativní graf bez čísel na svislé ose (výklad, ne data) — čárkovaně podle konvence.",
+      "diagram_generator": "vyklad",
+      "diagram": "Graf: vodorovně „times used“ (1, 10, 100, 1000), svisle „how good it feels“; ČÁRKOVANÁ křivka EXPLORER / FINDER — vysoko hned od začátku, pak plochá."
+    },
+    {
+      "id": "S78",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S78.png",
+      "note": "Zkřížení je výklad (arguably) — čárkovaně; žádný konkrétní bod průsečíku.",
+      "diagram_generator": "vyklad",
+      "diagram": "Týž graf, přidá se ČÁRKOVANÁ křivka TWO-PANEL: nízko na začátku, stoupá a u 1000 je nad Explorerem.",
+      "anim": "animace"
+    },
+    {
+      "id": "S79",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S79.png",
+      "note": "Týž rozvrh grafu (registr invariantů).",
+      "diagram_generator": "vyklad",
+      "diagram": "Týž graf, značka „3 files a week“ vlevo, kde je Explorer nahoře."
+    },
+    {
+      "id": "S80",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S80.png",
+      "note": "Týž rozvrh grafu.",
+      "diagram_generator": "vyklad",
+      "diagram": "Týž graf, značka „all day, every day“ vpravo, kde je two-panel nahoře.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S81",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S81.png",
+      "note": "Pointa: oba popisují tentýž nástroj poctivě.",
+      "diagram_generator": "vyklad",
+      "diagram": "Týž graf s oběma značkami; u každé postava, nad nimi „different moments“.",
+      "pause": 0.5
+    },
+    {
+      "id": "S82",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82.png",
+      "note": "Neutrální — obě fajfky stejné.",
+      "diagram_generator": "vyklad",
+      "diagram": "Obě postavy z S81 bez grafu, každá s fajfkou; NOBODY IS WRONG.",
+      "pause": 2.2
+    },
+    {
+      "id": "S83",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S83.png",
+      "note": "Začíná okno závěrečné obrazovky (posledních 20 s): HORNÍ polovina volná.",
+      "diagram_generator": "zaver",
+      "diagram": "Řada éry v DOLNÍ polovině: DOS · WINDOWS · LINUX · MOUSE · TOUCHSCREEN · BIG SCREENS; pod každou malá ikona dvou panelů.",
+      "anim": "animace"
+    },
+    {
+      "id": "S84",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S84.png",
+      "note": "Refrén S01 (záměr, factcheck). Páteř se smí pohnout jen tady (závěr) — posunutá dolů kvůli závěrečné obrazovce. HORNÍ polovina volná.",
+      "diagram_generator": "zaver",
+      "diagram": "PÁTEŘ ve výplatě: `lista()` s F5 COPY a F8 DELETE, nad ní 1986 → 2026, vše v DOLNÍ polovině.",
+      "pause": 1.6
+    },
+    {
+      "id": "S85",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S85.png",
+      "note": "Otázka do komentářů (docs/cta.md). HORNÍ polovina volná pro dlaždici a odběr. Delší pauza, ať deska drží.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska, v dolní polovině otázka ONE PANEL, OR TWO? a dvě ikony (jeden panel / dva panely) stejně velké.",
+      "pause": 3.0
+    }
+  ]
+}
