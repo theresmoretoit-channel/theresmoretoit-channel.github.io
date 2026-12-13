@@ -1,0 +1,711 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "PRVNÍ SCÉNA NESE MYŠLENKU: věta, která o rodu neříká nic. Páteř videa = řada dlaždic věty (veta() v _kit.py); vrátí se v S65 na týchž souřadnicích. Akcent (tlumená tyrkysová) v celém videu znamená JEDINĚ ‚tady jazyk chce znát rod‘.",
+      "diagram_generator": "veta",
+      "diagram": "Páteř: řada dlaždic slov I | was | tired | yesterday. na pevných souřadnicích (veta()), nic zvýrazněné, nad ní malý štítek ENGLISH."
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Rod mluvčího se píše SLOVY (MAN/WOMAN), ne panáčkem v sukni a ne růžovou/modrou: barva bez významu si ho vyrobí. Animace: koncovky se rozsvítí ve chvíli, kdy je Piper vysloví.",
+      "diagram_generator": "veta",
+      "diagram": "Anglická řada ztlumená nahoře; pod ní dvě české řady na souřadnicích páteře: MAN: Byl jsem unavený. / WOMAN: Byla jsem unavená. Koncovky -l/-ý a -la/-á akcentem.",
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Beat téhož obrazu (mění se jen ztlumení), ne nový střih.",
+      "diagram_generator": "veta",
+      "diagram": "Tentýž obraz jako S02, ale zbytek vět ztlumený a svítí jen čtyři koncovky; popisek: TWO ENDINGS = INFORMATION ABOUT THE SPEAKER."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Němčina v háčku NEMÁ rod mluvčího (notes, vada 1 draftu ChatGPT). Kresba nesmí naznačit opak: žádná dlaždice v akcentu.",
+      "diagram_generator": "veta",
+      "diagram": "Řada DEUTSCH: Ich | war | müde. bez akcentu; vpravo malé der / die / das ztlumeně (‚famous for three genders‘); pod řadou SAME FOR A MAN AND A WOMAN."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Animace: obě křivky se vykreslí stejně (shoda výslovnosti), e v písmu svítí. Oba tvary čte TENTÝŽ hlas (siwis): scéna dokazuje, že znějí stejně, a dva různé hlasy by ten rozdíl vyrobily.",
+      "diagram_generator": "veta",
+      "diagram": "Dvě francouzské řady J'étais | fatigué. / J'étais | fatiguée. — koncové e akcentem; pod každou táž zvuková křivka a mezi nimi =.",
+      "anim": "animace"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Rým s S05: tytéž souřadnice řad i křivek, mění se jen konec druhé křivky.",
+      "diagram_generator": "veta",
+      "diagram": "Je suis | content. / Je suis | contente. — křivka druhé řady má navíc výběžek na konci (slyšitelné t), ten v akcentu; mezi křivkami ≠."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Finština bez rodu ve slovese ani v zájmenu.",
+      "diagram_generator": "veta",
+      "diagram": "SUOMI: Olin | väsynyt. bez akcentu; pod tím jedna dlaždice hän pokrývající he i she (závorka)."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Čárkovaná = to, co standardní mluvnice nenabízí. Scénář: ‚offers only those two‘ — kresba nesmí tvrdit, že třetí tvar neexistuje vůbec (S46 ho ukáže).",
+      "diagram_generator": "veta",
+      "diagram": "Tři řady pod sebou: ENGLISH ✓, SUOMI ✓, ČEŠTINA: dvě plné krabičky BYL / BYLA a vedle třetí prázdná ČÁRKOVANÁ s otazníkem (‚neither‘)."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "assert 254 + 124 == 378. Akcent = rod v zájmenech (124 zahrnuje i 1 jazyk s rodem jen ve 3. os. mn. č., proto popisek ‚gender in pronouns‘, ne ‚he/she‘). Animace: tečky naskočí, pak se 124 rozsvítí. Mřížka na pevných souřadnicích, vrací se v S52.",
+      "diagram_generator": "pruzkum",
+      "diagram": "Mřížka 378 teček (WALS 44A). 254 v barvě kresby = NO GENDER IN PRONOUNS, 124 akcentem = gender in pronouns; velké 2 / 3 u většiny.",
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "WALS je výběrový vzorek (notes: podat jako vzorek).",
+      "diagram_generator": "pruzkum",
+      "diagram": "Tatáž mřížka ztlumená; popisek A SAMPLE, NOT A CENSUS · 378 LANGUAGES; a věta A SEPARATE HE AND SHE ISN'T THE HUMAN DEFAULT."
+    },
+    {
+      "id": "S11",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S11.png",
+      "note": "Atmosférický předěl za úvodní otázkou. Za scénou VÝZVA k odběru (~1:40). 2026-12-12: původní seed (odvozený z ID) měl prostřední postavě stůl zaříznutý do zad -> nový prompt (dva lidé proti sobě, nikdo jiný), ze tří seedů vybral uživatel 19513: na postavách nejde poznat gender a nemá kazy (19511 lidé u dvou stolů, 19512 noha židle přes stehno).",
+      "prompt": "two people sitting face to face at one small round table in a quiet street cafe, seen from a distance, open notebook between them, nobody else, wide shot, no text",
+      "pause": 2.4,
+      "vyzva": true,
+      "seed": 19513
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Levý dolní roh PRÁZDNÝ — přes S12 a začátek S13 běží výzva k odběru (x < 22 %, y > 75 %).",
+      "diagram_generator": "tri_mista",
+      "diagram": "Tři prázdné očíslované rámečky 1 · 2 · 3 v horní polovině, uprostřed."
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Přihrádky jednou barvou, třídy nejsou pohlaví. Přihrádky na pevných souřadnicích — vrací se v S14 a S25. Levý dolní roh prázdný v prvních ~1 s (konec výzvy). Animace: předměty dopadnou do přihrádek.",
+      "diagram_generator": "tri_mista",
+      "diagram": "Rámeček 1 GRAMMATICAL GENDER: tři přihrádky MASCULINE / FEMININE / NEUTER (stejná barva), do nich padá ikona stolu (der Tisch), dveří (die Tür) a knihy (das Buch).",
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Rým s S13 (tytéž přihrádky).",
+      "diagram_generator": "tri_mista",
+      "diagram": "Tytéž přihrádky; v NEUTER: das Mädchen s koncovkou -chen akcentem a pod tím to děvče. Popisek NEUTER ≠ SEX."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Angličtina: rod v zájmenech, podstatná jména bez rodu.",
+      "diagram_generator": "tri_mista",
+      "diagram": "Rámeček 2 PRONOUNS: dlaždice he | she akcentem; vedle the table / the door / the book v jedné přihrádce bez rodu."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Šipka = shoda (příčina → tvar). Animace: šipky se protáhnou a koncovky rozsvítí.",
+      "diagram_generator": "tri_mista",
+      "diagram": "Rámeček 3 AGREEMENT: řada Byla | jsem | unavená; od mluvčího (tečka vlevo) vedou dvě šipky na koncovky -la a -á.",
+      "anim": "animace"
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Druhý sdílený tvar: mapa() v _kit.py. Plní se po blocích a celá se vrátí v S66.",
+      "diagram_generator": "tri_mista",
+      "diagram": "Mapa: tři sloupce GENDER IN NOUNS | PRONOUNS | AGREEMENT, prázdné řádky; nadpis WHERE DOES IT PUT IT?",
+      "pause": 2.4
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "‚Its grammar asks in just one place.‘",
+      "diagram_generator": "anglictina",
+      "diagram": "Mapa (mapa()) s řádkem ENGLISH: akcent jen ve sloupci PRONOUNS (he / she); pod tím I · you · we · they a ADJECTIVES — / VERBS — bez akcentu."
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Postavy bez znaků pohlaví. Akcent jen u třetí osoby.",
+      "diagram_generator": "anglictina",
+      "diagram": "Tři neutrální postavy (kolečko + tělo): I (mluvčí), YOU (posluchač), třetí stranou HE / SHE akcentem. Malé actor / actress ztlumeně jako slovník.",
+      "pause": 0.5
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Beat S19.",
+      "diagram_generator": "anglictina",
+      "diagram": "Tatáž trojice; u třetí postavy dlaždice he / she → ONE WORD TO CHANGE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "their NENÍ v akcentu: akcent znamená „jazyk chce znát rod“ a singulární they je právě to místo, kde ho nechce. Osa 1300–2020 na pevných souřadnicích, pokračuje v S28–S29.",
+      "diagram_generator": "anglictina",
+      "diagram": "Řada Someone | left | their | umbrella.; their zdůrazněné OBRYSEM v barvě kresby (ne akcentem) s popiskem SINGULAR THEY; pod ní osa 1300–2020 s bodem c. 1375 · OXFORD ENGLISH DICTIONARY."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Bez loga Merriam-Webster (ochranná známka) a bez citace hesla v uvozovkách, není ověřené doslovné znění.",
+      "diagram_generator": "anglictina",
+      "diagram": "Karta slovníku: they · for one person · non-binary · 2019. Pod tím they are ✓ / they is ✗ drobně.",
+      "pause": 0.6
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Krátký předěl k historii.",
+      "diagram_generator": "anglictina",
+      "diagram": "Prázdná osa 900 → 2000 a nápis BY ACCIDENT.",
+      "pause": 0.6
+    },
+    {
+      "id": "S24",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S24.png",
+      "note": "Stará angličtina = první list rukopisu Beowulfa (f. 132r, „HWÆT WE GARDE“), PD. PICK Z KONTAKTNÍHO LISTU 2026-12-12 (dotaz „Beowulf manuscript“, výsledek [0]); dotaz zúžen na název listu, ať pick 0 nezávisí na pořadí. Na výšku -> fit 0.84 s rozostřeným okolím.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Beowulf Cotton MS Vitellius A XV f. 132r",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Rým s S13: ženské slovo ve středním a mužském rodě = rod ≠ pohlaví.",
+      "diagram_generator": "anglictina",
+      "diagram": "Přihrádky ze S13 (tytéž souřadnice): wīf v NEUTER, wīfmann v MASCULINE s -mann akcentem.",
+      "pause": 0.5
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Animace: tvary se slijí do jednoho the (tvary se hýbou, text jen bledne). Paradigma členu, ne vymyšlené koncovky.",
+      "diagram_generator": "anglictina",
+      "diagram": "Tvary staroanglického členu „the“ (se MASC., sēo FEM., þæt NEUT. v akcentu, dál þone, þǣre, þǣm, þæs, þȳ) se podél osy 1100 → 1400 stahují a blednou do jediné dlaždice the.",
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "‚One small corner.‘",
+      "diagram_generator": "anglictina",
+      "diagram": "Z celé soustavy zbyl jeden roh: he · she · it akcentem, zbytek prázdný obrys."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Fisher ‚is often credited as the first‘ → u 1745 bez slova FIRST.",
+      "diagram_generator": "anglictina",
+      "diagram": "Osa ze S21: c. 1375 singular they · 1745 Ann Fisher, grammar · 1850 Act of Parliament: words for men include women.",
+      "pause": 0.6
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "assert 1745 - 1375 == 370.",
+      "diagram_generator": "anglictina",
+      "diagram": "Tatáž osa; závorka mezi 1375 a 1745 = ~370 YEARS, they starší.",
+      "pause": 2.4
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Rod je v podstatném jménu. Lehrerin čte ženský hlas ({de-f}).",
+      "diagram_generator": "nemcina",
+      "diagram": "Řada páteře DEUTSCH: Ich bin müde. bez akcentu; pod ní Ich bin Lehrer. / Ich bin Lehrerin. s -in akcentem.",
+      "pause": 0.5
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "assert 99 + 1 == 100. Ženy/muži tvarem tečky, ne barvou. Animace: tečky naskočí, pak nápis.",
+      "diagram_generator": "nemcina",
+      "diagram": "100 teček (99 plných, 1 prázdná) s legendou ● WOMAN ○ MAN; nad nimi 100 × LEHRER, Lehrer akcentem.",
+      "anim": "animace"
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Škrtá se značka, ne celé slovo (‚neplatí takhle‘ vs ‚neplatí vůbec‘).",
+      "diagram_generator": "nemcina",
+      "diagram": "Lehrer*innen s hvězdičkou akcentem; pod tím drobně Lehrer:innen, Lehrer_innen; razítko BAVARIA 2024 · SCHOOLS AND PUBLIC OFFICES přeškrtává jen značky."
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Problém nejsou zájmena, ale každé podstatné jméno o osobě.",
+      "diagram_generator": "nemcina",
+      "diagram": "Čtyři dlaždice TEACHER · DOCTOR · STUDENT · FRIEND, pod každou německé dvojice Lehrer/in, Arzt/Ärztin, Student/in, Freund/in s akcentem na rozdílu.",
+      "pause": 2.2
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Uvedení bloku ‚jen v písmu‘.",
+      "diagram_generator": "pismo",
+      "diagram": "Dvě ikony vedle sebe: pero a zvuková křivka; otazník mezi nimi."
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Rým s S05.",
+      "diagram_generator": "pismo",
+      "diagram": "Řady fatigué / fatiguée ze S05 na stejných souřadnicích; křivky shodné, nad e pero."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Ministrova věta parafrází, ne v uvozovkách (fact check: Blanquer o écriture inclusive obecně).",
+      "diagram_generator": "pismo",
+      "diagram": "il + elle → iel (dlaždice splynou); pod tím LE ROBERT, 2021 a ztlumeně EDUCATION MINISTER: NOT THE FUTURE OF FRENCH."
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Mluvená čínština: jedno slovo.",
+      "diagram_generator": "pismo",
+      "diagram": "Jedna zvuková křivka tā, z ní tři šipky na HE · SHE · IT."
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Písmo Source Han Sans / Noto Sans CJK. Animace: znaky naskočí jeden po druhém.",
+      "diagram_generator": "pismo",
+      "diagram": "Pod tā tři znaky 他 · 她 · 它, 她 akcentem s popiskem ~100 YEARS OLD.",
+      "anim": "animace"
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "‚Is credited with‘ → bez slova INVENTED. Animace: výměna části znaku (tvary se hýbou).",
+      "diagram_generator": "pismo",
+      "diagram": "Velký 他: levá část 亻 (PERSON) vyjede ven, na její místo vjede 女 (WOMAN) → 她. Popisek c. 1917 · LIU BANNONG.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Délky pruhů ze stejné časové osy, ne od oka.",
+      "diagram_generator": "pismo",
+      "diagram": "Dva pruhy: ENGLISH LOST ITS GENDER — dlouhý pruh přes staletí; CHINESE GAVE WRITTEN PRONOUNS A GENDER — krátký pruh; spoken tā beze změny."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "‚Only the pen has to decide.‘",
+      "diagram_generator": "pismo",
+      "diagram": "Bublina tā ✓; vedle pero se dvěma znaky 他 / 她 a otazníkem.",
+      "pause": 2.4
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Uvedení českého bloku.",
+      "diagram_generator": "cestina",
+      "diagram": "Řada páteře ČEŠTINA s akcentem na několika dlaždicích naráz (rod se ‚rozlévá‘ větou)."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "assert 4 místa (scénář ‚four times‘). Animace synchronní s Piperem. Ženský tvar, protože česky mluví Kasandra (mužský hlas jen v S02).",
+      "diagram_generator": "cestina",
+      "diagram": "Nahoře anglická věta bez akcentu (No gender); pod ní česká na třech řádcích; čtyři místa rodu v ženském tvaru (byla, unavená, šla, uvařila) se rozsvěcují s čísly 1–4.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Přítomný čas taky.",
+      "diagram_generator": "cestina",
+      "diagram": "Jsem unavený. / Jsem unavená. s koncovkami akcentem, štítek NOW."
+    },
+    {
+      "id": "S45",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S45.png",
+      "note": "Atmosférická otázka. Záměrně bez postavy: SDXL by nebinárního člověka kreslil stereotypem.",
+      "prompt": "an empty chair at a library desk with an open grammar book and a notebook, soft window light, quiet, wide shot, no text"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Žádná možnost není zvýrazněná jako správná.",
+      "diagram_generator": "cestina",
+      "diagram": "Tři řádky možností: SWITCH (byl ⇄ byla), PLURAL (oni byli…), NEUTER (Bylo jsem unavené.); u neutra ztlumeně OBJECTS · THE YOUNG.",
+      "pause": 0.5
+    },
+    {
+      "id": "S46b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46b.png",
+      "note": "Vizuální pointa: v úhybné větě není kde svítit.",
+      "diagram_generator": "cestina",
+      "diagram": "Unavilo mě to. a Potřebuju se vyspat. jako řady dlaždic BEZ jediného akcentu; nad nimi DODGE."
+    },
+    {
+      "id": "S46c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46c.png",
+      "note": "Lomítko nejde vyslovit.",
+      "diagram_generator": "cestina",
+      "diagram": "Papír s unavený/á (lomítko akcentem) a vedle bublina řeči s přeškrtnutým lomítkem."
+    },
+    {
+      "id": "S46d",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46d.png",
+      "note": "‚Czech has no good solution.‘",
+      "diagram_generator": "cestina",
+      "diagram": "Sloupec bublin rozhovoru, každá jiný úhyb, poslední už jako formulář; popisek NO GOOD SOLUTION · ONLY LESS BAD ONES.",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Rým s S08.",
+      "diagram_generator": "cestina",
+      "diagram": "Krabičky BYL / BYLA ze S08 (tytéž souřadnice), bez třetí; ŽÁDNÁ nezaškrtnutá, aby kresba nenaznačovala, kterou volit. Pod tím řada dvanácti zaškrtnutých políček = každá věta jedno rozhodnutí."
+    },
+    {
+      "id": "S47b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47b.png",
+      "note": "ŽÁDNÉ tři puntíky macOS. Bez loga konkrétního asistenta. Animace: koncovka v bublině se přepíná podle hlasu.",
+      "diagram_generator": "cestina",
+      "diagram": "Okno chatu se záhlavím ve stylu Windows (minimalizovat/maximalizovat/zavřít vpravo, tlacitka_okna() ze 134). Bublina AI střídá Spletl / Spletla / Spletlo jsem se, koncovka akcentem.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S47c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47c.png",
+      "note": "Rým s S47b.",
+      "diagram_generator": "cestina",
+      "diagram": "Totéž okno; bublina AI: Jsi si jistý? / jistá? a u uživatele otazník GUESSING.",
+      "pause": 2.6
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Tvar OVĚŘEN 2026-12-12 (en/pl Wikipedia Dukaism/Dukaizmy): dukaismus 1. os. min. času je „(z)robiłum“ (ženský tvar, a -> u), NE „byłom“ (to je střední rod, Murderbot). Kreslí se zrobić, které stránky uvádějí doslova.",
+      "diagram_generator": "polstina",
+      "diagram": "POLSKI · „I DID“: MAN zrobiłem · WOMAN zrobiłam (koncovky akcentem) · NEITHER zrobiłum (bez akcentu); vedle JACEK DUKAJ · NOVEL · 2004, pod tím NOW USED BY SOME NON-BINARY POLES.",
+      "pause": 2.2
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Rod v oslovení.",
+      "diagram_generator": "hebrejstina",
+      "diagram": "Mluvčí → šipka YOU → posluchač; šipka akcentem."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Hebrejština písmem Noto Sans Hebrew + přepis. Rozdíly akcentem.",
+      "diagram_generator": "hebrejstina",
+      "diagram": "Tabulka: YOU אתה atá / את at; YOU WRITE כותב kotev / כותבת kotevet; sloupce TO A MAN / TO A WOMAN; drobně I WRITE: two forms too.",
+      "pause": 0.5
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Mluvčí musí hádat.",
+      "diagram_generator": "hebrejstina",
+      "diagram": "Neutrální postava cizího člověka s otazníkem; nad ní dvě bubliny kotev? / kotevet?"
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "assert 18 + 2 == 20 (WALS 44A). Animace: z 378 zhasnou všechny kromě 20.",
+      "diagram_generator": "pruzkum",
+      "diagram": "Mřížka 378 teček ze S09 (tytéž souřadnice), svítí jen 20: GENDER IN ‚I‘ OR ‚YOU‘.",
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Čárkovaná = návrh, ne standard; čárkovaný sloupec šedomodře, ne akcentem. Přepis podle [JTA]: talmideh, lomdeh.",
+      "diagram_generator": "hebrejstina",
+      "diagram": "Tabulka mluvnice se sloupci M | F a nový ČÁRKOVANÝ sloupec třetí sady koncovek.",
+      "pause": 2.4
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Uvedení bloku jazyků bez rodu.",
+      "diagram_generator": "bez_rodu",
+      "diagram": "Mapa ze S17 s řádkem NOWHERE — prázdné sloupce.",
+      "pause": 0.6
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Bez akcentu: tady jazyk rod nechce.",
+      "diagram_generator": "bez_rodu",
+      "diagram": "Tři řady páteře: SUOMI Hän on lääkäri. / MAGYAR Ő orvos. / TÜRKÇE O doktor.; zájmeno = jedna dlaždice se závorkou HE / SHE."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Krabičky prázdné, ne přeškrtnuté (nic se neruší, nic není potřeba).",
+      "diagram_generator": "bez_rodu",
+      "diagram": "Tytéž tři řady, vpravo tři prázdné krabičky NEW PRONOUN · REFORM · SPECIAL ENDING, všechny prázdné."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Dva rejstříky, jedna osoba.",
+      "diagram_generator": "bez_rodu",
+      "diagram": "Finština: SPEECH → se (= IT), WRITING & FORMAL → hän."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Táž funkce, jiný společenský význam.",
+      "diagram_generator": "bez_rodu",
+      "diagram": "Slovo IT dvakrát: ČEŠTINA ‚to‘ → ODD, EVEN INSULTING; SUOMI PUHE ‚se‘ → NORMAL."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Okno ve stylu Windows. Žádné logo Google.",
+      "diagram_generator": "bez_rodu",
+      "diagram": "Obecné okno překladače (bez loga): o bir doktor, o bir hemşire → he is a doctor, she is a nurse (he/she akcentem); pod tím 2018: BOTH VERSIONS.",
+      "pause": 2.4
+    },
+    {
+      "id": "S60",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S60.png",
+      "note": "Atmosférická otázka před obratem.",
+      "prompt": "people talking at tables in a busy street cafe seen from across the street, soft overcast light, wide shot, no text"
+    },
+    {
+      "id": "S61",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Konkrétní místo se jménem -> archiv. PICK Z KONTAKTNÍHO LISTU 2026-12-12: čelní denní záběr pod zataženým nebem (CC BY 4.0), klidnější než zlaté noční snímky; dotaz zúžen na název souboru. Zákon jménem NEUVÁDĚT (číslo neověřeno).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Hungary Budapest DSC 0047 DxO",
+        "pick": 0,
+        "grade": {
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Hlavní pointa. Za scénou VÝZVA k odběru → v S63 musí být levý dolní roh prázdný.",
+      "diagram_generator": "spolecnost",
+      "diagram": "Dvě karty vedle sebe: LANGUAGE NEUTRAL ≠ SOCIETY NEUTRAL a GENDERED LANGUAGE → ROOM FOR SOMETHING NEW.",
+      "pause": 2.8,
+      "vyzva": true
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Levý dolní roh prázdný (výzva). Animace: hen naskočí čárkovaně.",
+      "diagram_generator": "spolecnost",
+      "diagram": "SVENSKA: han (HE) · hon (SHE); 1966 přibude ČÁRKOVANÁ dlaždice hen; osa 1966 → s nápisem DECADES: NOTHING.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Čárkovaná → plná = návrh → přijaté slovo. Animace přechodu.",
+      "diagram_generator": "spolecnost",
+      "diagram": "Táž osa: 2012 CHILDREN'S BOOK · 2015 SAOL WORD LIST; hen se z čárkované změní na plnou. Popisek NOBODY VOTED.",
+      "pause": 2.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Řada S01 se NESMÍ posunout. Animace: řady naskočí jedna po druhé.",
+      "diagram_generator": "zaver",
+      "diagram": "Výplata páteře: I | was | tired | yesterday. na souřadnicích S01, pod ní postupně řady ČEŠTINA, DEUTSCH, FRANÇAIS, SUOMI; akcenty jako v jejich blocích; popisek SAME MEANING.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "POSLEDNÍCH 20 s: horní polovina PRÁZDNÁ pro dlaždici a kolečko závěrečné obrazovky.",
+      "diagram_generator": "zaver",
+      "diagram": "Rekapitulace na mapě ze S17: ONE PRONOUN (en) · EVERY SENTENCE (cs) · ONLY IN WRITING (fr, zh) · NEVER (fi, hu, tr). Celé v dolní polovině.",
+      "pause": 1.6
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Závěrečná deska: horní polovina prázdná, statická.",
+      "diagram_generator": "zaver",
+      "diagram": "Otázka do komentářů v dolní polovině: KEEP GRAMMATICAL GENDER — OR GET RID OF IT?",
+      "pause": 3.0
+    }
+  ]
+}

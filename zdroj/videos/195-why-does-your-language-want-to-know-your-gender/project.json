@@ -1,0 +1,176 @@
+{
+  "title": "Why Does Your Language Want to Know Your Gender?",
+  "slug": "195-why-does-your-language-want-to-know-your-gender",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly editorial illustration, how people speak to each other, two people talking across a table, open old grammar books and dictionaries, school blackboards, quiet libraries and street cafes, soft neutral grey-blue background, warm paper ivory tones, muted teal as the only accent, calm curious mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, flag, rainbow, protest sign, faces, close-up face, oversaturated, neon, blurry, low quality, deformed, sunrise, sunset, dawn, dusk, lens flare"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 195,
+    "music_sections": [
+      [
+        "S01",
+        "S03"
+      ],
+      [
+        "S09",
+        "S11"
+      ],
+      [
+        "S23",
+        "S27"
+      ],
+      [
+        "S37",
+        "S41"
+      ],
+      [
+        "S45",
+        "S46"
+      ],
+      [
+        "S54",
+        "S56"
+      ],
+      [
+        "S62",
+        "S64"
+      ],
+      [
+        "S65",
+        "S67"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "1375": "thirteen seventy-five",
+    "1745": "seventeen forty-five",
+    "1850": "eighteen fifty",
+    "1917": "nineteen seventeen",
+    "1966": "nineteen sixty-six",
+    "2004": "two thousand and four",
+    "2012": "twenty twelve",
+    "2015": "twenty fifteen",
+    "2018": "twenty eighteen",
+    "2019": "twenty nineteen",
+    "2020": "twenty twenty",
+    "2021": "twenty twenty-one",
+    "2024": "twenty twenty-four",
+    "wif": "weef",
+    "wifmann": "weefmann",
+    "iel": "yel",
+    "il and elle": "eel and ell",
+    "Le Robert": "luh Roh-bair",
+    "Fatigué": "Fah-tee-gay",
+    "fatiguée": "fah-tee-gay",
+    "Liu Bannong": "Leo Bahnnong",
+    "Jacek Dukaj": "Yatsek Doo-kai",
+    "han": "hahn",
+    "hon": "hoon",
+    "hän": "hann",
+    "Hän": "Hann",
+    "se": "seh",
+    "Lehrer": "Lairer",
+    "atá": "ah-tah",
+    "it's at": "it's aht",
+    "kotev": "koh-tev",
+    "kotevet": "koh-tev-et",
+    "o bir doktor, o bir hemşire": "oh beer doktor, oh beer hem-shee-reh",
+    "O doktor": "Oh dock-tor",
+    "a person \"it\"": "a person... \"it\"..."
+  },
+  "archive_grade": {
+    "saturation": 95,
+    "tint_amount": 0,
+    "vignette": false
+  },
+  "foreign": {
+    "engine": "piper",
+    "model_dir": "models/piper",
+    "pause_before": 0.35,
+    "pause_after": 0.45,
+    "voices": {
+      "cs": "cs_CZ-kasandra-medium",
+      "de": "de_DE-thorsten-medium",
+      "de-f": "de_DE-kerstin-medium",
+      "fr": "fr_FR-siwis-medium",
+      "fi": "fi_FI-harri-medium",
+      "hu": "hu_HU-anna-medium",
+      "cs-m": "cs_CZ-jirka-medium"
+    },
+    "gain_db": 2.5,
+    "vyslov": {
+      "cs-m": {
+        "Byl jsem": "Byl sem"
+      }
+    }
+  }
+}

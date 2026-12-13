@@ -1,0 +1,581 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py): 1) AMBER = o tomhle je teď řeč, NE „dobré/špatné“. 2) Každý obyvatel krabice má JEDEN tvar, kreslený jednou funkcí: molekula = plná tečka `molekula()`, foton = krátká vlnka `foton()` v barvě VLNA (studená modrobílá, NE žlutá — tepelné fotony nejsou viditelné světlo), neutrino = drobná tečka s dlouhou rovnou stopou, která PROCHÁZÍ stěnou `neutrino()`, temná hmota = řídký čárkovaný opar s otazníkem `tm_opar()` (podstata neznámá, nikdy částice s popiskem), pole = jemná mřížka vodorovných čar `pole()`; nulové kmity se kreslí jako ROZMAZANÝ PÁS kolem čáry (`pole(rozmaz=…)`), který se nikdy nezúží na nulu — je to rozptyl, NE pohyb v čase (factcheck S30: vakuum je stacionární stav). Žádné chvění, poskakování ani třes. 3) ČÁRKOVANĚ (HYPO) = odhad / nedetekováno / návrh (neutrina pozadí, temná hmota, 10⁵⁵ a 10¹²⁰, návrh se silnou silou); plně = změřeno. 4) Ztlumené (OP_TLUM) = teď se o tom nemluví. 5) Čísla, počty teček a poměry se počítají v kódu a hlídají assertem. 6) Obraz výpočtu (S31) se značí čárkovaným rámem a nápisem PICTURE OF THE MATHS, ne jako pozorování. PÁTEŘ `krabice()` — otevřená krabice zepředu (vnější čtverec + vnitřní zadní stěna v perspektivě) na KRABICE_XY vlevo od středu, na týchž souřadnicích v S01–S04, S13, S15–S17, S20, S22, S25–S27, S29, S54; v S55 zmenšená do dolní poloviny (závěrečná deska, jediné místo, kde se smí pohnout). MOTIV `inventar()` — panel vpravo nadepsaný PER CUBIC CENTIMETRE, řádky přibývají v pořadí videa (AIR, LEFT AFTER PUMPING, PHOTONS FROM THE WALLS, COSMIC BACKGROUND, NEUTRINOS, DARK MATTER), vždy na týchž souřadnicích; v S54 kompletní. VÝZVA k odběru za S12 a S40: S12, S13, S40 a S41 mají levý dolní roh (x < 22 %, y > 75 %) prázdný a krátký/vycentrovaný nadpis. ZÁVĚREČNÁ OBRAZOVKA: S55 a S56 kreslí jen do dolní poloviny. První scéna nese myšlenku (vyprazdňování krabice), ne atmosféru — žádné SDXL.",
+      "diagram_generator": "uvod",
+      "diagram": "PÁTEŘ `krabice()` plná: hustý roj molekul (stovky teček, náhodně, seed pevný) a pár předmětů jako obrysy (kostka, kulička). Animace: předměty zmizí na „not just the things inside“, pak tečky po vlnách ubývají směrem ven otvorem v horní stěně (malé hrdlo vývěvy nahoře). Žádný text kromě nadpisu EMPTY THE BOX.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Factcheck: nekreslit cukrovou kostku s popiskem „1 cm³“ — krychle 1 cm je MENŠÍ než kostka (kostka má 3–5 cm³). Číslo vypsané celé, ať je vidět, kolik nul. Od teď už jen centimetrová krychle.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo zmenšená krabice ztlumeně. Uprostřed krychle 1 cm (hrana s kótou 1 cm) a vedle VĚTŠÍ kostka cukru (obrys, popisek SUGAR CUBE), krychle zřetelně menší. Vpravo `inventar()` s prvním řádkem AIR · 25 000 000 000 000 000 000 (číslo vypsané celé, assert 2.5e19). Nadpis ONE CUBIC CENTIMETRE OF AIR."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Otazník je od začátku — divák má cítit, že odpověď „obviously“ je past (S04 ji hned shodí).",
+      "diagram_generator": "uvod",
+      "diagram": "Krabice; animace: poslední hrstka molekul odchází hrdlem, krabice zůstane prázdná. Na „The box is empty“ se uvnitř objeví nápis EMPTY? (INK, střed krabice).",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Ukázat tvary všech obyvatel předem, bez jmen — video je pak jmenuje jednoho po druhém. Škrtá se tvrzení „empty“, ne krabice.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž prázdná krabice; nápis EMPTY? se přeškrtne (`text_skrtnuty`). Uvnitř se rozsvítí pět drobných značek, každá svým tvarem z konvence (vlnka, tečka se stopou, opar, mřížka pole), zatím bez popisků. Vpravo nahoře nápis NO PUMP CAN REMOVE THESE."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Konec úvodu, otázky videa. Šipky ven = „pushing apart“, galaxie jen jako tečky/elipsy, žádný letopočet ani číslo.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě otázky nad sebou: WHAT'S REALLY IN EMPTY SPACE? (velké, INK) a pod ní menší …AND WHY DOES SOME OF IT SEEM TO PUSH THE UNIVERSE APART? (AMBER). Pod nimi drobná krabice a kolem ní čtyři šipky ven k ztlumeným galaxiím (malé elipsy).",
+      "pause": 2.4
+    },
+    {
+      "id": "S06",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([0] Aristotle Altemps Inv8575, After Lysippos, PD) Portrét: celá hlava s odstupem, fit 0.84, BEZ zoomu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Aristotle bust",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Factcheck: miska patří do obrazu; mezeru nepopisovat jako perfect vacuum ani nothing — jsou v ní rtuťové páry. Nápis odpovídá scénáři „nothing had been let into“.",
+      "diagram_generator": "historie",
+      "diagram": "Torricelliho pokus v řezu: miska se rtutí, do ní obrácená skleněná trubice. Animace: trubice plná rtuti se obrátí, sloupec klesne na výšku ~76 cm (kóta 76 cm, poměr v měřítku vůči délce trubice ~1 m), nahoře vznikne mezera. Mezera popsaná NOTHING LET IN (ne „vacuum“, ne „nothing“), drobně pod tím ztlumeně MERCURY VAPOUR. Vlevo nahoře TORRICELLI · 1640s.",
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S08.png",
+      "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([2] Experimental area at CERN's Antiproton Decelerator (AD) Hall, Mikkel D. Lund, CC BY-SA 3.0) — hala, ve které BASE stojí; je to místo, ne past sama. Factcheck: nekreslit komoru s vývěvou a manometrem.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Antiproton Decelerator",
+        "pick": 2
+      }
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Factcheck: anihilace se v pasti nestala (za 405 dní ani jedna) — proto je vpravo jako obecné pravidlo „IF“, mimo past, ne v ní.",
+      "diagram_generator": "past",
+      "diagram": "Penningova past jako malý válec (řez: elektrody jako prstence), uvnitř několik ztlumených teček ANTIPROTONS (AMBER kroužky se znaménkem minus). Vpravo samostatně, oddělené svislou čarou a nadepsané IF THEY MEET: antiproton + atom → záblesk (hvězdička), pod tím BOTH DESTROYED."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Nekreslit úbytek antiprotonů jako ztráty plynem (šlo o záměrné odběry) — na ose žádný úbytek, jen délka. Nepsat RECORD.",
+      "diagram_generator": "past",
+      "diagram": "Časová osa 0 → 405 DAYS (pruh), nad ní past s antiprotony; nápis MORE THAN A YEAR. Pod osou malým písmem 2017."
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Factcheck: hustota je HORNÍ MEZ odvozená z toho, že antiprotony nemizí, ne údaj přístroje — proto ≤ a čárkovaně, žádný manometr.",
+      "diagram_generator": "past",
+      "diagram": "Krychle 1 cm (táž jako v S02) a v ní tři tečky čárkovaně. `inventar()`: druhý řádek LEFT AFTER PUMPING · ≤ 3 s malou poznámkou UPPER LIMIT."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Factcheck: mezihvězdný prostor nepsat jako jedno číslo — má fáze od 0,0065 do 10⁶ /cm³. Levý dolní roh prázdný (výzva za scénou), nadpis krátký.",
+      "diagram_generator": "past",
+      "diagram": "Logaritmická osa svisle: nahoře 25 000 000 000 000 000 000 (AIR), dole ≤ 3 (LEFT IN THE TRAP); animace: značka sjede shora dolů. Vedle pruh MEZIHVĚZDNÝ PROSTOR jako ROZPĚTÍ (čárkovaná svorka 0.0065 až 1 000 000 /cm³, ztlumeně), ve kterém ≤ 3 leží.",
+      "anim": "animace",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Záře studená, ne žlutá — nejde o viditelné světlo. Levý dolní roh prázdný (výzva přejde přes začátek scény).",
+      "diagram_generator": "svetlo",
+      "diagram": "Prázdná krabice (páteř); animace: stěny se z MUTED rozžhaví do VLNA (studená modrobílá záře na vnitřní straně). Nadpis THE WALLS ARE GLOWING.",
+      "anim": "animace",
+      "pause": 1.2
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Polohy vrcholů spočítat z Wienova zákona (5800 K → 0,5 µm, 310 K → 9,3 µm, 6 K → 0,48 mm) na log ose, ne od oka (assert).",
+      "diagram_generator": "svetlo",
+      "diagram": "Spektrum jako vodorovný pás: úzký barevný proužek VISIBLE uprostřed, zbytek tmavý a dlouhý (INFRARED, MICROWAVES …). Nad ním tři ikony s teplotou: Slunce, člověk, krabice 6 K, každá s šipkou k vrcholu svého záření (Slunce do viditelného, člověk do infra, krabice daleko do mikrovln)."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Factcheck: fotony při 6 K submilimetrové (vrchol 0,47 mm) — vlnky v barvě VLNA, ne paprsky.",
+      "diagram_generator": "svetlo",
+      "diagram": "Krabice; animace: ze stěn vylétají vlnky `foton()` a krabici zaplní. Vpravo `inventar()`: třetí řádek PHOTONS FROM THE WALLS (6 K) · ~5 000.",
+      "anim": "animace"
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Poměr počítaný v kódu: ~5000 / ≤3 > 1000 (scénář: over a thousand).",
+      "diagram_generator": "svetlo",
+      "diagram": "Váhy/srovnání dvou sloupců teček: 1 molekula proti 1 000+ fotonům (mřížka 40 × 25 vlnek, assert ≥ 1000). Animace: ze stěny krabice vlevo stále přibývají nové vlnky. Nápis YOU CAN'T PUMP THEM OUT.",
+      "anim": "animace"
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Hustota vlnek je ilustrační, čísla v popiscích; poměr 10⁵ nakreslit nejde, proto vpravo „plno“ a číslo.",
+      "diagram_generator": "svetlo",
+      "diagram": "Dvě krabice vedle sebe: vlevo 6 K s řídkými vlnkami (~5 000 /cm³), vpravo ROOM TEMPERATURE hustě zaplněná (~500 000 000 /cm³). Animace: teploměr vlevo klesá.",
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S18.png",
+      "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([1] Cosmic Microwave Background (CMB), ESA and the Planck Collaboration, CC BY 4.0) — celá obloha v mikrovlnách, mapa bez popisků. fit_bg černá: okolí mapy je vesmír, rozostřená kopie z něj dělala šmouhy. Atribuce TASL do popisu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Planck CMB",
+        "pick": 1,
+        "grade": {
+          "fit": 0.9,
+          "fit_bg": "#000000",
+          "saturation": 100
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Krabice tu záměrně není — je to „anywhere in space“.",
+      "diagram_generator": "svetlo",
+      "diagram": "Krychle 1 cm volně v prostoru (bez krabice, tečky hvězd), v ní vlnky. `inventar()`: čtvrtý řádek COSMIC MICROWAVE BACKGROUND · ~400 a malé ANYWHERE."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Factcheck: nekreslit reliktní záření, které prochází stěnou dovnitř; nekreslit malou krabičku s jedním fotonem — průměr přes 50 l, krabice velká. Zpětná vazba 2026-12-13: osamělý foton uvnitř by tvrdil, že v té krabici jeden je — jde o průměr a rovnovážný odhad (při 10 mK spíš ještě méně).",
+      "diagram_generator": "svetlo",
+      "diagram": "Velká krabice (páteř, zesílená kovová stěna) při 0.01 K, vně tečky hvězd a vlnky reliktu, které se o stěnu zastaví. Animace: vlnky uvnitř slábnou a mizí, až je vnitřek téměř prázdný — žádná nezůstane jako „poslední přeživší“. Číslo ~1 PHOTON IN 50 LITRES (ON AVERAGE) samostatně vedle krabice, ne uvnitř.",
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Čárkovaně = reliktní neutrina nedetekovaná (konvence 3).",
+      "diagram_generator": "proniknou",
+      "diagram": "Krabice ztlumeně, zprava do ní míří drobné tečky s dlouhými rovnými stopami `neutrino()` čárkovaně. Nadpis NEUTRINOS."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Factcheck: projít stěnou, Zemí i postavou smí — sedí.",
+      "diagram_generator": "proniknou",
+      "diagram": "Tři cíle za sebou ve vodorovné řadě: krabice, Země (kruh), postava. Animace: neutrina procházejí všemi třemi rovně, bez odchylky. `inventar()`: pátý řádek NEUTRINOS · ~340 (čárkovaný rámeček).",
+      "anim": "animace",
+      "karta": "166-why-do-neutrinos-pass-through-everything"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Míra jistoty: odvozeno, ne pozorováno — obě kolonky stejně velké, žádná zelená fajfka.",
+      "diagram_generator": "proniknou",
+      "diagram": "Vlevo raný vesmír jako tečkovaná koule s popiskem EARLY UNIVERSE, šipka do kolonky MEASUREMENTS SAY: THERE; vpravo detektor (obrys) s nápisem DIRECT DETECTION: NOT YET."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Factcheck: temnou hmotu nekreslit jako konkrétní částice s popiskem, „třetinu protonu“ ne jako rozlomený proton — jde o hmotnost.",
+      "diagram_generator": "proniknou",
+      "diagram": "Sluneční soustava schematicky (Slunce, okolí), kolem ní čárkovaný opar `tm_opar()` s otazníkem. `inventar()`: šestý řádek DARK MATTER · ~⅓ PROTON MASS a pod ním ×2–3 (čárkovaně)."
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "",
+      "diagram_generator": "proniknou",
+      "diagram": "Krabice; animace: opar `tm_opar()` jí volně prostupuje, stěny ho nezastaví. Nadpis NOT EVEN IN PRINCIPLE.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Myšlenkový pokus — „what no pump can“ — proto mizí, ne odčerpávají se hrdlem jako v S01.",
+      "diagram_generator": "proniknou",
+      "diagram": "Krabice se všemi obyvateli; animace: na „light, neutrinos, dark matter“ se postupně vymažou vlnky, neutrina, opar (zmizí, ne škrt). Zbude prázdná krabice a nápis WHAT'S LEFT?",
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Hlavní obrat videa. Pole přesahuje krabici — kresba nesmí tvrdit, že je jen uvnitř.",
+      "diagram_generator": "pole",
+      "diagram": "Prázdná krabice a v ní se rozprostře mřížka `pole()` přes CELÝ obraz, nejen krabici (pole je všude, krabice je jen výřez). Nadpis FIELDS.",
+      "pause": 2.4
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Částice = vlnka v poli, ta zůstává tvarem i barvou vlnky z konvence.",
+      "diagram_generator": "pole",
+      "diagram": "Dvě mřížky pole nad sebou: ELECTROMAGNETIC FIELD a ELECTRON FIELD. Animace: v horní proběhne vlnka = PHOTON, v dolní vlnka = ELECTRON (popisky u vlnek).",
+      "anim": "animace",
+      "karta": "001-what-is-a-wave-waving"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Pauza 0.6 s: další scéna pokračuje touž myšlenkou (pauzy_check).",
+      "diagram_generator": "pole",
+      "diagram": "Krabice s mřížkou pole; animace: poslední vlnky se uklidní, mřížka se srovná. Nápis THE VACUUM = THE CALMEST STATE OF THE FIELDS. Klidový stav končí jako tenký rozmazaný pás (táž minimální šířka jako v S30), ne ostrá čára.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Factcheck: „jitter“ je obraz rozptylu, ne pohybu v čase — proto pás s dolní mezí šířky, žádné chvění čar. Pás nesmí vypadat jako vlnky (= částice).",
+      "diagram_generator": "pole",
+      "diagram": "Zvětšený výřez klidného pole. Animace: čáry se snaží zostřit, rozmazaný pás kolem každé se zužuje, ale zastaví se na nenulové šířce; nápis ALWAYS A LITTLE JITTER, malé NEVER ZERO u nejužšího místa.",
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Factcheck: „popping in and out“ označit jako obraz výpočtu, ne pozorování.",
+      "diagram_generator": "pole",
+      "diagram": "Čárkovaný rám s nápisem PICTURE OF THE MATHS, uvnitř dvojice kroužků, které vznikají a zanikají (statické, s ± značkami). Pod rámem NOT SOMETHING ANYONE HAS SEEN.",
+      "pause": 1.4
+    },
+    {
+      "id": "S32",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S32.png",
+      "note": "Předěl k „první stopě“. Laboratoř bez lidí (negativ má faces) a bez konkrétního přístroje, který by tvrdil, že je to Lambův.",
+      "prompt": "a quiet physics laboratory at night in the 1940s, a long wooden bench with glass vacuum tubes and brass instruments, a single desk lamp, deep shadows, empty room, no people"
+    },
+    {
+      "id": "S33",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([0] Willis Lamb 1955, Nobel foundation, PD). Portrét: fit 0.84, BEZ zoomu, jméno vedle nedává archiv — kdyby bylo potřeba, je v titulcích.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Willis Lamb",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Factcheck: 2S½ NAD 2P½ (posun nahoru); mezera není v měřítku — lupa + NOT TO SCALE.",
+      "diagram_generator": "lamb",
+      "diagram": "Diagram hladin vodíku: dvě hladiny 2S½ a 2P½; animace: na „They weren't“ se 2S½ zvedne NAD 2P½ ve výřezu s lupou, popisek NOT TO SCALE a ~3 PARTS IN 10 MILLION. Vpravo citát “CONTRARY TO THEORY” (uvozovky).",
+      "anim": "animace"
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Factcheck: Bethe sám, bez Lamba a Retherforda. Weltonův obraz = ROZMAZÁNÍ POLOHY elektronu, ne poskakování kuličky ani srážky — elektron se nehýbe, mění se jen oblast rozostření (objeví se a rozšíří, nekmitá). Zpětná vazba 2026-12-13.",
+      "diagram_generator": "lamb",
+      "diagram": "Atom vodíku: jádro a elektron NA MÍSTĚ, kolem elektronu jemná oblast rozostření (radiální přechod), která se na „they nudge it“ objeví a rozšíří; v pozadí rozmazaná mřížka pole jako v S30. Vlevo nahoře malé okno vlaku (silueta okna s krajinou čárou) a HANS BETHE · ON THE TRAIN.",
+      "anim": "animace"
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Čísla z factcheck.md; sloupce v měřítku od nuly.",
+      "diagram_generator": "lamb",
+      "diagram": "Dva sloupce: MEASURED ~1 000 MHz, BETHE 1947 ~1 040 MHz (v měřítku, assert), pod nimi WITHIN A FEW PER CENT. Dole medaile NOBEL PRIZE · 1955 · LAMB.",
+      "pause": 2.2
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Factcheck: paprsky smí jen tady, vizuálně oddělené od S39 (jiné rozvržení, jiná barva, rám CLASSICAL). Pauza 0.5 s: další scéna pokračuje touž myšlenkou (pauzy_check).",
+      "diagram_generator": "svetlo2",
+      "diagram": "Dva paprsky (INK, ne AMBER) se kříží uprostřed; animace: projdou sebou beze změny. Nadpis CLASSICAL PHYSICS: THEY PASS THROUGH.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Odraz čárkovaně = vzácný jev, ne pravidlo.",
+      "diagram_generator": "svetlo2",
+      "diagram": "Táž křižovatka paprsků, ale mezi nimi mřížka pole `pole()`; jeden paprsek se v průsečíku odrazí (čárkovaně, vzácně). Nápis VERY RARELY."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Factcheck + uživatel 2026-12-13: dvě vrstvy oddělit — (1) jádra se minou, žádná srážka ani dotyk; (2) fotony vychází z POLÍ, jako vlnky, ne laser z jádra. Žádné paprsky jako v S37.",
+      "diagram_generator": "svetlo2",
+      "diagram": "Dvě olověná jádra (AMBER kruhy, Pb) letí proti sobě po VEDLEJŠÍCH drahách a MINOU SE (mezera mezi drahami zřetelná, popisek THEY MISS). Kolem každého jádra kruh pole (ztlumené soustředné kružnice = ELECTRIC FIELD). Animace: z polí (ne z jader) vyjdou dvě vlnky `foton()`, setkají se uprostřed a rozletí se jako dva fotony do detektoru (obrys válce ATLAS kolem). Vlevo nahoře ATLAS · CERN · 2019.",
+      "anim": "animace"
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Factcheck: nekreslit vakuum jako sklo/hranol, který lomí světlo (bez silných polí n = 1) — paprsek, pokud je, jde ROVNĚ. Levý dolní roh prázdný (výzva za scénou).",
+      "diagram_generator": "svetlo2",
+      "diagram": "Krabice s mřížkou pole jako „průhledný materiál“: velmi slabá textura, nápis A VERY THIN MATERIAL, BUT A REAL ONE.",
+      "pause": 2.6,
+      "vyzva": true
+    },
+    {
+      "id": "S41",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S41.png",
+      "note": "Velká otázka. Výzva k odběru přechází přes začátek scény — spodní část MUSÍ být tmavá (zkontrolovat okem, jinak přegenerovat se seedem).",
+      "prompt": "a vast dark starfield with faint dark nebulae, seen from a quiet hilltop at night under a flat dark sky, deep indigo, a single faint amber star, the lower part of the image almost black"
+    },
+    {
+      "id": "S42",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S42.png",
+      "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([0] SN1994D, NASA/ESA, Hubble Key Project Team and High-Z Supernova Search Team, PD) — „distant exploding stars“, supernova Ia je jasná hvězda VLEVO DOLE u galaxie. Originál je čtverec 652 px: ořez na 16:9 ze středu ji uřízl, proto fit s černým okolím (rohy originálu jsou #000).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "SN 1994D",
+        "pick": 0,
+        "grade": {
+          "fit": 0.96,
+          "fit_bg": "#000000"
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Factcheck: Planck 2018 poměry, ne od oka. Ve scénáři „about seventy per cent“.",
+      "diagram_generator": "energie",
+      "diagram": "Koláč v přesných poměrech: DARK ENERGY 68.5 % (AMBER), DARK MATTER 26.5 %, ORDINARY MATTER 4.9 % (assert součtu). Nadpis ~70 %."
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Míra jistoty: „simplest explanation“, proto otazník; stejná výplň = same small amount. Pauza 0.5 s: další scéna pokračuje touž myšlenkou (pauzy_check).",
+      "diagram_generator": "energie",
+      "diagram": "Řada tří krychlí 1 m, v každé stejná slabá AMBER výplň (stejný odstín, assert). Nápis THE ENERGY OF EMPTY SPACE ITSELF? s otazníkem malým (the simplest explanation).",
+      "pause": 0.5
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Uvnitř krychle žádné protony — je to energie, ne částice; proto výplň a přepočet vedle, ne 3,5 tečky v krychli (a žádný rozlomený proton).",
+      "diagram_generator": "energie",
+      "diagram": "Krychle 1 m s rovnoměrnou slabou AMBER výplní (žádné tečky uvnitř), vedle rovnice ≈ 3.5 × (jedna tečka-proton) a popisek MASS EQUIVALENT · PER CUBIC METRE.",
+      "karta": "127-what-would-a-spoonful-of-a-neutron-star-do"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Factcheck: nekreslit planetu Zemi — kus průměrného vesmíru o objemu Země. Sloupce v měřítku 0,46 : 2,44. Pauza 0.6 s: další scéna pokračuje touž myšlenkou (pauzy_check).",
+      "diagram_generator": "energie",
+      "diagram": "Průhledná koule (jen obrys, BEZ povrchu Země) A PIECE OF THE UNIVERSE THE SIZE OF THE EARTH; vedle sloupce ATOMS 0.46 mg, DARK MATTER 2.4 mg (zatím bez třetího).",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Factcheck: sloupce 0,46 : 2,44 : 6,33 v měřítku (assert); temnou energii nekreslit jako hromádku na vahách.",
+      "diagram_generator": "energie",
+      "diagram": "Táž koule a sloupce, přibude DARK ENERGY 6.3 mg (AMBER, čárkovaný okraj: energie, ne látka). Pod tím NOT A SUBSTANCE — ENERGY COUNTED AS MASS."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Factcheck: hustota temné energie stejná, hmota řídne — správně; bez letopočtů a w = −1.",
+      "diagram_generator": "energie",
+      "diagram": "Krychle prostoru s tečkami hmoty a AMBER výplní; animace: krychle roste, tečky (stejný počet) řídnou, výplň zůstane stejně sytá. Popisky MATTER THINS OUT / DARK ENERGY DOESN'T.",
+      "anim": "animace",
+      "pause": 2.4
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Šipky nahoru = příspěvek, ne naměřeno.",
+      "diagram_generator": "problem",
+      "diagram": "Krabice s mřížkami několika polí (vrstvy pod sebou: EM, ELECTRON, HIGGS, …) a z každé šipka nahoru do sčítacího sloupce, který přeteče přes horní okraj obrazu. Popisek FAR TOO MUCH."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Factcheck: odhady nekreslit jako sloupce vedle naměřené hodnoty ani jako naměřené. Zpětná vazba 2026-12-13: MEASURED = 1 vypadalo jako srovnávací graf — naměřená hodnota je jen slovo uvnitř řádku. Počty nul assertem (55, 120).",
+      "diagram_generator": "problem",
+      "diagram": "Dva řádky čísel vypsaných celých, oba v čárkovaném rámu (odhad): 1 a 55 nul + × THE OBSERVED VALUE (HIGGS FIELD, SOME ESTIMATES) a 1 a 120 nul + × THE OBSERVED VALUE (CRUDER ESTIMATES). Animace: nuly naskakují. Žádná osa, sloupec, měřítko ani samostatná značka naměřené hodnoty.",
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Nepřeškrtávat nadpis (četlo by se „neplatí to vůbec“); uvozovky stačí. Pauza 0.6 s: další scéna pokračuje touž myšlenkou (pauzy_check).",
+      "diagram_generator": "problem",
+      "diagram": "Nápis “THE WORST PREDICTION IN PHYSICS” v uvozovkách (cizí nálepka), pod ním menší THE THEORY DOESN'T PREDICT A NUMBER AT ALL. Nic se nepřeškrtává.",
+      "pause": 0.6
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Délky šipek jsou ilustrace (10⁵⁵ nakreslit nejde) — bez čísel u šipek.",
+      "diagram_generator": "problem",
+      "diagram": "Dvě obrovské protichůdné šipky (+ a −) skoro stejně dlouhé, animace: srazí se a zbude drobný AMBER zbytek (to, co vidíme). Nápis NOBODY KNOWS WHY.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Factcheck: žádné SOLVED ani rovnítko; šipka čárkovaně a s otazníkem.",
+      "diagram_generator": "problem",
+      "diagram": "Kvarky s gluony (tři tečky spojené pružinkou) → čárkovaná šipka → AMBER výplň temné energie, na šipce velký otazník. Nápis A PROPOSAL, NOT DECIDED.",
+      "pause": 2.6
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Shrnutí ukazuje všechny tvary na jejich místech z dřívějška — rozvržení shodné s S01–S26, jinak se výplata nepozná.",
+      "diagram_generator": "zaver",
+      "diagram": "Výplata páteře: krabice se všemi obyvateli zároveň (vlnky, neutrina se stopami, opar, mřížka pole s rozmazaným pásem) a `inventar()` kompletní se všemi řádky. Na konci řádek FIELDS · NEVER STILL a slabá AMBER výplň (dark energy?)."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Závěrečná obrazovka: horní polovina volná pro dlaždici a kolečko odběru. Jediné místo, kde se páteř smí pohnout.",
+      "diagram_generator": "zaver",
+      "diagram": "Závěrečná deska: krabice zmenšená do dolní poloviny se všemi obyvateli, vedle nápis EMPTY SPACE ISN'T NOTHING. Horní polovina prázdná.",
+      "pause": 1.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Závěrečná obrazovka: horní polovina volná. Bez nového tvrzení.",
+      "diagram_generator": "zaver",
+      "diagram": "Otázka do komentářů v dolní polovině: CAN ANYTHING EVER BE TRULY EMPTY? a menší OR IS NOTHING JUST AN IDEA? Malá prázdná krabice s otazníkem. Horní polovina prázdná."
+    }
+  ]
+}

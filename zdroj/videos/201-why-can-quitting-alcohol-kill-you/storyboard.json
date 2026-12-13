@@ -1,0 +1,623 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py): 1) AMBER = o tomhle je teď řeč, NE „dobré/špatné“ (alkohol ani benzodiazepin nejsou ambrové jako „lék“, jen když se o nich mluví). 2) Ztlumené (OP_TLUM) = teď se o tom nemluví. 3) ČÁRKOVANĚ = méně jisté / jen naznačené (kindling u lidí „tend to“, rozsah 3–5 ze sta), plně = doložené. 4) Data (panáčci, mřížky, sloupce) se počítají v kódu a hlídají assertem; obraz nesmí tvrdit číslo, které scénář neříká (u Isbella 1955 ŽÁDNÝ počet osob, počty jsou neověřené). 5) PÁTEŘ `pult()` v _kit.py: ručičkový ukazatel BRAIN ACTIVITY (půlkruh, pásma LOW / NORMAL / HIGH, střed PULT_XY) a pod ním dva pedály na pevných souřadnicích, vlevo BRAKE (GABA), vpravo ACCELERATOR (GLUTAMATE). Alkohol = sklenice opřená o brzdový pedál; benzodiazepin = tableta na témže místě. Scény s páteří: S07–S11, S14, S15, S43, S52, S53, S58, S59; v S58–S59 zmenšená do dolní poloviny (závěrečná obrazovka). 6) DRUHÝ MOTIV `osa()`: vodorovná osa HOURS → DAYS od posledního napití (0 h až 7 dní, nelineárně: hodiny první den roztažené), na týchž souřadnicích S16–S20. 7) TŘETÍ MOTIV `mozek()`: mozek z boku na pevných souřadnicích (S37, S38, S41, S42): u heroinu ambrový jen malý shluk v kmeni, u alkoholu brzda po celém mozku. 8) Dvousloupcové srovnání ALCOHOL | HEROIN (`dva_sloupce()`) na pevných souřadnicích: S04, S05, S34, S45, S49 — alkohol vždy vlevo. VÝZVA k odběru za S15 a za S44: S15, S16, S44, S45 mají levý dolní roh (x < 22 %, y > 75 %) prázdný a krátký nadpis. ZÁVĚREČNÁ OBRAZOVKA: S58–S60 kreslí jen do DOLNÍ poloviny obrazu (horní pro dlaždici a odběr). První scéna nese myšlenku (stránka pravidel s přehlíženou větou), ne atmosféru — žádné SDXL.",
+      "diagram_generator": "uvod",
+      "diagram": "Stránka pravidel (rámeček jako list webu, bez loga a bez jména organizace v hlavičce kromě nadpisu DRY JANUARY · THE RULES): šest až osm ztlumených šedých řádků „textu“ (pruhy, ne písmena), jeden z nich ambrový a jen o kousek výraznější, s malým slovem WARNING na začátku. Vlevo vedle malý kalendář JANUARY s 31 políčky.",
+      "pause": 0.6
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Citace musí být DOSLOVNÁ (factcheck S02), včetně čárky. Atribuce je odkaz na zdroj, ne logo.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž stránka, ambrový řádek vyjmutý a zvětšený do rámečku uprostřed: doslovná citace „PEOPLE WHO ARE CLINICALLY ALCOHOL DEPENDENT CAN DIE IF THEY SUDDENLY, COMPLETELY STOP DRINKING.“ Pod tím malý zdroj ALCOHOL CHANGE UK · DRY JANUARY POLICIES. Ostatní řádky stránky ztlumené za rámečkem.",
+      "pause": 1.0
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "„Say the same“ = tutéž RADU, ne slovo die (factcheck S03); proto NICE rámeček necituje smrt.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo rámeček s citací ze S02 zmenšený a ztlumený; vpravo nový ambrový rámeček NICE GUIDELINE CG100: „AVOID A SUDDEN REDUCTION IN ALCOHOL INTAKE“ (doslovně podle NICE 1.1.1.4) s podtitulkem FOR PEOPLE WHO ARE DEPENDENT.",
+      "pause": 0.6
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Heroin RARELY, ne never (Darke 2017). Pořadí sloupců pevné: alkohol vlevo po celé video.",
+      "diagram_generator": "uvod",
+      "diagram": "`dva_sloupce()`: vlevo ALCOHOL, vpravo HEROIN, pod každým šipka STOP → výsledek. Pod alkoholem ambrově CAN KILL, pod heroinem ztlumeně MISERABLE · RARELY KILLS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Hlavní otázka videa v ~0:35.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž dvousloupcová kompozice, mezi sloupci velký ambrový otazník WHY?; texty výsledků zůstávají.",
+      "pause": 1.6
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Dílčí odpověď do 0:40 (pravidlo „do 1:10 začni platit“). Škrt jen přes nápis, ne křížek.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě řádky uprostřed: nahoře `text_skrtnuty` THE ALCOHOL LEAVING (ztlumeně, škrt jen přes text), pod tím ambrově WHAT THE BRAIN BUILT WHILE IT WAS THERE. Vpravo dole drobně obrys `pult()` ztlumený jako upoutávka.",
+      "pause": 1.4
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S07.png",
+      "note": "Páteř se zavádí tady (S07, ~0:42) — dřív to nejde, S06 je dílčí odpověď slovy. Ručička se hýbe, text ne.",
+      "diagram_generator": "mechanismus",
+      "diagram": "PÁTEŘ `pult()`: jen ukazatel BRAIN ACTIVITY, ručička v NORMAL; sklenice (ALCOHOL) se objeví vedle a ručička klesne do LOW. Nápis DEPRESSANT = TURNS ACTIVITY DOWN; ztlumeně škrtnuté NOT „SAD“.",
+      "pause": 0.6
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S08.png",
+      "note": "Alkohol GABA nezesiluje jako molekulu, ale její účinek — proto popisek BOOSTS THE EFFECT, ne MORE GABA.",
+      "diagram_generator": "mechanismus",
+      "diagram": "`pult()` celý: pod ukazatelem pedály BRAKE (GABA) vlevo a ACCELERATOR (GLUTAMATE) vpravo. Sklenice se opře o brzdu (BOOSTS) a ambrová šipka od sklenice tlumí plyn (DAMPENS). Popisky MAIN BRAKE / MAIN ACCELERATOR.",
+      "pause": 0.5
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "diagram_generator": "mechanismus",
+      "diagram": "`pult()` se sklenicí na brzdě, kolem ukazatele vyznačené pásmo NORMAL jako cíl (BALANCE); malý kalendář DAY AFTER DAY (řada políček se sklenicí) vlevo nahoře; ambrová obloukovitá šipka „pushes back“ od mozku proti ručičce.",
+      "pause": 0.6
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S10.png",
+      "note": "„Change, and respond less“ — ne „ubývají“ (factcheck S10). Kreslí se slabší pedál, ne menší počet.",
+      "diagram_generator": "mechanismus",
+      "diagram": "`pult()`: brzdový pedál se zmenší a zeslábne (tenčí obrys, popisek RESPONDS LESS), na plynový pedál dosedne ambrová „noha mozku“ (tvar chodidla), pod ním přibudou malé receptory MORE GLUTAMATE RECEPTORS.",
+      "pause": 0.8
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S11.png",
+      "note": "Rovnováha je ZHRUBA — ručička ne přesně uprostřed pásma, lehce se chvěje.",
+      "diagram_generator": "mechanismus",
+      "diagram": "`pult()`: sklenice tlačí slabou brzdu, noha mozku tlačí plyn; ručička se vrátí do NORMAL. Nápisy ALCOHOL → BRAKE, BRAIN → ACCELERATOR, uprostřed ROUGHLY CANCELS OUT.",
+      "pause": 1.2
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Assert poměru 5:1. Bez země u limitu (scénář říká British, abstrakt Lindblad zemi neuvádí) — popisek jen DRINK-DRIVING LIMIT.",
+      "diagram_generator": "mechanismus",
+      "diagram": "Sloupce: vlevo DRINK-DRIVING LIMIT = 1 jednotka (ztlumeně), vpravo PATIENTS = 5× a výš (ambrový sloupec s otevřeným horním koncem / šipkou nahoru, MORE THAN 5×). Nahoře EMERGENCY DEPARTMENT · SMALL STUDY · 1976.",
+      "pause": 0.6
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Half = 8 z 16 hodnotitelných (factcheck S13); assert 16/8. Druhá věta je výklad → čárkovaně.",
+      "diagram_generator": "mechanismus",
+      "diagram": "16 panáčků (hodnotitelní pacienti) ve dvou řadách, 8 ambrových s popiskem SURPRISINGLY MILD EFFECTS, 8 ztlumených. Nad nimi 8 OF 16. Pod tím menší řádek THE BRAIN HAD LEARNED TO WORK AGAINST THE DRINK (čárkovaný rámeček = výklad, ne nález studie).",
+      "pause": 1.4
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S14.png",
+      "note": "Klíčový obraz videa; ručička se hýbe, text stojí.",
+      "diagram_generator": "mechanismus",
+      "diagram": "`pult()`: sklenice odejde (obrys čárkovaně, šipka pryč), brzda zůstane slabá, noha mozku dál na plynu; ručička přeletí NORMAL do HIGH. Vpravo nahoře malý kalendář DAYS, ne hodiny.",
+      "pause": 0.8
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Konec bloku mechanismu (~2:00) → VÝZVA k odběru. Levý dolní roh prázdný, nadpis krátký a centrovaný.",
+      "diagram_generator": "mechanismus",
+      "diagram": "`pult()` v témž stavu (ručička v HIGH, ambrová). Nadpis WITHDRAWAL; pod ním `text_skrtnuty` ALCOHOL DOING DAMAGE ON ITS WAY OUT (ztlumeně) a ambrově THE BRAIN'S OWN ADJUSTMENT, LEFT RUNNING.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S16.png",
+      "note": "VÝZVA běží přes začátek této scény: osa začíná až za x = 22 %, dole nic vlevo. Všech šest příznaků doslovně podle NHS.",
+      "diagram_generator": "osa",
+      "diagram": "DRUHÝ MOTIV `osa()`: osa LAST DRINK → 6 h, 24 h, 2 DAYS, 4 DAYS, 7 DAYS. Ambrový úsek 6–24 h a nad ním výčet SHAKING HANDS · SWEATING · RACING HEART · ANXIETY · NAUSEA · TROUBLE SLEEPING.",
+      "pause": 0.6
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "diagram_generator": "osa",
+      "diagram": "Táž osa; úsek časných příznaků ztlumený a protažený šedě do 7 DAYS s popiskem USUALLY OVER WITHIN A WEEK; nahoře FOR MANY PEOPLE, IT GOES NO FURTHER.",
+      "pause": 0.6
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S18.png",
+      "note": "ASAM: 8–48 h, vrchol ~24 h. Křivka je schematická, ne data → tenká a bez osy y.",
+      "diagram_generator": "osa",
+      "diagram": "Táž osa; nad ní ambrová křivka rizika záchvatu: začíná u 8 h, vrchol u 24 h, klesá do 2 DAYS. Popisek SEIZURES, značka FROM 8 h a PEAK ≈ 24 h.",
+      "pause": 0.8
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Halucinóza se na osu NEUMISŤUJE, scénář neříká kdy.",
+      "diagram_generator": "osa",
+      "diagram": "Táž osa ztlumená; uprostřed obrys oka a ucha, kolem nich čárkované tvary (věci, které tam nejsou) a nápis HEARING OR SEEING THINGS · FULLY AWAKE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S20.png",
+      "note": "„Usually“ — úsek má měkké okraje.",
+      "diagram_generator": "osa",
+      "diagram": "Táž osa; dřívější úseky ztlumené, ambrový úsek 2–4 DAYS s popiskem THE MOST DANGEROUS STAGE; pod osou u konce časných příznaků malé JUST WHEN IT LOOKS OVER.",
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S21.png",
+      "note": "Delirium tremens: výčet příznaků nese hlas, obraz drží tíseň. Prázdná postel, žádná postava ani tvář (negativ ve stylu).",
+      "prompt": "painterly illustration, an empty hospital bed in a dark night ward, rumpled white sheets thrown back, a metal bed rail, rain streaks on the glass of a dark window, a small amber night light by the door, deep cold blue shadows, low light, no people",
+      "pause": 1.4,
+      "seed": 2101
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S22.png",
+      "note": "Assert 50 ze 100. „About“ → nadpis ABOUT HALF, ne 50 %.",
+      "diagram_generator": "osa",
+      "diagram": "Mřížka 10 × 10 panáčků/teček = 100 lidí s poruchou užívání alkoholu; 50 ambrových WITHDRAWAL SYMPTOMS. Nahoře ABOUT HALF.",
+      "pause": 0.6
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S23.png",
+      "note": "„Of them“ = z lidí s odvykáním, ne ze všech pijáků — nadpis musí říct WITH WITHDRAWAL. Assert 3 + 2.",
+      "diagram_generator": "osa",
+      "diagram": "Nová mřížka 10 × 10 = 100 lidí S ODVYKACÍMI PŘÍZNAKY; 3 plně ambrové + 2 čárkovaně ambrové (rozsah 3–5) DELIRIUM TREMENS. Pod tím IT CAN KILL · MODERN TREATMENT: FAR LESS LIKELY (bez čísla smrtnosti).",
+      "pause": 0.8
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S24.png",
+      "note": "Míra jistoty v kresbě: lidé čárkovaně (asociace), zvířata plně (pokus). Konec bloku.",
+      "diagram_generator": "osa",
+      "diagram": "Dvě řady vln (odvykání po sobě): nahoře PEOPLE — vlny čárkovaně a jen mírně rostou, popisek TEND TO BE MORE SEVERE; dole ANIMALS — plné vlny zřetelně rostou, CLEARLY WORSE. Nahoře MAY GET WORSE EACH TIME.",
+      "pause": 2.6
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Uvádí historii a zároveň motiv „příčina čárkovaně, dokud se neprokáže“.",
+      "diagram_generator": "historie",
+      "diagram": "Letopočet 1813 vlevo a dlouhá ztlumená časová přímka do dneška; nad úsekem 1813–1955 nápis WHAT SETS IT OFF? čárkovaně.",
+      "pause": 0.6
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Sutton: „resided on the eastern coast of Kent“. Titulní stranu archive.py z PDF na Commons nevytáhne (bere jen 1. stranu = desky), proto kresba knihy. Obrys pobřeží jen schematicky, bez měst.",
+      "diagram_generator": "historie",
+      "diagram": "Nakreslená kniha (ne kopie titulní strany): na deskách TRACTS ON DELIRIUM TREMENS · THOMAS SUTTON · LONDON 1813. Vedle jednoduchý obrys jihovýchodní Anglie s ambrovou tečkou na východním pobřeží Kentu (EAST KENT COAST).",
+      "pause": 0.8
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "diagram_generator": "historie",
+      "diagram": "Velký nápis DELIRIUM TREMENS, pod ním ambrově = THE TREMBLING DELIRIUM; malé SUTTON, 1813. Text se nehýbe, chvění je naznačené jen jemným dvojitým obrysem písmen.",
+      "pause": 1.2
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S28.png",
+      "note": "Citace „almost every patient lost“ patří chirurgovi (Mr. Boys), ne Suttonovi — popisek A SURGEON.",
+      "diagram_generator": "historie",
+      "diagram": "Dva sloupce léčby (jiné rozvržení než `dva_sloupce()`): vlevo ambrově INFLAMMATION OF THE BRAIN? → BLEEDING · PURGING → ALMOST EVERY PATIENT LOST (citace chirurga). Vpravo ztlumeně OPIUM jako zatím prázdný sloupec.",
+      "pause": 0.6
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S29.png",
+      "note": "Doslovná citace Suttona.",
+      "diagram_generator": "historie",
+      "diagram": "Tytéž dva sloupce; levý ztlumený, pravý ambrově LARGE DOSES OF OPIUM (A POWERFUL SEDATIVE) → „ALL THE SUCCESS“ — SUTTON.",
+      "pause": 1.0
+    },
+    {
+      "id": "S30",
+      "source": "sdxl",
+      "effect": "pan_left",
+      "visual": "images/S30.png",
+      "note": "Levný pašovaný líh na pobřeží Kentu kolem 1800. Atmosféra, žádné postavy. Počasí místo denní doby (dawn/dusk by zbarvily scénu).",
+      "prompt": "painterly illustration, a small wooden rowing boat pulled up on a pebble beach at night, wooden barrels and small kegs stacked on the shingle beside it, pale chalk cliffs in the distance, flat grey overcast sky, no sun, a single lantern glowing amber on a barrel, no people",
+      "pause": 1.6,
+      "seed": 3012
+    },
+    {
+      "id": "S31",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S31.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU (2026-12-12): průčelí U.S. Public Health Service Hospital v Lexingtonu, U.S. Public Health Service, public domain. Dotaz zúžený tak, že prvních šest výsledků je Lexington (Hospital 1–5, cottage); index 0 = „Hospital 5“ (fasáda). Nadpis LEXINGTON, KENTUCKY · PUBLISHED 1955 nese přechod, ne fotka.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Lexington Public Health Service Hospital",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S32.png",
+      "note": "Žádní panáčci ani počty: 10 subjektů a 3 delirium jsou jen sekundárně (factcheck S32). Pruh se plní (animace).",
+      "diagram_generator": "historie",
+      "diagram": "Časová lišta pokusu BEZ LIDÍ: dlouhý ambrový pruh ALCOHOL, CONTINUOUSLY · WEEKS → svislá čára STOP → dva výsledky: WITHDRAWAL: ALL (plně) a DELIRIUM TREMENS: SOME (plně, menší). Dole malé, ztlumeně: WOULDN'T BE ALLOWED TODAY.",
+      "pause": 0.5
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "diagram_generator": "historie",
+      "diagram": "Táž lišta ztlumená; nad ní ambrový štítek FORMER MORPHINE ADDICTS a pod ním THEY KNEW WHAT QUITTING AN OPIOID FEELS LIKE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Návrat k otázce: táž poloha sloupců jako v S04/S05.",
+      "diagram_generator": "historie",
+      "diagram": "`dva_sloupce()` ze S05 znovu: ALCOHOL vlevo ztlumený (CAN KILL — vysvětleno), HEROIN vpravo ambrový s otazníkem.",
+      "pause": 2.2
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Heroin mozek mění taky — video nesmí vyznít, že se mu nepřizpůsobí (notes, rešerše §1.4).",
+      "diagram_generator": "heroin",
+      "diagram": "Kruh tří šipek: HEROIN EVERY DAY → THE BRAIN ADAPTS → STOP → WITHDRAWAL. Ambrová jen slova ADAPTS.",
+      "pause": 0.8
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Britský pravopis DIARRHOEA i v obraze.",
+      "diagram_generator": "heroin",
+      "diagram": "Výčet ANXIETY · SWEATING · MUSCLE CRAMPS · VOMITING · DIARRHOEA (ztlumeně) a pod tím ambrově ON ITS OWN, IT RARELY KILLS.",
+      "pause": 0.8
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "diagram_generator": "heroin",
+      "diagram": "TŘETÍ MOTIV `mozek()`: mozek z boku (kůra, mozeček, kmen), celý ztlumený; nad ním WHICH PART WAS THE DRUG HOLDING DOWN?",
+      "pause": 0.8
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Locus coeruleus v mostu; jméno ve videu nezazní, takže ani v obraze. „Much of“ — žádný nápis ONLY.",
+      "diagram_generator": "heroin",
+      "diagram": "`mozek()`: v kmeni (v mostu) malý ambrový shluk s popiskem ALARM CENTRE · NORADRENALINE (odkazová čára ven, ne přes kresbu).",
+      "pause": 0.8
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S39.png",
+      "note": "Animace sleduje tři věty scény.",
+      "diagram_generator": "heroin",
+      "diagram": "Detail poplachu vedle mozku: zvonek s ukazatelem hlasitosti. HEROIN ztlumí (ručička dolů) → buňky se přitočí (ručička zpět nahoru, ale heroin ji drží) → heroin pryč → ručička nahoru a zvonek zvoní (ambrové vlnky).",
+      "pause": 0.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Bez škrtnutí — „doesn't usually“ není „nikdy“, škrt by tvrdil víc.",
+      "diagram_generator": "heroin",
+      "diagram": "Zvonící poplach; vlevo ambrově JITTERY · ANXIOUS · WRETCHED; vpravo ztlumeně SEIZURES? DELIRIUM? s popiskem USUALLY NOT.",
+      "pause": 1.4
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Vizuální rým se S38: malá tečka × celý mozek.",
+      "diagram_generator": "heroin",
+      "diagram": "`mozek()` na týchž souřadnicích: tentokrát ambrové drobné značky brzdy (GABA) rozeseté po CELÉM mozku; malý shluk v kmeni ztlumený pro srovnání. Nápis GABA: THE BRAKE ACROSS THE WHOLE BRAIN.",
+      "pause": 0.8
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S42.png",
+      "note": "Definice záchvatu ILAE (synchronní aktivita) — blikání v jednom taktu, ne náhodné.",
+      "diagram_generator": "heroin",
+      "diagram": "`mozek()`: značky brzdy zeslábnou (ztlumí se) a neurony (tečky) začnou blikat SPOLEČNĚ, v jednom rytmu, ambrově. Nápis FIRING TOGETHER, OUT OF CONTROL = A SEIZURE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Tentýž pedál = tentýž mechanismus.",
+      "diagram_generator": "heroin",
+      "diagram": "PÁTEŘ `pult()`: na brzdovém pedálu vedle sebe ALCOHOL (sklenice) a BENZODIAZEPINES (tableta), oba ambrově; malé LIKE DIAZEPAM.",
+      "pause": 0.6
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Parafráze FDA 23. 9. 2020; „every one of them“ = all benzodiazepine medicines. Za scénou VÝZVA (za hlavní odpovědí videa): levý dolní roh prázdný.",
+      "diagram_generator": "heroin",
+      "diagram": "Rámeček varování v černém okraji (styl „boxed warning“, bez loga FDA): US · EVERY BENZODIAZEPINE · EVEN TAKEN AS PRESCRIBED, STOPPING SUDDENLY CAN CAUSE SEIZURES, WHICH CAN BE LIFE-THREATENING. Pod ním drobně FDA, 2020.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "VÝZVA běží přes začátek: sloupce jen nad y = 75 % vlevo nic.",
+      "diagram_generator": "heroin",
+      "diagram": "`dva_sloupce()`: vlevo ALCOHOL ztlumený, vpravo HEROIN; pod heroinem `text_skrtnuty` THE STOPPING (ztlumeně) a ambrově THE STARTING AGAIN, šipka obrácená.",
+      "pause": 1.0
+    },
+    {
+      "id": "S46",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S46.png",
+      "note": "Vězení: týdny až měsíce bez drogy. Prázdná chodba, žádné postavy.",
+      "prompt": "painterly illustration, a long empty prison cell block corridor at night, rows of steel cell doors with barred openings, iron bars, bare concrete walls, no windows, cold flat grey light, a single amber lamp at the far end, no people",
+      "pause": 0.6,
+      "seed": 4602
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S47.png",
+      "note": "Assert poměru 129:1 ve výškách. Předávkování jakoukoli drogou, ne jen heroinem.",
+      "diagram_generator": "heroin",
+      "diagram": "Dva sloupce DEATHS FROM DRUG OVERDOSE · FIRST 2 WEEKS AFTER RELEASE: OTHER PEOPLE IN THE STATE = 1 (tenký proužek), FORMER PRISONERS = 129× (ambrový sloupec přes celou výšku). Malé WASHINGTON STATE, 1999–2003.",
+      "pause": 1.0
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S48.png",
+      "note": "Schéma, ne data (bez osy y). Dávka v obou stavech stejně velká — kreslí se jednou funkcí.",
+      "diagram_generator": "heroin",
+      "diagram": "Dva stavy vedle sebe: BEFORE PRISON — vysoký sloupec TOLERANCE a menší DOSE (pod ní); AFTER — TOLERANCE nízká, TA SAMÁ DOSE ji přesáhne (ambrově).",
+      "pause": 1.2
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Shrnutí srovnání, konec bloku.",
+      "diagram_generator": "heroin",
+      "diagram": "`dva_sloupce()`: ALCOHOL → THE DANGER: STOPPING, HEROIN → THE DANGER: GOING BACK; obojí ambrově, nad tím TOLERANCE CUTS BOTH WAYS.",
+      "pause": 2.8
+    },
+    {
+      "id": "S50",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S50.png",
+      "note": "„…more alcohol“: pivo na nemocničním stolku. Bez etikety (negativ).",
+      "prompt": "a hospital bedside table at night, a glass of beer next to a small paper medicine cup and a glass of water, a bedside lamp casting a warm amber light, the edge of white hospital bed sheets, rain on a dark window",
+      "pause": 0.8
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S51.png",
+      "note": "„More than seventy per cent of 116“ → assert 82 ≥ 0,7·116. Kapačka nesmí být připsaná k mřížce (jiný průzkum, Rosenbaum/Smoger) — oddělená mezerou.",
+      "diagram_generator": "lecba",
+      "diagram": "116 čtverečků (fakultní nemocnice) v mřížce, ambrových ≥ 82 (přes 70 %) s popiskem ALCOHOLIC DRINKS ON THE LIST OF MEDICINES; nahoře EARLY 2000s · 116 US TEACHING HOSPITALS. Vpravo malý vak s hadičkou (drip) ztlumeně: SOME USED IT AGAINST WITHDRAWAL.",
+      "pause": 1.0
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "diagram_generator": "lecba",
+      "diagram": "PÁTEŘ `pult()`: sklenice zpátky na brzdovém pedálu, ručička k NORMAL; nahoře ztlumeně NOT RECOMMENDED ANY MORE, ambrově PUTTING THE MISSING BRAKE BACK.",
+      "pause": 0.8
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "anim": "animace",
+      "visual": "images/S53.png",
+      "diagram_generator": "lecba",
+      "diagram": "`pult()`: sklenici na brzdě vystřídá tableta BENZODIAZEPINE (ambrově), ručička se vrátí do NORMAL. Nápis THE SAME BRAKE, MORE SAFELY.",
+      "pause": 0.6
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Symptom-triggered dávkování (ASAM). Sloupce schematické, bez čísel.",
+      "diagram_generator": "lecba",
+      "diagram": "Dva řádky sloupců přes pět dní: SYMPTOMS (ztlumeně, nejdřív vyšší, pak klesají) a DOSE (ambrově, kopíruje příznaky); vpravo UNDER MEDICAL CARE. Dole FEWER SEIZURES · FEWER CASES OF DELIRIUM.",
+      "pause": 1.4
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Bezpečnostní informace věcně, ne jako varování na krabičce: bez vykřičníku a bez výstražné ikony.",
+      "diagram_generator": "lecba",
+      "diagram": "Karta s podmínkou: IF YOU DRINK HEAVILY EVERY DAY / AND GET SHAKY, SWEATY OR ILL WITHOUT A DRINK → ambrově DON'T STOP SUDDENLY ON YOUR OWN.",
+      "pause": 0.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Video nesmí vyznít, že je bezpečnější nepřestávat — cíl cesty je STOPPED.",
+      "diagram_generator": "lecba",
+      "diagram": "Cesta tří kroků: DRINKING → MEDICAL HELP FIRST (ambrově) → STOPPED, SAFELY. Pod tím STOPPING IS STILL THE RIGHT THING.",
+      "pause": 2.6
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Rým s úvodem (tatáž funkce stránky jako S01). Podle odhadu stopáže končí ~8:11, tedy před posledními 20 s (od ~8:21) — smí přes celý obraz; po TTS ověřit zaver_check.",
+      "diagram_generator": "zaver",
+      "diagram": "Stránka pravidel ze S01 (tatáž funkce) s ambrovým řádkem; vedle dva protichůdné řádky ALCOHOL HARMS YOU / STOPPING IT CAN KILL YOU.",
+      "pause": 1.0
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Závěrečná obrazovka: horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Zmenšený `pult()` v DOLNÍ polovině obrazu, sklenice na brzdě a noha na plynu, ručička v NORMAL. Nápis NOT „ALCOHOL IS GOOD“ — HOW GOOD THE BRAIN IS AT ADAPTING.",
+      "pause": 1.0
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Výplata páteře: tentýž stav jako S14, teď pojmenovaný. Horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Zmenšený `pult()` dole: sklenice pryč, brzda slabá, noha dál na plynu, ručička v HIGH. Nápis ambrově THE BRAIN'S ANSWER, WITH NOTHING LEFT TO ANSWER.",
+      "pause": 1.6
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Otázka bez správné odpovědi: obě možnosti stejně velké a stejnou barvou. Horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Dole otázka do komentářů: DRY JANUARY: WARN MORE LOUDLY? nebo WOULD IT PUT PEOPLE OFF? — dvě rovnocenné varianty vedle sebe, žádná ambrová (nerozhoduje se)."
+    }
+  ]
+}
