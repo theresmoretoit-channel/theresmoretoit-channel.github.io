@@ -1,0 +1,664 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "note": "KONVENCE VIDEA (do hlavičky _kit.py, _kit.py kopírovat ze 202, má plna() a _skupinove): 1) AMBER = o tomhle je teď řeč, NE „dobré/špatné“ ani „alkohol“. 2) ČÁRKOVANĚ = odhad nebo model (zachráněné životy, skutečné pití se samohonkou, USA 30 % a 60–70 %, Skotsko −13 %, možné příčiny v S62); PLNĚ = sečteno/evidováno (oficiální prodej, hlasování, zatčení, daně). 3) Ztlumené = teď se o tom nemluví. 4) Čísla, počty teček, poměry a délky sloupců se počítají v kódu a hlídají assertem, hodnoty jen z factcheck.md. PÁTEŘ `dav()` — řada DESETI postav na pevných souřadnicích DAV_XY (spodní třetina, nad pásmem nadpisu); postava AMBER = dělá to (pije/kouří), INK = nedělá; zlomek = částečně vyplněná postava (clip), nikdy zaokrouhlit. Výskyty: S01 (bez podílu, jen „lidé“), S35, S36, S40, S46, S52, S57, S60, S61, S66, S67 (zmenšená v dolní polovině = závěrečná deska, jediné místo, kde se smí pohnout). MOTIV `razitko()` — razítko BAN, jeden tvar (obdélník se zaoblením, mírně natočený, INK). Čárkovaně = jen představa (S09), plně = skutečný zákaz (S57, S67). MOTIV `osa_zakazu()` — vodorovná osa 1900–2030 s pruhy zákazů (RUSSIA 1914–1925, ICELAND 1915–1989 stupňovitě, USA 1920–1933, USSR 1985–1988 jako omezení ne zákaz → čárkovaný obrys? NE: plný, popisek CAMPAIGN, BIHAR 2016– se šipkou dál), vždy na týchž souřadnicích: S07, S19–S21, S25–S27, S30, S32. MOTIV `prijmy()` — vodorovný pruh 100 % státních příjmů, výseč z alkoholu amber: S17, S20, S24. MOTIV `tabulka()` — kontrolní seznam vpravo: řádky PROOF, AWARENESS, PICTURE OF HARM TO OTHERS, MINORITY, MONEY; sloupec TOBACCO se plní S41–S46, ALCOHOL S47–S55. VÝZVA k odběru za S18 (~2:09; za S09 by padla do 1:01, před druhý útes) a za S58 (~8:06): S18, S19, S58, S59 mají levý dolní roh (x < 22 %, y > 75 %) prázdný a krátký nadpis. ZÁVĚREČNÁ OBRAZOVKA: S66–S68 kreslí jen do dolní poloviny, horní polovina prázdná. První scéna nese myšlenku (země se rozhodla, že lidé pijí moc, a jednala), ne atmosféru — žádné SDXL. ZEMI NEPROZRAZOVAT před S05/S10: žádné sovětské symboly v S01–S09.",
+   "diagram_generator": "uvod",
+   "diagram": "PÁTEŘ `dav()`: deset postav, všechny INK, každá drží sklenku (sklenka AMBER). Animace: shora sjede list úředního nařízení bez státních symbolů, nahoře velké 1985, na listu jediný řádek DRINK LESS a razítko úřadu (kolečko, ne BAN). Nadpis 1985.",
+   "anim": "animace"
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "note": "Factcheck: odhady 1,22 mil. (Nemcov) a 1,61 mil. (BGM) jsou jen pro Rusko a jsou modelové → čárkovaný rám. Kreslit přesně 1 000 teček, ne 1 220 ani 1 610 — scénář říká „more than a million“. Bez názvu země.",
+   "diagram_generator": "uvod",
+   "diagram": "Mřížka teček v čárkovaném rámu (odhad): 1 tečka = 1 000 úmrtí, 1 000 teček (assert). Animace: tečky naskakují po řádcích. Popisek MORE THAN 1,000,000 DEATHS THAT DIDN'T HAPPEN, drobně ztlumeně 1 DOT = 1,000 DEATHS a ESTIMATE u rámu.",
+   "anim": "animace"
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "note": "Factcheck: Leon 1997 — všechny hlavní příčiny klesly KROMĚ NÁDORŮ, proto řádek CANCER bez šipky. NEdokreslovat mezilehlé roky z paměti (HMD nečteno). Země zatím bez názvu.",
+   "diagram_generator": "doziti",
+   "diagram": "PÁTEŘ 2 `doziti()`: graf, osa x 1980–2000, y 55–67 let, popisek MEN'S LIFE EXPECTANCY. Body JEN ověřené: 1984 ~62 (čárkovaný bod, odvozeno), 1987 65, 1990 63.8, 1994 57.6, spojené rovnými úsečkami. Animace: kreslí se úsek 1984→1987 (AMBER). Vpravo malý panel ALMOST EVERY MAJOR CAUSE OF DEATH: HEART ↓, ACCIDENTS & VIOLENCE ↓, ALCOHOL POISONING ↓, CANCER — (ztlumeně, bez šipky).",
+   "anim": "animace"
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "note": "Factcheck S04: věta jen řadí za sebe, kauzalitu netvrdí — značka 1988 jen časová, žádná šipka „konec → úmrtí“. Oficiální konec říjen 1988.",
+   "diagram_generator": "doziti",
+   "diagram": "Týž graf na týchž souřadnicích; animace dokreslí 1987→1990→1994 (AMBER teď ta klesající část, vzestup ztlumen). Svislá čárkovaná značka 1988 s popiskem CAMPAIGN DROPPED. Panel příčin smrti zmizí.",
+   "anim": "animace"
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "note": "Leon 1997: 57,6 let v 1994. Tady se poprvé prozradí Rusko (scénář „Russian man“).",
+   "diagram_generator": "doziti",
+   "diagram": "Týž graf statický, bod 1994 zvýrazněný AMBER s popiskem 57.6, nad grafem nově RUSSIA · MEN. Čárkovaná vodorovná pomocná čára na 58 s popiskem UNDER 58."
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "note": "Factcheck: 5/1985 → 10/1988 = 3 roky 5 měsíců, proto ABOUT.",
+   "diagram_generator": "doziti",
+   "diagram": "Graf ztlumený; přes něj svorka 1985–1988 s popiskem ABOUT 3 YEARS a dvě krátké věty: SAVED LIVES / ABANDONED, mezi nimi velký otazník (AMBER).",
+   "pause": 1.4
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "note": "Factcheck S07: „almost every time“ kryje výjimky; Bihár běží dál, proto šipka. Jen země, které video jmenuje (Finsko, Norsko nekreslit). Délky pruhů z letopočtů, assert.",
+   "diagram_generator": "zakazy",
+   "diagram": "MOTIV `osa_zakazu()` poprvé: osa 1900–2030, pruhy RUSSIA 1914–25, ICELAND 1915–89 (stupňovitě), USA 1920–33, USSR 1985–88 (CAMPAIGN), BIHAR 2016→ (šipka pokračuje). Všechno INK ztlumeně, konce pruhů AMBER značkou (= vzdali to). Nadpis AGAIN AND AGAIN."
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "note": "Bez čísel — data o kouření přijdou v S35/S36. Tvar cigarety je jen symbol ubývání, ne graf.",
+   "diagram_generator": "uvod",
+   "diagram": "Cigareta vodorovně uprostřed; animace: dohořívá a zkracuje se, popel odpadá. Na konci naskočí nadpis TOBACCO (AMBER).",
+   "anim": "animace"
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "note": "Razítko čárkovaně = hypotéza; plné až v S57. Konec úvodního bloku. Výzva tu NENÍ: padla by do 1:01, tedy před 1:10.",
+   "diagram_generator": "uvod",
+   "diagram": "Láhev uprostřed, přes ni ČÁRKOVANÉ razítko BAN (jen představa). Nadpis WHAT WOULD IT TAKE? (krátký, vycentrovaný).",
+   "pause": 2.6
+  },
+  {
+   "id": "S10",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([0] Mikhail Gorbachev in the White House Library (cropped), Reagan White House Photographs, PD; tentýž portrét 1987 je i na [3]–[5], [1]–[2] jsou s Reaganem). Portrét: celá hlava s odstupem, fit 0.84, BEZ zoomu.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Mikhail Gorbachev in the White House Library",
+    "pick": 0,
+    "grade": {
+     "fit": 0.84
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "note": "BGM s. 7, od 1. 6. 1985.",
+   "diagram_generator": "gorbacov",
+   "diagram": "Dva panely vedle sebe: vlevo ciferník na 14:00 s popiskem NO VODKA BEFORE 2 PM, vpravo 18 → 21 s popiskem DRINKING AGE."
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "note": "Factcheck S12: krymský muškát a 5 000 ha nedoloženo, proto žádné číslo ani jméno odrůdy. Ceny: +25 % 1985, +25 % 1986.",
+   "diagram_generator": "gorbacov",
+   "diagram": "Tři panely: PRICE — sloupce 100 → 125 → 156 (assert 1.25², popisky +25 % a +25 %); PRODUCTION — továrna se šipkou dolů; CRIMEA — vytržená vinná réva s kořeny. Bez čísla u vinic."
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "note": "Factcheck S13: NAP/Goskomstat RSFSR 10,45 → 3,90 l. Plný sloupec = evidovaný prodej.",
+   "diagram_generator": "gorbacov",
+   "diagram": "MOTIV `spotreba()`: dva sloupce OFFICIAL SALES, litres per person: 1984 10.45 → 1987 3.90 (plné, assert poměr 0.373). Animace: druhý sloupec klesne. Popisek −63 % a nadpis ON PAPER.",
+   "anim": "animace"
+  },
+  {
+   "id": "S14",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S14.png",
+   "note": "Samohonka doma a cukr. Atmosféra, žádné tvrzení navíc. Bez etiket a nápisů (negativ). Kolo 1 (seed z ID) dalo obchod s koláči — kotva stylu přetáhla scénu k výloze; kolo 2 dává předmět na začátek promptu. Kolo 2 taky ne (S14 bez aparatury, S34 popelník jako miska s tekutinou, S45 deštník místo cigarety); kolo 3 s vahou klíčového slova. Když neprojde, nakreslí ChatGPT (uživatel 2026-12-13). PŘIJATO kolo 3 (seed 31403): měděný kotel s chladičem a pytle cukru v kuchyni; aparatura honosnější než skutečný samogon, funkci (pálení doma + cukr) nese.",
+   "prompt": "(homemade moonshine still:1.5), a copper pot on a kitchen stove with a (coiled copper pipe:1.4) dripping into a jar, (paper sacks of sugar:1.3) piled on the floor, small apartment kitchen at night, single bare bulb",
+   "seed": 31403
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "note": "Factcheck S15: BGM pozn. 14 (Treml 1997) — lepidlo +32 %, čistič +14 %. Sloupce každé dvojice ve vlastním měřítku, popsat tunami, ne procenty.",
+   "diagram_generator": "gorbacov",
+   "diagram": "Dvě dvojice sloupců: tuba lepidla 760 → 1,000 t, sprej na okna 6,500 → 7,400 t (1985 → 1987, assert). AMBER druhé sloupce."
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "note": "Factcheck S16: Nemcov 2002, odhad s pitvami a cukrem → čárkovaně.",
+   "diagram_generator": "gorbacov",
+   "diagram": "Týž `spotreba()` jako S13 na týchž souřadnicích; animace přidá ČÁRKOVANÉ sloupce REAL DRINKING (ESTIMATE) 14.2 → 10.5 l (assert 0.739), popisek −26 % (AMBER), oficiální −63 % ztlumí.",
+   "anim": "animace"
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "note": "Factcheck S17: NAP (Treml) 12–14 % státních příjmů; ropu nekreslit.",
+   "diagram_generator": "penize",
+   "diagram": "Vlevo velká šipka dolů −¼ DRINKING (ztlumeně, odkaz na S16). Vpravo MOTIV `prijmy()`: pruh STATE INCOME, výseč ALCOHOL 12–14 % (AMBER), popisek ONE OF THE BIGGEST SOURCES."
+  },
+  {
+   "id": "S18",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "note": "Factcheck S18: oficiální konec 10/1988 kvůli nepopularitě a výpadku příjmů; „expensive“ = výpadek příjmů, proto LOST REVENUE, ne COSTLY. Výzva za scénou (~2:09, konec sovětského bloku): levý dolní roh prázdný, list nařízení a štítky posadit doprava a nad 75 % výšky, nadpis krátký.",
+   "diagram_generator": "gorbacov",
+   "diagram": "List nařízení ze S01 (týž tvar a poloha), ztlumený, přes něj plné razítko DROPPED 1988; vedle dva štítky UNPOPULAR a LOST REVENUE.",
+   "pause": 2.4,
+   "vyzva": true
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "note": "Táž osa jako S07. Výzva ze S18 přetéká ~1 s sem: osa nesmí zasahovat do levého dolního rohu (x < 22 %, y > 75 %), nadpis krátký.",
+   "diagram_generator": "zakazy",
+   "diagram": "`osa_zakazu()` celá v INK (ne ztlumená), nadpis CLOSER TO THE RULE."
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "note": "Factcheck S20: ročenka 1912 27,6–29,3 %, s akcízy 29–31 %, 1913 ~26 % → rozpětí, ne „třetina“.",
+   "diagram_generator": "zakazy",
+   "diagram": "Osa nahoře, pruh RUSSIA od 1914 AMBER. Dole `prijmy()` na souřadnicích ze S17: výseč VODKA 26–31 % (rozpětí jako čárkovaný konec výseče), popisek MORE THAN A QUARTER OF STATE INCOME."
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "note": "Prodej 40% vodky od října 1925.",
+   "diagram_generator": "zakazy",
+   "diagram": "Osa: pruh RUSSIA končí 1925, konec AMBER s popiskem SOLD AGAIN · 1925; pod ním malý štítek THE STATE NEEDED THE MONEY."
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "note": "Factcheck S22: Miron & Zwiebel 1991, odhad z proxy (cirhóza, zatčení) → čárkovaně. 18. dodatek zakazoval výrobu a prodej, ne pití — nekreslit nic, co by tvrdilo zákaz pití.",
+   "diagram_generator": "usa",
+   "diagram": "MOTIV `usa_graf()`: sloupec index DRINKING = 100 (before 1920), animace: sloupec klesne na ~30 (ČÁRKOVANĚ, odhad), popisek ROUGHLY A THIRD. Nadpis USA · 1920.",
+   "anim": "animace"
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "note": "Factcheck S23: 60–70 % je rozpětí autorů → kreslit pásmo. Pivo nezmizelo úplně, půllitr jen ztlumit, ne škrtnout.",
+   "diagram_generator": "usa",
+   "diagram": "Týž graf; animace: druhý čárkovaný sloupec vyroste do pásma 60–70 (pásmo, ne bod), popisek AROUND TWO THIRDS. Vedle ikonka půllitru, který se ztlumí, a panáku AMBER: SPIRITS REPLACED BEER.",
+   "anim": "animace"
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "note": "Factcheck S24: FY1913 222,79 / 724,11 mil. $ = 30,8 % (bez zvláštních daní, skutečný podíl o něco vyšší).",
+   "diagram_generator": "penize",
+   "diagram": "`prijmy()` na souřadnicích ze S17: FEDERAL INCOME, 1913, výseč ALCOHOL TAXES 30.8 % (AMBER, assert), popisek NEARLY A THIRD."
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "note": "Factcheck S25: krach 10/1929 → 21. dodatek 5. 12. 1933. Deprese jedna z hlavních příčin, ne jediná: bez šipky CRASH → BAN ENDS, jen svorka času.",
+   "diagram_generator": "usa",
+   "diagram": "Osa USA 1910–1935: body 1913 INCOME TAX, 1920 BAN, 1929 CRASH, 1933 BAN ENDS; svorka 1929–1933 ABOUT 4 YEARS (AMBER). Animace: body naskakují s větami.",
+   "anim": "animace"
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "note": "Factcheck S26: Španělsko hrozilo CLEM na ryby, ne zastavením nákupu. Obrys Islandu ověřit proti mapě, ne od oka.",
+   "diagram_generator": "island",
+   "diagram": "Island vlevo (obrys ostrova, jednoduchý), Španělsko vpravo (jen štítek SPAIN); animace: bedny ryb plují ke Španělsku, nad nimi DUTIES ↑ (AMBER), láhev vína pluje zpět. Pod tím pruh ICELAND z osy zákazů s prvním zářezem 1922 WINE.",
+   "anim": "animace"
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "note": "Factcheck S27: pivo nad 2,25 % od 1. 3. 1989.",
+   "diagram_generator": "island",
+   "diagram": "Pruh ICELAND stupňovitě: 1915 ALL BANNED, 1922 WINE, 1935 SPIRITS, 1989 STRONG BEER (AMBER, popisek MARCH 1989)."
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "note": "Factcheck S28: SCB, ženy a muži měli odlišné lístky; 59 % u obou.",
+   "diagram_generator": "svedsko",
+   "diagram": "Vodorovný pruh hlasování SWEDEN · 1922: YES 49 % | NO 51 % (assert 889 132 / 1 814 229), animace plní pruh zleva. Pod tím dvě menší řady: WOMEN 59 % YES, MEN 59 % NO.",
+   "anim": "animace"
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "note": "Factcheck S30: 1 718 058 zatčených 4/2016–3/2026 (PTI 27. 4. 2026).",
+   "diagram_generator": "bihar",
+   "diagram": "Pruh BIHAR · SINCE 2016 na ose (šipka dál). Vedle mřížka teček 1 tečka = 10,000 zatčených, 172 teček (assert 1 718 058 / 10 000 zaokrouhleno), animace naskakuje; popisek MORE THAN 1.5 MILLION ARRESTED.",
+   "anim": "animace",
+   "pause": 0.5
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "note": "Factcheck S31: Saran 12/2022 ~40 (úředně) až 70+, 10/2024 nejméně 35. Seznam bez čísel, ať nevybírá mezi úředním a NHRC.",
+   "diagram_generator": "bihar",
+   "diagram": "Ztlumená láhev bez etikety se štítkem METHANOL; vedle krátký seznam SARAN 2022, SIWAN & SARAN 2024, popisek DOZENS AT A TIME. Bez lebek a těl.",
+   "pause": 0.5
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "note": "Desky se popíší v S33 (tytéž souřadnice). Animace: šipka narazí.",
+   "diagram_generator": "zakazy",
+   "diagram": "MOTIV `zdi()`: šipka BAN zleva naráží do tří desek očíslovaných 1 2 3; pod nimi PEOPLE DO DRINK LESS ✓. Osa zákazů tu NENÍ (s deskami se do obrazu nevejde).",
+   "anim": "animace"
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "note": "Factcheck S33: kvašení 1–2 týdny. Na konci bloku dlouhá pauza.",
+   "diagram_generator": "zdi",
+   "diagram": "`tri_zdi()` na týchž souřadnicích; animace popisuje desky postupně: WANT (sklenka), MONEY (mince), HOMEMADE (cukr + voda + kvasnice → 1–2 WEEKS).",
+   "pause": 2.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S34",
+   "source": "sdxl",
+   "effect": "slow_zoom_in",
+   "visual": "images/S34.png",
+   "note": "Předěl k tabáku. Atmosféra, bez nápisů (noviny bez textu — negativ). Kolo 1 dalo výlohu s lahvemi (alkohol místo tabáku) — kolo 2 popelník s cigaretou na začátku promptu. Kolo 2 taky ne (S14 bez aparatury, S34 popelník jako miska s tekutinou, S45 deštník místo cigarety); kolo 3 s vahou klíčového slova. Když neprojde, nakreslí ChatGPT (uživatel 2026-12-13). PŘIJATO kolo 3 (seed 33404): popelník s cigaretami a kouřem, hrnek vedle; čte se jako tabák.",
+   "prompt": "(a lit cigarette:1.5) resting in a (metal ashtray:1.3) on a worn wooden pub table, (thin rising curl of cigarette smoke:1.4), empty table, flat grey window light",
+   "pause": 1.4,
+   "seed": 33404
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "note": "Factcheck S35: GLF 1974 45 % (GB 16+), APS 2025 9,8 % (UK 18+) — dvě série, obě pod 10 %, drobně popsat zdroj ne. Zlomky jako částečně vyplněná postava.",
+   "diagram_generator": "tabak",
+   "diagram": "PÁTEŘ `dav()`: řada deseti, UK ADULTS WHO SMOKE: animace 1974 4.5 AMBER (45 %) → dnes 0.98 (9.8 %), popisky 1974 · 45 % a 2025 · 9.8 %.",
+   "anim": "animace"
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "note": "Factcheck S36: NHIS 42,4 % (1965), 9,9 % (2024).",
+   "diagram_generator": "tabak",
+   "diagram": "`dav()` na týchž souřadnicích: USA ADULTS WHO SMOKE, 1965 · 42.4 % → 2024 · 9.9 %, animace.",
+   "anim": "animace"
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "note": "Factcheck S37: zákon (Tobacco and Vapes Act 2026) trestá PRODEJ, ne nákup → popisek NEVER SOLD, ne NEVER BUY. Platí od 1. 1. 2027 v celém UK.",
+   "diagram_generator": "tabak",
+   "diagram": "Generační zákaz: vodorovná osa ROK NAROZENÍ, čára 2009 (AMBER), vše napravo NEVER SOLD. Animace: nahoře běží kalendář 2027 → 2040 → 2059, čára 2009 se nehýbe; u 2059 popisek AGE 50.",
+   "anim": "animace"
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "note": "Factcheck S38: Maledivy od 1. 11. 2025, NZ zrušen 6. 3. 2024 před účinností.",
+   "diagram_generator": "tabak",
+   "diagram": "Dvě karty: MALDIVES — BORN 2007+ · IN FORCE (od 11/2025); NEW ZEALAND — PASSED 2022 → SCRAPPED 2024 (text_skrtnuty na PASSED, ne křížek přes celou kartu).",
+   "pause": 0.6
+  },
+  {
+   "id": "S39",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S39.png",
+   "note": "PICK OVĚŘEN KONTAKTNÍM LISTEM 2026-12-13 ([0] Bhutan gate Phuentsholing during LGFC - Bhutan 2019 (10), Vinayaraj, CC BY-SA 4.0) — brána na indické hranici, denní záběr s auty. Factcheck S39: zákaz prodeje 2004, zrušen 2021; záchyty pašování v pohraničních městech včetně Phuentsholingu.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "Bhutan gate Phuentsholing LGFC 2019 (10)",
+    "pick": 0
+   }
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "note": "Factcheck S40: nearly half = 45 %.",
+   "diagram_generator": "tabak",
+   "diagram": "Dvě řady `dav()` nad sebou: nahoře 1974 (4.5 AMBER), dole generace narozená 2009+ s popiskem NEVER ALLOWED TO START (všechny INK, zámek). Mezi nimi velký otazník.",
+   "pause": 2.4
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "note": "Factcheck S41: BMJ 1950;2:739. Netvrdit „první“.",
+   "diagram_generator": "tabak",
+   "diagram": "Vlevo stránka článku BMJ · 1950 se jmény DOLL & HILL a titulem SMOKING AND CARCINOMA OF THE LUNG. Vpravo MOTIV `tabulka()`: sloupec TOBACCO, řádek PROOF ✓ (AMBER)."
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "note": "Factcheck S42: Gallup 1954/1960/1969, NHIS 1965. Kouření kreslit jen tím jedním ověřeným bodem.",
+   "diagram_generator": "tabak",
+   "diagram": "Graf USA: plná čára BELIEVE SMOKING CAUSES LUNG CANCER 1954 41 % → 1960 50 % → 1969 ~70 %; vodorovně SMOKERS 1965 42 % (jediný bod). `tabulka()` vpravo, AWARENESS ✓."
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "note": "Factcheck S43: Hirayama 1981, Trichopoulos 1981.",
+   "diagram_generator": "tabak",
+   "diagram": "Kuřák vlevo, kouř se táhne k postavě vpravo, která nekouří (AMBER obrys); popisek PEOPLE NEARBY · EARLY 1980s. `tabulka()` vpravo, PICTURE OF HARM TO OTHERS ✓."
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "note": "Rámování, bez dat.",
+   "diagram_generator": "tabak",
+   "diagram": "Kruh PRIVATE CHOICE kolem kuřáka se roztáhne přes okolní postavy → EVERYONE ELSE'S BUSINESS."
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "slow_zoom_out",
+   "visual": "images/S45.png",
+   "art": "art/S45.png = kresba z ChatGPT (dodá uživatel), viz art/PUVOD.md",
+   "note": "SDXL třikrát neukázal kouření (kolo 1 bez cigarety a s pseudotextem, kolo 2 deštník, kolo 3 drobná postava bez cigarety; seedy 1972213521, 45403, 45405) → kresba ChatGPT podle rozhodnutí uživatele 2026-12-13. Kouření vytlačené ven: muž kouří sám ve dveřích hospody v dešti. Postava z dálky nebo z profilu, bez detailu obličeje; bez nápisů.",
+   "diagram_generator": "tabak",
+   "diagram": "Celý rám = art/S45.png přes `obrazek()` (16:9, bez nadpisu, bez dalších prvků). Dokud obrázek není, generátor vyrobí zástupný rám s nápisem ČEKÁ NA ART/S45.PNG."
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "note": "Factcheck S46: „common habit“ (45 %), ne „většina“.",
+   "diagram_generator": "tabak",
+   "diagram": "`dav()`: 4.5 AMBER → 1 AMBER, nahoře FROM A COMMON HABIT / TO A MINORITY, nad řadou EASIER TO REGULATE. Bez tabulky (k řadě postav se nevejde); MINORITY ✓ je v tabulce od S47.",
+   "pause": 2.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "note": "Řádek MONEY se nevyplní značkou, ale částkou v S53.",
+   "diagram_generator": "tabulka",
+   "diagram": "`tabulka()` uprostřed celá: sloupec TOBACCO plný (PROOF, AWARENESS, PICTURE OF HARM TO OTHERS, MINORITY ✓), MONEY prázdné; vedle prázdný sloupec ALCOHOL s otazníky.",
+   "pause": 1.2
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "note": "Factcheck S48: IARC sv. 44 (1988).",
+   "diagram_generator": "tabulka",
+   "diagram": "Vlevo rámeček IARC · GROUP 1 obsahující TOBACCO SMOKE (1986) a ALCOHOLIC DRINKS (1988, AMBER). `tabulka()` ALCOHOL · PROOF ✓."
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "note": "Factcheck S49: Buykx 2016, spontánně 12,9 % (s nápovědou 47 %) — proto UNPROMPTED. Ostatní bubliny prázdné, nevymýšlet nemoci.",
+   "diagram_generator": "tabulka",
+   "diagram": "Osm postav s prázdnými bublinami, jedna bublina CANCER (AMBER). Popisek ENGLAND · 2015 · UNPROMPTED: 12.9 %. `tabulka()` ztlumená."
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "note": "Factcheck S50: HINTS 2020 20,3 %; Martinez-Matyszczyk 2026 bivariátně 6,6 vs 4,1. Netvrdit závislost na dávce — jen dva sloupce, žádná křivka.",
+   "diagram_generator": "tabulka",
+   "diagram": "Vlevo pět sklenek vína, jedna AMBER: USA 2020 · 1 IN 5 KNEW WINE RAISES CANCER RISK. Vpravo dva sloupce DRINKS PER WEEK: SAID NO LINK 6.6 (AMBER), SAID THERE IS A LINK 4.1 (assert). `tabulka()` AWARENESS: NOT THE SAME."
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "note": "Rámování; škoda druhým doložená, chybí jen jeden obraz → značka ✗ u PICTURE, ne u HARM.",
+   "diagram_generator": "tabulka",
+   "diagram": "Vlevo ztlumený obraz kouře ze S43 (jeden obraz); vpravo tři rozházené ikony CAR, FIST, HOUSE bez spojení. Popisek WE BLAME THE DRINKER. `tabulka()` PICTURE OF HARM TO OTHERS ✗."
+  },
+  {
+   "id": "S52",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S52.png",
+   "note": "Factcheck S52: HSE 2022 81 %, APS 2025 Anglie 9,5 % — dva úřední průzkumy.",
+   "diagram_generator": "tabulka",
+   "diagram": "Dvě řady: nahoře menší (0.8) ENGLAND · DRANK IN THE PAST YEAR · 81 % (8.1 AMBER), dole PÁTEŘ `dav()` SMOKE · FEWER THAN ONE IN TEN (0.95 AMBER). Bez tabulky; MINORITY ✗ je v tabulce od S53.",
+   "anim": "animace"
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "note": "Factcheck S53: HMRC 2025–26 12,44 vs 7,57 mld. £, spotřební daň bez DPH. Částky v obraze přesně £12.4 BN a £7.6 BN (i v tabulce), hlas říká „around“.",
+   "diagram_generator": "tabulka",
+   "diagram": "Dva sloupce UK DUTY PER YEAR: ALCOHOL £12 BN (AMBER), TOBACCO £7.5 BN (assert poměr). `tabulka()` řádek MONEY doplní částky."
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "note": "Factcheck S54: S.I. 423/2025 → 3. 9. 2028. OVĚŘIT ZNOVU těsně před vydáním. Etiketa nese i játra a těhotenství, kreslit jen CANCER je v pořádku.",
+   "diagram_generator": "tabulka",
+   "diagram": "Láhev s etiketou WARNING: CANCER; animace: kalendář 2026 přeškrtnut, posun na 2028. Štítek IRELAND.",
+   "anim": "animace"
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "note": "Výčet v hlase → vycet 0.3.",
+   "diagram_generator": "tabulka",
+   "diagram": "`tabulka()` celá uprostřed: TOBACCO ✓ ✓ ✓ ✓ / £7.5 BN; ALCOHOL ✓ / NOT THE SAME / ✗ / ✗ / £12 BN. Řádky se zvýrazňují s větami (statický obraz, celé najednou).",
+   "pause": 2.6,
+   "vycet": 0.3
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "note": "Předěl k odpovědi.",
+   "diagram_generator": "tabak",
+   "diagram": "PÁTEŘ `dav()` 4.5 AMBER, nad řadou UK · 1974 · NEARLY HALF SMOKED, titulek LOOK AGAIN (návrat na začátek S35, odtud animace S57).",
+   "pause": 1.4
+  },
+  {
+   "id": "S57",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S57.png",
+   "note": "Factcheck S57: návrh 2024 při 11,9 %, souhlas 4/2026 při 10,6 %/9,8 % → ONE IN TEN sedí. Výplata páteře.",
+   "diagram_generator": "tabak",
+   "diagram": "PÁTEŘ `dav()` na původních souřadnicích: animace 4.5 AMBER (1974, nad řadou NO BAN) → 1 AMBER (2026) a teprve teď dopadne PLNÉ razítko BAN (Tobacco and Vapes Act 2026). Popisek AT ONE IN TEN.",
+   "anim": "animace"
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "note": "Pozor na tvrzení: první řádek NESMÍ být škrtnutý (zákazy pití snížily, S16, S22). Výzva za scénou: levý dolní roh prázdný, třetí řádek posadit nad 75 % výšky.",
+   "diagram_generator": "teze",
+   "diagram": "Tři řádky: BAN → DRINK LESS ✓; BAN → STOP WANTING (text_skrtnuty); dole AMBER: PEOPLE CHANGE → BAN.",
+   "pause": 2.8,
+   "vyzva": true
+  },
+  {
+   "id": "S59",
+   "source": "sdxl",
+   "effect": "slow_zoom_out",
+   "visual": "images/S59.png",
+   "note": "Předěl „u alkoholu to možná začíná“. Výzva ze S58 přetéká ~1 s sem: prompt bez výrazného prvku vlevo dole.",
+   "prompt": "a quiet bar counter in flat grey daylight, a long row of clean upturned glasses, empty stools, calm and still"
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "note": "Factcheck S60: MTF 75 % → 41,7 %.",
+   "diagram_generator": "mladi",
+   "diagram": "`dav()`: USA · FINAL-YEAR HIGH SCHOOL · DRANK IN PAST YEAR: 1997 7.5 AMBER → 2024 4.17, animace.",
+   "anim": "animace"
+  },
+  {
+   "id": "S61",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S61.png",
+   "note": "Factcheck S61: Gallup 54 % (2025 i 2026). Ověřit znovu před vydáním. Nekreslit časovou řadu (nečtena).",
+   "diagram_generator": "mladi",
+   "diagram": "`dav()`: US ADULTS WHO DRINK AT ALL 5.4 AMBER, popisek LOWEST SINCE GALLUP STARTED ASKING · 1939.",
+   "anim": "animace"
+  },
+  {
+   "id": "S62",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "note": "Factcheck S62: Vashishtha 2019 — žádné vysvětlení robustně doložené → čárkovaně. Maturanti jsou pod 21, zákaz pro ně platil celou dobu → NO NEW LAW, ne NO LAW.",
+   "diagram_generator": "mladi",
+   "diagram": "Tři ČÁRKOVANÉ bubliny PHONES?, STRICTER PARENTS?, HEALTH? (hypotézy); dole plně NO NEW LAW."
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "note": "Factcheck S63: WHO 2019 −43 % celkové spotřeby (s neevidovanou) → čárkovaně. Gorbačova nesrovnávat.",
+   "diagram_generator": "rusko",
+   "diagram": "Sloupce RUSSIA · TOTAL DRINKING (ESTIMATE): 2003 = 100 → 2016 = 57 (ČÁRKOVANĚ, assert), popisek ABOUT −40 %.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S64",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S64.png",
+   "note": "Factcheck S64: WHO souvislost, ne kauzalita → ikonky vedle grafu, bez šipek do něj. Mírný růst od 2019 je v grafu vidět, nezamlčovat.",
+   "diagram_generator": "rusko",
+   "diagram": "Tři ikonky TAX ↑, MINIMUM PRICE, FEWER HOURS (ciferník) + NO BAN; vpravo malý graf evidované spotřeby 2003 11.97 → 2016 8.66 → 2019 6.91 → 2024 7.78 l (plně, jen tyto body), popisek IT LASTED."
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "note": "Factcheck S65: Wyper 2023, −13,4 %, úmrtí plně připsatelná alkoholu, odhad → čárkovaně. Cenu 50p nepsat, scénář ji neříká — jen MINIMUM PRICE.",
+   "diagram_generator": "rusko",
+   "diagram": "Cenovka SCOTLAND · MINIMUM PRICE PER UNIT · 2018; vedle čárkovaný sloupec DEATHS CAUSED DIRECTLY BY DRINKING −13 % (odhad).",
+   "pause": 2.4
+  },
+  {
+   "id": "S66",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S66.png",
+   "note": "Závěrečná obrazovka: horní polovina prázdná.",
+   "diagram_generator": "zaver",
+   "diagram": "JEN DOLNÍ POLOVINA: `dav()` zmenšený; animace: řada pijících ztlumí, pod ní nová řada A GENERATION THAT DOESN'T START (vše INK), pak AND ANOTHER.",
+   "anim": "animace",
+   "pause": 0.6
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "note": "Závěrečná obrazovka: horní polovina prázdná. Text v obraze žádný kromě nadpisu.",
+   "diagram_generator": "zaver",
+   "diagram": "JEN DOLNÍ POLOVINA: řady `dav()` skoro celé INK; animace: tiše dopadne plné razítko BAN (výplata S09 → S57 → S67).",
+   "pause": 1.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S68",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S68.png",
+   "note": "Závěrečná obrazovka: horní polovina prázdná. Otázka do komentářů; nic, o co by divák přišel pod prvky YouTube.",
+   "diagram_generator": "zaver",
+   "diagram": "JEN DOLNÍ POLOVINA: hlasovací lístek NOBODY BORN AFTER TODAY COULD EVER BUY ALCOHOL s prázdnými políčky YES / NO."
+  }
+ ]
+}

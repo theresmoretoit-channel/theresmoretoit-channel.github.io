@@ -1,0 +1,666 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat ze 203, má plna() a _skupinove): 1) TYRKYS (svgkit.AMBER přepsaný na tyrkysovou) = o tomhle je teď řeč, včetně signálu/přenosu, když je o něm řeč; NE „dobré“. 2) ORANŽOVÁ = VÝHRADNĚ fyzická skříňka (záznamník), protože je doopravdy oranžová; nic jiného oranžové není. Ztlumená skříňka = teď se o ní nemluví. 3) SIGNÁL = čárkované oblouky/vlnky od antény; přerušený signál = oblouky končí a poslední je přeškrtnutý NEBO chybí, nikdy blesk. 4) ČÁRKOVANĚ = odhad nebo hypotéza (podezření u Jeju, 7. oblouk MH370 jako odvozená poloha); PLNĚ = doložené. 5) Čísla (24 zpráv, ~2 000 hodnot, 12 kbit/s, 68/68, 2/621, 30→90 dní, 2→25 h, 3 400 g, 1 100 °C) jen z factcheck.md, počty teček assertem. PÁTEŘ `hladina()` — vodorovná čára hladiny oceánu v y = 620 (z 1440) přes celou šířku, nad ní vzduch (letadlo, satelit), pod ní hloubka se stupnicí 0–4 km vpravo; skříňka se pohybuje VZHLEDEM K HLADINĚ: S06–S07 na dně (4 km), S57 plave NA hladině, S64 na hladině a nad ní letadlo se signálem. Výskyty: S06, S07, S08, S56, S57, S61, S64 (S64 zmenšená do dolní poloviny = závěrečná deska, jediné místo, kde se smí pohnout). MOTIV `letadlo()` (bokorys dopravního letadla, bez loga a barev aerolinky), `skrinka()` (oranžový kvádr se dvěma bílými pruhy a válcem paměťového modulu; FDR a CVR stejný tvar, liší se štítkem), `satelit()`, `signal()`, `zprava()` (řádek ACARS jako tištěný proužek: čas + text). VÝZVA k odběru za S17 (~1:50, konec bloku „dat není moc“) a za S57 (~6:28, konec bloku nových skříněk): S17, S18, S57, S58 mají levý dolní roh (x < 22 %, y > 75 %) prázdný a krátký nadpis. ZÁVĚREČNÁ OBRAZOVKA: S63–S65 kreslí jen do dolní poloviny, horní polovina prázdná. Volba videa: 153. NEOPAKOVAT 153: žádný David Warren, žádné vysvětlení přetažení AF447. ŽÁDNÉ trosky, oheň, těla ani fotky havárie; letadla vždy celá a neutrální. | První scéna nese myšlenku: letadlo SAMO mluví se zemí. Žádné SDXL.",
+      "diagram_generator": "uvod",
+      "diagram": "Nahoře letadlo() v letu, nad ním satelit(), dole vpravo budova pozemní stanice s počítačem. Od letadla signál() k satelitu a dolů. Vpravo proužek zpráv: animace tiskne řádky ACARS jeden po druhém s časy 02:10, 02:11… (obecné texty, ne doslovné kódy: AUTOPILOT OFF, AIRSPEED DISAGREE, FLIGHT CONTROLS ALTERNATE LAW…), počítadlo zpráv do 24 (assert 24). Nadpis 24 MESSAGES IN 4 MINUTES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Nikdo je nepsal: prázdné křeslo/klávesnice přeškrtnutá NENÍ potřeba — stačí, že zprávy jdou z AUTOMATU v letadle. Žádný pilot u klávesnice.",
+      "diagram_generator": "uvod",
+      "diagram": "Stejná kompozice jako S01 (letadlo, satelit, stanice na týchž souřadnicích). Tyrkysově zvýrazněná cesta signálu letadlo → satelit → stanice → počítač; proužek zpráv ztlumený. Nadpis SENT AUTOMATICALLY."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Obsah zpráv bez technického žargonu; mechanismus pádu NEVYSVĚTLOVAT (153).",
+      "diagram_generator": "uvod",
+      "diagram": "Proužek zpráv zvětšený do středu: tři zvýrazněné řádky AIRSPEED READINGS DISAGREE, AUTOPILOT OFF, AUTOTHRUST OFF (z factchecku: nesouhlasné rychlosti, autopilot), ostatní ztlumeně. Nadpis WHAT WAS FAILING."
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Beat ticha. Pauza za scénou je pointa.",
+      "diagram_generator": "uvod",
+      "diagram": "Proužek zpráv: poslední řádek 02:14 a pod ním prázdno; animace: kurzor tiskárny bliká a pak zhasne. Signál od letadla v horním rohu chybí. Nadpis 02:14.",
+      "anim": "animace",
+      "pause": 1.6
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Věděli KDE (poslední poloha) a CO se kazilo (zprávy) — ne PROČ.",
+      "diagram_generator": "mapa",
+      "diagram": "Mapa Atlantiku mezi Brazílií a Afrikou (zjednodušené obrysy), tyrkysový bod LAST REPORTED POSITION a kolem něj kruh hledání. Vedle dva štítky: WHERE ✓, WHAT FAILED ✓ (plně), WHY ? (ztlumeně, otazník)."
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "PÁTEŘ hladina() poprvé. Skříňky jsou oranžové (ORANŽOVÁ = jen záznamník).",
+      "diagram_generator": "hladina",
+      "diagram": "hladina(): vzduch nahoře prázdný, hluboko na dně dvě oranžové skrinka() se štítky FDR a CVR; stupnice hloubky vpravo 0–4 km. Nadpis WHY?"
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Čísla z factchecku: 4 kampaně, ~23 měsíců, 3 900 m.",
+      "diagram_generator": "hladina",
+      "diagram": "hladina() jako S06, skříňky na dně v 3,9 km (assert poloha podle stupnice). Animace: nad dnem projíždějí čtyři pásy sonarového hledání (1–4), čtvrtý najde skříňky. Popisky 4 SEARCHES, ~2 YEARS, 3,900 m.",
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S08.png",
+      "note": "MH370 — skutečné letadlo 9M-MRO při vzletu (Laurent Errera, edit Soerfm, CC BY-SA 2.0, atribuce!). PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14: dotaz '9M-MRO' vrací [0] Kentaro Iemoto (pojíždění), [1] business class, [2] mapa, [3] TENTO snímek (vzlet, obloha), [4]–[5] Aeroprints. Zúžené dotazy Commons nevrátil nic, proto pick 3; doklad je SHA-256 .orig. Ne mapa, ne trosky.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "9M-MRO",
+        "pick": 3,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 80,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Hledání obnoveno 6. 12. 2026 (Armada 86-05). Atmosféra, žádné logo ani nápis lodi. | PŮVODNĚ SDXL, zamítnuto 2026-12-14 podle funkce: seed 2089086241 (válečná loď, skoro fotografie), seed 90901 (civilní loď v mlze, ale fotorealistická). Kotva stylu tahá 'research ships' do každé scény; dvakrát mimo funkci → kresba (pravidlo tří zdrojů). Poslední prompt: a small white civilian ocean survey vessel seen from afar on a vast grey ocean, flat grey overcast sky, no sun, a small yellow underwater robot on its stern deck, calm heavy swell, open horizon, painterly",
+      "pause": 1.4,
+      "diagram_generator": "oceany",
+      "diagram": "hladina(): na hladině lod(), na laně podvodní robot ve 3 km, tyrkysový sonarový vějíř ke dnu. Nahoře DECEMBER 2026."
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Paradox: letadlo už se zemí mluví A cestující streamuje video.",
+      "diagram_generator": "stream",
+      "diagram": "Řez trupem: vlevo kokpit s anténou nahoře (signál k satelitu, malé ztlumené proužky zpráv), vpravo řada sedadel, v řadě 30 cestující s telefonem, ze kterého jde tyrkysový signál nahoru tlustě (video). Štítek ROW 30.",
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Hlavní otázka videa. Za ní pauza bloku.",
+      "diagram_generator": "stream",
+      "diagram": "Vlevo oranžová skrinka() ztlumeně tažená lanem z moře (hladina nenahrazuje páteř — jen malá vlnka pod ní, ne hladina()), vpravo letadlo() se signálem a nápis SEND EVERYTHING? Nadpis WHY NOT STREAM IT?",
+      "pause": 2.4
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Odhad ‚moc dat‘ přeškrtnout jako NÁPIS (text_skrtnuty), ne křížkem.",
+      "diagram_generator": "data",
+      "diagram": "Uprostřed velký nápis TOO MUCH DATA? ve stylu domněnky; animace: přes něj se natáhne čára (text_skrtnuty).",
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "~2 000 hodnot (787 EAFR). Ne každá hodnota zvlášť — mřížka.",
+      "diagram_generator": "data",
+      "diagram": "Mřížka 2 000 malých buněk (assert 2000), každá jedno číslo; animace: buňky blikají různou rychlostí (některé několikrát za sekundu). Popisek ~2,000 VALUES, MANY SEVERAL TIMES A SECOND.",
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Výčet. Kokoro: dát vycet? Je to výčet čárkami, ne tečkami → ne.",
+      "diagram_generator": "data",
+      "diagram": "Mřížka z S13 ztlumená, nad ní čtyři štítky s ikonami: HEIGHT, SPEED, ENGINES, CONTROL SURFACES, PILOT INPUTS; každý ukazuje na řádek mřížky."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "",
+      "diagram_generator": "data",
+      "diagram": "Zvětšená jedna buňka: číslo 35,012 (výška ve stopách) a pod ním 12 BITS. Nadpis JUST NUMBERS."
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Výpočet ARINC 717: max 1 024 slov/s × 12 bitů = 12,3 kbit/s; hovor ~13 kbit/s. Sloupce assertem úměrné.",
+      "diagram_generator": "data",
+      "diagram": "Dva vodorovné pruhy pod sebou ve stejném měřítku: FLIGHT DATA ~12 kbit/s (tyrkys) a PHONE CALL ~13 kbit/s (ink). Animace: pruhy rostou. Ztlumeně CLASSIC RECORDER FORMAT.",
+      "anim": "animace"
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Video streaming ~ jednotky Mbit/s (HD 3–5 Mbit/s) → pruh v témže měřítku vyteče z obrazu; neuvádět přesné číslo, jen ‚VIDEO STREAM‘ s šipkou ven. VÝZVA za touto scénou → levý dolní roh prázdný.",
+      "diagram_generator": "data",
+      "diagram": "Pruhy z S16 zmenšené nahoře; pod nimi pruh VIDEO STREAM, který vyteče přes pravý okraj (šipka ‚keeps going‘). Levý dolní roh prázdný.",
+      "anim": "animace",
+      "vyzva": true,
+      "pause": 1.6
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Levý dolní roh prázdný (výzva doznívá).",
+      "diagram_generator": "skala",
+      "diagram": "Jedno letadlo() uprostřed s krátkým signálem; animace: oddálení, letadel přibývá. Nadpis ALL OF THEM.",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "‚thousands‘ — NE konkrétní číslo; kreslit jako hustý roj, bez popisku počtu.",
+      "diagram_generator": "skala",
+      "diagram": "Zjednodušená mapa světa (tečkovaná), na ní tisíce drobných symbolů letadel podél hlavních tras (severní Atlantik, Evropa, USA, východní Asie hustěji). Nadpis THOUSANDS AT ANY MOMENT."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "",
+      "diagram_generator": "skala",
+      "diagram": "Mapa z S19: animace — od každého letadla k zemi tenké tyrkysové čárky signálu, které se opakují (každá minuta). Vpravo počítadlo hodin EVERY MINUTE · EVERY FLIGHT · EVERY DAY.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Havárie vzácné (factcheck: řádově 1 na miliony letů); bez konkrétního čísla v obraze.",
+      "diagram_generator": "skala",
+      "diagram": "Obrovský archiv: regály se šuplíky dat; všechny ztlumené s nálepkou NORMAL FLIGHT, jediný šuplík tyrkysový bez nálepky (ten, který by někdo četl). Nadpis ALMOST NONE OF IT READ."
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Ekonomika, žádné přisuzování postoje.",
+      "diagram_generator": "skala",
+      "diagram": "Účtenka/faktura, která se odvíjí dolů bez konce: řádky MONTH 1, MONTH 2 … a dole JUST IN CASE. Tenký pruh STREAM SIZE: SMALL vedle, ztlumeně.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "slow_zoom_in",
+      "visual": "images/S23.png",
+      "note": "Atmosféra: oceán daleko od pevniny v noci, letadlo jen jako vzdálené světlo. Žádná pevnina. | PŮVODNĚ SDXL, zamítnuto 2026-12-14 podle funkce: seed 354968426 (hory a loď místo letadla), seed 92301 (loď místo letadla). Kotva stylu tahá 'research ships' do každé scény; dvakrát mimo funkci → kresba (pravidlo tří zdrojů). Poslední prompt: a tiny distant airliner light high in a dark night sky above an endless open ocean, flat empty horizon, no land, no mountains, no ships, faint stars, cold blue moonlight on the waves",
+      "pause": 0.6,
+      "diagram_generator": "oceany",
+      "diagram": "Noc: obloha s hvězdami a měsícem, horizont v y=700, pod ním vlnky oceánu bez pevniny; letadlo malé a ztlumené jako vzdálené světlo."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Pokrytí: věže jen u pevniny; geostacionární satelity nepokrývají polární oblasti; Iridium úzké. ‚in places, missing‘ = póly.",
+      "diagram_generator": "pokryti",
+      "diagram": "Mapa světa: tyrkysové kruhy dosahu pozemních věží jen podél pobřeží; nad oceány nic. Animace: přidají se tři geostacionární stopy satelitů (široké ovály), u pólů zůstávají šrafované mezery NO COVERAGE. Popisky SLOW, EXPENSIVE (ztlumeně jako historické).",
+      "anim": "animace"
+    },
+    {
+      "id": "S24b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24b.png",
+      "note": "Nápad uživatele 2026-12-14: Starlink jako konkrétní „dokonalý link“, na který pak S25 navazuje „But even with a perfect link“. Jméno Starlink jen v textu, žádné logo. Pokrytí podle SpaceX včetně oceánů a pólů (laserové mezisatelitní spoje).",
+      "diagram_generator": "pokryti",
+      "diagram": "Mapa z S24 (věže a tři geostacionární stopy ztlumeně), přes ni hustý tyrkysový rastr malých teček přes celou zeměkouli včetně pólů = síť satelitů na nízké dráze. Legenda STARLINK · LOW ORBIT. Nadpis CLOSING THE GAPS."
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Předěl k hlubšímu problému.",
+      "diagram_generator": "napajeni",
+      "diagram": "letadlo() a satelit() spojené plným tyrkysovým signálem (dokonalé spojení, PERFECT LINK). Nadpis A DEEPER PROBLEM."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "",
+      "diagram_generator": "napajeni",
+      "diagram": "Stejná kompozice: pod letadlem malý štítek ALL SYSTEMS WORKING a od něj signál. Nadpis ONLY WHILE THE PLANE WORKS.",
+      "pause": 0.5
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "",
+      "diagram_generator": "napajeni",
+      "diagram": "Stejná kompozice: v letadle ikona baterie/zásuvky, animace — zhasne, signál od antény skončí (poslední oblouk chybí). Nadpis POWER.",
+      "anim": "animace"
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Jeju Air 7C2216, 29. 12. 2024; oba záznamníky stopnuly ~4 min před nárazem. Bez obrázku trosek.",
+      "diagram_generator": "jeju",
+      "diagram": "Časová osa posledních minut: −6 min … 0 (IMPACT, jen značka, žádná kresba havárie). Dvě vodorovné stopy FDR a CVR (oranžové štítky) běží a v −4 min obě končí. Nadpis JEJU AIR, DECEMBER 2024.",
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Příčina = PODEZŘENÍ → čárkovaně. ADS-B skončil ve stejné chvíli (factcheck).",
+      "diagram_generator": "jeju",
+      "diagram": "Osa z S28: přidá se třetí stopa POSITION BROADCASTS (ADS-B), končí tamtéž; svislá čárkovaná čára v −4 min s popiskem SUSPECTED POWER LOSS (čárkovaně = podezření)."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Obecný princip, ne tvrzení o každé nehodě.",
+      "diagram_generator": "jeju",
+      "diagram": "Dvě křivky přes čas letu: NEED FOR DATA (stoupá ke konci) a LINK (ke konci se trhá, čárkovaně). Nadpis WHEN IT MATTERS MOST.",
+      "pause": 1.4
+    },
+    {
+      "id": "S31",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S31.png",
+      "note": "Skutečný záznamník nainstalovaný v letadle (YSSYguy, CC BY-SA 3.0, atribuce!): oranžový FDR s nápisem FLIGHT RECORDER. PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Flightrecorders' vrací jediný výsledek. Nesmí být vrak (zamítnuty fotky NTSB z nehod a záznamníky Jeju Air).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Flightrecorders",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 95,
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Hodnoty ED-112A: 3 400 g. Scéna pokračuje větou do S33 → krátká pauza.",
+      "diagram_generator": "odolnost",
+      "diagram": "skrinka() uprostřed; animace: zleva narazí do zdi (tah), záznamník zůstane celý. Popisek 3,400 g IMPACT. Nahoře ztlumeně CERTIFICATION TESTS.",
+      "anim": "animace",
+      "pause": 0.3
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "1 100 °C po 60 min, tlak 20 000 ft (6 km) mořské vody.",
+      "diagram_generator": "odolnost",
+      "diagram": "skrinka() z S32 na téže pozici; vlevo plamen-symbol 1,100 °C · 1 HOUR, vpravo šipky tlaku DEEP OCEAN PRESSURE. Tři zkoušky jako tři zaškrtnuté řádky.",
+      "pause": 2.4
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Druhá skříňka: CVR. | DOVĚTEK: uživatel v draftu slyšel schwu za posledním slovem; pauza 0,8 s obětovanou větu sama nezapne (práh 1,5 s), proto explicitní `dovetek`.",
+      "diagram_generator": "cvr",
+      "diagram": "Dvě skrinka() vedle sebe: levá FDR ztlumená, pravá CVR oranžově zvýrazněná se štítkem COCKPIT VOICE RECORDER.",
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "CVR: řeč, cvaknutí, alarmy, motory (factcheck).",
+      "diagram_generator": "cvr",
+      "diagram": "Půdorys kokpitu shora: dvě sedadla, mezi nimi mikrofon. Čtyři zvukové stopy (vlnovky) do CVR: VOICES, CLICKS, ALARMS, ENGINES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "‚every word… leaving the aircraft as they say it‘.",
+      "diagram_generator": "cvr",
+      "diagram": "Kokpit z S35; animace: vlnovka řeči opouští letadlo přes anténu nahoru jako signál (tyrkys) LIVE. Popisek EVERY WORD, AS IT'S SAID.",
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "",
+      "diagram_generator": "cvr",
+      "diagram": "Zámek / ohrazený rámeček INVESTIGATION ONLY, uvnitř CVR; venku ztlumeně ikony MEDIA, COURT, EMPLOYER. Nadpis DECADES OF FIGHTING.",
+      "pause": 0.4
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Delta 1141 (1988) — v obraze BEZ čísla letu i loga, jen 1988 a televize.",
+      "diagram_generator": "cvr",
+      "diagram": "Stará televize s vlnovkou na obrazovce a nápisem EVENING NEWS; nad ní 1988. Nadpis LEAKED."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Annex 13 ochrana; stream = další cesta úniku.",
+      "diagram_generator": "cvr",
+      "diagram": "Rámeček INVESTIGATION ONLY z S37 zavřený (PROTECTED BY INTERNATIONAL RULES), ale z něj ven vede tenká tyrkysová čára LIVE STREAM s otazníkem na konci (další díra).",
+      "pause": 2.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Předěl: co se změnilo po AF447 a MH370.",
+      "diagram_generator": "zmena",
+      "diagram": "Časová osa 2009–2026: značky AF447 2009 a MH370 2014; za nimi se rozsvítí pás WHAT CHANGED."
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Stream jen ve správnou chvíli.",
+      "diagram_generator": "zmena",
+      "diagram": "Dlouhá vodorovná čára letu; nad celou délkou přeškrtnutý pruh STREAM EVERYTHING (text_skrtnuty), pod ní jen na konci krátký tyrkysový úsek STREAM THE RIGHT MOMENT.",
+      "pause": 1.4
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "BEA pracovní skupina 2010–2011.",
+      "diagram_generator": "bea",
+      "diagram": "Rámeček BEA WORKING GROUP, 2011 (ztlumeně Paris), uvnitř jednoduchá myšlenka DETECT → TRANSMIT."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "",
+      "diagram_generator": "bea",
+      "diagram": "Let jako čára výšky v čase; po celou dobu klid (ztlumeně), v jednom místě se čára zlomí a od toho místa začne tyrkysový signál nahoru. Animace: běží čas, v bodě zlomu se signál rozsvítí. Popisek ONLY THEN.",
+      "anim": "animace"
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Data z reálných nehod; ‚handful of flight values‘ — kreslit 5 hodnot (pitch, roll, heading, speed, vertical speed — jak u BEA: pitch/roll/heading).",
+      "diagram_generator": "bea",
+      "diagram": "Vlevo stoh záznamů ACCIDENTS & INCIDENTS, vpravo pět sledovaných hodnot jako malé měřáky: PITCH, ROLL, HEADING, SPEED, VERTICAL SPEED; ostatní tisíce ztlumeně jako mřížka z S13."
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "BEA 2011: 44 nehod + 24 incidentů = 68, všech 68 zachyceno; 2 plané poplachy z 621 normálních letů. Assert 68 a 621. ČITELNOST NA MOBILU: 621 teček zachovat (assert), ale drobně a ztlumeně jako texturu; zvýraznit jen 2 plané poplachy (větší, s kroužkem) a velká čísla 68/68 a 2/621 jako hlavní nositel (zpětná vazba storyboard).",
+      "diagram_generator": "bea",
+      "diagram": "Vlevo 68 teček (44 + 24 jiným tvarem), animace: všechny dostanou fajfku (tyrkys) — 68/68. Vpravo 621 malých teček NORMAL FLIGHTS, dvě z nich se rozsvítí jako planý poplach — 2/621.",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Název pravidla.",
+      "diagram_generator": "pravidla",
+      "diagram": "Velký nápis AUTONOMOUS DISTRESS TRACKING, nad ním ikona letadla s malým vysílačem. Ztlumeně ICAO.",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "ADT: >27 t, ‚newly certified‘ od ledna 2025, poloha ≥1× za minutu.",
+      "diagram_generator": "pravidla",
+      "diagram": "Letadlo v nouzi (mírně nakloněné, žádná dramatizace); animace: každou minutu (zrychleně) pulz polohy tyrkysově, nad tím hodiny 1 MIN. Popisky SINCE JAN 2025 · NEW HEAVY AIRLINERS (>27 t).",
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "GADSS normal tracking ≤15 min nad odlehlými oblastmi.",
+      "diagram_generator": "pravidla",
+      "diagram": "Mapa oceánu, trasa letu; tečky polohy každých 15 min (ztlumeně), popisek EVERY 15 MIN OR LESS."
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Předěl: poloha ≠ co se stalo.",
+      "diagram_generator": "vrstvy",
+      "diagram": "Tečky polohy z S48 a poslední tečka s otazníkem WHAT HAPPENED? Nadpis WHERE ≠ WHAT."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Tři vrstvy informací (návrh ChatGPT): kde / co dělalo letadlo / co bylo slyšet v kokpitu.",
+      "diagram_generator": "vrstvy",
+      "diagram": "Tři vodorovné pásy pod sebou: POSITION — WHERE (tečky trasy), FLIGHT DATA — WHAT THE AIRCRAFT DID (křivky ovládání, motorů), COCKPIT VOICE — WHAT THE CREW HEARD AND SAID (vlnovka). Animace: pásy se odhalují postupně se slovy.",
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "",
+      "diagram_generator": "vrstvy",
+      "diagram": "Tři pásy z S50; horní (POSITION) tyrkysový, spodní dva oranžové se skříňkou vedle: ONLY THE BOX HAS THESE.",
+      "pause": 2.2
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Předěl ke změnám skříněk. | DOVĚTEK: uživatel v draftu slyšel schwu za posledním slovem; pauza 0,8 s obětovanou větu sama nezapne (práh 1,5 s), proto explicitní `dovetek`. | DOVĚTEK SELHAL („konec scény by padl do posledního slova“), schwa za „changed“ změřena (~100 ms znělého hrbu za /d/). RUČNÍ ZÁSAH 2026-12-14: v audio/scene-S52.flac ztlumeno od 1,97 s (30 ms doznění) do konce — TĚSNĚ ZA uvolněním /d/ v 1,95 s; ořez v 1,945 s ukousl /d/ („change“), uživatel vybral poslechem variantu B ze tří, délka beze změny, pak --reassemble (timing.json bit po bitu stejný). Po každém plném tts.py zopakovat, jinak se schwa vrátí.",
+      "diagram_generator": "nove",
+      "diagram": "skrinka() uprostřed, kolem tři prázdné štítky, které se plní v S53–S56.",
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "ULB 30 → 90 dní (EASA 2018/2020).",
+      "diagram_generator": "nove",
+      "diagram": "skrinka() s majákem; pod ní dva pruhy dní ve stejném měřítku: 30 DAYS (ztlumeně, dřív) a 90 DAYS (tyrkys, teď), assert poměr 3. Animace: pingy z majáku.",
+      "anim": "animace"
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "CVR 2 h → 25 h u nově certifikovaných těžkých letadel.",
+      "diagram_generator": "nove",
+      "diagram": "CVR skrinka(); pod ní páska času: 2 HOURS (ztlumeně) a 25 HOURS (tyrkys) ve stejném měřítku (assert 12,5×). Ztlumeně NEWLY CERTIFIED HEAVY AIRLINERS."
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "ADFR = vyvinutá technologie, NE výbava všech Airbusů. Nekreslit logo Airbus.",
+      "diagram_generator": "odhoz",
+      "diagram": "Bokorys letadla, u ocasu malý oranžový záznamník jiného tvaru (plochý, s plovákem) se štítkem DEPLOYABLE RECORDER; vedle klasická skrinka() ztlumeně s popiskem FIXED RECORDER.",
+      "pause": 0.5
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "PÁTEŘ hladina(). Spouští se při strukturální deformaci nebo ponoření; plave a vysílá. ODDĚLENÍ MUSÍ BÝT ZŘETELNÉ: ADFR před animací zvýrazněný tyrkysovým rámečkem se štítkem DEPLOYABLE RECORDER (jiný tvar než klasická skrinka() — plochý s plovákem), pak pružinou vystřelí od ocasu po oblouku, odstup od trupu viditelný (≥ 1 délka letadla), teprve pak dopad a plavání.",
+      "diagram_generator": "odhoz",
+      "diagram": "hladina(): letadlo() nad hladinou ztlumeně; animace: deployable recorder se oddělí od ocasu, dopadne na hladinu, zůstane plavat a začne vysílat (signál tyrkys). Klasická skříňka NENÍ v obraze, ať to nepůsobí, že se odhazují všechny.",
+      "anim": "animace"
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "PÁTEŘ hladina(): kontrast plovoucí × na dně 4 km. VÝZVA za scénou → levý dolní roh prázdný.",
+      "diagram_generator": "odhoz",
+      "diagram": "hladina(): deployable recorder plave na hladině (tyrkysový signál), hluboko na dně ztlumeně klasická skříňka ve 4 km jako v S06 (týchž souřadnice). Levý dolní roh prázdný.",
+      "vyzva": true,
+      "pause": 2.4
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Atmosféra: jižní Indický oceán, bez lodi a letadla. Levý dolní roh prázdný (výzva doznívá) — v promptu klid v dolní části. | PŮVODNĚ SDXL, zamítnuto 2026-12-14 podle funkce: seed 506056826 (pobřeží a lodě), seed 95801 (dvě lodě). Kotva stylu tahá 'research ships' do každé scény; dvakrát mimo funkci → kresba (pravidlo tří zdrojů). Poslední prompt: the vast empty open ocean under a flat grey overcast sky, no sun, long rolling swell to a flat horizon, no land, no coast, no ships, nothing in sight",
+      "diagram_generator": "oceany",
+      "diagram": "Prázdný šedý oceán: horizont, vlnky, nic dalšího. Levý dolní roh prázdný."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "ACARS 01:07 (25 min po startu 00:42), transpondér 01:21.",
+      "diagram_generator": "mh370",
+      "diagram": "Časová osa letu MH370 od 00:42 TAKEOFF: stopa ACARS končí 01:07, stopa TRANSPONDER končí 01:21; za nimi prázdno. Bez spekulace o příčině."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Handshaky Inmarsat ~ hodinově, poslední 08:19; ‚still here‘ bez polohy. ROZLIŠIT od GPS: handshake NENÍ hlášení polohy, ale MĚŘITELNÝ signál — z jeho časování (BTO) jde odvodit vzdálenost od satelitu. U každého pulzu proto kromě STILL HERE i malý kruh vzdálenosti kolem bodu pod satelitem (ztlumeně), žádný bod polohy letadla. V S61 se pak z posledního kruhu stane 7. oblouk.",
+      "diagram_generator": "mh370",
+      "diagram": "Osa z S59 pokračuje do 08:19: satelit() nahoře posílá krátké pulzy k letadlu (ztlumeně, nevíme kde), sedm značek handshaků (assert 7), u každé malý štítek STILL HERE. Animace: pulzy jeden po druhém. Kolem podsatelitního bodu soustředné ztlumené kruhy vzdálenosti (jeden na pulz); popisek TIMING → DISTANCE, NOT POSITION.",
+      "anim": "animace"
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "PÁTEŘ hladina() v pohledu shora NE — tady mapa: 7. oblouk čárkovaně (odvozená poloha). Oblouk = poslední kruh vzdálenosti z S60 (týž střed a poloměr, ne nakreslený nanovo od oka).",
+      "diagram_generator": "mh370",
+      "diagram": "Mapa jižního Indického oceánu s Austrálií vpravo; čárkovaný tyrkysový oblouk 7TH ARC; animace: oblouk se nakreslí, na něm malá loď (aktuální hledání).",
+      "anim": "animace",
+      "pause": 2.6
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Pointa 1/3.",
+      "diagram_generator": "zaver",
+      "diagram": "Vlevo letadlo() se signálem, pod ním NEEDS THE PLANE WORKING TO THE END; vpravo skrinka() a pod ní ONLY NEEDS TO SURVIVE. Mezi nimi svislá čára."
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "ZÁVĚREČNÁ OBRAZOVKA: kreslit jen do dolní poloviny.",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: letadlo se signálem a skříňka vedle sebe, mezi nimi tyrkysové +. Text BOTH. Horní polovina prázdná."
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "ZÁVĚREČNÁ OBRAZOVKA + výplata PÁTEŘE: hladina() zmenšená do dolní poloviny (jediné místo, kde se smí pohnout).",
+      "diagram_generator": "zaver",
+      "diagram": "hladina() zmenšená do dolní poloviny: nad ní letadlo volá o pomoc (signál tyrkys), skříňka v trupu oranžově; popisky CALLS FOR HELP · KEEPS THE WHOLE STORY. Horní polovina prázdná.",
+      "anim": "animace",
+      "pause": 3.0
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Otázka do komentářů (0.5: varianta C, pocit bezpečí); ZÁVĚREČNÁ OBRAZOVKA: jen dolní polovina, klidná deska.",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: otázka WOULD YOU FEEL SAFER? a pod ní menší IF YOUR FLIGHT WERE STREAMED LIVE. Horní polovina prázdná."
+    }
+  ]
+}

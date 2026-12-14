@@ -1,6 +1,6 @@
 # YouTube — 200 „Why Do Moths Fly Around Lights?“
 
-Stav: **nahráno 2026-12-13, vychází 2026-12-21** (`bTmi4czr28s`): nastavení, popis, náhled T2, 15 titulkových stop. 13 lokalizací, playlist `zeme`. Ve Studiu naklikáno (závěrečná obrazovka, americká stopa). Zbývá po zveřejnění: připnout komentář, web. `script.md` (= `script 0.5.md`), 73 scén, 623,9 s (10:24).
+Stav: **nahráno 2026-12-13, vychází 2026-12-23 21:00** (posunuto 2026-12-14 o den kvůli 204) (`bTmi4czr28s`): nastavení, popis, náhled T2, 15 titulkových stop. 13 lokalizací, playlist `zeme`. Ve Studiu naklikáno (závěrečná obrazovka, americká stopa). Zbývá po zveřejnění: připnout komentář, web. `script.md` (= `script 0.5.md`), 73 scén, 623,9 s (10:24).
 
 | | |
 |---|---|

@@ -1,6 +1,6 @@
 # YouTube — 195 „Why Does Your Language Want to Know Your Gender?“
 
-Stav: **master hotový** (`render/final-en-195.mp4`, herní PC 2026-12-12, 60 MB, 769,8 s, ověřen `ffmpeg -f null`), **nahráno 2026-12-12, naplánováno na 2026-12-19**: popis, náhled, lokalizace 13 jazyků, 15 stop titulků, playlisty jazyky + trans. Komentář vloží timer po zveřejnění. `script.md` (= `script 0.5.md`
+Stav: **master hotový** (`render/final-en-195.mp4`, herní PC 2026-12-12, 60 MB, 769,8 s, ověřen `ffmpeg -f null`), **nahráno 2026-12-12, naplánováno na 2026-12-21 21:00** (posunuto 2026-12-14 o den kvůli 204): popis, náhled, lokalizace 13 jazyků, 15 stop titulků, playlisty jazyky + trans. Komentář vloží timer po zveřejnění. `script.md` (= `script 0.5.md`
 + značky hlasů), 72 scén, 769,7 s (12:50).
 
 | | |
