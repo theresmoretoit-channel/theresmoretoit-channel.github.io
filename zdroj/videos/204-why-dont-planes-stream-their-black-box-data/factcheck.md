@@ -215,3 +215,10 @@ Stav: ✅ doloženo · ⚠️ doloženo s výhradou / potřebuje primární zdro
 1. ~~S47 — datum ADT~~ uzavřeno 2026-12-14: CofA od 1. 1. 2024, účinnost 1. 1. 2025 (viz S46–S48).
 2. S54 — datum 25 h CVR v EU; ve scénáři datum není, nic neblokuje.
 3. S29 — konečná zpráva ARAIB, jestli vyšla.
+
+## Nález PO ZVEŘEJNĚNÍ (2026-12-15, při fact checku shortu 204/01)
+- ❌ **S60 „For almost seven hours after that, the only trace was a satellite system…“ je nepřesné.**
+  „After that“ = po ztrátě transpondéru (01:21). Vojenský primární radar letadlo zachytil ještě do **02:22**
+  místního času (18:22 UTC; ATSB, shodně Wikipedie), první handshake přišel 02:25. Jedinou stopou byly
+  handshaky asi **šest** hodin (02:22 → 08:19). Oblouk ani závěr videa to nemění. **Rozhodl uživatel
+  2026-12-15: video se kvůli tomu nemaže ani nenahrává znovu.**

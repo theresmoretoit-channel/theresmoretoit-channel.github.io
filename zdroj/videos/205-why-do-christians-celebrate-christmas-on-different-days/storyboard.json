@@ -1,0 +1,728 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat ze 204, má plna(), _skupinove a v_rohu_vyzvy/pod_zaverem): PALETA z kotvy SDXL: BG tmavě modrá #0c0f1a, INK pergamen #e6e1d6, AMBER svíčkově zlatá #e2b04a, MUTED #6b6f82, DIM #181c2a. 1) KARMÍNOVÁ (JUL, #cf5c4c) = VÝHRADNĚ juliánský (starý) kalendář a vše, co podle něj počítá (Moskva, Srbsko, Jeruzalém, Athos, starokalendáristé, pravoslavné Velikonoce). 2) LEDOVĚ MODRÁ (GREG, #7fb2e0) = gregoriánská data, tedy gregoriánský I REVIDOVANÝ JULIÁNSKÝ kalendář (do 2800 dávají táž data, a právě to tvrdí S45–S46); liší se jen štítkem. 2b) LIST KALENDÁŘE má barvu kalendáře, ve kterém je VYTIŠTĚNÉ datum (moskevské 7 JANUARY je gregoriánské datum → MODRÝ list); PUNTÍK/ŠTÍTEK MĚSTA má barvu kalendáře, podle kterého jeho církev počítá (Moskva karmín, Atény modrá). Karmínový list je jen tam, kde je datum juliánské (S04 moskevské 25 DEC, S36 25 OCT, S65 jul. 25 DEC 2100). 3) AMBER = o tomhle je teď řeč (zvýrazněný den, mezera, číslo); NE „správně“ a NE „Vánoce“. Vánoce nese symbol hvězdy `hvezda()` na buňce dne. 4) SVISLÁ SHODA dvou buněk = TÝŽ SKUTEČNÝ DEN, jen jinak pojmenovaný. Nic jiného svislá shoda neznamená. 5) ČÁRKOVANĚ = budoucnost/výpočet dopředu (S63–S68: 2100 a dál); PLNĚ = co se stalo. 6) Data a čísla (13, 10, 11, 12, 14 dní, 11 min, 128 let, 3 dny / 400 let, <1 den / 3 000 let, 2800, 8. 1. 2101) jen z factcheck.md, výpočty dní assertem přes JDN, ne ručně. 7) Mapa jen tvrdí, co říká voiceover: obarvují se MĚSTA/místa (puntík + jméno), ne celé státy (konfese nebarvit). 8) Kostel = jednoduchá silueta `kostel()` (cibulová kupole = pravoslavný), žádné kříže s nápisy, žádné tváře, žádné válečné motivy (S56–S60 bez zbraní a vlajek v boji). PÁTEŘ `pasy()` — dva vodorovné pásy dní přes celou šířku: nahoře JULIÁNSKÝ (karmín) v JUL_Y = 560, dole GREGORIÁNSKÝ (modrá) v GREG_Y = 820 (z 1440), buňka 112 px, číslo dne + zkratka měsíce; posun horního pásu o N buněk = mezera N dní. Výskyty: S05, S06, S07, S13, S17, S29, S34, S39, S40, S45, S46, S54, S61, S62, S63, S64; v S66 a S68 zmenšené pod ZAVER_Y (jediné místo, kde se smí pohnout). MOTIV `mapa_evropa()` (Natural Earth 110m ze svet.json, výřez Evropa + Blízký východ, týž výřez a týchž souřadnice měst): S01, S02, S35, S47, S48, S49 (callback S01), S56, S57, S59. MOTIV `list_kalendare()` (trhací list: měsíc nahoře, velké číslo dne, barva podle kalendáře): S01–S04, S36, S41, S58, S65. MOTIV `osa()` (časová osa 1500–2100, roky dole): S26, S27, S33, S42. MOTIV `mesic()` (stránka měsíce s vypadlými dny): S20 (říjen 1582), S28 (září 1752), S37 (únor 1918). VÝZVA k odběru za S13 (~1:40, konec bloku „kalendář utíká Slunci“) a za S41 (~5:15, konec bloku Ruska = odpověď na háček za Moskvu): S13, S14, S41, S42 mají levý dolní roh (x < 22 %, y > 75 %) prázdný a krátký nadpis (S14 je SDXL — klid v dolní levé části). ZÁVĚREČNÁ OBRAZOVKA: S66–S69 kreslí jen pod ZAVER_Y (dolní polovina), horní polovina prázdná, i v animaci. NEPŘEKRÝVAT se s budoucím videem „Proč má den 24 hodin“ (žádné hodiny/sluneční hodiny jako výklad). | První scéna nese MYŠLENKU (dvě data, jedna víra), žádné SDXL. Archiv Moskvy/Atén ne: fotka města by nesla jen atmosféru.",
+      "diagram_generator": "uvod",
+      "diagram": "mapa_evropa(): ztlumená pevnina, dvě města. Puntík MOSKVA karmínový, puntík ATÉNY modrý (= podle čeho jejich církev počítá). U Moskvy trhací list 7 JANUARY, u Atén 25 DECEMBER — OBA listy MODRÉ (obě data jsou gregoriánská, tak jak je divák čte), oba s hvězdou. Animace: listy se odtrhnou na svá data (Moskva při „Moscow“, Atény při „Athens“). Bez nadpisu.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Kostel u Atén i Moskvy STEJNÝ tvar — tvrdí „stejná víra“.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž mapa, puntíky a listy jako S01 (oba listy modré). Pod oběma městy stejná silueta kostel() s cibulovou kupolí a štítek ORTHODOX; mezi listy rovnítko přes víru (SAME FAITH) a nerovnítko přes data. Nadpis TWO DIFFERENT DAYS."
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Otázka, ne odpověď: listy stejné barvy, nic nenaznačuje „správný“. Tradici nese jen puntík u jména.",
+      "diagram_generator": "uvod",
+      "diagram": "Dva listy kalendáře vedle sebe, velké, OBA MODRÉ: 25 DECEMBER a 7 JANUARY; nad nimi ATHENS (modrý puntík) a MOSCOW (karmínový puntík). Mezi nimi velký otazník. Nadpis WHO'S ON THE WRONG DAY?",
+      "pause": 0.6
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Beat „Nobody.“ — pauza za scénou je pointa háčku. Tady se poprvé ukáže, že barva listu = kalendář: přetočení modré → karmín je celé zjištění. Plně ho vysvětlí S05.",
+      "diagram_generator": "uvod",
+      "diagram": "Tytéž dva listy; moskevský se animací přetočí z modrého 7 JANUARY na KARMÍNOVÉ 25 DECEMBER (= totéž datum v juliánském kalendáři), athénský zůstane modrý 25 DECEMBER. Hvězda na obou. Nadpis NOBODY.",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Konvence 4: svislá shoda = týž skutečný den. Posun 13 assertem z JDN (rok 2025/26).",
+      "diagram_generator": "pasy",
+      "diagram": "PÁTEŘ zavedena: pasy() — horní karmínový pás JULIAN (MOSCOW'S CHURCH), dolní modrý GREGORIAN (YOURS). Animace: horní pás se posune o 13 buněk, až juliánské 25 DEC (hvězda) stojí nad gregoriánským 7 JAN; závorka 13 DAYS (amber). Popisky pásů vlevo.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Odpověď na háček do 0:40 — „začni platit“. Konec bloku háčku.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() jako konec S05, statické. Svislý ambrový sloupec přes juliánské 25 DEC a gregoriánské 7 JAN: ONE DAY, TWO NAMES. Nadpis SAME DATE, 13 DAYS LATER.",
+      "pause": 2.2
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Lepší otázka. „Biggest“ = Moskva, Srbsko, Jeruzalém… (factcheck); netvrdit „většina pravoslavných“ číslem.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() ztlumené; dolní modrý pás štítek MOST OF THE WORLD, horní karmínový štítek BIGGEST ORTHODOX CHURCHES s otazníkem. Nadpis WHY STILL THE OLD ONE?",
+      "pause": 0.5
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Zárodek S51–S54 (Vánoce nový, Velikonoce starý). Kostel přes pásy byl nečitelný (kontaktní list 2026-12-14), proto bez páteře.",
+      "diagram_generator": "pasy",
+      "diagram": "BEZ pásů: jeden velký kostel() rozpůlený — levá půlka modrá, pravá karmínová. Vlevo CHRISTMAS (hvězda) · NEW CALENDAR modře, vpravo EASTER · OLD CALENDAR karmínově. Nadpis ONE FOOT IN THE OLD ONE.",
+      "pause": 2.4
+    },
+    {
+      "id": "S09",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Tusculum Caesar': [4] Head of Julius Caesar from Tusculum, MAntTorino (Marie-Lan Taÿ Pamart, PD); [0]–[5] všechno Caesar z Tuskula, ale [0] a [3] CC s atribucí, [4] tmavé pozadí. Doklad je SHA-256 .orig. Busta z Tuskula (jediný portrét Caesara snad za jeho života; licence foto CC → atribuce!). Portrét: fit, BEZ zoomu. Rok 45 BC nese hlas, ne obraz.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Tusculum Caesar",
+        "pick": 4,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Pravidlo juliánského kalendáře; žádná astronomie zatím.",
+      "diagram_generator": "rok",
+      "diagram": "Čtyři obdélníky let: 365, 365, 365, 366 (čtvrtý zvýrazněný +1). Animace: roky přibývají po jednom, pod nimi součet průměru 365 → 365¼. Nadpis 365¼ DAYS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Čísla z factchecku (11 min 14 s ~ „about eleven minutes“). Měřítko pruhů skutečné, lupa výřez; assert poměru.",
+      "diagram_generator": "rok",
+      "diagram": "Dva vodorovné pruhy ve stejném měřítku: CALENDAR YEAR 365.25 d (karmín) a YEAR OF THE SEASONS 365.2422 d (INK); pravý konec zvětšený lupou: rozdíl ≈ 11 MIN (amber)."
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Assert 128 × 11,23 min ≈ 1 den (factcheck).",
+      "diagram_generator": "rok",
+      "diagram": "Animace: ambrové proužky po 11 minutách se skládají do jednoho dne (24 h), počítadlo let 0 → 128. Nadpis 1 DAY EVERY 128 YEARS.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "VÝZVA za touto scénou (~1:40, konec bloku). Levý dolní roh prázdný, nadpis krátký.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): jen horní karmínový pás v březnu; sluníčko (skutečná rovnodennost) nad 21 MAR. Animace: sluníčko poskočí o buňku doleva (spring a day earlier), štítek +128 YEARS. Krátký nadpis SPRING COMES EARLIER. Levý dolní roh prázdný.",
+      "anim": "animace",
+      "vyzva": true,
+      "pause": 2.4
+    },
+    {
+      "id": "S14",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S14.png",
+      "note": "Atmosféra Velikonoc, předěl. Výzva doznívá → klid v levé dolní části (siluety vpravo/uprostřed). Bez tváří. Kolo 1 (seed z ID): denní gotická katedrála s davem vlevo dole — zamítnuto (roh výzvy, není noc); odloženo do scratchpadu.",
+      "prompt": "a dark Orthodox church interior lit only by many small candles, an Easter night vigil, deep blue darkness, warm candle glow on the right side, a few worshippers as small dark silhouettes far away on the right, empty dark stone floor in the left foreground",
+      "pause": 0.6,
+      "seed": 1405
+    },
+    {
+      "id": "S15",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Council of Nicaea icon': [0] Michael Damaskinos, First Council of Nicaea (PD); [1]–[4] jiné koncily / text, [5] sv. Mikuláš a Arius. Doklad je SHA-256 .orig. Ikona Prvního nikajského koncilu (PD). Skupina postav → static, fit, ŽÁDNÝ zoom (ořezané hlavy). Pravidlo Velikonoc nese S16 kresbou.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Council of Nicaea icon",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Scénář: rovnodennost CÍRKEV stanovila na 21. 3. — kresba nesmí tvrdit, že je to astronomická rovnodennost — proto nápis CHURCH'S FIXED DATE přímo v kresbě, ne jen v note; žádné sluníčko u 21. 3. (sluníčko = skutečná rovnodennost, až S17). Formulace S15 „was meant to fall“.",
+      "diagram_generator": "velikonoce",
+      "diagram": "Řetízek tří kroků: CHURCH'S FIXED DATE FOR SPRING: 21 MARCH (amber, špendlík) → FIRST FULL MOON → NEXT SUNDAY = EASTER.",
+      "pause": 0.6
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Assert 21 − 11 = 10.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): horní karmínový pás březen 1500s. Špendlík CHURCH: 21 MAR stojí, sluníčko REAL EQUINOX se animací posune na 11 MAR; závorka 10 DAYS EARLY (amber).",
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Factcheck: Velikonoce se vzdalovaly od rovnodennosti (ne „ze svého období“).",
+      "diagram_generator": "velikonoce",
+      "diagram": "Řetízek z S16 ukotvený na 21 MARCH, vedle sluníčko na 11 MARCH; animace: mezera mezi nimi se zvětšuje, štítek EASTER DRIFTING.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S19",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Gregory XIII': [3] Bartolomeo Passarotti (připsáno), Papst Gregor XIII. (PD); [1] Fontana, [5] deska Biccherna s komisí pro reformu kalendáře (rezerva). Doklad je SHA-256 .orig. Portrét Řehoře XIII. (malba 16. st., PD). fit, bez zoomu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Gregory XIII",
+        "pick": 3,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Dny v týdnu assertem (4. 10. 1582 jul. = čtvrtek). Jen Řím a katolické země, štítek ROME.",
+      "diagram_generator": "mesice",
+      "diagram": "mesic(): stránka OCTOBER 1582 (týden po řádcích). Animace: dny 5–14 vypadnou/zesvětlí a stránka se stáhne; THURSDAY 4 → FRIDAY 15 propojené šipkou. Nadpis 10 DAYS DELETED.",
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Druhý krok reformy, zatím bez odpovědi.",
+      "diagram_generator": "stoleti",
+      "diagram": "Pět dlaždic let 1600 1700 1800 1900 2000 vedle sebe, všechny stejně, otazník LEAP YEAR?"
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Pravidlo assertem (y % 400 == 0).",
+      "diagram_generator": "stoleti",
+      "diagram": "Tytéž dlaždice: 1600 a 2000 zůstanou (LEAP, ÷400 v amber), 1700 1800 1900 text_skrtnuty(). Animace: škrty naskočí po jednom.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Čísla z factchecku (S23 zpřesněno na „less than a day in three thousand years“); počty teček assertem.",
+      "diagram_generator": "stoleti",
+      "diagram": "Dvě časové osy ve stejném měřítku 3 000 let: JULIAN — tečka za každých 128 let (≈23 dní odchylky, karmín), GREGORIAN — méně než jedna (modrá). Popisky 3 DAYS / 400 YEARS a < 1 DAY / 3,000 YEARS."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Žádná mapa světa — barvit státy by tvrdilo víc, než říká hlas.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): jen dolní modrý pás GREGORIAN zvýrazněný, štítek ALMOST THE WHOLE WORLD TODAY.",
+      "pause": 2.4
+    },
+    {
+      "id": "S25",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S25.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Inter gravissimas': [1] titulní strana Calendarium Gregorianum perpetuum / bula Inter gravissimas (PD); [2] reliéf v chrámu sv. Petra (CC BY-SA). Doklad je SHA-256 .orig. První strana buly Inter gravissimas (1582, PD). Dokument → slow_zoom_in povolen (není portrét).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Inter gravissimas",
+        "pick": 1,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 85,
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "„That kind of authority“ = papežská autorita; nekreslit konfesní mapu.",
+      "diagram_generator": "osa",
+      "diagram": "osa(): značky 1517 REFORMATION a 1582 CALENDAR, mezi nimi závorka 65 YEARS (amber)."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Factcheck: „most Catholic countries“ (Rakousko 1583, Uhry 1587) — štítek MOST.",
+      "diagram_generator": "osa",
+      "diagram": "osa(): od 1582 krátký pruh CATHOLIC COUNTRIES (MOST, WITHIN MONTHS), prázdná plná dráha PROTESTANT s otazníkem až do 1700."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Dny v týdnu assertem.",
+      "diagram_generator": "mesice",
+      "diagram": "Nahoře malá osa se značkami 1700 GERMAN STATES a 1752 BRITAIN. Hlavně mesic(): SEPTEMBER 1752, animace: dny 3–13 vypadnou; WEDNESDAY 2 → THURSDAY 14. Nadpis BRITAIN, 1752.",
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Assert: 1700 juliánsky přestupný, gregoriánsky ne.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() v únoru 1700: horní karmínový pás má buňku 29 FEB (amber), dolní modrý ne; animace: horní pás tím ujede o další den, závorka 10 → 11 DAYS.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S30",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S30.png",
+      "note": "Atmosféra, předěl k pravoslaví. Chlad počasím, ne denní dobou.",
+      "prompt": "a lone Orthodox church with dark onion domes in a snowy landscape, flat grey overcast sky, no sun, a single warm candle glow in a small window",
+      "pause": 0.6
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Šipka míří od Říma na Konstantinopol (podmět „Rewriting them was not a Pope's call“) — ověřit směr na kontaktním listu.",
+      "diagram_generator": "nikaja",
+      "diagram": "Nahoře NICAEA 325 (společný koncil, INK); dolů dvě větve ROME a CONSTANTINOPLE. Šipka ROME → CONSTANTINOPLE s textem NEW RULES je přeškrtnutá (skrtnout přes šipku, ne přes text). Štítek u Nikaje SHARED."
+    },
+    {
+      "id": "S32",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Jeremias II of Constantinople': [1] Portrait of Jeremias II Tranos, anonym (Kraków), PD — OVĚŘIT po stažení (náhled Commons vrátil 429); [0] kostýmní rytina Amman/de Bruyn CC BY-SA. Doklad je SHA-256 .orig. Portrét/rytina patriarchy Jeremiáše II. (PD). fit, bez zoomu. Když Commons nemá nic použitelného, náhrada kresbou (podpis NO + jméno), ne SDXL.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Jeremias II of Constantinople",
+        "pick": 1,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 90,
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "„Almost the whole Orthodox world“ — štítek bez slova ALL (Estonsko 1920, Finsko 1921).",
+      "diagram_generator": "osa",
+      "diagram": "osa(): karmínový pruh ORTHODOX: OLD CALENDAR od 1582 do 1923, závorka MORE THAN 3 CENTURIES.",
+      "pause": 2.4
+    },
+    {
+      "id": "S34",
+      "vycet": 0.3,
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Assert mezer přes JDN.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() + malá osa nahoře s roky 1582, 1700, 1800, 1900. Animace: s každým rokem horní pás poskočí o den a počítadlo mezery 10 → 11 → 12 → 13 (amber).",
+      "anim": "animace"
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Obarvit město, ne stát (konvence 7).",
+      "diagram_generator": "uvod",
+      "diagram": "mapa_evropa() (týž výřez jako S01): Moskva/Rusko puntík karmín, štítek RUSSIA · OLD CALENDAR · 1900s."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Bez fotek revoluce a násilí. Assert 25. 10. jul. = 7. 11. greg. 1917.",
+      "diagram_generator": "listy",
+      "diagram": "Dva listy: 25 OCTOBER (karmín, PETROGRAD) a 7 NOVEMBER (modrá, GREGORIAN) se svislou shodou (= týž den). Nadpis THE OCTOBER REVOLUTION."
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Assert 13 dní.",
+      "diagram_generator": "mesice",
+      "diagram": "mesic(): FEBRUARY 1918, animace: 1–13 vypadnou, 31 JANUARY → 14 FEBRUARY. Štítek SOVIET STATE, 1918.",
+      "anim": "animace"
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Krátká scéna (1,7 s) — jeden obraz, žádný další text. | DOVĚTEK: uživatel v draftu slyšel schwu za posledním slovem; pauza 1,2 s obětovanou větu sama nezapne (práh 1,5 s), proto explicitní `dovetek`.",
+      "dovetek": "Now listen to it closely.",
+      "diagram_generator": "pasy",
+      "diagram": "Silueta kostel() s cibulí stojí dál na karmínovém pásu; modrý pás pod ním ztlumený. Štítek RUSSIAN CHURCH: NO.",
+      "pause": 1.2
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Páteř beze změny souřadnic.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): modrý pás štítek THE STATE, karmínový THE CHURCH; obě jména vlevo. Nadpis ONE COUNTRY, TWO CALENDARS."
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Totéž jako S06, ale teď s vlastníky (state/church).",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() s posunem 13: na karmínovém pásu hvězda na 25 DEC; animace: ambrový sloupec dolů až na modré 7 JAN.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Uzavření háčku za Moskvu. VÝZVA za touto scénou (~5:15).",
+      "diagram_generator": "listy",
+      "diagram": "Velký MODRÝ trhací list 7 JANUARY s hvězdou, nad ním MOSCOW TODAY (karmínový puntík); pod listem menší karmínový štítek = 25 DEC ON THE CHURCH'S CALENDAR. Levý dolní roh prázdný.",
+      "vyzva": true,
+      "pause": 2.6
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "„Some“ — Rusko na kongresu nebylo (factcheck).",
+      "diagram_generator": "osa",
+      "diagram": "osa(): značka 1923 (amber), štítek SOME ORTHODOX CHURCHES. Levý dolní roh prázdný (výzva doznívá), krátký nadpis."
+    },
+    {
+      "id": "S43",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-14, dotaz 'Milutin Milankovic': [0] Milutin Milanković 2 (fotografie, PD). Doklad je SHA-256 .orig. Portrét Milankoviće (ověřit licenci a rok fotky). fit, bez zoomu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "Milutin Milankovic",
+        "pick": 0,
+        "grade": {
+          "fit": 0.84,
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Pravidlo RJ z factchecku; assert na roky 2000, 2400 (oba přestupné v obou).",
+      "diagram_generator": "pravidla",
+      "diagram": "Dva rámečky pravidel pro roky na 00: GREGORIAN: LEAP IF ÷ 400 a REVISED JULIAN: LEAP IF ÷ 900 LEAVES 200 OR 600. Pod RJ štítek EVEN MORE ACCURATE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Assert: první neshoda 29. 2. 2800 (2800 % 900 = 100). Rozchod NEZNAMENÁ chybu RJ: žádný škrt, žádné varování, oba pásy stejně jasné; štítek THE TWO RULES PART WAYS. Factcheck: „until the year 2800“ ponecháno.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): dolní modrý pás rozdělen na dva tenké souběžné: GREGORIAN a REVISED JULIAN, buňky shodné. Animace: počítadlo let 1923 → 2800; v roce 2800 GREG dostane 29 FEB a RJ ne → poprvé se rozejdou (amber).",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Pointa: stejná data, ne Řím.",
+      "diagram_generator": "pasy",
+      "diagram": "Dva souběžné modré pásy z S45 (shodné). Štítek REVISED JULIAN, u něj ROME text_skrtnuty(). Nadpis GREGORIAN IN ALL BUT NAME."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "„Over the next years“ — animace v pořadí, ne naráz; roky NEpsat (Bulharsko 1968 není v textu).",
+      "diagram_generator": "uvod",
+      "diagram": "mapa_evropa(): puntíky měst/míst modře: CONSTANTINOPLE, GREECE (Atény), ROMANIA (Bukurešť), CYPRUS (Nikósie); štítek + SEVERAL OTHERS. Animace: rozsvěcují se po jednom (Konstantinopol první).",
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Seznam z factchecku; žádné další.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž mapa; karmínově: MOSCOW, SERBIA (Bělehrad), GEORGIA (Tbilisi), JERUSALEM, MOUNT ATHOS. Modré z S47 ztlumené.",
+      "pause": 0.6
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Callback se pozná jen při shodném rozvržení — registr invariantů.",
+      "diagram_generator": "uvod",
+      "diagram": "CALLBACK S01: táž mapa a táž dvě města, puntíky i listy přesně jako S01 (ATHENS 25 DECEMBER a MOSCOW 7 JANUARY, oba listy modré, puntík Moskvy karmínový) na týchž souřadnicích jako v S01.",
+      "pause": 2.2
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Velikosti ne jako počty (žádné tvrzení o poměru); menší = odštěpené.",
+      "diagram_generator": "rozkol",
+      "diagram": "Silueta kostel() modrá (CHURCH OF GREECE) a vedle menší skupina kostelíků karmínově OLD CALENDARISTS · STILL TODAY."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "diagram_generator": "rozkol",
+      "diagram": "Jeden kostel() rozpůlený: levá půlka modrá, pravá karmínová. Nadpis NOT COMPLETELY."
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "diagram_generator": "rozkol",
+      "diagram": "Dva rámečky pod kostelem: CHRISTMAS → NEW CALENDAR (modrá, hvězda) a EASTER → OLD CALENDAR (karmín).",
+      "pause": 0.5
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Počet kostelů v řadě je ilustrační, nenapsat číslo. Factcheck: „the one exception“.",
+      "diagram_generator": "rozkol",
+      "diagram": "Řada siluet kostelů, všechny ukazují na jednu karmínovou neděli EASTER: SAME SUNDAY; jedna vpravo stranou FINLAND → GREGORIAN EASTER (modrá).",
+      "pause": 0.6
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Shrnutí bloku: jedna církev, dva kalendáře.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): mezi pásy kostel(); k modrému pásu hvězda FIXED FEAST (25 DEC), ke karmínovému EASTER MOVES (šipky do stran).",
+      "pause": 1.6
+    },
+    {
+      "id": "S55",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S55.png",
+      "note": "Reflexivní předěl: „who decides, and who you stand with“. Dvě tradice proti sobě, žádné symboly ani nápisy.",
+      "prompt": "two old churches facing each other across a quiet snowy town square, one with an onion dome and one with a pointed spire, flat grey overcast sky, no sun",
+      "pause": 2.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Žádné válečné symboly ani vlajky.",
+      "diagram_generator": "ukrajina",
+      "diagram": "mapa_evropa() přiblížení na Ukrajinu (týž zdroj dat): Kyjev puntík, štítek UKRAINE · 2023 (amber)."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "diagram_generator": "ukrajina",
+      "diagram": "Táž mapa; u Kyjeva dva štítky: ORTHODOX CHURCH OF UKRAINE → REVISED JULIAN a GREEK CATHOLICS → REVISED JULIAN (modrá).",
+      "pause": 0.5
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "diagram_generator": "ukrajina",
+      "diagram": "list_kalendare(): STATE HOLIDAY — animace: list 7 JANUARY se přetočí na 25 DECEMBER. Oba listy MODRÉ (obě data jsou státní, gregoriánská); u 7 JANUARY malý karmínový štítek OLD-CALENDAR CHRISTMAS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Factcheck S59 doložil deklarovaný úmysl; „also“ — nenapsat ONLY. Šipka nesmí mířit NA Moskvu (útok).",
+      "diagram_generator": "ukrajina",
+      "diagram": "mapa: Kyjev (modrý puntík) s listem 25 DEC, Moskva (karmínový puntík) s listem 7 JAN, oba listy modré; mezi nimi štítek STEPPING AWAY FROM MOSCOW, šipka od Moskvy pryč (od Kyjeva ven)."
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Žádný poměr (velikost listů stejná).",
+      "diagram_generator": "ukrajina",
+      "diagram": "Dva MODRÉ listy 25 DECEMBER a 7 JANUARY vedle sebe, oba s hvězdou; u 7 JANUARY karmínový štítek OLD CALENDAR. Nad nimi UKRAINE. Štítek NOT EVERY PARISH.",
+      "pause": 2.6
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Návrat k S06 před pointou.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() s posunem 13, závorka 13 DAYS (amber). Bez nadpisu.",
+      "pause": 1.0
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "diagram_generator": "pasy",
+      "note": "DOVĚTEK: uživatel v draftu slyšel schwu za posledním slovem; pauza 1,2 s obětovanou větu sama nezapne (práh 1,5 s), proto explicitní `dovetek`.",
+      "dovetek": "Now listen to it closely.",
+      "diagram": "Tytéž pasy(); u závorky 13 DAYS štítek NOT FIXED a otazník.",
+      "pause": 1.2
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Assert: 2100 juliánsky přestupný, gregoriánsky ne.",
+      "diagram_generator": "pasy",
+      "diagram": "pasy() v únoru 2100 (ČÁRKOVANĚ = budoucnost): horní karmínový pás má 29 FEB (amber), dolní modrý ne; animace: horní pás ujede o den.",
+      "anim": "animace"
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "diagram_generator": "pasy",
+      "diagram": "pasy(): závorka 14 DAYS (amber), čárkovaně (budoucnost). Nadpis FROM 2100.",
+      "pause": 0.5
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Assert JDN: jul. 25. 12. 2100 = greg. 8. 1. 2101.",
+      "diagram_generator": "listy",
+      "diagram": "Dva listy se svislou shodou: JULIAN 25 DECEMBER 2100 (karmín) = 8 JANUARY 2101 (modrá), čárkovaný rámeček (budoucnost).",
+      "pause": 1.0
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Roky assertem z JDN: 2100→8. 1., 3000→15. 1., 5300→1. 2., 9000→1. 3. Horní polovina prázdná i během animace.",
+      "diagram_generator": "zaver",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA, jen dolní polovina. Nahoře (v dolní polovině) pevný karmínový štítek THEIR CALENDAR: 25 DECEMBER, který se NEHÝBE. Pod ním modrá osa ročních období (GREGORIAN = THE SEASONS) s měsíci JAN · FEB · MAR a pásy WINTER / SPRING; hvězda juliánských Vánoc animací putuje po modré ose, karmínový štítek ji svislou čarou drží za sebou, počítadlo let 2100 → 3000 → 5300 (1 FEB) → 9000 (1 MAR), čárkovaně.",
+      "anim": "animace",
+      "pause": 2.0
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: kostel() na karmínovém pásu, štítek KEPT THE OLD CALENDAR · SO NOTHING WOULD CHANGE."
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "Pointa = dvě věci naráz: vlastní kalendář říká pořád 25 DEC (nehybná hvězda na karmínu), vůči ročním obdobím (modrá) se ten den posouvá. Nesmí vypadat, že se Vánoce posouvají UVNITŘ juliánského kalendáře. Vysvětluje, proč S06 („tentýž 25. prosinec“) nekoliduje s koncem. Horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Výplata PÁTEŘE, dolní polovina: zmenšené pasy() — karmínový pás pořád ukazuje 25 DEC s hvězdou NA STEJNÉM MÍSTĚ (štítek STILL 25 DECEMBER), modrý pás s ročními obdobími WINTER / SPRING je pod ním ujetý tak, že hvězda stojí nad koncem února/začátkem března; čárkovaná stopa po modrém pásu od 7 JAN. Štítek THEIR CHRISTMAS KEEPS MOVING.",
+      "pause": 3.0
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Otázka do komentářů; klidná deska, horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "Dolní polovina: otázka TRADITION OR THE SUN? a pod ní menší WHICH SHOULD A CALENDAR FOLLOW?"
+    }
+  ]
+}
