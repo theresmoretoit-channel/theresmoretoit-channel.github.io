@@ -1,6 +1,6 @@
 # YouTube — 206 „How Does the World Get 100 Million Christmas Trees?“
 
-Stav: **nahráno 2026-12-14, zveřejnění naplánováno na 2026-12-15 16:00** (`ZULtrWp55ys`, `publishAt` ověřen z API): MP4 ručně, přes API metadata, lokalizace 13 jazyků, 15 titulkových stop, ASR smazán, náhled T1, playlist `bezne`. Draft smazán. **Zbývá:** po zveřejnění `komentare.py --jen 206` a připnout; ve Studiu americká stopa a závěrečná obrazovka (pokud ještě nejsou).
+Stav: **zveřejněno 2026-12-15 16:00** (`ZULtrWp55ys`): MP4 ručně, přes API metadata, lokalizace 13 jazyků, 15 titulkových stop, ASR smazán, náhled T1, playlist `bezne`, komentář kanálu vložen, web ověřen. **Zbývá:** připnout komentář; ve Studiu americká stopa a závěrečná obrazovka (pokud ještě nejsou).
 `script.md` (= `script 0.7.md`), 60 scén, 374,8 s (6:15).
 
 | | |
@@ -167,5 +167,5 @@ there's more to it
 Vloží `komentare.py` až po zveřejnění; připnout ručně:
 
 ```
-Ten years of growing, for a few weeks in a living room, a hundred million times a year. Is a real Christmas tree a tradition worth keeping, or a waste you'd rather ban?
+10 years of growing for a few weeks in a living room, 100 million times a year. Is a real Christmas tree a tradition worth keeping, or a waste you'd rather ban?
 ```
