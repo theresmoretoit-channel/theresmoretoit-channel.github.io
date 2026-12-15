@@ -1,0 +1,637 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat ze 204, má plna(), _skupinove, v_rohu_vyzvy/pod_zaverem): PALETA z kotvy SDXL: BG tmavá zelenomodrá #0c1215, INK #e8e4d8, AMBER teplá zlatá #e3b04b, MUTED #66716f, DIM #18211f. 1) ZLATÁ (AMBER) = o tomhle je teď řeč; NE „dobré“, NE „vánoční“. 2) ZELENÁ JEDLE (#4f9a6a) = VÝHRADNĚ skutečný strom/sazenice/semenáček (fyzicky zelený); nic jiného zelené není (žádné zelené grafy ani šipky). Ztlumený strom = teď se o něm nemluví. 3) ČÁRKOVANĚ = odhad nebo neznámo (světový součet, „rest of world ?“, rok 2036); PLNĚ = doložené číslo. 4) Čísla jen z factcheck.md (25–30 M, ~80 M, ~25 M, 45 M, 11 M / 9,3 M, 9 z 10, 3,17 M, 350 M, 4 roky, 6–8 let, ~30 cm, 5 týdnů, $36.50→$74.70), počty teček assertem. PÁTEŘ `osa()` — vodorovná časová osa v y = 900 (z 1440), x 300–2260, roky 2016…2026 po 196 px; vpravo na konci obývák (okno + stromek ve stojanu), vlevo semínko/sazenice. Výskyty: S01, S02, S11, S14, S26, S27, S39, S61, S62, S63 (S62–S63 zmenšená do DOLNÍ poloviny = závěrečná deska, jediné místo, kde se smí pohnout; v S63 prodloužená čárkovaně do 2036). MOTIVY: `jedle(o,x,y,h,tvar)` (tvar='kužel' pěstovaná / 'divoká' dlouhý terminál a mezery mezi přesleny), `sazenice()`, `sisky()`, `kamion()` (chladírenský / s nákladem stromků, bez loga), `trh()` (graf USA 2004–2026 pro S46–S54: sloupce výsadby dole, čára nabídky nahoře posunutá o ~8 let). VÝZVA k odběru za S24 (~2:05, konec příběhu česačů) a za S53 (~4:50, pointa krize): S24, S25, S53, S54 mají levý dolní roh (x < 22 %, y > 75 %) prázdný a krátký nadpis. ZÁVĚREČNÁ OBRAZOVKA: S61–S63 kreslí jen do dolní poloviny, horní polovina prázdná. ŽÁDNÉ santa, ozdoby, dárky; stromky bez ozdob kromě obýváku v S01/S62 (jen hvězda navrchu). Česači bez tváří, žádné pády ani zranění v obraze. | První scéna nese myšlenku (strom v obýváku = rozhodnutí z doby před deseti lety). Žádné SDXL. Osa má popisky jen 10 YEARS AGO / THIS DECEMBER, žádné letopočty (nadčasovost, uživatel po 1. draftu).",
+      "diagram_generator": "uvod",
+      "diagram": "osa(): vpravo obývák s jedlí (hvězda navrchu, jinak bez ozdob) nad rokem 2026; animace: od stromku se po ose doleva kreslí čára až k 2016, kde se objeví malá sazenice. Nadpis PLANTED ~10 YEARS AGO.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Hádá se dopředu: zvýrazněný je okamžik rozhodnutí, ne strom.",
+      "diagram_generator": "uvod",
+      "diagram": "osa() beze změny; nad 2016 postava pěstitele u sazenice s bublinou „HOW MANY IN 10 YEARS?“ (zlatě). Stromek v obýváku ztlumený.",
+      "pause": 0.6
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "„Guesses get cut“ — metafora záměrná (S61). Obraz nese řád a stlačení do týdnů.",
+      "diagram_generator": "pocty",
+      "diagram": "Uprostřed velké ~100 MILLION (čárkovaný podtrh = řád, ne změřený součet), pod tím pás kalendáře NOV–DEC; animace: řádky malých jedlí přibývají a všechny se seřadí do úzkého pásu posledních týdnů roku. Nadpis A FEW WEEKS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Předěl úvodu → čísla.",
+      "diagram_generator": "pocty",
+      "diagram": "Dvě otázky pod sebou: HOW? a WHAT IF THE GUESS IS WRONG? (druhá zlatě). Nic dalšího.",
+      "pause": 2.4
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Neznámo nese otazník (čárkovaný rámeček křížil mapu, odstraněn po draftu).",
+      "diagram_generator": "pocty",
+      "diagram": "Zjednodušený obrys světa ztlumeně, přes něj otazník; štítek NO GLOBAL COUNT."
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Sloupce na pevných souřadnicích S07–S09 (sdílená funkce, ne parametr).",
+      "diagram_generator": "pocty",
+      "diagram": "Sloupec USA 25–30 M (plný do 25, čárkovaně 25–30), pod ním ikonka USA. Ostatní místa pro sloupce prázdná (Evropa přijde v S08 na týchž souřadnicích)."
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Německo jako podíl Evropy, ne třetí sloupec.",
+      "diagram_generator": "pocty",
+      "diagram": "K USA přibude sloupec EUROPE ~80 M (zlatě) a uvnitř jeho spodní části výseč GERMANY ~25 M."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Součet dvou trhů, zbytek světa neznámý (konvence 3). assert 25+80>100.",
+      "diagram_generator": "pocty",
+      "diagram": "Sloupce USA a Evropy se nasunou na sebe do jednoho, překročí čárkovanou linku 100 M; nad tím čárkovaně prázdný díl REST OF THE WORLD ?. Nadpis 100 M+.",
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Příprava srovnání.",
+      "diagram_generator": "osa",
+      "diagram": "osa() se dvěma prázdnými lištami pod sebou: horní WEEKS, dolní YEARS; nic se ještě neplní."
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Délky v poměru: 5 týdnů proti 10 letům (assert poměru).",
+      "diagram_generator": "osa",
+      "diagram": "Lišty se plní: horní SELLS IN WEEKS jen tenký proužek (zlatě), dolní GROWS 8–12 YEARS přes celou osu() 2016–2026 (zeleně jedle rostoucí po letech). Animace: dolní lišta roste rok po roku.",
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Konec bloku čísel. 2036 = 2026+10.",
+      "diagram_generator": "osa",
+      "diagram": "Dva řádky: nahoře továrna (obrys haly) se zubem směn, šipka zpětné vazby „NEXT WEEK“ krátká; dole pole s jedlemi a šipka přes celou osu() až k „10 YEARS LATER“ (čárkovaně, budoucnost). Animace: horní cyklus se otočí třikrát, dolní šipka teprve dorazí.",
+      "pause": 2.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Otázka; odpověď přinese S15–S25.",
+      "diagram_generator": "osa",
+      "diagram": "osa(): stromek v obýváku, od něj čárkovaná šipka doleva za rok 2016 do prázdna s otazníkem. Nadpis WHERE DOES IT START?"
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Jméno druhu až v S16.",
+      "diagram_generator": "druh",
+      "diagram": "Silueta jedle uprostřed se štítkem ONE SPECIES a pod ní MORE THAN HALF OF EUROPE'S TREES."
+    },
+    {
+      "id": "S16",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S16.png",
+      "note": "Větev jedle kavkazské zblízka (Eugster). Kandidáti z Category:Abies nordmanniana (cultivated), CirrusSearch 2026-12-14 nejel. Licence CC → atribuce.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Abies nordmannia Zweig Detailaufnahme.jpg",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "assert 45 zelených z 80.",
+      "diagram_generator": "druh",
+      "diagram": "Mřížka 80 teček (1 = 1 milion) jako malé jedle; animace: 45 z nich zezelená (Nordmann), zbytek ztlumeně. Štítek 45 OF 80 MILLION.",
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S18.png",
+      "note": "Atmosféra, domov druhu. Chlad počasím, ne denní dobou.",
+      "prompt": "ancient tall dark fir forest on steep misty mountain slopes in the Caucasus, flat grey overcast sky, no sun, deep valley below",
+      "pause": 0.6
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Poloha Rači přesně podle souřadnic (Ambrolauri 42,52 N, 43,15 E).",
+      "diagram_generator": "mapa",
+      "diagram": "Mapa Kavkazu (zjednodušené obrysy Černého a Kaspického moře), přirozený areál (západní Kavkaz + SV Turecko) ztlumeně; zlatě region RACHA v Gruzii, štítek GEORGIA. Obrysy ze svet.json (jako 204/mapa.py). Hranice Gruzie zřetelně plnou čarou, areál druhu jen jako ztlumená plocha bez hranic — nesmí se číst jako Gruzie."
+    },
+    {
+      "id": "S21",
+      "source": "sdxl",
+      "effect": "slow_zoom_out",
+      "visual": "images/S21.png",
+      "note": "Měřítko: člověk malý u kmene. Bez tváří.",
+      "prompt": "very tall old fir trees in a mountain forest seen from the ground, tree trunks rising out of frame, a tiny human figure at the foot of one trunk for scale, autumn mist, flat grey overcast sky"
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "SDXL selhal dvakrát (seed odvozený: osamělý strom bez lezce; seed 2206: člověk u PATY kmene) → kresba. Lezec bez tváře, malý proti stromu. Táž jedle a týž bod jako S23/S24 (sdílená funkce v cesac.py).",
+      "diagram_generator": "cesac",
+      "diagram": "Vysoká jedle s mírně ohnutým kmenem, vzpřímené šišky jen v horní koruně (zlatě); lezec jako silueta. Animace: lezec stoupá po kmeni až ke koruně, kmen se pod ním lehce prohne; vedle svislé měřítko 0–30 M (>100 ft podle NatGeo). Nadpis BY HAND, FROM THE TOP.",
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Úmrtí nese hlas, ne kresba. Doloženo NatGeo + Georgia Today. Jen to, co říká hlas: lano a postroj, žádné školení.",
+      "diagram_generator": "cesac",
+      "diagram": "Silueta jedle s lezcem vysoko u vrcholu; vedle dva štítky: NO ROPE · NO HARNESS (škrtnuté ikonky lana a postroje ztlumeně). Žádný pád v obraze."
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "VÝZVA za touto scénou (~2:05, konec příběhu česačů).",
+      "diagram_generator": "cesac",
+      "diagram": "Táž jedle a lezec (týž bod) — teď s lanem, postrojem a helmou zlatě; štítek FAIR TREES ztlumeně vpravo nahoře. Krátký nadpis SOME BUYERS. Levý dolní roh prázdný.",
+      "vyzva": true,
+      "pause": 2.4
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Trasa přes kontinent jen schematicky (2 000 mil podle NatGeo, nekreslit km).",
+      "diagram_generator": "mapa",
+      "diagram": "Mapa Gruzie → Dánsko: animace jede chladírenský kamion() s pytli šišek po čárkované trase do Dánska; v Dánsku ikonka sušení (šiška se otevře) a semena do školky. Štítek MOSTLY TO DENMARK. Levý dolní roh prázdný (výzva doznívá).",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Návrat k páteři.",
+      "diagram_generator": "osa",
+      "diagram": "osa(): na levém konci (2016) se rozsvítí bod; štítek YEAR 0, nadpis THE TEN YEARS START.",
+      "pause": 1.2
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "4 roky = Nordkurier/FVA.",
+      "diagram_generator": "osa",
+      "diagram": "osa(): první čtyři roky zlatě s nadpisem NURSERY; animace: semínko → klíček → malý semenáček, posouvá se po prvních čtyřech letech.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S28",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S28.png",
+      "note": "Řady jedlí na poli (USDA NRCS, Fraser fir, USA). Dánské snímky (Grindsted) řady neukazují; druh divák nerozliší a text druh nejmenuje. Z Category:Christmas tree farms in the United States. Licence CC → atribuce.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Abies fraseri plantation.jpg",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Přírůstek obecně (NPR „a foot a year“), ne specifický údaj pro Nordmanna — nepsat NORDMANN.",
+      "diagram_generator": "rust",
+      "diagram": "Pravítko 0–2,5 m vlevo, vedle jedle; animace: jedle roste po skocích ~30 cm za rok (7 skoků), u každého skoku číslo roku. Štítek ~30 CM A YEAR.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Otázka.",
+      "diagram_generator": "tvar",
+      "diagram": "Prázdný obrys kuželu (čárkovaně) uprostřed, nadpis LEFT ALONE?"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Funkční správnost: přesleny po letech, terminál nejdelší (extension UNH/OSU).",
+      "diagram_generator": "tvar",
+      "diagram": "jedle(tvar='divoká'): dlouhý terminální výhon, velké mezery mezi přesleny, nepravidelné boční větve; mezery označené závorkami GAPS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Střih na terminálu i bocích; nic mimo strom zelené.",
+      "diagram_generator": "tvar",
+      "diagram": "Tatáž divoká jedle; animace: nůžky zkrátí terminál (zlatá čárka střihu), boční větve se zarovnají do pomyslného kužele (čárkovaný obrys), mezery se zaplní. Štítky CUT THE TOP · TRIM THE SIDES.",
+      "anim": "animace"
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Pointa bloku pěstování; pauza bloku přesunuta za S33b.",
+      "diagram_generator": "tvar",
+      "diagram": "Vedle sebe malá divoká jedle (ztlumeně, HOW FIRS GROW) a velká pěstovaná v kuželu (HOW THEY'RE FARMED, zlatě)."
+    },
+    {
+      "id": "S33b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33b.png",
+      "note": "Odpověď na „plýtvání“ (uživatel po 1. draftu). Pole jako v S58 (_pole), tady bez otazníku.",
+      "diagram_generator": "pole",
+      "diagram": "Řady pěstovaných jedlí na poli; štítek GROWN AS A CROP.",
+      "pause": 2.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "assert 11/6. Rok 2024 u čísla.",
+      "diagram_generator": "dansko",
+      "diagram": "Obrys Dánska; vlevo řádek ikonek lidí 6 MILLION PEOPLE, vpravo řádek jedlí 11 MILLION TREES (2024). Poměr délek řádků podle čísel.",
+      "pause": 0.6
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "assert 9 ikon odjíždí, VYVOZ 9,3 > 9 (proto MORE THAN 9); celé ikony, žádné dělení.",
+      "diagram_generator": "dansko",
+      "diagram": "Z 11 jedlí v řádku 9 odjede doprava ke šipce, 2 zůstanou (ztlumeně). Animace: odjezd.",
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Destatis 2025 92,1 % → „nine in ten“; dovoz 2,0 M.",
+      "diagram_generator": "dansko",
+      "diagram": "Obrys Německa: velká plocha domácích jedlí ztlumeně (GROWN AT HOME), vedle malý rámeček IMPORTS s 10 jedlemi, 9 z nich se štítkem DK zlatě. Animace: štítky DK naskakují.",
+      "anim": "animace"
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "NASS 2023.",
+      "diagram_generator": "usa",
+      "diagram": "Obrys USA, Oregon zlatě, štítek 3.17 MILLION SOLD (2023).",
+      "pause": 2.2
+    },
+    {
+      "id": "S39",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S39.png",
+      "note": "Pokácené zasíťované Nordmanny mezi stojícími na poli, sklizeň. Z Category:Christmas tree farms in Germany. Licence CC → atribuce.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Geschlagene Nordmanntannen.JPG",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 95,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Landbrugs- og Fiskeristyrelsen.",
+      "diagram_generator": "kalendar",
+      "diagram": "Pás kalendáře OCT–JAN po týdnech; animace: zlatý blok začíná 1. listopadovým týdnem a natáhne se na 5 týdnů. Štítek EXPORT SEASON ~5 WEEKS (Denmark).",
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Strom napůl prošlý trychtýřem: vzadu volný, vpředu v síti. Z Category:Tree balers. Licence CC → atribuce.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Hunter's Tree Farm - baling a tree 03.jpg",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 95,
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Francie z textu vypuštěna (nedoloženo).",
+      "diagram_generator": "mapa",
+      "diagram": "Mapa severní Evropy: z Dánska animací vyjíždějí kamiony() se stromky na jih do Německa a na západ do Británie; štítky GERMANY · BRITAIN. Žádná Francie.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Konec bloku logistiky.",
+      "diagram_generator": "kalendar",
+      "diagram": "Týž pás kalendáře: prosinec plný (zlatě), leden prázdný se štítkem JANUARY: ALMOST NOBODY.",
+      "pause": 2.6
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Data v obraze hned, jen ztlumená (prázdné osy čte divák jako rozbitý graf). S46+ je postupně zvýrazňuje. trh() je koncepční časová osa, ne statistická řada: roční data výsadby ani nabídky nemáme.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): graf USA 2004–2026 s daty už od prvního snímku, ale ztlumeně (sloupce výsadby a čára nabídky šedě), uprostřed otazník; nadpis WHEN THE GUESS IS WRONG. Dole vpravo malý ztlumený štítek ILLUSTRATIVE, NOT TO SCALE (zůstává ve všech scénách s trh()).",
+      "pause": 1.0
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "NCTA: přebytek 2005–2015.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): sloupce VÝSADBY 2004–2007 vysoké (zeleně = sazenice), čára CENA dole ztlumeně se štítkem PRICES LOW; nad tím TOO MANY TREES.",
+      "pause": 0.5
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "",
+      "diagram_generator": "trh",
+      "diagram": "trh(): sloupce výsadby od 2007 nižší; animace: sloupce klesnou.",
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Bez čísla farem (doloženo jen „a lot of dropout“).",
+      "diagram_generator": "trh",
+      "diagram": "trh(): svislá čára 2008 RECESSION, sloupce výsadby ještě nižší, ikonky farem ztlumeně přeškrtnuté (FARMS CLOSED).",
+      "anim": "animace"
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Sucho doloženo pro Midwest (Iowa, Ohio), ne celou zemi — v obraze jen značka roku. Drought.gov: dopad sucha 2011–12 na nabídku ~2018, tedy jiný propad než 2016 — graf nesmí vyprávět jednu společnou příčinu.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): značka 2012 DROUGHT, sloupec výsadby 2012 má horní část čárkovaně = uhynulé sazenice; jeho dopad naznačený SAMOSTATNOU čárkovanou značkou v nabídce kolem 2018 (DROUGHT, LATER).",
+      "pause": 0.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Beat „nothing seemed to happen“.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): horní čára NABÍDKA běží rovně 2008–2015 (stromky zasazené dřív pořád přicházejí); animace: čára se kreslí doprava a nic se neděje.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Prodleva = hlavní myšlenka. assert posun 8 let.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): propad sloupců výsadby se animací posune o ~8 let doprava a objeví se jako propad v čáře nabídky od 2016 (zlatě THE GAP). Propad 2016 patří jen omezené výsadbě po 2008; čárkovaná značka sucha u ~2018 zůstává oddělená.",
+      "anim": "animace"
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Čísla cen z NCTA přes NPR; „lots weren't empty“ → čára nabídky nejde k nule. 8 ft přímo ze zdroje (NPR), nepřevádět.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): u 2016 štítky FEWER TREES, FEWER 8 FT+ TREES a cena $36.50 (2008) → $74.70 (2016).",
+      "pause": 0.8
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "VÝZVA za touto scénou (~4:50).",
+      "diagram_generator": "trh",
+      "diagram": "trh(): zlatý oblouk od 2008 k 2016: DECIDED IN A RECESSION → ARRIVED YEARS LATER. Krátký nadpis. Levý dolní roh prázdný.",
+      "vyzva": true,
+      "pause": 2.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "7–10 let.",
+      "diagram_generator": "trh",
+      "diagram": "trh(): sazenice v roce 2017, animace: roste po ose do 2024–2026 (mid-2020s) a teprve tam je strom. Levý dolní roh prázdný (výzva doznívá).",
+      "anim": "animace"
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "drought.gov: sklizeň přes 3 roky, stromy všech věků.",
+      "diagram_generator": "pole",
+      "diagram": "Pole v řadách, v každé řadě jiná výška jedlí (1 až 10 let), štítky věku pod řadami. Nadpis EVERY AGE AT ONCE."
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "NCTA Quick Tree Facts; číslo mění v čase, v kresbě bez roku. Údaj NCTA bez známého referenčního roku (2016 uváděli 310 M) — v kresbě žádný rok, jen ~350 M.",
+      "diagram_generator": "pole",
+      "diagram": "Dva sloupce: GROWING ~350 M (vysoký, zeleně jedle) a SOLD 25–30 M A YEAR (nízký, zlatě)."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "assert 350/30 > 10. Jedna řada stromků = jedna vrstva (rok prodeje), čáry mezi řadami.",
+      "diagram_generator": "pole",
+      "diagram": "Vysoký sloupec 350 M rozřezaný na vrstvy po 30 M = 11+ vrstev; animace: vrstvy se odpočítají, štítek MORE THAN 10 YEARS.",
+      "pause": 2.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "",
+      "diagram_generator": "pole",
+      "diagram": "Pole plné vzrostlých jedlí, nad ním otazník a TOO MANY?",
+      "pause": 0.6
+    },
+    {
+      "id": "S59",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Slon v Schönbrunnu žere vyřazený vánoční stromek. Nese jen zoo z výčtu, mulč a duny nese text. Z Category:Christmas tree disposal. Licence CC → atribuce.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Baumverfütterung2011 Foto Gerhard Fally.JPG",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 95,
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S59b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59b.png",
+      "note": "NCTA: „unsold trees are thrown away“. Bez kontejnerů a skládky jako ilustrace katastrofy.",
+      "diagram_generator": "pole",
+      "diagram": "Hromada neprodaných jedlí ztlumeně (bez zelené = už nejsou živé), štítek THROWN AWAY.",
+      "pause": 2.2
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Rým s S04: táž kompozice, jiný nadpis HOW?",
+      "diagram_generator": "pocty",
+      "diagram": "~100 MILLION a pás kalendáře z S04 (týž obraz), otazník."
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Jen dolní polovina (konec 20 s).",
+      "diagram_generator": "osa",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: osa() zmenšená do dolní poloviny; animace: na každém roce 2016–2026 se rozsvítí zlatá tečka GUESS. Horní polovina prázdná.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Výplata páteře.",
+      "diagram_generator": "osa",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: dolní polovina — osa() s obývákem a jedlí ve 2026 a čárou zpět k sazenici 2016 (rým S01), štítek SOMEBODY GUESSED RIGHT. Horní polovina prázdná.",
+      "pause": 1.6
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Otázka do komentářů. Klidná deska.",
+      "diagram_generator": "osa",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: dolní polovina — osa() jako v S62 (obývák, jedle 2026, sazenice 2016), štítek KEEP IT OR BAN IT? Horní polovina prázdná.",
+      "pause": 3.0
+    }
+  ]
+}

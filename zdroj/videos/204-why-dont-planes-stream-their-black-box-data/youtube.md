@@ -1,6 +1,6 @@
 # YouTube — 204 „Why Don't Planes Just Stream Their Black Box Data?“
 
-Stav: **nahráno 2026-12-14** (`WceiE7rmTM4`): MP4 ručně, přes API metadata, lokalizace 13 jazyků, 15 titulkových stop, ASR nebyl. Draft smazán. náhled T1. playlist `bezne`. **Zbývá:** ve Studiu americká stopa, závěrečná obrazovka a naplánování.
+Stav: **zveřejněno 2026-12-14** (nahráno týž den) (`WceiE7rmTM4`): MP4 ručně, přes API metadata, lokalizace 13 jazyků, 15 titulkových stop, ASR nebyl. Draft smazán. náhled T1. playlist `bezne`. **Zbývá:** ve Studiu americká stopa, závěrečná obrazovka a naplánování.
 `script.md` (= `script 0.6.md`), 66 scén, 469,1 s (7:49).
 
 | | |
