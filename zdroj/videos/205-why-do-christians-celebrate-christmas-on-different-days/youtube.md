@@ -1,8 +1,8 @@
 # YouTube — 205 „Why Do Christians Celebrate Christmas on Different Days?“
 
-Stav: **nahráno 2026-12-15, soukromé** (`ygYk9ZKtuyI`): MP4 ručně, přes API metadata, náhled, lokalizace 13 jazyků,
+Stav: **nahráno 2026-12-15, naplánováno na 2026-12-16 16:00** (`ygYk9ZKtuyI`): MP4 ručně, přes API metadata, náhled, lokalizace 13 jazyků,
 15 titulkových stop, oba playlisty. Draft a kopie na .207 smazány. **Zbývá:** ve Studiu americká stopa,
-závěrečná obrazovka a naplánování; po zveřejnění komentář kanálu a web.
+a závěrečná obrazovka; po zveřejnění komentář kanálu (`komentare.py --jen 205`). Podklady webu odeslány, stránka přibude sama.
 `script.md` (= `script 0.4.md`), 69 scén, 500,9 s (8:21).
 
 | | |
