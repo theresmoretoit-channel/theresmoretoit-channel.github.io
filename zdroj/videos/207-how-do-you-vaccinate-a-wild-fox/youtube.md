@@ -55,7 +55,9 @@ In October 1978, people laid out thousands of chicken heads in a valley in the S
 
 This video follows fox rabies across Europe: from the wave that moved west out of Poland from 1939, through decades of shooting, trapping and gassing that failed almost everywhere, to the planes that helped put out an estimated 665 million baits by 2014. Along the way: why a fox has to bite the bait and not just swallow it, how its teeth show that it ate one, what the risk of all that live virus was, and where the method made no visible difference. And why rabies still kills tens of thousands of people every year.
 
-Sources: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+A note on the numbers: the EU figure of fewer than ten rabies cases a year does not include cases in bats. In 2017, infected bats were counted separately, and there were 39 of them.
+
+Sources: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Subtitles are written for this video, not auto-generated. An American English audio track is available as a second audio track.
 
@@ -161,4 +163,6 @@ Vloží `komentare.py` až po zveřejnění (zdroj `pripnute-komentare.md`); př
 
 ```
 Vaccinating foxes pushed rabies out of most of Europe. If you could stop one disease in wild animals before it ever reached us, which one would you choose?
+
+(A note on the numbers: the "fewer than ten cases a year" in the EU doesn't include cases in bats, which are counted separately. In 2017, there were 39 of them.)
 ```

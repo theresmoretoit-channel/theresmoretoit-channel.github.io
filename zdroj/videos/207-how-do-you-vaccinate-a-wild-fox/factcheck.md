@@ -29,7 +29,7 @@ Ověřeno 2026-12-15. Zkratky zdrojů na konci. ⚠ = slabší doklad nebo náš
 | S53–S54 | 11 případů, 1 na 48 mil. dávek | [Müller]; týká se kmenů SAD | sedí |
 | S44, S56 (mapa) | které státy měly kampaně | [Müller] tab. 1–3: všech 28 původně vybarvených států sedí, 2026-12-16 doplněno Bělorusko a Turecko (S44). Nevybarveno Rusko (jen ~46 tis. km²) a Lichtenštejnsko (není vidět). V S56 jsou bez barvy i Ukrajina, Bělorusko a Turecko (doklad o výsledku není) | sedí; SCHEMATIC v obou |
 | S55 | Ukrajina, 50 mil. dávek / 15 let bez vlivu, důvod neznámý | [Müller] „The reason for these differences is not known“ | sedí (stav 2015) |
-| S57 | EU 13 000 (1990) → pod 10 ročně od 2017 | [Robardet]: 7, 7, 5 v letech 2017–2019 | sedí |
+| S57 | EU 13 000 (1990) → pod 10 ročně od 2017 | [Robardet]: 7, 7, 5 v letech 2017–2019. **Doplněno 2026-12-17 po zveřejnění:** je to počet BEZ netopýrů (EFSA, PMC9745727, tab. 75, rok 2017: pes 1, kočka 1, hospodářská 3, liška 2 = 7; netopýři zvlášť 39) | ⚠ platí jen s výjimkou netopýrů, kterou scénář ani obraz neříká; short 207/03 ji má |
 | S58 | Švýcarsko prosté 1999 | [Mahl] | sedí |
 | ~~S59~~ | Steck zemřel při nehodě vrtulníku 1982 | smrt při nehodě vrtulníku [SRF]; zprávu SUST o 27. 10. 1982, na kterou odkazuje ChatGPT, se nepodařilo najít | **vyškrtnuto v 0.2** |
 | S61 | lišek přibývalo, nakonec víc než před epidemií | [Delcourt] „fox populations became larger than had been observed before the epizootic“; [Aubert], Breitenmoser 2000 | sedí; **příčinou podle [Delcourt] nebyla vakcinace**, ale změny prostředí — scénář kauzalitu netvrdí |

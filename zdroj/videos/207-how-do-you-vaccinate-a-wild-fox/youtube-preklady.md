@@ -33,7 +33,9 @@ Lokakuussa 1978 erääseen laaksoon Sveitsin Alpeilla levitettiin tuhansia kanan
 
 Tämä video seuraa kettujen rabiesta halki Euroopan: aallosta, joka eteni Puolasta länteen vuodesta 1939, vuosikymmeniin ampumista, pyydystämistä ja kaasuttamista, jotka epäonnistuivat melkein kaikkialla, ja lentokoneisiin, joiden avulla oli vuoteen 2014 mennessä levitetty arviolta 665 miljoonaa syöttiä. Matkan varrella selviää, miksi ketun on purtava syöttiä eikä vain nieltävä sitä, miten sen hampaista näkee, että se on syönyt sellaisen, mikä riski elävään virukseen liittyi ja missä menetelmä ei tuonut näkyvää muutosta. Ja miksi rabies tappaa yhä kymmeniätuhansia ihmisiä vuodessa.
 
-Lähteet: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Huomautus luvuista: EU:ssa todettiin alle kymmenen rabiestapausta vuodessa, mutta lepakoiden tapaukset eivät sisälly lukuun. Vuonna 2017 tartunnan saaneet lepakot laskettiin erikseen, ja niitä oli 39.
+
+Lähteet: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Tekstitykset on kirjoitettu tätä videota varten, ei luotu automaattisesti. Toisena ääniraitana on amerikanenglanti.
 
@@ -80,7 +82,9 @@ En octobre 1978, des gens ont déposé des milliers de têtes de poulet dans une
 
 Cette vidéo suit la rage du renard à travers l'Europe : de la vague partie de Pologne vers l'ouest à partir de 1939 aux avions qui ont aidé à distribuer environ 665 millions d'appâts jusqu'en 2014, selon les estimations, en passant par des décennies de tirs, de pièges et de gaz qui ont échoué presque partout. En chemin : pourquoi un renard doit mordre l'appât et pas seulement l'avaler, comment ses dents montrent qu'il en a mangé un, quel était le risque de tout ce virus vivant, et où la méthode n'a rien changé de visible. Et pourquoi la rage tue encore des dizaines de milliers de personnes chaque année.
 
-Sources : Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Précision sur les chiffres : le chiffre de l'UE, moins de dix cas de rage par an, ne comprend pas les cas chez les chauves-souris. En 2017, les chauves-souris infectées ont été comptées à part : il y en avait 39.
+
+Sources : Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Les sous-titres sont écrits pour cette vidéo, pas générés automatiquement. Une piste audio en anglais américain est disponible en seconde piste.
 
@@ -127,7 +131,9 @@ Pada Oktober 1978, orang-orang menebar ribuan kepala ayam di sebuah lembah di Pe
 
 Video ini mengikuti rabies rubah di Eropa: dari gelombang yang bergerak ke barat dari Polandia sejak 1939, lewat puluhan tahun penembakan, penjebakan, dan pengisian gas ke liang yang gagal hampir di mana-mana, sampai pesawat yang ikut menebar sekitar 665 juta umpan hingga 2014, menurut perkiraan. Di sepanjang jalan: mengapa rubah harus menggigit umpannya dan tidak sekadar menelannya, bagaimana giginya menunjukkan bahwa ia sudah memakannya, apa risiko dari semua virus hidup itu, dan di mana cara ini tidak membawa perubahan yang terlihat. Dan mengapa rabies masih membunuh puluhan ribu orang setiap tahun.
 
-Sumber: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Catatan soal angka: angka Uni Eropa, yaitu kurang dari sepuluh kasus rabies per tahun, tidak termasuk kasus pada kelelawar. Pada 2017, kelelawar yang terinfeksi dihitung terpisah, dan jumlahnya 39 ekor.
+
+Sumber: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Subtitel ditulis khusus untuk video ini, bukan dibuat secara otomatis. Tersedia juga trek audio kedua dalam bahasa Inggris Amerika.
 
@@ -174,7 +180,9 @@ Nell'ottobre del 1978 in una valle delle Alpi svizzere furono sparse migliaia di
 
 Questo video segue la rabbia delle volpi attraverso l'Europa: dall'ondata che dal 1939 avanzò dalla Polonia verso ovest, passando per decenni di abbattimenti, trappole e gas nelle tane che fallirono quasi ovunque, fino agli aerei che aiutarono a distribuire circa 665 milioni di esche entro il 2014, secondo le stime. Lungo la strada: perché una volpe deve mordere l'esca e non solo ingoiarla, come i suoi denti mostrano che ne ha mangiata una, qual era il rischio di tutto quel virus vivo e dove il metodo non fece alcuna differenza visibile. E perché la rabbia uccide ancora decine di migliaia di persone ogni anno.
 
-Fonti: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Una nota sui numeri: il dato dell'UE, meno di dieci casi di rabbia all'anno, non comprende i casi nei pipistrelli. Nel 2017 i pipistrelli infetti furono contati a parte, ed erano 39.
+
+Fonti: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 I sottotitoli sono scritti per questo video, non generati automaticamente. Come seconda traccia audio è disponibile l’inglese americano.
 
@@ -221,7 +229,9 @@ Im Oktober 1978 legten Menschen in einem Tal in den Schweizer Alpen Tausende Hü
 
 Dieses Video folgt der Fuchstollwut durch Europa: von der Welle, die ab 1939 von Polen aus nach Westen zog, über Jahrzehnte mit Gewehren, Fallen und Gas, die fast überall scheiterten, bis zu den Flugzeugen, mit deren Hilfe bis 2014 schätzungsweise 665 Millionen Köder ausgebracht wurden. Unterwegs geht es darum, warum ein Fuchs den Köder zerbeißen muss und nicht nur schlucken darf, wie seine Zähne verraten, dass er einen gefressen hat, welches Risiko das viele lebende Virus bedeutete und wo die Methode keinen sichtbaren Unterschied brachte. Und warum an Tollwut noch immer jedes Jahr Zehntausende Menschen sterben.
 
-Quellen: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Hinweis zu den Zahlen: Die EU-Zahl von weniger als zehn Tollwutfällen pro Jahr schließt Fälle bei Fledermäusen nicht ein. 2017 wurden infizierte Fledermäuse getrennt gezählt, es waren 39.
+
+Quellen: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Die Untertitel wurden für dieses Video geschrieben, nicht automatisch erzeugt. Als zweite Tonspur steht amerikanisches Englisch bereit.
 
@@ -268,7 +278,9 @@ W październiku 1978 roku w dolinie w szwajcarskich Alpach ludzie rozłożyli ty
 
 Ten film śledzi lisią wściekliznę w Europie: od fali, która od 1939 roku szła z Polski na zachód, przez dziesięciolecia strzelania, pułapek i gazu, które prawie wszędzie zawiodły, aż po samoloty, które pomogły wyłożyć do 2014 roku według szacunków 665 milionów przynęt. Po drodze: dlaczego lis musi przynętę nagryźć, a nie tylko połknąć, jak po jego zębach widać, że ją zjadł, jakie ryzyko niósł cały ten żywy wirus i gdzie metoda nie przyniosła widocznej różnicy. I dlaczego wścieklizna wciąż zabija dziesiątki tysięcy ludzi rocznie.
 
-Źródła: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Uwaga do liczb: unijne dane mówiące o mniej niż dziesięciu przypadkach wścieklizny rocznie nie obejmują przypadków u nietoperzy. W 2017 roku zakażone nietoperze liczono osobno i było ich 39.
+
+Źródła: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Napisy są pisane do tego filmu, nie generowane automatycznie. Jako druga ścieżka dźwiękowa dostępny jest angielski amerykański.
 
@@ -315,7 +327,9 @@ Em outubro de 1978, pessoas espalharam milhares de cabeças de galinha num vale 
 
 Este vídeo acompanha a raiva das raposas pela Europa: da onda que avançou da Polônia para o oeste a partir de 1939, passando por décadas de tiros, armadilhas e gás que fracassaram em quase todo lugar, até os aviões que ajudaram a espalhar um total estimado de 665 milhões de iscas até 2014. No caminho: por que a raposa tem que morder a isca e não só engolir, como os dentes dela mostram que ela comeu uma, qual era o risco de todo aquele vírus vivo e onde o método não fez diferença visível. E por que a raiva ainda mata dezenas de milhares de pessoas por ano.
 
-Fontes: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Uma observação sobre os números: o dado da UE, de menos de dez casos de raiva por ano, não inclui casos em morcegos. Em 2017, os morcegos infectados foram contados à parte, e eram 39.
+
+Fontes: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 As legendas foram escritas para este vídeo, não geradas automaticamente. Como segunda faixa de áudio está disponível o inglês americano.
 
@@ -362,7 +376,9 @@ Ekim 1978'de insanlar İsviçre Alpleri'ndeki bir vadiye binlerce tavuk kafası 
 
 Bu video tilki kuduzunu Avrupa boyunca izliyor: 1939'dan itibaren Polonya'dan batıya ilerleyen dalgadan, neredeyse her yerde başarısız olan onlarca yıllık vurma, tuzak ve gaz çabalarına, oradan da 2014'e kadar tahminen 665 milyon yemin dağıtılmasına yardım eden uçaklara. Yol boyunca: tilkinin yemi neden yalnızca yutmayıp ısırması gerektiği, onu yediğinin dişlerinden nasıl anlaşıldığı, onca canlı virüsün ne kadar riskli olduğu ve yöntemin nerede gözle görülür bir fark yaratmadığı. Ve kuduzun neden hâlâ her yıl on binlerce insanı öldürdüğü.
 
-Kaynaklar: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Sayılarla ilgili bir not: AB'de yılda ondan az kuduz vakası görüldüğünü belirten sayı, yarasalardaki vakaları kapsamaz. 2017'de enfekte yarasalar ayrı sayıldı ve sayıları 39'du.
+
+Kaynaklar: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Altyazılar bu video için yazıldı, otomatik olarak oluşturulmadı. İkinci ses parçası olarak Amerikan İngilizcesi de mevcut.
 
@@ -409,7 +425,9 @@ Lisanslar: creativecommons.org/licenses/by/2.0, creativecommons.org/licenses/by/
 
 Це відео простежує лисячий сказ у Європі: від хвилі, що від 1939 року рухалася з Польщі на захід, через десятиліття відстрілу, пасток і газу, які майже всюди провалилися, до літаків, що допомогли розкидати до 2014 року, за оцінками, 665 мільйонів приманок. Дорогою: чому лисиця має вкусити приманку, а не просто ковтнути, як за її зубами видно, що вона її з'їла, яким був ризик від усього того живого вірусу і де метод не дав видимої різниці. І чому сказ досі вбиває десятки тисяч людей щороку.
 
-Джерела: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Примітка щодо цифр: показник ЄС, менш ніж десять випадків сказу на рік, не враховує випадків у кажанів. У 2017 році заражених кажанів рахували окремо, і їх було 39.
+
+Джерела: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Субтитри написані для цього відео, а не згенеровані автоматично. Також доступна друга звукова доріжка — американською англійською.
 
@@ -456,7 +474,9 @@ Tháng 10 năm 1978, người ta rải hàng nghìn cái đầu gà ở một th
 
 Video này theo dấu bệnh dại ở cáo khắp châu Âu: từ làn sóng lan từ Ba Lan về phía tây kể từ năm 1939, qua nhiều thập kỷ bắn, bẫy và bơm khí độc thất bại ở hầu hết mọi nơi, đến những chiếc máy bay góp phần rải ước chừng 665 triệu viên mồi tính đến năm 2014. Trên đường đi: vì sao cáo phải cắn mồi chứ không chỉ nuốt, làm sao nhìn răng mà biết nó đã ăn mồi, toàn bộ số virus sống đó rủi ro đến đâu, và ở đâu phương pháp này không tạo ra khác biệt rõ rệt. Và vì sao bệnh dại vẫn giết hàng chục nghìn người mỗi năm.
 
-Nguồn: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Lưu ý về con số: con số dưới mười ca bệnh dại mỗi năm ở EU không bao gồm các ca ở dơi. Năm 2017, dơi nhiễm bệnh được thống kê riêng, với 39 con.
+
+Nguồn: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Phụ đề được viết riêng cho video này, không phải tạo tự động. Có thể chọn tiếng Anh Mỹ ở bản âm thanh thứ hai.
 
@@ -503,7 +523,9 @@ V říjnu 1978 rozmístili lidé v údolí ve švýcarských Alpách tisíce ku�
 
 Video sleduje liščí vzteklinu napříč Evropou: od vlny, která od roku 1939 postupovala z Polska na západ, přes desetiletí střílení, chytání do pastí a plynování nor, která skoro všude selhala, až po letadla, která pomohla do roku 2014 rozmístit podle odhadu 665 milionů návnad. Cestou se dozvíte, proč liška musí do návnady kousnout, a ne ji jen spolknout, jak se z jejích zubů pozná, že ji sežrala, jaké riziko představoval všechen ten živý virus a kde metoda nepřinesla žádnou viditelnou změnu. A taky proč vzteklina pořád zabíjí desítky tisíc lidí ročně.
 
-Zdroje: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Poznámka k číslům: údaj o méně než deseti případech vztekliny ročně v EU nezahrnuje případy u netopýrů. V roce 2017 se nakažení netopýři počítali zvlášť a bylo jich 39.
+
+Zdroje: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Titulky jsou psané pro tohle video, ne strojový přepis. Jako druhá zvuková stopa je k dispozici americká angličtina.
 
@@ -550,7 +572,9 @@ En octubre de 1978, unas personas esparcieron miles de cabezas de pollo en un va
 
 Este vídeo sigue la rabia del zorro por Europa: desde la oleada que avanzó hacia el oeste desde Polonia a partir de 1939, pasando por décadas de disparos, trampas y gas que fracasaron en casi todas partes, hasta los aviones que ayudaron a repartir unos 665 millones de cebos hasta 2014, según las estimaciones. Por el camino: por qué un zorro tiene que morder el cebo y no solo tragárselo, cómo muestran sus dientes que se ha comido uno, qué riesgo suponía todo ese virus vivo y dónde el método no cambió nada visible. Y por qué la rabia sigue matando a decenas de miles de personas cada año.
 
-Fuentes: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+Una nota sobre las cifras: el dato de la UE, menos de diez casos de rabia al año, no incluye los casos en murciélagos. En 2017, los murciélagos infectados se contaron aparte, y fueron 39.
+
+Fuentes: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Los subtítulos están escritos para este vídeo, no generados automáticamente. Como segunda pista de audio está disponible el inglés americano.
 
@@ -597,7 +621,9 @@ I oktober 1978 lade människor ut tusentals kycklinghuvuden i en dal i de schwei
 
 Den här videon följer rävrabies genom Europa: från vågen som rörde sig västerut från Polen från 1939, via årtionden av avskjutning, fällfångst och gasning av lyor som misslyckades nästan överallt, till flygplanen som hjälpte till att lägga ut uppskattningsvis 665 miljoner beten till och med 2014. På vägen: varför en räv måste bita i betet och inte bara svälja det, hur dess tänder visar att den har ätit ett, hur stor risken var med allt det levande viruset och var metoden inte gjorde någon synlig skillnad. Och varför rabies fortfarande dödar tiotusentals människor varje år.
 
-Källor: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Report (2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
+En not om siffrorna: EU-siffran på färre än tio rabiesfall per år omfattar inte fall hos fladdermöss. År 2017 räknades smittade fladdermöss separat, och de var 39.
+
+Källor: Müller et al. (2015, PLoS NTD); Mähl et al. (2014, Veterinary Research); Robardet et al. (2023); Te Kamp et al. (2020, Scientific Reports); Delcourt et al. (2022, Mammal Review); Aubert (1999, Rev Sci Tech); Eurosurveillance (2025); EFSA / ECDC One Health Zoonoses Reports (2021, 2025); World Health Organization; The History of Vaccines (2025); Works in Progress.
 
 Undertexterna är skrivna för den här videon, inte automatgenererade. Som andra ljudspår finns amerikansk engelska.
 
