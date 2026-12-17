@@ -1,0 +1,819 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 206: plna(), _skupinove, v_rohu_vyzvy, pod_zaverem, mapa z svet.json). PALETA: BG #0e1216, INK #e6e3da, AMBER přepsat na světle modrou #8fbfdc, MUTED #66717a, DIM #1a2128. 1) SVĚTLE MODRÁ = o tomhle je teď řeč, ne „dobré“. 2) REZAVÁ #d9743a = VÝHRADNĚ liška. 3) PURPUROVÁ #c9447f = VÝHRADNĚ virus; nakažená liška = rezavá s purpurovým obrysem. 4) TYRKYSOVÁ #4fb6a8 = VÝHRADNĚ vakcína a imunita; imunní liška = rezavá s tyrkysovým obrysem. 5) ŽLUTÁ #f0d84a = VÝHRADNĚ svit tetracyklinu (S48–S51). 6) Mrtvá liška = prázdný čárkovaný obrys, NIKDY krev ani tělo. 7) Kuřecí hlava jednoduchá silueta s hřebínkem, bez krku a bez krve. PÁTEŘ udoli(): údolí shora na pevných souřadnicích, vlevo jezero a vstup, doprava se zužuje do hor; S01–S03, S35–S38, zmenšené S70. RÝM retez(): řada sedmi lišek na pevných souřadnicích, virus běží zleva; S15, S18, S20, S21, S37, S64. Obojí jednou funkcí v _kit.py a v registru invariantů. | První obraz nese záhadu: hlavy v krajině, zatím bez vysvětlení.",
+      "diagram_generator": "uvod",
+      "diagram": "udoli(): údolí shora s jezerem vlevo; animace: po krajině přibývají siluety kuřecích hlav. Štítek SWISS ALPS · OCTOBER 1978.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Purpurová schválně; vysvětlení přijde v S04.",
+      "diagram_generator": "uvod",
+      "diagram": "Jedna kuřecí hlava velká uprostřed, uvnitř průhledem sáček s purpurovými částicemi viru. Štítek LIVE VIRUS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Táž kompozice jako S01, jediná změna jsou lišky.",
+      "diagram_generator": "uvod",
+      "diagram": "udoli() s hlavami z S01; animace: z okraje lesa vyjdou čtyři rezavé lišky a míří k hlavám.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Zavádí tyrkysovou = vakcína.",
+      "diagram_generator": "uvod",
+      "diagram": "Hlava se sáčkem ze S02 beze změny; animace: purpurové částice se přebarví na tyrkysové a štítek LIVE VIRUS se vymění za WEAKENED VIRUS = VACCINE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Hlavní otázka videa.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo liška, od ní prázdná natažená ruka se stříkačkou vpravo, mezi nimi mezera. Nadpis HOW? a pod ním WHY?",
+      "pause": 2.2
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Předěl, klidný obraz.",
+      "diagram_generator": "nemoc",
+      "diagram": "Jediná purpurová částice viru uprostřed prázdné plochy, štítek RABIES.",
+      "pause": 0.5
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Směr paže → mícha → mozek. Cesta jde NERVEM, ne cévou.",
+      "diagram_generator": "nemoc",
+      "diagram": "Silueta člověka z boku, kousnutí na předloktí, nerv do míchy a mozku; animace: purpurová tečka putuje po nervu k mozku.",
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Lišta bez čísel, doba se případ od případu liší (WHO: týden až rok).",
+      "diagram_generator": "nemoc",
+      "diagram": "Tatáž silueta a nerv; časová lišta BITE → SYMPTOMS, úsek mezi nimi tyrkysově VACCINE STILL WORKS."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "„Virtually“ = ALMOST, ne 100 %.",
+      "diagram_generator": "nemoc",
+      "diagram": "Tatáž silueta, purpurová v mozku; lišta za bodem SYMPTOMS bez tyrkysové, štítek ALMOST ALWAYS FATAL.",
+      "pause": 1.8
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Šipka pes → člověk. Psa kreslit tak, aby si ho nikdo nespletl s liškou (INK, svislé ucho převislé); stejný pes v S69–S71.",
+      "diagram_generator": "nemoc",
+      "diagram": "Pes uprostřed, od něj purpurová šipka k člověku. Štítek MOSTLY FROM DOGS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S10b",
+      "source": "archive",
+      "effect": "slow_zoom_out",
+      "visual": "images/S10b.png",
+      "note": "Liška obecná, Wildnispark Langenberg u Curychu (kuhnmi, CC BY 2.0, atribuce). Hlavní postava poprvé doopravdy. Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Red Fox (35411760745).jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      },
+      "pause": 1.6
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Fronta čárkovaně a měkce: přesný průběh po letech nemáme, SCHEMATIC. Rychlost „v některých letech“.",
+      "diagram_generator": "vlna",
+      "diagram": "Mapa Evropy; animace: od Polska se na západ posouvá purpurová fronta. Štítky 1939 a UP TO 60 KM A YEAR.",
+      "anim": "animace"
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Šířit jen po doložená místa, Británie mimo.",
+      "diagram_generator": "vlna",
+      "diagram": "Táž mapa, fronta dosáhne Švýcarska a Francie; štítky SWITZERLAND 1967, FRANCE 1968.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Otazník: je to domněnka, kterou S16 vyvrátí.",
+      "diagram_generator": "lov",
+      "diagram": "Nápis FEWER FOXES? uprostřed, pod ním tři lišky, dvě z nich se mění v čárkovaný obrys.",
+      "pause": 0.4
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Jen nástroje, žádná zraněná zvířata.",
+      "diagram_generator": "lov",
+      "diagram": "Čtyři karty s ikonami: puška, past, jed, nora s plynem. Popisky SHOT, TRAPPED, POISONED, GASSED."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Zavádí RÝM. Ukazuje LOGIKU plánu, ne výsledek: štítek THE IDEA.",
+      "diagram_generator": "lov",
+      "diagram": "retez(): sedm lišek, virus běží zleva; animace: čtvrtá chybí (čárkovaně) a virus se zastaví před ní.",
+      "anim": "animace"
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Ne křížek přes nápis.",
+      "diagram_generator": "lov",
+      "diagram": "Přes nápis FEWER FOXES jediná vodorovná čára (text_skrtnuty), pod tím FAILED ALMOST EVERYWHERE.",
+      "pause": 1.6
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Hranice čárkovaně, schematicky.",
+      "diagram_generator": "lov",
+      "diagram": "Krajina shora rozdělená na šest teritorií, v každém jedna rodina lišek (jedna značka)."
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Müller 2015: rozpad uspořádání → víc kontaktů. Křížení = setkání, ne souboj.",
+      "diagram_generator": "lov",
+      "diagram": "Táž teritoria; animace: dvě lišky zmizí (čárkovaně), zbylé se rozběhnou přes hranice a jejich stopy se kříží.",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Výčet. Levý dolní roh prázdný kvůli výzvě.",
+      "diagram_generator": "lov",
+      "diagram": "Tři řádky pod sebou: CONTACT, BITES, RABIES, u každého šipka nahoru; poslední purpurově.",
+      "pause": 2.4,
+      "vycet": 0.3,
+      "vyzva": true
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Rým: divák má poznat týž obraz.",
+      "diagram_generator": "obrat",
+      "diagram": "retez() ze S15 beze změny, jen lišky zase všechny.",
+      "pause": 0.6
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Klíčová myšlenka videa. assert: počet lišek == 7.",
+      "diagram_generator": "obrat",
+      "diagram": "retez(): animace: čtvrtá a pátá liška dostanou tyrkysový obrys a virus se před nimi zastaví; lišek je pořád sedm.",
+      "pause": 1.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Tentýž pes jako S10.",
+      "diagram_generator": "obrat",
+      "diagram": "Pes na stole, vedle ruka držící a stříkačka s tyrkysovou."
+    },
+    {
+      "id": "S23",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Liška běžící sněhem u Bouloz, Švýcarsko (Lorisfrancey, CC BY-SA 4.0, atribuce). Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Renard en chasse.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false,
+          "zoom": [
+            0.12,
+            0.06,
+            0.6,
+            0.6
+          ]
+        }
+      },
+      "pause": 1.6
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Vac-Trap; podobu neznáme, proto štítek SIMPLIFIED. Zvíře nekreslit.",
+      "diagram_generator": "obrat",
+      "diagram": "Pružinová past s nášlapnou deskou a stříkačkou mířící vzhůru; animace: deska klesne, stříkačka vyskočí.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Vtip nese bota. Štítek OR YOU.",
+      "diagram_generator": "obrat",
+      "diagram": "Táž past, nad deskou lidská bota.",
+      "pause": 1.4
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "„Co by si vybrala sama.“",
+      "diagram_generator": "navnada",
+      "diagram": "Miska nebo soustou uprostřed s otazníkem a tyrkysový sáček vedle."
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Pořadí tlama → jícen → žaludek. Virus vakcíny se v žaludku inaktivuje.",
+      "diagram_generator": "navnada",
+      "diagram": "Průřez liškou z boku: tlama, jícen, žaludek; animace: tyrkysový sáček doputuje do žaludku a zšedne.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "„Mostly“: i sliznice tlamy slabě, mandle silně.",
+      "diagram_generator": "navnada",
+      "diagram": "Detail hlavy lišky v průřezu, mandle vzadu v tlamě zvýrazněné tyrkysově, štítek TONSILS.",
+      "pause": 0.4
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Musí prasknout V TLAMĚ, ne v jícnu.",
+      "diagram_generator": "navnada",
+      "diagram": "Táž hlava; animace: čelisti sevřou sáček, praskne a tyrkysová se rozlije k mandlím.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Portrét nemáme, postava obecná bez tváře.",
+      "diagram_generator": "navnada",
+      "diagram": "Postava v plášti u stolu se čtyřmi prázdnými talíři. Štítek FRANZ STECK · UNIVERSITY OF BERN."
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Pointa: zahrabané vejce s vakcínou uvnitř.",
+      "diagram_generator": "navnada",
+      "diagram": "První talíř EGGS; animace: liška vezme vejce a zahrabe ho.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "„Did better“, ne výhra.",
+      "diagram_generator": "navnada",
+      "diagram": "Talíře SAUSAGES a DOG BISCUITS s fajfkou, vejce ztlumené.",
+      "pause": 0.5
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Návrat k háčku.",
+      "diagram_generator": "navnada",
+      "diagram": "Čtvrtý talíř CHICKEN HEAD zvýrazněný, ostatní ztlumené.",
+      "pause": 2.2
+    },
+    {
+      "id": "S34",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S34.png",
+      "note": "Údolí Rhôny směrem k Ženevskému jezeru, od Croix de Javerne (Hibrideacus, CC BY-SA 4.0, atribuce). Skutečné místo z S01; pohled z hor ven ke vstupu. Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Panorama du chablais Suisse.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "PÁTEŘ na souřadnicích S01. Směr příchodu schematicky, štítek SCHEMATIC.",
+      "diagram_generator": "udoli",
+      "diagram": "udoli(): vlevo za jezerem purpurová fronta, přes vstup do údolí pás kuřecích hlav."
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "assert 12/20 == 0,6. „Are thought“ → vlnovka u čísla.",
+      "diagram_generator": "udoli",
+      "diagram": "udoli(): v pásu dvacet lišek, animace: dvanáct dostane tyrkysový obrys. Štítek ~60 % IMMUNE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "4/7 = 57 %, tedy „around sixty“. Popisek neříká číslo.",
+      "diagram_generator": "udoli",
+      "diagram": "retez(): sedm lišek, čtyři imunní rozeseté, tři ne. Nápis NOT ALL OF THEM.",
+      "pause": 0.5,
+      "naveti": "It was never going to be every fox."
+    },
+    {
+      "id": "S37b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37b.png",
+      "note": "Beat rozdělením scény (Kokoro obě věty slilo, mezera 0,22 s). Týž obraz, přibude štítek.",
+      "diagram_generator": "udoli",
+      "diagram": "Táž řada jako S37, štítek JUST ENOUGH.",
+      "pause": 0.6,
+      "naveti": "So how many did they really need?"
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Nejdůležitější obraz páteře.",
+      "diagram_generator": "udoli",
+      "diagram": "udoli(): animace: purpurová fronta dojde k pásu a dál nepokračuje; údolí za ním čisté.",
+      "pause": 2.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Poměr velikostí je pointa.",
+      "diagram_generator": "evropa",
+      "diagram": "Z udoli() se oddálí na mapu Evropy, údolí je na ní drobný tyrkysový bod; animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Nepoměr, žádný výsměch dobrovolníkům.",
+      "diagram_generator": "evropa",
+      "diagram": "Hromádka hlav a pár postav vlevo, prázdná mapa Evropy vpravo.",
+      "pause": 0.4
+    },
+    {
+      "id": "S41",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Skutečná návnada SAG2 nalezená v lese v Estonsku (Hannu, volné dílo). Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Rabies vaccine in bait.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Návnady připravené ke shození v letadle, Bosna a Hercegovina (Smooth_O, CC BY 3.0, atribuce). Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Oral vaccination.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      },
+      "pause": 0.4
+    },
+    {
+      "id": "S42b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42b.png",
+      "note": "assert 20. Štítek 1 KM².",
+      "diagram_generator": "evropa",
+      "diagram": "Čtverec 1 km × 1 km shora, letadlo přes něj přelétá; animace: dopadne dvacet tyrkysových návnad.",
+      "anim": "animace"
+    },
+    {
+      "id": "S43",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Mláďata lišky ve Švýcarsku (Bettina Huber, CC BY-SA 4.0, atribuce). Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Junge Füchse.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Odhad → vlnovka. Plocha schematicky od západu na východ, SCHEMATIC.",
+      "diagram_generator": "evropa",
+      "diagram": "Mapa Evropy se tyrkysově vyplňuje, velké číslo ~665 MILLION; animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Nová otázka po konci bloku.",
+      "diagram_generator": "zuby",
+      "diagram": "Návnada v trávě, vedle prázdné místo po druhé a otazník."
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Lebka ne, stačí zavřená tlama a kroužek.",
+      "diagram_generator": "zuby",
+      "diagram": "Liška z profilu, proti ní vědec v plášti (jako S30) s bublinou DID YOU EAT IT?",
+      "pause": 0.4,
+      "naveti": "How do you know that a fox ate one?"
+    },
+    {
+      "id": "S46b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46b.png",
+      "note": "Beat rozdělením scény. Lebka ne, stačí zavřená tlama a kroužek.",
+      "diagram_generator": "zuby",
+      "diagram": "Táž liška, výřez kruhem na zuby.",
+      "dovetek": "That is where the answer was."
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Do zubu se ukládá tetracyklin, NE vakcína. Žlutá až v S48.",
+      "diagram_generator": "zuby",
+      "diagram": "Návnada s dvěma složkami: tyrkysový sáček a TETRACYCLINE; animace: tečky putují do zubu a kosti.",
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Zavádí žlutou = svit.",
+      "diagram_generator": "zuby",
+      "diagram": "Řez zubem ve tmě; animace: rozsvítí se fialová lampa a v zubu žlutá linka.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Z ulovených lišek, loviště nekreslit.",
+      "diagram_generator": "zuby",
+      "diagram": "Řada zubů na podložce pod lampou, u některých žlutá linka."
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Zjednodušení z factchecku; linie jako letokruhy.",
+      "diagram_generator": "zuby",
+      "diagram": "Jeden zub zvětšený, tři žluté linky, štítky 1, 2, 3 = MEALS."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "assert 9/10; zdroj 87–90 %, proto ALMOST.",
+      "diagram_generator": "zuby",
+      "diagram": "Deset lišek v řadě, devět se žlutým zubem. Štítek FRANCE 1997 · ALMOST 9 IN 10.",
+      "pause": 2.2
+    },
+    {
+      "id": "S52",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Návnada Lysvulpen v trávě, Bulharsko (Izvora, volné dílo). Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Vac-lysvulpen.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Zdroj: i jiná zvířata než lišky → jedenáct obecných siluet, ne jen lišek. assert 11.",
+      "diagram_generator": "riziko",
+      "diagram": "Jedenáct lišek v řadě s purpurovým obrysem, štítek 11 CASES.",
+      "pause": 0.5
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Plocha ilustrativní, počet teček nic netvrdí (NOT TO SCALE).",
+      "diagram_generator": "riziko",
+      "diagram": "Poměr: jedna purpurová tečka proti velké ploše tyrkysových, štítek 1 IN 48 MILLION DOSES.",
+      "pause": 1.4
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Bez číselné osy. Důvod neznámý → otazník, žádné vysvětlení.",
+      "diagram_generator": "riziko",
+      "diagram": "Obrys Ukrajiny, 50 MILLION DOSES, pod ním vodorovná čára výskytu beze změny a otazník.",
+      "pause": 0.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "„Most of Europe“, ne celá.",
+      "diagram_generator": "vysledek",
+      "diagram": "Mapa Evropy ze S44 tyrkysově, Ukrajina bez výplně."
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "assert výška podle hodnot. Mezi lety nekreslit průběh.",
+      "diagram_generator": "vysledek",
+      "diagram": "Dva sloupce: 1990 = 13 000, 2017 = 7 (na plátně jen čárka); animace: sloupec klesne.",
+      "anim": "animace"
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Navazuje na S12.",
+      "diagram_generator": "vysledek",
+      "diagram": "Obrys Švýcarska s tyrkysovým okrajem, štítek RABIES-FREE · 1999.",
+      "pause": 2.4
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Napínák před zvratem.",
+      "diagram_generator": "vysledek",
+      "diagram": "Prázdná plocha, puška ze S14 ztlumeně a vedle ní otazník.",
+      "pause": 0.8
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Koncepční graf: ILLUSTRATIVE, bez čísel. Delcourt 2022. NEtvrdit, že vakcinace lišky rozmnožila → žádná šipka mezi čarami.",
+      "diagram_generator": "vysledek",
+      "diagram": "Dvě čáry z jednoho bodu: RABIES dolů (purpurová), FOXES nahoru (rezavá) nad čárkovanou úroveň BEFORE RABIES; animace.",
+      "pause": 2.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Rým se S14.",
+      "diagram_generator": "vysledek",
+      "diagram": "Čtyři karty ze S14 ztlumeně v řadě.",
+      "pause": 0.6
+    },
+    {
+      "id": "S63",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S63.png",
+      "note": "Živá liška na kmeni, Švýcarsko (Baptried, CC BY-SA 4.0, atribuce). Emocionální výplata. Vybráno z kontaktního listu 2026-12-15 (hledání Commons nejelo, procházeny kategorie).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Renard roux en forêt.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 90,
+          "vignette": false
+        }
+      },
+      "pause": 1.6
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Výplata RÝMU. Liška imunní NENÍ zeď teritoria, zastaví ho až dost imunních (aspoň dvě). Levý dolní roh prázdný kvůli výzvě.",
+      "diagram_generator": "vysledek",
+      "diagram": "retez() dvakrát nad sebou: nahoře mezera po mrtvé, kterou obsadí nová nechráněná liška a virus projde; dole imunní lišky a virus se zastaví. Animace.",
+      "pause": 3.0,
+      "anim": "animace",
+      "vyzva": true
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Epilog.",
+      "diagram_generator": "zaver",
+      "diagram": "Nápis STILL A PROBLEM? uprostřed, pod ním jedna purpurová částice ze S06."
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Přerušení kampaní, ne konec programu natrvalo.",
+      "diagram_generator": "zaver",
+      "diagram": "Mapa: Rumunsko, tyrkysová výplň po roce 2020 mizí; animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Body rozmístit schematicky, SCHEMATIC. Člověk = klidná silueta.",
+      "diagram_generator": "zaver",
+      "diagram": "Rumunsko s purpurovými body, štítky 2025 · 100+ ANIMALS a 1 PERSON.",
+      "pause": 1.2
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "assert 4/10. Afrika a Asie „much of“ → výplň mírná.",
+      "diagram_generator": "zaver",
+      "diagram": "Mapa světa, Afrika a Asie purpurově; pod ní deset postav, čtyři menší. Štítek TENS OF THOUSANDS A YEAR."
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Horní polovina prázdná.",
+      "diagram_generator": "zaver",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: jen dolní polovina. Pes ze S10 uprostřed, štítek ALMOST ALWAYS A DOG.",
+      "pause": 1.2
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Jediné místo, kde se PÁTEŘ smí pohnout.",
+      "diagram_generator": "zaver",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: dolní polovina. udoli() zmenšené, liška s tyrkysovým obrysem odbíhá pryč.",
+      "pause": 0.6
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "Rým se S05: tam ruka lišku nedosáhla, tady pes přijde sám. Pes NENÍ purpurový.",
+      "diagram_generator": "zaver",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: dolní polovina. Pes běží k natažené ruce (týž tvar ruky jako S05, bez stříkačky).",
+      "pause": 2.6
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "note": "Otázka do komentářů, klidná deska.",
+      "diagram_generator": "zaver",
+      "diagram": "ZÁVĚREČNÁ OBRAZOVKA: dolní polovina. Otázka WHICH DISEASE WOULD YOU STOP FIRST?",
+      "pause": 3.0
+    }
+  ]
+}
