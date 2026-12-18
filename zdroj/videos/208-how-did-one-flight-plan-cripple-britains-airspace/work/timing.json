@@ -1,0 +1,565 @@
+{
+  "total": 476.401,
+  "scenes": [
+    {
+      "id": "S01",
+      "start": 0.15,
+      "speech_end": 6.593,
+      "end": 7.393,
+      "dur": 7.243,
+      "text": "Just after half past eight on a public holiday, one flight plan arrived at a computer in the south of England."
+    },
+    {
+      "id": "S02",
+      "start": 7.393,
+      "speech_end": 13.517,
+      "end": 14.317,
+      "dur": 6.925,
+      "text": "There was nothing wrong with it. It was an ordinary airliner, flying from Los Angeles to Paris."
+    },
+    {
+      "id": "S03",
+      "start": 14.317,
+      "speech_end": 19.61,
+      "end": 21.01,
+      "dur": 6.693,
+      "text": "Less than twenty seconds later, the computer had stopped. And so had its backup."
+    },
+    {
+      "id": "S04",
+      "start": 21.01,
+      "speech_end": 25.191,
+      "end": 25.991,
+      "dur": 4.981,
+      "text": "Those two machines processed the flight plans for the whole of British airspace."
+    },
+    {
+      "id": "S05",
+      "start": 25.991,
+      "speech_end": 30.685,
+      "end": 31.485,
+      "dur": 5.493,
+      "text": "An estimated seven hundred thousand passengers were caught up in what followed."
+    },
+    {
+      "id": "S06",
+      "start": 31.485,
+      "speech_end": 36.351,
+      "end": 36.951,
+      "dur": 5.466,
+      "text": "It wasn't a cyberattack. And the airline had filed everything correctly."
+    },
+    {
+      "id": "S07",
+      "start": 36.951,
+      "speech_end": 41.261,
+      "end": 43.461,
+      "dur": 6.51,
+      "text": "So how did one ordinary flight plan cripple a whole country's airspace?"
+    },
+    {
+      "id": "S08",
+      "start": 43.461,
+      "speech_end": 45.658,
+      "end": 46.258,
+      "dur": 2.797,
+      "text": "The answer starts with three letters."
+    },
+    {
+      "id": "S09",
+      "start": 46.258,
+      "speech_end": 53.577,
+      "end": 54.377,
+      "dur": 8.119,
+      "text": "When an airline plans a flight, it writes the route as a list of waypoints. Points on the map, each with a short code."
+    },
+    {
+      "id": "S10",
+      "start": 54.377,
+      "speech_end": 59.158,
+      "end": 59.558,
+      "dur": 5.181,
+      "text": "This route included DVL. That's Devils Lake, in North Dakota."
+    },
+    {
+      "id": "S11",
+      "start": 59.558,
+      "speech_end": 66.579,
+      "end": 67.079,
+      "dur": 7.521,
+      "text": "But there's another DVL. Deauville, on the coast of France, more than three and a half thousand nautical miles away."
+    },
+    {
+      "id": "S12",
+      "start": 67.079,
+      "speech_end": 74.654,
+      "end": 75.454,
+      "dur": 8.375,
+      "text": "That isn't as careless as it sounds. Around the world, more than three thousand waypoints are thought to share a code with another one."
+    },
+    {
+      "id": "S13",
+      "start": 75.454,
+      "speech_end": 82.752,
+      "end": 83.252,
+      "dur": 7.798,
+      "text": "The usual answer is to keep them far apart. If two points are on different continents, nobody should confuse them."
+    },
+    {
+      "id": "S14",
+      "start": 83.252,
+      "speech_end": 86.182,
+      "end": 88.582,
+      "dur": 5.33,
+      "text": "But this flight was long enough to go past both."
+    },
+    {
+      "id": "S15",
+      "start": 88.582,
+      "speech_end": 95.837,
+      "end": 96.637,
+      "dur": 8.055,
+      "text": "Now, the British system had one job to do. Take that long route, and cut out the part that crosses British airspace."
+    },
+    {
+      "id": "S16",
+      "start": 96.637,
+      "speech_end": 101.525,
+      "end": 102.325,
+      "dur": 5.687,
+      "text": "For that, it needed two points. Where the plane comes in, and where it goes out."
+    },
+    {
+      "id": "S17",
+      "start": 102.325,
+      "speech_end": 113.017,
+      "end": 113.817,
+      "dur": 11.492,
+      "text": "It had two lists to work with. A short one, the route as the airline had filed it. And a long one, the same route with extra points filled in by a European system."
+    },
+    {
+      "id": "S18",
+      "start": 113.817,
+      "speech_end": 117.467,
+      "end": 118.267,
+      "dur": 4.45,
+      "text": "The way in was easy. That point was on both lists."
+    },
+    {
+      "id": "S19",
+      "start": 118.267,
+      "speech_end": 125.545,
+      "end": 126.345,
+      "dur": 8.079,
+      "text": "The way out wasn't. The exit point was only on the long list. That's allowed, and the software knew what to do."
+    },
+    {
+      "id": "S20",
+      "start": 126.345,
+      "speech_end": 130.806,
+      "end": 131.306,
+      "dur": 4.961,
+      "text": "It tried the next point along. That wasn't on the short list either."
+    },
+    {
+      "id": "S21",
+      "start": 131.306,
+      "speech_end": 135.319,
+      "end": 136.519,
+      "dur": 5.213,
+      "text": "So it tried the one after that. DVL. And there it was."
+    },
+    {
+      "id": "S22",
+      "start": 136.519,
+      "speech_end": 142.302,
+      "end": 143.502,
+      "dur": 6.983,
+      "text": "Except the one it was looking for was in France. And the one it had found was in North Dakota."
+    },
+    {
+      "id": "S23",
+      "start": 143.502,
+      "speech_end": 148.003,
+      "end": 149.003,
+      "dur": 5.501,
+      "text": "According to the computer, this plane was leaving Britain hours before it got there."
+    },
+    {
+      "id": "S24",
+      "start": 149.003,
+      "speech_end": 153.357,
+      "end": 154.557,
+      "dur": 5.554,
+      "text": "And here, the software did something sensible. It didn't believe it."
+    },
+    {
+      "id": "S25",
+      "start": 154.557,
+      "speech_end": 162.239,
+      "end": 163.039,
+      "dur": 8.482,
+      "text": "Put yourself in its position. You're holding a route that can't be true, and the next person to see it is an air traffic controller."
+    },
+    {
+      "id": "S26",
+      "start": 163.039,
+      "speech_end": 167.713,
+      "end": 168.313,
+      "dur": 5.274,
+      "text": "You could guess. But a wrong route on that screen could be worse than no route at all."
+    },
+    {
+      "id": "S27",
+      "start": 168.313,
+      "speech_end": 173.585,
+      "end": 174.085,
+      "dur": 5.771,
+      "text": "You could skip it. But there's a real plane on its way, and somebody has to know about it."
+    },
+    {
+      "id": "S28",
+      "start": 174.085,
+      "speech_end": 182.195,
+      "end": 182.695,
+      "dur": 8.611,
+      "text": "And there's a bigger worry. What if the problem isn't this plan? What if it's you, and you're about to misread every plan after it?"
+    },
+    {
+      "id": "S29",
+      "start": 182.695,
+      "speech_end": 188.095,
+      "end": 188.895,
+      "dur": 6.199,
+      "text": "So it did what safety systems are often built to do. It stopped, and raised the alarm."
+    },
+    {
+      "id": "S30",
+      "start": 188.895,
+      "speech_end": 197.453,
+      "end": 198.653,
+      "dur": 9.759,
+      "text": "That's called failing safe. And as far as safety goes, it worked. No safety incidents were reported as a direct result."
+    },
+    {
+      "id": "S31",
+      "start": 198.653,
+      "speech_end": 200.445,
+      "end": 200.945,
+      "dur": 2.292,
+      "text": "Then the backup took over."
+    },
+    {
+      "id": "S32",
+      "start": 200.945,
+      "speech_end": 206.707,
+      "end": 207.107,
+      "dur": 6.162,
+      "text": "It was a proper backup. A separate machine, in a separate room, with its own power supply."
+    },
+    {
+      "id": "S33",
+      "start": 207.107,
+      "speech_end": 210.585,
+      "end": 211.085,
+      "dur": 3.977,
+      "text": "If the first one had caught fire, this one was there to carry on."
+    },
+    {
+      "id": "S34",
+      "start": 211.085,
+      "speech_end": 220.733,
+      "end": 221.333,
+      "dur": 10.249,
+      "text": "But nothing had caught fire. The backup was handed the same flight plan. It was running the same software. And it came to the same conclusion."
+    },
+    {
+      "id": "S35",
+      "start": 221.333,
+      "speech_end": 222.483,
+      "end": 224.883,
+      "dur": 3.55,
+      "text": "So it stopped too."
+    },
+    {
+      "id": "S36",
+      "start": 224.883,
+      "speech_end": 233.133,
+      "end": 234.933,
+      "dur": 10.05,
+      "text": "And the plane that started all this? According to its plan, it was still somewhere over Canada, about four hours from British airspace."
+    },
+    {
+      "id": "S37",
+      "start": 234.933,
+      "speech_end": 241.273,
+      "end": 241.873,
+      "dur": 6.94,
+      "text": "So, was there a gap in the software? Yes. But it wasn't that nobody had seen this coming."
+    },
+    {
+      "id": "S38",
+      "start": 241.873,
+      "speech_end": 250.601,
+      "end": 251.401,
+      "dur": 9.527,
+      "text": "The design documents described this very case. But in a long and complicated piece of work, that one step never made it into the code."
+    },
+    {
+      "id": "S39",
+      "start": 251.401,
+      "speech_end": 258.464,
+      "end": 259.064,
+      "dur": 7.663,
+      "text": "There had also been a safety net. Earlier versions had a separate check, one that would have passed this plan to a human."
+    },
+    {
+      "id": "S40",
+      "start": 259.064,
+      "speech_end": 264.013,
+      "end": 264.613,
+      "dur": 5.549,
+      "text": "In 2021, part of the code was rewritten, and that check wasn't carried over."
+    },
+    {
+      "id": "S41",
+      "start": 264.613,
+      "speech_end": 274.132,
+      "end": 274.932,
+      "dur": 10.319,
+      "text": "And nothing seemed to be missing. The new version got through more than four hundred thousand test flight plans. Some of them even had duplicate codes."
+    },
+    {
+      "id": "S42",
+      "start": 274.932,
+      "speech_end": 280.009,
+      "end": 280.809,
+      "dur": 5.877,
+      "text": "In almost five years of real traffic, the system handled around fifteen million plans."
+    },
+    {
+      "id": "S43",
+      "start": 280.809,
+      "speech_end": 284.607,
+      "end": 285.207,
+      "dur": 4.397,
+      "text": "To fall into the gap, a plan needed six things to be true at once."
+    },
+    {
+      "id": "S44",
+      "start": 285.207,
+      "speech_end": 295.069,
+      "end": 295.869,
+      "dur": 10.662,
+      "text": "You've already seen them at work. The same code twice, once on each side of Britain. The wrong one on the short list. The right one missing from it."
+    },
+    {
+      "id": "S45",
+      "start": 295.869,
+      "speech_end": 302.697,
+      "end": 303.497,
+      "dur": 7.629,
+      "text": "Take away any one of the six, and the plan goes straight through. The same flight had flown before without any trouble."
+    },
+    {
+      "id": "S46",
+      "start": 303.497,
+      "speech_end": 306.607,
+      "end": 309.007,
+      "dur": 5.51,
+      "text": "You can't test every route a plane might ever fly."
+    },
+    {
+      "id": "S47",
+      "start": 309.007,
+      "speech_end": 315.367,
+      "end": 316.167,
+      "dur": 7.159,
+      "text": "But all of that only explains the first twenty seconds. The system was down for almost six hours."
+    },
+    {
+      "id": "S48",
+      "start": 316.167,
+      "speech_end": 322.654,
+      "end": 323.154,
+      "dur": 6.987,
+      "text": "At first, controllers still had what they needed. The next four hours of flights are always kept in store."
+    },
+    {
+      "id": "S49",
+      "start": 323.154,
+      "speech_end": 328.895,
+      "end": 329.695,
+      "dur": 6.541,
+      "text": "But flights change all the time. So from the first minute, that store was going out of date."
+    },
+    {
+      "id": "S50",
+      "start": 329.695,
+      "speech_end": 333.707,
+      "end": 334.107,
+      "dur": 4.413,
+      "text": "The engineers tried the obvious thing. They restarted it."
+    },
+    {
+      "id": "S51",
+      "start": 334.107,
+      "speech_end": 343.434,
+      "end": 344.234,
+      "dur": 10.127,
+      "text": "But the same flight plan was still waiting to be delivered. Every time the system came back, it was handed that plan again. And it stopped again."
+    },
+    {
+      "id": "S52",
+      "start": 344.234,
+      "speech_end": 351.489,
+      "end": 352.289,
+      "dur": 8.055,
+      "text": "They had even paused the queue of incoming plans. But this one was sitting in a different queue, and nobody had spotted it there."
+    },
+    {
+      "id": "S53",
+      "start": 352.289,
+      "speech_end": 359.417,
+      "end": 360.217,
+      "dur": 7.927,
+      "text": "The specialist on call tried to help from a distance. When that didn't work, it took an hour and a half to get to the building."
+    },
+    {
+      "id": "S54",
+      "start": 360.217,
+      "speech_end": 368.946,
+      "end": 369.546,
+      "dur": 9.329,
+      "text": "Meanwhile, people were typing in flight plans by hand. They could manage about sixty an hour. The computer could do eight hundred."
+    },
+    {
+      "id": "S55",
+      "start": 369.546,
+      "speech_end": 378.359,
+      "end": 379.759,
+      "dur": 10.213,
+      "text": "So the only safe choice left was fewer planes. By one o'clock, the limit for the whole of British airspace was down to thirty flights an hour."
+    },
+    {
+      "id": "S56",
+      "start": 379.759,
+      "speech_end": 383.791,
+      "end": 384.291,
+      "dur": 4.532,
+      "text": "After about four hours, they called the company that had built the system."
+    },
+    {
+      "id": "S57",
+      "start": 384.291,
+      "speech_end": 390.799,
+      "end": 391.599,
+      "dur": 7.309,
+      "text": "It knew how those two queues fitted together. By its own estimate, it had a solution within half an hour."
+    },
+    {
+      "id": "S58",
+      "start": 391.599,
+      "speech_end": 396.892,
+      "end": 397.392,
+      "dur": 5.793,
+      "text": "They still didn't know why this plan caused trouble. They only knew which message to move."
+    },
+    {
+      "id": "S59",
+      "start": 397.392,
+      "speech_end": 402.195,
+      "end": 402.995,
+      "dur": 5.603,
+      "text": "So they set it aside. One flight plan. And the rest began to flow."
+    },
+    {
+      "id": "S60",
+      "start": 402.995,
+      "speech_end": 406.28,
+      "end": 407.48,
+      "dur": 4.485,
+      "text": "Just before half past two, the system was running again."
+    },
+    {
+      "id": "S61",
+      "start": 407.48,
+      "speech_end": 414.04,
+      "end": 416.24,
+      "dur": 8.76,
+      "text": "For passengers, it took longer. The last rerouted journeys weren't finished until the following weekend."
+    },
+    {
+      "id": "S62",
+      "start": 416.24,
+      "speech_end": 427.101,
+      "end": 427.901,
+      "dur": 11.661,
+      "text": "Afterwards, an independent review said the system should have been better protected against a plan like this one. For example, by putting it to one side and carrying on with the rest."
+    },
+    {
+      "id": "S63",
+      "start": 427.901,
+      "speech_end": 434.409,
+      "end": 434.909,
+      "dur": 7.009,
+      "text": "It also pointed at the backup. With the same software on both machines, one gap could stop them both."
+    },
+    {
+      "id": "S64",
+      "start": 434.909,
+      "speech_end": 440.458,
+      "end": 440.858,
+      "dur": 5.949,
+      "text": "But that backup had been built mainly for broken hardware. And for that, it made sense."
+    },
+    {
+      "id": "S65",
+      "start": 440.858,
+      "speech_end": 443.717,
+      "end": 444.217,
+      "dur": 3.359,
+      "text": "Because there are two ways for a machine to let you down."
+    },
+    {
+      "id": "S66",
+      "start": 444.217,
+      "speech_end": 445.321,
+      "end": 445.771,
+      "dur": 1.554,
+      "text": "It can break."
+    },
+    {
+      "id": "S66b",
+      "start": 445.771,
+      "speech_end": 447.819,
+      "end": 448.319,
+      "dur": 2.548,
+      "text": "Then an exact copy saves you."
+    },
+    {
+      "id": "S67",
+      "start": 448.319,
+      "speech_end": 454.443,
+      "end": 455.843,
+      "dur": 7.525,
+      "text": "Or it can meet something it doesn't understand. And then an exact copy won't understand it either."
+    },
+    {
+      "id": "S68",
+      "start": 455.843,
+      "speech_end": 463.133,
+      "end": 465.533,
+      "dur": 9.69,
+      "text": "That day, Britain didn't need a second computer that thought the same way. What might have helped was one that thought differently."
+    },
+    {
+      "id": "S69",
+      "start": 465.533,
+      "speech_end": 475.201,
+      "end": 476.401,
+      "dur": 10.868,
+      "text": "So here's a question for you. When a system meets something it doesn't understand, should it stop, or set it aside and carry on? Let me know in the comments."
+    }
+  ]
+}

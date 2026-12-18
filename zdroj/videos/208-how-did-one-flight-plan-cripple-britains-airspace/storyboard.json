@@ -1,0 +1,731 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 207: plna(), _skupinove, v_rohu_vyzvy, pod_zaverem, letadlo_bok, okno ve stylu Windows; svet.json tamtéž). PALETA z kotvy SDXL (břidlice, ocelová, mlha): BG #0d1218, INK #e2e6ea, AMBER přepsat na OCELOVĚ MODROU #86b4d6, MUTED #64717f, DIM #18212b. 1) OCELOVĚ MODRÁ (AKCENT) = o tomhle je teď řeč, NE „dobré“. 2) JANTAROVÁ PLAN #e8a33d = VÝHRADNĚ ten jeden letový plán, jeho letadlo a jeho trasa. Ostatní plány a letadla jsou INK/MUTED. 3) ČERVENÁ STOP #d8604e = VÝHRADNĚ zastavený stroj. Není to „vina“ ani „chyba“; na lidech, plánu ani dokumentech nikdy. 4) FIALOVÁ DVL_US #a98bd8 = Devils Lake, TYRKYSOVÁ DVL_FR #4fb6a8 = Deauville; jen od S13, obě stejně syté, žádná není „ta špatná“ barvou. 5) ČÁRKOVANĚ = hypotéza nebo „mohlo by být“ (S62, S68). PLNĚ = doložené. Prázdné místo v kódu (S37, S38) = nikdy tam nebylo; VYBLEDLÁ přeškrtnutá kontrola (S40) = byla a zmizela. Ty dvě věci se nesmí plést. 6) ŽÁDNÝ VINÍK: výrobce, aerolinka ani číslo letu se v obraze neobjeví; letadlo bez loga. Žádná smutná ani bezradná postava u počítače. 7) Počty a poměry (700 teček, 3 000 bodů, 60 : 800, 20 s z 5 h 55 min, 30/h) assertem, čísla jen z factcheck.md. PÁTEŘ dvojice(): dva STEJNÉ stroje vedle sebe na pevných souřadnicích, vlevo MAIN, vpravo BACKUP, uvnitř každého tentýž program() = sloupec řádků s jednou mezerou ve stejném místě. Kreslí se jednou funkcí, liší se jen štítkem; registr invariantů. Výskyty S03, S04, S29, S31–S35, S50, S60, S63, S64; zmenšená v závěru S66–S68 (jediné místo, kde se smí pohnout). VÝPLATA S68: druhý stroj poprvé vypadá jinak. RÝM seznamy(): dva seznamy bodů vedle sebe na pevných souřadnicích, řádky ZAROVNANÉ, takže co na krátkém chybí, je vidět jako prázdné místo. S17–S22, zmenšené S44. RÝM volby(): tři karty GUESS / SKIP / STOP na pevných místech, S26–S29, dvě z nich se vrátí v S69. RÝM osa(): časová osa 08:32–14:27 na pevných souřadnicích, S47–S49, S53, S55, S56, S60. VÝZVA k odběru za S14 (~1:30, konec bloku o dvou DVL) a za S46 (~5:10, konec bloku o mezeře v programu): S14, S15, S46, S47 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S65–S69 kreslí jen pod ZAVER_Y, horní polovina volná. Volba videa: 209, vyjde-li dřív, jinak 153. | První scéna nese myšlenku: jeden list papíru proti stroji. Žádné SDXL.",
+      "diagram_generator": "uvod",
+      "diagram": "Velké digitální hodiny 08:32, pod nimi MONDAY 28 AUGUST 2023. Zleva přilétá jeden jantarový list (letový plán) a zasouvá se do počítače uprostřed. Animace: pohyb listu, v cíli stroj mrkne.",
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Skutečná plánovaná trasa z přílohy zprávy NATS (s. 80–81): LAX, LAS, MLF, OCS, CZI, DIK, DVL, YXL, PIGLA (54°20′N 80°W), 58N070W, 62N050W, 62N040W, 60N030W, 58N020W, KIDLI, GWC, DVL (FR), LFPO. Ne přímka ani ohnutý oblouk od oka. Bez jména aerolinky.",
+      "diagram_generator": "mapa",
+      "diagram": "mapa_atlantik(): výřez od Los Angeles po Paříž, jantarová trasa a na ní letadlo. Popisky LOS ANGELES, PARIS. Animace: trasa se kreslí zleva doprava.",
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "PÁTEŘ poprvé. Stopky skončí PŘED 20 s („less than“). Program uvnitř zatím neukazovat, jen skříně.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): jantarový list vejde do MAIN, stopky běží k 20 s, MAIN zčervená (STOPPED), hned po něm BACKUP. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Zjednodušení je ve factchecku (civilní provoz). Stroje už nejsou červené: scéna popisuje běžný den.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice() zmenšit nejde (pevné souřadnice): nad oběma stroji obrys Británie, ze všech stran do nich tečou malé INK listy. Nadpis EVERY FLIGHT PLAN FOR UK AIRSPACE."
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "assert 700. „An estimated“ → ABOUT. Nerozdělovat barvou na zrušené a zpožděné, hlas to neříká.",
+      "diagram_generator": "uvod",
+      "diagram": "Pole 700 teček, legenda 1 DOT = 1,000 PASSENGERS, nadpis ABOUT 700,000. Animace: tečky přibývají po vlnách.",
+      "anim": "animace"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Škrtat přes text_skrtnuty(), ne křížkem.",
+      "diagram_generator": "uvod",
+      "diagram": "Dvě karty vedle sebe: CYBERATTACK přeškrtnutá vodorovnou čarou; FLIGHT PLAN s jantarovým listem a fajfkou.",
+      "pause": 0.6
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Hlavní otázka. Kontrast velikostí je celý obraz.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo jeden malý jantarový list, vpravo velký obrys Británie plný ztlumených letadel. Mezi nimi HOW?",
+      "pause": 2.2
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Písmena doplní až fotka v S10, tady je jen slib.",
+      "diagram_generator": "body",
+      "diagram": "Tři velká prázdná políčka vedle sebe, uprostřed prázdné plochy. Písmena ještě ne.",
+      "pause": 0.6
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Kódy jsou z trasy toho letu (NATS s. 80–81). DVL v obraze VYNECHAT, přijde v další scéně.",
+      "diagram_generator": "body",
+      "diagram": "Prázdná mapa, animace: trasa se skládá bod po bodu, u každého naskočí kód (LAS, MLF, DIK, YXL, KESIX, GWC). Vedle se tytéž kódy řadí do sloupce = seznam.",
+      "vycet": 0.3,
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Cedule letiště Devils Lake s obřím DVL (Richard N Horne, 2022, CC BY-SA 4.0, atribuce!). PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-17. Fotka sama dopoví S08: tři písmena, která jsme slíbili. Nápis DVL musí být celý v záběru.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Devils Lake Regional Airport Knoke Field, Devils Lake, North Dakota.jpg",
+        "pick": 0,
+        "grade": {
+          "fit": 0.9,
+          "saturation": 85,
+          "vignette": false
+        }
+      },
+      "pause": 0.4
+    },
+    {
+      "id": "S11",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S11.png",
+      "note": "Promenáda Les Planches v Deauville, říjen 2023 (Remi Mathis, CC BY-SA 4.0, atribuce!). PICK VYBRÁN Z KONTAKTNÍHO LISTU 2026-12-17. Zamračená obloha ladí s kotvou. Vzdálenost NEPSAT do obrazu: hlas říká „more than three and a half thousand“, spočítáno 3 620 NM; zpráva píše „asi 4 000“ (viz factcheck).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:2023 Deauville 03.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 85,
+          "vignette": false
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "assert 3 000 bodů (počet bodů, ne dvojic). Polohy jsou ilustrační, proto popisek. Rozsah má být vidět, ne jen přečíst.",
+      "diagram_generator": "body",
+      "diagram": "mapa_svet(): 3 000 drobných bodů, animace: postupně se po dvojicích propojují tenké oblouky. Nadpis 3,000+ SHARED CODES, malý popisek POSITIONS ILLUSTRATIVE.",
+      "anim": "animace"
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Zavádí dvě barvy DVL. Pravidlo je rozumné, žádný otazník ani výkřičník.",
+      "diagram_generator": "mapa",
+      "diagram": "mapa_atlantik(): fialová DVL v Severní Dakotě, tyrkysová DVL v Normandii, mezi nimi dvojšipka FAR APART. Trasa letu zatím není.",
+      "pause": 0.5
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Konec bloku, VÝZVA. Levý dolní roh prázdný.",
+      "diagram_generator": "mapa",
+      "diagram": "Táž mapa; animace: jantarová trasa proletí nejdřív fialovou, pak tyrkysovou DVL, každá se při průletu rozsvítí.",
+      "pause": 2.4,
+      "vyzva": true,
+      "anim": "animace"
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Schéma, ne mapa. Levý dolní roh prázdný (doznívá výzva).",
+      "diagram_generator": "seznamy",
+      "diagram": "Dlouhá jantarová čára přes celý obraz, uprostřed obdélník UK AIRSPACE; kousek čáry uvnitř se oddělí a sjede dolů. Nadpis ONE JOB. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Táž kompozice jako S15 na pixel.",
+      "diagram_generator": "seznamy",
+      "diagram": "Táž čára a obdélník, na hranicích dva body: IN a OUT (ocelově modré)."
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "RÝM poprvé, odtud až po S22 se hýbe jen hledáček. Výběr řádků ze skutečného plánu (NATS s. 80–81), assert: krátký ⊂ dlouhý a pořadí sedí. Obě DVL zatím BEZ barvy, divák je nemá najít dřív než S21.",
+      "diagram_generator": "seznamy",
+      "diagram": "seznamy(): vlevo SHORT LIST · AS FILED, vpravo LONG LIST · WITH EXTRA POINTS. Řádky zarovnané: LAS, DVL, PIGLA, …, APSOV, CPT, GWC, SITET, ETRAT, DVL, LGL, BOBSA. Na krátkém chybí CPT, SITET, ETRAT a druhé DVL = prázdná místa. Animace: napřed krátký, pak dlouhý a v něm přibudou další body.",
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Čára vodorovná = stejný bod. To je pravidlo, které S21 poruší.",
+      "diagram_generator": "seznamy",
+      "diagram": "seznamy(); animace: hledáček najde APSOV vpravo, vodorovná čára k APSOV vlevo, štítek IN s fajfkou.",
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Prázdné místo není chyba („That's allowed“), žádná červená.",
+      "diagram_generator": "seznamy",
+      "diagram": "seznamy(); IN zůstává. Hledáček na SITET vpravo, čára doleva končí v prázdném místě. Štítek OUT s otazníkem. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Jediná změna proti S19 je posun o řádek.",
+      "diagram_generator": "seznamy",
+      "diagram": "seznamy(); hledáček sjede o řádek níž na ETRAT, vlevo zase prázdno. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Šikmá čára je celý vtip scény, poprvé není vodorovná. Barvy DVL ještě ne, až S22.",
+      "diagram_generator": "seznamy",
+      "diagram": "seznamy(); hledáček na dolní DVL vpravo; vlevo se rozsvítí DVL, ale NAHOŘE, čára jde šikmo přes celý seznam. Animace.",
+      "vycet": 0.3,
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "LOOKING FOR u tyrkysové, FOUND u fialové; nesmí se prohodit.",
+      "diagram_generator": "seznamy",
+      "diagram": "Týž obraz jako S21, dolní DVL tyrkysová DEAUVILLE · FRANCE, horní fialová DEVILS LAKE · NORTH DAKOTA.",
+      "pause": 1.2
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Časy UTC z plánu (NATS s. 81): DVL 05:38, APSOV 11:32; assert OUT < IN a rozdíl 5 h 54 min. Popisek ACCORDING TO THE COMPUTER.",
+      "diagram_generator": "seznamy",
+      "diagram": "Časová osa podle plánu: vlevo OUT 05:38 (fialová), vpravo IN 11:32. Letadlo míří od IN k OUT, tedy pozpátku; mezi nimi ALMOST 6 HOURS. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Zpráva CAA 2.8 „not being credible“. Stroj není červený, ještě se rozhoduje.",
+      "diagram_generator": "rozvaha",
+      "diagram": "Stroj MAIN velký uprostřed, drží jantarový list, nad ním NOT CREDIBLE. Nic dalšího.",
+      "pause": 1.2
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "„You“ je stroj: divák stojí na levé straně. Řídící klidný.",
+      "diagram_generator": "rozvaha",
+      "diagram": "Jantarový list vlevo, šipka k obrazovce řídícího vpravo (postava se sluchátky zezadu u radaru). Na listu přeházené OUT před IN."
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "RÝM volby() poprvé. Karta po výkladu ztlumí, neškrtá se: byla to rozumná možnost.",
+      "diagram_generator": "rozvaha",
+      "diagram": "volby(): tři karty GUESS / SKIP / třetí zatím prázdná. GUESS svítí: na radaru řídícího letadlo kreslené plně JINDE než obrys skutečného.",
+      "pause": 0.6
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Stejný radar jako v S26, zmizela jen značka.",
+      "diagram_generator": "rozvaha",
+      "diagram": "volby(): GUESS ztlumená, SKIP svítí: na radaru prázdno, vedle letí jantarové letadlo, o kterém nikdo neví.",
+      "pause": 0.5
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "ARGUMENT PROVOZOVATELE (CAA 2.39), nesouhlas panelu je v S62. Otazníky, ne křížky.",
+      "diagram_generator": "rozvaha",
+      "diagram": "volby() ztlumené obě; dole řada listů přichází do stroje. Animace podle hlasu: otazník nejdřív u jantarového listu, pak na stroji („it's you“), pak u všech dalších INK listů.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Červená = stojí. Zastavení je správné rozhodnutí, žádný symbol chyby.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): MAIN zčervená, STOPPED, nad ním zvonek poplachu; třetí karta STOP se rozsvítí v řadě nahoře. BACKUP ztlumený. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Výhrada „as a direct result“ musí být i v obraze.",
+      "diagram_generator": "rozvaha",
+      "diagram": "Nadpis FAIL SAFE, pod ním radar se spořádanými letadly v bezpečných rozestupech. Štítek NO SAFETY INCIDENTS REPORTED AS A DIRECT RESULT.",
+      "pause": 1.2
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Krátká scéna, jediný pohyb.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): MAIN červený, proud listů se přehodí na BACKUP, ten se rozsvítí. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Program se ukáže až v S34, tady je záměrně zamlčený.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): kolem každého stroje vlastní místnost (obrys), vlastní přívod proudu; mezi nimi zeď. Popisky OWN ROOM, OWN POWER, OWN MACHINE.",
+      "pause": 0.4
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Požár je ILUSTRACE („if“), proto kouř čárkovaně a žádný plamen; červená by znamenala zastavený stroj.",
+      "diagram_generator": "dvojice",
+      "diagram": "Táž dvojice(): levá místnost vyšrafovaná kouřem (šedé vlnky), BACKUP za zdí běží dál.",
+      "pause": 0.5
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Hlavní pointa první půlky. Oba program() z jedné funkce, registr.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): do BACKUPu vjede tentýž jantarový list; v obou strojích se odkryje program() se stejnou mezerou na stejném místě, mezi nimi rovnítko SAME SOFTWARE. Animace.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Beat. Oproti S34 se změní jen barva pravého stroje.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): červené oba stroje.",
+      "pause": 2.4
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Poloha spočtená: PIGLA 07:12 → 58N070W 07:56 UTC, v 07:32 tedy 20/44 úseku = 56,1°N 75,7°W; vstup APSOV 11:32. assert. Skutečnou polohu zpráva neuvádí.",
+      "diagram_generator": "mapa",
+      "diagram": "mapa_atlantik() s jantarovou trasou, letadlo na východním břehu Hudsonova zálivu, před ním čárkovaný zbytek trasy a 4 HOURS k hranici UK. Popisek POSITION ACCORDING TO ITS PLAN. Animace: letadlo se sune o kousek dál.",
+      "pause": 1.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Tatáž mezera jako v S34, jen zblízka.",
+      "diagram_generator": "kod",
+      "diagram": "program() zvětšený na celou výšku, jedna mezera uprostřed (prázdné místo, čárkovaný rám). Nadpis A GAP, pod ním NOT A SURPRISE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Krok, který v kódu NIKDY nebyl = prázdné místo. assert 7 a 6. Počet kroků je schéma, proto bez číslic. Žádná postava programátora.",
+      "diagram_generator": "kod",
+      "diagram": "Vlevo dokument DESIGN se sedmi kroky, vpravo program se sedmi místy; šest čar vodorovně, sedmý krok vlevo svítí a vpravo proti němu NIC. Štítek NEVER MADE IT INTO THE CODE."
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Kontrola, která BYLA: plný tah.",
+      "diagram_generator": "kod",
+      "diagram": "EARLIER VERSIONS: list → stroj s mezerou → CHECK (plné síto) → postava u stolu A HUMAN. Animace: list propadne mezerou, zachytí ho síto a předá člověku.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Vybledlé = bylo a zmizelo (ne prázdné místo jako v S38). Na pixel S39.",
+      "diagram_generator": "kod",
+      "diagram": "Táž kompozice, štítek 2021; síto vybledlé a přeškrtnuté, cesta k člověku přerušená.",
+      "pause": 0.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "„Some of them even had duplicate codes“ musí být vidět. Listy INK, jantarový mezi nimi NENÍ.",
+      "diagram_generator": "kod",
+      "diagram": "Pás listů prochází strojem, za ním přibývají fajfky, počítadlo doběhne na 400,000+. Několik listů má dvojici stejných značek a projde taky. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "assert 1 500 × 10 000. Úplně vpravo jediný jantarový (nadsazený, proto popisek ONE MORE).",
+      "diagram_generator": "kod",
+      "diagram": "Osa OCTOBER 2018 → AUGUST 2023 a nad ní hustá plocha 1 500 listů, legenda 1 = 10,000 PLANS, nadpis 15 MILLION PLANS."
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Zatím bez popisků, ty dá S44. assert 6.",
+      "diagram_generator": "kod",
+      "diagram": "sest(): šest zhasnutých kontrolek v řadě, animace: postupně se rozsvítí všech šest, pod nimi AT ONCE.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Popisky = šest podmínek NATS s. 24–25. Hlas jmenuje jen čtyři (1, 2, 4, 5), proto ostatní dvě nesmí vypadat jako zapomenuté.",
+      "diagram_generator": "kod",
+      "diagram": "sest() s popisky: SAME CODE TWICE · ONE ON EACH SIDE OF THE UK · ONE CLOSE TO THE UK EXIT · FIRST ONE ON THE SHORT LIST · SECOND ONE MISSING FROM IT · REAL EXIT MISSING FROM IT; nad nimi zmenšené seznamy() ze S21. Animace: rozsvěcují se podle hlasu, dvě nevyslovené ztlumeně svítí celou dobu.",
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Zhasíná poslední (REAL EXIT), ale platí to pro kteroukoli: štítek ANY ONE.",
+      "diagram_generator": "kod",
+      "diagram": "sest(): jedna kontrolka zhasne, ostatních pět svítí, jantarový list projede strojem bez zastavení. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Konec bloku, VÝZVA. Levý dolní roh prázdný. Trasy ilustrační, bez popisků.",
+      "diagram_generator": "kod",
+      "diagram": "Svět protkaný stovkami tenkých tras, sotva jdou rozeznat. Bez čísla.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "RÝM osa() poprvé. Proužek v měřítku (20 s z 21 300 s), assert. Osa v horních dvou třetinách, levý dolní roh prázdný.",
+      "diagram_generator": "cas",
+      "diagram": "osa(): 08:32 až 14:27, úplně vlevo proužek 20 SECONDS (tenký jako vlas), zbytek ALMOST SIX HOURS."
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "assert 4 h = 08:32–12:32 v měřítku osy.",
+      "diagram_generator": "cas",
+      "diagram": "osa(); pod ní zásobník: čtyři bloky po hodině, plné listů. Popisek NEXT FOUR HOURS IN STORE, sahá do 12:32.",
+      "pause": 0.5
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Nejsou špatné, jen staré: blednutí, ne červená.",
+      "diagram_generator": "cas",
+      "diagram": "Táž kompozice; animace: listy v zásobníku postupně blednou (zastarávají), hodina po hodině.",
+      "anim": "animace"
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Na okamžik vypadá všechno v pořádku, zvrat je v S51.",
+      "diagram_generator": "fronta",
+      "diagram": "dvojice(): na obou strojích otočná šipka RESTART, červená zhasne a stroje naskočí.",
+      "pause": 0.4
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "RÝM pas() poprvé. Počet smyček je ilustrační, bez čísla.",
+      "diagram_generator": "fronta",
+      "diagram": "pas(): fronta listů vlevo, v čele jantarový, vpravo stroj. Animace ve smyčce: stroj naskočí, dostane list, zčervená, list se vrátí do čela fronty, znovu. Třikrát.",
+      "anim": "animace"
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Spodní fronta ztlumená, jen jantarový list svítí: tak ho neviděli. Názvy front podle CAA 2.23–2.24: pending queue se po spojení odešle sama, pause queue čeká na ruční uvolnění.",
+      "diagram_generator": "fronta",
+      "diagram": "pas() se dvěma frontami: horní PAUSE QUEUE (nové plány, stojí), spodní PENDING QUEUE s jantarovým listem v čele, ke stroji vede volně."
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Nejdřív krátká tečkovaná čára na dálku (REMOTE), která skončí, teprve pak auto. Žádná kritika techniky.",
+      "diagram_generator": "cas",
+      "diagram": "osa() nahoře; pod ní dům vlevo, budova vpravo a silnice; auto jede. Na silnici 1 H 30 MIN. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "assert 60 a 800 a stejná velikost dílku.",
+      "diagram_generator": "fronta",
+      "diagram": "Dvě pole listů ve stejném měřítku: BY HAND 60, BY COMPUTER 800 za hodinu. Animace: každé se plní ve své větě, obě stejně dlouho.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "assert 30 a rozestup 2 min. Netýká se letadel už ve vzduchu (factcheck).",
+      "diagram_generator": "cas",
+      "diagram": "Ciferník hodin 13:00–14:00 a po obvodu 30 letadel, tedy jedno po dvou minutách. Nadpis 30 FLIGHTS AN HOUR, THE WHOLE COUNTRY.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Bez jména a loga. Žádné „teprve“ ani vykřičník: jen čas.",
+      "diagram_generator": "cas",
+      "diagram": "osa() se značkou 12:39, telefon a od něj čára k neutrální budově THE COMPANY THAT BUILT IT.",
+      "pause": 0.5
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Na pixel S52, přibylo jen spojení. Odhad výrobce musí být označený.",
+      "diagram_generator": "fronta",
+      "diagram": "pas() se dvěma frontami jako S52, obě teď rozsvícené a spojení mezi nimi dokreslené. Štítek ABOUT 30 MINUTES, pod ním THE COMPANY'S ESTIMATE."
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Pointa je v té nevyřešené polovině.",
+      "diagram_generator": "fronta",
+      "diagram": "pas(): hledáček na jantarovém listu, WHICH s fajfkou, WHY s otazníkem.",
+      "pause": 0.5
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Tak to popisuje CAA 2.25. Obraz, který se vrátí v S62 a S69 (SET ASIDE).",
+      "diagram_generator": "fronta",
+      "diagram": "pas(): jantarový list se přesune z PENDING QUEUE stranou do PAUSE QUEUE a ostatní se rozjedou strojem. Animace.",
+      "vycet": 0.3,
+      "anim": "animace"
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Uzavírá oblouk ze S47.",
+      "diagram_generator": "cas",
+      "diagram": "osa() vyplněná celá, na konci 14:27; pod ní dvojice strojů zpátky bez červené.",
+      "pause": 1.2
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Ne fotka davu: snímky z toho dne pod volnou licencí nejsou a cizí dav by tvrdil, že jsou. 28. 8. 2023 je pondělí, assert.",
+      "diagram_generator": "cas",
+      "diagram": "Kalendář týdne MON 28 AUG až SUN 3 SEP; pondělí svítí, od něj slábnoucí pás přes týden do víkendu.",
+      "pause": 2.2
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "Druhá strana sporu ze S28. Přihrádka čárkovaně = příklad toho, co mohlo být, ne co se postavilo („for example“).",
+      "diagram_generator": "zaver",
+      "diagram": "Dokument INDEPENDENT REVIEW vlevo; vpravo stroj, vedle něj čárkovaná přihrádka SET ASIDE s jantarovým listem a ostatní listy projíždějí. Animace: list se vyjme z řady, po něm zůstane mezera a ostatní jedou dál.",
+      "anim": "animace"
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Na pixel S34 bez listu.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice() s odkrytým program(): táž mezera v obou, spojená vodorovnou čarou ONE GAP.",
+      "pause": 0.5
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Spravedlivá scéna: pro tohle záloha smysl má. Levý je ROZBITÝ, ne zastavený, tedy ztlumený a ne červený.",
+      "diagram_generator": "dvojice",
+      "diagram": "dvojice(): v levém stroji přetržený kabel a odpadlý díl (porucha), pravý běží. Nadpis BUILT FOR BROKEN HARDWARE.",
+      "pause": 0.4
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "Odtud po S69 horní polovina volná. Pole drží souřadnice do S67.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: dvě prázdná pole vedle sebe, nad nimi 1 a 2.",
+      "pause": 0.5
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Malá dvojice(), jediné místo, kde se smí pohnout. Oddělená od S66b kvůli pauze: vložená pauza roztrhla „break“ před k.",
+      "diagram_generator": "zaver",
+      "diagram": "Levé pole IT BREAKS: rozbitý stroj, vedle ztlumená kopie.",
+      "pause": 0.45,
+      "naveti": "There are two ways a machine can fail."
+    },
+    {
+      "id": "S66b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66b.png",
+      "note": "Táž kompozice jako S66, změní se jen kopie.",
+      "diagram_generator": "zaver",
+      "diagram": "Levé pole IT BREAKS: kopie naskočí, fajfka. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Ta samá malá dvojice jako vlevo, jiný vstup, jiný konec.",
+      "diagram_generator": "zaver",
+      "diagram": "Levé pole ztlumené; pravé IT DOESN'T UNDERSTAND: stroj a kopie, jantarový list přijde k oběma, oba zčervenají. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "VÝPLATA páteře: poprvé nejsou stejné. Čárkovaně a s otazníkem, protože „might“. Můstek k 209.",
+      "diagram_generator": "zaver",
+      "diagram": "Malá dvojice: vlevo MAIN s mezerou, vpravo stroj JINÉHO tvaru (šestiúhelník) s jinak členěným programem, ČÁRKOVANĚ. Štítek DIFFERENT?",
+      "pause": 2.4
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Otázka bez správné odpovědi: ani jedna nesmí svítit víc. Drží do konce pod závěrečnou obrazovkou.",
+      "diagram_generator": "zaver",
+      "diagram": "Dvě karty z volby(): STOP a SET ASIDE, obě stejně velké a stejně jasné. Pod nimi nic."
+    }
+  ]
+}
