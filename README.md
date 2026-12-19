@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (192)
+### Videos (194)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -208,3 +208,5 @@ Videos about questions that sound simple until you look closer.
 - [Why Do Christians Celebrate Christmas on Different Days?](https://theresmoretoit-channel.github.io/videos/why-do-christians-celebrate-christmas-on-different-days/)
 - [How Does the World Get 100 Million Christmas Trees?](https://theresmoretoit-channel.github.io/videos/how-does-the-world-get-100-million-christmas-trees/)
 - [How Do You Vaccinate a Wild Fox?](https://theresmoretoit-channel.github.io/videos/how-do-you-vaccinate-a-wild-fox/)
+- [How Did One Flight Plan Cripple Britain's Airspace?](https://theresmoretoit-channel.github.io/videos/how-did-one-flight-plan-cripple-britains-airspace/)
+- [What Does a Plane Do When Its Computers Disagree?](https://theresmoretoit-channel.github.io/videos/what-does-a-plane-do-when-its-computers-disagree/)

@@ -1,0 +1,906 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 207, resp. z 208, vznikne-li dřív: plna(), _skupinove, v_rohu_vyzvy, pod_zaverem, letadlo_bok, okno ve stylu Windows). PALETA z kotvy SDXL (grafit, ocel, uhel, jeden jantar): BG #0f1215, INK #e4e6e8, AMBER #e2a23f, MUTED #67717b, DIM #1b2127. 1) JANTAROVÁ (AKCENT) = o tomhle je teď řeč, NE „dobré“. 2) MODRÁ POUZITA #6db3e6 = VÝHRADNĚ hodnota, kterou letadlo právě POUŽÍVÁ. Není to „správná“: v S49 a S62 ukazuje nesmysl a o to v tom videu jde. 3) KORÁLOVÁ VADNE #dd6a55 = VÝHRADNĚ chybný údaj a čidlo nebo jednotka, která ho posílá. Na lidech, výrobci ani dokumentech nikdy. 4) TŘI STAVY ČIDLA se nesmí plést: pracuje (INK, plné), křičí (korálové, plné), VYŘAZENÉ (ztlumený obrys, přerušený drát, štítek DROPPED). 5) ČÁRKOVANĚ = nestalo se / příklad (S16, S41, obraz v hlavě počítače v S63). PLNĚ = doložené. 6) BEZ JMEN: aerolinka ani číslo letu se v obraze neobjeví, letadla bez loga. Typy letadel ano. Typy procesorů (80486 apod.) do obrazu NEPSAT, jsou jen z přednášky. 7) Čísla jen z factcheck.md nebo ze zpráv ATSB, data assertem. PÁTEŘ trojice(): tři vstupy 1 / 2 / 3 na pevných x, každý se svislým jezdcem na společné stupnici, a vodorovná MODRÁ čára přes hodnotu, která se používá. Jedna funkce, registr invariantů. Výskyty S07–S12, S14, S17, S18, S46–S51, S56, zmenšená S81 a S82 (jediné místo, kde se smí pohnout). POZOR: prostřední HODNOTA nesmí být pořád prostřední SLOUPEC, jinak divák pochopí, že se bere počítač uprostřed. RÝM sestice(): jednotka se šesti akcelerometry 1–6 v řadě a vpravo karta MAINTENANCE COMPUTER, S22–S32 a S78. RÝM pasmo(): úhel v čase se stejným měřítkem, okno 1,2 s, S52–S54, S57–S62, S79, S80. RÝM rychlomer(): svislá páska rychlosti se dvěma mezemi, S01, S03–S05. VÝPLATA: modrá čára, která osm minut znamenala „to, čemu letadlo věří“, v S62 vyskočí na 26° a v S82 zůstane bez sloupce. VÝZVA k odběru za S20 (~2:15) a za S76 (~8:50): S20, S21, S76, S77 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S81–S83 kreslí jen pod ZAVER_Y, horní polovina volná. Volba videa: 208, vyjde-li dřív, jinak 153. | První scéna nese myšlenku: přístroj, který má mít mezi „moc rychle“ a „moc pomalu“ místo. V S03 ho mít nebude. Žádné SDXL. Meze jsou INK šrafa, ne korálová: samy o sobě nejsou chyba.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo letadlo bokem stoupá od pobřeží (popisky PERTH, BOEING 777, 2005), vpravo velká svislá páska rychlosti rychlomer(): ukazatel uprostřed, nahoře šrafované pásmo TOO FAST, dole TOO SLOW, mezi nimi široká volná mezera. Animace: letadlo stoupá, páska se jemně chvěje.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S02.png",
+      "note": "Kokpit 777-200ER, Bill Abbott, CC BY-SA 2.0 (atribuce!). VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. Skutečné obrazovky před kresleným přístrojem v S03. Není to letadlo z příběhu, nikde to netvrdit. Nájezd, protože míříme na displej.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Boeing 777-200ER cockpit.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 85,
+          "vignette": false
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Meze se přibližují, NEDOTKNOU se: hlas říká „almost“ a zpráva „approaching … simultaneously“. Ukazatel sám stojí, rychlost se v tu chvíli nemění.",
+      "diagram_generator": "uvod",
+      "diagram": "rychlomer() přes střed obrazu, zvětšený nesmí být: stejné souřadnice jako S01. Animace: obě šrafovaná pásma se sunou k ukazateli, až mezi nimi nezbude skoro nic; ukazatel sevřený mezi TOO FAST a TOO SLOW.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Hodnoty MH tab. 3: 36 571 ft v 17:03:11, 41 480 ft v 17:03:54. Svislé měřítko přehnané, popisek NOT TO SCALE. Na páku nikdo nesahá: žádná ruka v obraze.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo letadlo bokem, nos se zvedá na 17,6°, za ním skutečná křivka výšky: 36,600 FT → 41,500 FT za 43 s. Páska vpravo zůstává sevřená. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "assert 270 − 158 = 112 > 100. Ukazatel klesá směrem k TOO SLOW, nahoře se uvolnilo.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž kompozice; ukazatel na pásce sjíždí z 270 na 158, vedle −112 KNOTS. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Tři šipky = tři osy, ve všech třech byla zrychlení chybná. Poloha skříňky: pod přední částí kabiny (schéma). Stojící letadlo je pointa: pohyb je jen v té skříňce.",
+      "diagram_generator": "uvod",
+      "diagram": "Letadlo bokem, křídlo a motor dostanou fajfku, pak se v břiše za kokpitem rozsvítí jedna skříňka a z ní do tří směrů vystřelí korálové šipky pohybu; letadlo se přitom nehne. Animace.",
+      "vycet": 0.3,
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Hlavní otázka. Tady se zavádí páteř; modrá čára chybí schválně, dosadí ji S08.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice() POPRVÉ: tři vstupy 1 / 2 / 3, jezdci v různých výškách, modrá čára chybí a místo ní otazník.",
+      "pause": 2.2
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Prostřední hodnota je záměrně v KRAJNÍM sloupci (assert index mediánu ≠ 1). Popisek modré čáry USED zavést tady.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice(); animace: modrá čára přijede shora a zastaví se na prostřední HODNOTĚ, která je ve sloupci 1. Štítky HIGHEST, MIDDLE, LOWEST u jezdců. Nahoře BOEING 777.",
+      "anim": "animace"
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Čísla jsou náš příklad („Say“): nahoře malé EXAMPLE. Třetí zatím NENÍ korálový, divák to teprve zjistí.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice() se stupnicí HEIGHT ABOVE THE GROUND: 200 FT, 200 FT, 500 FT. Animace: jezdci vyjedou jeden po druhém podle hlasu.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "assert (200+200+500)/3 = 300. Čára visí v prázdnu, to je celý argument.",
+      "diagram_generator": "trojice",
+      "diagram": "Táž trojice(); modrá čára na 300 FT, kde není žádný jezdec. Štítek AVERAGE, u čáry NOBODY MEASURED THIS.",
+      "pause": 0.6
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "assert medián (200, 200, 5000) = 200. Nehybná modrá je pointa, žádné cuknutí.",
+      "diagram_generator": "trojice",
+      "diagram": "Táž trojice(); animace: čára spadne na 200 FT (MIDDLE), třetí jezdec zkorálovatí a odletí nahoru mimo stupnici s popiskem 5,000. Modrá čára se ani nehne.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Druhé použití je stejný princip na jiné věci. Skříně se jmenují LEFT / CENTER / RIGHT až v S13.",
+      "diagram_generator": "trojice",
+      "diagram": "Dvě zmenšené sady pod sebou: nahoře HEIGHT ABOVE THE GROUND (tři vstupy, modrá přes prostřední hodnotu), dole MAIN FLIGHT COMPUTERS (tři skříně, mezi nimi čáry každá s každou).",
+      "pause": 0.6
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Vítěz je RIGHT, ne CENTER (assert). Rozdíly malé a bez korálové: nikdo tu není pokažený.",
+      "diagram_generator": "pocitace",
+      "diagram": "tri_skrine(): tři počítače LEFT, CENTER, RIGHT, každý vypočítá svůj povel (tři mírně různé polohy kormidla), porovnají se a prostřední HODNOTA, tentokrát z RIGHT, jde modře do kormidla. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Hlasování projde jednomyslně a špatně. První místo, kde modrá leží na korálové; rým pro S62.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice(): všichni tři jezdci ve stejné výšce, koráloví, modrá čára přes ně. Vedle slabý obrys skutečné hodnoty jinde, popisek REAL VALUE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "assert 3 × 3 = 9 a stejná trojice tvarů ve všech skříních. Bez názvů typů. Tvar, ne barva: barvy už význam mají.",
+      "diagram_generator": "pocitace",
+      "diagram": "tri_skrine() na pixel jako S13; animace: skříně se otevřou a v každé jsou tři čipy tří různých tvarů (čtverec, šestiúhelník, kosočtverec), v každé skříni tatáž trojice. Nadpis 3 KINDS OF PROCESSOR.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Nezaměnit s „různými pravidly“: list je JEDEN. Prasklina čárkovaně, je to hypotetická vada. List se vrátí v S75.",
+      "diagram_generator": "pocitace",
+      "diagram": "Nahoře jeden list SAME RULES, od něj tři čáry ke třem čipům různých tvarů. Jeden čip má čárkovanou korálovou prasklinu, ostatní dva běží dál.",
+      "pause": 1.2
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Se dvěma hodnotami medián neexistuje. Žádný z obou nesmí být korálový: nevíme, který je špatně.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice(): sloupec 3 vyřazený (ztlumený, DROPPED), jezdci 1 a 2 v různých výškách, modrá čára mezi nimi bloudí a nenajde, kde stát. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Platí jen pro výšku nad zemí, proto nadpis. Prázdno je správná odpověď, žádný vykřičník.",
+      "diagram_generator": "trojice",
+      "diagram": "Táž trojice(); všechny tři sloupce ztlumené, modrá čára zmizela, na jejím místě NO HEIGHT. Nadpis HEIGHT ABOVE THE GROUND.",
+      "pause": 1.0
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Shrnutí bloku. Trojkrokový tvar se vrátí v S81.",
+      "diagram_generator": "trojice",
+      "diagram": "Tři kroky vedle sebe s malými ikonami z trojice(): ASK THREE, TAKE THE MIDDLE, DROP THE WRONG ONE."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Konec bloku, VÝZVA. Levý dolní roh prázdný. Bez aerolinek a čísel letů. Karty se vrátí v S77.",
+      "diagram_generator": "lety",
+      "diagram": "Dvě karty vedle sebe: BOEING 777 · 2005 a AIRBUS A330 · 2008, každá se siluetou letadla. Nad nimi TWO FLIGHTS.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Krátká scéna, návrat. Levý dolní roh prázdný (doznívá výzva).",
+      "diagram_generator": "senzory",
+      "diagram": "Velké letadlo bokem, 777, v přídi pod podlahou obrys té skříňky ze S06, jantarově. Nadpis BOEING 777 · 2005.",
+      "pause": 0.5
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "RÝM poprvé. Levý dolní roh prázdný (dobíhá výzva). Řada je schéma, ne skutečné uspořádání. Nadpis 6 ACCELERATION SENSORS, v hlase se slovo accelerometer neříká.",
+      "diagram_generator": "senzory",
+      "diagram": "Nájezd do skříňky ze S21, uvnitř sestice(): šest čidel 1–6 v řadě, všechna napojená na společný výstup OUT s modrým ukazatelem. Animace: čidla se rozsvítí jedno po druhém, pak jedno zkusmo zhasne a ukazatel OUT se nepohne.",
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Doloženo: č. 5 dávalo VYSOKÉ hodnoty, většina poruch dává nulu. Trvale vysoko, ne kmitání.",
+      "diagram_generator": "senzory",
+      "diagram": "sestice(), štítek JUNE 2001. Animace: vedle malý vzor „obvyklá porucha“ = sloupec spadne na nulu a ztichne; pak čidlo 5 zkorálovatí a jeho sloupec vyletí na maximum a zůstane tam.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Jsou to DVĚ místa: co ví jednotka (štítek u čidla) a co je zapsané jinde (karta). Na tom stojí S26–S27.",
+      "diagram_generator": "senzory",
+      "diagram": "sestice(); animace: drát čidla 5 se přeruší, štítek DROPPED, a vpravo na kartu MAINTENANCE COMPUTER se zapíše řádek SENSOR 5 FAILED.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Provoz s jednou poruchou byl povolený, žádná výčitka údržbě ani aerolince.",
+      "diagram_generator": "senzory",
+      "diagram": "sestice() jako na konci S24, pod ní pět plných a jedno vyřazené: 5 OF 6. Nad ní malé letadlo letí dál.",
+      "pause": 0.4
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Zmizí jen ŠTÍTEK (paměť jednotky). Drát čidla 5 zůstává přerušený a OUT v klidu: po ty čtyři roky se jeho údaje nepoužívaly, dovnitř se dostalo až v S31 (MH s. 8–9).",
+      "diagram_generator": "senzory",
+      "diagram": "sestice(); animace: vypínač OFF / ON, jednotka zhasne a naskočí, a štítek DROPPED u čidla 5 po startu chybí. Karta vpravo zůstává.",
+      "pause": 0.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Poznámka EXISTUJE, jen ji program při startu nečte. Karta jantarově, není vadná.",
+      "diagram_generator": "senzory",
+      "diagram": "Táž sestice(); od jednotky ke kartě vede čárkovaná cesta, která končí v půlce s otazníkem. Na kartě pořád SENSOR 5 FAILED. Štítek NEVER CHECKED."
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "assert 13. 6. 2001 → 1. 8. 2005 = 4,1 roku. Počet startů je ilustrační, bez čísla. Nikdo si nevšiml CHYBY V PROGRAMU, ne poruchy čidla (factcheck).",
+      "diagram_generator": "senzory",
+      "diagram": "Časová osa 2001–2005, pod ní řada vypnutí a zapnutí, všude tatáž nevyužitá karta. Nadpis 4 YEARS.",
+      "pause": 1.2
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Nejvyšší napětí prvního příběhu, nic jiného se nehýbe.",
+      "diagram_generator": "senzory",
+      "diagram": "sestice(), štítek 1 AUGUST 2005; animace: čidlo 6 zkorálovatí, jeho sloupec vyskočí.",
+      "anim": "animace"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Jednotka udělala přesně to, co měla. Okamžik klidu před S31.",
+      "diagram_generator": "senzory",
+      "diagram": "Táž sestice(); drát čidla 6 se přeruší, štítek DROPPED. Modrý ukazatel OUT stojí v klidu.",
+      "pause": 0.4
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Krátká scéna, jediný pohyb. OUT zůstává MODRÝ, jen ukazuje nesmysl (konvence 2, stejně jako S49 a S62): modrá = co letadlo používá. Dovětek kvůli zvuku: bez něj Kokoro za „in“ dořeklo sykavku (70 ms, 1,82–1,90 s).",
+      "diagram_generator": "senzory",
+      "diagram": "Táž sestice(); animace: drát čidla 5 se ZNOVU SPOJÍ, korálová poteče po vodiči k výstupu a modrý ukazatel OUT, který byl osm scén v klidu, vyletí nahoru.",
+      "pause": 1.2,
+      "anim": "animace",
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Konec bloku. TRUSTED AGAIN je slovo, které se vrátí v S79 a v S82.",
+      "diagram_generator": "senzory",
+      "diagram": "Dvě čidla zvětšená vedle sebe: 6 · DROPPED a 5 · TRUSTED AGAIN; nad nimi karta MAINTENANCE COMPUTER s řádkem SENSOR 5 FAILED, kterou nikdo nečetl.",
+      "pause": 2.2
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Řízení letového provozu jim pomáhalo OVĚŘIT, ne navádět. Rychlost vůči zemi, ne vzdušná. Žádné tváře.",
+      "diagram_generator": "lety",
+      "diagram": "Letadlo bokem se sklápí zpátky dolů, autopilot ukazatel OFF. Vpravo věž s radarem posílá dva údaje: HEIGHT, SPEED OVER THE GROUND. Animace: letadlo srovná, údaje přiletí.",
+      "anim": "animace"
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Trasa schematická. Autotah zůstal připravený (factcheck), „BY HAND“ je o řízení, jako v hlase.",
+      "diagram_generator": "lety",
+      "diagram": "Mapka pobřeží u Perthu, trasa tam a zpátky, popisek BY HAND. Letadlo stojí na dráze.",
+      "pause": 1.0
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Přechod k třetímu hráči, který zatím nebyl vidět.",
+      "diagram_generator": "kontrola",
+      "diagram": "Skutečná křivka stoupání ze S04, zmenšená a ztlumená, a u ní malá skříňka s otazníkem.",
+      "pause": 0.9
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Pořadí zleva doprava: čidla → kontrola → počítač řízení. Kontrola je UVNITŘ hlavních počítačů, brána proto leží na jejich hraně.",
+      "diagram_generator": "kontrola",
+      "diagram": "cesta(): vlevo JEDNOTKA (z ní korálová), vpravo HLAVNÍ POČÍTAČE, mezi nimi se zasune brána ONE MORE CHECK. Štítek YEARS EARLIER. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Druhá jednotka je SAARU, v obraze ji nejmenovat. Nekreslit tři vstupy, zpráva mluví o srovnání dvou a mezení výstupu.",
+      "diagram_generator": "kontrola",
+      "diagram": "cesta(); do brány vedou dva vstupy: UNIT A SECOND, INDEPENDENT UNIT; z brány ven modrá A MIDDLE VALUE.",
+      "pause": 0.5
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Srazí, NEZASTAVÍ: letadlo přesto stoupalo (S41). Výstup menší, ne nulový.",
+      "diagram_generator": "kontrola",
+      "diagram": "Táž cesta(); animace: z první jednotky přijde korálový nesmysl, brána ho srazí na mírnou hodnotu.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Zpráva: „could not occur“, „no longer necessary“. Žádná ironie v obraze, analýza byla poctivá.",
+      "diagram_generator": "kontrola",
+      "diagram": "Táž cesta(); na bránu přiletí list ANALYSIS AND TESTS se závěrem CANNOT HAPPEN, brána se ztlumí a dostane štítek NOT NEEDED.",
+      "pause": 0.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Nejsilnější věta první půlky. Nic nepřidávat, jen změna jasu brány.",
+      "diagram_generator": "kontrola",
+      "diagram": "Táž cesta() na pixel; štítek NOT NEEDED zůstal, ale brána pořád stojí a svítí jantarově.",
+      "pause": 1.6
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Čárkovaná nesmí mít čísla ani konec: jak zlé by to bylo, zpráva neříká. Konec prvního letu.",
+      "diagram_generator": "kontrola",
+      "diagram": "Skutečná křivka stoupání plně, nad ní čárkovaně strmější „bez kontroly“. Popisek MORE SEVERE, u skutečné WHAT HAPPENED.",
+      "pause": 2.4
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Poloha nehody 154 km západně od Learmonthu (QF s. 3, obr. 2). Pobřeží z Natural Earth 50m, ne 110m. Cíl ani aerolinku nepsat. Táž mapa se vrátí v S73.",
+      "diagram_generator": "lety",
+      "diagram": "mapa_zapad(): západní Austrálie a Indický oceán, trasa od severu k jihu, letadlo nad mořem; popisky AIRBUS A330 · 2008, 37,000 FT. Animace: letadlo se sune po trase.",
+      "anim": "animace"
+    },
+    {
+      "id": "S43",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Čidlo úhlu náběhu na boku letadla, autor Dtom, volné dílo. VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. A330 má stejný typ lopatky s červeným kroužkem (QF obr. 14); tohle je jiné letadlo, v popisku netvrdit A330. Výřez (crop_y 0.68) je spočítaný tak, aby se vešla celá lopatka i nápis DO NOT TOUCH; proto i static, nájezd by ho uřízl.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Angle of attack indicator 1.jpg",
+        "pick": 0,
+        "grade": {
+          "crop_y": 0.68,
+          "saturation": 85,
+          "vignette": false
+        }
+      },
+      "pause": 0.4
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Úhel mezi PROUDEM a křídlem, ne mezi letadlem a zemí. Bez konkrétního čísla pádového úhlu, zpráva ho neuvádí.",
+      "diagram_generator": "uhel",
+      "diagram": "profil(): řez křídlem a proudnice. Animace: úhel roste od 2° výš, proudnice se na horní straně odtrhnou a křídlo přestane nést; nadpis STALL. Před náběžnou hranou vyznačený úhel mezi proudem a křídlem.",
+      "pause": 0.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Tohle je správná funkce, žádná korálová. V S63 udělá totéž z nesprávného důvodu, kompozice musí být stejná.",
+      "diagram_generator": "uhel",
+      "diagram": "Letadlo bokem s příliš velkým úhlem, počítač (tři skříně) pošle povel a nos jde SÁM dolů. Štítek BY THEMSELVES. Animace.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Táž páteř jako u 777. Divák má říct „tak vezmou prostřední“.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice(), tentokrát z lopatek 1 / 2 / 3 přes tři jednotky, stupnice ANGLE; čárkovaně naznačená modrá na prostřední hodnotě a u ní otazník.",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Škrtat přes text_skrtnuty(). Neznamená to, že Airbus většinu ignoroval, důvod přijde hned.",
+      "diagram_generator": "trojice",
+      "diagram": "Táž trojice(); vedle seznam: MOST VALUES · MIDDLE s fajfkou, THIS ANGLE · MIDDLE přeškrtnuté.",
+      "pause": 1.0
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Poloha podle QF obr. 13: 2 nad 3, obě na pravém boku; v pohledu shora proto 3 hned vedle 2. VLEVO/VPRAVO z pohledu letadla, příď nahoře, takže 1 je v obraze vlevo. Čidla se natáčejí svisle, shora výchylka vidět není, proto jen barva.",
+      "diagram_generator": "trojice",
+      "diagram": "Příď letadla shora: lopatka 1 vlevo, 2 a 3 vpravo u sebe. Animace: proud vzduchu se stočí ze strany, čidla 2 a 3 zkorálovatí; vpravo trojice() ukáže, že se spletla stejně.",
+      "anim": "animace"
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Sesterské letadlo = A340. Vyřazena byla jednotka 1, ta SPRÁVNÁ. Většina vyhrála a neměla pravdu; hodnoty bez čísel.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice(), štítek SISTER PLANE · TEST FLIGHT · 1991: 2 a 3 korálové a u sebe, 1 INK na skutečné hodnotě. Animace: modrá čára si sedne na korálovou dvojici a sloupec 1 dostane DROPPED.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Beat. Důvod, proč tu medián nestačil.",
+      "diagram_generator": "trojice",
+      "diagram": "Konec S49 zastavený, přes celou šířku 2 AGAINST 1 a u skutečné hodnoty RIGHT."
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "assert modrá = (a1 + a2)/2. Trojka se do průměru nepočítá, dokud není jedna z dvojice vyřazená.",
+      "diagram_generator": "trojice",
+      "diagram": "trojice(); modrá čára leží v průměru 1 a 2 (AVERAGE OF 1 AND 2), sloupec 3 jen hlídá, tenké spojnice všech tří COMPARE ALL THREE.",
+      "pause": 0.8
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Měřítko se odtud po S62 nemění (registr). Modrá = držená poslední dobrá hodnota.",
+      "diagram_generator": "pasmo",
+      "diagram": "pasmo() POPRVÉ: svisle úhel 0–60°, vodorovně čas. Korálová čára jednotky 1 vyskočí, modrá se nehne a pod ní se otevře okno HOLD 1.2 SECONDS. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "assert vyřazení v 1,0 s < konec okna 1,2 s. FOR THE REST OF THE FLIGHT.",
+      "diagram_generator": "pasmo",
+      "diagram": "Táž pasmo(); korálová zůstává nahoře déle než 1 s, v čase 1,0 s značka a jednotka 1 DROPPED; modrá pokračuje rovně.",
+      "pause": 0.5
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Konec bloku o pravidlu. Značka LOOK AGAIN je místo, kam v S61 padne druhá špička, musí být na stejném x.",
+      "diagram_generator": "pasmo",
+      "diagram": "Táž pasmo(); krátká korálová špička uvnitř okna zmizí, na konci okna (1,2 s) značka LOOK AGAIN a modrá plynule pokračuje. Animace.",
+      "pause": 2.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "assert 15,8 roku. Začátek = certifikace A340, sesterského typu se stejným pravidlem.",
+      "diagram_generator": "lety",
+      "diagram": "Osa od DEC 1992 po OCT 2008, nad ní souvislý pás ALMOST 16 YEARS, vpravo na konci den nehody jantarově.",
+      "pause": 1.0
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "assert vadná je jen 1. Stejná jednotka jako na pasmo().",
+      "diagram_generator": "trojice",
+      "diagram": "trojice() z jednotek; jednotka 1 korálová a její jezdec krátce vyskakuje, 2 a 3 klidné. Animace.",
+      "anim": "animace"
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Druhá špička začne až PO konci prvního okna a otevře vlastní (QF 2.1.6). Kdyby padla na konec, je to S61.",
+      "diagram_generator": "pasmo",
+      "diagram": "pasmo() roztažená v čase NENÍ: totéž měřítko, dvě po sobě jdoucí okna, v každém jedna špička hned na začátku; modrá rovná. U každé IGNORED. Animace.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "assert 1 proti 16 za sekundu. Štítek SIMULATION zůstává v rohu S59–S62 (vpravo nahoře ho má draft, dát ho vlevo nahoru).",
+      "diagram_generator": "pasmo",
+      "diagram": "Nahoře záznam zapisovače: tečka jednou za sekundu, mezi nimi prázdno. Dole totéž z jednotky: 16 hodnot za sekundu. Štítek NEXT: FROM SIMULATIONS."
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "assert délka špičky < 1,0 s. Skutečná délka první špičky se neví, jen že byla kratší než sekunda, proto bez čísla.",
+      "diagram_generator": "pasmo",
+      "diagram": "pasmo() se štítkem SIMULATION; korálová špička kratší než 1 s, otevře se okno HOLD, modrá drží. Animace: čas běží a v půlce okna se zpomalí.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "assert x značky = x ze S54. Zastavený dech.",
+      "diagram_generator": "pasmo",
+      "diagram": "Táž pasmo(); ukazatel času dojede na konec okna, svítí LOOK AGAIN. Korálová je dole, ještě se nic nestalo.",
+      "pause": 1.0
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Druhá špička musí značku PŘEKRÝVAT: začne těsně před koncem okna a je tam ještě po něm (QF s. 74). Nic víc se nezmění.",
+      "diagram_generator": "pasmo",
+      "diagram": "Táž pasmo(); přesně na značce LOOK AGAIN stojí druhá korálová špička.",
+      "pause": 1.2
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "VÝPLATA modré. assert round((50,6 + 2,3)/2) = 26. Skutečný úhel zůstává INK na 2°. Po špičce modrá klesá pomalu (omezení rychlosti), ne skokem.",
+      "diagram_generator": "pasmo",
+      "diagram": "Táž pasmo() s hodnotami: UNIT 1 50°, UNIT 2 2°, modrá vyskočí na 26°. Animace: modrá, která osm scén ležela rovně, skočí nahoru.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "assert úhly 2,3 a 26. Dolů jde SKUTEČNÉ letadlo. Počítače udělaly, co měly, korálová jen na čárkovaném obrazu.",
+      "diagram_generator": "uhel",
+      "diagram": "Kompozice S45 na pixel: skutečné letadlo vodorovně (2°), přes něj ČÁRKOVANĚ letadlo tak, jak ho vidí počítače (26°, nos vysoko), popisky REAL a WHAT THE COMPUTERS SAW. Animace: počítače sklopí nos tomu skutečnému.",
+      "pause": 0.9,
+      "anim": "animace"
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Postranní páka A330, ne volant. Zpráva: asi 2 s bez odezvy (QF 1.1.3). Ruka ano, tvář ne.",
+      "diagram_generator": "lety",
+      "diagram": "Páka tažená dozadu, vedle výškovka, která se nehne, a stopky 2 SECONDS. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "PROČ se 2 s nic nedělo (uživatel 2026-12-19: nebylo to jasné): hodnota po špičce klesala postupně a asi 1,8 s držela ochranu (QF 2.2.1). Modrý nápis = co počítače právě používají, bez čísla, protože klesalo. Autopilot vypnutý je jen v obraze.",
+      "diagram_generator": "lety",
+      "diagram": "retez(): STICK → COMPUTERS → CONTROLS; nad první šipkou NOSE UP, nad druhou jantarově NOSE DOWN, nad počítači modře ANGLE STILL TOO HIGH; stranou zhasnutý AUTOPILOT · OFF.",
+      "pause": 0.7
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "assert 690 < 700. Svislé měřítko přehnané, popisek NOT TO SCALE. Hlas říká „less than seven hundred“, v obraze LESS THAN 700 FT.",
+      "diagram_generator": "lety",
+      "diagram": "vyska(): skutečný průběh výšky od 37,000 FT, pokles o 690 FT za 23 s a návrat. Letadlo jede po křivce. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S67",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Rozepnutý pás na prázdném sedadle, Christopher Doyle, CC BY-SA 2.0 (atribuce!). VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. Střízlivě: žádní zranění, žádný poškozený strop. Jiné letadlo (A319), netvrdit opak. Bez pohybu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Aircraft Seatbelt.jpg",
+        "pick": 0,
+        "grade": {
+          "saturation": 55,
+          "vignette": false
+        }
+      },
+      "pause": 1.6
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "assert 690 a 400 ft ve stejném měřítku, rozestup 161 s < 180 s.",
+      "diagram_generator": "lety",
+      "diagram": "vyska() na delší ose: první pokles, po 2 min 41 s druhý a mělčí. Animace: dokreslí se druhý.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Krátká scéna, jen nasměruje pohled.",
+      "diagram_generator": "pocitace",
+      "diagram": "tri_skrine() A330, jedna se vysune dopředu a jantarově svítí. ONE MORE THING.",
+      "pause": 0.5
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "ŽÁDNÁ polovina není korálová: rozešly se proto, že čtou čidla v mírně jiný okamžik (factcheck), ne že by jedna poznala chybu.",
+      "diagram_generator": "pocitace",
+      "diagram": "pulky(): jeden počítač rozdělený na dvě poloviny, v obou tentýž příklad; mezi nimi = , které se změní na ≠. Animace.",
+      "pause": 0.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "„Some“, ne všechny. Odborný název (alternate law) nepsat. Není to porucha, žádná korálová.",
+      "diagram_generator": "pocitace",
+      "diagram": "Schod dolů: nahoře ALL PROTECTIONS, dole SOME SWITCHED OFF; letadlo letí dál na obou úrovních.",
+      "pause": 0.4
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "note": "Nikdy ne až na konec: letadlo pořád něco dělá („less by itself“).",
+      "diagram_generator": "zaver",
+      "diagram": "Vodorovná páka rozdělená mezi PLANE a PILOTS; dělítko se posune k pilotům. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "note": "Tvar trasy podle QF obr. 2: pokles k jihu, oblouk na východ, kroužení, přistání. Popisek NEAREST SUITABLE AIRPORT.",
+      "diagram_generator": "lety",
+      "diagram": "mapa_zapad() ze S42: dokreslená trasa s obratem a přistáním LEARMONTH, BY HAND.",
+      "pause": 1.4
+    },
+    {
+      "id": "S74",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S74.png",
+      "note": "assert 280 × 100 000 = 28 mil. „More than“ → MORE THAN 28 MILLION. Známý případ, ne „jediný“.",
+      "diagram_generator": "zaver",
+      "diagram": "Pole 280 teček, legenda 1 DOT = 100,000 HOURS, nadpis 28 MILLION HOURS; jediná tečka jantarová, ONE KNOWN CASE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S75",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S75.png",
+      "note": "List je stejný tvar jako v S16. Týmy jako skupinky postav bez tváří, stejně velké.",
+      "diagram_generator": "pocitace",
+      "diagram": "pulky() ze S70; nad každou polovinou jiný tým (TEAM A, TEAM B), nad oběma JEDEN list THE SAME SPECIFICATION.",
+      "pause": 0.6
+    },
+    {
+      "id": "S76",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S76.png",
+      "note": "Pointa druhé půlky. Mezera = prázdné místo, ne korálová: nikdo nenapsal nic špatně. Příbuzné s program() z 208. VÝZVA: levý dolní roh prázdný.",
+      "diagram_generator": "pocitace",
+      "diagram": "Táž kompozice; v listu je prázdná mezera a šipky ji přenesou do obou polovin na totéž místo. Animace.",
+      "pause": 2.4,
+      "vyzva": true,
+      "anim": "animace"
+    },
+    {
+      "id": "S77",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S77.png",
+      "note": "Levý dolní roh prázdný (doznívá výzva).",
+      "diagram_generator": "lety",
+      "diagram": "Dvě karty ze S20 na pixel, mezi nimi ≠.",
+      "pause": 0.6
+    },
+    {
+      "id": "S78",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S78.png",
+      "note": "Na souřadnicích S31.",
+      "diagram_generator": "senzory",
+      "diagram": "Karta 777 nahoře malá; sestice() s čidlem 5 korálovým a připojeným, vedle nepřečtená karta. Štítek FORGOT.",
+      "pause": 0.6
+    },
+    {
+      "id": "S79",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S79.png",
+      "note": "Souřadnice okna jako S62. TRUSTED AGAIN = totéž slovo jako S32.",
+      "diagram_generator": "pasmo",
+      "diagram": "Karta A330 nahoře malá; pasmo(): řada špiček IGNORED, IGNORED, pak okno a na značce LOOK AGAIN TRUSTED AGAIN. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S80",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S80.png",
+      "note": "777: verze -08 „to remove the latent software failure“ (MH, Safety action); JAK to opravili, zpráva neříká, proto jen SOFTWARE FIXED. A330: nový algoritmus bez 1,2 s, vyřazení do konce letu.",
+      "diagram_generator": "pasmo",
+      "diagram": "Dvě karty s fajfkou: 777 · SOFTWARE FIXED, A330 · pasmo() bez okna HOLD, kolísavá jednotka rovnou DROPPED.",
+      "pause": 2.2
+    },
+    {
+      "id": "S81",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S81.png",
+      "note": "Odtud po konec horní polovina volná. Proti S19 se změnil druhý a třetí krok, rozvržení stejné.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: tři kroky jako v S19, ale jiné: COMPARE, WORK OUT WHAT TO TRUST, LEAVE MORE TO THE PILOTS.",
+      "pause": 1.4
+    },
+    {
+      "id": "S82",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82.png",
+      "note": "VÝPLATA páteře: neshoda je vidět hned, rozhodnutí ne. Žádný jezdec není korálový.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: zmenšená trojice(), tři jezdci v různých výškách, modrá čára odpojená vedle nich s otazníkem. Animace: čára sjede k jednomu, odpojí se, vrátí se.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S82b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82b.png",
+      "note": "Ozvěna S74: tytéž tečky (280 × 100 000 h), jedna pod lupou. Přání uživatele 2026-12-19.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: pole teček, jedna jantarová pod lupou.",
+      "pause": 0.4
+    },
+    {
+      "id": "S82c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S82c.png",
+      "note": "Vtip: „production“ je letící letadlo. Nic korálového.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: PRODUCTION = letadlo ve vzduchu s rozsvícenými okny.",
+      "pause": 2.0
+    },
+    {
+      "id": "S83",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S83.png",
+      "note": "Otázka bez správné odpovědi: ani jedna nesmí svítit víc. Drží do konce pod závěrečnou obrazovkou. Nehýbe se.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: dvě stejně velké karty PILOT a COMPUTER, mezi nimi WHO HAS THE LAST WORD?"
+    }
+  ]
+}
