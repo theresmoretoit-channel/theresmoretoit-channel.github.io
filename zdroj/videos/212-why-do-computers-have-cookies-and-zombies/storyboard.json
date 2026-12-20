@@ -1,0 +1,875 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 210, resp. 208: plna(), _skupinove, v_rohu_vyzvy, pod_zaverem, okno ve stylu Windows s tlačítky VPRAVO). PALETA z kotvy SDXL (břidlice, tmavá petrolejová, jeden jantarový akcent): BG #0d1517, INK #e6e4dc, AMBER #e6a94c, MUTED #64777a, DIM #18262a. 1) JANTAROVÁ (AKCENT) = slovo, o kterém je teď řeč, a jeho jmenovka; NE „dobré“. 2) RŮŽOVÁ MASO #e29a98 = VÝHRADNĚ spam (maso, e-maily, zaplavující text, zpěv Vikingů). 3) NAZELENALÁ ZOMBI #9cc08a = VÝHRADNĚ zombie, plně až od S66; předtím jen malý náznak v S04. 4) OFICIÁLNÍ JMÉNO = neproporcionální písmo na bílém úředním štítku. Do S70 NESMÍ být k přečtení, v S07 je prázdné a v S30 začerněné. Odhalí ho S72 a S73. 5) PLNĚ = doložené, ČÁRKOVANĚ = domněnka (S29, S43). 6) ŽÁDNÉ logo ani plechovka SPAM, žádné tváře herců ani záběry skeče a filmu: obecná plechovka, obecní Vikingové, obecná pokladní. Rohaté helmy jsou z televize, ne z dějin. PÁTEŘ jmenovka(): visačka na provázku, vždy na TÝCHŽ souřadnicích vpravo (střed kolem x 2000, y 620), vlevo věc, ke které patří. LÍC = co lidé říkají (velké jantarové slovo), RUB = oficiální jméno. Jedna funkce v _kit.py, registr invariantů. Výskyty jmenovky na pevném místě (registr): S01, S02, S06, S07, S21, S22, S28–S30, S33–S36, S38, S44–S46, S51, S52, S54, S55, S57, S66, S73. Táž kresba v jiné velikosti (visacka): S17, S43, S70–S72, S78, S81. Výplata: v S72 a S73 se visačky otočí na rub. Zmenšená a posunutá jen v S78–S81. RÝM jidelnicek(): tabule s menu z kavárny, pevné souřadnice: S10, S11, S22, S31, S37; přibývají na ní COOKIE, BYTE, NIBBLE a odškrtávají se. RÝM proces(): karta běžícího programu (zaoblený obdélník s tečkami, které se točí), PARENT vlevo, CHILD vpravo na pevných souřadnicích, S58–S69. Bez obličejů až do S66. Počty (200 zpráv, 4 a 8 bitů) assertem, čísla jen z factcheck.md. VÝZVA k odběru za S21 a za S47: S21, S22, S47, S48 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S78–S81 kreslí jen pod ZAVER_Y, horní polovina volná. Volba videa: 088. | První scéna nese myšlenku (dvojí význam), ne atmosféru. Pravá půlka významu zatím chybí.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo otevřená obecná plechovka, z níž kouká růžový kvádr masa. Vpravo jmenovka() SPAM.",
+      "pause": 0.5
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Beat: mění se JEN věc, jmenovka se ani nepohne. Rovnítko nekreslit.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž jmenovka() SPAM na témž místě, vlevo místo plechovky růžová obálka e-mailu s vykřičníkem.",
+      "pause": 0.6
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Slib, ne vysvětlení. Žádné jméno skeče, to přijde v S09.",
+      "diagram_generator": "uvod",
+      "diagram": "Tři ikony v řadě zleva: šálek (CAFÉ), jídelní lístek v ruce číšnice (MENU), rohatá helma (VIKINGS). Pod nimi tečkovaná linie od plechovky k obálce.",
+      "pause": 1.0
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Přihrádky naskakují se slovy hlasu. Slova z titulu zazní do 25 s.",
+      "diagram_generator": "uvod",
+      "diagram": "Obrys počítače v řezu a v něm tři přihrádky: sušenky (COOKIES), nakousnutý krajíc s číslicemi (BYTES), zelenavá ruka vystrčená zpod víka (ZOMBIES). Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Kresby převzít ze 088, ať je návaznost vidět. „They help you picture the thing“: každá dvojice si je podobná.",
+      "diagram_generator": "uvod",
+      "diagram": "Tři dvojice obrázků: myš a počítačová myš, stůl a plocha, mrak a síť. Všechny MUTED.",
+      "pause": 0.5,
+      "karta": "088-why-is-computer-stuff-called-that"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Prázdný rámeček je celá pointa scény. Co cookie dělá, se tu neprozrazuje.",
+      "diagram_generator": "uvod",
+      "diagram": "Vlevo sušenka, vpravo jmenovka() COOKIE. Od jmenovky vede čárkovaná čára k prázdnému rámečku WHAT IT DOES, ve kterém nic není.",
+      "pause": 1.0
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Zavedení rubu. Prázdný řádek, ne začerněný (začerní ho až S30).",
+      "diagram_generator": "uvod",
+      "diagram": "jmenovka() se otáčí: na líci COOKIE, na rubu bílý úřední štítek OFFICIAL NAME s prázdným řádkem. Vedle velké WHY? Animace.",
+      "pause": 2.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Krátká předělová scéna. Uživatel 2026-12-20: schwa za „Vikings“ → dovetek; pauza dorovnaná, aby se délka scény nezměnila.",
+      "diagram_generator": "skec",
+      "diagram": "Řada pěti rohatých helem vykukuje zpoza stolu.",
+      "pause": 0.546,
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Žádný záběr, žádná tvář, žádná noha z titulků pořadu.",
+      "diagram_generator": "skec",
+      "diagram": "Obecný televizor ze 70. let, na obrazovce jen silueta kavárny. Štítek DECEMBER 1970 a pod ním MONTY PYTHON.",
+      "pause": 0.5
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Fact check: „lowered by wires“. Jídelníček ještě nejde přečíst.",
+      "diagram_generator": "skec",
+      "diagram": "Kavárna: pult, stůl, na stěně jidelnicek(). Dva zákazníci (postava) sjíždějí na lankách stropem na židle. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Růžová ukáže opakování bez komentáře.",
+      "diagram_generator": "skec",
+      "diagram": "jidelnicek() přes celý obraz, řádky přibývají s hlasem: EGG AND SPAM / EGG, BACON AND SPAM / SPAM, BACON, SAUSAGE AND SPAM. Slovo SPAM je vždy růžové. Animace.",
+      "pause": 0.6,
+      "vycet": 0.3,
+      "anim": "animace"
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Nekreslit podle herců.",
+      "diagram_generator": "skec",
+      "diagram": "Dva zákazníci u stolu, jeden má nad hlavou bublinu se škrtnutou růžovou plechovkou; druhý se usmívá.",
+      "pause": 0.8
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Klíčový obraz bloku: stejná mechanika (růžová zakryje bílou) se vrátí v S16 a S21. Růžové SPAM je obraz zvuku, ne titulek.",
+      "diagram_generator": "skec",
+      "diagram": "Dva zákazníci si povídají (malé bubliny INK). Od vedlejšího stolu Vikingů se valí růžová slova SPAM, až bubliny úplně zakryjí. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Skeč má ~2:40 (změřeno), slovo spam 94× v titulcích a 107× v tištěném scénáři, proto „about“ a ≈100. Dřívější 3:30 a 132 byly z Wikipedie bez zdroje.",
+      "diagram_generator": "skec",
+      "diagram": "Stopky UNDER 3 MIN a vedle počitadlo, které doběhne na ≈100. Pod nimi hustá růžová řada drobných SPAM. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Obsah je vymyšlený, obecný, bez názvu konkrétní hry.",
+      "diagram_generator": "chat",
+      "diagram": "Okno textové hry (styl Windows): řádky You are in a cave. / Exits: north. / Anna says: hello! Pod ním štítek LATE 1980s.",
+      "pause": 0.5
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Týž pohyb jako S13. Že do chatu vkládali právě slova skeče, je nepotvrzené; tady je to obraz zaplavení, hlas mluví jen o „text“.",
+      "diagram_generator": "chat",
+      "diagram": "Totéž okno, animace: bílé řádky rozhovoru vytlačuje ven růžová záplava stejných řádků SPAM SPAM SPAM. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Spojení dvou obrazů, nic nového.",
+      "diagram_generator": "chat",
+      "diagram": "Vlevo zmenšený stůl Vikingů ze S13, vpravo zaplavené okno ze S16, obojí stejně růžové. Mezi nimi jmenovka SPAM na jednom provázku k oběma.",
+      "pause": 1.2
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "assert 200. Autora nejmenovat, byla to nehoda.",
+      "diagram_generator": "chat",
+      "diagram": "Jedna diskusní skupina jako nástěnka; padá na ni 200 stejných růžových lístků. Štítek 1993 a 200 IN A ROW. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Opačný směr než S18: tam mnoho na jedno místo, tady jedno na mnoho míst. Právníky nejmenovat.",
+      "diagram_generator": "chat",
+      "diagram": "Jeden růžový inzerát uprostřed, od něj paprsky k tisícům drobných skupin kolem. Štítek 1994, THOUSANDS OF GROUPS. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "„Never left“: obálka zůstane zavřená.",
+      "diagram_generator": "chat",
+      "diagram": "Obálka ze S02, do které se růžová záplava nastěhuje a zavře za sebou klopu. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Konec bloku, VÝZVA. Levý dolní roh prázdný. Čára od plechovky se NEŠKRTÁ: jméno od masa přes skeč opravdu pochází, jen význam nese hluk.",
+      "diagram_generator": "chat",
+      "diagram": "Horní a pravá část: plechovka ztlumená, od ní čárkovaná čára; od stolu Vikingů plná jantarová ke jmenovce SPAM.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Levý dolní roh prázdný (doznívá výzva).",
+      "diagram_generator": "cookie",
+      "diagram": "jidelnicek(): SPAM odškrtnutý, pod ním jantarově COOKIE. Vpravo jmenovka() COOKIE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "„Every time you opened a page“: tři stejné příchody. Web kreslit jako pult s okénkem, ne jako tvář.",
+      "diagram_generator": "cookie",
+      "diagram": "Postava (návštěvník) přichází k pultu webu. Pokaždé nad pultem bublina HELLO, STRANGER. Třikrát po sobě totéž. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Bochník zmizí přesně na rohu, při „the trolley is empty“. Mezi regály musí být vždy ulička (uživatel 2026-12-20: k prostřednímu se nikdo nedostal).",
+      "diagram_generator": "cookie",
+      "diagram": "Půdorys regálů: postava dá bochník do vozíku, zahne za roh a vozík je prázdný. Nad ní otazník. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Bez názvů firem.",
+      "diagram_generator": "cookie",
+      "diagram": "Ulice obchůdků v oknech prohlížeče, všechny mají ceduli OPENING SOON. Štítek 1994.",
+      "pause": 0.5
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Papírek nese jen číslo: obsah zná server. Směr obou předání musí sedět s hlasem.",
+      "diagram_generator": "cookie",
+      "diagram": "Vlevo SERVER, vpravo BROWSER. Server podá prohlížeči papírek #4817; při další návštěvě ho prohlížeč podá zpátky. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Výplata S23 a S24. Stejné rozvržení jako S23.",
+      "diagram_generator": "cookie",
+      "diagram": "Pult ze S23, bublina WELCOME BACK a na pultu bochník.",
+      "pause": 1.0
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Jméno vzniká v obraze ve chvíli, kdy ho hlas řekne.",
+      "diagram_generator": "cookie",
+      "diagram": "Papírek #4817 zblízka, k němu se přiváže jmenovka() a naskočí MAGIC COOKIE. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Čárkovaně = nikdo neví. Žádnou teorii původu nekreslit.",
+      "diagram_generator": "cookie",
+      "diagram": "Sušenka s kouzelnou hůlkou, kolem tři čárkované otazníky. Pod tím ze jmenovky odpadne MAGIC a zůstane COOKIE. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Háček do S73. Délka začernění odpovídá délce skutečného jména (assert), ale písmena nesmějí prosvítat.",
+      "diagram_generator": "cookie",
+      "diagram": "jmenovka() se otočí na rub: bílý štítek OFFICIAL NAME s plně začerněným řádkem. Pak se otočí zpátky. Animace.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Krátká předělová scéna.",
+      "diagram_generator": "jidlo",
+      "diagram": "jidelnicek(): SPAM a COOKIE odškrtnuté, pod nimi dva prázdné řádky.",
+      "pause": 0.6
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Jediný prvek.",
+      "diagram_generator": "jidlo",
+      "diagram": "Jeden vypínač ve dvou polohách: 1 a 0. Štítek BIT.",
+      "pause": 0.5
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "V roce 1956 neměl byte pevně osm bitů (nejdřív 1 až 6): proto „a small group“, v kresbě tady ŠEST políček, ne osm. assert 6.",
+      "diagram_generator": "jidlo",
+      "diagram": "Řada ŠESTI nul a jedniček jako čokoláda a kousnutí z ní; jmenovka() BITE. Štítek IBM, 1956.",
+      "pause": 0.6
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Písmena mění jen pohyb, ne nový střih.",
+      "diagram_generator": "jidlo",
+      "diagram": "Na jmenovce() velké BITE, písmeno E odpadne a zůstane BIT; sousto se zprava ujídá, až zbyde jediný bit. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Z vyslovení se rozdíl nepozná (byte a bite znějí stejně), takže ho MUSÍ ukázat obraz.",
+      "diagram_generator": "jidlo",
+      "diagram": "Na jmenovce() se v BITE otočí I na Y: BYTE. Pod ní naskočí KILOBYTE, MEGABYTE, GIGABYTE, všude jantarové Y. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "assert 8 = 4 + 4. Dnešní byte má osm bitů.",
+      "diagram_generator": "jidlo",
+      "diagram": "Osm políček, polovina se ulomí: čtyři a čtyři. jmenovka() NIBBLE. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Konec bloku jídla.",
+      "diagram_generator": "jidlo",
+      "diagram": "jidelnicek() celý odškrtnutý: SPAM, COOKIE, BYTE, NIBBLE. Pod ním účtenka s nulou.",
+      "pause": 2.2
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Obecný telefon bez značky.",
+      "diagram_generator": "doslova",
+      "diagram": "Telefon s hlášením UPDATE AVAILABLE, vpravo jmenovka() PATCH.",
+      "pause": 0.6
+    },
+    {
+      "id": "S39",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Mark I je vystavený na Harvardu. VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17 (levá část stroje, nápis AIKEN-IBM nahoře). CC BY-SA 3.0, autor Daderot: do popisu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Harvard Mark I Computer - Left Segment.jpg",
+        "pick": 0,
+        "grade": {
+          "crop_y": 0.0,
+          "contrast": "-18x6",
+          "vignette": false,
+          "popisek": "HARVARD MARK I, 1944"
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Kód je ilustrační, ne skutečný kód Mark I: bez popisku, že jde o jeho instrukce. Díry plné = vyražené.",
+      "diagram_generator": "doslova",
+      "diagram": "Děrná páska jede přes čtečku, pod každou řadou děr naskočí pokyn (ADD, STORE). Jedna díra navíc jantarově a pokyn pod ní se změní na nesmysl. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Čtvereček stejný tvar a barva jako na fotce v S42 (tmavý na světlé pásce).",
+      "diagram_generator": "doslova",
+      "diagram": "Táž páska, na špatnou díru přistane malý tmavý čtvereček a přilepí se. Pokyn pod ní se opraví. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S42",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S42.png",
+      "note": "NEJSILNĚJŠÍ doklad bloku: na pásce jsou vidět dvě tmavé záplaty vpravo nahoře. Originál na výšku, ořez na horní třetinu, záplaty musí být v záběru po celý zoom. CC BY-SA 3.0, autor ArnoldReinhold: do popisu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Harvard Mark I program tape.agr.jpg",
+        "pick": 0,
+        "grade": {
+          "crop_y": 0.12,
+          "vignette": false,
+          "popisek": "MARK I PROGRAM TAPE, WITH PATCHES"
+        }
+      },
+      "pause": 0.8
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Dvě možnosti, ani jedna plnou čarou. Blok končí pochybností.",
+      "diagram_generator": "doslova",
+      "diagram": "Vlevo kalhoty se záplatou, vpravo páska se záplatou. Obě vedou ke slovu PATCH čárkovanou čarou s otazníkem.",
+      "pause": 2.0
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Oheň jediný prvek v teplejší barvě, ale ne růžový ani jantarový (tlumená oranžová).",
+      "diagram_generator": "doslova",
+      "diagram": "Dva domy a mezi nimi silná zeď, levý hoří, pravý ne. jmenovka() FIREWALL. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Rozvržení totožné se S44. Jmenovka FIREWALL zůstává (rozvržení jako S44).",
+      "diagram_generator": "doslova",
+      "diagram": "Táž zeď na témž místě, vlevo místo ohně spleť sítě, vpravo počítač. Jedna zpráva projde brankou, dvě se zastaví. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Šipka vede dovnitř k počítači, MIMO kontrolu.",
+      "diagram_generator": "doslova",
+      "diagram": "Táž zeď, po straně pootevřená malá dvířka, kolem nich obchází cesta mimo bránu s kontrolou. jmenovka() BACK DOOR.",
+      "pause": 0.6
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Konec bloku, VÝZVA. Levý dolní roh prázdný. Necitovat repliky (znění se mezi zdroji liší), žádný záběr ani plakát.",
+      "diagram_generator": "doslova",
+      "diagram": "Obrys starého monitoru v tmavém pokoji, na něm zelenobílé řádky terminálu s nečitelným textem. Štítky WARGAMES, 1983; pod nimi FIREWALL a BACK DOOR.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S48",
+      "source": "sdxl",
+      "effect": "slow_zoom_in",
+      "visual": "images/S48.png",
+      "note": "Jediná SDXL scéna, předěl do třetího dílu. Místo, ne bytost. Levý dolní roh tmavý a klidný (doznívá výzva).",
+      "prompt": "a narrow footpath leading from a bright meadow into a dense dark forest, old twisted trees, flat grey overcast sky, no sun, thin mist between the trunks, no text",
+      "pause": 1.0
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Větve nesou „ideas“, ne kód: Android ani Linux nejsou Unix. Bez log.",
+      "diagram_generator": "unix",
+      "diagram": "Uprostřed UNIX, BELL LABS, 1970s; od něj větve k notebooku, telefonu a skříni serverů. Štítek ITS IDEAS, STILL RUNNING.",
+      "pause": 0.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Mapa třetího dílu ve správném pořadí. Zombie ještě neukázat.",
+      "diagram_generator": "unix",
+      "diagram": "Cesta zleva doprava: strom, ořech, rozcestí, a na konci ve tmě zavřené dveře s proužkem zeleného světla.",
+      "pause": 1.2
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Zatím jako v přírodě, otočí se až v S52.",
+      "diagram_generator": "unix",
+      "diagram": "Strom obyčejně, kořenem dole; na větvích místo listů složky. jmenovka() ROOT u kořene.",
+      "pause": 0.4
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Skutečné názvy adresářů. Písmo se neotáčí, naskočí až po otočení. Jmenovka ROOT stojí, provázek jde za kořenem nahoru.",
+      "diagram_generator": "unix",
+      "diagram": "Týž strom se otočí vzhůru nohama: kořen / nahoře, pod ním /home, /etc, /usr a dál soubory. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Beat.",
+      "diagram_generator": "unix",
+      "diagram": "Zavřený ořech uprostřed.",
+      "pause": 0.4
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Shell je program, kterým jde příkaz dovnitř, ne vrstva jádra: dole tok zleva doprava. Uvnitř ořechu zatím tma.",
+      "diagram_generator": "unix",
+      "diagram": "Ořech rozpůlený, skořápka jantarově. Pod ním řádek: okno terminálu s příkazem ls → SHELL → spuštěný program. jmenovka() SHELL.",
+      "pause": 0.5
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "KERNEL leží pod SHELL i pod ostatními programy stejně, shell nemá výsadní místo.",
+      "diagram_generator": "unix",
+      "diagram": "Týž rozpůlený ořech, teď svítí jádro. Dole se k toku přidá KERNEL pod všemi programy. jmenovka() KERNEL, pod ní malý klásek s popiskem A LITTLE CORN.",
+      "pause": 0.6
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Klid před zlomem.",
+      "diagram_generator": "unix",
+      "diagram": "Strom a ořech vedle sebe na louce.",
+      "pause": 1.2
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Rozcestí má JEDNU cestu dolů a DVĚ nahoru, stejný tvar jako rozdělení v S58.",
+      "diagram_generator": "rodina",
+      "diagram": "Vidlička, přeškrtnutá vodorovně; pod ní rozcestí. jmenovka() FORK.",
+      "pause": 0.6
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Nejdřív kopie (totožné), teprve potom každý jinam.",
+      "diagram_generator": "rodina",
+      "diagram": "proces() jede po cestě, na rozcestí se rozdvojí na dva stejné a každý pokračuje svou větví. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Pevné souřadnice platí až do S69. Vpravo okno RUNNING PROGRAMS (S59–S64, S68, S69), řádek potomka v S64 zůstává: připravuje S65.",
+      "diagram_generator": "rodina",
+      "diagram": "Dvě karty proces() na pevných souřadnicích, vlevo PARENT, vpravo CHILD o něco menší. Mezi nimi čára.",
+      "pause": 0.8
+    },
+    {
+      "id": "S60",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S60.png",
+      "note": "Skutečné jméno instrukce, neproporcionálním písmem.",
+      "diagram_generator": "rodina",
+      "diagram": "CHILD odjíždí doprava a točí tečkami, PARENT stojí a nad ním okénko s jediným slovem wait. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S61",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S61.png",
+      "note": "Prázdný obrys MUTED, ne zelený: mrtvý rodič není zombie.",
+      "diagram_generator": "rodina",
+      "diagram": "PARENT zhasne a zbude po něm prázdný obrys. CHILD běží dál, čára mezi nimi se přetrhne. Štítek ORPHAN. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S62",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S62.png",
+      "note": "„Usually“: štítek USUALLY u čáry. PROCESS 1 = init, jméno nepsat.",
+      "diagram_generator": "rodina",
+      "diagram": "Nad oběma velká stará karta PROCESS 1, spustí novou čáru k sirotkovi a přitáhne ho k sobě. Animace.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S63",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S63.png",
+      "note": "Lístek leží mezi nimi, rodič ho nebere.",
+      "diagram_generator": "rodina",
+      "diagram": "Výchozí stav S59. Tentokrát se zastaví CHILD, tečky se přestanou točit a vypadne z něj lístek FINISHED pro PARENT. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S64",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S64.png",
+      "note": "Nezmizí úplně, to je smysl scény.",
+      "diagram_generator": "rodina",
+      "diagram": "Lístek pořád leží, PARENT je otočený jinam a pracuje. CHILD bledne, ale zastaví se v půlce. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S65",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S65.png",
+      "note": "CPU 0: zombie nic nespotřebuje. Bez slova zombie.",
+      "diagram_generator": "rodina",
+      "diagram": "Seznam běžících programů (okno ve stylu Windows), jeden řádek šedý: STATUS finished, CPU 0, ale pořád tam.",
+      "pause": 1.0
+    },
+    {
+      "id": "S66",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S66.png",
+      "note": "Jediná scéna, kde má proces ruce. Vtipné, ne děsivé.",
+      "diagram_generator": "rodina",
+      "diagram": "Karta CHILD zezelená, zvedne se a natáhne ruce. jmenovka() ZOMBIE. Animace.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S67",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S67.png",
+      "note": "Doslova z V5, proc.h. Okolní řádky SRUN 3 a SIDL 4 ztlumeně, taky skutečné.",
+      "diagram_generator": "rodina",
+      "diagram": "Vytištěný list kódu: #define SZOMB 5, ZOMB zeleně. Štítek UNIX SOURCE CODE, JUNE 1974.",
+      "pause": 0.8
+    },
+    {
+      "id": "S68",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S68.png",
+      "note": "kill nevypíše chybu, jen se nic nestane. Číslo jen ilustrační.",
+      "diagram_generator": "rodina",
+      "diagram": "Terminál: kill 4817, pod tím znovu seznam a zombie v něm pořád je. Vedle zombie pokrčí rameny. Animace.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S69",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S69.png",
+      "note": "Teď zmizí ÚPLNĚ, dokončí pohyb zastavený v S64.",
+      "diagram_generator": "rodina",
+      "diagram": "PARENT se konečně otočí a zvedne lístek. Zombie si lehne, zbledne a její řádek ze seznamu zmizí. Animace.",
+      "pause": 2.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S70",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S70.png",
+      "note": "Všechny lícem, rub ještě ne.",
+      "diagram_generator": "jmena",
+      "diagram": "Řada všech jmenovek z videa: SPAM, COOKIE, BYTE, PATCH, FIREWALL, SHELL, FORK, ZOMBIE. Nad nimi WHY THESE?",
+      "pause": 1.2
+    },
+    {
+      "id": "S71",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S71.png",
+      "note": "Jen tři, u kterých oficiální jméno doložíme. Písmena ještě nečitelná.",
+      "diagram_generator": "jmena",
+      "diagram": "Tři jmenovky ZOMBIE, SPAM, COOKIE vedle sebe, začnou se natáčet a na rubu problikne bílý štítek OFFICIAL NAME. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S72",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S72.png",
+      "note": "Každá se otočí se svou větou.",
+      "diagram_generator": "jmena",
+      "diagram": "ZOMBIE se otočí: DEFUNCT PROCESS. SPAM se otočí: UNSOLICITED BULK EMAIL. COOKIE zůstává lícem. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S73",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S73.png",
+      "note": "VÝPLATA háčku ze S30, stejný štítek na týchž souřadnicích. Rub odkrývá písmena zleva, pod začerněním se písmena vůbec nekreslí.",
+      "diagram_generator": "jmena",
+      "diagram": "Začerněný štítek ze S30 přes celý obraz, začernění se odloupne: PERSISTENT CLIENT STATE OBJECT. Animace.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S74",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S74.png",
+      "note": "Vtip scény, musí jít přečíst za dvě sekundy. Okno ve stylu Windows.",
+      "diagram_generator": "jmena",
+      "diagram": "Okno webu s lištou souhlasu: THIS WEBSITE USES PERSISTENT CLIENT STATE OBJECTS. Tlačítka ACCEPT ALL a MANAGE.",
+      "pause": 1.4
+    },
+    {
+      "id": "S75",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S75.png",
+      "note": "Doslovný nadpis z archivní kopie 1996. Vzhled obecný, bez loga Netscapu.",
+      "diagram_generator": "jmena",
+      "diagram": "Titulní strana dokumentu: PERSISTENT CLIENT STATE HTTP COOKIES, pod tím Preliminary Specification. Jedna řádka níž se podsvítí, ještě nečitelná. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S76",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S76.png",
+      "note": "VRCHOL VIDEA. Doslovný citát, nic jiného v obraze. Delší pauza.",
+      "diagram_generator": "jmena",
+      "diagram": "Podsvícená řádka přes celý obraz: “The state object is called a cookie, for no compelling reason.” Slova FOR NO COMPELLING REASON jantarově. Animace.",
+      "pause": 2.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S77",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S77.png",
+      "note": "Lehký vtip, bez dalšího textu.",
+      "diagram_generator": "jmena",
+      "diagram": "Táž řádka zmenšená v rámečku, jako vystavená v galerii.",
+      "pause": 1.6
+    },
+    {
+      "id": "S78",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S78.png",
+      "note": "ZÁVĚREČNÉ OKNO: jen pod ZAVER_Y. „Often“: ne vítěz a poražený, bez škrtání.",
+      "diagram_generator": "konec",
+      "diagram": "Dole: bílý štítek OFFICIAL NAME na prázdné polici, vedle velká jmenovka v ruce postavy.",
+      "pause": 0.8
+    },
+    {
+      "id": "S79",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S79.png",
+      "note": "Jen pod ZAVER_Y. Postavy obecné, nikoho nepřipomínají.",
+      "diagram_generator": "konec",
+      "diagram": "Dole tři výjevy vedle sebe, rozsvěcují se s hlasem: smějící se postava u televizoru, postava s bublinou COOKIE, postava nad zhaslou kartou proces(). Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S80",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S80.png",
+      "note": "Jen pod ZAVER_Y.",
+      "diagram_generator": "konec",
+      "diagram": "Dole pár postav s bublinami SPAM, COOKIE, ZOMBIE; tytéž bubliny se šíří mezi stále větší řadu postav. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S81",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S81.png",
+      "note": "Otázka do komentářů. Horní polovina volná pro závěrečné prvky, dlaždice 088.",
+      "diagram_generator": "konec",
+      "diagram": "Dole uprostřed prázdná jmenovka na provázku s blikajícím kurzorem.",
+      "pause": 1.5
+    }
+  ]
+}

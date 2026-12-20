@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (196)
+### Videos (197)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -205,6 +205,7 @@ Videos about questions that sound simple until you look closer.
 - [What Makes Alcohol Different From Cola and Crisps?](https://theresmoretoit-channel.github.io/videos/what-makes-alcohol-different-from-cola-and-crisps/)
 - [Why Can Quitting Alcohol Kill You?](https://theresmoretoit-channel.github.io/videos/why-can-quitting-alcohol-kill-you/)
 - [What's Really in Empty Space?](https://theresmoretoit-channel.github.io/videos/whats-really-in-empty-space/)
+- [What Would It Take to Ban Alcohol?](https://theresmoretoit-channel.github.io/videos/what-would-it-take-to-ban-alcohol/)
 - [Why Don't Planes Just Stream Their Black Box Data?](https://theresmoretoit-channel.github.io/videos/why-dont-planes-stream-their-black-box-data/)
 - [Why Do Christians Celebrate Christmas on Different Days?](https://theresmoretoit-channel.github.io/videos/why-do-christians-celebrate-christmas-on-different-days/)
 - [How Does the World Get 100 Million Christmas Trees?](https://theresmoretoit-channel.github.io/videos/how-does-the-world-get-100-million-christmas-trees/)
