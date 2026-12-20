@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (194)
+### Videos (196)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -203,6 +203,7 @@ Videos about questions that sound simple until you look closer.
 - [What Would It Take to Run Time Backwards?](https://theresmoretoit-channel.github.io/videos/why-does-time-only-move-forward/)
 - [How Do You Find a Plane That Radar Can't See?](https://theresmoretoit-channel.github.io/videos/how-do-you-find-a-plane-that-radar-cant-see/)
 - [What Makes Alcohol Different From Cola and Crisps?](https://theresmoretoit-channel.github.io/videos/what-makes-alcohol-different-from-cola-and-crisps/)
+- [Why Can Quitting Alcohol Kill You?](https://theresmoretoit-channel.github.io/videos/why-can-quitting-alcohol-kill-you/)
 - [What's Really in Empty Space?](https://theresmoretoit-channel.github.io/videos/whats-really-in-empty-space/)
 - [Why Don't Planes Just Stream Their Black Box Data?](https://theresmoretoit-channel.github.io/videos/why-dont-planes-stream-their-black-box-data/)
 - [Why Do Christians Celebrate Christmas on Different Days?](https://theresmoretoit-channel.github.io/videos/why-do-christians-celebrate-christmas-on-different-days/)
@@ -210,3 +211,4 @@ Videos about questions that sound simple until you look closer.
 - [How Do You Vaccinate a Wild Fox?](https://theresmoretoit-channel.github.io/videos/how-do-you-vaccinate-a-wild-fox/)
 - [How Did One Flight Plan Cripple Britain's Airspace?](https://theresmoretoit-channel.github.io/videos/how-did-one-flight-plan-cripple-britains-airspace/)
 - [What Does a Plane Do When Its Computers Disagree?](https://theresmoretoit-channel.github.io/videos/what-does-a-plane-do-when-its-computers-disagree/)
+- [How Could Deadly Radiation Feed Life on Europa?](https://theresmoretoit-channel.github.io/videos/how-could-deadly-radiation-feed-life-on-europa/)

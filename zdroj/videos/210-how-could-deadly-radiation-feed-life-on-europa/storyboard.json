@@ -1,0 +1,658 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 208, resp. z 207: plna(), _skupinove, v_rohu_vyzvy, pod_zaverem). PALETA z kotvy SDXL (noční modrá, led, jeden rezavý akcent): BG #0a0f1a, INK #e6edf2, AMBER přepsat na REZAVOU #e08a4a, MUTED #62707f, DIM #172131. 1) REZAVÁ (AKCENT) = o tomhle je teď řeč, NE „dobré“ ani „špatné“. 2) FIALOVÁ ZARENI #b48ce0 = VÝHRADNĚ záření, na Europě i z uranu v dole (S22, S23). Nikdy ne červená a žádný symbol radiace: video říká, že totéž záření ničí i vyrábí. 3) MODRÁ KYSLIK #62c0ea = VÝHRADNĚ atomy kyslíku a to, co z nich vzniká (O₂, peroxid). 4) ŽLUTÁ VODIK #f0d67a = VÝHRADNĚ vodík. 5) ZELENÁ SIRAN #8fcf9a = jen síran v dole (S23, S25). 6) PLNĚ = změřeno nebo pozorováno. ČÁRKOVANĚ = model, odhad, možnost. Platí i pro mikroby: mikrob() je PLNÝ jen v dole (S22–S25), na Europě VŽDY prázdný čárkovaný obrys, S01, S03, S24, S50 a S57; stejně čárkovaní jsou i živočichové v S32. Nikdo tam nic nenašel. 7) Počty a poměry (12 ± 6, 300, 25×, 1 000 t, půl zrnka, 49 průletů, trhliny proti 29 km) assertem, čísla jen z factcheck.md. PÁTEŘ rez(): svislý řez Europou na pevných souřadnicích, shora vesmír, povrch, led, oceán, dno; štítek NOT TO SCALE. Jedna funkce v _kit.py, registr invariantů. Výskyty S04, S05, S07, S09, S10, S13, S14, S25, S26, S38–S41, S43, S44, S47–S49, S53; zmenšený a posunutý jen v S55–S57. RÝM otazky(): tři řádky vpravo od řezu, každý ve VÝŠCE SVÉ VRSTVY: MADE? u povrchu, KEPT? u ledu, DELIVERED? u oceánu. Zavede S26, vrací se S38, S39, S48, S49, S53. Odpovídá se postupně a dvě zůstanou otazníkem. RÝM pulky(): kruh ze dvou půlek jídla, levá vodík / potrava, pravá kyslík / partner; S11–S14, S23, S47, S49, S50. Prázdná půlka = čárkovaný obrys. RÝM ctverce(): 1 čtvereček = 1 kg kyslíku za sekundu, S28, S31, S33, S37, stejná velikost čtverečku všude. VÝPLATA: v S56 má led na páteři dvě šipky naráz, fialovou zastaví a modrou pustí. VÝZVA k odběru za S14 (~1:42) a za S37 (~5:00): S14, S15, S37, S38 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S55–S57 kreslí jen pod ZAVER_Y, horní polovina volná. Volba videa: 167 (Venuše) nebo 091. | První scéna nese rozpor, ne atmosféru: krásné místo, které zabíjí. Žádné SDXL. Dávka v Sv ani čas do smrti se NEPÍŠE (zdroje si odporují, factcheck S01). Mikrob čárkovaně: „life as we know it“, ne nalezený tvor.",
+      "diagram_generator": "uvod",
+      "diagram": "Povrch Europy zblízka jako rozlámaná ledová pláň, nad ní přes třetinu oblohy pruhovaný Jupiter. Shora hustě prší fialové čárky částic() a každá na ledu krátce blikne. Uprostřed pláně prázdný čárkovaný obrys mikroba, který se rozpadá. Popisky EUROPA a JUPITER. Animace: déšť částic, obrys se rozdrolí.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Obecná molekula, ne DNA: hlas říká „the very molecules that life is built from“, zkoušky byly na aminokyselinách. Bez popisku DNA.",
+      "diagram_generator": "uvod",
+      "diagram": "Dlouhý řetízek molekuly (obecné kuličky INK na spojnicích, bez písmen) přes střed, fialová částice ho zasáhne a řetízek se přetrhne na tři kusy. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Háček obrácený naruby. „Might“ dvakrát: šipka i mikrob čárkovaně.",
+      "diagram_generator": "uvod",
+      "diagram": "Táž pláň jako S01, záběr níž: na místě zásahu zůstane v ledu dvojice modrých kuliček O₂ a od ní čárkovaná šipka dolů k prázdnému obrysu mikroba s otazníkem. Animace: částice dopadne, objeví se dvojice.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Zavedení páteře. NOT TO SCALE od prvního výskytu. V oceánu NIC není, jen tma.",
+      "diagram_generator": "rez",
+      "diagram": "PÁTEŘ rez() poprvé: kamera sjede od povrchu ledem dolů do tmavého oceánu. Popisky SURFACE, ICE, OCEAN, SEA FLOOR přibývají, jak jimi projíždí. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Ústřední otázka videa. Zatím bez šipky: cesta se teprve hledá.",
+      "diagram_generator": "rez",
+      "diagram": "rez() celý, u povrchu fialový déšť, v oceánu velký rezavý otazník FED?, mezi nimi silný led.",
+      "pause": 1.4
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Pole částice ZACHYCUJE a URYCHLUJE, samo nezáří. Siločáry MUTED, fialové jsou jen částice. Částice Europu dohánějí zezadu, protože obíhají s polem rychleji než ona. NOT TO SCALE.",
+      "diagram_generator": "pole",
+      "diagram": "Jupiter vlevo, kolem něj magnetické siločáry jako laloky. Fialové částice obíhají v prstenci kolem planety a zrychlují (delší stopa). Dráha Europy prochází prostředkem prstence, Europa jako malá kulička v něm. Popisky JUPITER, MAGNETIC FIELD, EUROPA. Animace: částice obíhají, Europa jede pomaleji.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Krátká scéna, jen jeden pohyb. Hloubku řekne až S08.",
+      "diagram_generator": "rez",
+      "diagram": "rez(): fialový déšť se zastaví těsně pod povrchem, zbytek ledu čistý. Animace: čárky končí na tenké vrstvičce.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Nordheim 2018: 10–20 cm v nejhorších oblastech, jinde ~1 cm. Popisek musí říct, že je to NEJHORŠÍ případ. Šrafa do ztracena, ne ostrá hrana. Tužka a pravítko ve stejném měřítku (assert).",
+      "diagram_generator": "pole",
+      "diagram": "Výřez samého povrchu ledu s pravítkem: 0, 10, 20 CM. Horních 20 cm fialově šrafovaných, pod tím čistý led. Vedle pro měřítko obyčejná tužka (19 cm). Popisek THE WORST-HIT PLACES.",
+      "pause": 0.6
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "assert: 20 cm proti desítkám km je v téhle kresbě pod 0,01 px. „Is thought to be“: svorka čárkovaná. Číslo 29 km ještě NEPSAT, přijde až v S40.",
+      "diagram_generator": "rez",
+      "diagram": "rez(): vrstva poškození by měla být tenčí než pixel, rezavá šipka na horní hranu ledu s nápisem TOO THIN TO DRAW. Led vyznačený svorkou MANY KILOMETRES, pod ním oceán v klidu.",
+      "pause": 1.0
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Obrat bloku. Led není vada, jen neřeší všechno.",
+      "diagram_generator": "rez",
+      "diagram": "rez(): u oceánu dva štítky pod sebou: SAFE s fajfkou, FED s prázdným čárkovaným políčkem. Animace: fajfka naskočí na „Problem solved, then?“, prázdné políčko na „Not quite“.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Zjednodušení redoxní reakce; hlas říká „very often“, proto bez nadpisu ALL LIFE. Na Zemi, tedy plně. Na tomhle obrázku stojí S12–S14, S23, S47 a S50.",
+      "diagram_generator": "pulky",
+      "diagram": "RÝM pulky() poprvé: velký kruh ze dvou půlek. Levá FOOD (krajíc chleba), pravá OXYGEN (modré O₂). Půlky se sunou k sobě, dotknou se a mezi nimi vyskočí ENERGY. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "„Most of that“: slunce není jediný zdroj ani na Zemi, důl přijde v S21. Proto žádný nápis NO SUN = NO LIFE.",
+      "diagram_generator": "pulky",
+      "diagram": "Dva panely. Vlevo slunce a pod ním pulky() plné, EARTH. Vpravo tmavý oceán, NO SUNLIGHT, a v něm pulky() jako dva prázdné čárkované obrysy, EUROPA'S OCEAN.",
+      "pause": 0.6
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Na Europě je to MOŽNOST („could“): stoupání čárkovaně, půlka se plní šrafou, ne plnou barvou. V S46–S47 se právě tohle zpochybní.",
+      "diagram_generator": "pulky",
+      "diagram": "rez() u dna: voda vtéká do horniny, ven stoupají žluté dvojice H₂ čárkovanou cestou a plní LEVOU půlku pulky() v oceánu. Popisky WATER + ROCK, HYDROGEN. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Konec úvodu, VÝZVA. Pravá půlka a povrch jsou na jednom obraze: celý zbytek videa je, jestli se k sobě dostanou.",
+      "diagram_generator": "pulky",
+      "diagram": "Táž kompozice jako S13, pravá půlka pulky() prázdná a rezavě obtažená, NEEDS A PARTNER. Nahoře na povrchu se rozsvítí fialový déšť. Levý dolní roh prázdný.",
+      "pause": 1.8,
+      "vyzva": true
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "molekula() jednou funkcí, v S16–S18 tatáž mřížka na týchž souřadnicích. Každá molekula má přesně 2 H a 1 O (assert). Levý dolní roh prázdný, doznívá výzva.",
+      "diagram_generator": "led",
+      "diagram": "Mřížka molekul vody: velká modrá kulička a dvě malé žluté, šestiúhelníkové uspořádání. Popisky HYDROGEN, OXYGEN u jedné z nich. Levý dolní roh prázdný.",
+      "pause": 0.4
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "„Some of those molecules“: rozpadne se jen hrstka podél dráhy, zbytek mřížky stojí.",
+      "diagram_generator": "led",
+      "diagram": "Táž mřížka, fialová částice jí proletí a několik molekul po dráze se rozpadne na kusy. Animace.",
+      "pause": 0.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "„A lot of it“, ne všechen: aspoň jedna dvojice H₂ zůstane v ledu. Bilance atomů v obraze musí sedět se S16 (assert).",
+      "diagram_generator": "led",
+      "diagram": "Táž mřížka, kusy se znovu spojují: část zpátky na vodu, žluté dvojice H₂ stoupají nad povrch do vesmíru. Animace. Popisek HYDROGEN ESCAPES.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Lahvička bez značky. H₂O₂ nakreslit jako H–O–O–H, ne jako dvě molekuly vody vedle sebe.",
+      "diagram_generator": "led",
+      "diagram": "Táž mřížka, v místech zásahu zůstalo O₂ (dvě modré) a H₂O₂ (dvě modré, dvě žluté), obojí rezavě zakroužkované s popisky OXYGEN a HYDROGEN PEROXIDE. Vpravo malá lahvička s nápisem PEROXIDE a pramen vlasů přecházející z tmavé do blond.",
+      "pause": 0.5
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "PLNĚ, je to změřené. Juno zachytila ionty NAD povrchem, ne v ledu; peroxid je naopak v ledu. Místo obou nálezů nesplést. Galileo v obraze být smí, hlas ho nejmenuje. Název JUNO u sondy: vrátí se v S28, S34 a S40.",
+      "diagram_generator": "led",
+      "diagram": "Dvě karty nad povrchem Europy. Vlevo 1990s: PEROXIDE, IN THE ICE, svorka míří DO ledu. Vpravo 2022, JUNO: OXYGEN + HYDROGEN, ABOVE THE ICE, sonda letí obloukem nad povrchem skrz řídké modré a žluté tečky. Animace: oblouk sondy na druhé větě.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Předěl na Zemi. Krátká scéna, jeden pohyb.",
+      "diagram_generator": "dul",
+      "diagram": "Obzor Europy dole zmizí a na jeho místo naskočí Země, šipka DOWN míří pod její povrch. Animace.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S21",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S21.png",
+      "note": "Skutečný důl, kde byly ty bakterie nalezené (Chivian 2008). Autor JMK, CC BY-SA 4.0 (ATRIBUCE!). VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. Snímek bakterie z elektronového mikroskopu na Commons NEPOUŽIT: autor „unknown“, označený za dílo NASA, ale v obraze má štítek University of Western Ontario; druhý má 668 px.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Mponeng-goudmyn, Merafong City-pm, Wesrand-dm, a.jpg",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0.0,
+            0.05,
+            1.0,
+            0.95
+          ],
+          "saturation": 80,
+          "vignette": false,
+          "popisek": "MPONENG GOLD MINE, SOUTH AFRICA"
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Fialová je TATÁŽ barva jako na Europě a je to pointa obrazu. Mikrobi PLNÍ, tady jsou doložení. „Don't seem to need“: žádné přeškrtnuté slunce.",
+      "diagram_generator": "dul",
+      "diagram": "Řez horninou 2,8 km pod zemí: puklina s vodou, v ní plní mikrobi (tyčinky). V hornině zrna URANIUM, z nich krátké fialové čárky do vody, která se na místě štěpí na žluté a modré. Nahoře malá svislá stupnice SURFACE → 2.8 KM. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Vodík PŘÍMO, síran NEPŘÍMO přes pyrit. Pravá půlka tady NENÍ kyslík, proto zelená a popisek SULFATE. Jediné místo videa, kde jsou obě půlky plné a doložené.",
+      "diagram_generator": "dul",
+      "diagram": "Táž puklina, řetěz zleva: voda → H₂ rovnou do levé půlky pulky(); voda → H₂O₂ → zrnko PYRITE (FOOL'S GOLD) → SULFATE zeleně do pravé půlky. Kruh se zavře. Animace: dvě cesty po sobě, síran jako druhá.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Doklad mechanismu, NE života na Europě (připomínka 2 v notes.md). Pravá karta nesmí mít nic plného.",
+      "diagram_generator": "dul",
+      "diagram": "Dvě karty. Vlevo IN THE MINE: puklina s plnými mikroby a zavřený kruh, fajfka THE MECHANISM WORKS. Vpravo ON EUROPA: prázdný čárkovaný obrys a otazník.",
+      "pause": 0.6
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Z tohohle rozdílu plyne celý zbytek videa. Bez čísla, vzdálenost přijde v S40.",
+      "diagram_generator": "dul",
+      "diagram": "Vlevo rez(): nahoře MADE HERE, dole v oceánu NEEDED HERE, mezi nimi celý led a rezavá svislá šipka. Vpravo důl: záření, voda i mikrobi v jednom kruhu, ALL IN ONE PLACE. Animace: šipka se roztáhne shora dolů.",
+      "pause": 1.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Zavedení rýmu. Poloha řádku = poloha vrstvy, proto se čte bez vysvětlení. Všechny tři stejně velké.",
+      "diagram_generator": "otazky",
+      "diagram": "rez() vlevo a RÝM otazky() vpravo: MADE? u povrchu, KEPT? u ledu, DELIVERED? u oceánu. Řádky naskakují s hlasem, každý se svorkou ke své vrstvě. Animace.",
+      "pause": 2.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Rozpětí z factcheck S27: od jednotek po více než 1 000, pravý konec otevřený (šipka). Data v obraze od prvního snímku. Polohy počítat z log10 (assert).",
+      "diagram_generator": "kolik",
+      "diagram": "Vodorovná logaritmická osa KILOGRAMS OF OXYGEN A SECOND: 1, 10, 100, 1,000. Přes ni dlouhý čárkovaný pruh od pár kg až za 1 000, uprostřed otazník. Popisek OLD ESTIMATES.",
+      "pause": 0.5
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Rychlost výroby je ODVOZENÁ z vodíku, přímo měřený je únik; proto žluté tečky, ne modré. 1 čtvereček = 1 kg/s, velikost platí i v S31 a S33.",
+      "diagram_generator": "kolik",
+      "diagram": "Táž osa, pruh ztlumený; na něm krátký plný modrý úsek 6 až 18 se značkou 12 a velké 12 KG A SECOND, ± 6. Pod osou dvanáct ctverce(). Vlevo nahoře malá Juno, od Europy k ní stoupají žluté tečky, WORKED OUT FROM THE HYDROGEN. Animace: dlouhý pruh se scvrkne na krátký.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "assert: 12 kg/s × 86 400 s = 1 037 t; při 0,84 kg na osobu ~1,2 mil., proto „roughly“. Mřížka 40 × 25 = 1 000 teček. Nesmí vypadat jako ‚milion lidí na Europě‘: lidi jsou jen měřítko.",
+      "diagram_generator": "kolik",
+      "diagram": "1,000 TONNES A DAY vlevo jako nákladní vagony, vpravo mřížka tisíce teček, EACH DOT = 1,000 PEOPLE, nadpis A MILLION PEOPLE'S DAILY OXYGEN.",
+      "pause": 0.5
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "assert: 12 kg/s na povrch koule o poloměru 1 560,8 km = 12,4 mg/m² za rok proti 25 mg na zrnko. Zrnko bez lupy skutečně ve správném měřítku metru. Kyslík, ne rýže: popisek WEIGHS ABOUT.",
+      "diagram_generator": "kolik",
+      "diagram": "Čtverec ledu 1 m × 1 m v perspektivě s kótami, na něm půlka zrnka rýže, vedle ní lupa s půlkou zrnka zvětšenou. Popisek ONE YEAR. Animace: lupa najede na zrnko.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Greenberg 2010, odhad, proto čárkovaně. Je to DODÁVKA do oceánu, kdežto S28 je VÝROBA na povrchu: popisek to musí říct, na tom stojí S33. Jméno se neuvádí, hlas říká „one scientist“.",
+      "diagram_generator": "kolik",
+      "diagram": "Štítek 2010 ESTIMATE, plocha 300 ctverce() vyrovnaná čárkovaně 20 × 15 a svislá šipka dolů do oceánu. 300 KG A SECOND, REACHING THE OCEAN. Animace: plocha se po řadách vyplní.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Všechno čárkovaně, nikdo je neviděl. Žádná vymyšlená mimozemská havěť, jen obecné obrysy mořských tvorů.",
+      "diagram_generator": "kolik",
+      "diagram": "Čárkované obrysy ryb a medúz různých velikostí v tmavém oceánu, 3,000,000 TONNES, IN THEORY. Animace: obrysy pomalu plují.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "assert 300 / 12 = 25. Škrt přes NÁPIS funkcí text_skrtnuty(). „If Juno's number is right“: nad plochou IF JUNO IS RIGHT.",
+      "diagram_generator": "kolik",
+      "diagram": "Plocha 300 ctverce() ze S31 na týchž souřadnicích, z ní plných jen 12, ostatní zhasnou. Popisky MADE 12, DELIVERED 300? a přes druhý vodorovný škrt. 25× LESS. Animace.",
+      "pause": 1.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S34",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Snímek právě z TOHO jediného průletu, o kterém hlas mluví. Image data: NASA/JPL-Caltech/SwRI/MSSS, image processing: Kevin M. Gill, CC BY 3.0 (ATRIBUCE! NASA API vrací „obvykle volné dílo“, to tady NEPLATÍ). VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. Pozor: PIA25334 (Björn Jónsson) je NC, nepoužívat. Výřez odstraní bílé linky na horním a dolním okraji. static: nájezd by kotouč uřízl.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA25695",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0.0,
+            0.02,
+            1.0,
+            0.96
+          ],
+          "fit": 1.0,
+          "fit_bg": "#000000",
+          "saturation": 90,
+          "vignette": false,
+          "popisek": "EUROPA, SEEN BY JUNO, 29 SEPTEMBER 2022"
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Pozorování je doložené (Spencer a Calvin 2002), MNOŽSTVÍ sporné (1,2–4,7 % proti < 0,2 %). Žádné procento do obrazu.",
+      "diagram_generator": "zasoba",
+      "diagram": "Teleskop vlevo, od něj čárkovaný průzor k Europě; ve výřezu ledu modré dvojice O₂ uvězněné v bublinkách. Popisky TRAPPED OXYGEN, HOW MUCH? DISPUTED.",
+      "pause": 0.5
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Zásoba proti přítoku. Naše logické rozlišení, ne citát z článku, proto otazník zůstává. Nádrž se nesmí číst jako oceán: hranatá, se štítkem ICE.",
+      "diagram_generator": "zasoba",
+      "diagram": "Nádrž s kohoutkem: hladina WHAT HAS BUILT UP, kapky z kohoutku HOW FAST IT'S MADE. U nádrže otazník. Animace: kape pomalu, hladina se v záběru viditelně nehne.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Pointa první otázky, VÝZVA. „Could still be enough for microbes“: miska není prázdná. Bez mikroba, aby to netvrdilo, že tam je.",
+      "diagram_generator": "zasoba",
+      "diagram": "Vlevo prostřený stůl se spoustou talířů, ztlumený, FEAST. Vpravo jedna miska s dvanácti ctverce(), RATIONS. Přesun rezavého akcentu zleva doprava. Levý dolní roh prázdný.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Poměr ztráty a uložení zdroj neudává, proto obě šipky stejné. 12 je STROP, ne dodávka. Levý dolní roh prázdný, doznívá výzva.",
+      "diagram_generator": "otazky",
+      "diagram": "rez() a otazky(): u MADE stojí 12 KG A SECOND, AT MOST WHAT THERE IS; rozsvítí se KEPT?. Z povrchu vedou dvě modré šipky, jedna do vesmíru, druhá do ledu, obě stejně silné a s otazníkem. Levý dolní roh prázdný. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "Krátký předěl. Poslední ze tří otázek.",
+      "diagram_generator": "otazky",
+      "diagram": "Táž kompozice, rozsvítí se DELIVERED? a přes celý led čárkovaná dráha dolů s otazníkem.",
+      "pause": 0.6
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "POZOR: 29 km je jen studená vnější vrstva v jedné pozorované oblasti, NE vzdálenost k oceánu. Svorka nesmí končit na hladině oceánu. Se solí asi o 5 km míň, proto podmínka v obraze.",
+      "diagram_generator": "cesta",
+      "diagram": "rez(): nad ledem Juno s kuželem mikrovln do ledu. Svorka 29 KM, ± 10 jen přes horní, světlejší část ledu se štítkem COLD OUTER SHELL. Pod ní led pokračuje do neurčita, čárkovaná hranice a WHAT'S BELOW? Popisek IF IT'S PURE WATER ICE. Animace: kužel sjede dolů.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "assert: 300 m proti 29 km = 1 %, v kresbě pár pixelů, a to je celá pointa. Trhliny jsou odvozené z mikrovln, ne vyfocené: v lupě čárkovaně, popisek SIGNS OF CRACKS.",
+      "diagram_generator": "cesta",
+      "diagram": "Týž řez, u povrchu trhliny ve SKUTEČNÉM měřítku vůči 29 km: sotva viditelné čárky. Kruhová lupa je zvětší: póry a praskliny, svorka CENTIMETRES ACROSS. Vedle HUNDREDS OF METRES proti 29 KM. Animace: lupa přiletí.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S42",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S42.png",
+      "note": "Rozlámané a posunuté kry až 13 km velké (popis NASA, snímek 20. 2. 1997): typ povrchu, o kterém mluví S43. Název oblasti NASA neuvádí, proto ho nepsat. NASA/JPL/ASU, volné dílo. VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. Černobílý originál, barevné verze mají jen 425–556 řádků.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA00591",
+        "pick": 0,
+        "grade": {
+          "crop_y": 0.45,
+          "contrast": "-6x4",
+          "vignette": false,
+          "popisek": "EUROPA, BROKEN ICE, SEEN BY GALILEO"
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Hesse 2022. Čárkovaně celé, je to model. Pulzy, ne souvislý proud ani díra skrz led. Kapsy tmavší než led, modré jsou jen tečky kyslíku.",
+      "diagram_generator": "cesta",
+      "diagram": "rez(): pod rozlámaným povrchem kapsy slané vody s modrými tečkami, v pulzech klesají ledem až do oceánu. Vpravo počitadlo 0 → 20,000 YEARS. Štítek COMPUTER MODEL. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Model má ~85 %, hlas říká „most“, proto v obraze bez procent; poměr teček 17 : 3 (assert 85 %). Procenta platí o kyslíku V SOLANCE, ne o veškerém.",
+      "diagram_generator": "cesta",
+      "diagram": "Týž řez, většina modrých teček už v oceánu, pár zůstalo v ledu; štítek COMPUTER MODEL a pod ním NOT SEEN HAPPENING.",
+      "pause": 2.0
+    },
+    {
+      "id": "S45",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Rozvržení totožné se S46, liší se jen dno. Plné čáry, na Zemi je to pozorované.",
+      "diagram_generator": "dno",
+      "diagram": "Řez mořským dnem, štítek EARTH: zem se roztahuje do stran, otevírají se nové pukliny, voda teče hluboko dolů a ven stoupají žluté dvojice H₂. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "„Probably“ a „may“: spodní hranice čárkovaně. Neškrtat dno ani vodík, S47 říká, že ho to nevylučuje.",
+      "diagram_generator": "dno",
+      "diagram": "Táž kompozice, štítek EUROPA, 2026 STUDY: dno se nehýbe, voda vnikne jen do tenké horní vrstvy, svorka A FEW HUNDRED METRES. Pod ní nedotčená hornina. Animace: voda se zastaví.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Na souřadnicích S13–S14. Není prázdná, jen nejistá.",
+      "diagram_generator": "pulky",
+      "diagram": "rez() u dna, pulky(): levá vodíková půlka se zúží na tenký čárkovaný proužek s otazníkem. SHORT SUPPLY?",
+      "pause": 2.2
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Dvě různé jistoty, nesmí splynout: ŽE látky na Europě jsou, je změřené (o tom mluví hlas, „That much has been measured“), KOLIK kyslíku vzniká, je odvozené z unikajícího vodíku (S28). Fajfka proto patří k nálezu na povrchu, NE k řádku MADE?, a slovo MEASURED se v obraze nepíše.",
+      "diagram_generator": "otazky",
+      "diagram": "rez() a otazky(): u povrchu plné modré tečky s popiskem OXYGEN, PEROXIDE: FOUND a fajfkou. V řádku MADE? místo otazníku ≈ 12 KG A SECOND a pod tím menším FROM JUNO DATA. Ostatní dva řádky ztlumené.",
+      "pause": 0.6
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Nevíme dvě věci shora a jednu zdola.",
+      "diagram_generator": "otazky",
+      "diagram": "Táž kompozice: KEPT? a DELIVERED? s otazníkem, u dna vodík H₂? taky s otazníkem. Svítí tři otazníky proti jedné fajfce u povrchu (ze S48). Animace: otazníky naskočí jeden po druhém.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "„Even if“: všechno čárkovaně. Rozvržení jako S11, aby se poznalo, že tehdy to bylo plné a na Zemi.",
+      "diagram_generator": "pulky",
+      "diagram": "pulky() jako dva čárkované obrysy se spojí, mezi nimi ENERGY; vpravo prázdný obrys mikroba, mezi nimi ≠ a LIFE. Animace.",
+      "pause": 2.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S51.png",
+      "note": "Skutečná sonda v čisté hale JPL s anténou, 14. 8. 2023. NASA/JPL-Caltech, volné dílo. VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-17. Popisek říká BEFORE LAUNCH, aby si to nikdo nespojil s průletem kolem Země v prosinci 2026.",
+      "archive": {
+        "provider": "nasa",
+        "query": "PIA25957",
+        "pick": 0,
+        "grade": {
+          "crop_y": 0.62,
+          "saturation": 80,
+          "vignette": false,
+          "popisek": "EUROPA CLIPPER, 2023, BEFORE LAUNCH"
+        }
+      },
+      "pause": 0.5
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "assert 49 smyček. Clipper obíhá JUPITER, ne Europu; přesně to má kresba ukázat. Bez přistání.",
+      "diagram_generator": "clipper",
+      "diagram": "Jupiter vlevo, kolem něj 49 tenkých protáhlých oběžných smyček, které se všechny protínají u Europy; jedna svítí rezavě a po ní letí Clipper. U Europy krátký radarový kužel. 49 FLYBYS. Animace: smyčky přibývají, sonda proletí.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "„Could“: odkrytá cesta čárkovaně a jen jako možnost. Nesmí to vypadat jako slib, že Clipper najde odpověď.",
+      "diagram_generator": "clipper",
+      "diagram": "rez() a otazky(): nad ledem Clipper, radarový kužel do ledu odkryje tvar cesty (čárkovaná puklina a kapsa), žádné modré tečky. Řádek DELIVERED? rezavě, popisek RADAR SHOWS THE ICE, NOT THE OXYGEN. Animace.",
+      "pause": 2.0,
+      "anim": "animace"
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Představa, kterou video v S55–S56 opraví. Geometrie odpovídá rez(), jen rozseknutá.",
+      "diagram_generator": "zaver",
+      "diagram": "Dvě karty nad sebou oddělené silným ledem: nahoře fialový DEADLY SURFACE, dole klidný GENTLE OCEAN. Led mezi nimi jako zeď.",
+      "pause": 0.5
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Odtud po konec horní polovina volná. „Could slowly“: dno může mít i vlastní zdroj energie, proto otazník a žádná úplná tma.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: zmenšený rez(), led neprůchodný, v oceánu pomalu slábne záře. Popisek PROTECTED, BUT RUNNING DOWN? Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "VÝPLATA páteře: obě šipky začínají v TOMTÉŽ místě povrchu, kyslík vzniká tam, kde záření končí. „Might have to“ nezesilovat.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: týž zmenšený rez(), na ledu dvě šipky vedle sebe: fialová se zastaví (KEEP THE RADIATION OUT), modrá projde čárkovaně (LET IN WHAT IT MAKES). Animace: obě najednou.",
+      "pause": 2.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Otázka bez správné odpovědi: ani jedna karta nesmí svítit víc. Drží do konce pod závěrečnou obrazovkou, nehýbe se.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: zmenšený oceán, v něm kruh pulky() plný a vedle prázdný čárkovaný obrys mikroba. Pod tím dvě stejně velké karty DISAPPOINTMENT? a THE MORE INTERESTING ANSWER?"
+    }
+  ]
+}
