@@ -1,6 +1,6 @@
 # YouTube — 212 „Why Do Computers Have Cookies and Zombies?“
 
-Stav: **nahráno 2026-12-20** (popis, 13 lokalizací, 15 titulkových stop, playlist); náhled T1. `script.md` 0.5, 81 scén, 565 s (9:25).
+Stav: **nahráno 2026-12-20, vychází 2026-12-24 ve 21:00** (popis, 13 lokalizací, 15 titulkových stop, playlist); náhled T1. `script.md` 0.5, 81 scén, 565 s (9:25).
 
 | | |
 |---|---|
@@ -16,7 +16,7 @@ Stav: **nahráno 2026-12-20** (popis, 13 lokalizací, 15 titulkových stop, play
 | komentář kanálu | otázka ze S81, viz bod 8 |
 
 **Ručně ve Studiu:** karta v 0:26 na 088, závěrečná obrazovka, americká audiostopa, po zveřejnění připnout komentář.
-**U 088 po vydání přehodit dlaždici závěrečné obrazovky na 212.**
+U 088 je dlaždice závěrečné obrazovky na 212 přehozená (uživatel 2026-12-20, dokud 212 není veřejné, YouTube tam ukazuje jiné video).
 
 > Kdyby se znovu pouštěl `tts.py`, přepočítej kapitoly tady i v `youtube-preklady.md` a přegeneruj `en-US`.
 
