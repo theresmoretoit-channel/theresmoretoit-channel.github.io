@@ -1,0 +1,637 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S01.png",
+      "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 212 nebo 211: plna(), _skupinove, registr invariantů, v_rohu_vyzvy, pod_zaverem; svet.json z 211). PALETA z kotvy SDXL (břidlice, inkoust, pergamen): BG #0e1319, INK #e8e6dc, AMBER #e0a94a, MUTED #66707c, DIM #1a212a. 1) AMBROVÁ = o tomhle je teď řeč, NE „dobré“. 2) POPSANÝ LIST (pergamenová výplň, řádky písma) = žije v demokracii. PRÁZDNÝ LIST (jen obrys, bez výplně) = žije v autokracii. Vždy s popiskem. ŽÁDNÁ červená a modrá pro režimy: pro americké publikum jsou to barvy stran. 3) PLNĚ = změřeno nebo publikováno, ČÁRKOVANĚ = „let's say“, odhad, náš předpoklad. 4) Žádné vlajky ani karikatury politiků. 5) Počty assertem, čísla jen z factcheck.md. PÁTEŘ listy(): mřížka 10 × 10 listů na pevných souřadnicích = sto lidí. Jedna funkce v _kit.py, registr invariantů. Popsané listy: S05 (neznámo), S09 a S10 (26), S13 (26 → 44), S14 (44), S15 (50), S18 (4), S19 a S20 (53); zmenšená v S16, v S47 jen čtyři listy. RÝM papir(): jeden velký list v rukou, S01, S02, S49: v S01 prázdný, v S49 popsaný (VÝPLATA). RÝM hriste(): hřiště z boku na pevných souřadnicích, S22, S23, S24 rovné, S44–S46 nakloněné. VÝZVA za S16 a S43: S16, S17, S43, S44 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S48–S50 kreslí jen pod ZAVER_Y, horní polovina volná. | První scéna nese děj, ne atmosféru. Doloženo: dva policisté, odvedli ji pod rukama (factcheck S01). Bez uniforem se znaky, bez násilí. List v obraze nesmí být čitelně prázdný dřív než v S02: to je pointa. Odvedení čitelné z GEST, ne z uniforem: ruka na paži z obou stran, společný krok, ona bez vlastního směru; ověřit na snímku ve 300 px.",
+      "diagram_generator": "papir",
+      "diagram": "RÝM papir() poprvé: obrys ženy drží před sebou velký list, zatím otočený hranou. Z obou stran přijdou dva obrysy strážníků a odvedou ji z obrazu. Animace.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Pointa prvních vteřin. Žádný popisek, prázdno je sdělení. Nechat vyznít.",
+      "diagram_generator": "papir",
+      "diagram": "Týž list přes velkou část obrazu, čelem k divákovi: úplně prázdný. Nic jiného v obraze.",
+      "pause": 1.6
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Divák si má dosadit vlastní stížnost, proto žádný konkrétní text ani politik.",
+      "diagram_generator": "papir",
+      "diagram": "Dvě bubliny od jedné postavy: OUT LOUD a ONLINE, v obou jen čmáranice místo textu. Pod nimi WHAT HAPPENED? Animace: bubliny naskočí s hlasem.",
+      "pause": 0.9,
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Hlas říká „probably“. Další scéna začíná „But“, proto krátká pauza.",
+      "diagram_generator": "papir",
+      "diagram": "Táž postava, bubliny odplynou a kolem je klid. Nápis NOTHING.",
+      "pause": 0.45
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Listy hranou = ještě nevíme, kdo má popsaný a kdo prázdný. Stejné souřadnice jako všude dál.",
+      "diagram_generator": "listy",
+      "diagram": "PÁTEŘ listy() poprvé: sto listů otočených hranou, nad nimi 100 PEOPLE a dole HOW MANY IN A DEMOCRACY? Animace: listy naskočí po řadách.",
+      "pause": 1.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Číslo 4,200+ je z DR26. Mapa je jednobarevná: režimy zemí se tu neukazují, ať se divák nehádá o svou zemi.",
+      "diagram_generator": "cisla",
+      "diagram": "Vlevo hromádka dotazníků EXPERTS, 4,200+, vpravo obrys mapy světa, který se po zemích vyplňuje. Nadpis V-DEM. Animace.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "assert 87 a 92, výšky ve skutečném poměru. Popsané a prázdné lístky podle konvence 2, ne barvy.",
+      "diagram_generator": "cisla",
+      "diagram": "Dva sloupce vlaječek bez znaků: 87 DEMOCRACIES (popsané) a 92 AUTOCRACIES (prázdné), skoro stejně vysoké.",
+      "pause": 0.45
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "assert poměr populací zhruba 0,39 mil. : 1 423 mil. = 1 : 3 671, plochy počítat (vypocty/rezimy-2025.csv). Islandský lístek musí být vidět: strana aspoň 12 px ve 2560 px (assert), plocha zůstává v poměru. Zvětšuje se jen kroužek, nikdy lístek.",
+      "diagram_generator": "cisla",
+      "diagram": "Dva stejné lístky ICELAND a CHINA. Pod nimi narostou plochy podle počtu lidí: u Islandu drobný lístek v ambrovém kroužku s vynášecí čarou a popiskem 0.39 MILLION, u Číny plocha přes půl obrazu, 1,423 MILLION. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "assert 26 + 74 = 100. Popisky jsou povinné, tady se zavádí význam listů.",
+      "diagram_generator": "listy",
+      "diagram": "PÁTEŘ: listy se otočí čelem. 26 popsaných, 74 prázdných, popisky IN A DEMOCRACY 26 a IN AN AUTOCRACY 74. Animace: nejdřív se otočí popsané, pak prázdné.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "DR26: 74 %, 6 mld.",
+      "diagram_generator": "listy",
+      "diagram": "Beze změny S09, prázdné listy v ambrovém rámu, u nich 6 BILLION PEOPLE.",
+      "pause": 1.8
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Předěl: zkoušíme vlastní číslo rozbít. Kladivo visí, nedopadá.",
+      "diagram_generator": "cisla",
+      "diagram": "Velké 74% na podstavci a nad ním zavěšené kladivo.",
+      "pause": 0.6
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Obě strany stejně velké, kanál nerozhoduje. Hranice Indie jsou sporné: obrys jen schematický, bez sousedů a bez vnitřních čar.",
+      "diagram_generator": "cisla",
+      "diagram": "Obrys Indie, 1.4 BILLION, volební urna. Vlevo štítek ELECTORAL AUTOCRACY SINCE 2017 (V-DEM), vpravo stejně velký REAL ELECTIONS.",
+      "pause": 0.45
+    },
+    {
+      "id": "S12b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12b.png",
+      "note": "Přidáno po poslechu draftu 1: proč V-Dem Indii vyřadil. Důvody z V-Dem DR 2021, rámeček o Indii. Citát je jediné slovo, doslova. Táž Indie a táž pole jako S12, mění se jen text.",
+      "diagram_generator": "cisla",
+      "diagram": "Táž Indie. Vlevo důvody V-Dem (CENSORSHIP, SEDITION CASES, ELECTION BODY), vpravo citát “HYPOCRISY” — INDIA’S FOREIGN MINISTER, 2021.",
+      "pause": 0.45
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "assert 74 − 18 = 56. Čárkovaně = náš předpoklad (konvence 3). Mění se zařazení, ne počet lidí: listů je v každém snímku 100 (assert), rám INDIA jede s nimi a zůstane i v cíli.",
+      "diagram_generator": "listy",
+      "diagram": "PÁTEŘ: dvě oddělené a popsané skupiny, AUTOCRACY a DEMOCRACY. 18 prázdných listů v čárkovaném rámu INDIA, LET’S SAY viditelně přejede mezeru mezi nimi a popíše se až po dosednutí. Počty 74 a 26 se změní na 56 a 44 spolu s dosednutím. Animace.",
+      "pause": 0.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "assert 56. Krátká promluva, na poslech. Dovětek kvůli schwě za „per cent“ (uživatel, draft 1).",
+      "diagram_generator": "listy",
+      "diagram": "Beze změny konce S13, nad prázdnými listy velké 56%.",
+      "pause": 1.2,
+      "dovetek": "Now listen to it closely."
+    },
+    {
+      "id": "S15",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S15.png",
+      "note": "Lexical Index, 50,3 %. Jméno indexu hlas neříká, stačí malý popisek zdroje.",
+      "diagram_generator": "listy",
+      "diagram": "PÁTEŘ: 50 popsaných a 50 prázdných. Nadpis A SIMPLER TEST, pod ním ARE ELECTIONS A REAL CONTEST? ABOUT HALF. Animace: hranice se posune.",
+      "pause": 0.45,
+      "anim": "animace"
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Škrt přes nápis jen text_skrtnuty(). assert polohy značek. VÝZVA za touhle scénou. Mezi popisky 50 a 56 aspoň 40 px volna (assert); číslo na pásu jen jednou, HALF a THREE QUARTERS jsou hranice pásu, ne další značky.",
+      "diagram_generator": "listy",
+      "diagram": "Vodorovná stupnice 0 až 100 %, podíl lidí mimo demokracii, pás od NEARLY HALF po THREE QUARTERS. Čtyři značky 45, 50, 56, 74 se zdrojem: BJØRNSKOV–RODE, LEXICAL INDEX, INDIA MOVED, V-DEM. Pod pásem škrtnuté “DEMOCRACY IS NORMAL”. Levý dolní roh prázdný.",
+      "pause": 2.2,
+      "vyzva": true
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "Prázdné osy čte divák jako rozbitý graf, proto křivka ztlumená už tady.",
+      "diagram_generator": "historie",
+      "diagram": "Prázdná časová osa, jezdec u 2025 se rozjede doleva. Data na ose ztlumeně od prvního snímku. Levý dolní roh prázdný. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Data: vypocty/podil-demokracii.csv. Osa Y až do 100 %, jinak by vrchol vypadal jako většina. Kontrola: 1900 3,6; 1920 17; 1940 9,9; 2001 53,5.",
+      "diagram_generator": "historie",
+      "diagram": "Křivka podílu lidí v demokraciích 1900 až 2025 se kreslí zleva: 4 %, vzestup, pokles do 1940, vzestup k roku 2001. Popisek SHARE OF PEOPLE IN A DEMOCRACY. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "Krátká promluva: naveti. Osa a křivka na souřadnicích S18.",
+      "diagram_generator": "historie",
+      "diagram": "Táž křivka, vrchol 2001 v ambrovém kroužku, 53%.",
+      "pause": 1.0,
+      "naveti": "That is where the long climb finally stopped."
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "Řada sahá k roku 1789, na ose je 1900+. Popisek to musí říct.",
+      "diagram_generator": "historie",
+      "diagram": "Táž křivka, vodorovná čára HALF, vrchol těsně nad ní, vše nad ní prázdné. MORE THAN 200 YEARS OF DATA.",
+      "pause": 0.9
+    },
+    {
+      "id": "S20b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20b.png",
+      "note": "Zmínka o videu 050 (uživatel, draft 1). Konec bloku. Pravý horní roh volný pro kartu.",
+      "diagram_generator": "historie",
+      "diagram": "Velký prázdný list DICTATORSHIP, šipka s otazníkem, popsaný list DEMOCRACY. HOW DOES THAT HAPPEN?",
+      "pause": 2.4,
+      "karta": "050-how-does-a-dictatorship-become-a-democracy"
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "57 z 92 autokracií má volby více stran. Číslo hlas neříká, v obraze být nemusí.",
+      "diagram_generator": "volby",
+      "diagram": "Urna, lístky s několika stranami A, B, C a počítadlo hlasů, každé s fajfkou. Vedle prázdné čárkované místo s otazníkem. Animace: fajfky naskočí s hlasem.",
+      "pause": 0.9,
+      "anim": "animace"
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Družstva se liší výplní, ne barvou. Počet hráčů assert 11 a 11.",
+      "diagram_generator": "hriste",
+      "diagram": "RÝM hriste() poprvé: hřiště z boku, dvě stejná družstva jedenácti teček (plné a duté), nad ním ukazatel 1 : 0 a fajfka. Animace: gól a přepnutí skóre.",
+      "pause": 0.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "Hřiště je zatím rovné: naklonění se šetří na S44.",
+      "diagram_generator": "hriste",
+      "diagram": "Totéž hřiště. Postupně se k plnému družstvu připojí tři věci nitkou: STADIUM, TV CHANNEL, REFEREE. Animace s hlasem.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Pointa metafory. Nic nepřidávat. Nápis THE COUNT CAN BE HONEST: poctivé sčítání neplatí pro všechny autokracie (nezávislý fact check).",
+      "diagram_generator": "hriste",
+      "diagram": "Totéž, ukazatel skóre v ambrovém rámu, THE COUNT IS HONEST.",
+      "pause": 1.4
+    },
+    {
+      "id": "S25",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "VYBRÁNO Z KONTAKTNÍHO LISTU 2026-12-19. Orbán před kamerami, EPP, prosinec 2010, CC BY 2.0: rok vlády, o kterém scéna mluví, a média v záběru. static kvůli hlavám.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Flickr - europeanpeoplesparty - EPP Summit December 2010 (149).jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "saturation": 75,
+          "popisek": "VIKTOR ORBÁN, DECEMBER 2010"
+        }
+      },
+      "pause": 0.45
+    },
+    {
+      "id": "S25b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25b.png",
+      "note": "Doloženo: ústava od 2012, volební a mediální zákony. Přepis je legální většinou, žádné trhání ani plameny.",
+      "diagram_generator": "volby",
+      "diagram": "Tři svázané spisy THE CONSTITUTION, ELECTION RULES, MEDIA LAWS, na každém přibude přepsaný řádek. Animace: spisy se otevřou s hlasem.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "assert 44,87 a 133/199 = 66,8. Pruhy zarovnané vlevo, ať je rozdíl vidět.",
+      "diagram_generator": "volby",
+      "diagram": "Dva vodorovné pruhy pod sebou: VOTES 45% a SEATS 67%, stejná šířka celku. HUNGARY, 2014. Animace: druhý pruh přeroste první.",
+      "pause": 0.6,
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "Uvozovky jen u doslovného citátu. Obě půlky nálezu musí být vidět, scéna nesmí tvrdit, že volby byly zfalšované.",
+      "diagram_generator": "volby",
+      "diagram": "Výňatek ze zprávy na dvou řádcích: A DIVERSE CHOICE a pod ním ambrově “UNDUE ADVANTAGE”. OSCE ELECTION OBSERVERS, 2014.",
+      "pause": 0.7
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Žádné vymyšlené kroky: hodnoty z vypocty/madarsko-index.csv (assert). Index klesá každý rok, největší meziroční krok 0,074, takže „nikde není hrana“ nese samo měření. Hranici 2018 NEKRESLIT jako práh na ose indexu: zařazení režimu se neřídí jen tímhle číslem.",
+      "diagram_generator": "volby",
+      "diagram": "Devět sloupců 2010 až 2018 od nuly, výška i sytost podle skutečného ročního indexu V-Dem (0.81 → 0.48). Popisek V-DEM ELECTORAL DEMOCRACY INDEX. Pod rokem 2018 NO LONGER COUNTED AS A DEMOCRACY.",
+      "pause": 1.6
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "assert 44 a 32 (DR26). Žádná jména zemí, USA přijdou až v S30.",
+      "diagram_generator": "volby",
+      "diagram": "44 malých zemí-teček na mírném svahu, 32 z nich má ztlumený reproduktor. MEDIA CENSORSHIP, 32 OF 44. Animace: reproduktory zhasínají.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Nejcitlivější část videa, proto napřed celé schodiště v klidu. Bez jmen, bez vlajky. Zdroj V-DEM v obraze.",
+      "diagram_generator": "volby",
+      "diagram": "Schodiště o čtyřech stupních: CLOSED AUTOCRACY, ELECTORAL AUTOCRACY, ELECTORAL DEMOCRACY, LIBERAL DEMOCRACY. Přes dva horní svorka DEMOCRACY. Tečka USA na nejvyšším, s rokem 2024. Vedle 2024 ELECTION: FREE AND FAIR.",
+      "pause": 0.45
+    },
+    {
+      "id": "S30b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30b.png",
+      "note": "Tečka nesmí klesnout k autokraciím, assert stupně. Podpěry jsou definice stupně, ne seznam toho, co v USA padlo: zůstanou celé, neutrální barva (ne ambrová), žádná nepraská ani nebledne, nic je nespojuje s tečkou USA.",
+      "diagram_generator": "volby",
+      "diagram": "Totéž schodiště na týchž souřadnicích. 2025: tečka USA sestoupí o JEDEN stupeň, zůstane pod svorkou DEMOCRACY. Pod nejvyšším stupněm tři podpěry RIGHTS, COURTS, PARLIAMENT se společným nadpisem WHAT THE TOP STEP TAKES naskočí s hlasem. Animace.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S30c",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30c.png",
+      "note": "Proč USA klesly (dotaz uživatele, draft 2). Tvrzení V-Dem, DR26 str. 33–35. Čísla OWID, vypocty/usa-brzdy.csv. Bez barev stran.",
+      "diagram_generator": "volby",
+      "diagram": "Dvě dvojice sloupců 2024 a 2025: CONGRESS 0.86 → 0.61, COURTS 0.90 → 0.84. CHECKS ON THE PRESIDENT, V-DEM SCORES.",
+      "pause": 0.45
+    },
+    {
+      "id": "S30d",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30d.png",
+      "note": "Druhá strana dostane slovo stejně jako Indie v S12b. Citát doslova.",
+      "diagram_generator": "volby",
+      "diagram": "Pole s citátem “A RIDICULOUS CLAIM”, WHITE HOUSE, MARCH 2026.",
+      "pause": 2.4
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Námitka diváka, bez ironie.",
+      "diagram_generator": "ticho",
+      "diagram": "Postava s nákupní taškou jde od hlučné bubliny POLITICS ke klidnému domku.",
+      "pause": 0.9
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "assert 5 (HRW). Text cenovek se necituje, jen čmáranice: hlas říká „little notes about the war“.",
+      "diagram_generator": "ticho",
+      "diagram": "Regál se zbožím a řadou cenovek. Pět cenovek se přetočí z čísel na řádky drobného písma. Animace.",
+      "pause": 0.5,
+      "anim": "animace"
+    },
+    {
+      "id": "S33",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "VYBRÁNO Z KONTAKTNÍHO LISTU. Karen Veldkamp, 26. 11. 2024, CC BY-SA 4.0. Je to až PO propuštění (výměna vězňů 1. 8. 2024), popisek to musí říct. static, portrét.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Alexandra Skochilenko.jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "saturation": 80,
+          "fit": 0.9,
+          "popisek": "SASHA SKOCHILENKO, AFTER HER RELEASE, 2024"
+        }
+      },
+      "pause": 1.2
+    },
+    {
+      "id": "S34",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S34.png",
+      "note": "Zmizí JEDNA, ztichnou všichni: to je tvrzení scény.",
+      "diagram_generator": "ticho",
+      "diagram": "Řada deseti postav s bublinami, jedna zmizí a ostatním bubliny postupně zhasnou. Animace.",
+      "pause": 0.45,
+      "anim": "animace"
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "Ručička měří, co vláda slyší, ne jak je zle.",
+      "diagram_generator": "ticho",
+      "diagram": "Budova s velkým uchem a přístrojem, jehož ručička klesne na nulu; okna kolem blikají SOS bez zvuku. Animace.",
+      "pause": 1.4,
+      "anim": "animace"
+    },
+    {
+      "id": "S36",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S36.png",
+      "note": "VYBRÁNO Z KONTAKTNÍHO LISTU. Hliněné hutě v polích, říjen 1958, foto Čang Čching-jün, volné dílo: rolníci tavili železo místo sklizně. Barevný plakát z téhož roku NE, u malířů není volné dílo jisté.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Soil blast furnaces.jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "fit": 0.9,
+          "popisek": "FURNACES BUILT IN THE FIELDS, CHINA, OCTOBER 1958"
+        }
+      },
+      "pause": 0.4
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Schéma BEZ čísel a s popiskem NOT TO SCALE: poměr není doložený. Sýpka, ne lidé. Výška dílu u obou sloupců stejná (assert): tím je vidět, že se bere podle hlášení, ale ze skutečné sklizně.",
+      "diagram_generator": "ticho",
+      "diagram": "Dva sloupce obilí: REPORTED čárkovaně vysoký, REAL plný nízký. Pořadí: 1) na čárkovaném se vyznačí díl STATE SHARE, 2) týž díl, stejně vysoký, přejede vodorovně na plný sloupec, 3) ukousne ho ze skutečného obilí a odveze, 4) zbytek LEFT FOR THE VILLAGE je proužek. NOT TO SCALE. Animace.",
+      "pause": 0.7,
+      "anim": "animace"
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Prázdné noviny = konvence prázdného listu. Číslo obětí jen slovy TENS OF MILLIONS. Žádná těla.",
+      "diagram_generator": "ticho",
+      "diagram": "Tři listy kalendáře 1959, 1960, 1961, pod nimi prázdná novinová strana a prázdná lavice opozice.",
+      "pause": 2.0
+    },
+    {
+      "id": "S39",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "VYBRÁNO Z KONTAKTNÍHO LISTU. Archiv LSE přes Flickr Commons, kolem 2000, bez známých omezení. Celá hlava s odstupem, bez nájezdu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Amartya Sen , c2000 (4379245908).jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "saturation": 75,
+          "fit": 0.84,
+          "popisek": "AMARTYA SEN, AROUND 2000"
+        }
+      },
+      "pause": 0.45
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Dva tlaky na jednu židli. Žádná osoba na židli.",
+      "diagram_generator": "ticho",
+      "diagram": "Vládní stůl mezi dvěma stranami: ráno na něj dopadnou noviny, z druhé strany se blíží kalendář ELECTION DAY. Animace.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Světlo neznamená poruchu desky, ukazuje závadu pod ní. Popsaný list = páteř.",
+      "diagram_generator": "ticho",
+      "diagram": "Stížnost jako kontrolka na přístrojové desce: popsaný list zapadne do štěrbiny a rozsvítí se ambrové světlo u místa závady. Animace.",
+      "pause": 0.45,
+      "anim": "animace"
+    },
+    {
+      "id": "S42",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S42.png",
+      "note": "Humor, bez konkrétního politika.",
+      "diagram_generator": "ticho",
+      "diagram": "Táž deska, svítí skoro všechna světla: SLOW, UNFAIR, BROKEN PROMISES, FOOLS.",
+      "pause": 0.7
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Hlavní pointa. VÝZVA za touhle scénou.",
+      "diagram_generator": "ticho",
+      "diagram": "Dvoje dveře: GOOD GOVERNMENT s čárkovaným nápisem NOT INCLUDED a EXIT s plnou klikou, popisek FOR A BAD ONE. Levý dolní roh prázdný.",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Citát ODIHR 13. 4. 2026 doslova; metafora a nález pozorovatelů se tu potkají. Náklon malý a pevný pro S44–S46.",
+      "diagram_generator": "hriste",
+      "diagram": "RÝM hriste(): totéž hřiště, teď se nakloní. HUNGARY, 2026 a citát “NO LEVEL PLAYING FIELD”. Levý dolní roh prázdný. Animace: náklon.",
+      "pause": 0.45,
+      "anim": "animace"
+    },
+    {
+      "id": "S45",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S45.png",
+      "note": "VYBRÁNO Z KONTAKTNÍHO LISTU. Dav sleduje obrazovky 12. 4. 2026 ve 22:51, Vauia Rex, CC0. Předčí portrét vítěze: scéna je o prohře a účasti. Ověřeno i metadaty Commons: EXIF 2026-04-12 22:51:29, GPS Bem rakpart, autor a CC0 sedí (factcheck S45).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Budapest 20260412 225128.jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "saturation": 85,
+          "popisek": "BUDAPEST, ELECTION NIGHT, 12 APRIL 2026"
+        }
+      },
+      "pause": 0.9
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Gól dává duté družstvo DO KOPCE. Směr ověřit proti S22: brána i výplň družstev stejné. Míč se nikdy nepohne bez kopu a drží se trávníku; rychlost do kopce klesá (assert), mezi kopy je vidět námaha.",
+      "diagram_generator": "hriste",
+      "diagram": "Nakloněné hřiště. Hráč dutého družstva míč kopne, míč do kopce zpomaluje a skoro se zastaví, druhý hráč ho dokopne a míč těsně přejede čáru brány plného družstva. Skóre se přepne. Animace.",
+      "pause": 2.2,
+      "anim": "animace"
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "assert 3 ze 4 (76,7 %, vypocty/rezimy.py). Stejné listy jako páteř. Meze i s chybějícími zeměmi 76,5–76,7 % (factcheck S47).",
+      "diagram_generator": "listy",
+      "diagram": "Čtyři kolébky, tři s prázdným listem a jedna s popsaným. THREE IN FOUR, BORN IN 2025. Animace: listy dosednou.",
+      "pause": 0.8,
+      "anim": "animace"
+    },
+    {
+      "id": "S48",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Náhoda narození. Horní polovina volná pro závěrečnou obrazovku.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: hrací kostka a pod ní dva listy, popsaný a prázdný.",
+      "pause": 1.0
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "VÝPLATA S01: stejná postava i list, jen zmenšené. Písmo jako čmáranice, ne heslo.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: RÝM papir(), táž postava jako v S01 drží list, tentokrát popsaný. Nikdo nepřichází.",
+      "pause": 1.6
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Otázka bez správné odpovědi. Drží do konce, nehýbe se.",
+      "diagram_generator": "zaver",
+      "diagram": "Jen pod ZAVER_Y: dva listy, popsaný a prázdný, mezi nimi čárkovaná spojnice s otazníkem. DID YOU TAKE IT FOR GRANTED?",
+      "pause": 2.0
+    }
+  ]
+}

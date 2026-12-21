@@ -34,7 +34,7 @@ mientras el alcohol estaba ahí.
 
 <!-- S07 -->
 El alcohol es un depresor.
-No en el sentido de tristeza.
+No es que te ponga triste.
 Reduce la actividad del cerebro.
 
 <!-- S08 -->
@@ -135,7 +135,7 @@ tiene síntomas de abstinencia
 cuando deja de beber o bebe menos.
 
 <!-- S23 -->
-Solo de tres a cinco de cada cien
+De ellos, solo de tres a cinco de cada cien
 llegan al delirium tremens.
 Puede matar.
 El tratamiento moderno lo ha hecho
@@ -144,14 +144,14 @@ mucho menos probable.
 <!-- S24 -->
 Y puede empeorar cada vez.
 Quienes han pasado
-por muchas abstinencias
-suelen tenerlas más graves.
-En animales, la abstinencia repetida
-empeora claramente la siguiente.
+por muchos episodios de abstinencia
+suelen tenerlos más graves.
+En animales, repetir la abstinencia
+agrava claramente el episodio siguiente.
 
 <!-- S25 -->
-Durante mucho tiempo, los médicos no entendieron
-qué lo desencadenaba.
+Durante mucho tiempo, los médicos se equivocaron
+sobre qué lo desencadenaba.
 
 <!-- S26 -->
 En 1813, un médico inglés
@@ -177,7 +177,7 @@ Otros daban grandes dosis de opio,
 un potente sedante.
 Y Sutton se dio cuenta
 de que este segundo método
-se llevaba todo el éxito.
+era el único que daba resultado.
 
 <!-- S30 -->
 Había encontrado un tratamiento que funcionaba.
@@ -223,7 +223,7 @@ Pero, por sí sola, rara vez mata.
 <!-- S37 -->
 Entonces, ¿dónde está la diferencia?
 Depende de qué parte del cerebro
-mantenía a raya la droga.
+quedaba frenada por la droga.
 
 <!-- S38 -->
 Gran parte de la abstinencia de heroína
@@ -350,8 +350,8 @@ y dejarlo puede matarte.
 <!-- S58 -->
 La advertencia no está diciendo
 que el alcohol sea bueno para ti.
-Está diciendo lo bien que se le da al cerebro
-adaptarse.
+Está diciendo lo bueno que es el cerebro
+para adaptarse.
 
 <!-- S59 -->
 Quítalo de golpe,

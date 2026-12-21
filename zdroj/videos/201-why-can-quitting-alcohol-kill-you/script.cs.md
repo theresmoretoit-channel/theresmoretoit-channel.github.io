@@ -17,24 +17,24 @@ kdo je závislý,
 neměl by pití prudce omezit.
 
 <!-- S04 -->
-Takže když přestanete s jedem, může vás to zabít?
+Takže přestat brát jed vás může zabít?
 A neplatí to o každé droze.
 Odvykání heroinu je utrpení,
 ale samo o sobě zabíjí jen vzácně.
 
 <!-- S05 -->
-Proč tedy může zabít konec s alkoholem,
-když konec s heroinem jen vzácně?
+Proč tedy může zabít odvykání alkoholu,
+když odvykání heroinu jen vzácně?
 
 <!-- S06 -->
 Krátká odpověď:
-nebezpečný není odchod alkoholu.
-Je to to, co si mozek vybudoval,
+nebezpečí není v tom, že alkohol odchází.
+Je v tom, co si mozek vybudoval,
 zatímco v něm byl alkohol.
 
 <!-- S07 -->
 Alkohol je depresant.
-Ne ve smyslu smutku.
+Ne že by vás rozesmutnil.
 Tlumí činnost mozku.
 
 <!-- S08 -->
@@ -81,20 +81,20 @@ působit proti alkoholu.
 Teď alkohol odeberte.
 Brzdy jsou pořád slabé.
 Plyn je pořád sešlápnutý.
-A mozek se přes noc nevynuluje.
+A mozek se přes noc nevrátí do normálu.
 Trvá to dny.
 
 <!-- S15 -->
 To je odvykací stav.
 Nejde o alkohol, který by škodil při odchodu z těla,
-ale vlastní přizpůsobení mozku,
-které běží dál a nemá co vyvažovat.
+ale o vlastní přizpůsobení mozku,
+které běží dál a nic ho nevyvažuje.
 
 <!-- S16 -->
 Má zhruba daný průběh.
 Během šesti až čtyřiadvaceti hodin
 od poslední skleničky:
-třes rukou, pocení, bušení srdce,
+třes rukou, pocení, zrychlený tep,
 úzkost, nevolnost, potíže se spánkem.
 
 <!-- S17 -->
@@ -135,23 +135,23 @@ má odvykací příznaky,
 když přestane nebo pití omezí.
 
 <!-- S23 -->
-Jen tři až pět ze sta z nich
-dojde až k deliriu tremens.
+Jen u tří až pěti ze sta
+se rozvine delirium tremens.
 To může zabít.
-Moderní léčba to ale
-značně omezila.
+Moderní léčba ale riziko úmrtí
+značně snížila.
 
 <!-- S24 -->
 A při každém dalším odvykání to může být horší.
-Lidé, kteří prošli
-mnoha odvykáními,
-mívají ta další těžší.
+Kdo už má za sebou
+mnoho odvykacích stavů,
+mívá ty další těžší.
 U zvířat opakované odvykání
-další kolo jasně zhoršuje.
+jasně zhoršuje to další.
 
 <!-- S25 -->
-Lékaři dlouho nechápali,
-co ho spouští.
+Lékaři se dlouho mýlili v tom,
+co delirium spouští.
 
 <!-- S26 -->
 V roce 1813 vydal anglický lékař
@@ -162,7 +162,7 @@ kterou viděl na pobřeží Kentu.
 <!-- S27 -->
 Dal jí jméno.
 Delirium tremens.
-Třesoucí se blouznění.
+Třesavé blouznění.
 Ten název se ujal.
 
 <!-- S28 -->
@@ -177,7 +177,7 @@ Jiní dávali velké dávky opia,
 silného sedativa.
 A Sutton si všiml,
 že tenhle druhý přístup
-přinášel veškerý úspěch.
+jako jediný opravdu zabíral.
 
 <!-- S30 -->
 Našel léčbu, která fungovala.
@@ -188,9 +188,9 @@ Levné lihoviny, které přiváželi pašeráci.
 <!-- S31 -->
 Důkaz, že na vině je konec pití,
 přišel mnohem později.
-Ze studie publikované v roce 1955,
+Přinesla ho studie z roku 1955
 z federální nemocnice
-v Lexingtonu v Kentucky.
+v Lexingtonu ve státě Kentucky.
 
 <!-- S32 -->
 Výzkumníci dávali skupině pacientů alkohol
@@ -201,7 +201,7 @@ Takový pokus by dnes
 nikdo nepovolil.
 
 <!-- S33 -->
-A ti muži byli bývalí závislí na morfiu.
+A ti muži byli dřív závislí na morfiu.
 Lidé, kteří už věděli,
 jaké je přestat s opioidem.
 
@@ -226,10 +226,10 @@ Jde o to, kterou část mozku
 droga držela utlumenou.
 
 <!-- S38 -->
-Velká část odvykání od heroinu
-vychází z malého shluku buněk
+Velkou část odvykacích potíží u heroinu
+způsobuje malý shluk buněk
 v mozkovém kmeni.
-Z poplachového centra,
+Poplachové centrum,
 které funguje přes noradrenalin.
 
 <!-- S39 -->
@@ -237,7 +237,7 @@ Heroin ten poplach ztiší.
 Buňky samy zvýší svou aktivitu,
 aby to vyrovnaly.
 Odeberte heroin
-a poplach se rozječí.
+a spustí se poplach.
 
 <!-- S40 -->
 Neklid, úzkost, mizerný stav.
@@ -246,7 +246,7 @@ obvykle nepřinese záchvaty
 ani delirium jako odvykání od alkoholu.
 
 <!-- S41 -->
-Alkohol působí na něco mnohem širšího.
+Alkohol působí mnohem šířeji.
 GABA je brzda
 nervových buněk v celém mozku.
 
@@ -270,10 +270,10 @@ může způsobit záchvaty,
 které můžou ohrozit život.
 
 <!-- S45 -->
-Heroin má své vlastní nebezpečí.
-Jen běží opačným směrem.
-Ne přestat.
-Začít znovu.
+U heroinu je nebezpečí jinde.
+Je to obráceně.
+Ne když přestanete.
+Když začnete znovu.
 
 <!-- S46 -->
 Ve vězení je mnoho lidí, kteří brali drogy,
@@ -288,18 +288,18 @@ umírali bývalí vězni
 než ostatní obyvatelé státu.
 
 <!-- S48 -->
-Stará dávka zasáhne tělo,
+Stejná dávka jako dřív dopadne na tělo,
 které ztratilo toleranci.
 
 <!-- S49 -->
 Dvě drogy a tolerance
-působí proti vám oběma směry.
+vám u každé uškodí jinak.
 U heroinu je nebezpečný návrat.
 U alkoholu samotný konec.
 
 <!-- S50 -->
-Jak tedy člověka
-bezpečně dostat z alkoholu?
+Jak tedy člověku pomoct,
+aby bezpečně přestal pít?
 Dlouho byla částí odpovědi...
 další alkohol.
 
@@ -314,8 +314,8 @@ proti odvykacím příznakům, dokonce i kapačkou.
 
 <!-- S52 -->
 Dnes se to už nedoporučuje.
-Ale ta logika nebyla šílená.
-Vracela chybějící brzdu na místo.
+Ale nebylo to tak hloupé.
+Alkohol vracel chybějící brzdu na místo.
 
 <!-- S53 -->
 Dnešní standardní léčba
@@ -324,8 +324,8 @@ Benzodiazepin.
 Působí na stejnou brzdu jako alkohol.
 
 <!-- S54 -->
-Dávka se řídí příznaky,
-pod lékařským dohledem.
+Dávku podle příznaků
+upravuje lékař.
 A funguje to.
 Snižuje počet záchvatů i případů deliria.
 
@@ -344,8 +344,8 @@ Jen se to musí udělat bezpečně.
 <!-- S57 -->
 Zpátky k té větě na stránce s pravidly.
 Zní to jako rozpor.
-Alkohol vám škodí,
-a když s ním přestanete, může vás zabít.
+Alkohol vám škodí
+a přestat s ním vás může zabít.
 
 <!-- S58 -->
 To varování neříká,
@@ -355,7 +355,7 @@ přizpůsobit.
 
 <!-- S59 -->
 Odeberte alkohol náhle
-a nezůstane starý mozek.
+a nezůstane mozek jako dřív.
 Zůstane odpověď mozku na alkohol,
 a ta už nemá na co odpovídat.
 

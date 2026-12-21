@@ -28,7 +28,7 @@ padahal berhenti dari heroin jarang mematikan?
 
 <!-- S06 -->
 Jawaban singkatnya:
-bahayanya bukan karena alkohol keluar dari tubuh.
+bahayanya bukan keluarnya alkohol dari tubuh.
 Melainkan apa yang dibangun otak Anda
 selama alkohol itu ada.
 
@@ -94,7 +94,7 @@ yang terus berjalan tanpa ada penyeimbangnya.
 Gejalanya muncul dengan urutan waktu yang kurang lebih tetap.
 Dalam 6 sampai 24 jam
 setelah minuman terakhir:
-tangan gemetar, berkeringat, jantung berdebar,
+tangan gemetar, berkeringat, jantung berdetak cepat,
 cemas, mual, susah tidur.
 
 <!-- S17 -->
@@ -111,7 +111,7 @@ sekitar akhir hari pertama.
 <!-- S19 -->
 Ada yang mulai mendengar atau melihat hal
 yang sebenarnya tidak ada,
-padahal selain itu sepenuhnya sadar.
+padahal mereka tetap sadar sepenuhnya.
 
 <!-- S20 -->
 Dan bagi segelintir orang,
@@ -144,14 +144,14 @@ jauh lebih kecil.
 <!-- S24 -->
 Dan mungkin makin parah setiap kali.
 Orang yang sudah mengalami
-gejala putus berkali-kali
+gejala putus alkohol berkali-kali
 cenderung mengalami yang lebih berat.
-Pada hewan, gejala putus yang berulang
+Pada hewan, putus alkohol yang berulang
 jelas membuat episode berikutnya lebih parah.
 
 <!-- S25 -->
-Lama sekali, para dokter salah paham
-tentang apa pemicunya.
+Selama bertahun-tahun, para dokter keliru
+soal apa pemicunya.
 
 <!-- S26 -->
 Pada tahun 1813, seorang dokter Inggris
@@ -207,7 +207,7 @@ rasanya berhenti dari opioid.
 
 <!-- S34 -->
 Ini membawa kita kembali
-ke separuh lain dari pertanyaan tadi.
+ke bagian kedua dari pertanyaan tadi.
 
 <!-- S35 -->
 Heroin juga mengubah otak.
@@ -226,7 +226,7 @@ Ini soal bagian otak mana
 yang selama ini ditekan oleh zat itu.
 
 <!-- S38 -->
-Sebagian besar gejala sakau heroin
+Banyak gejala sakau heroin
 berasal dari sekelompok kecil sel
 di batang otak.
 Sebuah pusat alarm,
@@ -258,7 +258,7 @@ Itulah yang disebut kejang.
 
 <!-- S43 -->
 Dan obat-obatan yang bekerja pada rem yang sama
-berperilaku sama.
+juga punya sifat yang sama.
 Benzodiazepin, seperti diazepam.
 
 <!-- S44 -->
@@ -300,7 +300,7 @@ Pada alkohol, bahayanya justru berhenti itu sendiri.
 <!-- S50 -->
 Jadi, bagaimana cara membantu seseorang
 lepas dari alkohol dengan aman?
-Lama sekali, sebagian jawabannya
+Selama bertahun-tahun, sebagian jawabannya
 adalah... lebih banyak alkohol.
 
 <!-- S51 -->
@@ -350,19 +350,19 @@ dan berhenti minum bisa membunuh Anda.
 <!-- S58 -->
 Peringatan itu tidak mengatakan
 bahwa alkohol baik untuk Anda.
-Peringatan itu menunjukkan betapa hebatnya otak
+Peringatan itu menunjukkan betapa baiknya otak
 dalam beradaptasi.
 
 <!-- S59 -->
 Hilangkan alkohol secara mendadak,
 dan yang tersisa bukan otak yang lama.
 Yang tersisa adalah jawaban otak terhadap alkohol,
-padahal alkoholnya sudah tidak ada untuk dijawab.
+padahal sudah tidak ada lagi yang perlu dijawab.
 
 <!-- S60 -->
 Jadi, ada pertanyaan untuk Anda.
 Haruskah tantangan seperti Dry January
 memperingatkan orang soal ini dengan lebih tegas,
-atau itu justru membuat mundur orang-orang
+atau justru membuat enggan orang-orang
 yang ingin mereka bantu?
 Tulis jawaban Anda di kolom komentar.
