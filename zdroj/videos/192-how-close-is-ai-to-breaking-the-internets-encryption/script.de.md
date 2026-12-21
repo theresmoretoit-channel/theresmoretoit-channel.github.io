@@ -19,7 +19,7 @@ gaben das Weiße Haus, die NSA und die CISA
 eine gemeinsame Erklärung ab.
 Amerikanische KI-Firmen, hieß es,
 hätten Entdeckungen gemeldet,
-die einen Teil der Kryptografie betreffen,
+die sich auf einen Teil der Kryptografie auswirken,
 die derzeit im Einsatz ist.
 
 <!-- S04 -->
@@ -35,10 +35,10 @@ den man tatsächlich messen kann.
 <!-- S06 -->
 Im September 2026
 fiel ein öffentlicher Rekord.
-Ein Forscher, der Claude nutzte,
-das KI-Modell von Anthropic,
-auf Anthropics Rechnern,
-knackte die größte RSA-Zahl,
+Ein Forscher knackte mithilfe von Claude,
+dem KI-Modell von Anthropic,
+auf Anthropics Rechnern
+die größte RSA-Zahl,
 die je öffentlich geknackt wurde.
 
 <!-- S08 -->
@@ -73,8 +73,8 @@ Es gibt keinen kleinen Teiler, den man zuerst findet.
 
 <!-- S11c -->
 Und man kann sie nicht einfach alle durchprobieren.
-Es gibt ungefähr so viele Primzahlen dieser Größe
-wie eine 1 mit 305 Nullen.
+Die Anzahl der Primzahlen dieser Größe
+ist ungefähr eine 1 mit 305 Nullen.
 Das sind weit mehr, als es Atome
 im ganzen Universum gibt.
 
@@ -102,7 +102,7 @@ Darum geht es bei den Rekorden.
 Seit fast fünfzig Jahren
 versuchen Leute das.
 Und es gibt eine laufende Rangliste:
-eine Liste öffentlicher Challenge-Zahlen,
+eine öffentliche Liste von Zahlen zum Knacken,
 jede größer als die vorige.
 
 <!-- S16 -->
@@ -145,7 +145,7 @@ scheint klar, wohin das führt.
 Aber schau dir an, was die KI tatsächlich gemacht hat.
 
 <!-- S23 -->
-Beide Rekorde nutzten dieselbe Methode:
+Bei beiden Rekorden kam dieselbe Methode zum Einsatz:
 das allgemeine Zahlkörpersieb.
 Es ist der beste bekannte Weg,
 eine große Zahl zu zerlegen,
@@ -166,7 +166,7 @@ statt auf gewöhnlichen Prozessoren.
 
 <!-- S26 -->
 Dann ließ sie die Berechnung
-in den Lücken zwischen anderer Arbeit laufen,
+in den Pausen zwischen anderen Aufgaben laufen,
 auf Maschinen, die sonst
 ungenutzt geblieben wären.
 
@@ -186,11 +186,11 @@ und einen sechs Jahre alten Rekord gebrochen.
 <!-- S29 -->
 Aber es ist dieselbe alte Methode,
 nur schneller.
-Und schneller stößt an eine Wand.
+Und auch „schneller“ stößt an Grenzen.
 
 <!-- S30 -->
-Jedes zusätzliche Bit
-bringt nicht eine feste Menge Arbeit dazu.
+Mit jedem zusätzlichen Bit
+kommt nicht einfach gleich viel Arbeit dazu.
 Die Arbeit wächst viel schneller
 als die Zahl selbst.
 
@@ -209,8 +209,8 @@ etwa eine Milliarde Mal schwerer.
 
 <!-- S33 -->
 Eine Milliarde mal 30 Millionen Dollar.
-Das ist mehrere hundert Mal
-die gesamte Weltwirtschaft.
+Das ist mehrere hundert Mal so viel
+wie die gesamte Wirtschaftsleistung der Welt.
 
 <!-- S34 -->
 Beide Forscher sagten es klar.
@@ -227,10 +227,10 @@ Aber es gibt zwei Haken.
 <!-- S37 -->
 Der erste sind die alten Schlüssel.
 Weis schrieb, sein Durchlauf zeige,
-dass 1.024-Bit-Schlüssel jetzt in Reichweite
-vieler Organisationen sind,
-die Rechenzentren voller
-Grafikchips haben.
+dass 1.024-Bit-Schlüssel jetzt für viele
+Organisationen knackbar sind,
+die so viele Grafikchips haben
+wie ein ganzes Rechenzentrum.
 
 <!-- S38 -->
 Diese Schlüssel wurden vor Jahren ausgemustert.
@@ -251,20 +251,20 @@ dass KI-Agenten neue Wege gefunden hatten,
 genau diese Schlüssel anzugreifen.
 
 <!-- S40 -->
-Einer zielte darauf, wie RSA signiert,
+Einer setzte beim Signieren mit RSA an,
 ganz ohne die Zahl zu zerlegen.
 Auf dem Papier machte er das Fälschen einer Signatur
 etwa 1.600-mal billiger,
 in einem bestimmten Szenario.
-Bei einem echten Lauf an einem bekannten Test
+In der Praxis, an einer bekannten Testaufgabe,
 sank der Aufwand
-auf weniger als ein Drittel.
+etwa um den Faktor 3,5.
 
 <!-- S41 -->
-Der andere ging tatsächlich an die Zahlen.
+Der andere setzte wirklich bei den Zahlen an.
 Wenn man schon
 viele Schlüssel dieser Größe zerlegt,
-wäre jeder weitere
+wäre das bei jedem weiteren
 etwa 30-mal billiger.
 Wieder nur auf dem Papier.
 
@@ -273,7 +273,7 @@ Keiner von beiden betrifft 2.048-Bit-Schlüssel.
 Aber achte darauf, was sich geändert hat.
 Diesmal hat die KI nicht nur
 eine alte Methode schneller laufen lassen.
-Sie hat bessere Mathematik gefunden.
+Sie hat einen besseren mathematischen Ansatz gefunden.
 Zumindest auf dem Papier.
 
 <!-- S43 -->
@@ -320,14 +320,14 @@ Die versteckte Nachricht lautete:
 Computer waren schneller geworden, ja.
 Aber vor allem hatte sich die Methode geändert.
 Die Schätzung lag nicht um ein paar Bits daneben.
-Sie scheiterte,
+Sie lag daneben,
 weil jemand eine bessere Idee hatte.
 
 <!-- S52 -->
 „Wie nah“ lässt sich also
 nicht wirklich in Bits messen.
 Eine bessere Methode
-ist nicht ein bisschen näher oder ein bisschen weiter weg.
+ist kein Bit näher und kein Bit weiter weg.
 Entweder es gibt sie,
 oder nicht.
 
@@ -338,7 +338,7 @@ Und hier kommt das Gerücht zurück.
 Der Wissenschaftler, der
 „praktisch sicher“ gesagt hatte,
 ergänzte später, dass das, was er sicher wusste,
-weit hinter einem schnellen Weg zurückblieb,
+noch weit entfernt war von einem schnellen Weg,
 große Zahlen zu faktorisieren.
 Ein Gerücht, schrieb er,
 ist ein Gerücht ist ein Gerücht.
@@ -351,10 +351,10 @@ eine gemeinsame Erklärung ab.
 <!-- S56 -->
 Forscher beider Unternehmen
 hatten unabhängig voneinander
-Schwächen gefunden,
+Schwächen gefunden
 „in einem Teil der Kryptografie,
 die das Internet schützt“,
-beim Testen von Modellen,
+und zwar beim Testen von Modellen,
 die noch nicht öffentlich sind.
 
 <!-- S56b -->
@@ -387,7 +387,7 @@ Beide Firmen ziehen
 die Umstellung ihrer eigenen Systeme
 auf Post-Quanten-Kryptografie,
 die künftigen Quantencomputern standhalten soll,
-von „in einigen Jahren“
+von einem Termin in mehreren Jahren
 auf das erste Halbjahr 2027 vor.
 
 <!-- S59b -->
@@ -399,9 +399,9 @@ und einen so großen hat noch niemand gebaut.
 
 <!-- S59c -->
 Post-Quanten-Kryptografie heißt: neue Schlösser,
-gebaut auf anderer Mathematik,
-die keine bekannte Methode schnell knackt,
-auf keiner Art von Computer.
+gebaut auf anderer Mathematik.
+Keine bekannte Methode knackt sie schnell,
+egal auf welcher Art von Computer.
 
 <!-- S60 -->
 Nichts davon sagt, dass RSA geknackt ist.
@@ -414,7 +414,7 @@ die Verschlüsselung des Internets zu knacken?
 
 <!-- S64 -->
 Mit roher Gewalt:
-unvorstellbar weit.
+unvorstellbar weit weg.
 Mit einer neuen Idee:
 Außerhalb der Labore weiß das niemand.
 

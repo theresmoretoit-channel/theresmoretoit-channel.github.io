@@ -18,35 +18,35 @@ từ 24 thế kỷ nay.
 Vào thế kỷ 4 TCN,
 một nhà thơ hài kịch Hy Lạp tên là Eubulus
 để cho thần rượu vang giải thích
-thế nào là một bữa tiệc biết điều.
+thế nào là một bữa tiệc có chừng mực.
 
 <!-- S05 -->
 Người Hy Lạp pha rượu vang với nước,
-trong những chiếc vò lớn gọi là krater.
+trong những chiếc bát lớn gọi là krater.
 Và vị thần nói:
 với những người biết điều,
-ta chỉ pha 3 vò.
+ta chỉ pha 3 bát.
 
 <!-- S06 -->
-Vò thứ nhất dành cho sức khỏe.
-Vò thứ hai, cho tình yêu và khoái lạc.
-Vò thứ ba, cho giấc ngủ.
+Bát thứ nhất dành cho sức khỏe.
+Bát thứ hai, cho tình yêu và khoái lạc.
+Bát thứ ba, cho giấc ngủ.
 
 <!-- S07 -->
-Từ đó trở đi, các vò không còn là của thần nữa.
-Vò thứ tư thuộc về sự xấc xược.
-Vò thứ năm, về la hét.
-Vò thứ sáu, về những cuộc quậy phá.
+Từ đó trở đi, các bát không còn là của thần nữa.
+Bát thứ tư thuộc về sự xấc xược.
+Bát thứ năm thuộc về tiếng la hét.
+Bát thứ sáu thuộc về những cuộc chè chén ồn ào.
 
 <!-- S08 -->
-Vò thứ bảy, về những con mắt bầm tím.
-Vò thứ tám, về giấy triệu tập ra tòa.
-Vò thứ chín, về cơn giận dữ.
-Và vò thứ mười, về sự điên loạn.
+Bát thứ bảy thuộc về những con mắt bầm tím.
+Bát thứ tám thuộc về giấy triệu tập ra tòa.
+Bát thứ chín thuộc về cơn giận dữ.
+Và bát thứ mười thuộc về sự điên loạn.
 
 <!-- S09 -->
 Hãy để ý xem sức khỏe nằm ở đâu.
-Ngay vò đầu tiên.
+Ngay ở bát đầu tiên.
 Mọi thứ sau đó đều xuống dốc.
 
 <!-- S10 -->
@@ -79,12 +79,12 @@ Một lời chào.
 <!-- S15 -->
 Trong tiếng Anh cổ, một lời chào phổ biến
 là wes hāl.
-Hãy khỏe mạnh. Hãy vẹn toàn.
+Hãy khỏe mạnh. Hãy lành lặn.
 
 <!-- S16 -->
 Trong Beowulf, người anh hùng
 chào một vị vua như thế.
-Chẳng có rượu nào cả.
+Chẳng dính gì đến chuyện uống rượu.
 
 <!-- S17 -->
 Rồi đến một cuốn sử về nước Anh,
@@ -98,7 +98,7 @@ với lời có nghĩa là: Muôn tâu bệ hạ, chúc người khỏe mạnh.
 Qua một người thông dịch,
 nhà vua được chỉ cho câu đáp đúng lễ:
 drinc hail.
-Uống đi, và khỏe mạnh.
+Hãy uống đi, và chúc nàng khỏe mạnh.
 
 <!-- S19 -->
 Và tác giả còn viết thêm
@@ -134,7 +134,7 @@ Tên whisky bắt nguồn từ tiếng Gael,
 nghĩa là nước của sự sống.
 Cũng vậy với eau-de-vie của Pháp,
 okowita của Ba Lan
-và aquavit của bán đảo Scandinavia.
+và aquavit của vùng Scandinavia.
 
 <!-- S25 -->
 Khoảng năm 1350, một tu sĩ tên là
@@ -147,8 +147,8 @@ và lấy lại tuổi xuân đã mất.
 Một văn bản khác cùng truyền thống ấy
 còn hứa hẹn táo bạo hơn.
 Văn bản viết: hãy dùng nó đúng cách,
-và bạn sẽ không chết vì gì cả,
-ngoài cái chết tự nhiên.
+và bạn sẽ chỉ chết
+vì những nguyên nhân tự nhiên.
 
 <!-- S27 -->
 Và các thầy thuốc thời đó
@@ -178,7 +178,7 @@ Thời đó, "health" còn có nghĩa là lời chúc rượu.
 <!-- S31 -->
 Phụ đề của sách nói rằng uống rượu chúc sức khỏe
 là tội lỗi,
-và hoàn toàn trái luật với người Kitô hữu.
+và người Kitô hữu tuyệt đối không được làm.
 
 <!-- S32 -->
 Lý do chính của Prynne là tôn giáo.
@@ -195,8 +195,8 @@ trong lúc nốc cạn ly chúc sức khỏe người khác,
 đã nuốt luôn sức khỏe của chính mình.
 
 <!-- S34 -->
-Chúc sức khỏe đủ nhiều người khác,
-và bạn sẽ mất sức khỏe của chính mình.
+Cứ uống chúc sức khỏe thật nhiều người khác,
+rồi bạn sẽ mất sức khỏe của chính mình.
 
 <!-- S35 -->
 Đó không phải quan điểm được ưa chuộng.
@@ -211,21 +211,21 @@ Và họ có cơ hội
 biến sự phản đối ấy thành luật.
 
 <!-- S37 -->
-Năm 1639, Tòa án Chung
+Năm 1639, Đại hội đồng
 của thuộc địa Vịnh Massachusetts
 đã xem xét thói quen
 uống rượu chúc nhau.
 
 <!-- S38 -->
-Tòa gọi đó là một nghi thức vô ích,
+Hội đồng gọi đó là một nghi thức vô ích,
 dẫn tới cái thói đáng ghê tởm
 là uống rượu chúc sức khỏe.
 
 <!-- S39 -->
 Thế là nó bị cấm.
-Không ai được uống chúc ai cả.
-Mức phạt là 12 xu.
-Người mới đến được cho thêm một tuần
+Không ai được nâng ly chúc người khác.
+Mức phạt là 12 pence.
+Người mới đến được cho một tuần
 để học quy định.
 
 <!-- S40 -->
@@ -255,14 +255,14 @@ Tập quán mạnh thay.
 
 <!-- S45 -->
 6 năm sau, vào năm 1645,
-tòa rút lại lệnh đó.
+hội đồng rút lại lệnh đó.
 Lệnh cấm uống rượu
 chúc nhau
 nay được bãi bỏ.
 
 <!-- S46 -->
 Lệnh cấm tồn tại gần 6 năm.
-Còn tập quán thì vẫn ở đây.
+Còn tập quán ấy thì vẫn sống đến ngày nay.
 
 <!-- S47 -->
 Đó là một câu trả lời cho câu hỏi của chúng ta.
@@ -271,9 +271,9 @@ Một thói quen chẳng cần lý do chính đáng
 Nó chỉ cần là một thói quen.
 
 <!-- S48 -->
-Nhưng Prynne và Winthrop
-có một giới hạn.
-Họ thấy được say xỉn gây ra những gì.
+Nhưng khả năng của Prynne và Winthrop
+chỉ có hạn.
+Họ thấy được hậu quả của việc say xỉn.
 Điều họ không đo được
 là rượu bia gây ra những gì
 cho sức khỏe của cả cộng đồng dân cư.
@@ -299,7 +299,7 @@ Ngày nay, rượu bia được xác định chắc chắn là có liên quan
 Miệng. Họng. Thanh quản.
 Thực quản. Gan.
 Đại tràng và trực tràng. Và vú.
-Nó gây ra chúng bằng cách nào,
+Rượu bia gây ung thư bằng cách nào,
 bạn có thể xem trong video của chúng tôi
 về việc cơ thể bạn làm gì với rượu bia.
 
@@ -335,7 +335,7 @@ Tức là khoảng 46 người mỗi giờ.
 
 <!-- S58 -->
 Thế còn một ly mỗi ngày
-vẫn được cho là
+từng được cho là
 tốt cho tim thì sao?
 
 <!-- S59 -->
@@ -354,7 +354,7 @@ vì vốn đã mắc bệnh.
 Năm 2023, một tổng quan
 gồm 107 nghiên cứu,
 với gần 5 triệu người,
-đã tính đến những người từng uống rượu
+đã hiệu chỉnh kết quả theo nhóm người đã bỏ rượu
 và những điểm yếu khác của các nghiên cứu.
 Lợi ích của việc uống ít
 không còn rõ ràng nữa.
@@ -382,7 +382,7 @@ giữa rượu bia và các bệnh ung thư gây tử vong.
 Quy định này lẽ ra có hiệu lực từ tháng 5 năm 2026.
 Năm 2025, chính phủ hoãn nó lại
 đến năm 2028.
-Lý do được đưa ra: bất ổn về thương mại.
+Lý do được đưa ra: sự bất định về thương mại.
 
 <!-- S66 -->
 Vậy là con người đã thấy vấn đề.
@@ -406,8 +406,8 @@ khi ai đó hắt hơi.
 
 <!-- S69 -->
 Đó là lời chúc mọi người cùng nói.
-Thứ gì trong ly
-là một câu hỏi khác.
+Còn trong ly có gì
+lại là chuyện khác.
 Và đôi khi, lời chúc quan trọng hơn.
 
 <!-- S70 -->

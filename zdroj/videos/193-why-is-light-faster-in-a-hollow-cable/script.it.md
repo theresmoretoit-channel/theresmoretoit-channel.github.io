@@ -5,7 +5,7 @@ dentro un filo di vetro.
 E nel vetro la luce è lenta.
 
 <!-- S02 -->
-Non lenta per i nostri standard.
+Certo, non è lenta per i nostri standard.
 Percorre comunque 200.000
 chilometri al secondo.
 Ma sono solo due terzi
@@ -49,10 +49,10 @@ quindi fa un percorso più lungo, a zigzag.
 
 <!-- S09 -->
 Possiamo verificarlo.
-Misura il vetro da solo,
-e la luce lì dentro è circa un terzo più lenta.
-Misura la fibra finita,
-e la differenza tra i due casi
+Misura la velocità della luce nel solo vetro,
+ed è circa un terzo più bassa.
+Misurala nella fibra finita,
+e la differenza tra i due valori
 è inferiore allo 0,5%.
 
 <!-- S10 -->
@@ -67,9 +67,9 @@ un attimo dopo.
 Tanti piccoli ritardi che si sommano.
 
 <!-- S12 -->
-È un'immagine ordinata.
+È una spiegazione semplice ed elegante.
 Ma non è così che i fisici
-la spiegano davvero.
+lo spiegano davvero.
 La loro versione è più strana.
 E lì niente aspetta mai.
 
@@ -111,7 +111,7 @@ Resta indietro
 rispetto alla luce che l'ha generata.
 
 <!-- S19 -->
-Ora sommiamo le due.
+Ora sommiamo le due onde.
 Un'onda grande,
 più un'onda piccola
 che è in ritardo.
@@ -120,14 +120,14 @@ che è in ritardo.
 La somma è la stessa onda,
 spostata leggermente indietro.
 Le sue creste arrivano
-una frazione più tardi
-di quanto sarebbero arrivate.
+un istante più tardi
+di quanto avrebbero fatto altrimenti.
 
 <!-- S21 -->
-Un atomo dà una spinta minuscola.
+Un atomo la sposta appena.
 Ma la luce incontra milioni di atomi
 in ogni millimetro.
-Spinta dopo spinta,
+Spostamento dopo spostamento,
 le creste restano sempre
 più indietro.
 
@@ -135,18 +135,18 @@ più indietro.
 E un segnale vero
 non è un'unica onda perfetta.
 È un breve impulso,
-fatto di una stretta gamma di frequenze.
-Il vetro trattiene ciascuna di esse
-di una quantità leggermente diversa,
-così il punto in cui si allineano tutte,
+fatto di onde in una stretta gamma di frequenze.
+Il vetro ritarda ciascuna di esse
+in misura leggermente diversa,
+così il punto in cui le loro creste coincidono,
 cioè l'impulso stesso,
 resta indietro ancora più delle creste.
 È questo il ritardo che conta in un cavo.
 
 <!-- S23 -->
 Ecco la parte strana.
-Le singole onde di questo quadro
-viaggiano alla piena velocità della luce.
+In questa spiegazione, le singole onde
+viaggiano alla velocità della luce nel vuoto.
 Ma non viaggiano da sole.
 
 <!-- S24 -->
@@ -157,7 +157,7 @@ A restare indietro è la somma.
 <!-- S25 -->
 E il vetro è denso.
 Così tanti elettroni,
-così tante spinte,
+così tanti spostamenti,
 che alla fine la luce
 è un terzo più lenta che nel vuoto.
 
@@ -187,20 +187,20 @@ del vetro che lo circonda.
 La luce che colpisce il bordo
 con un angolo radente non può uscire.
 Viene riflessa indietro, tutta,
-ancora e ancora, per chilometri.
+più e più volte, per chilometri.
 
 <!-- S31 -->
 Ma funziona solo
 se il nucleo è la parte più lenta.
-Fai il nucleo d'aria,
-ed è il contrario.
+Se il nucleo lo fai d'aria,
+è il contrario.
 
 <!-- S32 -->
 La luce in un nucleo d'aria
-non rimbalza in modo pulito sul vetro.
-A ogni rimbalzo, un po' ne filtra dentro.
+non viene riflessa del tutto dal vetro.
+A ogni rimbalzo, una parte filtra nel vetro.
 Un comune tubo di vetro
-lascia semplicemente disperdere la luce.
+lascia semplicemente scappare la luce.
 
 <!-- S33 -->
 Per tenere la luce nell'aria
@@ -232,12 +232,12 @@ per circa 3 centimetri.
 <!-- S38 -->
 Negli anni successivi
 migliorò parecchio,
-e poi andò a sbattere contro un muro.
+e poi andò a sbattere contro una parete.
 Le sue sottili pareti di vetro
 avevano minuscole increspature,
 congelate lì durante la filatura della fibra.
-Quelle disperdevano la luce,
-e la fibra ne perdeva ancora molta più
+Quelle diffondevano la luce,
+e la fibra perdeva ancora molta più luce
 di una fibra normale.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ una parete di vetro fa una cosa
 che hai già visto in una bolla di sapone.
 
 <!-- S43 -->
-Una bolla ha quei colori perché è sottile.
+Una bolla è colorata perché la sua pellicola è sottile.
 La luce si riflette sul fronte della pellicola,
 e sul retro,
 e i due riflessi si sommano
@@ -281,7 +281,7 @@ viene rimandata nel nucleo cavo.
 
 <!-- S45 -->
 Quindi la luce non è trattenuta
-da una parete solida.
+da una parete piena.
 È trattenuta dai riflessi
 di quelle sottili pellicole di vetro,
 modellati dall'interferenza.
@@ -292,8 +292,8 @@ dentro il vetro
 è ciò che la tiene fuori dal vetro.
 
 <!-- S47 -->
-Nei progetti migliori,
-solo circa una parte su diecimila
+Nelle fibre migliori,
+solo un decimillesimo circa
 della luce sta dentro il vetro.
 Il resto viaggia nell'aria,
 a più del 99%
@@ -339,7 +339,7 @@ torniamo al 1966.
 
 <!-- S55 -->
 All'epoca la fibra di vetro era inutile
-su qualunque distanza reale.
+su distanze anche solo un po' lunghe.
 Dopo appena 20 metri,
 il 99% della luce
 era sparito.
@@ -361,20 +361,20 @@ Corning realizzò una fibra che ci riusciva.
 Kao in seguito vinse il premio Nobel.
 
 <!-- S59 -->
-Poi vennero decenni
-di vetro sempre più pulito,
+Poi, per decenni,
+si produsse vetro sempre più puro,
 finché il limite divenne il vetro stesso.
 
 <!-- S60 -->
 Anche il vetro perfettamente puro
-ha minuscole increspature congelate
-nella sua densità.
-Disperdono la luce,
-come l'aria disperde la luce del sole
+ha minuscole variazioni di densità,
+congelate al suo interno.
+Diffondono la luce,
+come l'aria diffonde la luce del sole
 e colora il cielo di blu.
 
 <!-- S61 -->
-Non c'è pulizia che le elimini.
+Quelle non si possono eliminare.
 Negli ultimi 40 anni
 la migliore fibra di vetro è migliorata
 di meno del 10%.
@@ -398,7 +398,7 @@ Per alcuni, tutto.
 <!-- S65 -->
 Nel 2010 un'azienda spese
 circa 300 milioni di dollari
-per un cavo di vetro più diritto
+per un cavo di vetro dal percorso più diretto
 da Chicago al New Jersey,
 per i trader di borsa.
 L'andata e ritorno richiedeva 13 millisecondi.
@@ -406,7 +406,7 @@ L'andata e ritorno richiedeva 13 millisecondi.
 <!-- S66 -->
 Nel giro di tre anni
 lo batterono le torri a microonde,
-attraverso l'aria aperta.
+trasmettendo il segnale nell'aria.
 Circa 8 millisecondi.
 
 <!-- S67 -->
@@ -425,9 +425,9 @@ nella rete dei suoi data center.
 <!-- S69 -->
 Per mezzo secolo,
 il modo per mandare la luce più lontano
-è stato rendere il vetro più pulito.
+è stato rendere il vetro più puro.
 A batterlo, alla fine,
-è stato soprattutto il nulla.
+è stato un quasi niente.
 
 <!-- S70 -->
 Allora, ecco una domanda per te.

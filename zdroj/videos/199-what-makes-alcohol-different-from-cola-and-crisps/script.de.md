@@ -54,8 +54,8 @@ und Sie merken nichts davon.
 <!-- S09 -->
 Dann die Pommes.
 Fett aus einer frittierten Mahlzeit kreist im Blut,
-stundenlang,
-mit einem Höhepunkt etwa drei bis vier Stunden nach dem Essen.
+stundenlang, und der Spiegel erreicht
+etwa drei bis vier Stunden nach dem Essen den Höhepunkt.
 
 <!-- S10 -->
 Das Bier enthält etwa 18 Gramm
@@ -81,14 +81,14 @@ Bis zum Morgen ist das meiste davon weg.
 Zucker. Salz. Fett. Alkohol. Rauch.
 Um jedes davon kümmert sich ein anderes System.
 Aber mit etwas fertigzuwerden
-ist nicht dasselbe, wie es ungeschehen zu machen.
+heißt noch nicht, seine Folgen zu beseitigen.
 
 <!-- S14 -->
 Dass der Körper das überhaupt schafft,
 ist trotzdem kein Zufall.
 Das tut er den ganzen Tag, jeden Tag.
 Man nennt das Homöostase:
-Ihr Inneres stabil zu halten,
+Ihr inneres Milieu stabil zu halten,
 egal, was von außen hereinkommt.
 
 <!-- S15 -->
@@ -169,7 +169,7 @@ In einem Experiment vor wenigen Jahren
 vermehrten sich Erreger von Lebensmittelvergiftungen
 in alkoholfreiem Bier.
 Mit etwa 3 Prozent zugesetztem Alkohol
-taten sie es nicht.
+vermehrten sie sich nicht.
 
 <!-- S28 -->
 Im Jahr 1854 wütete die Cholera
@@ -199,9 +199,9 @@ War es also das Bier?
 Die Brauerei hatte einen eigenen tiefen Brunnen.
 
 <!-- S33 -->
-Und ein Armenhaus in der Nähe,
+Und in einem Armenhaus in der Nähe,
 mit eigenem Brunnen,
-verlor fünf Menschen
+starben fünf Menschen
 von über 500.
 
 <!-- S34 -->
@@ -296,12 +296,12 @@ Und Alkohol kann
 eine schwere körperliche Abhängigkeit verursachen,
 mit einem Entzug, der gefährlich sein kann.
 Dasselbe, was Sie entspannt,
-kann es schwer machen aufzuhören.
+kann es schwer machen, aufzuhören.
 
 <!-- S49 -->
 Die Zigarette ist der umgekehrte Fall.
 Heute Abend passiert nichts Dramatisches.
-Der Schaden kommt schleichend, aber gewaltig.
+Der Schaden kommt schleichend, ist aber gewaltig.
 Etwa die Hälfte der langjährigen Raucher
 stirbt am Ende daran.
 Kein Maß an Rauchen gilt als unbedenklich.
@@ -318,7 +318,7 @@ um Ihnen ihre Geschichte zu erzählen.
 <!-- S50 -->
 Tabakrauch, Alkohol
 und verarbeitetes Fleisch
-stehen alle in derselben höchsten Gruppe
+gehören alle zur selben höchsten Gruppe
 bekannter Krebsursachen.
 Das klingt, als wären
 sie gleich gefährlich.
@@ -357,8 +357,8 @@ wie bei allem anderen auf diesem Tisch.
 Und eine schnelle. Heute Abend.
 
 <!-- S56 -->
-Und was irgendetwas davon schädlich macht,
-ist selten ein Glas, eine Dose oder eine Tüte.
+Und schädlich wird davon selten etwas
+durch ein Glas, eine Dose oder eine Tüte.
 Es geht darum, wie viel, wie oft
 und wie lange.
 
@@ -375,7 +375,7 @@ Ihre Körper haben es trotzdem geschafft.
 
 <!-- S59 -->
 Ein gesundes Leben ist kein Leben ohne Risiko.
-Es heißt zu wissen, welche Risiken Sie eingehen
+Es bedeutet zu wissen, welche Risiken Sie eingehen
 und wie groß sie wirklich sind.
 
 <!-- S60 -->

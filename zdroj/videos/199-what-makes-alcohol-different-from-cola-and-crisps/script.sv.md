@@ -35,7 +35,7 @@ som Världshälsoorganisationen rekommenderar.
 Inom en halvtimme
 stiger ditt blodsocker med en tredjedel eller mer.
 Bukspottkörteln svarar med insulin,
-och ungefär två timmar efter drycken
+och ungefär två timmar efter att du druckit
 är det tillbaka där det började.
 
 <!-- S07 -->
@@ -55,7 +55,7 @@ och du märker ingenting.
 Sedan pommes fritesen.
 Fett från en friterad måltid cirkulerar i blodet
 i flera timmar
-och når sin topp ungefär tre till fyra timmar efter maten.
+och halten toppar ungefär tre till fyra timmar efter maten.
 
 <!-- S10 -->
 Ölen innehåller ungefär 18 gram
@@ -79,16 +79,16 @@ Till morgonen är det mesta borta.
 
 <!-- S13 -->
 Socker. Salt. Fett. Alkohol. Rök.
-Vart och ett hanteras av ett annat system.
+Vart och ett hanteras av sitt eget system.
 Men att ta hand om något
-är inte samma sak som att göra det ogjort.
+är inte samma sak som att ta bort följderna.
 
 <!-- S14 -->
 Att kroppen alls klarar det
 är ändå ingen slump.
 Det är vad den gör hela dagen, varje dag.
 Det kallas homeostas:
-att hålla ditt inre stabilt,
+att hålla kroppens inre miljö stabil,
 vad som än kommer utifrån.
 
 <!-- S15 -->
@@ -159,7 +159,7 @@ En billig källa till kalorier
 för människor med tungt kroppsarbete.
 
 <!-- S26 -->
-Men det finns en verklig kärna i myten.
+Men det finns en kärna av sanning i myten.
 Vid bryggning värms vattnet upp.
 Jäsningen gör drycken surare.
 Och alkoholen i sig är en barriär.
@@ -191,7 +191,7 @@ att de inte drack vatten alls.
 <!-- S31 -->
 Några hus bort hade en fabrik
 två baljor med vatten från pumpen
-framställda åt arbetarna.
+åt sina arbetare.
 Arton av dem dog.
 
 <!-- S32 -->
@@ -333,8 +333,8 @@ Inte hur mycket.
 Femtio gram processat kött om dagen
 höjer risken för tarmcancer
 med ungefär 18 procent.
-Rökning gör lungcancer
-15 till 30 gånger mer sannolik.
+Rökning ökar risken för lungcancer
+15 till 30 gånger.
 Olika cancerformer. Samma grupp.
 Inte samma fara.
 
@@ -344,7 +344,7 @@ ger kroppen inte upp.
 En stor brittisk studie visade
 att de som slutade runt 30 års ålder
 undvek nästan hela den extra risken.
-Även att sluta vid 50 halverade den.
+Även de som slutade vid 50 halverade den.
 
 <!-- S54 -->
 Så vad skiljer alkohol
@@ -375,7 +375,7 @@ Deras kroppar fick det att fungera ändå.
 
 <!-- S59 -->
 Ett hälsosamt liv är inte ett liv utan risker.
-Det är att veta vilka risker du tar,
+Det handlar om att veta vilka risker du tar,
 och hur stora de egentligen är.
 
 <!-- S60 -->

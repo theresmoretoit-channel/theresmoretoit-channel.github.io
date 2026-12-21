@@ -14,10 +14,10 @@ Pas juste se sentir mal. Mourir.
 Et ce n'est pas pour faire peur.
 Les recommandations médicales britanniques disent la même chose :
 une personne dépendante
-doit éviter de réduire brutalement sa consommation.
+devrait éviter de réduire brutalement sa consommation.
 
 <!-- S04 -->
-Arrêter un poison peut donc vous tuer ?
+Arrêter de prendre un poison peut donc vous tuer ?
 Et ce n'est pas vrai pour toutes les drogues.
 Le sevrage de l'héroïne est pénible,
 mais à lui seul, il tue rarement.
@@ -34,7 +34,7 @@ pendant que l'alcool était là.
 
 <!-- S07 -->
 L'alcool est un dépresseur.
-Pas au sens de la tristesse.
+Ça ne veut pas dire qu'il vous déprime.
 Il ralentit l'activité du cerveau.
 
 <!-- S08 -->
@@ -69,7 +69,7 @@ Dans une petite étude de 1976,
 des médecins d'un service d'urgences
 ont trouvé des patients avec un taux d'alcool
 plus de cinq fois supérieur
-à la limite britannique pour conduire.
+à la limite légale pour conduire au Royaume-Uni.
 
 <!-- S13 -->
 La moitié d'entre eux présentaient
@@ -132,7 +132,7 @@ C'est fréquent ?
 Environ la moitié des personnes
 qui ont un trouble de l'usage de l'alcool
 ont des symptômes de sevrage
-quand elles arrêtent ou réduisent.
+quand elles arrêtent ou réduisent leur consommation.
 
 <!-- S23 -->
 Seules 3 à 5 sur 100 d'entre elles
@@ -145,7 +145,7 @@ bien moins probable.
 Et ça peut empirer à chaque fois.
 Les personnes qui sont passées
 par de nombreux sevrages
-ont tendance à en faire de plus sévères.
+ont tendance à en vivre de plus sévères.
 Chez l'animal, les sevrages répétés
 aggravent nettement le suivant.
 
@@ -234,7 +234,7 @@ qui fonctionne avec la noradrénaline.
 
 <!-- S39 -->
 L'héroïne baisse le volume de cette alarme.
-Les cellules montent leur propre volume
+Les cellules, elles, montent le son
 pour compenser.
 Retirez l'héroïne,
 et l'alarme se déclenche.
@@ -270,8 +270,8 @@ peut provoquer des crises convulsives,
 potentiellement mortelles.
 
 <!-- S45 -->
-L'héroïne a son propre danger.
-Simplement, il va dans l'autre sens.
+L'héroïne a aussi son danger.
+Sauf que c'est l'inverse.
 Pas l'arrêt.
 La reprise.
 
@@ -288,12 +288,12 @@ plus de risques de mourir d'une overdose
 que les autres habitants de l'État.
 
 <!-- S48 -->
-L'ancienne dose frappe un corps
+La même dose qu'avant arrive dans un corps
 qui a perdu sa tolérance.
 
 <!-- S49 -->
 Deux drogues, et la tolérance
-joue contre vous dans les deux sens.
+joue contre vous, chaque fois autrement.
 Avec l'héroïne, le danger, c'est d'y revenir.
 Avec l'alcool, c'est l'arrêt lui-même.
 
@@ -350,12 +350,12 @@ et l'arrêter peut vous tuer.
 <!-- S58 -->
 L'avertissement ne dit pas
 que l'alcool est bon pour vous.
-Il dit à quel point le cerveau est doué
-pour s'adapter.
+Il dit à quel point le cerveau est bon
+quand il s'agit de s'adapter.
 
 <!-- S59 -->
 Retirez l'alcool brutalement,
-et ce qui reste, ce n'est pas l'ancien cerveau.
+et ce qui reste, ce n'est pas le cerveau d'avant.
 C'est la réponse du cerveau à l'alcool,
 alors qu'il n'y a plus rien à quoi répondre.
 

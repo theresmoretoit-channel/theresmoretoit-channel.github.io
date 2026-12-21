@@ -30,7 +30,7 @@ Lasi hidastaa valoa
 noin kolmanneksella.
 
 <!-- S06 -->
-Mutta se vain siirtää kysymystä.
+Mutta siitä seuraa vain uusi kysymys.
 Miksi lasi ylipäätään hidastaa valoa?
 Valo ei väsy.
 Eikä se kahlaa lasin läpi
@@ -49,10 +49,10 @@ joten se kulkee pidemmän siksak-reitin.
 
 <!-- S09 -->
 Sen voi testata.
-Mittaa pelkkä lasi,
-niin valo on siinä noin kolmanneksen hitaampaa.
-Mittaa valmis kuitu,
-niin ero näiden kahden välillä
+Kun mitataan nopeus pelkässä lasissa,
+valo on siinä noin kolmanneksen hitaampaa.
+Kun mitataan nopeus valmiissa kuidussa,
+ero näiden kahden välillä
 on alle puoli prosenttia.
 
 <!-- S10 -->
@@ -67,7 +67,7 @@ hetkeä myöhemmin.
 Monta pientä viivettä, jotka kasautuvat.
 
 <!-- S12 -->
-Se on siisti selitys.
+Se on kauniin yksinkertainen selitys.
 Mutta fyysikot eivät
 oikeasti selitä sitä noin.
 Heidän versionsa on oudompi.
@@ -106,7 +106,7 @@ Se lähettää oman pienen aaltonsa,
 samalla taajuudella.
 
 <!-- S18 -->
-Ja tuo pieni aalto on eri tahdissa.
+Ja tuo pieni aalto on eri vaiheessa.
 Se jää jälkeen
 valosta, joka sen synnytti.
 
@@ -118,9 +118,9 @@ joka on myöhässä.
 
 <!-- S20 -->
 Summa on sama aalto,
-hiukan taaksepäin siirtyneenä.
+hiukan taaksepäin tönäistynä.
 Sen harjat saapuvat
-murto-osan myöhemmin
+aavistuksen myöhemmin
 kuin muuten saapuisivat.
 
 <!-- S21 -->
@@ -135,17 +135,17 @@ kauemmas jälkeen.
 Eikä todellinen signaali
 ole yksi täydellinen aalto.
 Se on lyhyt pulssi,
-joka koostuu kapeasta taajuusalueesta.
+joka koostuu taajuudeltaan lähekkäisistä aalloista.
 Lasi hidastaa jokaista niistä
 hieman eri verran,
-joten kohta, jossa ne kaikki osuvat kohdakkain,
+joten kohta, jossa ne kaikki ovat samassa vaiheessa,
 eli itse pulssi,
 jää jälkeen vielä enemmän kuin harjat.
 Juuri se viive ratkaisee kaapelissa.
 
 <!-- S23 -->
-Tässä tulee outo osa.
-Tämän kuvan yksittäiset aallot
+Ja nyt tulee se outo juttu.
+Tässä selityksessä yksittäiset aallot
 kulkevat täyttä valon nopeutta.
 Mutta ne eivät kulje yksin.
 
@@ -166,8 +166,8 @@ Ilmassakin on elektroneja,
 mutta se on lähes 2000 kertaa
 harvempaa.
 Valo hidastuu siinä
-alle kolmen sadasosan
-prosentin verran.
+alle kolme prosentin
+sadasosaa.
 
 <!-- S27 -->
 Jos ongelma siis on lasi,
@@ -187,7 +187,7 @@ kuin sitä ympäröivä lasi.
 Valo, joka osuu reunaan
 loivassa kulmassa, ei pääse ulos.
 Se heijastuu takaisin, kokonaan,
-yhä uudelleen, kilometrien ajan.
+yhä uudelleen, kilometrikaupalla.
 
 <!-- S31 -->
 Mutta se toimii vain,
@@ -197,10 +197,10 @@ niin asia on päinvastoin.
 
 <!-- S32 -->
 Ilmaytimessä kulkeva valo
-ei heijastu lasista siististi.
+ei heijastu lasista kokonaan.
 Osa siitä vuotaa lasiin joka heijastuksella.
-Pelkkä lasiputki
-vain valuttaa valon hukkaan.
+Tavallisesta lasiputkesta
+valo vain karkaa pois.
 
 <!-- S33 -->
 Jotta valo pysyisi ilmassa,
@@ -241,15 +241,15 @@ ja kuitu menetti sitä yhä paljon enemmän
 kuin tavallinen kuitu.
 
 <!-- S39 -->
-Tie eteenpäin oli lopulta
-käyttää vähemmän lasia, ei enemmän.
+Lopulta eteenpäin päästiin
+käyttämällä vähemmän lasia, ei enemmän.
 
 <!-- S40 -->
 Vuonna 2014 Francesco Poletti
 University of Southamptonista
-ehdotti kuitua, jossa on lähes tyhjää
-ytimen ympärillä
-lukuun ottamatta rengasta ohuita lasiputkia,
+ehdotti kuitua, jonka ytimen ympärillä
+ei ole juuri muuta
+kuin renkaaksi aseteltuja ohuita lasiputkia,
 joiden sisällä on pienempiä putkia.
 
 <!-- S41 -->
@@ -264,16 +264,16 @@ lasiseinämä tekee jotain,
 minkä olet nähnyt saippuakuplassa.
 
 <!-- S43 -->
-Kuplan värit johtuvat sen ohuudesta.
+Kuplan värit johtuvat kalvon ohuudesta.
 Valo heijastuu kalvon etupinnasta
 ja takapinnasta,
 ja kaksi heijastusta vahvistavat toisiaan
 joillakin väreillä ja kumoavat toisensa toisilla.
 
 <!-- S44 -->
-Oikealla paksuudella
-kaapelissasi kulkevalle valolle
-kaksi heijastusta interferoivat niin,
+Kun seinämä on juuri sopivan paksuinen
+kaapelissasi kulkevalle valolle,
+heijastukset interferoivat niin,
 että valon on vaikea päästä
 ulos lasiseinämän läpi.
 Suurin osa valosta
@@ -281,10 +281,10 @@ kääntyy takaisin onttoon ytimeen.
 
 <!-- S45 -->
 Valoa ei siis pidä sisällä
-kiinteä seinä.
-Sen pitävät sisällä heijastukset
-noista ohuista lasikalvoista,
-interferenssin muovaamina.
+umpinainen seinä.
+Sen pitävät sisällä
+ohuiden lasikalvojen heijastukset,
+joita interferenssi muovaa.
 
 <!-- S46 -->
 Sama asia, joka hidastaa valoa
@@ -334,12 +334,12 @@ menettää nyt vähemmän valoa
 kuin paras lasi, jonka osaamme tehdä.
 
 <!-- S54 -->
-Nähdäksesi, miksi sillä on väliä,
-palataan vuoteen 1966.
+Palataan vuoteen 1966,
+niin nähdään, miksi sillä on väliä.
 
 <!-- S55 -->
 Silloin lasikuitu oli hyödytön
-millä tahansa todellisella matkalla.
+vähänkään pidemmillä matkoilla.
 Jo 20 metrin jälkeen
 99 prosenttia valosta
 oli poissa.
@@ -361,8 +361,8 @@ Corning teki kuidun, joka pystyi siihen.
 Kao sai myöhemmin Nobelin palkinnon.
 
 <!-- S59 -->
-Sitten tuli vuosikymmeniä
-yhä puhtaampaa lasia,
+Sitten lasista tehtiin vuosikymmeniä
+yhä puhtaampaa,
 kunnes rajaksi tuli lasi itse.
 
 <!-- S60 -->
@@ -374,15 +374,15 @@ samalla tavalla kuin ilma sirottaa auringonvaloa
 ja tekee taivaasta sinisen.
 
 <!-- S61 -->
-Sitä ei voi puhdistaa pois.
+Niistä ei pääse eroon.
 Viimeisten 40 vuoden aikana
 paras lasikuitu on parantunut
 alle 10 prosenttia.
 
 <!-- S62 -->
-Tie lasin rajan yli
-ei ollut parempi lasi.
-Se oli vähemmän lasia.
+Lasin rajaa ei ylitetty
+paremmalla lasilla.
+Siihen tarvittiin vähemmän lasia.
 
 <!-- S63 -->
 Mitä ontto kuitu sitten antaa sinulle?
@@ -398,16 +398,16 @@ Joillekin kaikki.
 <!-- S65 -->
 Vuonna 2010 eräs yhtiö käytti
 noin 300 miljoonaa dollaria
-suorempaan lasikaapeliin
-Chicagosta New Jerseyhin
+suorempaa reittiä kulkevaan lasikaapeliin
+Chicagon ja New Jerseyn välillä
 pörssikauppiaita varten.
 Edestakainen matka kesti 13 millisekuntia.
 
 <!-- S66 -->
 Kolmen vuoden sisällä
 mikroaaltomastot voittivat sen
-avoimen ilman kautta.
-Noin 8 millisekuntia.
+lähettämällä signaalin ilman halki.
+Noin 8 millisekuntia edestakaisin.
 
 <!-- S67 -->
 Ja jopa ontto kuitu,
@@ -427,13 +427,13 @@ Puolen vuosisadan ajan
 keino lähettää valoa pidemmälle
 oli tehdä lasista puhtaampaa.
 Lopulta sen päihitti
-enimmäkseen tyhjyys.
+kuitu, jonka sisällä ei ole juuri mitään.
 
 <!-- S70 -->
 Tässä sinulle kysymys.
 Suurin osa pitkän matkan internetliikenteestä
 kulkee yhä lasissa,
-noin kahden kolmasosan valonnopeudella.
+noin kahdella kolmasosalla valonnopeudesta.
 Missä sinun mielestäsi
 se puuttuva kolmannes merkitsee eniten?
 Kerro kommenteissa.

@@ -17,7 +17,7 @@ genauso oft.
 <!-- S04 -->
 Und der Schleier zieht sich wieder zusammen,
 und der Tropfen kommt zurück.
-Fast genau dorthin, wo er angefangen hat.
+Fast genau dorthin, wo er vorher war.
 
 <!-- S05 -->
 Das ist kein rückwärts abgespielter Film.
@@ -78,7 +78,7 @@ es kann nicht allein aus diesen Gesetzen kommen.
 
 <!-- S15 -->
 Die naheliegende Antwort ist,
-dass niemand jedes Molekül umkehren kann.
+dass niemand die Bewegung jedes Moleküls umkehren kann.
 Aber es ist noch schlimmer.
 Selbst wenn du es könntest,
 müsstest du es perfekt tun.
@@ -86,7 +86,7 @@ müsstest du es perfekt tun.
 <!-- S16 -->
 1913 berechnete der französische Mathematiker
 Émile Borel,
-wie perfekt.
+wie perfekt das sein müsste.
 
 <!-- S17 -->
 Verschieb ein einziges Gramm Materie
@@ -94,15 +94,15 @@ um einen Zentimeter,
 auf einem Stern.
 
 <!-- S18 -->
-Seine Schwerkraft auf der Erde ändert sich
-um einen absurd winzigen Betrag.
+Die Schwerkraft dieses Gramms ändert sich
+auf der Erde um einen absurd winzigen Betrag.
 Und trotzdem würden binnen einer Millionstelsekunde
 die Moleküle in einem Glas Luft hier
 anderen Bahnen folgen.
 
 <!-- S19 -->
-Ein Gas umzukehren heißt also nicht,
-jedes Molekül zu kennen.
+Die Molekülbewegung in einem Gas umzukehren
+heißt also nicht nur, jedes Molekül zu kennen.
 Es heißt, auch alles andere zu kennen.
 
 <!-- S20 -->
@@ -147,7 +147,7 @@ die Langsamen fallen zurück.
 
 <!-- S27 -->
 Jetzt drehen alle um
-und laufen mit derselben Geschwindigkeit zurück.
+und jeder läuft so schnell zurück, wie er kam.
 Die Schnellen haben einen weiteren Weg,
 aber sie sind schnell.
 Sie erreichen alle die Startlinie
@@ -190,8 +190,8 @@ Und es hat funktioniert.
 Das Signal kam zurück.
 Aber nicht vollständig.
 Und je länger sie warteten,
-bevor sie umkehrten,
-desto weniger kam davon zurück.
+bevor sie die Kräfte umkehrten,
+desto weniger kam vom Signal zurück.
 
 <!-- S35 -->
 Dasselbe gilt für den Farbtropfen.
@@ -203,7 +203,7 @@ von selbst umher, zufällig.
 <!-- S36 -->
 Den Zylinder zurückzudrehen
 macht das Auseinanderziehen rückgängig.
-Das Umherwandern nicht.
+Das Umherwandern macht es nicht rückgängig.
 
 <!-- S37 -->
 Rückgängig machen kannst du alles,
@@ -211,14 +211,14 @@ was noch unter deiner Kontrolle ist.
 
 <!-- S38 -->
 Sobald ein Teil der Information
-irgendwohin entweicht, wo du keine Kontrolle hast,
+dorthin entweicht, wo du nichts kontrollieren kannst,
 ist dieser Teil für dich verloren.
 
 <!-- S40 -->
 2023 hat ein Team in Wien
 ein einzelnes Lichtteilchen
-durch eine Veränderung hindurch zurückgespult,
-die ihre Methode nie kennen musste.
+in den Zustand vor einer Veränderung zurückgespult,
+von der die Methode nichts wissen musste.
 
 <!-- S41 -->
 Sie musste nur
@@ -230,8 +230,8 @@ wie es vorher gewesen war.
 <!-- S42 -->
 Ein einzelnes Photon ist ungefähr so einfach,
 wie ein System nur sein kann.
-Aber es war ein echtes Zurückspulen
-einer Veränderung, von der die Methode nichts wusste.
+Aber hier wurde wirklich etwas zurückgespult:
+eine Veränderung, von der die Methode nichts wusste.
 
 <!-- S43 -->
 Und im November 2026
@@ -257,7 +257,7 @@ Wenn die beiden Versionen
 wieder zusammengeführt werden, interferieren sie.
 Dann kommt eine letzte Prüfung,
 und fast jeder Durchlauf fällt durch.
-Aber in den seltenen, die bestehen,
+Aber bei den wenigen Durchläufen, die bestehen,
 verhält sich die Box so, als wäre
 die Zeit in ihr rückwärts gelaufen.
 
@@ -271,13 +271,13 @@ und starte dann das Verfahren.
 Wenn es klappt,
 kommen manche Atome
 stärker angeregt heraus, als sie hineingingen.
-Ein Zerfall, der rückgängig gemacht wurde.
+Ein Energieverlust, der rückgängig gemacht wurde.
 
 <!-- S49 -->
 Es ist nur ein Gedankenexperiment.
 Selbst in ihrem optimistischsten Beispiel
-würde etwa ein Durchlauf von
-einer 1 mit 23 Nullen
+würde etwa ein Durchlauf
+aus einer Anzahl mit 23 Nullen
 die Prüfung bestehen.
 Die Autoren selbst
 nennen solche Zahlen absurd.
@@ -297,7 +297,7 @@ nicht mehr aus.
 Du brauchst viel mehr,
 und die Durchläufe, die die Prüfung bestehen,
 werden exponentiell seltener.
-Um eine Milliardstelsekunde rückgängig zu machen,
+Um die Zeit eine Milliardstelsekunde zurückzudrehen,
 bräuchte es etwa eine Million Versionen.
 
 <!-- S53 -->
@@ -319,7 +319,7 @@ und desto schwerer ist es, zurückzusteuern.
 Es ist wieder dieselbe Lehre.
 Kein Gesetz, das die Rückkehr verbietet,
 sondern eine Spur, der man irgendwann
-unmöglich mehr folgen kann.
+unmöglich noch folgen kann.
 
 <!-- S56 -->
 Aber Moment.
@@ -340,7 +340,7 @@ hat ein Experiment am CERN namens CPLEAR
 direkt die Zeit selbst getestet.
 Die Umwandlung eines Kaons in sein Antiteilchen
 und die Rückumwandlung des Antiteilchens
-laufen nicht ganz gleich schnell ab.
+treten nicht ganz gleich häufig auf.
 
 <!-- S59 -->
 Der Unterschied liegt
@@ -351,20 +351,20 @@ dieselbe Art von Asymmetrie
 bei schwereren Teilchen.
 
 <!-- S60 -->
-Es gibt also mindestens einen Ort,
-an dem die Gesetze der Physik
+Es gibt also mindestens einen Fall,
+in dem die Gesetze der Physik
 zwischen vorwärts und rückwärts unterscheiden können.
 
 <!-- S61 -->
-Und es erklärt nichts
-über das Glas, das Ei
-oder das Licht, das deinen Bildschirm verlässt.
+Und das erklärt weder
+das Glas noch das Ei
+noch das Licht, das deinen Bildschirm verlässt.
 
 <!-- S62 -->
-In nichts davon kommen Kaonen vor.
-Und in Computersimulationen von Molekülen,
-die perfekt umkehrbaren Gesetzen folgen,
-durchmischen sie sich trotzdem
+Nichts davon hat mit Kaonen zu tun.
+Und in Computersimulationen folgen Moleküle
+perfekt umkehrbaren Gesetzen,
+durchmischen sich trotzdem
 und praktisch gesehen
 entmischen sie sich nie wieder.
 

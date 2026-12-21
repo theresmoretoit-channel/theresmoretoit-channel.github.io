@@ -38,8 +38,8 @@ cayó un récord público.
 Un investigador que usaba Claude,
 el modelo de IA de Anthropic,
 en los ordenadores de Anthropic,
-rompió el número RSA más grande
-que se ha roto nunca en público.
+descompuso el número RSA más grande
+que se ha descompuesto nunca públicamente.
 
 <!-- S08 -->
 Para entender qué significa ese récord,
@@ -68,7 +68,7 @@ Un primo no se puede descomponer
 en números más pequeños multiplicados entre sí.
 Así que el producto de dos primos grandes
 solo se puede descomponer de una manera:
-de vuelta en esos mismos dos.
+en esos mismos dos primos.
 No hay ningún factor pequeño que encontrar primero.
 
 <!-- S11c -->
@@ -82,7 +82,7 @@ que hay en todo el universo.
 Ese es todo el truco.
 El número grande es público.
 Los dos primos siguen siendo secretos.
-Quien los conozca puede firmar como tú
+Quien los conozca puede firmar en tu nombre
 y leer lo que te han enviado.
 
 <!-- S13 -->
@@ -101,8 +101,8 @@ De eso van los récords.
 <!-- S15 -->
 La gente lleva intentándolo
 casi cincuenta años.
-Y hay una clasificación abierta:
-una lista de números públicos de desafío,
+Y hay una clasificación que se va actualizando:
+una lista de números publicados como reto,
 cada uno más grande que el anterior.
 
 <!-- S16 -->
@@ -145,7 +145,7 @@ parece obvio hacia dónde va todo esto.
 Pero fíjate en lo que hizo realmente la IA.
 
 <!-- S23 -->
-Ambos récords usaron el mismo método:
+En ambos récords se usó el mismo método:
 la criba general del cuerpo de números.
 Es la mejor forma que se conoce
 de descomponer un número grande,
@@ -173,7 +173,7 @@ habrían estado paradas.
 <!-- S27 -->
 Weis usó hasta 2048 chips
 durante unos diez días.
-La ejecución de Lu habría costado
+El cálculo de Lu habría costado
 unos 400.000 dólares a precios de mercado.
 
 <!-- S28 -->
@@ -186,11 +186,11 @@ y batieron un récord que llevaba seis años en pie.
 <!-- S29 -->
 Pero es el mismo método de siempre,
 solo que más rápido.
-Y la velocidad choca contra un muro.
+Y lo de «más rápido» tiene un límite.
 
 <!-- S30 -->
 Cada bit de más
-no añade una cantidad fija de trabajo.
+no supone siempre el mismo trabajo extra.
 El trabajo crece mucho más rápido
 que el número.
 
@@ -226,11 +226,11 @@ Pero hay dos pegas.
 
 <!-- S37 -->
 La primera son las claves antiguas.
-Weis escribió que su ejecución demuestra
-que las claves de 1024 bits ya están al alcance
+Weis escribió que su cálculo demuestra
+que romper claves de 1024 bits ya está al alcance
 de muchas organizaciones
-con flotas de chips gráficos
-del tamaño de un centro de datos.
+con tantos chips gráficos
+como un centro de datos.
 
 <!-- S38 -->
 Esas claves se retiraron hace años.
@@ -240,7 +240,7 @@ todavía las usan,
 y no siempre se pueden actualizar.
 
 <!-- S38b -->
-Si tú mismo todavía usas una clave de 1024 bits,
+Si tú también usas todavía una clave de 1024 bits,
 por ejemplo, una vieja clave SSH para iniciar sesión,
 ahora es un buen momento para cambiarla.
 
@@ -251,7 +251,7 @@ de que unos agentes de IA habían encontrado nuevas formas
 de atacar precisamente esas claves.
 
 <!-- S40 -->
-Uno iba contra la forma en que RSA firma,
+Uno de los ataques apuntaba a cómo firma RSA,
 sin llegar a descomponer el número.
 Sobre el papel, hacía que falsificar una firma
 fuera unas 1600 veces más barato,
@@ -264,8 +264,8 @@ unas tres veces y media.
 El otro sí iba contra los números.
 Si ya estás descomponiendo
 muchas claves de este tamaño,
-cada una adicional saldría
-unas 30 veces más barata.
+hacerlo con otra más costaría
+unas 30 veces menos.
 De nuevo, solo sobre el papel.
 
 <!-- S42 -->
@@ -273,7 +273,7 @@ Ninguno afecta a las claves de 2048 bits.
 Pero fíjate en lo que ha cambiado.
 Esta vez, la IA no se limitó
 a hacer funcionar más rápido un método antiguo.
-Dio con unas matemáticas mejores.
+Dio con un método matemático mejor.
 Al menos sobre el papel.
 
 <!-- S43 -->
@@ -296,7 +296,7 @@ Y ya nos hemos llevado sorpresas antes.
 <!-- S47 -->
 En 1977, los tres inventores de RSA
 plantearon un desafío en Scientific American:
-un mensaje cerrado con un número
+un mensaje cifrado con un número
 de 129 cifras.
 
 <!-- S48 -->
@@ -327,7 +327,7 @@ porque a alguien se le ocurrió una idea mejor.
 Así que «cuánto falta»
 no se puede medir realmente en bits.
 Un método mejor
-no está un poco más cerca ni un poco más lejos.
+no está ni un bit más cerca ni un bit más lejos.
 O existe,
 o no existe.
 
@@ -383,12 +383,12 @@ Y no van a publicar cómo lo hicieron.
 
 <!-- S59 -->
 Sí dijeron una cosa más.
-Ambas empresas van a adelantar
-la migración de sus propios sistemas
+Ambas empresas van a pasar antes de lo previsto
+sus propios sistemas
 a la criptografía poscuántica,
-diseñada para resistir a los futuros ordenadores cuánticos,
-prevista para dentro de varios años,
-a la primera mitad de 2027.
+diseñada para resistir a los futuros ordenadores cuánticos:
+no dentro de varios años,
+sino en la primera mitad de 2027.
 
 <!-- S59b -->
 ¿Y qué pintan aquí los ordenadores cuánticos?
@@ -414,7 +414,7 @@ para romper el cifrado de internet?
 
 <!-- S64 -->
 Por fuerza bruta,
-está imposiblemente lejos.
+está a una distancia insalvable.
 Con una idea nueva,
 nadie fuera de los laboratorios lo sabe.
 

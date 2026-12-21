@@ -13,7 +13,7 @@ joka oli otettu käyttöön vuonna 1961.
 
 <!-- S04 -->
 Kaksi ohjusta.
-Toinen osui.
+Jälkimmäinen osui.
 
 <!-- S05 -->
 Lentäjä pelastautui heittoistuimella,
@@ -35,7 +35,7 @@ sanoi asian vuosia myöhemmin näin:
 On vain huonommin näkyviä.”
 
 <!-- S09 -->
-Näin paljon huonommin.
+Katsotaan, kuinka paljon huonommin.
 Tutka lähettää pulssin
 ja kuuntelee kaikua.
 
@@ -66,12 +66,12 @@ havaitsisi tuon koneen 20 kilometristä.
 
 <!-- S15 -->
 Häivetekniikka ei siis tee koneesta näkymätöntä.
-Se ostaa etäisyyttä.
+Se voittaa etäisyyttä.
 Ja etäisyys on aikaa.
 
 <!-- S16 -->
 Jokainen tapa löytää häivekone
-on tapa voittaa takaisin
+on tapa saada takaisin
 osa tuosta etäisyydestä.
 
 <!-- S17 -->
@@ -79,7 +79,7 @@ Ensin katsotaan, mitä meillä on vastassa.
 Häivekone tekee kaksi asiaa.
 
 <!-- S18 -->
-Sen muoto heittää tutka-aallon
+Sen muoto heijastaa tutka-aallon
 muihin suuntiin,
 kuin sinusta poispäin kallistettu peili.
 
@@ -118,10 +118,10 @@ myös takaisin tutkaa kohti.
 
 <!-- S25 -->
 Entä pinnoitteet?
-Klassisen absorbaattorin täytyy olla
-noin neljänneksen aallonpituuden paksuinen.
+Klassisen absorbaattorin täytyy olla paksuudeltaan
+noin neljännes aallonpituudesta.
 Kun aalto on 2 metriä,
-se on puoli metriä maalia.
+se tarkoittaa puolen metrin maalikerrosta.
 
 <!-- S26 -->
 Pitkät aallot siis näkevät häivekoneet.
@@ -140,13 +140,13 @@ se on läikkä, joka on yli
 2,5 kilometriä leveä.
 
 <!-- S29 -->
-Riittää sanomaan,
+Sillä voi sanoa,
 että ”jotain on tuolla”.
-Mutta ei läheskään riitä
+Mutta se ei läheskään riitä
 ohjuksen ohjaamiseen.
 
 <!-- S30 -->
-Pitkät aallot löytävät häivekoneen.
+Pitkät aallot voivat löytää häivekoneen.
 Ne eivät vain pysty tähtäämään siihen.
 
 <!-- S31 -->
@@ -171,7 +171,7 @@ houkuttelisi lähes varmasti paikalle
 tutkantorjuntaohjuksen.
 
 <!-- S34 -->
-Etsimisen hoiti siis pitkäaaltotutka.
+Sen löysi siis pitkäaaltotutka.
 Neljä tai viisi heikkoa kaikua
 noin 25 kilometrin päässä.
 
@@ -188,8 +188,8 @@ Kolmannella kone löytyi.
 13 kilometrin päässä.
 
 <!-- S37 -->
-Kaksi ohjusta,
-laukaistuina muutaman sekunnin välein.
+Kaksi ohjusta
+laukaistiin muutaman sekunnin välein.
 
 <!-- S38 -->
 Vuosien ajan kerrottiin,
@@ -223,7 +223,7 @@ ilman kaikkea tuota?
 Muista kallistettu peili.
 Häivekone ei niele
 tutka-aaltoa.
-Se heittää sen jonnekin muualle.
+Se heijastaa sen jonnekin muualle.
 
 <!-- S44 -->
 Pane siis vastaanotin jonnekin muualle.
@@ -232,7 +232,7 @@ Pane siis vastaanotin jonnekin muualle.
 Siirrä vastaanotin kauemmas
 lähettimestä,
 niin osa kaiusta,
-jonka kone heitti sivuun,
+jonka kone heijasti sivuun,
 osuu suoraan siihen.
 
 <!-- S46 -->
@@ -252,7 +252,7 @@ se luo eräänlaisen radiovarjon.
 <!-- S49 -->
 Tuo varjo riippuu vain
 koneen ääriviivoista.
-Ei sen kulmista.
+Ei pintojen kallistuksista.
 Ei sen maalista.
 
 <!-- S50 -->
@@ -282,15 +282,15 @@ ja päättelemään, mistä ne tulivat.
 <!-- S54 -->
 Se on passiivinen tutka.
 Se on luonteeltaan bistaattinen.
-FM- ja tv-lähetykset käyttävät aaltoja,
-jotka ovat paljon pidempiä kuin ohjustutkilla.
+FM- ja tv-lähetyksissä käytetään
+paljon pidempiä aaltoja kuin ohjustutkissa.
 Eikä se anna viholliselle
 mitään, mihin tähdätä.
 
 <!-- S55 -->
 Vuonna 2018 saksalainen yritys kertoi,
 että sen passiivinen tutka oli seurannut kahta F-35:tä,
-kun ne lähtivät lentonäytöksestä Berliinissä.
+kun ne lähtivät Berliinin lentonäytöksestä.
 
 <!-- S56 -->
 Lockheed Martin vastasi,
@@ -343,8 +343,8 @@ pudottamaan F-117:n vuonna 1999.
 <!-- S64 -->
 Se ei ollut mahdollista.
 F-117:ssä ei ollut tutkaa lainkaan,
-ja tehtävällä se piti kaiken muun
-niin hiljaisena kuin pystyi.
+ja tehtävällä se piti muunkin säteilynsä
+niin vähäisenä kuin pystyi.
 Kuunneltavaa ei ollut.
 
 <!-- S65 -->
@@ -365,18 +365,18 @@ Ja koneen oma ääni.
 <!-- S68 -->
 Lähes jokainen niistä voi kertoa sinulle,
 että jotain on tuolla.
-Mutta sumean
-”jossain tuolla” muuttaminen osumaksi
-on se vaikea osa.
+Mutta päästä sumeasta
+”jossain tuolla” -arviosta osumaan
+on kaikkein vaikeinta.
 
 <!-- S69 -->
-Häivetekniikka ei ole koskaan ollut näkymättömyyttä.
-Se on kilpailu etäisyydestä ja ajasta...
+Häivetekniikka ei ole koskaan tarkoittanut näkymättömyyttä.
+Se on kamppailua, jossa ratkaisevat etäisyys ja aika...
 ja sinä yönä Serbian yllä
 13 kilometriä oli tarpeeksi lähellä.
 
 <!-- S70 -->
 Joten tässä kysymys sinulle.
-Jos häivetekniikka ostaa vain etäisyyttä ja aikaa,
+Jos häivetekniikka voittaa vain etäisyyttä ja aikaa,
 onko se silti hintansa arvoinen?
 Kerro kommenteissa.

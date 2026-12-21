@@ -36,11 +36,11 @@ Em meia hora,
 a sua glicose no sangue sobe um terço ou mais.
 O seu pâncreas responde com insulina,
 e cerca de duas horas depois da bebida,
-ela volta ao nível de antes.
+a glicose volta ao nível de antes.
 
 <!-- S07 -->
 Mas metade desse açúcar é frutose.
-O seu intestino e o seu fígado processam quase tudo.
+O seu intestino e o seu fígado processam quase toda.
 Uma parte vira glicose.
 Só uma pequena fração vira gordura.
 
@@ -81,14 +81,14 @@ De manhã, a maior parte já foi embora.
 Açúcar. Sal. Gordura. Álcool. Fumaça.
 Cada um tratado por um sistema diferente.
 Mas lidar com algo
-não é o mesmo que desfazê-lo.
+não é o mesmo que apagar os seus efeitos.
 
 <!-- S14 -->
 Ainda assim, o fato de ele dar conta
 não é sorte.
 É o que o seu corpo faz o dia todo, todos os dias.
 Isso se chama homeostase:
-manter o seu interior estável,
+manter estável o interior do seu corpo,
 seja o que for que chegue de fora.
 
 <!-- S15 -->
@@ -116,8 +116,8 @@ de álcool por dia.
 Quase tanto quanto tem naquela cerveja.
 
 <!-- S19 -->
-Mas distribuídos ao longo de um dia inteiro
-e de vários quilos de fruta.
+Mas distribuídos por um dia inteiro
+e por vários quilos de fruta.
 A mesma substância.
 Uma dose muito diferente,
 numa velocidade muito diferente.
@@ -160,7 +160,7 @@ para quem fazia trabalho físico pesado.
 
 <!-- S26 -->
 Mas o mito tem um fundo de verdade.
-Fazer cerveja aquece a água.
+Para fazer cerveja, a água é aquecida.
 A fermentação deixa a bebida mais ácida.
 E o próprio álcool é uma barreira.
 
@@ -176,7 +176,7 @@ Em 1854, a cólera varreu
 a Broad Street, em Londres.
 Centenas de pessoas morreram.
 Um médico chamado John Snow
-rastreou a origem até uma única bomba d'água.
+descobriu que a origem era uma única bomba d'água.
 
 <!-- S29 -->
 Perto da bomba ficava uma cervejaria
@@ -287,21 +287,21 @@ Acidentes de trânsito. Violência. Autolesão.
 
 <!-- S47 -->
 Esse tipo de dano
-pode vir de uma única noite.
+pode ser causado por uma única noite.
 E nem sempre recai
 sobre quem estava bebendo.
 
 <!-- S48 -->
 E o álcool pode causar
 uma dependência física grave,
-com uma abstinência que pode ser perigosa.
+com uma síndrome de abstinência que pode ser perigosa.
 A mesma coisa que relaxa você
-pode tornar difícil parar.
+pode fazer com que seja difícil parar.
 
 <!-- S49 -->
 O cigarro é o caso oposto.
 Nada dramático acontece esta noite.
-O dano dele é lento, e muito severo.
+O dano chega devagar, mas é enorme.
 Cerca de metade de quem fuma por muitos anos
 acaba morrendo por causa dele.
 Nenhum nível de tabagismo é considerado seguro.
@@ -327,7 +327,7 @@ são igualmente perigosos.
 Não são.
 O grupo diz o quanto os cientistas têm certeza
 de que algo causa câncer.
-Não o quanto causa.
+Não o quanto aumenta o risco.
 
 <!-- S52 -->
 Cinquenta gramas de carne processada por dia
@@ -336,10 +336,10 @@ em cerca de 18 %.
 Fumar torna o câncer de pulmão
 de 15 a 30 vezes mais provável.
 Cânceres diferentes. Mesmo grupo.
-Não o mesmo perigo.
+O perigo não é o mesmo.
 
 <!-- S53 -->
-E mesmo assim, até aqui,
+E, ainda assim, mesmo nesse caso,
 o corpo não desiste.
 Um grande estudo britânico descobriu
 que quem parou de fumar por volta dos 30

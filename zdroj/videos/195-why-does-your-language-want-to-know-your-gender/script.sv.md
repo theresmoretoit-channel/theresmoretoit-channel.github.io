@@ -27,8 +27,8 @@ Samma ord för en man och en kvinna.
 Franskan bryr sig... men mest på pappret.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-I skrift får kvinnan ett extra e.
-Uttalat hörs ingen skillnad.
+I skrift får den feminina formen ett extra e.
+I tal hörs ingen skillnad.
 
 <!-- S06 -->
 Fast inte med alla ord.
@@ -40,7 +40,7 @@ Det där t:et på slutet hörs.
 Och så har vi finskan.
 {fi} Olin väsynyt.
 Finskan har inte ens
-egna ord för han och hon.
+olika ord för han och hon.
 
 <!-- S08 -->
 Tänk dig nu att du varken är man
@@ -56,7 +56,7 @@ En stor undersökning tittade på
 378 språk
 från hela världen.
 Två av tre
-har inga egna ord för han och hon.
+har inte olika ord för han och hon.
 
 <!-- S10 -->
 Det är ett urval, ingen totalräkning.
@@ -104,13 +104,13 @@ och det tjeckiska adjektivet.
 
 <!-- S17 -->
 Det här är tre olika ställen
-där kön kan dyka upp.
+där genus kan dyka upp.
 De följs ofta åt,
 men de är inte samma sak.
 Så ”har ditt språk genus?”
 är fel fråga.
 Den bättre frågan är:
-var lägger språket det?
+var markerar språket det?
 
 <!-- S18 -->
 Vi börjar med engelskan.
@@ -129,15 +129,15 @@ som inte är du själv
 och inte heller den du pratar med.
 
 <!-- S20 -->
-Så för någon som är varken eller
+Så för någon som varken är man eller kvinna
 behöver engelskan bara byta ut ett ord.
 Och ett sådant fanns redan.
 
 <!-- S21 -->
 ”Someone left their umbrella.”
 Det är singular they.
-Oxford English Dictionary spårar det
-till en dikt från omkring 1375.
+Oxford English Dictionary belägger det
+redan i en dikt från omkring 1375.
 
 <!-- S22 -->
 2019 lade Merriam-Webster till
@@ -168,7 +168,7 @@ eftersom den sista delen var ”man”.
 <!-- S26 -->
 Sedan nöttes ändelserna som bar allt det här
 långsamt bort.
-Under de följande århundradena
+Under de närmaste århundradena
 föll hela systemet samman.
 
 <!-- S27 -->
@@ -184,8 +184,8 @@ En grammatikbok av Ann Fisher från 1745
 brukar anges som den första
 som formulerade den uttryckligen.
 1850 slog en lag från parlamentet fast
-att i brittisk lag
-omfattar ord för män även kvinnor.
+att ord för män i brittisk lag
+även omfattar kvinnor.
 
 <!-- S29 -->
 Singular they är alltså århundraden äldre
@@ -195,8 +195,8 @@ ska sköta det jobbet.
 <!-- S30 -->
 Tyskan har sitt genus någon annanstans:
 i substantiven.
-”I'm tired” avslöjar ingenting.
-”I'm a teacher” gör det.
+”I'm tired” på tyska avslöjar ingenting.
+”I'm a teacher” på tyska gör det.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
 
@@ -224,7 +224,7 @@ Lärare, läkare, student, vän.
 
 <!-- S34 -->
 Franska och kinesiska ställer en ännu konstigare fråga.
-Tänk om kön bara finns i skrift?
+Tänk om genus bara finns i skrift?
 
 <!-- S35 -->
 Franskan har vi redan hört.
@@ -244,7 +244,7 @@ att inkluderande skrivsätt inte var franskans framtid.
 <!-- S37 -->
 Kinesiskan går längre.
 I talad mandarin
-finns ett enda ord för han, hon och den:
+finns ett enda ord för han, hon och det:
 tā.
 
 <!-- S38 -->
@@ -254,10 +254,10 @@ Och tecknet för ”hon”
 
 <!-- S39 -->
 Innan dess täckte ett tecken alla.
-Sedan behövde översättare av europeiska böcker
+Sedan behövde författare som översatte europeiska böcker
 ett sätt att skriva ”hon”.
-Omkring 1917 brukar poeten Liu Bannong
-få äran för lösningen:
+Lösningen från omkring 1917
+brukar tillskrivas poeten Liu Bannong:
 tecknet för ”han”,
 där delen som betyder ”person”
 byttes mot delen som betyder ”kvinna”.
@@ -265,7 +265,7 @@ byttes mot delen som betyder ”kvinna”.
 <!-- S40 -->
 Engelskan förlorade alltså sitt grammatiska genus
 under flera århundraden.
-Kinesiskan gav sina skrivna pronomen kön
+Kinesiskan gav sina skrivna pronomen genus
 inom en generation.
 Och talad mandarin har det fortfarande inte.
 
@@ -276,13 +276,13 @@ Bara pennan måste bestämma sig.
 
 <!-- S42 -->
 Nu tillbaka till tjeckiskan,
-där kön inte stannar i ett ord.
+där genus inte stannar i ett ord.
 Det sprider sig genom hela meningen.
 
 <!-- S43 -->
 ”Yesterday I was tired,
 so I went home early and made dinner.”
-På engelska inget kön alls.
+På engelska inget genus alls.
 På tjeckiska fyra gånger.
 {cs} Včera jsem byla unavená,
 {cs} tak jsem šla dřív domů
@@ -291,7 +291,7 @@ På tjeckiska fyra gånger.
 <!-- S44 -->
 Och det gäller inte bara dåtid.
 Även ”jag är trött”, här och nu,
-kräver på tjeckiska en ändelse som visar kön.
+kräver på tjeckiska en ändelse som visar genus.
 
 <!-- S45 -->
 Vad säger då en icke-binär tjeckisktalande?
@@ -300,7 +300,7 @@ och inget officiellt.
 
 <!-- S46 -->
 Vissa växlar mellan maskulinum och femininum.
-Vissa vill att man talar om dem i plural.
+Vissa ber andra att tala om dem i plural.
 Vissa använder neutrum:
 {cs} Bylo jsem unavené.
 Men tjeckiskan använder neutrum för saker
@@ -313,7 +313,7 @@ Du kan göra något annat till subjekt.
 Inte ”jag var trött” utan ”det tröttade ut mig”:
 {cs} Unavilo mě to.
 Eller använda ett verb i presens,
-som inte har något kön:
+som inte har något genus:
 {cs} Potřebuju se vyspat.
 ”Jag behöver sova ut.”
 
@@ -331,7 +331,7 @@ Tjeckiskan har ingen bra lösning,
 bara mindre dåliga.
 
 <!-- S47 -->
-Och många väljer helt enkelt en av de två.
+Och många väljer helt enkelt ett av de två genusen.
 Grammatiken erbjuder två rutor,
 och varje mening om dig själv
 är ett litet beslut.
@@ -348,11 +348,11 @@ Eller till och med neutrum:
 Ett program har inget kön,
 men meningen kräver ändå ett.
 Och ibland, i ett och samma samtal,
-växlar den mellan alla tre.
+växlar assistenten mellan alla tre.
 
 <!-- S47c -->
 Och den måste välja ett för dig också.
-”Are you sure?”
+”Är du säker?”
 {cs} Jsi si jistý?
 {cs} Jsi si jistá?
 Om du inte har sagt det, så gissar den.
@@ -371,10 +371,10 @@ där engelskan aldrig skulle göra det:
 i ordet ”du”.
 
 <!-- S50 -->
-Till en man är ”du” atá.
-Till en kvinna är det at.
+Till en man heter ”du” atá.
+Till en kvinna heter det at.
 Och presens ändras också.
-”Du skriver” är kotev till en man
+”Du skriver” heter kotev till en man
 och kotevet till en kvinna.
 Till och med ”jag skriver” har två former.
 
@@ -387,9 +387,9 @@ eller en kvinna.
 <!-- S52 -->
 Det är ovanligt.
 I samma undersökning
-har bara 20
+skiljer bara 20
 av de 378 språken
-kön i orden för ”jag” eller ”du”.
+på genus i orden för ”jag” eller ”du”.
 
 <!-- S53 -->
 Icke-binära hebreisktalande
@@ -412,7 +412,7 @@ eller ”hon är läkare”.
 Meningen säger inget om det.
 
 <!-- S56 -->
-Inget nytt pronomen, ingen reform,
+Det behövs inget nytt pronomen, ingen reform,
 ingen särskild ändelse.
 För en icke-binär talare
 tvingar grammatiken inte fram något val.
@@ -428,7 +428,7 @@ det som du hittar i skrift
 och i formellt tal.
 
 <!-- S58 -->
-Att kalla en person ”det” på tjeckiska
+Att säga ”det” om en person på tjeckiska
 skulle låta konstigt, till och med förolämpande.
 I talad finska är det helt normalt.
 Ett ord som låter respektlöst
@@ -451,19 +451,19 @@ att tänka mindre på kön?
 Ungerskan har inget ord för han eller hon.
 Ändå röstade Ungerns parlament 2020 för
 att det kön som registreras vid födseln
-inte längre kan ändras.
+inte längre ska kunna ändras.
 
 <!-- S62 -->
 Ett språk kan vara könsneutralt
 utan att samhället är det.
-Och ett språk fullt av kön
+Och ett språk med genus överallt
 kan ändå göra plats för något nytt.
 
 <!-- S63 -->
 Svenskan visar hur.
 Den hade han och hon.
-1966 föreslog en språkvetare hen
-som ett ord för båda.
+1966 föreslog en språkvetare hen,
+som kan betyda antingen han eller hon.
 I årtionden fick det inget fäste.
 
 <!-- S64 -->
@@ -484,8 +484,8 @@ betyder samma sak
 på vartenda ett av de här språken.
 
 <!-- S66 -->
-Det frågar på grund av historien.
-Vissa språk lägger kön i ett pronomen.
+Det frågar av historiska skäl.
+Vissa språk markerar genus i ett enda pronomen.
 Vissa sprider det genom varje mening.
 Vissa har det bara i skrift.
 Och vissa frågar aldrig alls.

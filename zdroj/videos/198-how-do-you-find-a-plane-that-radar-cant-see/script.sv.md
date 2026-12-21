@@ -35,7 +35,7 @@ sa det så här, flera år senare:
 Bara mindre synliga.”
 
 <!-- S09 -->
-Så här mycket mindre.
+Hur mycket mindre? Det ska vi se.
 En radar skickar ut en puls
 och lyssnar efter ekot.
 
@@ -66,7 +66,7 @@ skulle upptäcka det planet på 20.
 
 <!-- S15 -->
 Så smygteknik gör inte ett plan osynligt.
-Den köper avstånd.
+Den vinner avstånd.
 Och avstånd är tid.
 
 <!-- S16 -->
@@ -79,7 +79,7 @@ Först: vad är det vi är uppe emot?
 Ett smygflygplan gör två saker.
 
 <!-- S18 -->
-Formen kastar radarvågen
+Formen reflekterar radarvågen
 åt andra håll,
 som en spegel som är vinklad bort från dig.
 
@@ -167,7 +167,7 @@ Att slå på eldledningsradarn
 var farligt.
 Hans besättning räknade med att sändning
 i mer än 10 sekunder
-nästan säkert skulle dra på sig
+nästan säkert skulle locka till sig
 en signalsökande robot.
 
 <!-- S34 -->
@@ -184,7 +184,7 @@ sa åt den att titta.
 <!-- S36 -->
 Första sökningen gav ingenting.
 Den andra inte heller.
-Vid den tredje fanns det där.
+På tredje försöket dök det upp.
 13 kilometer bort.
 
 <!-- S37 -->
@@ -223,7 +223,7 @@ utan att behöva allt det där?
 Kom ihåg den vinklade spegeln.
 Ett smygflygplan sväljer inte
 radarvågen.
-Det kastar den någon annanstans.
+Det reflekterar den någon annanstans.
 
 <!-- S44 -->
 Så ställ en mottagare någon annanstans.
@@ -232,7 +232,7 @@ Så ställ en mottagare någon annanstans.
 Flytta mottagaren bort
 från sändaren,
 så landar en del av ekot
-som planet kastade åt sidan
+som planet reflekterade åt sidan
 rakt på den.
 
 <!-- S46 -->
@@ -252,7 +252,7 @@ kastar det ett slags radioskugga.
 <!-- S49 -->
 Den skuggan beror bara
 på planets kontur.
-Inte på dess vinklar.
+Inte på ytornas lutning.
 Inte på dess färg.
 
 <!-- S50 -->
@@ -300,7 +300,7 @@ och transpondrarna påslagna...
 för att de skulle synas.
 
 <!-- S57 -->
-Att passiv radar kan följa
+Huruvida passiv radar kan följa
 ett smygflygplan på ett riktigt uppdrag
 har aldrig visats offentligt.
 
@@ -313,7 +313,7 @@ Den lyssnar på planet självt.
 Flygplan sänder ut signaler.
 Radio, datalänkar,
 transpondrar för identifiering,
-sina egna radarer.
+planens egna radarer.
 
 <!-- S60 -->
 Fånga samma signal på flera stationer,
@@ -363,20 +363,20 @@ Andras sändningar.
 Och planets egen röst.
 
 <!-- S68 -->
-Nästan alla kan tala om för dig
+Nästan alla de här metoderna kan visa dig
 att det finns något där.
-Men att göra ett suddigt
+Men att gå från ett suddigt
 ”någonstans där borta” till en träff
 är det svåra.
 
 <!-- S69 -->
 Smygteknik var aldrig osynlighet.
-Det är en kamp om avstånd och tid...
+Det är en kamp där avstånd och tid avgör...
 och den natten över Serbien
 var 13 kilometer tillräckligt nära.
 
 <!-- S70 -->
 Så här kommer en fråga till dig.
-Om smygteknik bara köper avstånd och tid,
+Om smygteknik bara vinner avstånd och tid,
 är den ändå värd vad den kostar?
 Berätta i kommentarerna.

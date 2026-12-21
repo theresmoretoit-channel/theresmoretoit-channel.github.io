@@ -66,7 +66,7 @@ detectaría ese avión a 20.
 
 <!-- S15 -->
 Así que la tecnología furtiva no hace invisible a un avión.
-Le compra distancia.
+Le permite ganar distancia.
 Y la distancia es tiempo.
 
 <!-- S16 -->
@@ -81,7 +81,7 @@ Un avión furtivo hace dos cosas.
 <!-- S18 -->
 Su forma desvía la onda de radar
 hacia otras direcciones,
-como un espejo inclinado para no apuntarte.
+como un espejo que no está orientado hacia ti.
 
 <!-- S19 -->
 Y unos recubrimientos especiales
@@ -95,7 +95,7 @@ de unos pocos centímetros.
 
 <!-- S21 -->
 Que es justo el tipo de radar
-que guía los misiles.
+que se usa para apuntar los misiles.
 
 <!-- S22 -->
 Pero las ondas de radar no tienen por qué ser cortas.
@@ -171,7 +171,7 @@ casi seguro atraería
 un misil antirradiación.
 
 <!-- S34 -->
-Así que de buscar se encargó el radar de ondas largas.
+Así que fue el radar de ondas largas el que lo encontró.
 Cuatro o cinco ecos débiles,
 a unos 25 kilómetros.
 
@@ -223,7 +223,7 @@ sin necesitar todo eso?
 Recuerda el espejo inclinado.
 Un avión furtivo no se traga
 la onda de radar.
-La lanza a otra parte.
+La desvía a otra parte.
 
 <!-- S44 -->
 Así que pon un receptor en otra parte.
@@ -252,7 +252,7 @@ proyecta una especie de sombra de radio.
 <!-- S49 -->
 Esa sombra depende solo
 del contorno del avión.
-No de sus ángulos.
+No de la inclinación de sus superficies.
 No de su pintura.
 
 <!-- S50 -->
@@ -343,8 +343,8 @@ a derribar el F-117 en 1999.
 <!-- S64 -->
 Imposible.
 El F-117 no tenía ningún radar,
-y en misión mantenía todo lo demás
-lo más callado posible.
+y en misión reducía al mínimo
+las emisiones de todo lo demás.
 No había nada que escuchar.
 
 <!-- S65 -->
@@ -365,18 +365,18 @@ Y la propia voz del avión.
 <!-- S68 -->
 Casi todos estos métodos pueden decirte
 que ahí hay algo.
-Pero convertir un borroso
-«por ahí, en algún sitio» en un impacto
+Pero pasar de un vago
+«por ahí, en algún sitio» a dar en el blanco
 es lo difícil.
 
 <!-- S69 -->
-La tecnología furtiva nunca fue invisibilidad.
-Es una competición de distancia y tiempo...
+La tecnología furtiva nunca significó invisibilidad.
+Es una lucha por la distancia y el tiempo...
 y aquella noche sobre Serbia,
 a 13 kilómetros ya estaba lo bastante cerca.
 
 <!-- S70 -->
 Así que aquí va una pregunta para ti.
-Si la tecnología furtiva solo compra distancia y tiempo,
+Si la tecnología furtiva solo permite ganar distancia y tiempo,
 ¿sigue valiendo lo que cuesta?
 Déjamelo en los comentarios.

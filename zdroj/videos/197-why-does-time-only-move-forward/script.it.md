@@ -8,7 +8,7 @@ Gira il cilindro interno qualche volta
 e la goccia si allunga in una striscia sottile,
 poi in un nastro,
 poi in una tenue foschia blu.
-Sembra mescolato del tutto.
+Sembra tutto ben mescolato.
 
 <!-- S03 -->
 Ora gira il cilindro all'indietro
@@ -26,7 +26,7 @@ descritta per la prima volta nel 1960
 e mostrata ancora oggi nelle lezioni di fisica.
 
 <!-- S06 -->
-Quindi un miscuglio si può disfare.
+Quindi il mescolamento si può invertire.
 Almeno in questo barattolo.
 E questo solleva una domanda scomoda.
 Se si può fare qui,
@@ -36,7 +36,7 @@ cosa ti impedisce di farlo ovunque?
 In un video precedente abbiamo visto
 perché un uovo che cade si rompe
 e non si ricompone mai da solo.
-Ci sono molti più modi
+Per un uovo ci sono immensamente più modi
 di essere rotto che di essere intero.
 
 <!-- S08 -->
@@ -72,13 +72,13 @@ e il gas tornerebbe a separarsi.
 Nelle equazioni non c'è niente che lo vieti.
 
 <!-- S14 -->
-Quindi, qualunque cosa faccia andare il tempo in un verso,
+Quindi, qualunque cosa dia al tempo un solo verso,
 sosteneva Loschmidt,
 non può venire solo da quelle leggi.
 
 <!-- S15 -->
-La risposta ovvia è che
-nessuno può invertire ogni molecola.
+La risposta ovvia è che nessuno
+può invertire la velocità di ogni molecola.
 Ma è peggio di così.
 Anche se potessi,
 dovresti farlo alla perfezione.
@@ -86,7 +86,7 @@ dovresti farlo alla perfezione.
 <!-- S16 -->
 Nel 1913, il matematico francese
 Émile Borel calcolò
-con quanta perfezione.
+quanta precisione servirebbe.
 
 <!-- S17 -->
 Sposta un solo grammo di materia
@@ -94,16 +94,16 @@ di un centimetro,
 su una stella.
 
 <!-- S18 -->
-La sua gravità sulla Terra cambia
+Sulla Terra, la gravità di quel grammo cambia
 di una quantità assurdamente piccola.
 Eppure, entro un milionesimo di secondo,
-le molecole di un barattolo d'aria qui
+le molecole d'aria di un barattolo qui da noi
 seguirebbero traiettorie diverse.
 
 <!-- S19 -->
-Quindi invertire un gas non significa
-conoscere ogni molecola.
-Significa conoscere anche tutto il resto.
+Quindi, per invertire il moto di un gas,
+non basta conoscere ogni molecola.
+Bisogna conoscere anche tutto il resto.
 
 <!-- S20 -->
 Sembra senza speranza.
@@ -118,8 +118,8 @@ Ognuno si comporta come una minuscola trottola,
 che oscilla attorno al campo.
 
 <!-- S22 -->
-Dai a tutti una spinta insieme
-e oscillano a tempo,
+Dai a tutti una spinta nello stesso istante
+e oscillano in sincronia,
 e questo produce un segnale
 che puoi captare con una bobina.
 
@@ -129,7 +129,7 @@ in un campo leggermente diverso,
 quindi ognuno oscilla
 a un ritmo leggermente diverso.
 In una frazione di secondo
-perdono il passo,
+perdono la sincronia,
 e il segnale svanisce.
 
 <!-- S24 -->
@@ -146,8 +146,8 @@ i veloci che prendono il largo,
 i lenti che restano indietro.
 
 <!-- S27 -->
-Ora tutti si girano
-e tornano indietro alla stessa velocità.
+Ora ognuno si gira
+e torna indietro alla stessa velocità di prima.
 I veloci hanno più strada da fare,
 ma sono veloci.
 Arrivano tutti alla linea di partenza
@@ -190,20 +190,20 @@ E funzionò.
 Il segnale tornò.
 Ma non del tutto.
 E più aspettavano
-prima di invertire,
+prima di invertire le forze,
 meno segnale tornava.
 
 <!-- S35 -->
 Lo stesso vale per la goccia di colorante.
 Non torna mai perfettamente,
 perché mentre il cilindro gira,
-le molecole del colorante si disperdono anche un po'
+le molecole del colorante vagano anche un po'
 per conto loro, a caso.
 
 <!-- S36 -->
 Girare il cilindro all'indietro
 annulla lo stiramento.
-Non annulla la dispersione.
+Non annulla il vagare delle molecole.
 
 <!-- S37 -->
 Puoi annullare qualunque cosa
@@ -216,9 +216,9 @@ quella parte per te è persa.
 
 <!-- S40 -->
 Nel 2023, un gruppo di Vienna
-ha riavvolto una singola particella di luce,
-annullando un cambiamento
-che il loro metodo non ha mai avuto bisogno di conoscere.
+ha riportato una singola particella di luce
+a com'era prima di un cambiamento
+che il loro metodo non ha mai dovuto conoscere.
 
 <!-- S41 -->
 Bastava ripetere
@@ -230,8 +230,8 @@ com'era prima.
 <!-- S42 -->
 Un singolo fotone è più o meno il sistema
 più semplice che possa esistere.
-Ma è stato un vero riavvolgimento
-di un cambiamento di cui il metodo non sapeva nulla.
+Ma è stato davvero invertito
+un cambiamento di cui il metodo non sapeva nulla.
 
 <!-- S43 -->
 E nel novembre 2026,
@@ -248,7 +248,7 @@ di dove si trova in un campo gravitazionale.
 <!-- S45 -->
 E un oggetto quantistico può trovarsi
 in due situazioni contemporaneamente.
-Quindi metti una scatola sigillata di atomi
+Quindi metti una scatola sigillata con degli atomi
 in due di queste situazioni contemporaneamente,
 dove il tempo scorre a due ritmi diversi.
 
@@ -271,13 +271,13 @@ poi esegui la procedura.
 Se funziona,
 alcuni atomi escono
 più eccitati di come sono entrati.
-Un decadimento annullato.
+Un'emissione di luce riavvolta.
 
 <!-- S49 -->
 È solo un esperimento mentale.
 Anche nel loro esempio più ottimistico,
-più o meno un tentativo su
-un 1 seguito da 23 zeri
+più o meno un solo tentativo,
+su un numero con 23 zeri,
 supererebbe il controllo.
 Gli autori stessi
 definiscono assurdi numeri del genere.
@@ -297,7 +297,7 @@ non bastano più.
 Ne servono molte di più,
 e i tentativi che superano il controllo
 diventano esponenzialmente più rari.
-Annullare un miliardesimo di secondo
+Tornare indietro di un miliardesimo di secondo
 richiederebbe circa un milione di versioni.
 
 <!-- S53 -->
@@ -353,7 +353,7 @@ in particelle più pesanti.
 <!-- S60 -->
 Quindi c'è almeno un punto
 in cui le leggi della fisica
-distinguono l'avanti dall'indietro.
+sanno distinguere i due versi del tempo.
 
 <!-- S61 -->
 E non spiega nulla
@@ -376,13 +376,13 @@ Se le leggi permettono entrambe le direzioni,
 perché ne vediamo sempre solo una?
 
 <!-- S65 -->
-Per quasi tutto
+Quasi tutto
 ciò che chiamiamo irreversibile,
-le equazioni permettono
-che vada all'indietro.
+secondo le equazioni,
+potrebbe anche andare all'indietro.
 A renderlo impossibile
 è tutto ciò che ha già
-portato via informazione.
+portato via informazioni.
 
 <!-- S67 -->
 Parte della luce che il tuo schermo ha emesso
@@ -399,7 +399,7 @@ e si è trasformato in un po' di calore.
 
 <!-- S69 -->
 Per riavvolgere anche solo quel secondo,
-dovresti riportare tutto a casa.
+dovresti riportare a casa tutto questo.
 
 <!-- S70 -->
 Ecco cosa servirebbe.

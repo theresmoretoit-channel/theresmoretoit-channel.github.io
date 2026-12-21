@@ -72,13 +72,13 @@ e o gás voltaria a se separar.
 Nada nas equações proíbe isso.
 
 <!-- S14 -->
-Então, seja lá o que faz o tempo correr num só sentido,
+Então, o que quer que faça o tempo correr num só sentido,
 argumentou Loschmidt,
 não pode vir só dessas leis.
 
 <!-- S15 -->
 A resposta óbvia é que
-ninguém consegue inverter todas as moléculas.
+ninguém consegue inverter o movimento de cada molécula.
 Mas é pior do que isso.
 Mesmo que você conseguisse,
 teria que fazer isso com perfeição.
@@ -86,7 +86,7 @@ teria que fazer isso com perfeição.
 <!-- S16 -->
 Em 1913, o matemático francês
 Émile Borel calculou
-com que perfeição.
+quão perfeito isso teria que ser.
 
 <!-- S17 -->
 Desloque um único grama de matéria
@@ -94,19 +94,19 @@ em um centímetro,
 numa estrela.
 
 <!-- S18 -->
-A gravidade que ele exerce na Terra muda
-numa quantidade absurdamente pequena.
+A gravidade que ele exerce na Terra
+muda absurdamente pouco.
 E mesmo assim, em um milionésimo de segundo,
-as moléculas de um pote de ar aqui
+as moléculas de ar num pote aqui na Terra
 estariam seguindo caminhos diferentes.
 
 <!-- S19 -->
-Então inverter um gás não significa
-conhecer cada molécula.
-Significa conhecer também todo o resto.
+Então, para inverter o movimento de um gás,
+não basta conhecer cada molécula.
+É preciso conhecer também todo o resto.
 
 <!-- S20 -->
-Parece sem esperança.
+Parece um caso perdido.
 Mas, em 1950, um jovem físico
 chamado Erwin Hahn
 inverteu algo mesmo assim.
@@ -147,7 +147,7 @@ os lentos ficando para trás.
 
 <!-- S27 -->
 Agora todos dão meia-volta
-e correm de volta na mesma velocidade.
+e cada um volta na mesma velocidade de antes.
 Os rápidos têm mais chão pela frente,
 mas são rápidos.
 Todos chegam à linha de largada
@@ -190,20 +190,20 @@ E funcionou.
 O sinal voltou.
 Mas não por completo.
 E quanto mais eles esperavam
-antes de inverter,
+antes de inverter as forças,
 menos sinal voltava.
 
 <!-- S35 -->
 O mesmo vale para a gota de corante.
 Ela nunca volta perfeitamente,
 porque enquanto o cilindro gira,
-as moléculas do corante também se espalham um pouco
-sozinhas, ao acaso.
+as moléculas do corante também se movem um pouco
+por conta própria, ao acaso.
 
 <!-- S36 -->
 Girar o cilindro de volta
 desfaz o estiramento.
-Não desfaz o espalhamento.
+Não desfaz esse movimento ao acaso.
 
 <!-- S37 -->
 Você pode desfazer tudo
@@ -211,17 +211,17 @@ que ainda está sob seu controle.
 
 <!-- S38 -->
 No momento em que parte da informação
-escapa para um lugar que você não controla,
+escapa para onde você não pode controlá-la,
 essa parte está perdida para você.
 
 <!-- S40 -->
 Em 2023, uma equipe em Viena
-fez uma única partícula de luz voltar atrás,
-desfazendo uma mudança
+fez uma única partícula de luz voltar
+ao estado anterior a uma mudança
 que o método deles nunca precisou conhecer.
 
 <!-- S41 -->
-Bastou rodar
+Bastou aplicar
 a mesma mudança desconhecida de novo,
 num laço engenhoso.
 E o fóton saiu
@@ -230,7 +230,7 @@ como era antes.
 <!-- S42 -->
 Um único fóton é praticamente o sistema
 mais simples que existe.
-Mas foi uma volta atrás de verdade,
+Mas foi uma reversão de verdade
 de uma mudança da qual o método não sabia nada.
 
 <!-- S43 -->
@@ -257,7 +257,7 @@ Quando as duas versões se juntam
 de novo, elas interferem.
 Aí vem uma verificação final,
 e quase todas as tentativas falham.
-Mas nas raras que passam,
+Mas nas raras tentativas que passam,
 a caixa se comporta como se
 o tempo dentro dela tivesse andado para trás.
 
@@ -271,19 +271,19 @@ e então rode o procedimento.
 Se funcionar,
 alguns átomos saem
 mais excitados do que entraram.
-Um decaimento desfeito.
+Uma emissão desfeita.
 
 <!-- S49 -->
 É só um experimento mental.
 Mesmo no exemplo mais otimista deles,
-cerca de uma tentativa a cada
-um 1 seguido de 23 zeros
+cerca de uma tentativa
+num total que tem 23 zeros
 passaria na verificação.
 Os próprios autores
 chamam esses números de absurdos.
 
 <!-- S51 -->
-E a volta atrás só funciona
+E essa reversão só funciona
 no primeiro instante
 depois que os átomos começam a brilhar,
 cerca de um milionésimo de bilionésimo
@@ -297,7 +297,7 @@ já não bastam.
 Você precisa de muitas mais,
 e as tentativas que passam na verificação
 ficam exponencialmente mais raras.
-Desfazer um bilionésimo de segundo
+Voltar um bilionésimo de segundo no tempo
 exigiria cerca de um milhão de versões.
 
 <!-- S53 -->
@@ -353,7 +353,7 @@ em partículas mais pesadas.
 <!-- S60 -->
 Então existe pelo menos um lugar
 onde as leis da física
-conseguem distinguir o para frente do para trás.
+conseguem distinguir os dois sentidos do tempo.
 
 <!-- S61 -->
 E isso não explica nada
@@ -364,14 +364,14 @@ ou a luz saindo da sua tela.
 Nenhum deles envolve káons.
 E, em simulações de computador, moléculas
 que obedecem a leis perfeitamente reversíveis
-continuam se misturando
+mesmo assim se misturam
 e, para todos os efeitos práticos,
 nunca voltam a se separar.
 
 <!-- S63 -->
 Então a direção que vemos no tempo
 não está escrita nas leis.
-O que deixa a pergunta mais profunda.
+E resta a pergunta mais profunda.
 Se as leis permitem as duas direções,
 por que só vemos uma?
 
@@ -398,7 +398,7 @@ Bateu nas paredes
 e virou um pouco de calor.
 
 <!-- S69 -->
-Para voltar atrás nem que seja esse único segundo,
+Para rebobinar nem que fosse esse único segundo,
 você teria que trazer tudo isso de volta para casa.
 
 <!-- S70 -->

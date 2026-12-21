@@ -1,11 +1,11 @@
 <!-- S01 -->
 Gần như mọi tin nhắn bạn gửi đi
-đều dành phần lớn hành trình
+đều trải qua phần lớn hành trình
 bên trong một sợi thủy tinh.
 Mà trong thủy tinh, ánh sáng chậm.
 
 <!-- S02 -->
-Không phải chậm theo tiêu chuẩn của chúng ta.
+So với tốc độ ta quen thuộc thì không chậm.
 Nó vẫn đi được 200.000
 kilômét mỗi giây.
 Nhưng đó chỉ là hai phần ba
@@ -49,9 +49,9 @@ nên nó đi một đường dài hơn, hình zíc zắc.
 
 <!-- S09 -->
 Ta có thể kiểm chứng điều đó.
-Đo riêng thủy tinh,
-thì ánh sáng trong đó chậm hơn khoảng một phần ba.
-Đo sợi quang hoàn chỉnh,
+Đo tốc độ ánh sáng trong riêng thủy tinh,
+thì nó chậm hơn khoảng một phần ba.
+Đo trong sợi quang hoàn chỉnh,
 thì chênh lệch giữa hai kết quả
 chưa tới nửa phần trăm.
 
@@ -67,7 +67,7 @@ sau một khoảnh khắc.
 Nhiều độ trễ nhỏ cộng dồn lại.
 
 <!-- S12 -->
-Đó là một hình dung gọn gàng.
+Cách hình dung này đơn giản, dễ hiểu.
 Nhưng các nhà vật lý
 thực ra không tính theo cách đó.
 Phiên bản của họ kỳ lạ hơn.
@@ -106,7 +106,7 @@ Nó phát ra một sóng nhỏ của riêng mình,
 cùng tần số.
 
 <!-- S18 -->
-Và sóng nhỏ đó bị lệch nhịp.
+Và sóng nhỏ đó bị lệch pha.
 Nó trễ
 so với ánh sáng đã tạo ra nó.
 
@@ -121,13 +121,13 @@ Tổng vẫn là chính sóng đó,
 chỉ bị đẩy lùi một chút.
 Các đỉnh sóng của nó tới
 muộn hơn một chút xíu
-so với lẽ ra.
+so với bình thường.
 
 <!-- S21 -->
-Một nguyên tử chỉ đẩy lùi một chút xíu.
+Mỗi nguyên tử chỉ đẩy sóng lùi một chút xíu.
 Nhưng ánh sáng đi qua hàng triệu nguyên tử
 trong mỗi milimét.
-Hết lần đẩy này đến lần đẩy khác,
+Hết lần đẩy lùi này đến lần đẩy lùi khác,
 các đỉnh sóng tụt lại
 ngày càng xa hơn.
 
@@ -135,18 +135,18 @@ ngày càng xa hơn.
 Và một tín hiệu thật
 không phải một sóng hoàn hảo duy nhất.
 Nó là một xung ngắn,
-gồm một dải tần số hẹp.
-Thủy tinh giữ chân mỗi tần số
-một lượng hơi khác nhau,
-nên điểm mà tất cả chúng khớp nhau,
+gồm các sóng trong một dải tần số hẹp.
+Thủy tinh làm chậm mỗi sóng
+ở mức hơi khác nhau,
+nên điểm mà tất cả chúng trùng pha,
 tức là chính cái xung,
 tụt lại còn xa hơn cả các đỉnh sóng.
 Đó mới là độ trễ quan trọng trong cáp.
 
 <!-- S23 -->
-Đây là phần kỳ lạ.
-Từng sóng riêng lẻ trong bức tranh này
-đều đi với trọn tốc độ ánh sáng.
+Và đây mới là điều kỳ lạ.
+Theo cách hình dung này, từng sóng riêng lẻ
+đều đi với tốc độ ánh sáng trong chân không.
 Nhưng chúng không đi một mình.
 
 <!-- S24 -->
@@ -185,21 +185,21 @@ so với lớp thủy tinh bao quanh.
 
 <!-- S30 -->
 Ánh sáng chạm vào mặt biên
-ở góc nông thì không thoát ra được.
-Nó bị phản xạ ngược vào trong, hoàn toàn,
+gần như song song thì không thoát ra được.
+Nó bị phản xạ toàn phần vào trong,
 hết lần này đến lần khác, suốt hàng kilômét.
 
 <!-- S31 -->
 Nhưng điều đó chỉ đúng
 khi lõi là phần chậm hơn.
-Làm lõi bằng không khí,
+Nếu làm lõi bằng không khí,
 thì mọi thứ đảo ngược.
 
 <!-- S32 -->
 Ánh sáng trong lõi không khí
-không dội lại gọn gàng khỏi thủy tinh.
+không phản xạ hết khi gặp thủy tinh.
 Mỗi lần dội, một phần rò vào thủy tinh.
-Một ống thủy tinh trơn
+Một ống thủy tinh thông thường
 cứ thế để ánh sáng thất thoát hết.
 
 <!-- S33 -->
@@ -214,7 +214,7 @@ năm 1999.
 
 <!-- S35 -->
 Thủy tinh của nó chi chít lỗ,
-xếp thành một mạng lưới chính xác,
+được xếp chính xác theo dạng lưới,
 mỗi lỗ chỉ rộng vài bước sóng.
 
 <!-- S36 -->
@@ -232,8 +232,8 @@ Sợi quang đầu tiên đó dẫn ánh sáng
 <!-- S38 -->
 Trong vài năm sau đó
 nó được cải thiện nhiều,
-rồi rơi vào bế tắc.
-Những vách thủy tinh mỏng của nó
+rồi đụng phải một bức tường.
+Những bức tường thủy tinh mỏng của nó
 có những gợn sóng li ti,
 bị đông cứng lại khi kéo sợi.
 Chúng làm tán xạ ánh sáng,
@@ -241,7 +241,7 @@ và sợi vẫn mất ánh sáng nhiều hơn hẳn
 so với sợi quang thông thường.
 
 <!-- S39 -->
-Rốt cuộc, con đường phía trước
+Rốt cuộc, lời giải
 là dùng ít thủy tinh hơn, chứ không phải nhiều hơn.
 
 <!-- S40 -->
@@ -264,16 +264,16 @@ một vách thủy tinh làm được điều
 mà bạn từng thấy trên bong bóng xà phòng.
 
 <!-- S43 -->
-Màu sắc của bong bóng đến từ độ mỏng của nó.
+Bong bóng có màu là nhờ màng của nó rất mỏng.
 Ánh sáng phản xạ từ mặt trước của màng,
 và từ mặt sau,
-rồi hai phản xạ đó tăng cường nhau
+rồi hai sóng phản xạ đó tăng cường nhau
 ở một số màu và triệt tiêu nhau ở những màu khác.
 
 <!-- S44 -->
 Ở độ dày phù hợp
 với ánh sáng trong cáp của bạn,
-hai phản xạ giao thoa
+hai sóng phản xạ giao thoa
 khiến ánh sáng khó
 thoát ra qua vách thủy tinh.
 Phần lớn ánh sáng
@@ -282,7 +282,7 @@ bị đẩy ngược về lõi rỗng.
 <!-- S45 -->
 Vậy ánh sáng không bị giữ lại
 bởi một bức vách đặc.
-Nó được giữ bởi các phản xạ
+Nó được giữ bởi các sóng phản xạ
 từ những màng thủy tinh mỏng ấy,
 được định hình bởi giao thoa.
 
@@ -326,7 +326,7 @@ sau 33 kilômét.
 
 <!-- S52 -->
 Sợi thủy tinh đặc tốt nhất từng được làm ra
-chỉ đạt khoảng 21.
+chỉ đạt khoảng 21 kilômét.
 
 <!-- S53 -->
 Vậy một sợi quang chứa đầy không khí
@@ -339,7 +339,7 @@ hãy quay về năm 1966.
 
 <!-- S55 -->
 Hồi đó, sợi thủy tinh vô dụng
-ở bất kỳ khoảng cách thực tế nào.
+nếu phải truyền đi hơi xa một chút.
 Chỉ sau 20 mét,
 99% ánh sáng
 đã mất.
@@ -361,20 +361,20 @@ Corning làm ra một sợi quang đạt được điều đó.
 Về sau Kao đoạt giải Nobel.
 
 <!-- S59 -->
-Rồi đến nhiều thập kỷ
-thủy tinh ngày càng sạch hơn,
+Rồi suốt nhiều thập kỷ,
+người ta làm thủy tinh ngày càng tinh khiết hơn,
 cho tới khi chính thủy tinh trở thành giới hạn.
 
 <!-- S60 -->
 Ngay cả thủy tinh tinh khiết hoàn toàn
-cũng có những gợn li ti đông cứng
-trong mật độ của nó.
+cũng có những chênh lệch mật độ li ti
+đã đông cứng lại bên trong.
 Chúng làm tán xạ ánh sáng,
 giống như không khí tán xạ ánh nắng
 và khiến bầu trời có màu xanh.
 
 <!-- S61 -->
-Thứ đó không thể làm sạch được.
+Không thể loại bỏ chúng bằng cách làm sạch.
 Trong 40 năm qua,
 sợi thủy tinh tốt nhất chỉ cải thiện
 chưa tới 10%.
@@ -392,8 +392,8 @@ cho mỗi nghìn kilômét.
 
 <!-- S64 -->
 Với đa số chúng ta,
-chẳng có gì ta nhận ra được.
-Với một số người, nó quan trọng vô cùng.
+chẳng là gì, ta sẽ không nhận ra.
+Với một số người, đó là tất cả.
 
 <!-- S65 -->
 Năm 2010, một công ty đã chi
@@ -405,16 +405,16 @@ Một vòng đi và về mất 13 mili giây.
 
 <!-- S66 -->
 Trong vòng ba năm,
-các tháp vi ba đã đánh bại nó
-xuyên qua không khí.
-Khoảng 8 mili giây.
+các tháp vi ba đã vượt qua nó
+nhờ truyền tín hiệu qua không khí.
+Khoảng 8 mili giây cả đi lẫn về.
 
 <!-- S67 -->
 Và ngay cả sợi quang rỗng,
 nếu đặt dọc theo đúng tuyến cáp đó,
 vẫn sẽ thua các tháp.
-Một đường thẳng xuyên không khí
-thật khó mà đánh bại.
+Tín hiệu đi thẳng qua không khí
+thì khó mà vượt được.
 
 <!-- S68 -->
 Microsoft đã mua công ty ở Southampton
@@ -425,15 +425,15 @@ vào mạng lưới trung tâm dữ liệu của mình.
 <!-- S69 -->
 Suốt nửa thế kỷ,
 cách để gửi ánh sáng đi xa hơn
-là làm thủy tinh sạch hơn.
-Thứ cuối cùng đánh bại nó
-phần lớn chỉ là hư không.
+là làm thủy tinh tinh khiết hơn.
+Thứ cuối cùng đánh bại thủy tinh
+lại gần như chẳng có gì bên trong.
 
 <!-- S70 -->
 Vậy đây là câu hỏi dành cho bạn.
 Phần lớn lưu lượng internet đường dài
 vẫn đi qua thủy tinh,
 với khoảng hai phần ba tốc độ ánh sáng.
-Theo bạn, ở đâu
-một phần ba còn thiếu đó quan trọng nhất?
+Theo bạn, một phần ba còn thiếu đó
+quan trọng nhất ở đâu?
 Hãy cho mình biết trong phần bình luận.

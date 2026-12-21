@@ -1,6 +1,6 @@
 <!-- S01 -->
-Alzate il bicchiere in buona parte d'Europa,
-e la parola che dite significa salute.
+Quando alzate il bicchiere in buona parte d'Europa,
+la parola che dite significa salute.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -55,8 +55,8 @@ Scherzava su risse,
 lividi e processi.
 
 <!-- S11 -->
-Ma la forma del problema
-c'era già.
+Ma il problema
+si intravedeva già.
 La salute è la prima cosa che ci si augura.
 I guai arrivano con tutto il resto.
 
@@ -71,7 +71,7 @@ non è affatto nato con il bere.
 
 <!-- S14 -->
 Nell'Iliade, Odisseo riempie una coppa
-e beve ad Achille.
+e brinda ad Achille.
 Ma quello che dice è semplicemente:
 salve, Achille.
 Un saluto.
@@ -79,7 +79,7 @@ Un saluto.
 <!-- S15 -->
 In inglese antico, un saluto comune
 era wes hāl.
-Sta' bene. Sii integro.
+Sta' bene. Sii sano e integro.
 
 <!-- S16 -->
 Nel Beowulf, è così che l'eroe
@@ -113,7 +113,7 @@ racconta la cronaca,
 Satana gli entrò nel cuore.
 
 <!-- S21 -->
-Ma il saluto è rimasto attaccato alla coppa.
+Ma il saluto è rimasto legato alla coppa.
 Wes hāl è diventato wassail.
 Un augurio di salute
 pronunciato davanti a un bicchiere.
@@ -130,8 +130,8 @@ Acqua della vita.
 
 <!-- S24 -->
 Quel nome è ancora sugli scaffali.
-Whisky viene dal gaelico
-per «acqua della vita».
+Whisky viene da un'espressione gaelica
+che significa «acqua della vita».
 Così come l'eau-de-vie francese,
 l'okowita polacca
 e l'aquavit scandinavo.
@@ -147,8 +147,8 @@ e restituire la giovinezza perduta.
 Un altro testo della stessa tradizione
 faceva una promessa ancora più audace.
 Usatela nel modo giusto, diceva,
-e non morirete di nient'altro
-che di morte naturale.
+e morirete soltanto
+di morte naturale.
 
 <!-- S27 -->
 E i medici dell'epoca
@@ -173,7 +173,7 @@ di nome William Prynne
 pubblicò un libro
 con un titolo che non usa mezzi termini.
 Salute: malattia.
-All'epoca, in inglese, «una salute» era un brindisi.
+All'epoca, in inglese, «a health» era un brindisi.
 
 <!-- S31 -->
 Il sottotitolo dice che bere alla salute
@@ -195,14 +195,14 @@ a forza di tracannare alla salute degli altri,
 si sono bevuti la propria.
 
 <!-- S34 -->
-Bevete alla salute di abbastanza persone,
+Bevete abbastanza alla salute degli altri,
 e vi giocate la vostra.
 
 <!-- S35 -->
 Non era un'opinione popolare.
 All'epoca, rifiutarsi di bere
 alla salute del re
-bastava per farsi bollare come puritano.
+poteva bastare per farsi bollare come puritano.
 
 <!-- S36 -->
 Dall'altra parte dell'Atlantico, invece,
@@ -214,7 +214,7 @@ di trasformare l'obiezione in legge.
 Nel 1639 la Corte generale
 della Massachusetts Bay
 esaminò l'abitudine
-di bere l'uno alla salute dell'altro.
+di brindare gli uni agli altri.
 
 <!-- S38 -->
 La definì una semplice cerimonia inutile,
@@ -223,7 +223,7 @@ di bere alla salute.
 
 <!-- S39 -->
 Così fu vietata.
-Nessuno doveva più bere alla salute di nessuno.
+Nessuno doveva più brindare a nessuno.
 La multa era di 12 pence.
 I nuovi arrivati avevano una settimana di tolleranza
 per imparare la regola.
@@ -255,9 +255,9 @@ Tanto può la consuetudine.
 
 <!-- S45 -->
 6 anni dopo, nel 1645,
-la corte fece marcia indietro.
-L'ordinanza contro il bere
-l'uno alla salute dell'altro
+la Corte fece marcia indietro.
+L'ordinanza che vieta di brindare
+gli uni agli altri
 è con la presente abrogata.
 
 <!-- S46 -->
@@ -272,11 +272,11 @@ Le basta essere un'abitudine.
 
 <!-- S48 -->
 Ma Prynne e Winthrop
-avevano un limite.
+avevano i loro limiti.
 Vedevano cosa faceva l'ubriachezza.
 Quello che non potevano misurare
-era cosa faceva l'alcol
-alla salute di un'intera popolazione.
+era l'effetto dell'alcol
+sulla salute di un'intera popolazione.
 
 <!-- S49 -->
 E allora cosa succede
@@ -286,7 +286,7 @@ quando finalmente possiamo misurarlo?
 Nel 1987 l'Agenzia internazionale
 per la ricerca sul cancro,
 che fa parte dell'Organizzazione mondiale della sanità,
-esaminò le prove
+esaminò le prove scientifiche
 sulle bevande alcoliche.
 
 <!-- S51 -->
@@ -329,24 +329,24 @@ E su scala planetaria
 non è un effetto piccolo.
 L'Organizzazione mondiale della sanità stima
 che circa 400.000 persone
-muoiano di tumori causati dall'alcol
+muoiano per un cancro causato dall'alcol
 ogni anno.
 Sono circa 46 ogni ora.
 
 <!-- S58 -->
 E il bicchiere al giorno
-che doveva essere
-un toccasana per il cuore?
+che si diceva
+facesse bene al cuore?
 
 <!-- S59 -->
-Per decenni, gli studi hanno notato
+Per decenni, gli studi hanno rilevato
 che i bevitori moderati
 tendevano a vivere un po' più a lungo
 di chi non beveva affatto.
 
 <!-- S60 -->
-Un grosso inghippo era in chi veniva contato
-come astemio.
+Un grosso problema era chi rientrava
+tra gli astemi.
 Molti avevano smesso
 perché erano già malati.
 
@@ -354,9 +354,9 @@ perché erano già malati.
 Nel 2023 una revisione
 di 107 studi,
 su quasi 5 milioni di persone,
-ha corretto i dati per gli ex bevitori
-e per altri punti deboli degli studi.
-Il beneficio del bere leggero
+ha tenuto conto degli ex bevitori
+e di altri punti deboli degli studi.
+Il beneficio del bere poco
 non era più evidente.
 
 <!-- S62 -->
@@ -376,10 +376,10 @@ si ripete.
 Nel 2023 l'Irlanda ha stabilito per legge
 che le etichette degli alcolici debbano riportare un'avvertenza.
 Esiste un legame diretto
-tra alcol e tumori mortali.
+tra alcol e forme mortali di cancro.
 
 <!-- S65 -->
-Doveva entrare in vigore a maggio 2026.
+La norma doveva entrare in vigore a maggio 2026.
 Nel 2025 il governo l'ha rinviata
 al 2028.
 Motivo dichiarato: l'incertezza commerciale.

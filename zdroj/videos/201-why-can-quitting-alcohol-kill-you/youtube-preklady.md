@@ -51,7 +51,7 @@ Miksi alkoholin lopettaminen voi tappaa?
 ```
 Joka tammikuu moni lopettaa juomisen kuukaudeksi. Ja tipattoman tammikuun, Dry Januaryn, sääntösivulla on varoitus, jonka useimmat ohittavat: kliinisesti alkoholiriippuvaiset ihmiset voivat kuolla, jos he lopettavat juomisen äkillisesti. Heroiinin lopettaminen on kurjaa, mutta yksinään se tappaa harvoin. Miksi alkoholi sitten on erilainen?
 
-Video seuraa, mitä runsas päivittäinen juominen tekee aivojen jarrulle ja kaasupolkimelle, mitä tapahtuu viimeistä juomaa seuraavina päivinä ja miksi delirium tremens iskee juuri silloin, kun pahin näyttää olevan ohi. Sitten historiaa: englantilainen lääkäri, joka antoi taudille nimen vuonna 1813 ja syytti siitä juomista, liittovaltion sairaalassa Kentuckyssa tehty tutkimus, joka osoitti syyksi lopettamisen, miksi heroiinin vaara kulkee toiseen suuntaan ja miksi jotkut sairaalat hoitivat aikoinaan vieroitusoireita antamalla lisää alkoholia.
+Video seuraa, mitä runsas päivittäinen juominen tekee aivojen jarrulle ja kaasupolkimelle, mitä tapahtuu viimeistä juomaa seuraavina päivinä ja miksi delirium tremens iskee juuri silloin, kun pahin näyttää olevan ohi. Sitten historiaa: englantilainen lääkäri, joka antoi taudille nimen vuonna 1813 ja syytti siitä juomista, liittovaltion sairaalassa Kentuckyssa tehty tutkimus, joka osoitti syyksi lopettamisen, miksi heroiinin kohdalla asia on päinvastoin ja miksi jotkut sairaalat hoitivat aikoinaan vieroitusoireita antamalla lisää alkoholia.
 
 Jos juot runsaasti joka päivä ja sinua tärisyttää, hikoiluttaa tai voit huonosti, kun olet ilman, älä lopeta äkillisesti omin päin. Hanki ensin lääkärin apua.
 
@@ -72,7 +72,7 @@ LUVUT
 04:27 Todiste Lexingtonista
 05:02 Entä heroiini?
 05:52 Jarru kaikkialla aivoissa
-06:26 Heroiinin vaara kulkee toiseen suuntaan
+06:26 Heroiinin kohdalla asia on päinvastoin
 07:05 Vieroitusoireiden hoito alkoholilla
 07:36 Nykyinen hoito
 07:54 Mitä tämä tarkoittaa käytännössä
@@ -92,7 +92,7 @@ Pourquoi arrêter l'alcool peut-il tuer ?
 ```
 Chaque année en janvier, beaucoup de gens arrêtent de boire pendant un mois. Et sur la page du règlement du Dry January, il y a un avertissement que la plupart ne lisent pas : les personnes cliniquement dépendantes à l'alcool peuvent mourir si elles arrêtent de boire brutalement. Le sevrage de l'héroïne est pénible, mais à lui seul, il tue rarement. Alors pourquoi l'alcool est-il différent ?
 
-Cette vidéo suit ce qu'une forte consommation quotidienne fait au frein et à l'accélérateur du cerveau, ce qui se passe dans les jours qui suivent le dernier verre, et pourquoi le delirium tremens survient juste au moment où le pire semble passé. Puis l'histoire : le médecin anglais qui a donné un nom à la maladie en 1813 et l'attribuait à la boisson, l'étude d'un hôpital fédéral du Kentucky qui a montré que c'était l'arrêt qui était en cause, pourquoi le danger de l'héroïne va dans l'autre sens, et pourquoi certains hôpitaux traitaient autrefois le sevrage avec encore de l'alcool.
+Cette vidéo montre ce qu'une forte consommation quotidienne fait au frein et à l'accélérateur du cerveau, ce qui se passe dans les jours qui suivent le dernier verre, et pourquoi le delirium tremens survient juste au moment où le pire semble passé. Puis l'histoire : le médecin anglais qui a donné un nom à la maladie en 1813 et l'attribuait à la boisson, l'étude d'un hôpital fédéral du Kentucky qui a montré que c'était l'arrêt qui était en cause, pourquoi, avec l'héroïne, c'est l'inverse, et pourquoi certains hôpitaux traitaient autrefois le sevrage avec encore de l'alcool.
 
 Si vous buvez beaucoup tous les jours et que vous tremblez, transpirez ou vous sentez mal quand vous ne buvez pas, n'arrêtez pas d'un coup sans aide. Demandez d'abord une aide médicale.
 
@@ -113,8 +113,8 @@ CHAPITRES
 04:27 La preuve de Lexington
 05:02 Et l'héroïne ?
 05:52 Un frein dans tout le cerveau
-06:26 Le danger de l'héroïne va dans l'autre sens
-07:05 Soigner le sevrage avec de l'alcool
+06:26 Avec l'héroïne, c'est l'inverse
+07:05 Traiter le sevrage avec de l'alcool
 07:36 Le traitement actuel
 07:54 Ce que ça veut dire concrètement
 08:13 Retour à la page du règlement
@@ -133,7 +133,7 @@ Kenapa berhenti minum alkohol bisa membunuh Anda?
 ```
 Setiap Januari, banyak orang berhenti minum alkohol selama sebulan. Dan di halaman aturan Dry January ada satu peringatan yang dilewatkan kebanyakan dari mereka: orang yang secara klinis bergantung pada alkohol bisa meninggal jika tiba-tiba berhenti minum. Berhenti dari heroin memang menyiksa, tetapi dengan sendirinya jarang mematikan. Lalu, apa yang membuat alkohol berbeda?
 
-Video ini menelusuri apa yang terjadi pada rem dan pedal gas otak jika seseorang minum banyak setiap hari, apa yang terjadi pada hari-hari setelah minuman terakhir, dan mengapa delirium tremens datang tepat ketika yang terburuk tampaknya sudah lewat. Lalu sejarahnya: dokter Inggris yang menamai penyakit ini pada tahun 1813 dan menyalahkan kebiasaan minum, studi dari sebuah rumah sakit federal di Kentucky yang menunjukkan bahwa penyebabnya justru berhenti minum, mengapa bahaya heroin justru berlawanan arah, dan mengapa beberapa rumah sakit dulu mengatasi gejala putus alkohol dengan lebih banyak alkohol.
+Video ini menelusuri apa yang terjadi pada rem dan pedal gas otak jika seseorang minum banyak setiap hari, apa yang terjadi pada hari-hari setelah minuman terakhir, dan mengapa delirium tremens datang tepat ketika yang terburuk tampaknya sudah lewat. Lalu sejarahnya: dokter Inggris yang menamai penyakit ini pada tahun 1813 dan menyalahkan kebiasaan minum, studi dari sebuah rumah sakit federal di Kentucky yang menunjukkan bahwa penyebabnya justru berhenti minum, mengapa pada heroin justru sebaliknya, dan mengapa beberapa rumah sakit dulu mengatasi gejala putus alkohol dengan lebih banyak alkohol.
 
 Jika Anda minum banyak setiap hari, dan Anda gemetar, berkeringat, atau merasa sakit saat tidak minum, jangan berhenti mendadak seorang diri. Cari bantuan medis dulu.
 
@@ -154,7 +154,7 @@ BAB
 04:27 Bukti dari Lexington
 05:02 Bagaimana dengan heroin?
 05:52 Rem di seluruh otak
-06:26 Bahaya heroin berlawanan arah
+06:26 Pada heroin justru sebaliknya
 07:05 Mengatasi putus alkohol dengan alkohol
 07:36 Pengobatan masa kini
 07:54 Apa artinya dalam praktik
@@ -172,9 +172,9 @@ Perché smettere di bere può uccidere?
 ```
 
 ```
-Ogni gennaio, tante persone smettono di bere per un mese. E nella pagina delle regole del Dry January c'è un avvertimento che quasi tutti saltano: le persone con una dipendenza clinica dall'alcol possono morire se smettono di bere di colpo. Smettere con l'eroina è un tormento, ma di per sé raramente uccide. Allora perché l'alcol è diverso?
+Ogni gennaio, tante persone smettono di bere per un mese. E nella pagina delle regole del Dry January c'è un avvertimento che la maggior parte salta: le persone con una dipendenza clinica dall'alcol possono morire se smettono di bere di colpo. Smettere con l'eroina è un tormento, ma di per sé raramente uccide. Allora perché l'alcol è diverso?
 
-Questo video segue che cosa succede al freno e all'acceleratore del cervello quando si beve molto ogni giorno, che cosa accade nei giorni dopo l'ultimo bicchiere e perché il delirium tremens arriva proprio quando il peggio sembra passato. Poi la storia: il medico inglese che nel 1813 diede un nome alla malattia e ne attribuì la colpa al bere, lo studio di un ospedale federale del Kentucky che dimostrò che a scatenarla è lo smettere, perché il pericolo dell'eroina va nella direzione opposta e perché un tempo alcuni ospedali curavano l'astinenza con altro alcol.
+Questo video spiega che cosa succede al freno e all'acceleratore del cervello quando si beve molto ogni giorno, che cosa accade nei giorni dopo l'ultimo bicchiere e perché il delirium tremens arriva proprio quando il peggio sembra passato. Poi la storia: il medico inglese che nel 1813 diede un nome alla malattia e ne attribuì la colpa al bere, lo studio di un ospedale federale del Kentucky che dimostrò che a scatenarla è lo smettere, perché con l'eroina è il contrario e perché un tempo alcuni ospedali curavano l'astinenza con altro alcol.
 
 Se bevete molto ogni giorno e vi vengono tremori, sudori o state male quando non bevete, non smettete all'improvviso da soli. Prima chiedete aiuto medico.
 
@@ -191,11 +191,11 @@ CAPITOLI
 01:53 Togliere l'alcol
 02:15 La tabella di marcia dell'astinenza
 02:57 Il delirium tremens
-03:38 1813: un medico le dà un nome
+03:38 1813: un medico gli dà un nome
 04:27 La prova di Lexington
 05:02 E l'eroina?
 05:52 Un freno in tutto il cervello
-06:26 Il pericolo dell'eroina va nella direzione opposta
+06:26 Con l'eroina è il contrario
 07:05 Curare l'astinenza con l'alcol
 07:36 La cura di oggi
 07:54 Cosa vuol dire in pratica
@@ -215,7 +215,7 @@ Warum kann ein Alkoholentzug tödlich sein?
 ```
 Jeden Januar hören viele Menschen für einen Monat auf zu trinken. Und auf der Regelseite von Dry January steht eine Warnung, die die meisten überspringen: Menschen, die klinisch alkoholabhängig sind, können sterben, wenn sie plötzlich aufhören zu trinken. Ein Heroinentzug ist eine Qual, aber für sich allein tötet er selten. Warum ist es beim Alkohol also anders?
 
-Dieses Video verfolgt, was tägliches starkes Trinken mit der Bremse und dem Gaspedal des Gehirns macht, was in den Tagen nach dem letzten Drink passiert und warum das Delirium tremens genau dann kommt, wenn das Schlimmste überstanden scheint. Dann die Geschichte: der englische Arzt, der der Krankheit 1813 ihren Namen gab und das Trinken dafür verantwortlich machte, die Studie aus einem Bundeskrankenhaus in Kentucky, die zeigte, dass es am Aufhören liegt, warum die Gefahr bei Heroin in die andere Richtung verläuft und warum manche Kliniken den Entzug früher mit noch mehr Alkohol behandelten.
+Dieses Video zeigt, was tägliches starkes Trinken mit der Bremse und dem Gaspedal des Gehirns macht, was in den Tagen nach dem letzten Drink passiert und warum das Delirium tremens genau dann kommt, wenn das Schlimmste überstanden scheint. Dann die Geschichte: der englische Arzt, der der Krankheit 1813 ihren Namen gab und das Trinken dafür verantwortlich machte, die Studie aus einem Bundeskrankenhaus in Kentucky, die zeigte, dass es am Aufhören liegt, warum es bei Heroin genau umgekehrt ist und warum manche Kliniken den Entzug früher mit noch mehr Alkohol behandelten.
 
 Wenn Sie jeden Tag viel trinken und zittrig werden, schwitzen oder sich krank fühlen, wenn Sie eine Weile keinen Alkohol trinken, hören Sie nicht plötzlich auf eigene Faust auf. Holen Sie sich zuerst ärztliche Hilfe.
 
@@ -232,11 +232,11 @@ KAPITEL
 01:53 Der Alkohol fällt weg
 02:15 Der Zeitplan des Entzugs
 02:57 Delirium tremens
-03:38 1813: Ein Arzt gibt ihr einen Namen
+03:38 1813: Ein Arzt gibt der Krankheit einen Namen
 04:27 Der Beweis aus Lexington
 05:02 Und Heroin?
 05:52 Eine Bremse im ganzen Gehirn
-06:26 Bei Heroin liegt die Gefahr andersherum
+06:26 Bei Heroin ist es umgekehrt
 07:05 Entzug mit Alkohol behandeln
 07:36 Die heutige Behandlung
 07:54 Was das in der Praxis heißt
@@ -256,7 +256,7 @@ Dlaczego odstawienie alkoholu może zabić?
 ```
 Co roku w styczniu mnóstwo ludzi przestaje pić na miesiąc. A na stronie z zasadami Dry January jest ostrzeżenie, które większość z nich pomija: osoby klinicznie uzależnione od alkoholu mogą umrzeć, jeśli nagle przestaną pić. Odstawienie heroiny to męka, ale samo w sobie rzadko zabija. Czym więc różni się alkohol?
 
-Ten film pokazuje, co codzienne picie dużych ilości alkoholu robi z hamulcem i pedałem gazu mózgu, co dzieje się w dniach po ostatnim drinku i dlaczego delirium tremens przychodzi akurat wtedy, gdy wydaje się, że najgorsze już minęło. Potem historia: angielski lekarz, który w 1813 roku nadał tej chorobie nazwę i winą obarczył picie, badanie z federalnego szpitala w Kentucky, które pokazało, że chodzi o odstawienie, dlaczego niebezpieczeństwo heroiny działa w drugą stronę i dlaczego niektóre szpitale leczyły kiedyś objawy odstawienia jeszcze większą ilością alkoholu.
+Ten film pokazuje, co codzienne picie dużych ilości alkoholu robi z hamulcem i pedałem gazu mózgu, co dzieje się w dniach po ostatnim drinku i dlaczego delirium tremens przychodzi akurat wtedy, gdy wydaje się, że najgorsze już minęło. Potem historia: angielski lekarz, który w 1813 roku nadał tej chorobie nazwę i winą obarczył picie, badanie z federalnego szpitala w Kentucky, które pokazało, że chodzi o odstawienie, dlaczego z heroiną jest odwrotnie i dlaczego niektóre szpitale leczyły kiedyś objawy odstawienia, podając kolejne dawki alkoholu.
 
 Jeśli codziennie dużo pijecie i trzęsiecie się, pocicie albo źle się czujecie, kiedy nie pijecie, nie przestawajcie nagle na własną rękę. Najpierw poszukajcie pomocy lekarskiej.
 
@@ -273,11 +273,11 @@ ROZDZIAŁY
 01:53 Odstawienie alkoholu
 02:15 Harmonogram objawów odstawienia
 02:57 Delirium tremens
-03:38 1813: lekarz nadaje jej nazwę
+03:38 1813: lekarz nadaje chorobie nazwę
 04:27 Dowód z Lexington
 05:02 A co z heroiną?
 05:52 Hamulec w całym mózgu
-06:26 Niebezpieczeństwo heroiny działa w drugą stronę
+06:26 Z heroiną jest odwrotnie
 07:05 Leczenie objawów odstawienia alkoholem
 07:36 Dzisiejsze leczenie
 07:54 Co to oznacza w praktyce
@@ -297,7 +297,7 @@ Por que largar o álcool pode matar?
 ```
 Todo janeiro, muita gente para de beber por um mês. E na página de regras do Dry January tem um aviso que a maioria pula: pessoas com dependência clínica de álcool podem morrer se pararem de beber de repente. Largar a heroína é um sofrimento, mas, por si só, raramente mata. Então por que o álcool é diferente?
 
-Este vídeo acompanha o que beber muito todo dia faz com o freio e o acelerador do cérebro, o que acontece nos dias depois da última dose e por que o delirium tremens chega bem quando o pior parece ter passado. Depois, a história: o médico inglês que deu nome à doença em 1813 e pôs a culpa na bebida, o estudo de um hospital federal no Kentucky que mostrou que o problema era parar, por que o perigo da heroína vai no sentido oposto e por que alguns hospitais já trataram a abstinência com mais álcool.
+Este vídeo mostra o que beber muito todo dia faz com o freio e o acelerador do cérebro, o que acontece nos dias depois da última dose e por que o delirium tremens chega bem quando o pior parece ter passado. Depois, a história: o médico inglês que deu nome à doença em 1813 e pôs a culpa na bebida, o estudo de um hospital federal no Kentucky que mostrou que o problema era parar, por que com a heroína é o contrário e por que alguns hospitais já trataram a abstinência com mais álcool.
 
 Se você bebe muito todo dia e fica trêmulo, suando ou passando mal quando fica sem beber, não pare de repente por conta própria. Procure ajuda médica primeiro.
 
@@ -318,7 +318,7 @@ CAPÍTULOS
 04:27 A prova de Lexington
 05:02 E a heroína?
 05:52 Um freio no cérebro inteiro
-06:26 O perigo da heroína vai no sentido oposto
+06:26 Com a heroína é o contrário
 07:05 Tratando a abstinência com álcool
 07:36 O tratamento de hoje
 07:54 O que isso quer dizer na prática
@@ -338,7 +338,7 @@ Alkolü bırakmak neden öldürebilir?
 ```
 Her ocak ayında pek çok insan bir ay boyunca içkiyi bırakıyor. Ve Kuru Ocak'ın (Dry January) kurallar sayfasında, çoğunun atlayıp geçtiği bir uyarı var: klinik düzeyde alkol bağımlısı olan kişiler, içkiyi aniden bırakırlarsa ölebilir. Eroini bırakmak berbat bir şeydir, ama tek başına nadiren öldürür. Peki alkolü farklı kılan ne?
 
-Bu video, her gün çok içmenin beynin frenine ve gaz pedalına ne yaptığını, son içkiden sonraki günlerde neler olduğunu ve delirium tremensin neden tam da en kötüsü geride kalmış gibi göründüğünde geldiğini anlatıyor. Ardından tarih: 1813'te hastalığa adını veren ve suçu içkiye yükleyen İngiliz doktor, Kentucky'deki bir federal hastaneden çıkan ve asıl sebebin bırakmak olduğunu gösteren çalışma, eroinin tehlikesinin neden ters yönde işlediği ve bazı hastanelerin bir zamanlar yoksunluğu neden daha fazla alkolle tedavi ettiği.
+Bu video, her gün çok içmenin beynin frenine ve gaz pedalına ne yaptığını, son içkiden sonraki günlerde neler olduğunu ve delirium tremensin neden tam da en kötüsü geride kalmış gibi göründüğünde geldiğini anlatıyor. Ardından tarih: 1813'te hastalığa adını veren ve suçu içkiye yükleyen İngiliz doktor, Kentucky'deki bir federal hastaneden çıkan ve asıl sebebin bırakmak olduğunu gösteren çalışma, eroinde durumun neden tam tersi olduğu ve bazı hastanelerin bir zamanlar yoksunluğu neden daha fazla alkolle tedavi ettiği.
 
 Her gün çok içiyorsanız ve içmediğinizde titriyor, terliyor ya da kendinizi kötü hissediyorsanız, tek başınıza aniden bırakmayın. Önce tıbbi yardım alın.
 
@@ -359,7 +359,7 @@ BÖLÜMLER
 04:27 Lexington'dan gelen kanıt
 05:02 Peki ya eroin?
 05:52 Bütün beyindeki fren
-06:26 Eroinin tehlikesi ters yönde
+06:26 Eroinde durum tam tersi
 07:05 Yoksunluğu alkolle tedavi etmek
 07:36 Bugünkü tedavi
 07:54 Pratikte bunun anlamı
@@ -379,7 +379,7 @@ Tüm arşiv görselleri kamu malıdır.
 ```
 Щосічня багато людей кидають пити на місяць. А на сторінці з правилами челенджу «Сухий січень» (Dry January) є попередження, яке більшість із них пропускає: люди з клінічною алкогольною залежністю можуть померти, якщо раптово кинуть пити. Відмова від героїну — це мука, але сама по собі вона рідко вбиває. То чим же відрізняється алкоголь?
 
-Це відео простежує, що щоденне пиття великих доз алкоголю робить із гальмом і педаллю газу в мозку, що відбувається в дні після останньої чарки і чому delirium tremens настає саме тоді, коли здається, що найгірше вже позаду. Далі історія: англійський лікар, який 1813 року дав цій хворобі назву й звинуватив у ній пиття, дослідження з федеральної лікарні в Кентуккі, яке показало, що причина саме в припиненні, чому небезпека героїну діє у зворотний бік і чому деякі лікарні колись лікували синдром відміни ще більшою кількістю алкоголю.
+Це відео простежує, що щоденне пиття великих доз алкоголю робить із гальмом і педаллю газу в мозку, що відбувається в дні після останньої чарки і чому delirium tremens настає саме тоді, коли здається, що найгірше вже позаду. Далі історія: англійський лікар, який 1813 року дав цій хворобі назву й звинуватив у ній пиття, дослідження з федеральної лікарні в Кентуккі, яке показало, що причина саме в припиненні, чому з героїном усе навпаки і чому деякі лікарні колись лікували синдром відміни, даючи пацієнтам ще алкоголю.
 
 Якщо ви щодня багато п'єте і вас трусить, ви пітнієте чи вам зле, коли ви без алкоголю, не кидайте різко самотужки. Спершу зверніться по медичну допомогу.
 
@@ -396,11 +396,11 @@ Tüm arşiv görselleri kamu malıdır.
 01:53 Коли алкоголь забирають
 02:15 Розклад синдрому відміни
 02:57 Delirium tremens
-03:38 1813: лікар дає їй назву
+03:38 1813: лікар дає хворобі назву
 04:27 Доказ із Лексингтона
 05:02 А що з героїном?
 05:52 Гальмо в усьому мозку
-06:26 Небезпека героїну діє у зворотний бік
+06:26 З героїном усе навпаки
 07:05 Лікування синдрому відміни алкоголем
 07:36 Сучасне лікування
 07:54 Що це означає на практиці
@@ -420,7 +420,7 @@ Tại sao cai rượu có thể giết bạn?
 ```
 Mỗi tháng Một, rất nhiều người ngừng uống rượu bia trong một tháng. Và trên trang quy định của Dry January (Tháng Một không rượu) có một lời cảnh báo mà phần lớn họ bỏ qua: những người bị phụ thuộc rượu về mặt lâm sàng có thể tử vong nếu đột ngột ngừng uống. Cai heroin rất khổ sở, nhưng tự bản thân nó hiếm khi gây tử vong. Vậy rượu khác ở chỗ nào?
 
-Video này theo dõi việc uống nhiều rượu mỗi ngày tác động thế nào lên chiếc phanh và chân ga của não, điều gì xảy ra trong những ngày sau ly rượu cuối cùng, và tại sao delirium tremens lại đến đúng lúc tưởng như điều tồi tệ nhất đã qua. Rồi đến lịch sử: vị bác sĩ người Anh đã đặt tên cho căn bệnh vào năm 1813 và đổ lỗi cho việc uống rượu, nghiên cứu từ một bệnh viện liên bang ở Kentucky cho thấy nguyên nhân là việc ngừng uống, tại sao mối nguy của heroin lại theo chiều ngược lại, và tại sao có thời một số bệnh viện chữa hội chứng cai bằng thêm rượu.
+Video này giải thích việc uống nhiều rượu mỗi ngày tác động thế nào lên chiếc phanh và chân ga của não, điều gì xảy ra trong những ngày sau ly rượu cuối cùng, và tại sao delirium tremens lại đến đúng lúc tưởng như điều tồi tệ nhất đã qua. Rồi đến lịch sử: vị bác sĩ người Anh đã đặt tên cho căn bệnh vào năm 1813 và đổ lỗi cho việc uống rượu, nghiên cứu từ một bệnh viện liên bang ở Kentucky cho thấy nguyên nhân là việc ngừng uống, tại sao với heroin thì lại ngược lại, và tại sao có thời một số bệnh viện chữa hội chứng cai bằng cách cho uống thêm rượu.
 
 Nếu bạn uống nhiều mỗi ngày, và bạn bị run, đổ mồ hôi hoặc thấy người khó chịu khi không uống, đừng tự mình ngừng đột ngột. Hãy tìm trợ giúp y tế trước.
 
@@ -433,7 +433,7 @@ Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/v
 CHƯƠNG
 00:00 Lời cảnh báo trên trang quy định
 00:51 Phanh và chân ga
-01:32 Sự dung nạp trông như thế nào
+01:32 Sự dung nạp biểu hiện ra sao
 01:53 Khi ngừng rượu
 02:15 Lịch trình của hội chứng cai
 02:57 Delirium tremens
@@ -441,7 +441,7 @@ CHƯƠNG
 04:27 Bằng chứng từ Lexington
 05:02 Còn heroin thì sao?
 05:52 Chiếc phanh cho toàn bộ não
-06:26 Mối nguy của heroin theo chiều ngược lại
+06:26 Với heroin thì ngược lại
 07:05 Chữa hội chứng cai bằng rượu
 07:36 Cách điều trị ngày nay
 07:54 Điều này có nghĩa gì trong thực tế
@@ -461,7 +461,7 @@ Proč vás může zabít, když přestanete s alkoholem?
 ```
 Každý leden spousta lidí na měsíc přestane pít. A na stránce s pravidly Suchého ledna (Dry January) je varování, které většina z nich přeskočí: lidé, kteří jsou klinicky závislí na alkoholu, mohou zemřít, když náhle přestanou pít. Odvykání heroinu je utrpení, ale samo o sobě zabíjí jen vzácně. Čím se tedy liší alkohol?
 
-Video sleduje, co s brzdou a plynem mozku udělá, když člověk každý den hodně pije, co se děje ve dnech po poslední skleničce a proč delirium tremens přichází právě ve chvíli, kdy to vypadá, že nejhorší je za námi. Pak historie: anglický lékař, který nemoci v roce 1813 dal jméno a vinu přičítal pití, studie z federální nemocnice v Kentucky, která ukázala, že na vině je konec pití, proč nebezpečí heroinu běží opačným směrem a proč některé nemocnice kdysi léčily odvykací stav dalším alkoholem.
+Video sleduje, co s brzdou a plynem mozku udělá, když člověk každý den hodně pije, co se děje ve dnech po poslední skleničce a proč delirium tremens přichází právě ve chvíli, kdy to vypadá, že nejhorší je za námi. Pak historie: anglický lékař, který nemoci v roce 1813 dal jméno a vinu přičítal pití, studie z federální nemocnice v Kentucky, která ukázala, že na vině je konec pití, proč je to u heroinu obráceně a proč některé nemocnice kdysi léčily odvykací stav dalším alkoholem.
 
 Pokud každý den hodně pijete a třesete se, potíte nebo je vám zle, když nějakou dobu nepijete, nepřestávejte náhle a sami. Nejdřív vyhledejte lékařskou pomoc.
 
@@ -478,12 +478,12 @@ KAPITOLY
 01:53 Když alkohol zmizí
 02:15 Jak probíhá odvykací stav
 02:57 Delirium tremens
-03:38 1813: lékař jí dává jméno
+03:38 1813: lékař dává nemoci jméno
 04:27 Důkaz z Lexingtonu
 05:02 A co heroin?
 05:52 Brzda v celém mozku
-06:26 Nebezpečí heroinu běží opačně
-07:05 Léčba odvykání alkoholem
+06:26 U heroinu je to obráceně
+07:05 Léčba odvykacího stavu alkoholem
 07:36 Dnešní léčba
 07:54 Co to znamená v praxi
 08:13 Zpátky ke stránce s pravidly
@@ -502,7 +502,7 @@ Všechny archivní snímky jsou volné dílo.
 ```
 Cada enero, mucha gente deja de beber durante un mes. Y en la página de normas del Dry January hay una advertencia que la mayoría se salta: las personas con una dependencia clínica del alcohol pueden morir si dejan de beber de golpe. Dejar la heroína es un suplicio, pero, por sí solo, rara vez mata. Entonces, ¿qué tiene de diferente el alcohol?
 
-Este vídeo sigue lo que beber mucho a diario le hace al freno y al acelerador del cerebro, qué pasa en los días posteriores a la última copa y por qué el delirium tremens llega justo cuando parece que lo peor ya ha pasado. Luego, la historia: el médico inglés que le puso nombre a la enfermedad en 1813 y culpó a la bebida, el estudio de un hospital federal de Kentucky que demostró que la causa era dejarlo, por qué el peligro de la heroína va en sentido contrario y por qué algunos hospitales trataban antes la abstinencia con más alcohol.
+Este vídeo muestra lo que beber mucho a diario les hace al freno y al acelerador del cerebro, qué pasa en los días posteriores a la última copa y por qué el delirium tremens llega justo cuando parece que lo peor ya ha pasado. Luego, la historia: el médico inglés que le puso nombre a la enfermedad en 1813 y culpó a la bebida, el estudio de un hospital federal de Kentucky que demostró que la causa era dejarlo, por qué con la heroína es al revés y por qué algunos hospitales trataban antes la abstinencia con más alcohol.
 
 Si bebes mucho todos los días y tiemblas, sudas o te encuentras mal cuando no bebes, no lo dejes de golpe por tu cuenta. Busca primero ayuda médica.
 
@@ -523,7 +523,7 @@ CAPÍTULOS
 04:27 La prueba de Lexington
 05:02 ¿Y la heroína?
 05:52 Un freno en todo el cerebro
-06:26 El peligro de la heroína va en sentido contrario
+06:26 Con la heroína es al revés
 07:05 Tratar la abstinencia con alcohol
 07:36 El tratamiento actual
 07:54 Qué significa en la práctica
@@ -543,7 +543,7 @@ Varför kan det döda dig att sluta med alkohol?
 ```
 Varje januari slutar många att dricka i en månad. Och på regelsidan för Dry January finns en varning som de flesta hoppar över: personer som är kliniskt alkoholberoende kan dö om de plötsligt slutar dricka. Att sluta med heroin är plågsamt, men i sig dödar det sällan. Så varför är alkohol annorlunda?
 
-Videon följer vad det gör med hjärnans broms och gaspedal att dricka mycket varje dag, vad som händer dagarna efter det sista glaset och varför delirium tremens kommer just när det värsta verkar vara över. Sedan historien: den engelske läkaren som gav sjukdomen dess namn 1813 och skyllde på drickandet, studien från ett federalt sjukhus i Kentucky som visade att det är själva slutandet, varför heroinets fara går åt andra hållet och varför vissa sjukhus förr behandlade abstinens med ännu mer alkohol.
+Videon visar vad det gör med hjärnans broms och gaspedal att dricka mycket varje dag, vad som händer dagarna efter det sista glaset och varför delirium tremens kommer just när det värsta verkar vara över. Sedan historien: den engelske läkaren som gav sjukdomen dess namn 1813 och skyllde på drickandet, studien från ett federalt sjukhus i Kentucky som visade att det är själva slutandet, varför det är tvärtom med heroin och varför vissa sjukhus förr behandlade abstinens med ännu mer alkohol.
 
 Om du dricker mycket varje dag och blir skakig, svettig eller mår dåligt när du låter bli, sluta inte tvärt på egen hand. Sök medicinsk hjälp först.
 
@@ -560,11 +560,11 @@ KAPITEL
 01:53 När alkoholen försvinner
 02:15 Abstinensens tidsschema
 02:57 Delirium tremens
-03:38 1813: en läkare ger den ett namn
+03:38 1813: en läkare ger sjukdomen ett namn
 04:27 Beviset från Lexington
 05:02 Och heroin då?
 05:52 En broms i hela hjärnan
-06:26 Heroinets fara går åt andra hållet
+06:26 Med heroin är det tvärtom
 07:05 Att behandla abstinens med alkohol
 07:36 Dagens behandling
 07:54 Vad det betyder i praktiken

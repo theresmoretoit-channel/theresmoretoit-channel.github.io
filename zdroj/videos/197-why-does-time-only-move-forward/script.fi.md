@@ -15,7 +15,7 @@ Pyöritä nyt sylinteriä takaisin
 yhtä monta kertaa.
 
 <!-- S04 -->
-Ja usva kokoaa itsensä,
+Ja usva kerääntyy taas yhteen,
 ja tippa palaa.
 Melkein täsmälleen sinne, mistä se lähti.
 
@@ -26,9 +26,9 @@ jonka kuvaus julkaistiin ensi kerran 1960
 ja jota näytetään yhä fysiikan luennoilla.
 
 <!-- S06 -->
-Sekoittumisen voi siis perua.
+Sekoittumisen voi siis kumota.
 Ainakin tässä purkissa.
-Mikä herättää kiusallisen kysymyksen.
+Ja se herättää kiusallisen kysymyksen.
 Jos sen voi tehdä tässä,
 mikä estää tekemästä sitä kaikkialla?
 
@@ -36,8 +36,8 @@ mikä estää tekemästä sitä kaikkialla?
 Aiemmassa videossa katsoimme,
 miksi pudotettu muna rikkoutuu
 eikä koskaan hyppää takaisin ehjäksi.
-Rikki olemiseen on valtavasti enemmän tapoja
-kuin ehjänä olemiseen.
+On valtavasti enemmän tapoja
+olla rikki kuin olla ehjä.
 
 <!-- S08 -->
 Tällä kertaa kysymme
@@ -50,7 +50,7 @@ jotta se kulkisi taaksepäin.
 Vuonna 1872 Ludwig Boltzmann
 uskoi todistaneensa,
 että kaasu aina sekoittuu
-eikä koskaan erotu takaisin.
+eikä enää koskaan erotu osiinsa.
 
 <!-- S11 -->
 Hänen entinen opettajansa ja ystävänsä
@@ -68,7 +68,7 @@ jokaisen yksittäisen molekyylin liikesuunta.
 <!-- S13 -->
 Lait veisivät silloin jokaisen
 takaisin sen omaa reittiä,
-ja kaasu erottuisi.
+ja kaasu erottuisi taas osiinsa.
 Mikään yhtälöissä ei kiellä sitä.
 
 <!-- S14 -->
@@ -78,7 +78,7 @@ se ei voi johtua pelkästään noista laeista.
 
 <!-- S15 -->
 Ilmeinen vastaus on, että
-kukaan ei pysty kääntämään jokaista molekyyliä.
+kukaan ei pysty kääntämään jokaisen molekyylin suuntaa.
 Mutta asia on vielä pahempi.
 Vaikka pystyisitkin,
 sinun pitäisi tehdä se täydellisesti.
@@ -86,7 +86,7 @@ sinun pitäisi tehdä se täydellisesti.
 <!-- S16 -->
 Vuonna 1913 ranskalainen matemaatikko
 Émile Borel laski,
-kuinka täydellisesti.
+kuinka täydellistä sen pitäisi olla.
 
 <!-- S17 -->
 Siirrä yksi ainoa gramma ainetta
@@ -94,16 +94,16 @@ yhden senttimetrin verran
 jollakin tähdellä.
 
 <!-- S18 -->
-Sen painovoima Maassa muuttuu
+Tuon gramman painovoima Maassa muuttuu
 naurettavan vähän.
 Ja silti sekunnin miljoonasosassa
-täällä olevan ilmapurkin molekyylit
+täällä purkissa olevan ilman molekyylit
 kulkisivat jo eri reittejä.
 
 <!-- S19 -->
-Kaasun kääntäminen ei siis tarkoita
-jokaisen molekyylin tuntemista.
-Se tarkoittaa myös kaiken muun tuntemista.
+Kaasun molekyylien liikkeen kääntämiseen ei siis riitä,
+että tuntee niistä jokaisen.
+On tunnettava myös kaikki muu.
 
 <!-- S20 -->
 Kuulostaa toivottomalta.
@@ -119,7 +119,7 @@ joka huojuu kentän suunnan ympäri.
 
 <!-- S22 -->
 Tönäise niitä kaikkia yhtä aikaa,
-niin ne huojuvat tahdissa,
+niin ne huojuvat samassa tahdissa,
 ja siitä syntyy signaali,
 jonka voit havaita kelalla.
 
@@ -129,7 +129,7 @@ hieman eri kentässä,
 joten jokainen huojuu
 hieman eri tahtia.
 Sekunnin murto-osassa
-ne ajautuvat pois tahdista,
+ne eivät enää huoju samassa tahdissa,
 ja signaali hiipuu.
 
 <!-- S24 -->
@@ -147,7 +147,7 @@ hitaat jäävät jälkeen.
 
 <!-- S27 -->
 Nyt kaikki kääntyvät
-ja juoksevat takaisin samalla vauhdilla.
+ja jokainen juoksee takaisin omaa vauhtiaan.
 Nopeilla on pidempi matka,
 mutta he ovat nopeita.
 He kaikki saapuvat lähtöviivalle
@@ -165,32 +165,32 @@ Moni sairaalan magneettikuvaus
 perustuu niihin.
 
 <!-- S30 -->
-Mutta Hahnin temppu perui vain
+Mutta Hahnin temppu kumosi vain
 yhdenlaisen epäjärjestyksen.
 Ytimet myös vetävät ja työntävät
 toisiaan,
-eikä kaiku pystynyt perumaan sitä.
+eikä kaiku pystynyt kumoamaan sitä.
 
 <!-- S31 -->
 Niinpä vuonna 1970
 kolme tutkijaa MIT:ssä
 meni askeleen pidemmälle.
 Tarkasti ajoitetulla pulssisarjalla
-he käänsivät voimat
-itse ytimien välillä.
+he käänsivät päinvastaisiksi
+itse ytimien väliset voimat.
 
 <!-- S32 -->
 Se on Loschmidtin kääntö,
-tehtynä oikealle monihiukkasjärjestelmälle.
+toteutettuna oikeassa monihiukkasjärjestelmässä.
 Ja he sanoivat sen itsekin
-nimeämällä hänen paradoksinsa työssään.
+mainitsemalla hänen paradoksinsa työssään.
 
 <!-- S33 -->
 Ja se toimi.
 Signaali palasi.
 Mutta ei kokonaan.
 Ja mitä pidempään he odottivat
-ennen kääntämistä,
+ennen voimien kääntämistä,
 sitä vähemmän siitä palasi.
 
 <!-- S35 -->
@@ -206,23 +206,23 @@ kumoaa venymisen.
 Vaeltamista se ei kumoa.
 
 <!-- S37 -->
-Voit perua kaiken,
+Voit kumota kaiken,
 mikä on yhä hallinnassasi.
 
 <!-- S38 -->
 Heti kun osa informaatiosta
-vuotaa jonnekin, mitä et hallitse,
-se osa on sinulle menetetty.
+vuotaa paikkaan, jota et voi hallita,
+se osa on menetetty.
 
 <!-- S40 -->
 Vuonna 2023 tutkijaryhmä Wienissä
 kelasi yksittäisen valohiukkasen takaisin
-sellaisen muutoksen läpi,
+tilaan ennen muutosta,
 jota heidän menetelmänsä ei tarvinnut tuntea.
 
 <!-- S41 -->
-Sen piti vain ajaa
-sama tuntematon muutos uudelleen
+Sen piti vain toistaa
+sama tuntematon muutos
 nokkelassa silmukassa.
 Ja fotoni tuli ulos
 sellaisena kuin se oli ollut.
@@ -230,8 +230,8 @@ sellaisena kuin se oli ollut.
 <!-- S42 -->
 Yksittäinen fotoni on suunnilleen
 niin yksinkertainen järjestelmä kuin voi olla.
-Mutta se oli aito takaisinkelaus
-muutoksesta, josta menetelmä ei tiennyt mitään.
+Mutta siinä todella kumottiin muutos,
+josta menetelmä ei tiennyt mitään.
 
 <!-- S43 -->
 Ja marraskuussa 2026
@@ -257,7 +257,7 @@ Kun kaksi versiota tuodaan
 taas yhteen, ne interferoivat.
 Sitten tulee viimeinen tarkistus,
 ja melkein jokainen yritys epäonnistuu siinä.
-Mutta niissä harvoissa, jotka läpäisevät sen,
+Mutta harvoissa sen läpäisevissä yrityksissä
 laatikko käyttäytyy ikään kuin
 aika sen sisällä olisi kulkenut taaksepäin.
 
@@ -265,19 +265,19 @@ aika sen sisällä olisi kulkenut taaksepäin.
 He ehdottavat jopa tapaa nähdä se.
 Viritä atomit, anna niiden alkaa
 luovuttaa energiaansa valona,
-ja aja sitten menettely.
+ja suorita sitten menettely.
 
 <!-- S48 -->
 Jos se toimii,
-osa atomeista tulee ulos
-virittyneempinä kuin ne menivät sisään.
-Viritystilan purkautuminen, joka on peruttu.
+osa atomeista on lopussa
+virittyneempiä kuin alussa.
+Viritystilan purkautuminen, joka on kumottu.
 
 <!-- S49 -->
 Se on vain ajatuskoe.
 Jopa heidän toiveikkaimmassa esimerkissään
-noin yksi yritys ykkösestä,
-jonka perässä on 23 nollaa,
+noin yksi yritys sellaisesta määrästä,
+jossa on 23 nollaa,
 läpäisisi tarkistuksen.
 Kirjoittajat itse
 kutsuvat tällaisia lukuja absurdeiksi.
@@ -286,7 +286,7 @@ kutsuvat tällaisia lukuja absurdeiksi.
 Ja takaisinkelaus toimii
 vain ensimmäisenä hetkenä
 sen jälkeen, kun atomit alkavat hehkua,
-noin sekunnin miljardasosan
+noin sekunnin miljardisosan
 miljoonasosan ajan,
 kun ympäristö vielä
 muistaa, mitä atomit juuri tekivät.
@@ -297,7 +297,7 @@ ei enää riitä.
 Tarvitset niitä paljon enemmän,
 ja tarkistuksen läpäisevät yritykset
 harvinaistuvat eksponentiaalisesti.
-Sekunnin miljardasosan peruminen
+Sekunnin miljardisosan kelaaminen taaksepäin
 vaatisi noin miljoona versiota.
 
 <!-- S53 -->
@@ -313,7 +313,7 @@ pystyy imemään itseensä.
 Mitä leveämpi tuo alue on,
 sitä nopeammin ympäristö unohtaa,
 mitä atomit tekivät,
-ja sitä vaikeampi on ohjata takaisin.
+ja sitä vaikeampi ne on ohjata takaisin.
 
 <!-- S55 -->
 Se on taas sama opetus.
@@ -353,7 +353,7 @@ raskaammista hiukkasista.
 <!-- S60 -->
 On siis ainakin yksi paikka,
 jossa fysiikan lait
-osaavat erottaa eteen- ja taaksepäin.
+osaavat erottaa, kulkeeko aika eteen- vai taaksepäin.
 
 <!-- S61 -->
 Eikä se selitä mitään
@@ -365,21 +365,21 @@ Mikään niistä ei liity kaoneihin.
 Ja tietokonesimulaatioissa molekyylit,
 jotka noudattavat täysin palautuvia lakeja,
 sekoittuvat silti
-ja käytännössä
-eivät koskaan erotu takaisin.
+eivätkä käytännössä
+enää koskaan erotu toisistaan.
 
 <!-- S63 -->
 Suunta, jonka näemme ajassa,
 ei siis ole kirjoitettu lakeihin.
-Mikä jättää syvemmän kysymyksen.
+Jäljelle jää syvempi kysymys.
 Jos lait sallivat molemmat suunnat,
 miksi näemme aina vain yhden?
 
 <!-- S65 -->
-Lähes kaikessa,
+Lähes kaiken,
 mitä kutsumme palautumattomaksi,
 yhtälöt sallivat
-sen kulkea taaksepäin.
+tapahtua myös takaperin.
 Mahdottomaksi sen tekee
 kaikki se, mikä on jo ehtinyt
 viedä informaatiota mukanaan.
@@ -402,9 +402,9 @@ Kääntääksesi edes sen yhden sekunnin taaksepäin
 sinun pitäisi tuoda kaikki se kotiin.
 
 <!-- S70 -->
-Sitä se vaatisi.
+Sitä siihen tarvittaisiin.
 Ei uutta fysiikan lakia.
-Vain kaiken.
+Vain kaikki.
 Takaisin.
 
 <!-- S71 -->

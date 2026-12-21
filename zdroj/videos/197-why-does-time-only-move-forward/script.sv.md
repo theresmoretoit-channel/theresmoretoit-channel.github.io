@@ -26,7 +26,7 @@ som beskrevs första gången 1960
 och som fortfarande visas på fysikföreläsningar.
 
 <!-- S06 -->
-Så en blandning går att göra ogjord.
+Så en omblandning går att göra ogjord.
 Åtminstone i den här burken.
 Vilket väcker en obekväm fråga.
 Om du kan göra det här,
@@ -37,7 +37,7 @@ I en tidigare video tittade vi på
 varför ett tappat ägg går sönder
 och aldrig hoppar ihop igen.
 Det finns oerhört många fler sätt
-att vara trasig på än att vara hel.
+att vara trasigt på än att vara helt.
 
 <!-- S08 -->
 Den här gången ställer vi
@@ -78,7 +78,7 @@ kan det inte komma enbart från de lagarna.
 
 <!-- S15 -->
 Det självklara svaret är att
-ingen kan vända på varje molekyl.
+ingen kan vända rörelsen hos varje molekyl.
 Men det är värre än så.
 Även om du kunde,
 skulle du behöva göra det perfekt.
@@ -86,7 +86,7 @@ skulle du behöva göra det perfekt.
 <!-- S16 -->
 År 1913 räknade den franske matematikern
 Émile Borel ut
-hur perfekt.
+hur perfekt det skulle behöva vara.
 
 <!-- S17 -->
 Flytta ett enda gram materia
@@ -94,16 +94,16 @@ en centimeter,
 på en stjärna.
 
 <!-- S18 -->
-Dess gravitation på jorden ändras
-med en absurt liten mängd.
+Dess gravitation på jorden förändras
+absurt lite.
 Och ändå, inom en miljondels sekund,
-skulle molekylerna i en burk luft här
+skulle luftmolekylerna i en burk här hos oss
 följa andra banor.
 
 <!-- S19 -->
-Att vända en gas betyder alltså inte
-att känna till varje molekyl.
-Det betyder att känna till allt annat också.
+Så för att vända rörelsen i en gas
+räcker det inte att känna till varje molekyl.
+Du måste känna till allt annat också.
 
 <!-- S20 -->
 Det låter hopplöst.
@@ -126,7 +126,7 @@ som du kan fånga upp med en spole.
 <!-- S23 -->
 Men varje kärna sitter
 i ett lite annorlunda fält,
-så var och en vinglar
+så de vinglar
 i lite olika takt.
 Inom en bråkdel av en sekund
 kommer de ur takt,
@@ -147,7 +147,7 @@ de långsamma halkar efter.
 
 <!-- S27 -->
 Nu vänder alla om
-och springer tillbaka i samma fart.
+och var och en springer lika fort som förut.
 De snabba har längre kvar,
 men de är snabba.
 Alla når startlinjen
@@ -160,15 +160,15 @@ kom signalen tillbaka.
 Hahn kallade det ett spinneko.
 
 <!-- S29 -->
-Spinneko används i dag hela tiden.
+Spinnekon används i dag hela tiden.
 Många magnetkameraundersökningar på sjukhus
 bygger på dem.
 
 <!-- S30 -->
 Men Hahns trick gjorde bara
 en sorts oordning ogjord.
-Kärnorna drar och knuffar också
-i varandra,
+Kärnorna drar också i varandra
+och knuffar på varandra,
 och det kunde ekot inte göra ogjort.
 
 <!-- S31 -->
@@ -180,7 +180,7 @@ vände de krafterna
 mellan själva kärnorna.
 
 <!-- S32 -->
-Det är Loschmidts vändning,
+Det är den omkastning Loschmidt beskrev,
 utförd på ett verkligt mångpartikelsystem.
 Och det sa de också rakt ut,
 genom att nämna hans paradox i sitt arbete.
@@ -190,20 +190,20 @@ Och det fungerade.
 Signalen kom tillbaka.
 Men inte helt.
 Och ju längre de väntade
-innan de vände,
+innan de vände krafterna,
 desto mindre kom tillbaka.
 
 <!-- S35 -->
 Samma sak gäller droppen av färgämne.
-Den kommer aldrig tillbaka perfekt,
+Den återställs aldrig helt,
 för medan cylindern snurrar
 vandrar färgmolekylerna också lite
 på egen hand, slumpmässigt.
 
 <!-- S36 -->
 Att vrida tillbaka cylindern
-gör utsträckningen ogjord.
-Vandringen går däremot inte att göra ogjord.
+gör uttänjningen ogjord.
+Det gör inte vandringen ogjord.
 
 <!-- S37 -->
 Du kan göra ogjort allt
@@ -211,25 +211,25 @@ som fortfarande är under din kontroll.
 
 <!-- S38 -->
 Så fort en del av informationen
-läcker ut någonstans du inte kan kontrollera,
+läcker ut till en plats du inte kan kontrollera,
 är den delen förlorad för dig.
 
 <!-- S40 -->
 År 2023 spolade ett team i Wien
 tillbaka en enda ljuspartikel
-genom en förändring
+till läget före en förändring
 som deras metod aldrig behövde känna till.
 
 <!-- S41 -->
-Den behövde bara köra
-samma okända förändring igen,
+Den behövde bara låta
+samma okända förändring ske igen,
 i en smart slinga.
 Och fotonen kom ut
 precis som den var innan.
 
 <!-- S42 -->
-En enda foton är ungefär så enkelt
-som ett system kan bli.
+En enda foton är ungefär det enklaste
+system som kan finnas.
 Men det var en verklig tillbakaspolning
 av en förändring som metoden inte visste något om.
 
@@ -257,7 +257,7 @@ När de två versionerna förs
 samman igen interfererar de.
 Sedan kommer en slutkontroll,
 och nästan alla körningar misslyckas.
-Men i de sällsynta som klarar den
+Men i de sällsynta körningar som klarar den
 beter sig lådan som om
 tiden inuti den hade gått baklänges.
 
@@ -271,13 +271,13 @@ och kör sedan proceduren.
 Om det fungerar
 kommer en del atomer ut
 mer exciterade än när de gick in.
-Ett sönderfall som har gjorts ogjort.
+En energiförlust som har gjorts ogjord.
 
 <!-- S49 -->
 Det är bara ett tankeexperiment.
 Även i deras mest hoppfulla exempel
-skulle ungefär en körning på
-en etta med 23 nollor efter
+skulle ungefär en körning
+av ett antal med 23 nollor
 klara kontrollen.
 Författarna själva
 kallar sådana tal absurda.
@@ -353,7 +353,7 @@ hos tyngre partiklar.
 <!-- S60 -->
 Så det finns åtminstone ett ställe
 där fysikens lagar
-kan skilja framåt från bakåt.
+kan skilja framåt från bakåt i tiden.
 
 <!-- S61 -->
 Och det förklarar ingenting
@@ -371,13 +371,13 @@ separeras de aldrig igen.
 <!-- S63 -->
 Så riktningen vi ser i tiden
 står inte skriven i lagarna.
-Vilket lämnar den djupare frågan.
+Och då återstår den djupare frågan.
 Om lagarna tillåter båda riktningarna,
 varför ser vi bara den ena?
 
 <!-- S65 -->
 För nästan allt
-som vi kallar oåterkalleligt
+som vi kallar irreversibelt
 tillåter ekvationerna
 att det går baklänges.
 Det som gör det omöjligt
@@ -398,7 +398,7 @@ Det studsade mot väggarna
 och blev till lite värme.
 
 <!-- S69 -->
-För att spola tillbaka bara den sekunden
+För att spola tillbaka om så bara den sekunden
 skulle du behöva hämta hem allt.
 
 <!-- S70 -->

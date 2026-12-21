@@ -1,6 +1,6 @@
 <!-- S01 -->
-Höj ett glas i stora delar av Europa,
-och ordet du säger betyder hälsa.
+När du höjer ett glas i stora delar av Europa
+betyder ordet du säger ”hälsa”.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -25,7 +25,7 @@ Grekerna blandade sitt vin med vatten,
 i stora skålar som kallades kratrar.
 Och guden säger:
 åt förnuftiga människor
-blandar jag bara 3 skålar.
+blandar jag vin i bara 3 skålar.
 
 <!-- S06 -->
 Den första skålen är för hälsan.
@@ -46,7 +46,7 @@ Och den tionde vansinnet.
 
 <!-- S09 -->
 Lägg märke till var hälsan finns.
-Det är den allra första skålen.
+I den allra första skålen.
 Allt därefter går utför.
 
 <!-- S10 -->
@@ -55,9 +55,9 @@ Han skämtade om slagsmål,
 blåmärken och rättegångar.
 
 <!-- S11 -->
-Men problemets form
-fanns redan där.
-Hälsa är det man börjar med att önska sig.
+Men mönstret
+syntes redan då.
+Hälsa är det man önskar allra först.
 Bekymren kommer med allt som följer.
 
 <!-- S12 -->
@@ -79,7 +79,7 @@ En hälsning.
 <!-- S15 -->
 På fornengelska var en vanlig hälsning
 wes hāl.
-Var frisk. Var hel.
+Var frisk. Var välbehållen.
 
 <!-- S16 -->
 I Beowulf är det så hjälten
@@ -87,7 +87,7 @@ hälsar en kung.
 Ingen dryck inblandad.
 
 <!-- S17 -->
-Sedan kommer en historia om Britannien,
+Sedan kommer en krönika om Britanniens historia,
 skriven omkring 1136.
 I den bär en ung kvinna vid namn Rowena
 fram en gyllene bägare vin till en kung.
@@ -113,10 +113,10 @@ berättar krönikan,
 for Satan in i hans hjärta.
 
 <!-- S21 -->
-Men hälsningen fastnade vid bägaren.
+Men hälsningen följde med bägaren.
 Wes hāl blev wassail.
 En önskan om hälsa,
-uttalad över en dryck.
+uttalad med glaset i hand.
 
 <!-- S22 -->
 Och under senmedeltiden
@@ -195,14 +195,14 @@ medan de skålade för andras hälsa,
 har supit bort sin egen.
 
 <!-- S34 -->
-Skåla för tillräckligt många andras hälsa,
+Drick tillräckligt många skålar för andras hälsa,
 så förlorar du din egen.
 
 <!-- S35 -->
 Det var ingen populär åsikt.
 På den tiden kunde den som vägrade dricka
 kungens skål
-lätt stämplas som puritan.
+stämplas som puritan.
 
 <!-- S36 -->
 På andra sidan Atlanten
@@ -217,7 +217,7 @@ upp vanan
 att dricka varandra till.
 
 <!-- S38 -->
-Den kallade det en rent meningslös ceremoni,
+Man kallade det en rent meningslös ceremoni,
 en som leder till den avskyvärda seden
 att dricka skålar.
 
@@ -255,7 +255,7 @@ Sådan makt har vanan.
 
 <!-- S45 -->
 Efter 6 år, år 1645,
-tog domstolen tillbaka det.
+tog General Court tillbaka förbudet.
 Förordningen mot att dricka
 varandra till
 upphävs härmed.
@@ -272,7 +272,7 @@ Det räcker att den är en vana.
 
 <!-- S48 -->
 Men Prynne och Winthrop
-hade en gräns.
+hade begränsade möjligheter.
 De kunde se vad fylleri ledde till.
 Vad de inte kunde mäta
 var vad alkoholen gjorde
@@ -294,7 +294,7 @@ Och placerade dem i grupp 1.
 Cancerframkallande för människor.
 
 <!-- S52 -->
-I dag är alkohol tydligt kopplat
+I dag är alkohol tydligt kopplad
 till 7 cancerformer.
 Munnen. Svalget. Struphuvudet.
 Matstrupen. Levern.
@@ -313,16 +313,16 @@ Den säger hur säkra vi är
 på att det över huvud taget orsakar cancer.
 
 <!-- S55 -->
-Därför delar alkohol grupp
-med tobaksrök,
+Därför är alkohol i samma grupp
+som tobaksrök,
 processat kött
 och solstrålning.
 
 <!-- S56 -->
-Gruppen sätter inte ett glas vin
-i nivå med en cigarett.
-Den säger att sambandet
-inte längre är ifrågasatt.
+Gruppen jämställer inte ett glas vin
+med en cigarett.
+Den säger att det inte längre
+råder något tvivel om sambandet.
 
 <!-- S57 -->
 Och det är ingen liten effekt,
@@ -339,29 +339,29 @@ som skulle vara
 bra för hjärtat?
 
 <!-- S59 -->
-I årtionden såg studier
-att måttliga drickare
+I årtionden visade studier
+att de som drack måttligt
 ofta levde lite längre
 än människor som inte drack alls.
 
 <!-- S60 -->
-En stor hake låg i vem som räknades
-som icke-drickare.
+En stor hake var vilka som räknades
+till dem som inte drack.
 Många av dem hade slutat
 för att de redan var sjuka.
 
 <!-- S61 -->
-År 2023 justerade en översikt
+I en översikt från 2023
 av 107 studier
 med nästan 5 miljoner människor
-för tidigare drickare
+justerades resultaten för dem som slutat dricka
 och för andra svagheter i studierna.
 Nyttan med att dricka lite
 var inte längre tydlig.
 
 <!-- S62 -->
 Vissa stora analyser
-hittar fortfarande en liten total nytta
+visar fortfarande en liten nytta totalt sett
 för personer över 40,
 främst genom effekter på hjärtat.
 Den debatten är inte avgjord.
@@ -379,8 +379,8 @@ Det finns ett direkt samband
 mellan alkohol och dödlig cancer.
 
 <!-- S65 -->
-Den skulle börja gälla i maj 2026.
-År 2025 sköt regeringen upp den
+Kravet skulle börja gälla i maj 2026.
+År 2025 sköt regeringen upp det
 till 2028.
 Skälet som angavs: osäkerhet kring handeln.
 
@@ -400,7 +400,7 @@ Och vi höjer ändå våra glas.
 Kanske beror det på att en skål
 aldrig egentligen var ett medicinskt påstående.
 På många språk
-är ordet man säger över en drink
+är ordet man säger när man skålar
 samma ord som man säger
 när någon nyser.
 

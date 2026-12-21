@@ -40,7 +40,7 @@ la glucosa vuelve a donde estaba.
 
 <!-- S07 -->
 Pero la mitad de ese azúcar es fructosa.
-Tu intestino y tu hígado procesan casi toda.
+Tu intestino y tu hígado la procesan casi toda.
 Una parte se convierte en glucosa.
 Solo una pequeña fracción se convierte en grasa.
 
@@ -81,14 +81,14 @@ Por la mañana, la mayor parte ya no está.
 Azúcar. Sal. Grasa. Alcohol. Humo.
 De cada uno se ocupa un sistema distinto.
 Pero ocuparse de algo
-no es lo mismo que deshacerlo.
+no es lo mismo que borrar sus efectos.
 
 <!-- S14 -->
 Aun así, que se las arregle
 no es cuestión de suerte.
 Es lo que tu cuerpo hace todo el día, todos los días.
 Se llama homeostasis:
-mantener estable tu interior,
+mantener estable el interior de tu cuerpo,
 venga lo que venga de fuera.
 
 <!-- S15 -->
@@ -116,8 +116,8 @@ de alcohol al día.
 Casi tanto como hay en esa cerveza.
 
 <!-- S19 -->
-Pero repartidos a lo largo de todo un día
-y de varios kilos de fruta.
+Pero repartidos en todo un día
+y en varios kilos de fruta.
 La misma sustancia.
 Una dosis muy distinta,
 a una velocidad muy distinta.
@@ -221,7 +221,7 @@ al 12,5 %.
 El té se convirtió en una bebida cotidiana.
 
 <!-- S37 -->
-Y té significa agua hervida.
+Y tomar té significa hervir el agua.
 Una economista estudió las muertes
 en 400 parroquias inglesas.
 Tras la rebaja, la mortalidad bajó sobre todo
@@ -287,21 +287,21 @@ Accidentes de tráfico. Violencia. Autolesiones.
 
 <!-- S47 -->
 Ese tipo de daño
-puede venir de una sola noche.
+puede causarlo una sola noche.
 Y no siempre recae
 en quien estaba bebiendo.
 
 <!-- S48 -->
 Y el alcohol puede causar
 una dependencia física grave,
-con una abstinencia que puede ser peligrosa.
+con un síndrome de abstinencia que puede ser peligroso.
 Lo mismo que te relaja
 puede hacer que te cueste dejarlo.
 
 <!-- S49 -->
 El cigarrillo es el caso contrario.
 Esta noche no pasa nada dramático.
-Su daño es lento, y muy grave.
+El daño llega despacio, pero es enorme.
 Aproximadamente la mitad de quienes fuman durante años
 acaba muriendo por su causa.
 Ningún nivel de consumo de tabaco se considera seguro.
@@ -336,7 +336,7 @@ alrededor de un 18 %.
 Fumar hace que el cáncer de pulmón
 sea de 15 a 30 veces más probable.
 Cánceres distintos. El mismo grupo.
-No el mismo peligro.
+El peligro no es el mismo.
 
 <!-- S53 -->
 Y aun así, incluso aquí,

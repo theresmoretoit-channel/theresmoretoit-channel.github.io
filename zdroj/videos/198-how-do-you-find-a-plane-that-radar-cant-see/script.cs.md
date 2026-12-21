@@ -171,7 +171,7 @@ skoro jistě by si přivolal
 protiradarovou střelu.
 
 <!-- S34 -->
-Hledání proto obstaral radar s dlouhými vlnami.
+Našel ho tedy radar s dlouhými vlnami.
 Čtyři nebo pět slabých ozvěn,
 asi 25 kilometrů daleko.
 
@@ -223,7 +223,7 @@ i bez toho všeho?
 Vzpomeňte si na natočené zrcadlo.
 Letoun stealth radarovou vlnu
 nepolyká.
-Odhazuje ji jinam.
+Odráží ji jinam.
 
 <!-- S44 -->
 Tak postavte přijímač jinam.
@@ -232,7 +232,7 @@ Tak postavte přijímač jinam.
 Odsuňte přijímač
 od vysílače
 a část ozvěny,
-kterou letadlo odhodilo stranou,
+kterou letadlo odrazilo stranou,
 dopadne přímo na něj.
 
 <!-- S46 -->
@@ -252,7 +252,7 @@ vrhá jakýsi rádiový stín.
 <!-- S49 -->
 Ten stín závisí jen
 na obrysu letadla.
-Ne na jeho úhlech.
+Ne na sklonu jeho ploch.
 Ne na jeho nátěru.
 
 <!-- S50 -->
@@ -365,8 +365,8 @@ A vlastní hlas letadla.
 <!-- S68 -->
 Skoro každá z těch metod vám řekne,
 že tam něco je.
-Ale udělat z rozmazaného
-„někde tamhle“ zásah,
+Ale dostat se od rozmazaného
+„někde tamhle“ k zásahu,
 to je to těžké.
 
 <!-- S69 -->

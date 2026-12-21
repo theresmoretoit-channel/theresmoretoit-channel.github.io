@@ -5,7 +5,7 @@ dentro de un hilo de vidrio.
 Y en el vidrio, la luz es lenta.
 
 <!-- S02 -->
-No lenta para nuestros estándares.
+Para nosotros, no es lenta.
 Aun así recorre doscientos mil
 kilómetros cada segundo.
 Pero eso son solo dos tercios
@@ -30,7 +30,7 @@ El vidrio frena la luz
 en más o menos un tercio.
 
 <!-- S06 -->
-Pero eso solo cambia de sitio la pregunta.
+Pero eso solo traslada la pregunta.
 ¿Por qué el vidrio frena la luz, para empezar?
 La luz no se cansa.
 Y no avanza a duras penas por el vidrio
@@ -49,10 +49,10 @@ así que recorre un camino más largo, en zigzag.
 
 <!-- S09 -->
 Podemos comprobarlo.
-Mide el vidrio por sí solo,
-y la luz en él es un tercio más lenta, más o menos.
-Mide la fibra terminada,
-y la diferencia entre ambos
+Si medimos la velocidad solo en el vidrio,
+la luz es un tercio más lenta, más o menos.
+Si la medimos en la fibra terminada,
+la diferencia entre ambas medidas
 es de menos de medio por ciento.
 
 <!-- S10 -->
@@ -67,7 +67,7 @@ un instante después.
 Muchos retrasos diminutos que se van sumando.
 
 <!-- S12 -->
-Es una explicación muy ordenada.
+Es una explicación bonita y sencilla.
 Pero no es así como los físicos
 lo explican de verdad.
 Su versión es más extraña.
@@ -100,7 +100,7 @@ Solo se mece al compás de ella.
 En buena parte, por eso el vidrio es transparente.
 
 <!-- S17 -->
-Pero un electrón que se sacude
+Pero un electrón que vibra
 es una antena diminuta.
 Emite una pequeña onda propia,
 con la misma frecuencia.
@@ -120,8 +120,8 @@ que va con retraso.
 La suma es la misma onda,
 desplazada un poco hacia atrás.
 Sus crestas llegan
-una fracción más tarde
-de lo que habrían llegado.
+apenas un instante más tarde
+de lo que habrían llegado sin eso.
 
 <!-- S21 -->
 Un átomo la desplaza apenas un poquito.
@@ -135,10 +135,10 @@ cada vez más atrás.
 Y una señal real
 no es una única onda perfecta.
 Es un pulso corto,
-hecho de un rango estrecho de frecuencias.
+formado por ondas de frecuencias muy próximas.
 El vidrio retrasa cada una de ellas
 en una cantidad ligeramente distinta,
-así que el punto donde todas coinciden,
+así que el punto donde todas están en fase,
 el propio pulso,
 se queda aún más atrás que las crestas.
 Ese es el retraso que importa en un cable.
@@ -146,7 +146,7 @@ Ese es el retraso que importa en un cable.
 <!-- S23 -->
 Aquí viene lo extraño.
 En esta descripción, las ondas individuales
-viajan a la velocidad plena de la luz.
+viajan a la velocidad máxima de la luz.
 Pero no viajan solas.
 
 <!-- S24 -->
@@ -186,18 +186,18 @@ que el vidrio que lo rodea.
 <!-- S30 -->
 La luz que llega al borde
 con un ángulo rasante no puede salir.
-Se refleja de vuelta hacia dentro, por completo,
+Se refleja por completo hacia dentro,
 una y otra vez, durante kilómetros.
 
 <!-- S31 -->
 Pero eso solo funciona
 cuando el núcleo es la parte más lenta.
-Haz el núcleo de aire,
-y pasa justo al revés.
+Si haces el núcleo de aire,
+pasa justo al revés.
 
 <!-- S32 -->
 La luz en un núcleo de aire
-no rebota limpiamente en el vidrio.
+no se refleja del todo en el vidrio.
 En cada rebote, una parte se cuela en él.
 Un simple tubo de vidrio
 deja que la luz se escape sin más.
@@ -215,7 +215,7 @@ en 1999.
 <!-- S35 -->
 Su vidrio estaba lleno de agujeros,
 en una red precisa,
-cada uno de apenas unas pocas longitudes de onda.
+cada uno de solo unas pocas longitudes de onda de ancho.
 
 <!-- S36 -->
 Ese patrón regular
@@ -232,7 +232,7 @@ unos tres centímetros.
 <!-- S38 -->
 En los años siguientes
 mejoró mucho,
-y luego se topó con un muro.
+y luego se topó con una pared.
 Sus finas paredes de vidrio
 tenían ondulaciones diminutas,
 congeladas al estirar la fibra.
@@ -264,8 +264,8 @@ una pared de vidrio hace algo
 que ya has visto en una pompa de jabón.
 
 <!-- S43 -->
-Los colores de una pompa vienen de lo fina que es.
-La luz se refleja en la cara delantera de la película,
+Una pompa tiene colores por lo fina que es su película.
+La luz se refleja en la cara delantera,
 y en la trasera,
 y los dos reflejos se suman
 para unos colores y se anulan para otros.
@@ -281,7 +281,7 @@ vuelve al núcleo hueco.
 
 <!-- S45 -->
 Así que lo que retiene la luz
-no es una pared sólida.
+no es una pared maciza.
 La retienen los reflejos
 en esas finas películas de vidrio,
 moldeados por la interferencia.
@@ -293,8 +293,8 @@ es lo que la mantiene fuera del vidrio.
 
 <!-- S47 -->
 En los mejores diseños,
-solo alrededor de una parte entre diez mil
-de la luz está dentro del vidrio.
+solo una diezmilésima parte de la luz,
+más o menos, está dentro del vidrio.
 El resto viaja por el aire,
 a más del 99 %
 de su velocidad en el vacío.
@@ -339,7 +339,7 @@ volvamos a 1966.
 
 <!-- S55 -->
 Por entonces, la fibra de vidrio no servía
-para ninguna distancia real.
+para ninguna distancia considerable.
 Tras solo 20 metros,
 el 99 % de la luz
 había desaparecido.
@@ -361,20 +361,20 @@ Corning fabricó una fibra que lo conseguía.
 Más tarde, Kao ganó un Premio Nobel.
 
 <!-- S59 -->
-Luego vinieron décadas
-de vidrio cada vez más limpio,
+Luego, durante décadas,
+se fabricó un vidrio cada vez más puro,
 hasta que el propio vidrio se convirtió en el límite.
 
 <!-- S60 -->
 Incluso el vidrio perfectamente puro
-tiene diminutas ondulaciones congeladas
-en su densidad.
+tiene diminutas variaciones de densidad
+que quedaron congeladas en él.
 Dispersan la luz,
 igual que el aire dispersa la luz del sol
 y vuelve azul el cielo.
 
 <!-- S61 -->
-Eso no se puede limpiar.
+Eso no se puede eliminar.
 En los últimos cuarenta años,
 la mejor fibra de vidrio ha mejorado
 menos de un 10 %.
@@ -398,16 +398,16 @@ Para algunos, lo es todo.
 <!-- S65 -->
 En 2010, una empresa gastó
 unos 300 millones de dólares
-en un cable de vidrio más recto
+en un cable de vidrio con una ruta más recta
 de Chicago a Nueva Jersey,
-para operar en bolsa.
+para los operadores de bolsa.
 Un viaje de ida y vuelta tardaba 13 milisegundos.
 
 <!-- S66 -->
 En menos de tres años,
 las torres de microondas lo superaron
-a través del aire libre.
-Unos 8 milisegundos.
+enviando la señal por el aire.
+Unos 8 milisegundos, ida y vuelta.
 
 <!-- S67 -->
 E incluso una fibra hueca,
@@ -425,9 +425,9 @@ a la red de sus centros de datos.
 <!-- S69 -->
 Durante medio siglo,
 la forma de enviar la luz más lejos
-era hacer el vidrio más limpio.
+era hacer el vidrio más puro.
 Lo que al final lo superó
-fue casi nada.
+fue una fibra con casi nada dentro.
 
 <!-- S70 -->
 Así que aquí tienes una pregunta.

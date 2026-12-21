@@ -25,7 +25,7 @@ którego radar nie widzi?
 
 <!-- S07 -->
 Odpowiedź zaczyna się od sprostowania.
-Radar go widział.
+Radar był w stanie go zobaczyć.
 Tyle że nie z bardzo daleka.
 
 <!-- S08 -->
@@ -35,7 +35,7 @@ ujął to po latach tak:
 Są tylko mniej widoczne”.
 
 <!-- S09 -->
-Oto o ile mniej.
+A o ile mniej? Zaraz zobaczycie.
 Radar wysyła impuls
 i nasłuchuje echa.
 
@@ -66,7 +66,7 @@ tamten samolot wykryłby z 20.
 
 <!-- S15 -->
 Stealth nie czyni więc samolotu niewidzialnym.
-Kupuje mu dystans.
+Pozwala zyskać dystans.
 A dystans to czas.
 
 <!-- S16 -->
@@ -171,7 +171,7 @@ niemal na pewno ściągnie
 pocisk przeciwradiolokacyjny.
 
 <!-- S34 -->
-Szukaniem zajął się więc radar długofalowy.
+Wykrywaniem zajął się więc radar długofalowy.
 Cztery albo pięć słabych ech,
 w odległości około 25 kilometrów.
 
@@ -182,7 +182,7 @@ kierując go tylko tam, gdzie radar długofalowy
 kazał patrzeć.
 
 <!-- S36 -->
-Pierwsze przeszukanie nic nie dało.
+Za pierwszym razem nic nie wykryli.
 Drugie też nie.
 Za trzecim razem się pojawił.
 W odległości 13 kilometrów.
@@ -211,7 +211,7 @@ samolotów zakłócających radary.
 
 <!-- S41 -->
 Ale zobaczcie, co było do tego potrzebne.
-Radar włączany na kilka sekund naraz.
+Radar włączany każdorazowo na kilka sekund.
 Bateria, która ciągle zmieniała pozycję.
 I samolot zaledwie 13 kilometrów dalej.
 
@@ -223,7 +223,7 @@ bez tego wszystkiego?
 Pamiętacie odchylone lustro?
 Samolot stealth nie połyka
 fali radarowej.
-Odrzuca ją gdzie indziej.
+Odbija ją gdzie indziej.
 
 <!-- S44 -->
 Postawcie więc odbiornik gdzie indziej.
@@ -232,8 +232,8 @@ Postawcie więc odbiornik gdzie indziej.
 Odsuńcie odbiornik
 od nadajnika,
 a część echa,
-które samolot odrzucił na bok,
-trafi prosto w niego.
+które samolot odbił w bok,
+trafia prosto w odbiornik.
 
 <!-- S46 -->
 To się nazywa radar bistatyczny.
@@ -252,15 +252,15 @@ rzuca coś w rodzaju radiowego cienia.
 <!-- S49 -->
 Ten cień zależy tylko
 od zarysu samolotu.
-Nie od jego kątów.
+Nie od nachylenia jego powierzchni.
 Nie od jego farby.
 
 <!-- S50 -->
 Haczyk w tym, że działa to tylko
 w wąskim pasie
 dokładnie między obiema stacjami.
-To taki potykacz.
-Powie wam, że coś go przekroczyło,
+To jak linka alarmowa.
+Powie wam, że coś ją przekroczyło,
 ale nie, gdzie dokładnie to jest.
 
 <!-- S51 -->
@@ -333,7 +333,7 @@ W 2004 roku, pod naciskiem Waszyngtonu,
 czeski rząd zablokował
 sprzedaż systemu VERA do Chin.
 Stany Zjednoczone kupiły potem jeden egzemplarz,
-żeby go samemu przetestować.
+żeby go samodzielnie przetestować.
 
 <!-- S63 -->
 A przez lata krążyła plotka,
@@ -343,8 +343,8 @@ zestrzelić F-117 w 1999 roku.
 <!-- S64 -->
 To niemożliwe.
 F-117 nie miał żadnego radaru,
-a na misji wszystko inne utrzymywał
-w możliwie największej ciszy.
+a na misji całą resztę wyciszał,
+najbardziej, jak tylko mógł.
 Nie było czego nasłuchiwać.
 
 <!-- S65 -->
@@ -365,18 +365,18 @@ I własny głos samolotu.
 <!-- S68 -->
 Niemal każda z tych metod powie wam,
 że coś tam jest.
-Ale zamienić mgliste
-„gdzieś tam” w trafienie –
+Ale przejść od mglistego
+„gdzieś tam” do trafienia –
 to jest najtrudniejsze.
 
 <!-- S69 -->
 Stealth nigdy nie był niewidzialnością.
-To gra o dystans i czas...
+To gra, w której liczą się dystans i czas...
 a tamtej nocy nad Serbią
 13 kilometrów to było wystarczająco blisko.
 
 <!-- S70 -->
 Mam więc dla was pytanie.
-Jeśli stealth kupuje tylko dystans i czas,
+Jeśli stealth pozwala zyskać tylko dystans i czas,
 to czy nadal jest wart swojej ceny?
 Dajcie znać w komentarzach.

@@ -5,7 +5,7 @@ in einem Faden aus Glas zurück.
 Und in Glas ist Licht langsam.
 
 <!-- S02 -->
-Nicht langsam nach unseren Maßstäben.
+Für unsere Verhältnisse nicht.
 Es schafft immer noch 200.000
 Kilometer pro Sekunde.
 Aber das sind nur zwei Drittel
@@ -49,11 +49,11 @@ also legt es einen längeren Zickzackweg zurück.
 
 <!-- S09 -->
 Das können wir testen.
-Miss das Glas allein,
-und Licht ist darin etwa ein Drittel langsamer.
-Miss die fertige Faser,
-und der Unterschied zwischen den Messungen
-ist kleiner als ein halbes Prozent.
+Misst man das Tempo im Glas allein,
+ist Licht darin etwa ein Drittel langsamer.
+Misst man es in der fertigen Faser,
+liegt der Unterschied zwischen beiden
+bei weniger als einem halben Prozent.
 
 <!-- S10 -->
 Die Führung spielt kaum eine Rolle.
@@ -67,7 +67,7 @@ einen Moment später.
 Viele winzige Verzögerungen, die sich summieren.
 
 <!-- S12 -->
-Ein schön ordentliches Bild.
+Eine schön einfache Vorstellung.
 Aber so erklären Physiker
 es in Wirklichkeit nicht.
 Ihre Version ist seltsamer.
@@ -75,8 +75,8 @@ Und darin wartet nie etwas.
 
 <!-- S13 -->
 Fangen wir damit an, was Licht ist:
-eine Welle aus elektrischem Feld,
-die steigt und fällt,
+eine Welle, in der das elektrische Feld
+steigt und fällt,
 etwa 200 Billionen Mal
 pro Sekunde in einem Glasfaserkabel.
 
@@ -106,9 +106,9 @@ Es sendet eine eigene kleine Welle aus,
 mit derselben Frequenz.
 
 <!-- S18 -->
-Und diese kleine Welle ist aus dem Takt.
-Sie hinkt hinterher,
-hinter dem Licht, das sie erzeugt hat.
+Und diese kleine Welle ist zeitversetzt.
+Sie hinkt dem Licht hinterher,
+von dem sie erzeugt wurde.
 
 <!-- S19 -->
 Jetzt addieren wir beide.
@@ -118,7 +118,7 @@ die zu spät dran ist.
 
 <!-- S20 -->
 Die Summe ist dieselbe Welle,
-nur ein kleines Stück zurückgeschoben.
+nur ein kleines Stück zurückgeschubst.
 Ihre Wellenberge kommen
 einen Hauch später an,
 als sie es sonst getan hätten.
@@ -135,17 +135,17 @@ und weiter zurück.
 Und ein echtes Signal
 ist nicht eine einzige perfekte Welle.
 Es ist ein kurzer Puls,
-zusammengesetzt aus einem schmalen Frequenzbereich.
-Glas hält jede dieser Frequenzen
-ein bisschen anders stark zurück,
-sodass der Punkt, an dem sie alle zusammenkommen,
+aus Wellen mit eng benachbarten Frequenzen.
+Glas hält sie alle
+ein klein wenig unterschiedlich stark zurück,
+sodass der Punkt, an dem ihre Berge zusammenfallen,
 der Puls selbst,
-noch weiter zurückfällt als die Wellenberge.
+noch weiter zurückfällt als die einzelnen Wellenberge.
 Auf diese Verzögerung kommt es im Kabel an.
 
 <!-- S23 -->
 Jetzt kommt der seltsame Teil.
-Die einzelnen Wellen in diesem Bild
+Die einzelnen Wellen in dieser Vorstellung
 laufen mit voller Lichtgeschwindigkeit.
 Aber sie laufen nicht allein.
 
@@ -171,7 +171,7 @@ eines Prozents.
 
 <!-- S27 -->
 Wenn also das Glas das Problem ist,
-klingt die Lösung offensichtlich.
+liegt die Lösung scheinbar auf der Hand.
 Nimm das Glas raus.
 
 <!-- S28 -->
@@ -192,15 +192,15 @@ immer wieder, kilometerweit.
 <!-- S31 -->
 Aber das funktioniert nur,
 wenn der Kern der langsamere Teil ist.
-Mach den Kern aus Luft,
-und es ist genau umgekehrt.
+Macht man den Kern aus Luft,
+ist es genau umgekehrt.
 
 <!-- S32 -->
 Licht in einem Luftkern
-prallt nicht sauber vom Glas ab.
-Bei jedem Abprall sickert ein Teil davon ins Glas.
-Ein einfaches Glasröhrchen
-lässt das Licht einfach abfließen.
+wird vom Glas nicht vollständig zurückgeworfen.
+Bei jeder Reflexion sickert ein Teil ins Glas.
+Ein gewöhnliches Glasröhrchen
+lässt das Licht einfach entweichen.
 
 <!-- S33 -->
 Um Licht in der Luft zu halten,
@@ -232,17 +232,17 @@ etwa drei Zentimeter weit.
 <!-- S38 -->
 In den folgenden Jahren
 wurde sie viel besser,
-und dann stieß sie an eine Grenze.
+und dann lief sie gegen eine Wand.
 Ihre feinen Glaswände
 hatten winzige Unebenheiten,
 eingefroren beim Ziehen der Faser.
 Die streuten das Licht,
 und sie verlor immer noch viel mehr davon
-als gewöhnliche Faser.
+als eine gewöhnliche Faser.
 
 <!-- S39 -->
-Der Weg nach vorn war am Ende,
-weniger Glas zu verwenden, nicht mehr.
+Voran kam man am Ende
+mit weniger Glas, nicht mit mehr.
 
 <!-- S40 -->
 2014 schlug Francesco Poletti
@@ -264,7 +264,7 @@ macht eine Glaswand etwas,
 das du von Seifenblasen kennst.
 
 <!-- S43 -->
-Eine Seifenblase hat Farben, weil sie so dünn ist.
+Eine Seifenblase ist bunt, weil ihre Haut so dünn ist.
 Licht wird an der Vorderseite des Films reflektiert
 und an der Rückseite,
 und die beiden Reflexionen verstärken sich
@@ -274,17 +274,17 @@ bei manchen Farben und löschen sich bei anderen aus.
 Bei der richtigen Dicke
 für das Licht in deinem Kabel
 interferieren die beiden Reflexionen so,
-dass die Glaswand
-für das Licht ein schlechter Ausweg wird.
+dass durch die Glaswand
+kaum noch Licht nach außen dringt.
 Der Großteil des Lichts
 wird in den hohlen Kern zurückgeworfen.
 
 <!-- S45 -->
 Das Licht wird also nicht
-von einer festen Wand gehalten.
-Es wird von Reflexionen gehalten,
+von einer massiven Wand gehalten.
+Gehalten wird es von Reflexionen
 an diesen dünnen Glasfilmen,
-geformt durch Interferenz.
+und diese Reflexionen formt die Interferenz.
 
 <!-- S46 -->
 Dasselbe, was das Licht
@@ -361,8 +361,8 @@ stellte Corning eine Faser her, die das schaffte.
 Kao bekam später einen Nobelpreis.
 
 <!-- S59 -->
-Dann folgten Jahrzehnte
-mit immer saubererem Glas,
+Dann wurde das Glas
+jahrzehntelang immer reiner,
 bis das Glas selbst zur Grenze wurde.
 
 <!-- S60 -->
@@ -374,15 +374,15 @@ so wie Luft das Sonnenlicht streut
 und den Himmel blau färbt.
 
 <!-- S61 -->
-Das lässt sich nicht wegreinigen.
+Das lässt sich nicht beseitigen.
 In den letzten 40 Jahren
 hat sich die beste Glasfaser
 um weniger als zehn Prozent verbessert.
 
 <!-- S62 -->
-Der Weg über die Grenze des Glases hinaus
-war nicht besseres Glas.
-Es war weniger davon.
+Über die Grenze des Glases hinaus
+kam man nicht mit besserem Glas.
+Sondern mit weniger.
 
 <!-- S63 -->
 Was bringt dir also eine Hohlfaser?
@@ -398,16 +398,16 @@ Für manche alles.
 <!-- S65 -->
 2010 gab eine Firma
 rund 300 Millionen Dollar aus
-für ein geraderes Glasfaserkabel
+für ein Glasfaserkabel auf geraderer Strecke
 von Chicago nach New Jersey,
 für Börsenhändler.
 Hin und zurück dauerte es 13 Millisekunden.
 
 <!-- S66 -->
 Innerhalb von drei Jahren
-schlugen es Mikrowellentürme
-durch die freie Luft.
-Etwa acht Millisekunden.
+unterboten Funktürme diese Zeit,
+mit Mikrowellen durch die Luft.
+Hin und zurück etwa acht Millisekunden.
 
 <!-- S67 -->
 Und selbst eine Hohlfaser,
@@ -425,9 +425,9 @@ in das Netz seiner Rechenzentren.
 <!-- S69 -->
 Ein halbes Jahrhundert lang
 schickte man Licht weiter,
-indem man Glas sauberer machte.
-Was das am Ende schlug,
-war größtenteils nichts.
+indem man Glas reiner machte.
+Und was Glas am Ende schlug,
+war so gut wie nichts.
 
 <!-- S70 -->
 Also, hier ist eine Frage an dich.

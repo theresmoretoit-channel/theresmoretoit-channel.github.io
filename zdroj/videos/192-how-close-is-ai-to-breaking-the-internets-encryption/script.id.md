@@ -9,9 +9,9 @@ yang masih dipakai internet.
 Elon Musk membalas:
 “Aku sudah dengar ini dari beberapa orang.”
 Seorang ilmuwan komputer terkenal menulis
-bahwa ia “nyaris pasti”
-lab-lab itu sedang menyimpan temuan yang menggemparkan
-bagi kriptografi.
+bahwa ia “hampir sepenuhnya yakin”
+lab-lab itu menyimpan temuan yang bakal menggemparkan
+dunia kriptografi.
 
 <!-- S03 -->
 Lalu, pada 2 Desember,
@@ -38,8 +38,8 @@ sebuah rekor publik pecah.
 Seorang peneliti yang memakai Claude,
 model AI buatan Anthropic,
 di komputer milik Anthropic,
-memecahkan bilangan RSA terbesar
-yang pernah dipecahkan secara publik.
+memfaktorkan bilangan RSA terbesar
+yang pernah difaktorkan secara terbuka.
 
 <!-- S08 -->
 Untuk memahami arti rekor itu,
@@ -82,7 +82,7 @@ di seluruh alam semesta.
 Itulah seluruh triknya.
 Bilangan besarnya bersifat publik.
 Dua bilangan primanya tetap rahasia.
-Siapa pun yang tahu keduanya bisa menandatangani atas namamu
+Siapa pun yang tahu keduanya bisa tanda tangan atas namamu
 dan membaca apa yang dikirim kepadamu.
 
 <!-- S13 -->
@@ -96,23 +96,23 @@ yang dipakai situs web untuk membuktikan identitasnya.
 Jadi, cara paling langsung untuk membobol RSA
 adalah memecah bilangan publik itu
 kembali menjadi dua bilangan primanya.
-Itulah yang dikejar rekor-rekor tadi.
+Itulah inti dari rekor-rekor tadi.
 
 <!-- S15 -->
 Orang sudah mencobanya
 selama hampir lima puluh tahun.
 Dan ada papan skor yang terus diperbarui:
-daftar bilangan tantangan publik,
+daftar bilangan yang dijadikan tantangan terbuka,
 masing-masing lebih besar dari sebelumnya.
 
 <!-- S16 -->
 Pada Februari 2020,
 sebuah tim berisi enam peneliti
 memecah bilangan sepanjang 829 bit.
-Pekerjaannya setara dengan
-satu inti prosesor
-yang bekerja selama 2700 tahun,
-dibagi ke banyak mesin.
+Beban komputasinya setara dengan
+kerja satu inti prosesor
+selama 2700 tahun,
+dan beban itu dibagi ke banyak mesin.
 
 <!-- S17 -->
 Lalu, tidak ada apa-apa.
@@ -145,7 +145,7 @@ sepertinya jelas ke mana arahnya.
 Tapi lihat apa yang sebenarnya dilakukan AI.
 
 <!-- S23 -->
-Kedua rekor memakai metode yang sama:
+Kedua rekor itu dicapai dengan metode yang sama:
 saringan medan bilangan umum.
 Itu cara terbaik yang diketahui siapa pun
 untuk memecah bilangan besar,
@@ -167,14 +167,14 @@ alih-alih di prosesor biasa.
 <!-- S26 -->
 Lalu AI menjalankan komputasinya
 di sela-sela pekerjaan lain,
-di mesin-mesin yang kalau tidak
+di mesin-mesin yang tanpa tugas ini
 akan menganggur begitu saja.
 
 <!-- S27 -->
 Weis memakai hingga 2048 cip,
 selama sekitar sepuluh hari.
-Komputasi Lu akan menelan biaya
-sekitar 400 ribu dolar dengan harga pasar.
+Kalau dihitung dengan harga pasar,
+biaya komputasi Lu sekitar 400 ribu dolar.
 
 <!-- S28 -->
 Itu kemajuan nyata.
@@ -186,12 +186,12 @@ dan memecahkan rekor yang sudah berumur enam tahun.
 <!-- S29 -->
 Tapi itu tetap metode lama yang sama,
 hanya berjalan lebih cepat.
-Dan kecepatan seperti itu pasti mentok.
+Dan lebih cepat pun akhirnya mentok.
 
 <!-- S30 -->
 Setiap bit tambahan
-tidak menambah jumlah kerja yang tetap.
-Kerjanya tumbuh jauh lebih cepat
+tidak menambah beban dengan jumlah yang sama.
+Beban komputasinya naik jauh lebih cepat
 daripada bilangannya.
 
 <!-- S31 -->
@@ -229,8 +229,8 @@ Yang pertama adalah kunci-kunci lama.
 Weis menulis bahwa komputasinya menunjukkan
 kunci 1024 bit kini dalam jangkauan
 banyak organisasi
-yang punya armada cip grafis
-seukuran pusat data.
+yang punya cip grafis
+sebanyak isi sebuah pusat data.
 
 <!-- S38 -->
 Kunci-kunci itu sudah dipensiunkan bertahun-tahun lalu.
@@ -248,23 +248,23 @@ sekarang saat yang tepat untuk menggantinya.
 Pada November 2026,
 Google DeepMind melaporkan
 bahwa agen AI menemukan cara baru
-untuk menyerang justru kunci-kunci itu.
+untuk menyerang persis kunci jenis itu.
 
 <!-- S40 -->
-Yang satu menyasar cara RSA menandatangani,
+Yang satu menyasar cara RSA membuat tanda tangan,
 tanpa memecah bilangannya sama sekali.
 Di atas kertas, cara itu membuat pemalsuan tanda tangan
 kira-kira 1600 kali lebih murah,
 dalam satu kondisi tertentu.
 Saat benar-benar dijalankan pada uji yang sudah dikenal,
-cara itu memangkas kerjanya
-sekitar tiga setengah kali.
+cara itu membuat bebannya
+sekitar tiga setengah kali lebih ringan.
 
 <!-- S41 -->
 Yang lain memang menyasar bilangannya.
 Kalau kamu sudah memecah
 banyak kunci sebesar ini,
-setiap kunci tambahan akan
+memecah setiap kunci tambahan akan
 sekitar 30 kali lebih murah.
 Lagi-lagi, hanya di atas kertas.
 
@@ -273,7 +273,7 @@ Keduanya tidak menyentuh kunci 2048 bit.
 Tapi perhatikan apa yang berubah.
 Kali ini, AI tidak sekadar
 menjalankan metode lama lebih cepat.
-AI menemukan matematika yang lebih baik.
+AI menemukan pendekatan matematis yang lebih baik.
 Setidaknya di atas kertas.
 
 <!-- S43 -->
@@ -319,7 +319,7 @@ Pesan tersembunyinya berbunyi:
 <!-- S51 -->
 Komputer memang sudah makin cepat.
 Tapi yang terutama berubah adalah metodenya.
-Perkiraan itu meleset bukan karena beberapa bit.
+Perkiraan itu bukan cuma meleset beberapa bit.
 Perkiraan itu meleset
 karena seseorang punya ide yang lebih baik.
 
@@ -327,7 +327,7 @@ karena seseorang punya ide yang lebih baik.
 Jadi “seberapa dekat”
 tidak benar-benar bisa diukur dalam bit.
 Metode yang lebih baik
-tidak sedikit lebih dekat atau sedikit lebih jauh.
+bukan satu bit lebih dekat atau satu bit lebih jauh.
 Metode itu entah ada,
 entah tidak.
 
@@ -336,7 +336,7 @@ Dan di sinilah rumor tadi kembali.
 
 <!-- S54 -->
 Ilmuwan yang bilang
-“nyaris pasti”
+“hampir sepenuhnya yakin”
 belakangan menambahkan bahwa hal-hal yang ia yakini
 masih jauh dari cara cepat
 untuk memfaktorkan bilangan besar.
@@ -386,16 +386,16 @@ Mereka mengatakan satu hal lagi.
 Kedua perusahaan mempercepat
 peralihan sistem mereka sendiri
 ke kriptografi pascakuantum,
-yang dirancang tahan terhadap komputer kuantum masa depan,
-dari beberapa tahun lagi
-menjadi paruh pertama 2027.
+yang dirancang tahan terhadap komputer kuantum masa depan.
+Semula dijadwalkan beberapa tahun lagi,
+kini dimajukan ke paruh pertama 2027.
 
 <!-- S59b -->
 Lalu apa hubungannya dengan komputer kuantum?
 Pada 1994, matematikawan bernama Peter Shor
 menemukan cara cepat untuk memecah bilangan besar.
 Tapi cara itu butuh komputer kuantum yang besar,
-dan belum ada yang membangun yang cukup besar.
+dan sampai kini komputer sebesar itu belum ada.
 
 <!-- S59c -->
 Kriptografi pascakuantum berarti gembok baru,
@@ -413,8 +413,8 @@ Jadi, seberapa dekat AI
 dengan kemampuan membobol enkripsi internet?
 
 <!-- S64 -->
-Dengan kekuatan kasar,
-jaraknya luar biasa jauh.
+Dengan brute force,
+jaraknya mustahil ditempuh.
 Dengan ide baru,
 tak ada yang tahu di luar lab.
 

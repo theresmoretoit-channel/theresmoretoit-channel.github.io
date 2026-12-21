@@ -66,7 +66,7 @@ akan mendeteksi pesawat itu dari jarak 20 kilometer.
 
 <!-- S15 -->
 Jadi teknologi siluman tidak membuat pesawat tak terlihat.
-Ia membeli jarak.
+Yang diberikannya adalah jarak.
 Dan jarak adalah waktu.
 
 <!-- S16 -->
@@ -129,8 +129,8 @@ Kenapa tidak semua orang memakainya saja?
 
 <!-- S27 -->
 Karena gelombang panjang itu buram.
-Agar bisa melihat tajam, antena harus
-selebar berkali-kali panjang gelombang.
+Agar bisa melihat tajam, lebar antena harus
+berkali-kali lipat panjang gelombangnya.
 
 <!-- S28 -->
 Salah satu radar gelombang panjang yang umum
@@ -171,7 +171,7 @@ hampir pasti akan mengundang
 rudal antiradar.
 
 <!-- S34 -->
-Jadi radar gelombang panjang yang mencari.
+Jadi radar gelombang panjang yang menemukannya.
 Empat atau lima gema samar,
 sekitar 25 kilometer jauhnya.
 
@@ -252,7 +252,7 @@ ia menimbulkan semacam bayangan radio.
 <!-- S49 -->
 Bayangan itu hanya bergantung
 pada siluet pesawat.
-Bukan sudut-sudutnya.
+Bukan kemiringan permukaannya.
 Bukan catnya.
 
 <!-- S50 -->
@@ -283,7 +283,7 @@ dan menghitung dari mana asalnya.
 Itulah radar pasif.
 Pada dasarnya ia bistatik.
 Siaran FM dan TV memakai gelombang
-yang jauh lebih panjang daripada radar rudal.
+yang jauh lebih panjang daripada gelombang radar rudal.
 Dan ia tidak memberi musuh
 apa pun untuk dibidik.
 
@@ -329,7 +329,7 @@ di Republik Ceko.
 Mula-mula Tamara, lalu VERA.
 
 <!-- S62 -->
-Pada 2004, setelah tekanan dari Washington,
+Pada 2004, setelah mendapat tekanan dari Washington,
 pemerintah Ceko memblokir
 penjualan VERA ke Tiongkok.
 Amerika Serikat kemudian membeli satu unit
@@ -343,13 +343,13 @@ menjatuhkan F-117 pada 1999.
 <!-- S64 -->
 Itu mustahil.
 F-117 sama sekali tidak punya radar,
-dan dalam misi, semua yang lain dibuatnya
-sesenyap mungkin.
+dan dalam misi, pancaran lainnya ditekannya
+seminimal mungkin.
 Tidak ada yang bisa didengarkan.
 
 <!-- S65 -->
-Begitulah pesawat siluman menjawab
-upaya menyadap sinyalnya.
+Itulah jawaban pesawat siluman
+terhadap upaya mendengarkan.
 Diam.
 
 <!-- S66 -->
@@ -365,18 +365,18 @@ Dan suara pesawat itu sendiri.
 <!-- S68 -->
 Hampir semuanya bisa memberi tahu Anda
 bahwa ada sesuatu di sana.
-Tapi mengubah “kira-kira di sebelah sana”
-yang buram menjadi tembakan yang kena,
+Tapi beralih dari “kira-kira di sebelah sana”
+yang samar ke tembakan yang tepat sasaran,
 itulah bagian tersulitnya.
 
 <!-- S69 -->
 Siluman tidak pernah berarti tak terlihat.
-Ini perlombaan jarak dan waktu...
+Ini pertarungan yang ditentukan jarak dan waktu...
 dan malam itu di atas Serbia,
 13 kilometer sudah cukup dekat.
 
 <!-- S70 -->
 Jadi, ini pertanyaan untuk Anda.
-Jika teknologi siluman hanya membeli jarak dan waktu,
+Jika teknologi siluman hanya memberikan jarak dan waktu,
 apakah ia masih sepadan dengan harganya?
 Beri tahu saya di kolom komentar.

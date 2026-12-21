@@ -66,7 +66,7 @@ sẽ phát hiện chiếc máy bay kia ở 20 km.
 
 <!-- S15 -->
 Vậy công nghệ tàng hình không làm máy bay vô hình.
-Nó mua được khoảng cách.
+Nó giúp giành thêm khoảng cách.
 Và khoảng cách là thời gian.
 
 <!-- S16 -->
@@ -75,7 +75,7 @@ Mọi cách tìm máy bay tàng hình
 một phần khoảng cách đó.
 
 <!-- S17 -->
-Trước hết, ta đang đối đầu với điều gì.
+Trước hết, hãy xem ta đang đối đầu với điều gì.
 Máy bay tàng hình làm hai việc.
 
 <!-- S18 -->
@@ -95,7 +95,7 @@ dài vài centimet.
 
 <!-- S21 -->
 Mà đó chính là loại radar
-dùng để ngắm bắn tên lửa.
+dùng để dẫn tên lửa vào mục tiêu.
 
 <!-- S22 -->
 Nhưng sóng radar không nhất thiết phải ngắn.
@@ -109,7 +109,7 @@ khi nó lớn hơn bước sóng rất nhiều.
 <!-- S24 -->
 Sóng 2 mét có kích thước cỡ
 cánh đuôi đứng của máy bay tàng hình.
-Ở kích thước đó, cánh đuôi thôi hoạt động
+Ở kích thước đó, cánh đuôi không còn phản xạ
 như gương.
 Chúng cộng hưởng với sóng,
 hơi giống một ăng-ten,
@@ -128,7 +128,7 @@ Vậy sóng dài có thể thấy máy bay tàng hình.
 Sao mọi người không dùng luôn nó?
 
 <!-- S27 -->
-Vì sóng dài thì nhòe.
+Vì sóng dài cho hình ảnh nhòe.
 Để nhìn rõ nét, ăng-ten phải
 rộng gấp nhiều lần bước sóng.
 
@@ -167,11 +167,11 @@ Bật radar điều khiển hỏa lực
 là việc nguy hiểm.
 Kíp chiến đấu của ông ước tính rằng phát sóng
 quá 10 giây
-gần như chắc chắn sẽ hút về
+gần như chắc chắn sẽ thu hút
 một quả tên lửa chống radar.
 
 <!-- S34 -->
-Vì vậy radar sóng dài lo việc tìm kiếm.
+Vì vậy radar sóng dài đã tìm ra nó.
 Bốn, năm tiếng vọng yếu ớt,
 cách khoảng 25 km.
 
@@ -193,19 +193,19 @@ phóng cách nhau vài giây.
 
 <!-- S38 -->
 Trong nhiều năm, người ta kể rằng
-Dani đã bí mật cải tiến
+Dani đã bí mật cải biến
 radar cũ của mình để thấy được máy bay tàng hình.
 Chính ông cũng nói vậy vào năm 2005.
 
 <!-- S39 -->
 Năm 2018, ông lại nói điều ngược lại.
-Hoàn toàn không có cải tiến nào.
+Hoàn toàn không có cải biến nào.
 Tần số thông thường của radar
 là đủ rồi.
 
 <!-- S40 -->
 Những yếu tố khác cũng giúp ông.
-Đêm đó, các chiếc F-117 bay
+Đêm đó, những chiếc F-117 bay
 mà không có đội hộ tống thường lệ
 gồm máy bay gây nhiễu điện tử.
 
@@ -233,12 +233,12 @@ Vậy hãy đặt máy thu ở nơi khác.
 máy phát,
 và một phần tiếng vọng
 mà máy bay hắt sang bên
-sẽ rơi đúng vào nó.
+sẽ dội đúng vào máy thu.
 
 <!-- S46 -->
 Đó gọi là radar hai vị trí (bistatic).
-Với nhiều máy thu rải khắp nơi,
-là radar đa vị trí.
+Có nhiều máy thu rải khắp nơi
+thì là radar đa vị trí.
 
 <!-- S47 -->
 Và có một vị trí
@@ -252,7 +252,7 @@ nó tạo ra một kiểu bóng vô tuyến.
 <!-- S49 -->
 Cái bóng đó chỉ phụ thuộc
 vào đường viền của máy bay.
-Không phải các góc cạnh.
+Không phải độ nghiêng các bề mặt.
 Không phải lớp sơn.
 
 <!-- S50 -->
@@ -349,7 +349,7 @@ Chẳng có gì để nghe cả.
 
 <!-- S65 -->
 Đó là câu trả lời của máy bay tàng hình
-trước cách dò nghe.
+khi bị lắng nghe.
 Im lặng.
 
 <!-- S66 -->
@@ -365,18 +365,18 @@ Và chính giọng nói của chiếc máy bay.
 <!-- S68 -->
 Hầu như cách nào cũng cho bạn biết
 có thứ gì đó ở đó.
-Nhưng biến một vị trí mơ hồ
-“đâu đó đằng kia” thành một phát trúng
+Nhưng đi từ một vị trí mơ hồ
+“đâu đó đằng kia” đến một phát bắn trúng
 mới là phần khó.
 
 <!-- S69 -->
 Tàng hình chưa bao giờ là vô hình.
-Đó là cuộc đua về khoảng cách và thời gian...
+Đó là cuộc đọ sức do khoảng cách và thời gian quyết định...
 và đêm hôm ấy trên bầu trời Serbia,
 13 km là đủ gần.
 
 <!-- S70 -->
 Vậy đây là câu hỏi dành cho bạn.
-Nếu tàng hình chỉ mua được khoảng cách và thời gian,
+Nếu tàng hình chỉ giúp giành thêm khoảng cách và thời gian,
 thì liệu nó có còn đáng với cái giá phải trả?
 Hãy cho tôi biết trong phần bình luận.

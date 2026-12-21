@@ -34,8 +34,8 @@ recommandée par l'Organisation mondiale de la santé.
 <!-- S06 -->
 En une demi-heure,
 votre glycémie augmente d'un tiers ou plus.
-Votre pancréas répond avec de l'insuline,
-et environ deux heures après la boisson,
+Votre pancréas réagit en libérant de l'insuline,
+et environ deux heures après avoir bu,
 la glycémie est revenue à son point de départ.
 
 <!-- S07 -->
@@ -75,20 +75,20 @@ Enfin, la cigarette.
 Sa fumée contient du monoxyde de carbone,
 qui se lie à l'hémoglobine de votre sang
 bien plus fortement que l'oxygène.
-D'ici le matin, l'essentiel a disparu.
+Au matin, l'essentiel a disparu.
 
 <!-- S13 -->
 Sucre. Sel. Graisse. Alcool. Fumée.
 Chacun est traité par un système différent.
 Mais faire face à quelque chose,
-ce n'est pas la même chose que l'effacer.
+ce n'est pas la même chose qu'en effacer les effets.
 
 <!-- S14 -->
 Pourtant, s'il y arrive tout de même,
 ce n'est pas un coup de chance.
 C'est ce que votre corps fait toute la journée, tous les jours.
 Ça s'appelle l'homéostasie :
-garder l'intérieur de votre corps stable,
+maintenir votre milieu intérieur stable,
 quoi qu'il arrive de l'extérieur.
 
 <!-- S15 -->
@@ -283,11 +283,11 @@ En 2019, l'alcool a été associé
 à 2,6 millions de décès.
 Plus de 700 000 personnes
 sont mortes des suites de blessures.
-Accidents de la route. Violence. Automutilation.
+Accidents de la route. Violence. Lésions auto-infligées.
 
 <!-- S47 -->
 Ce genre de dégâts
-peut venir d'une seule soirée.
+peut être causé par une seule soirée.
 Et ils ne touchent pas toujours
 la personne qui a bu.
 
@@ -301,7 +301,7 @@ peut aussi rendre l'arrêt difficile.
 <!-- S49 -->
 La cigarette, c'est le cas inverse.
 Rien de spectaculaire ne se passe ce soir.
-Ses dégâts sont lents, mais très lourds.
+Les dégâts arrivent lentement, mais ils sont énormes.
 Environ la moitié des fumeurs de longue date
 finissent par en mourir.
 Aucun niveau de tabagisme n'est considéré comme sûr.
@@ -333,8 +333,8 @@ Pas l'ampleur du risque.
 Manger 50 grammes de viande transformée par jour
 augmente le risque de cancer colorectal
 d'environ 18 %.
-Fumer rend le cancer du poumon
-15 à 30 fois plus probable.
+Fumer multiplie le risque de cancer du poumon
+par 15 à 30.
 Des cancers différents. Le même groupe.
 Pas le même danger.
 
@@ -344,7 +344,7 @@ le corps n'abandonne pas.
 Une grande étude britannique a montré
 que ceux qui arrêtaient vers 30 ans
 évitaient presque tout le risque supplémentaire.
-Même arrêter à 50 ans le réduisait de moitié.
+Même ceux qui arrêtaient à 50 ans le réduisaient de moitié.
 
 <!-- S54 -->
 Alors, qu'est-ce qui distingue l'alcool
@@ -369,8 +369,8 @@ Mais le corps n'a jamais été fait
 pour une vie sans risque.
 
 <!-- S58 -->
-Les gens n'ont jamais vécu
-des vies parfaitement saines.
+Les gens n'ont jamais mené
+une vie parfaitement saine.
 Leurs corps se sont débrouillés quand même.
 
 <!-- S59 -->

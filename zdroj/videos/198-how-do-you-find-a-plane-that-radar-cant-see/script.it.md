@@ -26,7 +26,7 @@ che il radar non riesce a vedere?
 <!-- S07 -->
 La risposta comincia con una correzione.
 Il radar poteva vederlo.
-Solo non da molto lontano.
+Solo che non da molto lontano.
 
 <!-- S08 -->
 L'uomo che comandava quella batteria missilistica
@@ -35,7 +35,7 @@ anni dopo la mise così:
 Solo aerei meno visibili.»
 
 <!-- S09 -->
-Ecco quanto meno.
+Vediamo di quanto.
 Un radar emette un impulso
 e resta in ascolto dell'eco.
 
@@ -66,7 +66,7 @@ avvisterebbe quell'aereo a 20.
 
 <!-- S15 -->
 Quindi lo stealth non rende un aereo invisibile.
-Gli compra distanza.
+Gli fa guadagnare distanza.
 E la distanza è tempo.
 
 <!-- S16 -->
@@ -124,7 +124,7 @@ Contro un'onda di 2 metri,
 fa mezzo metro di vernice.
 
 <!-- S26 -->
-Quindi le onde lunghe vedono gli aerei stealth.
+Quindi le onde lunghe possono vedere gli aerei stealth.
 Perché allora non le usano tutti?
 
 <!-- S27 -->
@@ -142,7 +142,7 @@ A 25 chilometri di distanza,
 <!-- S29 -->
 Abbastanza per dire
 «là fuori c'è qualcosa».
-Neanche lontanamente abbastanza
+Non basta neanche lontanamente
 per guidare un missile.
 
 <!-- S30 -->
@@ -171,7 +171,7 @@ avrebbe quasi certamente attirato
 un missile antiradar.
 
 <!-- S34 -->
-Così a cercare fu il radar a onde lunghe.
+Così a trovarlo fu il radar a onde lunghe.
 Quattro o cinque echi deboli,
 a circa 25 chilometri.
 
@@ -233,7 +233,7 @@ Allontanate il ricevitore
 dal trasmettitore,
 e parte dell'eco
 che l'aereo ha deviato di lato
-gli finisce proprio addosso.
+finisce proprio sul ricevitore.
 
 <!-- S46 -->
 Si chiama radar bistatico.
@@ -252,7 +252,7 @@ proietta una specie di ombra radio.
 <!-- S49 -->
 Quell'ombra dipende solo
 dalla sagoma dell'aereo.
-Non dai suoi angoli.
+Non dall'inclinazione delle sue superfici.
 Non dalla sua vernice.
 
 <!-- S50 -->
@@ -318,7 +318,7 @@ i loro stessi radar.
 <!-- S60 -->
 Captate lo stesso segnale in più stazioni,
 misurate le minime differenze
-nel momento in cui arriva,
+nei tempi di arrivo,
 e potete calcolare da dove proviene.
 
 <!-- S61 -->
@@ -343,13 +343,13 @@ ad abbattere l'F-117 nel 1999.
 <!-- S64 -->
 Non poteva essere.
 L'F-117 non aveva alcun radar,
-e in missione teneva tutto il resto
-il più silenzioso possibile.
+e in missione riduceva al minimo
+le emissioni di tutto il resto.
 Non c'era niente da ascoltare.
 
 <!-- S65 -->
-È questa la risposta dell'aereo stealth
-all'ascolto.
+Ecco come risponde l'aereo stealth
+a chi ascolta.
 Il silenzio.
 
 <!-- S66 -->
@@ -365,18 +365,18 @@ E la voce stessa dell'aereo.
 <!-- S68 -->
 Quasi tutti questi metodi possono dirvi
 che lì c'è qualcosa.
-Ma trasformare un vago
-«da qualche parte laggiù» in un colpo a segno
+Ma passare da un vago
+«da qualche parte laggiù» a un colpo a segno
 è la parte difficile.
 
 <!-- S69 -->
 Lo stealth non è mai stato invisibilità.
-È una gara di distanza e di tempo...
+È una sfida che si gioca sulla distanza e sul tempo...
 e quella notte sopra la Serbia,
-13 chilometri bastavano.
+a 13 chilometri, l'aereo era abbastanza vicino.
 
 <!-- S70 -->
 Allora, una domanda per voi.
-Se lo stealth compra solo distanza e tempo,
+Se lo stealth fa guadagnare solo distanza e tempo,
 vale ancora quello che costa?
 Ditemelo nei commenti.

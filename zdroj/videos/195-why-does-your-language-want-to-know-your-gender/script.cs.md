@@ -4,8 +4,8 @@ která o tvém pohlaví nic neříká.
 „I was tired yesterday.“
 
 <!-- S02 -->
-V češtině to nejde říct,
-aniž by padla volba.
+V češtině to nejde říct
+bez toho, že si vybereš.
 Muž řekne:
 {cs-m} Byl jsem unavený.
 Žena řekne:
@@ -24,7 +24,7 @@ A přesto je jí to tady jedno.
 Stejná slova pro muže i pro ženu.
 
 <!-- S05 -->
-Francouzština se ptá... ale hlavně na papíře.
+Francouzštině to jedno není... ale hlavně na papíře.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
 V písmu dostane žena navíc jedno e.
@@ -40,7 +40,7 @@ To koncové t už slyšet je.
 A pak je tu finština.
 {fi} Olin väsynyt.
 Finština nemá ani
-zvláštní slova pro „on“ a „ona“.
+samostatná slova pro „on“ a „ona“.
 
 <!-- S08 -->
 Teď si představ, že nejsi muž
@@ -56,13 +56,13 @@ Jeden velký průzkum se podíval
 na 378 jazyků
 z celého světa.
 Dva ze tří
-nemají zvláštní slova pro „on“ a „ona“.
+nemají samostatná slova pro „on“ a „ona“.
 
 <!-- S10 -->
 Je to vzorek, ne sčítání.
 Vzorec je ale jasný.
-Oddělené „on“ a „ona“
-nejsou pro lidské jazyky pravidlem.
+Rozlišovat „on“ a „ona“
+není pro lidské jazyky pravidlem.
 Je to zvyk, který mají jen některé jazyky.
 
 <!-- S11 -->
@@ -86,7 +86,7 @@ Nic z toho nesouvisí s pohlavím.
 Německá dívka je středního rodu:
 {de} das Mädchen.
 Přípona, která slovo zdrobňuje,
-z něj vždycky udělá střední rod.
+mu vždycky dá střední rod.
 Čeština to má stejně:
 {cs} to děvče.
 
@@ -121,23 +121,23 @@ jen na jednom místě:
 Přídavná jména taky ne. Slovesa taky ne.
 
 <!-- S19 -->
-Pár podstatných jmen ho má taky,
+Rozlišuje i pár podstatných jmen,
 třeba „actor“ a „actress“.
 Ale gramatika se ptá jen tehdy,
 když mluvíš o jednom člověku,
-který nejsi ty
-a není to ani ten, s kým mluvíš.
+a ten člověk nejsi ty
+ani ten, s kým mluvíš.
 
 <!-- S20 -->
-Pro někoho, kdo není ani jedno,
+Pro někoho, kdo není „on“ ani „ona“,
 tedy angličtina musí změnit jediné slovo.
 A takové už měla.
 
 <!-- S21 -->
 „Someone left their umbrella.“
 To je „they“ v jednotném čísle.
-Oxford English Dictionary ho dohledává
-až k básni z doby kolem roku 1375.
+Oxford English Dictionary ho dokládá
+už v básni z doby kolem roku 1375.
 
 <!-- S22 -->
 V roce 2019 přidal Merriam-Webster
@@ -148,7 +148,7 @@ Cena je malá.
 Říká se „they are“, ne „they is“.
 
 <!-- S23 -->
-Jenže angličtina to tak nenavrhla.
+Jenže v angličtině to nikdo neplánoval.
 Dostala se k tomu náhodou.
 
 <!-- S24 -->
@@ -195,10 +195,10 @@ má dělat „he“.
 <!-- S30 -->
 Němčina má rod schovaný jinde:
 v podstatných jménech.
-„I'm tired“ nic neprozradí.
-„I'm a teacher“ ano.
+„I'm tired“ německy nic neprozradí.
+„I'm a teacher“ německy ano.
 {de} Ich bin Lehrer.
-{de} Ich bin Lehrerin.
+{de-f} Ich bin Lehrerin.
 
 <!-- S31 -->
 A v množném čísle
@@ -219,18 +219,18 @@ ve školách a na úřadech.
 <!-- S33 -->
 Pro nebinárního mluvčího němčiny
 není problém ani tak zájmeno.
-Je to každé jméno, které označuje člověka.
+Je to každé podstatné jméno pro člověka.
 Učitel, lékař, student, kamarád.
 
 <!-- S34 -->
-Francouzština a čínština se ptají divněji.
+Francouzština a čínština kladou podivnější otázku.
 Co když rod existuje jen v písmu?
 
 <!-- S35 -->
 Francouzštinu už jsme slyšeli.
 „Fatigué“ a „fatiguée“ znějí stejně.
 U některých slov tedy
-může mluvčí nahlas nechat rod otevřený,
+mluvčí nahlas nic neprozradí,
 ale jakmile to napíše,
 musí si vybrat písmeno.
 
@@ -254,7 +254,7 @@ je starý jen asi sto let.
 
 <!-- S39 -->
 Předtím jeden znak platil pro všechny.
-Pak překladatelé evropských knih
+Pak spisovatelé překládající evropské knihy
 potřebovali způsob, jak zapsat „ona“.
 Řešení z doby kolem roku 1917
 se připisuje básníkovi Liu Bannongovi:
@@ -282,7 +282,7 @@ Rozlije se po celé větě.
 <!-- S43 -->
 „Yesterday I was tired,
 so I went home early and made dinner.“
-V angličtině ani jednou rod.
+V angličtině rod ani jednou.
 V češtině čtyřikrát.
 {cs} Včera jsem byla unavená,
 {cs} tak jsem šla dřív domů
@@ -291,7 +291,7 @@ V češtině čtyřikrát.
 <!-- S44 -->
 A není to jen minulý čas.
 I „I am tired“, tedy teď hned,
-potřebuje česky koncovku s rodem.
+potřebuje v češtině koncovku podle rodu.
 
 <!-- S45 -->
 Co tedy říká nebinární mluvčí češtiny?
@@ -300,7 +300,7 @@ a oficiální už vůbec ne.
 
 <!-- S46 -->
 Někdo střídá mužský a ženský rod.
-Jiní si o sobě přejí množné číslo.
+Jiní chtějí, ať se o nich mluví v množném čísle.
 Někdo používá střední rod:
 {cs} Bylo jsem unavené.
 Jenže střední rod má čeština pro věci
@@ -310,7 +310,7 @@ a spoustě lidí to zní nepatřičně.
 <!-- S46b -->
 A dá se tomu i vyhnout.
 Podmětem může být něco jiného.
-Místo „byl/a jsem unavený/á“ třeba:
+Místo „byla jsem unavená“ třeba:
 {cs} Unavilo mě to.
 Nebo sloveso v přítomném čase,
 které rod nemá:
@@ -318,12 +318,12 @@ které rod nemá:
 Z toho rod nevyčteš.
 
 <!-- S46c -->
-Písemně se používá lomítko,
-s oběma koncovkami najednou.
+Písemně se používá lomítko
+a obě koncovky najednou.
 Jenže lomítko nahlas neřekneš.
 
 <!-- S46d -->
-Každý trik vydrží na větu nebo dvě.
+Každý trik funguje na větu nebo dvě.
 Zkus tak vést celý rozhovor
 a zníš vyhýbavě,
 nebo jako úřední formulář.
@@ -362,7 +362,7 @@ Polština má stejný problém
 a jedna odpověď přišla ze sci-fi.
 V roce 2004 napsal Jacek Dukaj román
 o bytostech, které opustily svá těla,
-a dal jim slovesné tvary mimo oba rody.
+a dal jim slovesa v rodě ani mužském, ani ženském.
 Někteří nebinární Poláci je dnes používají.
 
 <!-- S49 -->
@@ -374,13 +374,13 @@ ve slově „ty“.
 Když mluvíš k muži, „ty“ je atá.
 K ženě je to at.
 A mění se i přítomný čas.
-„You write“ je k muži kotev
-a k ženě kotevet.
-Dokonce i „I write“ má dva tvary.
+Když muži řekneš „píšeš“, je to kotev,
+a ženě kotevet.
+Dokonce i „píšu“ má dva tvary.
 
 <!-- S51 -->
 V hebrejštině tedy neřekneš
-cizímu člověku „you write“,
+cizímu člověku „píšeš“
 bez tipování, jestli je to muž,
 nebo žena.
 
@@ -407,8 +407,8 @@ které se neptají vůbec.
 {hu} Ő orvos.
 {tr} O doktor.
 Finština, maďarština a turečtina.
-Všechny tři věty znamenají „he is a doctor“
-nebo „she is a doctor“.
+Všechny tři věty znamenají „on je lékař“
+nebo „ona je lékařka“.
 Věta to neříká.
 
 <!-- S56 -->
@@ -444,19 +444,19 @@ na „he is a doctor, she is a nurse“.
 V roce 2018 začal ukazovat obě verze.
 
 <!-- S60 -->
-Myslí tedy mluvčí těchhle jazyků
-na pohlaví méně?
+Vedou tedy tyhle jazyky své mluvčí k tomu,
+aby na pohlaví mysleli méně?
 
 <!-- S61 -->
 Maďarština nemá slovo pro „on“ ani „ona“.
-Přesto Maďarsko v roce 2020 uzákonilo,
+Přesto maďarský parlament v roce 2020 odhlasoval,
 že pohlaví zapsané při narození
 už nejde změnit.
 
 <!-- S62 -->
 Jazyk může být rodově neutrální,
-aniž by taková byla i jeho společnost.
-A jazyk plný rodu
+aniž by taková byla společnost, která jím mluví.
+A i jazyk, který má rod na každém kroku,
 dokáže udělat místo něčemu novému.
 
 <!-- S63 -->
@@ -467,8 +467,8 @@ pro obojí.
 Celá desetiletí se neujalo.
 
 <!-- S64 -->
-Pak v roce 2012 použila dětská kniha
-hen pro svou hlavní postavu.
+Pak se v roce 2012 hen objevilo
+v dětské knize u hlavní postavy.
 A v roce 2015 se dostalo
 do seznamu slov Švédské akademie.
 Nikdo o něm nehlasoval.
@@ -492,8 +492,8 @@ A některé se neptají vůbec.
 
 <!-- S67 -->
 Tak tady je otázka pro tebe.
-Kdyby se tvoje mateřština dala
+Kdyby šlo tvoji mateřštinu
 navrhnout úplně od nuly,
-ponechat v ní gramatický rod,
-nebo ho úplně zrušit?
+zůstal by v ní gramatický rod,
+nebo by úplně zmizel?
 Napiš mi to do komentářů.

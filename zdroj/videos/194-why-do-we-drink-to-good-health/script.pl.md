@@ -1,6 +1,6 @@
 <!-- S01 -->
-Wznieście kieliszek w wielu krajach Europy,
-a słowo, które powiecie, znaczy „zdrowie”.
+Kiedy w wielu krajach Europy wznosicie kieliszek,
+słowo, które mówicie, znaczy „zdrowie”.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -25,7 +25,7 @@ Grecy mieszali wino z wodą
 w dużych czarach zwanych kraterami.
 I bóg mówi:
 dla rozsądnych ludzi
-mieszam tylko 3 czary.
+mieszam wino tylko w 3 czarach.
 
 <!-- S06 -->
 Pierwsza czara jest dla zdrowia.
@@ -46,7 +46,7 @@ A dziesiąta do szaleństwa.
 
 <!-- S09 -->
 Zauważcie, gdzie jest zdrowie.
-W samej pierwszej czarze.
+Już w pierwszej czarze.
 Dalej jest już tylko równia pochyła.
 
 <!-- S10 -->
@@ -58,7 +58,7 @@ siniaków i procesów sądowych.
 Ale zarys problemu
 był już widoczny.
 Zdrowia życzy się na samym początku.
-Kłopoty przychodzą razem ze wszystkim, co potem.
+Kłopoty przynosi wszystko, co następuje potem.
 
 <!-- S12 -->
 Skoro więc ludzie widzieli to od zawsze,
@@ -79,7 +79,7 @@ To powitanie.
 <!-- S15 -->
 W staroangielskim popularnym powitaniem
 było wes hāl.
-Bądź zdrów. Bądź cały.
+Bądź zdrów. Bądź w pełni sił.
 
 <!-- S16 -->
 W Beowulfie tak właśnie bohater
@@ -98,7 +98,7 @@ słowami, które znaczą: panie królu, bądź zdrów.
 Przez tłumacza
 król dowiaduje się, jak należy odpowiedzieć:
 drinc hail.
-Pij i bądź zdrów.
+Pij i bądź zdrowa.
 
 <!-- S19 -->
 A autor dodaje,
@@ -116,7 +116,7 @@ w jego serce wstąpił szatan.
 Ale powitanie przylgnęło do pucharu.
 Wes hāl zmieniło się w wassail.
 Życzenie zdrowia
-wypowiadane nad trunkiem.
+wypowiadane przy kielichu.
 
 <!-- S22 -->
 A w późnym średniowieczu
@@ -129,7 +129,7 @@ aqua vitae.
 Woda życia.
 
 <!-- S24 -->
-Ta nazwa wciąż stoi na półce.
+Tę nazwę wciąż widać na sklepowych półkach.
 Nazwa whisky pochodzi od gaelickiego określenia
 wody życia.
 Tak samo francuska eau-de-vie,
@@ -202,7 +202,7 @@ a stracicie własne.
 Nie był to popularny pogląd.
 Kto wtedy odmówił wypicia
 zdrowia króla,
-mógł łatwo zostać uznany za purytanina.
+mógł zostać uznany za purytanina.
 
 <!-- S36 -->
 Za to po drugiej stronie Atlantyku
@@ -211,7 +211,7 @@ I dostali okazję,
 by zamienić ten sprzeciw w prawo.
 
 <!-- S37 -->
-W 1639 roku Sąd Generalny
+W 1639 roku General Court
 kolonii Massachusetts Bay
 przyjrzał się zwyczajowi
 wzajemnego wznoszenia toastów.
@@ -235,7 +235,7 @@ przy własnym stole
 już w 1630 roku.
 
 <!-- S41 -->
-Kiedy przyszedł zakaz, zapisał, dlaczego.
+Kiedy wprowadzono zakaz, zapisał jego powody.
 Między innymi
 gospodarze musieli pić
 częściej, niż chcieli,
@@ -244,7 +244,7 @@ tylko po to, by odpowiedzieć na każdy toast.
 <!-- S42 -->
 A jednak, pisał,
 niektórzy, nawet ludzie pobożni,
-bardzo niechętnie rezygnowali
+bardzo nie chcieli rezygnować
 z tej próżnej ceremonii.
 
 <!-- S43 -->
@@ -255,7 +255,7 @@ Taką moc ma zwyczaj.
 
 <!-- S45 -->
 Po 6 latach, w 1645 roku,
-sąd to odwołał.
+General Court to odwołał.
 Zarządzenie przeciwko wzajemnemu
 wznoszeniu toastów
 niniejszym się uchyla.
@@ -272,7 +272,7 @@ Wystarczy, że jest nawykiem.
 
 <!-- S48 -->
 Ale Prynne i Winthrop
-mieli swoją granicę.
+mieli ograniczone możliwości.
 Widzieli, co robi pijaństwo.
 Nie mogli jednak zmierzyć,
 co alkohol robi
@@ -286,7 +286,7 @@ kiedy w końcu możemy to zmierzyć?
 W 1987 roku Międzynarodowa Agencja
 Badań nad Rakiem,
 część Światowej Organizacji Zdrowia,
-przeanalizowała dowody
+przeanalizowała dowody naukowe
 dotyczące napojów alkoholowych.
 
 <!-- S51 -->
@@ -313,10 +313,10 @@ Mówi, jak bardzo jesteśmy pewni,
 że w ogóle wywołuje raka.
 
 <!-- S55 -->
-Dlatego alkohol dzieli tę grupę
-z dymem tytoniowym,
-przetworzonym mięsem
-i promieniowaniem słonecznym.
+Dlatego alkohol jest w tej samej grupie
+co dym tytoniowy,
+przetworzone mięso
+i promieniowanie słoneczne.
 
 <!-- S56 -->
 Ta grupa nie stawia kieliszka wina
@@ -329,7 +329,7 @@ I nie jest to mały efekt
 w skali całej planety.
 Światowa Organizacja Zdrowia szacuje,
 że około 400 000 osób
-umiera na nowotwory wywołane alkoholem
+umiera na raka wywołanego alkoholem
 każdego roku.
 To mniej więcej 46 na godzinę.
 
@@ -345,8 +345,8 @@ Przez dziesięciolecia badania pokazywały,
 niż te, które nie piły wcale.
 
 <!-- S60 -->
-Duży haczyk tkwił w tym, kogo liczono
-jako niepijącego.
+Duży haczyk tkwił w tym, kogo zaliczano
+do niepijących.
 Wiele z tych osób przestało pić,
 bo już były chore.
 
@@ -354,8 +354,8 @@ bo już były chore.
 W 2023 roku przegląd
 107 badań
 obejmujących prawie 5 milionów osób
-uwzględnił byłych pijących
-oraz inne słabości tych badań.
+skorygował wyniki o wpływ osób, które przestały pić,
+oraz innych słabości tych badań.
 Korzyść z picia niewielkich ilości
 przestała być oczywista.
 
@@ -379,8 +379,8 @@ Istnieje bezpośredni związek
 między alkoholem a śmiertelnymi nowotworami.
 
 <!-- S65 -->
-Miał obowiązywać od maja 2026 roku.
-W 2025 roku rząd przesunął go
+Przepis miał obowiązywać od maja 2026 roku.
+W 2025 roku rząd przesunął ten termin
 na 2028 rok.
 Podany powód: niepewność dotycząca handlu.
 
@@ -400,7 +400,7 @@ A mimo to wciąż wznosimy kieliszki.
 Może dlatego, że toast
 nigdy tak naprawdę nie był twierdzeniem medycznym.
 W wielu językach
-słowo, które mówi się nad kieliszkiem,
+słowo, które mówi się przy kieliszku,
 to to samo słowo, które mówi się,
 kiedy ktoś kichnie.
 

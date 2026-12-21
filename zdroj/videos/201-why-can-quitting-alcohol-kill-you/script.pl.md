@@ -18,7 +18,7 @@ powinna unikać nagłego ograniczenia picia.
 
 <!-- S04 -->
 Czyli odstawienie trucizny może was zabić?
-I nie dotyczy to każdego narkotyku.
+I nie dotyczy to każdej substancji uzależniającej.
 Odstawienie heroiny to męka,
 ale samo w sobie rzadko zabija.
 
@@ -34,7 +34,7 @@ kiedy alkohol w nim był.
 
 <!-- S07 -->
 Alkohol jest depresantem.
-Nie w sensie smutku.
+Nie chodzi o to, że wpędza w smutek.
 Wycisza aktywność mózgu.
 
 <!-- S08 -->
@@ -88,13 +88,13 @@ To trwa kilka dni.
 To jest zespół odstawienny.
 Nie alkohol, który szkodzi na odchodnym,
 tylko przystosowanie samego mózgu,
-które działa dalej, choć nie ma już czego równoważyć.
+które działa dalej, choć nic już go nie równoważy.
 
 <!-- S16 -->
 Przebiega według przybliżonego harmonogramu.
 W ciągu 6–24 godzin
 od ostatniego drinka:
-drżenie rąk, poty, kołatanie serca,
+drżenie rąk, poty, przyspieszone bicie serca,
 lęk, nudności, problemy ze snem.
 
 <!-- S17 -->
@@ -162,7 +162,7 @@ którą widział na wybrzeżu Kentu.
 <!-- S27 -->
 Nadał jej nazwę.
 Delirium tremens.
-Drżące majaczenie.
+Majaczenie drżenne.
 Nazwa się przyjęła.
 
 <!-- S28 -->
@@ -176,8 +176,8 @@ tracono niemal każdego pacjenta.
 Inni podawali duże dawki opium,
 silnego środka uspokajającego.
 I Sutton zauważył,
-że wszystkie sukcesy
-przynosiła właśnie ta druga metoda.
+że skutkowała
+tylko ta druga metoda.
 
 <!-- S30 -->
 Znalazł leczenie, które działało.
@@ -201,7 +201,7 @@ Na taki eksperyment
 dziś nikt by nie pozwolił.
 
 <!-- S33 -->
-A ci mężczyźni byli byłymi morfinistami.
+A ci mężczyźni byli wcześniej uzależnieni od morfiny.
 Ludźmi, którzy już wiedzieli,
 jak to jest odstawić opioid.
 
@@ -223,7 +223,7 @@ Ale samo odstawienie rzadko zabija.
 <!-- S37 -->
 Na czym więc polega różnica?
 Chodzi o to, którą część mózgu
-narkotyk trzymał wyciszoną.
+dana substancja wyciszała.
 
 <!-- S38 -->
 Duża część objawów odstawienia heroiny
@@ -243,7 +243,7 @@ a alarm się włącza.
 Roztrzęsienie, lęk, fatalne samopoczucie.
 Ale włączony alarm
 zwykle nie przynosi drgawek
-ani majaczenia, jak odstawienie alkoholu.
+ani majaczenia typowych dla odstawienia alkoholu.
 
 <!-- S41 -->
 Alkohol działa na coś znacznie szerszego.
@@ -270,8 +270,8 @@ może wywołać napady drgawek,
 które mogą zagrażać życiu.
 
 <!-- S45 -->
-Heroina ma swoje własne niebezpieczeństwo.
-Tyle że działa ono w drugą stronę.
+Z heroiną też wiąże się ryzyko.
+Tyle że tu jest odwrotnie.
 Nie odstawienie.
 Powrót.
 
@@ -288,12 +288,12 @@ częściej umierali z przedawkowania
 niż inni mieszkańcy stanu.
 
 <!-- S48 -->
-Dawna dawka trafia w organizm,
+Ta sama dawka co kiedyś trafia do organizmu,
 który stracił tolerancję.
 
 <!-- S49 -->
 Dwie substancje, a tolerancja
-działa przeciwko wam w obie strony.
+w każdym przypadku szkodzi wam inaczej.
 Przy heroinie groźny jest powrót.
 Przy alkoholu – samo odstawienie.
 
@@ -314,7 +314,7 @@ przeciw objawom odstawienia, nawet w kroplówce.
 
 <!-- S52 -->
 Dziś już się tego nie zaleca.
-Ale ta logika nie była szalona.
+Ale nie było to pozbawione logiki.
 Chodziło o przywrócenie brakującego hamulca.
 
 <!-- S53 -->

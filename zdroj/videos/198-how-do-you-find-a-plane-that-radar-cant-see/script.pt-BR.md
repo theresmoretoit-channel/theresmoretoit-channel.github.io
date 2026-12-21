@@ -17,7 +17,7 @@ O segundo acertou.
 
 <!-- S05 -->
 O piloto se ejetou
-e foi resgatado em menos de 8 horas.
+e foi resgatado em até 8 horas.
 
 <!-- S06 -->
 Então, como você encontra um avião
@@ -35,7 +35,7 @@ disse assim, anos depois:
 Só aviões menos visíveis.”
 
 <!-- S09 -->
-Veja quanto menos.
+E quanto menos? Veja só.
 Um radar emite um pulso
 e escuta o eco.
 
@@ -66,7 +66,7 @@ detectaria aquele avião a 20.
 
 <!-- S15 -->
 Então a tecnologia furtiva não deixa um avião invisível.
-Ela compra distância.
+Ela permite ganhar distância.
 E distância é tempo.
 
 <!-- S16 -->
@@ -79,7 +79,7 @@ Primeiro, contra o que estamos lutando.
 Um avião furtivo faz duas coisas.
 
 <!-- S18 -->
-O formato dele joga a onda de radar
+O formato dele desvia a onda de radar
 para outras direções,
 como um espelho inclinado para outro lado.
 
@@ -171,7 +171,7 @@ quase certamente atrairia
 um míssil antirradiação.
 
 <!-- S34 -->
-Então quem fez a busca foi o radar de ondas longas.
+Então a detecção ficou com o radar de ondas longas.
 Quatro ou cinco ecos fracos,
 a uns 25 quilômetros.
 
@@ -223,7 +223,7 @@ sem precisar de tudo isso?
 Lembre do espelho inclinado.
 Um avião furtivo não engole
 a onda de radar.
-Ele a joga para outro lugar.
+Ele a desvia para outro lugar.
 
 <!-- S44 -->
 Então coloque um receptor em outro lugar.
@@ -232,8 +232,8 @@ Então coloque um receptor em outro lugar.
 Afaste o receptor
 do transmissor,
 e parte do eco
-que o avião jogou para o lado
-cai bem em cima dele.
+que o avião desviou para o lado
+chega direto ao receptor.
 
 <!-- S46 -->
 Isso se chama radar biestático.
@@ -252,7 +252,7 @@ ele projeta uma espécie de sombra de rádio.
 <!-- S49 -->
 Essa sombra depende só
 do contorno do avião.
-Não dos ângulos.
+Não da inclinação das superfícies.
 Não da pintura.
 
 <!-- S50 -->
@@ -344,7 +344,7 @@ a derrubar o F-117 em 1999.
 Não tinha como.
 O F-117 não tinha radar nenhum,
 e em missão mantinha todo o resto
-o mais silencioso possível.
+o mais calado possível.
 Não havia nada para escutar.
 
 <!-- S65 -->
@@ -365,18 +365,18 @@ E a própria voz do avião.
 <!-- S68 -->
 Quase todos eles conseguem dizer a você
 que tem alguma coisa ali.
-Mas transformar uma indicação vaga
-de “algo por ali” num acerto
+Mas passar de um vago
+“algo por ali” a um acerto
 é que é difícil.
 
 <!-- S69 -->
 A tecnologia furtiva nunca foi invisibilidade.
-É uma disputa de distância e tempo...
+É uma disputa em que contam distância e tempo...
 e naquela noite sobre a Sérvia,
 a 13 quilômetros, já estava perto o bastante.
 
 <!-- S70 -->
 Então, aqui vai uma pergunta para você.
-Se a tecnologia furtiva só compra distância e tempo,
+Se a tecnologia furtiva só permite ganhar distância e tempo,
 ela ainda vale o que custa?
 Conte para mim nos comentários.

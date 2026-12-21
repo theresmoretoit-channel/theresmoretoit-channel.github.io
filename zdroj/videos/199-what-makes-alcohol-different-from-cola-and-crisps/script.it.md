@@ -35,7 +35,7 @@ raccomandato dall'Organizzazione Mondiale della Sanità.
 Entro mezz'ora,
 la vostra glicemia sale di un terzo o più.
 Il pancreas risponde con l'insulina
-e circa due ore dopo averla bevuta,
+e circa due ore dopo la bibita,
 la glicemia torna al punto di partenza.
 
 <!-- S07 -->
@@ -61,7 +61,7 @@ con un picco circa tre o quattro ore dopo aver mangiato.
 La birra contiene circa 18 grammi
 di alcol.
 Il corpo non ha dove immagazzinarlo,
-quindi il fegato se ne occupa per primo.
+quindi il fegato se ne occupa per prima cosa.
 Smaltirne così tanto richiede all'incirca
 dalle due alle due ore e mezza.
 
@@ -75,13 +75,13 @@ Infine, la sigaretta.
 Il suo fumo contiene monossido di carbonio,
 che si lega all'emoglobina nel sangue
 molto più saldamente dell'ossigeno.
-Entro il mattino, se n'è andato quasi tutto.
+Entro il mattino, se n'è andata gran parte.
 
 <!-- S13 -->
 Zucchero. Sale. Grassi. Alcol. Fumo.
 Ognuno gestito da un sistema diverso.
 Ma occuparsi di qualcosa
-non è come annullarlo.
+non è come annullarne gli effetti.
 
 <!-- S14 -->
 Eppure, il fatto che ce la faccia
@@ -99,7 +99,7 @@ di acqua pulita e pasti equilibrati.
 <!-- S16 -->
 E l'alcol è più antico di qualsiasi birrificio.
 Circa 10 milioni di anni fa,
-i nostri antenati primati iniziarono a passare
+le scimmie da cui discendiamo iniziarono a passare
 più tempo a terra,
 dove la frutta caduta matura e fermenta.
 
@@ -168,7 +168,7 @@ E l'alcol stesso è una barriera.
 In un recente esperimento,
 batteri che causano intossicazioni alimentari
 si sono moltiplicati nella birra analcolica.
-Aggiungendo circa il 3 % di alcol,
+Con l'aggiunta di circa il 3 % di alcol,
 non l'hanno fatto.
 
 <!-- S28 -->
@@ -185,7 +185,7 @@ Nessuno di loro si ammalò gravemente.
 
 <!-- S30 -->
 Gli uomini avevano una razione giornaliera di birra,
-e il proprietario era convinto
+e il proprietario riteneva
 che non bevessero affatto acqua.
 
 <!-- S31 -->
@@ -221,7 +221,7 @@ al 12,5 %.
 Il tè diventò una bevanda di tutti i giorni.
 
 <!-- S37 -->
-E tè vuol dire acqua bollita.
+E il tè vuol dire acqua bollita.
 Un'economista studiò i decessi
 in 400 parrocchie inglesi.
 Dopo il taglio della tassa, la mortalità calò di più
@@ -287,21 +287,21 @@ Incidenti stradali. Violenza. Autolesionismo.
 
 <!-- S47 -->
 Questo tipo di danno
-può venire da una sola serata.
+può causarlo una sola serata.
 E non sempre ricade
 su chi stava bevendo.
 
 <!-- S48 -->
 E l'alcol può causare
 una grave dipendenza fisica,
-con un'astinenza che può essere pericolosa.
+con una sindrome d'astinenza che può essere pericolosa.
 La stessa cosa che vi rilassa
 può rendere difficile smettere.
 
 <!-- S49 -->
 La sigaretta è il caso opposto.
 Stasera non succede niente di drammatico.
-Il suo danno è lento, ma molto grave.
+Il danno arriva lentamente, ma è enorme.
 Circa la metà dei fumatori di lunga data
 finisce per morirne.
 Nessun livello di fumo è considerato sicuro.
@@ -336,7 +336,7 @@ di circa il 18 %.
 Fumare rende il cancro ai polmoni
 da 15 a 30 volte più probabile.
 Tumori diversi. Stesso gruppo.
-Non lo stesso pericolo.
+Il pericolo non è lo stesso.
 
 <!-- S53 -->
 Eppure, anche qui,

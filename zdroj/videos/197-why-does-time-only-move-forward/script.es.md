@@ -72,13 +72,13 @@ y el gas volvería a separarse.
 Nada en las ecuaciones lo prohíbe.
 
 <!-- S14 -->
-Así que, lo que haga ir el tiempo en una dirección,
+Así que lo que haga avanzar el tiempo en una dirección,
 argumentaba Loschmidt,
 no puede venir solo de esas leyes.
 
 <!-- S15 -->
 La respuesta obvia es que
-nadie puede invertir todas las moléculas.
+nadie puede invertir la velocidad de cada molécula.
 Pero es peor que eso.
 Aunque pudieras,
 tendrías que hacerlo a la perfección.
@@ -86,7 +86,7 @@ tendrías que hacerlo a la perfección.
 <!-- S16 -->
 En 1913, el matemático francés
 Émile Borel calculó
-con qué perfección.
+hasta qué punto tendría que ser perfecto.
 
 <!-- S17 -->
 Mueve un solo gramo de materia
@@ -94,16 +94,16 @@ un centímetro,
 en una estrella.
 
 <!-- S18 -->
-Su gravedad en la Tierra cambia
+La gravedad de ese gramo en la Tierra cambia
 en una cantidad absurdamente pequeña.
 Y aun así, en una millonésima de segundo,
-las moléculas de un frasco de aire aquí
+las moléculas del aire de un frasco, aquí,
 estarían siguiendo trayectorias distintas.
 
 <!-- S19 -->
-Así que invertir un gas no significa
-conocer cada molécula.
-Significa conocer también todo lo demás.
+Así que para invertir la evolución de un gas
+no basta con conocer cada molécula.
+Hay que conocer también todo lo demás.
 
 <!-- S20 -->
 Suena a causa perdida.
@@ -119,7 +119,7 @@ que se bambolea alrededor del campo.
 
 <!-- S22 -->
 Dales a todos un empujón a la vez
-y se bambolean al compás,
+y se bambolean todos al mismo compás,
 y eso produce una señal
 que puedes captar con una bobina.
 
@@ -129,7 +129,7 @@ en un campo ligeramente distinto,
 así que cada uno se bambolea
 a un ritmo ligeramente distinto.
 En una fracción de segundo
-pierden el compás,
+pierden ese compás común,
 y la señal se desvanece.
 
 <!-- S24 -->
@@ -147,7 +147,7 @@ los lentos quedándose atrás.
 
 <!-- S27 -->
 Ahora todos se dan la vuelta
-y corren de regreso a la misma velocidad.
+y cada uno corre de regreso a la velocidad que traía.
 Los rápidos tienen más camino que recorrer,
 pero son rápidos.
 Todos llegan a la línea de salida
@@ -161,7 +161,7 @@ Hahn lo llamó eco de espín.
 
 <!-- S29 -->
 Los ecos de espín se usan hoy constantemente.
-Muchas resonancias magnéticas de hospital
+Muchas resonancias magnéticas hospitalarias
 se basan en ellos.
 
 <!-- S30 -->
@@ -190,20 +190,20 @@ Y funcionó.
 La señal volvió.
 Pero no del todo.
 Y cuanto más esperaban
-antes de invertirlo,
+antes de invertir las fuerzas,
 menos señal volvía.
 
 <!-- S35 -->
 Lo mismo pasa con la gota de tinte.
-Nunca vuelve perfectamente,
+Nunca vuelve exactamente igual,
 porque mientras el cilindro gira,
-las moléculas del tinte también se dispersan un poco
+las moléculas del tinte también se mueven un poco
 por su cuenta, al azar.
 
 <!-- S36 -->
 Girar el cilindro hacia atrás
 deshace el estiramiento.
-No deshace la dispersión.
+No deshace ese movimiento al azar.
 
 <!-- S37 -->
 Puedes deshacer todo lo que
@@ -211,7 +211,7 @@ siga bajo tu control.
 
 <!-- S38 -->
 En cuanto parte de la información
-se escapa a algún sitio que no controlas,
+se escapa a algún sitio que no puedes controlar,
 esa parte la has perdido.
 
 <!-- S40 -->
@@ -230,8 +230,8 @@ tal como era antes.
 <!-- S42 -->
 Un solo fotón es más o menos lo más simple
 que puede ser un sistema.
-Pero fue una auténtica vuelta atrás
-de un cambio del que el método no sabía nada.
+Pero de verdad se deshizo un cambio
+del que el método no sabía nada.
 
 <!-- S43 -->
 Y en noviembre de 2026,
@@ -271,13 +271,13 @@ y luego aplica el procedimiento.
 Si funciona,
 algunos átomos salen
 más excitados de lo que entraron.
-Un decaimiento que se ha deshecho.
+Una pérdida de energía que se ha deshecho.
 
 <!-- S49 -->
 Es solo un experimento mental.
 Incluso en su ejemplo más optimista,
-más o menos un intento de cada
-un 1 seguido de 23 ceros
+de una cantidad de intentos
+con 23 ceros, más o menos uno
 superaría la comprobación.
 Los propios autores
 califican esas cifras de absurdas.
@@ -297,7 +297,7 @@ ya no bastan.
 Hacen falta muchas más,
 y los intentos que superan la comprobación
 se vuelven exponencialmente más escasos.
-Deshacer una milmillonésima de segundo
+Retroceder una milmillonésima de segundo
 requeriría alrededor de un millón de versiones.
 
 <!-- S53 -->
@@ -338,9 +338,9 @@ que los físicos daban por perfecta.
 Y en 1998,
 un experimento del CERN llamado CPLEAR
 puso a prueba directamente el propio tiempo.
-Que un kaón se convierta en su antipartícula
-y que la antipartícula vuelva a ser un kaón
-no ocurre exactamente al mismo ritmo.
+La conversión de un kaón en su antipartícula
+y la conversión inversa
+no ocurren exactamente al mismo ritmo.
 
 <!-- S59 -->
 La diferencia es
@@ -353,7 +353,7 @@ en partículas más pesadas.
 <!-- S60 -->
 Así que hay al menos un lugar
 donde las leyes de la física
-pueden distinguir entre adelante y atrás.
+pueden distinguir si el tiempo avanza o retrocede.
 
 <!-- S61 -->
 Y eso no explica nada
@@ -364,14 +364,14 @@ ni la luz que sale de tu pantalla.
 En ninguno de ellos intervienen kaones.
 Y en simulaciones por computadora, las moléculas
 que obedecen leyes perfectamente reversibles
-se siguen mezclando,
+se mezclan de todos modos,
 y a efectos prácticos
 nunca vuelven a separarse.
 
 <!-- S63 -->
 Así que la dirección que vemos en el tiempo
 no está escrita en las leyes.
-Lo que deja la pregunta de fondo.
+Y queda la pregunta de fondo.
 Si las leyes permiten ambas direcciones,
 ¿por qué solo vemos una?
 
@@ -379,10 +379,10 @@ Si las leyes permiten ambas direcciones,
 Para casi todo
 lo que llamamos irreversible,
 las ecuaciones permiten
-que ocurra hacia atrás.
+el proceso inverso.
 Lo que lo hace imposible
 es todo lo que ya
-se ha llevado información lejos.
+se ha llevado información consigo.
 
 <!-- S67 -->
 Parte de la luz que tu pantalla emitió
@@ -398,7 +398,7 @@ Rebotó en las paredes
 y se convirtió en un poco de calor.
 
 <!-- S69 -->
-Para dar marcha atrás aunque sea a ese segundo,
+Para hacer retroceder aunque sea ese segundo,
 tendrías que traerlo todo de vuelta a casa.
 
 <!-- S70 -->

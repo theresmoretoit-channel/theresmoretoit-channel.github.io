@@ -8,7 +8,7 @@ Obróć wewnętrznym cylindrem kilka razy,
 a kropla rozmaże się w cienką smużkę,
 potem we wstążkę,
 potem w bladą niebieską mgiełkę.
-Wygląda na dokładnie wymieszane.
+Wszystko wygląda na dokładnie wymieszane.
 
 <!-- S03 -->
 Teraz obróć cylindrem z powrotem
@@ -30,13 +30,13 @@ Czyli wymieszanie da się cofnąć.
 Przynajmniej w tym słoiku.
 I to rodzi niewygodne pytanie.
 Skoro możesz to zrobić tutaj,
-co cię powstrzymuje, żeby zrobić to wszędzie?
+co ci przeszkadza zrobić to wszędzie?
 
 <!-- S07 -->
 W jednym z wcześniejszych filmów sprawdzaliśmy,
 dlaczego upuszczone jajko się rozbija
 i nigdy samo nie skleja się z powrotem.
-Jest nieporównanie więcej sposobów,
+Jest nieporównanie więcej sposobów na to,
 żeby być rozbitym, niż żeby być całym.
 
 <!-- S08 -->
@@ -78,7 +78,7 @@ nie może to wynikać z samych tych praw.
 
 <!-- S15 -->
 Oczywista odpowiedź brzmi:
-nikt nie jest w stanie odwrócić każdej cząsteczki.
+nikt nie potrafi odwrócić ruchu każdej cząsteczki.
 Ale jest jeszcze gorzej.
 Nawet gdybyś potrafił,
 musiałbyś zrobić to idealnie.
@@ -86,7 +86,7 @@ musiałbyś zrobić to idealnie.
 <!-- S16 -->
 W 1913 roku francuski matematyk
 Émile Borel wyliczył,
-jak idealnie.
+jak idealnie trzeba by to zrobić.
 
 <!-- S17 -->
 Przesuń jeden gram materii
@@ -97,13 +97,13 @@ na jakiejś gwieździe.
 Jego grawitacja na Ziemi zmieni się
 o absurdalnie małą wartość.
 A mimo to w ciągu milionowej części sekundy
-cząsteczki w słoiku powietrza tutaj
+cząsteczki powietrza w słoiku tutaj
 poruszałyby się już po innych torach.
 
 <!-- S19 -->
-Odwrócenie gazu nie oznacza więc
-znajomości każdej cząsteczki.
-Oznacza znajomość także wszystkiego innego.
+Żeby więc odwrócić ruch gazu,
+nie wystarczy znać każdej cząsteczki.
+Trzeba znać także wszystko inne.
 
 <!-- S20 -->
 Brzmi beznadziejnie.
@@ -119,7 +119,7 @@ który chwieje się wokół kierunku pola.
 
 <!-- S22 -->
 Pchnij je wszystkie naraz,
-a będą się chwiać w jednym rytmie,
+a będą się chwiać we wspólnym rytmie,
 i to wytworzy sygnał,
 który wychwycisz cewką.
 
@@ -129,7 +129,7 @@ w nieco innym polu,
 więc każde chwieje się
 w nieco innym tempie.
 W ułamku sekundy
-wypadają z rytmu
+wypadają ze wspólnego rytmu
 i sygnał zanika.
 
 <!-- S24 -->
@@ -147,7 +147,7 @@ wolni zostają w tyle.
 
 <!-- S27 -->
 Teraz wszyscy zawracają
-i biegną z powrotem z tą samą prędkością.
+i każdy wraca tak samo szybko, jak biegł.
 Szybcy mają dalej do przebiegnięcia,
 ale są szybcy.
 Wszyscy docierają do linii startu
@@ -190,7 +190,7 @@ I to zadziałało.
 Sygnał wrócił.
 Ale nie w całości.
 I im dłużej czekali
-przed odwróceniem,
+przed odwróceniem sił,
 tym mniej go wracało.
 
 <!-- S35 -->
@@ -211,7 +211,7 @@ co wciąż masz pod kontrolą.
 
 <!-- S38 -->
 Gdy tylko część informacji
-wycieknie gdzieś, gdzie nie masz kontroli,
+wycieknie tam, gdzie nie możesz jej kontrolować,
 ta część jest dla ciebie stracona.
 
 <!-- S40 -->
@@ -221,7 +221,7 @@ do stanu sprzed zmiany,
 której ich metoda nigdy nie musiała znać.
 
 <!-- S41 -->
-Wystarczyło puścić
+Wystarczyło przeprowadzić
 tę samą nieznaną zmianę jeszcze raz,
 w sprytnej pętli.
 I foton wyszedł
@@ -257,7 +257,7 @@ Gdy obie wersje
 z powrotem się połączą, interferują.
 Potem przychodzi ostatni test
 i prawie każda próba go oblewa.
-Ale w tych rzadkich, które przejdą,
+Ale w tych rzadkich próbach, które go przejdą,
 pudełko zachowuje się tak, jakby
 czas w jego wnętrzu płynął wstecz.
 
@@ -271,13 +271,13 @@ a potem uruchom całą procedurę.
 Jeśli to zadziała,
 niektóre atomy wyjdą
 bardziej wzbudzone, niż weszły.
-Rozpad, który został cofnięty.
+Emisja, która została cofnięta.
 
 <!-- S49 -->
 To tylko eksperyment myślowy.
 Nawet w ich najbardziej optymistycznym przykładzie
-mniej więcej jedna próba na
-jedynkę z 23 zerami
+mniej więcej jedna próba
+z liczby prób, która ma 23 zera,
 przeszłaby test.
 Sami autorzy
 nazywają takie liczby absurdalnymi.
@@ -337,7 +337,7 @@ którą fizycy uważali za doskonałą.
 <!-- S58 -->
 A w 1998 roku
 eksperyment CPLEAR w CERN-ie
-sprawdził bezpośrednio sam czas.
+zbadał bezpośrednio sam czas.
 Przemiana kaonu w jego antycząstkę
 i przemiana antycząstki z powrotem
 nie zachodzą dokładnie tak samo często.
@@ -347,13 +347,13 @@ Różnica wynosi
 mniej niż jeden procent.
 W 2012 roku
 inny eksperyment w Kalifornii
-znalazł ten sam rodzaj asymetrii
+wykrył ten sam rodzaj asymetrii
 u cięższych cząstek.
 
 <!-- S60 -->
 Istnieje więc co najmniej jedno miejsce,
-w którym prawa fizyki
-potrafią odróżnić przód od tyłu.
+w którym prawa fizyki odróżniają
+bieg czasu naprzód od biegu wstecz.
 
 <!-- S61 -->
 I nie wyjaśnia to niczego
@@ -380,9 +380,9 @@ W przypadku niemal wszystkiego,
 co nazywamy nieodwracalnym,
 równania pozwalają,
 żeby biegło to wstecz.
-Niemożliwym czyni to
-wszystko, co już zdążyło
-wynieść informację gdzie indziej.
+A niemożliwe jest to
+przez wszystko, co już zdążyło
+wynieść informację na zewnątrz.
 
 <!-- S67 -->
 Część światła, które twój ekran wysłał
@@ -402,7 +402,7 @@ i zamieniła w odrobinę ciepła.
 musiałbyś sprowadzić to wszystko z powrotem.
 
 <!-- S70 -->
-Właśnie tego by to wymagało.
+Właśnie tego by trzeba.
 Żadnego nowego prawa fizyki.
 Po prostu wszystkiego.
 Z powrotem.

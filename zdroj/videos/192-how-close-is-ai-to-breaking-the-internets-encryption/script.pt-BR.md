@@ -10,8 +10,8 @@ Elon Musk respondeu:
 “Ouvi isso de algumas pessoas.”
 Um cientista da computação conhecido escreveu
 que estava “praticamente certo”
-de que os laboratórios estavam sentados em bombas
-para a criptografia.
+de que os laboratórios tinham nas mãos
+descobertas bombásticas para a criptografia.
 
 <!-- S03 -->
 Então, em 2 de dezembro,
@@ -24,7 +24,7 @@ usada atualmente.
 
 <!-- S04 -->
 Que criptografia?
-Eles não disseram.
+Não disseram.
 
 <!-- S05 -->
 Então, quão perto a IA está
@@ -38,8 +38,8 @@ caiu um recorde público.
 Um pesquisador usando o Claude,
 o modelo de IA da Anthropic,
 nos computadores da Anthropic,
-quebrou o maior número RSA
-já quebrado em público.
+fatorou o maior número RSA
+já fatorado publicamente.
 
 <!-- S08 -->
 Para entender o que esse recorde significa,
@@ -67,8 +67,8 @@ Por que precisam ser primos?
 Um primo não pode ser decomposto
 em números menores multiplicados entre si.
 Então o produto de dois primos grandes
-só se desmonta de um jeito:
-de volta nesses mesmos dois.
+só pode ser decomposto de um jeito:
+nesses mesmos dois primos.
 Não existe nenhum fator pequeno para achar primeiro.
 
 <!-- S11c -->
@@ -82,7 +82,7 @@ no universo inteiro.
 Esse é todo o truque.
 O número grande é público.
 Os dois primos continuam secretos.
-Quem os conhece pode assinar como você
+Quem os conhece pode assinar em seu nome
 e ler o que foi enviado para você.
 
 <!-- S13 -->
@@ -94,25 +94,25 @@ que os sites usam para provar quem são.
 
 <!-- S14 -->
 Então o jeito mais direto de quebrar o RSA
-é fatorar esse número público
-de volta nos seus dois primos.
+é decompor esse número público
+nos seus dois fatores primos.
 É disso que tratam os recordes.
 
 <!-- S15 -->
 As pessoas tentam isso
 há quase cinquenta anos.
 E existe um placar que vai sendo atualizado:
-uma lista de números públicos de desafio,
+uma lista de números publicados como desafio,
 cada um maior que o anterior.
 
 <!-- S16 -->
 Em fevereiro de 2020,
 uma equipe de seis pesquisadores
 fatorou um número de 829 bits.
-Isso exigiu o equivalente
-a um único núcleo de processador
-rodando por 2.700 anos,
-distribuído entre muitas máquinas.
+Um único núcleo de processador
+levaria 2.700 anos para fazer isso,
+mas o trabalho foi dividido
+entre muitas máquinas.
 
 <!-- S17 -->
 Depois, nada.
@@ -145,7 +145,7 @@ parece óbvio para onde isso está indo.
 Mas veja o que a IA realmente fez.
 
 <!-- S23 -->
-Os dois recordes usaram o mesmo método:
+Os dois recordes foram batidos com o mesmo método:
 o crivo geral do corpo de números.
 É o melhor jeito que se conhece
 de fatorar um número grande,
@@ -186,7 +186,7 @@ e quebraram um recorde de seis anos.
 <!-- S29 -->
 Mas é o mesmo método antigo,
 rodando mais rápido.
-E a velocidade bate num muro.
+E rodar mais rápido acaba batendo num muro.
 
 <!-- S30 -->
 Cada bit a mais
@@ -229,18 +229,18 @@ O primeiro são as chaves antigas.
 Weis escreveu que o trabalho dele mostra
 que chaves de 1024 bits agora estão ao alcance
 de muitas organizações
-com frotas de chips gráficos
-do tamanho de um data center.
+que têm tantos chips gráficos
+quanto um data center inteiro.
 
 <!-- S38 -->
 Essas chaves foram aposentadas há anos.
-Mas aposentadas não quer dizer que sumiram.
+Mas, mesmo aposentadas, elas não sumiram.
 Alguns aparelhos e sistemas antigos
 ainda usam essas chaves,
 e nem sempre dá para atualizá-los.
 
 <!-- S38b -->
-Se você mesmo ainda usa uma chave de 1024 bits,
+Se você também ainda usa uma chave de 1024 bits,
 por exemplo, uma chave SSH antiga para fazer login,
 agora é uma boa hora para trocá-la.
 
@@ -251,29 +251,29 @@ que agentes de IA tinham encontrado novas formas
 de atacar justamente essas chaves.
 
 <!-- S40 -->
-Um atacava o jeito como o RSA assina,
+Uma atacava o jeito como o RSA assina,
 sem nem precisar fatorar o número.
 No papel, deixava a falsificação de uma assinatura
 cerca de 1.600 vezes mais barata,
 em uma situação específica.
 Rodando de verdade, num teste conhecido,
-reduziu o trabalho
-a menos de um terço.
+deixou o trabalho
+cerca de três vezes e meia menor.
 
 <!-- S41 -->
-O outro atacava, sim, os números.
+A outra atacava, sim, os números.
 Se você já está fatorando
 muitas chaves desse tamanho,
-cada chave a mais sairia
-umas 30 vezes mais barata.
+fatorar cada chave a mais sairia
+umas 30 vezes mais barato.
 De novo, só no papel.
 
 <!-- S42 -->
-Nenhum dos dois afeta chaves de 2048 bits.
+Nenhuma das duas afeta chaves de 2048 bits.
 Mas repare no que mudou.
 Desta vez, a IA não só
 fez um método antigo rodar mais rápido.
-Ela chegou a uma matemática melhor.
+Ela encontrou um caminho matemático melhor.
 Pelo menos no papel.
 
 <!-- S43 -->
@@ -327,7 +327,7 @@ porque alguém teve uma ideia melhor.
 Então “quão perto”
 não dá para medir de verdade em bits.
 Um método melhor
-não está um pouco mais perto nem um pouco mais longe.
+não está nem um bit mais perto nem um bit mais longe.
 Ou ele existe,
 ou não existe.
 
@@ -337,8 +337,8 @@ E é aqui que o boato volta.
 <!-- S54 -->
 O cientista que disse
 “praticamente certo”
-acrescentou depois que as partes de que tinha certeza
-ficavam bem longe de um jeito rápido
+acrescentou depois que aquilo de que tinha certeza
+ficava bem longe de ser um jeito rápido
 de fatorar números grandes.
 Um boato, escreveu ele,
 é um boato é um boato.
@@ -379,16 +379,16 @@ que não compartilham as mesmas fraquezas”.
 <!-- S58b -->
 Eles não disseram
 qual criptografia foi afetada.
-E não vão publicar como fizeram.
+E não vão divulgar como fizeram isso.
 
 <!-- S59 -->
 Disseram mais uma coisa.
 As duas empresas estão antecipando
 a migração dos próprios sistemas
 para a criptografia pós-quântica,
-feita para resistir aos futuros computadores quânticos,
-de daqui a vários anos
-para o primeiro semestre de 2027.
+feita para resistir aos futuros computadores quânticos.
+Em vez de daqui a vários anos,
+a migração deve ocorrer no primeiro semestre de 2027.
 
 <!-- S59b -->
 E onde entram os computadores quânticos?
@@ -400,7 +400,7 @@ e ninguém construiu um grande o bastante ainda.
 <!-- S59c -->
 Criptografia pós-quântica quer dizer fechaduras novas,
 construídas sobre outra matemática,
-que nenhum método conhecido consegue abrir rápido,
+que nenhum método conhecido consegue arrombar rápido,
 em nenhum tipo de computador.
 
 <!-- S60 -->
@@ -414,7 +414,7 @@ de quebrar a criptografia da internet?
 
 <!-- S64 -->
 Na força bruta,
-impossivelmente longe.
+a uma distância impossível de vencer.
 Com uma ideia nova,
 ninguém fora dos laboratórios sabe.
 

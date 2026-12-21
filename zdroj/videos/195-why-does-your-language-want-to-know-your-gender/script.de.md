@@ -27,8 +27,8 @@ Dieselben Wörter für Mann und Frau.
 Dem Französischen ist es nicht egal ... aber vor allem auf dem Papier.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Geschrieben bekommt die Frau ein zusätzliches e.
-Ausgesprochen hörst du keinen Unterschied.
+Schriftlich bekommt die weibliche Form ein e mehr.
+Beim Sprechen hörst du keinen Unterschied.
 
 <!-- S06 -->
 Allerdings nicht bei jedem Wort.
@@ -62,7 +62,7 @@ haben keine eigenen Wörter für er und sie.
 Das ist eine Stichprobe, keine Vollerhebung.
 Aber das Muster ist eindeutig.
 Getrennte Wörter für er und sie
-sind nicht der menschliche Normalfall.
+sind in den Sprachen der Welt nicht die Regel.
 Sondern eine Gewohnheit mancher Sprachen.
 
 <!-- S11 -->
@@ -92,7 +92,7 @@ Im Tschechischen ist es genauso:
 
 <!-- S15 -->
 Zweitens: Pronomen.
-Manche Sprachen trennen er von sie,
+Manche Sprachen unterscheiden zwischen er und sie,
 auch wenn ihre Substantive gar kein Genus haben.
 Englisch ist eine davon.
 
@@ -110,7 +110,7 @@ aber sie sind nicht dasselbe.
 „Unterscheidet deine Sprache Geschlechter?“
 ist also die falsche Frage.
 Die bessere lautet:
-Wo bringt sie es unter?
+Wo steckt sie das Geschlecht hin?
 
 <!-- S18 -->
 Fangen wir mit Englisch an.
@@ -118,33 +118,33 @@ Seine Grammatik fragt nach dem Geschlecht
 nur an einer Stelle:
 he und she.
 „I“, „you“, „we“ und „they“ ist es egal.
-Adjektiven auch nicht. Verben auch nicht.
+Adjektiven auch. Verben auch.
 
 <!-- S19 -->
 Ein paar Substantive gibt es auch,
 wie actor und actress.
 Aber die Grammatik fragt nur,
-wenn du über eine Person sprichst,
-die nicht du selbst bist
-und nicht die, mit der du redest.
+wenn du über eine einzelne Person sprichst,
+aber nicht über dich
+und auch nicht über dein Gegenüber.
 
 <!-- S20 -->
-Für jemanden, der keins von beidem ist,
+Für eine Person, die weder Mann noch Frau ist,
 muss das Englische also nur ein Wort ändern.
 Und so eins hatte es schon.
 
 <!-- S21 -->
 „Someone left their umbrella.“
 Das nennt man Singular-they.
-Das Oxford English Dictionary führt es
-auf ein Gedicht von etwa 1375 zurück.
+Das Oxford English Dictionary belegt es
+schon mit einem Gedicht von etwa 1375.
 
 <!-- S22 -->
 2019 hat Merriam-Webster
 eine neue Bedeutung aufgenommen:
 „they“ für eine einzelne Person,
 deren Geschlechtsidentität nichtbinär ist.
-Der Preis ist klein.
+Der Preis ist gering.
 Du sagst „they are“, nicht „they is“.
 
 <!-- S23 -->
@@ -195,10 +195,10 @@ diese Aufgabe übernehmen soll.
 <!-- S30 -->
 Das Deutsche zeigt das Geschlecht woanders:
 in den Substantiven.
-„I'm tired“ verrät nichts.
+„I'm tired“ verrät auf Deutsch nichts.
 „I'm a teacher“ schon.
 {de} Ich bin Lehrer.
-{de} Ich bin Lehrerin.
+{de-f} Ich bin Lehrerin.
 
 <!-- S31 -->
 Und im Plural
@@ -254,8 +254,8 @@ ist erst etwa hundert Jahre alt.
 
 <!-- S39 -->
 Davor stand ein Zeichen für alle.
-Dann brauchten Übersetzer europäischer Bücher
-eine Möglichkeit, „sie“ zu schreiben.
+Dann übersetzten Schriftsteller europäische Bücher
+und brauchten eine Möglichkeit, „sie“ zu schreiben.
 Um 1917 lieferte der Dichter Liu Bannong,
 so heißt es, die Lösung:
 das Zeichen für „er“,
@@ -290,8 +290,8 @@ Auf Tschechisch: viermal.
 
 <!-- S44 -->
 Und es ist nicht nur die Vergangenheit.
-Sogar „ich bin müde“, ganz im Präsens,
-braucht eine Endung, die das Geschlecht verrät.
+Sogar „ich bin müde“, jetzt gerade,
+braucht im Tschechischen eine Geschlechtsendung.
 
 <!-- S45 -->
 Was sagt also eine nichtbinäre Person auf Tschechisch?
@@ -337,7 +337,7 @@ und jeder Satz über dich selbst
 ist eine kleine Entscheidung.
 
 <!-- S47b -->
-Und hier ist ein Sprecher, der wirklich keins von beidem ist.
+Und dieser Sprecher hier ist wirklich weder Mann noch Frau.
 Frag ein KI-Programm etwas auf Tschechisch.
 Wenn es einen Fehler zugibt,
 muss es wählen:
@@ -362,8 +362,8 @@ Das Polnische hat dasselbe Problem,
 und eine Antwort kam aus der Science-Fiction.
 2004 schrieb Jacek Dukaj einen Roman
 über Wesen, die ihre Körper hinter sich gelassen hatten,
-und gab ihnen Verbformen, die keins von beidem sind.
-Manche nichtbinären Menschen in Polen nutzen sie heute.
+und gab ihnen Verbformen, weder männlich noch weiblich.
+Manche nichtbinären Menschen aus Polen nutzen sie heute.
 
 <!-- S49 -->
 Das Hebräische stellt die Frage
@@ -371,30 +371,30 @@ dort, wo Englisch es nie tun würde:
 im Wort „du“.
 
 <!-- S50 -->
-Zu einem Mann heißt „du“ atá.
-Zu einer Frau heißt es at.
+Sprichst du mit einem Mann, ist „du“ atá.
+Bei einer Frau ist es at.
 Und auch das Präsens ändert sich.
-„You write“ heißt zu einem Mann kotev
-und zu einer Frau kotevet.
-Sogar „I write“ hat zwei Formen.
+„Du schreibst“ ist bei einem Mann kotev
+und bei einer Frau kotevet.
+Sogar „ich schreibe“ hat zwei Formen.
 
 <!-- S51 -->
 Auf Hebräisch kannst du also
-zu einer fremden Person nicht „you write“ sagen,
+zu einer fremden Person nicht „du schreibst“ sagen,
 ohne zu raten, ob es ein Mann
 oder eine Frau ist.
 
 <!-- S52 -->
 Das ist selten.
 In derselben Studie
-haben nur 20
+unterscheiden nur 20
 der 378 Sprachen
-ein Geschlecht in den Wörtern für „ich“ oder „du“.
+bei „ich“ oder „du“ nach Geschlecht.
 
 <!-- S53 -->
 Nichtbinäre Hebräischsprachige
 haben einen ganzen dritten Satz an Endungen vorgeschlagen.
-Das ist nicht ein neues Wort.
+Das ist nicht bloß ein neues Wort.
 Das ist eine neue Spalte
 in jeder Tabelle der Grammatik.
 
@@ -407,20 +407,20 @@ die überhaupt nie fragen.
 {hu} Ő orvos.
 {tr} O doktor.
 Finnisch, Ungarisch und Türkisch.
-Alle drei heißen „he is a doctor“
-oder „she is a doctor“.
+Alle drei heißen „er ist Arzt“
+oder „sie ist Ärztin“.
 Der Satz verrät es nicht.
 
 <!-- S56 -->
 Kein neues Pronomen, keine Reform,
 keine besondere Endung.
-Für eine nichtbinäre Person
-erzwingt die Grammatik keine Wahl.
+Eine nichtbinäre Person
+zwingt die Grammatik zu keiner Wahl.
 
 <!-- S57 -->
 Das Finnische hat noch eine Überraschung.
 In der Alltagssprache
-sagt man zu einer Person oft nicht hän.
+benutzt man für eine Person oft nicht hän.
 Man sagt „se“,
 das gewöhnliche Wort für „es“.
 Hän ist das standardsprachliche Wort,
@@ -428,7 +428,7 @@ das du in geschriebenen Texten findest
 und in förmlicher Rede.
 
 <!-- S58 -->
-Einen Menschen im Tschechischen „es“ zu nennen,
+Im Tschechischen von jemandem als „es“ zu sprechen,
 klänge seltsam, sogar beleidigend.
 Im gesprochenen Finnisch ist es ganz normal.
 Ein Wort, das in einer Sprache
@@ -444,12 +444,12 @@ aus dem türkischen „o bir doktor, o bir hemşire“
 2018 begann er, beide Varianten anzuzeigen.
 
 <!-- S60 -->
-Denken also Menschen, die diese Sprachen sprechen,
-weniger über Geschlecht nach?
+Bringen diese Sprachen Menschen also dazu,
+weniger über Geschlecht nachzudenken?
 
 <!-- S61 -->
 Das Ungarische hat kein Wort für er oder sie.
-Trotzdem beschloss das ungarische Parlament 2020,
+Trotzdem stimmte das ungarische Parlament 2020 dafür,
 dass das bei der Geburt eingetragene Geschlecht
 nicht mehr geändert werden kann.
 

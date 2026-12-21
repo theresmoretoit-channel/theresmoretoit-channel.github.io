@@ -1,6 +1,6 @@
 <!-- S01 -->
-Levez votre verre dans une bonne partie de l'Europe,
-et le mot que vous dites veut dire santé.
+Dans une bonne partie de l'Europe, quand vous trinquez,
+le mot que vous dites veut dire santé.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -55,14 +55,14 @@ Il plaisantait sur les bagarres,
 les bleus et les procès.
 
 <!-- S11 -->
-Mais la forme du problème
-était déjà là.
+Mais le problème
+se dessinait déjà.
 La santé, c'est ce qu'on souhaite en premier.
 Les ennuis arrivent avec tout le reste.
 
 <!-- S12 -->
 Alors si on l'a toujours vu,
-pourquoi est-ce qu'on boit encore
+pourquoi est-ce qu'on trinque encore
 à la santé ?
 
 <!-- S13 -->
@@ -71,7 +71,7 @@ n'est même pas né avec la boisson.
 
 <!-- S14 -->
 Dans l'Iliade, Ulysse remplit une coupe
-et boit à Achille.
+et porte un toast à Achille.
 Mais il dit simplement :
 salut, Achille.
 Une salutation.
@@ -79,7 +79,7 @@ Une salutation.
 <!-- S15 -->
 En vieil anglais, une salutation courante
 était wes hāl.
-Porte-toi bien. Sois entier.
+Porte-toi bien. Reste sain et sauf.
 
 <!-- S16 -->
 Dans Beowulf, c'est ainsi que le héros
@@ -113,7 +113,7 @@ raconte la chronique,
 Satan entra dans son cœur.
 
 <!-- S21 -->
-Mais la salutation est restée attachée à la coupe.
+Mais la salutation est restée liée à la coupe.
 Wes hāl est devenu wassail.
 Un vœu de santé,
 prononcé autour d'un verre.
@@ -130,8 +130,8 @@ L'eau de vie.
 
 <!-- S24 -->
 Ce nom est toujours dans les rayons.
-Whisky vient du gaélique
-pour « eau de vie ».
+Whisky vient d'une expression gaélique
+qui signifie «eau de vie».
 Tout comme l'eau-de-vie française,
 l'okowita polonaise
 et l'aquavit scandinave.
@@ -147,7 +147,7 @@ et de faire retrouver la jeunesse perdue.
 Un autre texte de la même tradition
 promettait encore plus.
 Utilisez-la correctement, disait-il,
-et vous ne mourrez de rien d'autre
+et vous ne mourrez
 que de mort naturelle.
 
 <!-- S27 -->
@@ -173,7 +173,7 @@ nommé William Prynne
 a publié un livre
 au titre sans détour.
 Santés : maladie.
-À son époque, « une santé », c'était un toast.
+À son époque, «une santé», c'était un toast.
 
 <!-- S31 -->
 Son sous-titre affirme que boire des santés
@@ -195,7 +195,7 @@ Il parle d'hommes qui,
 ont fini par boire la leur.
 
 <!-- S34 -->
-Buvez à la santé d'assez de gens,
+Buvez assez souvent à la santé des autres,
 et vous perdez la vôtre.
 
 <!-- S35 -->
@@ -214,7 +214,7 @@ de faire de l'objection une loi.
 En 1639, la Cour générale
 de la baie du Massachusetts
 s'est penchée sur l'habitude
-de boire à la santé les uns des autres.
+de se porter mutuellement des toasts.
 
 <!-- S38 -->
 Elle l'a qualifiée de simple cérémonie inutile,
@@ -223,7 +223,7 @@ de boire des santés.
 
 <!-- S39 -->
 Elle a donc été interdite.
-Personne ne devait plus boire à la santé de personne.
+Il était interdit de porter un toast à quiconque.
 L'amende était de 12 pence.
 Les nouveaux venus avaient une semaine de grâce
 pour apprendre la règle.
@@ -244,7 +244,7 @@ rien que pour répondre à chaque toast.
 <!-- S42 -->
 Et pourtant, écrivait-il,
 certains, même parmi les gens pieux,
-avaient beaucoup de mal à renoncer
+étaient très réticents à renoncer
 à cette vaine cérémonie.
 
 <!-- S43 -->
@@ -255,9 +255,9 @@ Tant peut la coutume.
 
 <!-- S45 -->
 6 ans plus tard, en 1645,
-la cour est revenue dessus.
-L'ordonnance interdisant de boire
-à la santé les uns des autres
+la Cour est revenue dessus.
+L'ordonnance interdisant de se porter
+mutuellement des toasts
 est par la présente abrogée.
 
 <!-- S46 -->
@@ -272,7 +272,7 @@ Il lui suffit d'être une habitude.
 
 <!-- S48 -->
 Mais Prynne et Winthrop
-avaient une limite.
+avaient leurs limites.
 Ils voyaient bien les effets de l'ivresse.
 Ce qu'ils ne pouvaient pas mesurer,
 c'était l'effet de l'alcool
@@ -294,17 +294,17 @@ Et il les a classées dans le groupe 1.
 Cancérogènes pour l'homme.
 
 <!-- S52 -->
-Aujourd'hui, l'alcool est solidement lié
-à 7 types de cancer.
+Aujourd'hui, le lien est bien établi
+entre l'alcool et 7 types de cancer.
 La bouche. La gorge. Le larynx.
 L'œsophage. Le foie.
 Le côlon et le rectum. Et le sein.
-Comment il s'y prend,
+Comment l'alcool s'y prend,
 on l'explique dans notre vidéo
 sur ce que fait votre corps de l'alcool.
 
 <!-- S53 -->
-Bon, « groupe 1 », ça a l'air dramatique,
+Bon, «groupe 1», ça a l'air dramatique,
 et c'est souvent mal compris.
 
 <!-- S54 -->
@@ -313,8 +313,8 @@ et c'est souvent mal compris.
 qu'elle cause bel et bien un cancer.
 
 <!-- S55 -->
-C'est pour ça que l'alcool partage ce groupe
-avec la fumée de tabac,
+C'est pour ça que l'alcool est dans le même groupe
+que la fumée de tabac,
 la viande transformée
 et le rayonnement solaire.
 
@@ -326,7 +326,7 @@ ne fait plus de doute.
 
 <!-- S57 -->
 Et à l'échelle de la planète,
-ce n'est pas un petit effet.
+l'effet est loin d'être négligeable.
 L'Organisation mondiale de la santé estime
 qu'environ 400 000 personnes
 meurent de cancers causés par l'alcool
@@ -339,14 +339,14 @@ qui était censé être
 bon pour le cœur ?
 
 <!-- S59 -->
-Pendant des décennies, des études ont remarqué
+Pendant des décennies, des études ont observé
 que les buveurs modérés
 avaient tendance à vivre un peu plus longtemps
 que les gens qui ne buvaient pas du tout.
 
 <!-- S60 -->
-Un gros piège tenait à qui comptait
-comme non-buveur.
+Un gros piège, c'était la définition
+des non-buveurs.
 Beaucoup avaient arrêté
 parce qu'ils étaient déjà malades.
 
@@ -380,8 +380,8 @@ entre l'alcool et les cancers mortels.
 
 <!-- S65 -->
 Elle devait entrer en vigueur en mai 2026.
-En 2025, le gouvernement l'a repoussée
-à 2028.
+En 2025, le gouvernement a reporté
+son application à 2028.
 Raison invoquée : l'incertitude commerciale.
 
 <!-- S66 -->

@@ -11,8 +11,8 @@ pak do slabého modrého oparu.
 Vypadá to dokonale promíchané.
 
 <!-- S03 -->
-Teď otoč válcem zpátky,
-stejněkrát.
+Teď otoč válcem zpátky
+o stejný počet otáček.
 
 <!-- S04 -->
 A opar se zase stáhne
@@ -26,7 +26,7 @@ poprvé popsaný v roce 1960
 a dodnes předváděný na přednáškách z fyziky.
 
 <!-- S06 -->
-Promíchání se tedy dá vrátit.
+Promíchání se tedy dá zvrátit.
 Aspoň v téhle sklenici.
 A to vede k nepříjemné otázce.
 Když to jde tady,
@@ -36,8 +36,8 @@ co ti brání udělat to všude?
 V jednom dřívějším videu jsme se ptali,
 proč se upuštěné vejce rozbije
 a nikdy se zase neposkládá.
-Způsobů, jak být rozbitý, je nesmírně víc
-než způsobů, jak být celý.
+Způsobů, jak být rozbité, je nesmírně víc
+než způsobů, jak být celé.
 
 <!-- S08 -->
 Tentokrát se ptáme
@@ -78,7 +78,7 @@ nemůže to pocházet jen z těch zákonů.
 
 <!-- S15 -->
 Nabízí se odpověď, že
-nikdo nedokáže obrátit každou molekulu.
+nikdo nedokáže obrátit pohyb každé molekuly.
 Jenže je to horší.
 I kdybys to dokázal,
 musel bys to udělat dokonale.
@@ -94,16 +94,16 @@ o jeden centimetr,
 na nějaké hvězdě.
 
 <!-- S18 -->
-Jeho gravitace na Zemi se změní
+Gravitace se tím tady na Zemi změní
 o směšně nepatrnou hodnotu.
 A přesto by se do miliontiny sekundy
-molekuly ve sklenici vzduchu tady
+molekuly vzduchu ve sklenici
 pohybovaly po jiných drahách.
 
 <!-- S19 -->
-Obrátit plyn tedy neznamená
+K obrácení plynu tedy nestačí
 znát každou molekulu.
-Znamená to znát i všechno ostatní.
+Musíš znát i všechno ostatní.
 
 <!-- S20 -->
 Zní to beznadějně.
@@ -119,8 +119,8 @@ která se kolébá kolem směru pole.
 
 <!-- S22 -->
 Postrč je všechny naráz
-a budou se kolébat v rytmu,
-a to vyrobí signál,
+a budou se kolébat ve stejném taktu,
+a tím vznikne signál,
 který zachytíš cívkou.
 
 <!-- S23 -->
@@ -129,7 +129,7 @@ v trochu jiném poli,
 takže se každé kolébá
 trochu jinou rychlostí.
 Během zlomku sekundy
-se rozejdou z rytmu
+vypadnou ze společného taktu
 a signál vyhasne.
 
 <!-- S24 -->
@@ -142,12 +142,12 @@ druhý puls rádiových vln.
 <!-- S26 -->
 Představ si běžce na dráze,
 všichni vybíhají z jedné čáry,
-rychlí se vzdalují dopředu,
+rychlí získávají náskok,
 pomalí zaostávají.
 
 <!-- S27 -->
 Teď se všichni otočí
-a běží zpátky stejnou rychlostí.
+a běží zpátky, každý svou rychlostí.
 Rychlí to mají dál,
 ale jsou rychlí.
 Na startovní čáru doběhnou všichni
@@ -161,15 +161,15 @@ Hahn tomu říkal spinové echo.
 
 <!-- S29 -->
 Spinová echa se dnes používají neustále.
-Stojí na nich mnoho snímků
-z magnetické rezonance v nemocnicích.
+V nemocnicích na nich stojí mnoho
+vyšetření magnetickou rezonancí.
 
 <!-- S30 -->
-Jenže Hahnův trik vracel
+Jenže Hahnův trik zvrátil
 jen jeden druh nepořádku.
 Jádra se navíc navzájem
 přitahují a odpuzují,
-a to echo vrátit nedokázalo.
+a to už echo zvrátit nedokázalo.
 
 <!-- S31 -->
 A tak v roce 1970
@@ -182,15 +182,15 @@ mezi samotnými jádry.
 <!-- S32 -->
 To je Loschmidtovo obrácení,
 provedené na skutečné soustavě mnoha částic.
-A sami to tak řekli:
-v práci jeho paradox jmenovali.
+A sami se k tomu přihlásili:
+v práci jeho paradox výslovně zmínili.
 
 <!-- S33 -->
 A fungovalo to.
 Signál se vrátil.
 Jenže ne celý.
 A čím déle čekali,
-než pohyb obrátili,
+než síly obrátili,
 tím méně se ho vrátilo.
 
 <!-- S35 -->
@@ -206,7 +206,7 @@ zruší protažení.
 Toulání nezruší.
 
 <!-- S37 -->
-Vrátit můžeš cokoli,
+Zvrátit můžeš cokoli,
 co máš ještě pod kontrolou.
 
 <!-- S38 -->
@@ -216,9 +216,9 @@ je ta část pro tebe ztracená.
 
 <!-- S40 -->
 V roce 2023 tým ve Vídni
-přetočil jedinou částici světla
-zpátky přes změnu,
-o které jejich metoda nikdy nemusela nic vědět.
+vrátil jedinou částici světla
+do stavu před změnou,
+o které jejich metoda nemusela nic vědět.
 
 <!-- S41 -->
 Stačilo nechat proběhnout
@@ -230,8 +230,8 @@ takový, jaký byl předtím.
 <!-- S42 -->
 Jediný foton je asi tak jednoduchá soustava,
 jaká vůbec může být.
-Ale bylo to skutečné přetočení
-změny, o které metoda nevěděla nic.
+Ale opravdu se tu zvrátila
+změna, o které metoda nevěděla nic.
 
 <!-- S43 -->
 A v listopadu 2026
@@ -256,7 +256,7 @@ kde čas běží dvěma různými rychlostmi.
 Když se obě verze
 znovu spojí, interferují.
 Pak přijde závěrečná kontrola
-a skoro každý pokus jí neprojde.
+a skoro žádný pokus jí neprojde.
 Jenže v těch vzácných, které projdou,
 se krabice chová, jako by
 v ní čas běžel pozpátku.
@@ -271,14 +271,14 @@ a pak spusť celý postup.
 Když to vyjde,
 budou některé atomy na konci
 vybuzenější než na začátku.
-Rozpad, který se odestál.
+Vyzáření, které se odestalo.
 
 <!-- S49 -->
 Je to jen myšlenkový experiment.
 I v jejich nejnadějnějším příkladu
 by kontrolou prošel
 zhruba jeden pokus
-z jedničky s 23 nulami.
+z počtu, který má 23 nul.
 Sami autoři
 taková čísla označují za absurdní.
 
@@ -295,9 +295,9 @@ pamatuje, co atomy právě udělaly.
 Potom už dvě verze
 nestačí.
 Potřebuješ jich mnohem víc
-a pokusů, které projdou kontrolou,
-exponenciálně ubývá.
-Vrátit miliardtinu sekundy
+a pokusy, které projdou kontrolou,
+jsou exponenciálně vzácnější.
+Vrátit čas o miliardtinu sekundy
 by chtělo zhruba milion verzí.
 
 <!-- S53 -->
@@ -353,7 +353,7 @@ u těžších částic.
 <!-- S60 -->
 Existuje tedy aspoň jedno místo,
 kde fyzikální zákony
-rozliší dopředu od dozadu.
+poznají, co je dopředu a co dozadu.
 
 <!-- S61 -->
 A nevysvětluje to vůbec nic
@@ -364,14 +364,14 @@ ani o světle, které odchází z tvé obrazovky.
 V ničem z toho kaony nefigurují.
 A v počítačových simulacích se molekuly,
 které se řídí dokonale vratnými zákony,
-pořád promíchávají
+i tak promíchají
 a prakticky vzato
 se nikdy neodmíchají.
 
 <!-- S63 -->
 Směr, který v čase vidíme,
 tedy není zapsaný v zákonech.
-Což nechává hlubší otázku.
+A tak zbývá hlubší otázka.
 Když zákony dovolují oba směry,
 proč vždycky vidíme jen jeden?
 
@@ -380,8 +380,8 @@ U skoro všeho,
 čemu říkáme nevratné,
 rovnice dovolují,
 aby to běželo pozpátku.
-Nemožným to dělá
-všechno, co už stihlo
+Nemožné je to kvůli
+všemu, co už stihlo
 odnést informaci pryč.
 
 <!-- S67 -->
@@ -402,7 +402,7 @@ Abys vrátil byť jen tu jednu sekundu,
 musel bys to všechno přivést domů.
 
 <!-- S70 -->
-Tolik by to stálo.
+Přesně tohle by bylo potřeba.
 Žádný nový fyzikální zákon.
 Prostě všechno.
 Zpátky.

@@ -19,7 +19,7 @@ co nie ma nic wspólnego ze zmęczeniem.
 
 <!-- S04 -->
 Niemiecki słynie z trzech rodzajów.
-A jednak tutaj jest mu to obojętne.
+A jednak tutaj nie zwraca na to uwagi.
 {de} Ich war müde.
 Te same słowa dla mężczyzny i dla kobiety.
 
@@ -27,8 +27,8 @@ Te same słowa dla mężczyzny i dla kobiety.
 Francuski zwraca na to uwagę... ale głównie na papierze.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Na piśmie kobieta dostaje dodatkowe e.
-Na głos różnicy nie słychać.
+Na piśmie forma żeńska ma dodatkowe e.
+W wymowie różnicy nie słychać.
 
 <!-- S06 -->
 Choć nie przy każdym słowie.
@@ -62,7 +62,7 @@ nie ma osobnych słów na „on” i „ona”.
 To próba, a nie pełny spis.
 Ale wzorzec jest wyraźny.
 Osobne „on” i „ona”
-to nie jest ludzka norma.
+to nie jest reguła w ludzkich językach.
 To zwyczaj niektórych języków.
 
 <!-- S11 -->
@@ -129,15 +129,15 @@ która nie jest tobą
 ani osobą, z którą rozmawiasz.
 
 <!-- S20 -->
-Więc dla kogoś, kto nie jest ani jednym, ani drugim,
+Więc dla kogoś, kto nie jest ani mężczyzną, ani kobietą,
 angielski musi zmienić tylko jedno słowo.
 I takie słowo już miał.
 
 <!-- S21 -->
 „Someone left their umbrella.”
 To jest „they” w liczbie pojedynczej.
-Oxford English Dictionary wywodzi je
-z wiersza z około 1375 roku.
+Oxford English Dictionary odnotowuje je
+już w wierszu z około 1375 roku.
 
 <!-- S22 -->
 W 2019 roku Merriam-Webster dodał
@@ -183,20 +183,20 @@ Ta pojawiła się dużo później.
 Gramatykę Ann Fisher z 1745 roku
 często uważa się za pierwszą,
 która ją wprost sformułowała.
-W 1850 roku ustawa parlamentu orzekła,
+W 1850 roku ustawa parlamentu określiła,
 że w prawie brytyjskim
 słowa oznaczające mężczyzn obejmują też kobiety.
 
 <!-- S29 -->
-Więc „they” w liczbie pojedynczej jest o wieki starsze
+„They” w liczbie pojedynczej jest więc o stulecia starsze
 niż zasada, że to „he”
 ma pełnić tę funkcję.
 
 <!-- S30 -->
 Niemiecki trzyma rodzaj gdzie indziej:
 w rzeczownikach.
-„I'm tired” niczego nie zdradza.
-„I'm a teacher” już tak.
+„I'm tired” po niemiecku niczego nie zdradza.
+„I'm a teacher” po niemiecku już tak.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
 
@@ -230,7 +230,7 @@ A co, jeśli rodzaj istnieje tylko w piśmie?
 Francuski już się pojawił.
 Fatigué i fatiguée brzmią tak samo.
 Przy niektórych słowach
-można więc mówiąc po francusku nie zdradzić rodzaju,
+można więc, mówiąc po francusku, niczego nie zdradzić,
 ale gdy tylko się to zapisuje,
 trzeba wybrać literę.
 
@@ -254,7 +254,7 @@ ma dopiero około stu lat.
 
 <!-- S39 -->
 Wcześniej jeden znak obejmował wszystkich.
-Potem tłumacze europejskich książek
+Potem pisarze tłumaczący europejskie książki
 potrzebowali sposobu, by zapisać „ona”.
 Rozwiązanie z około 1917 roku
 przypisuje się poecie Liu Bannongowi:
@@ -291,15 +291,15 @@ Po czesku cztery razy.
 <!-- S44 -->
 I nie chodzi tylko o czas przeszły.
 Nawet „I am tired”, czyli tu i teraz,
-wymaga po czesku końcówki z rodzajem.
+wymaga po czesku końcówki wskazującej rodzaj.
 
 <!-- S45 -->
 Co więc mówi niebinarna osoba posługująca się czeskim?
-Nie ma jednej odpowiedzi
-ani oficjalnej.
+Nie ma jednej odpowiedzi,
+nie ma też oficjalnej.
 
 <!-- S46 -->
-Część osób przełącza się między męskim a żeńskim.
+Część osób używa na zmianę rodzaju męskiego i żeńskiego.
 Część prosi, by mówić o nich w liczbie mnogiej.
 Część używa rodzaju nijakiego:
 {cs} Bylo jsem unavené.
@@ -310,16 +310,16 @@ i wielu osobom brzmi to niezręcznie.
 <!-- S46b -->
 Są też sposoby, żeby to obejść.
 Podmiotem może być coś innego.
-Nie „byłem/am zmęczony/a”, tylko „zmęczyło mnie to”:
+Nie „I was tired”, tylko „zmęczyło mnie to”:
 {cs} Unavilo mě to.
-Albo użyć czasownika w czasie teraźniejszym,
+Można też użyć czasownika w czasie teraźniejszym,
 który nie ma rodzaju:
 {cs} Potřebuju se vyspat.
 „Muszę się wyspać.”
 
 <!-- S46c -->
-Na piśmie używa się ukośnika,
-z obiema końcówkami naraz.
+Na piśmie używa się ukośnika
+i obu końcówek naraz.
 Ale ukośnika nie da się wypowiedzieć na głos.
 
 <!-- S46d -->
@@ -337,7 +337,7 @@ a każde zdanie o sobie
 to mała decyzja.
 
 <!-- S47b -->
-A oto ktoś, kto naprawdę nie jest ani jednym, ani drugim.
+A oto ktoś, kto naprawdę nie jest ani mężczyzną, ani kobietą.
 Zapytaj o coś po czesku asystenta AI.
 Kiedy przyznaje się do błędu,
 musi wybrać:
@@ -348,11 +348,11 @@ Albo nawet rodzaj nijaki:
 Program nie ma płci,
 ale zdanie i tak wymaga rodzaju.
 A czasem w jednej rozmowie
-przeskakuje między wszystkimi trzema.
+asystent przeskakuje między wszystkimi trzema.
 
 <!-- S47c -->
-I musi go wybrać także dla ciebie.
-„Are you sure?”
+I musi wybrać rodzaj także dla ciebie.
+„Masz pewność?”
 {cs} Jsi si jistý?
 {cs} Jsi si jistá?
 Dopóki mu tego nie powiesz, zgaduje.
@@ -363,7 +363,7 @@ a jedna z odpowiedzi przyszła z science fiction.
 W 2004 roku Jacek Dukaj napisał powieść
 o istotach, które porzuciły swoje ciała,
 i dał im formy czasowników ani męskie, ani żeńskie.
-Część osób niebinarnych w Polsce dziś ich używa.
+Część polskich osób niebinarnych dziś ich używa.
 
 <!-- S49 -->
 Hebrajski zadaje to pytanie
@@ -374,7 +374,7 @@ w słowie „ty”.
 Do mężczyzny „ty” to atá.
 Do kobiety – at.
 Zmienia się też czas teraźniejszy.
-„Piszesz” to do mężczyzny kotev,
+„Piszesz” do mężczyzny to kotev,
 a do kobiety kotevet.
 Nawet „piszę” ma dwie formy.
 
@@ -389,7 +389,7 @@ To rzadkość.
 W tym samym badaniu
 tylko 20
 z 378 języków
-ma rodzaj w słowach „ja” lub „ty”.
+rozróżnia rodzaj w słowach „ja” lub „ty”.
 
 <!-- S53 -->
 Niebinarne osoby mówiące po hebrajsku
@@ -412,8 +412,8 @@ albo „ona jest lekarką”.
 Zdanie tego nie mówi.
 
 <!-- S56 -->
-Żadnego nowego zaimka, żadnej reformy,
-żadnej specjalnej końcówki.
+Nie trzeba nowego zaimka ani reformy,
+ani specjalnej końcówki.
 Osoby niebinarnej
 gramatyka nie zmusza do wyboru.
 
@@ -428,7 +428,7 @@ to, które znajdziesz w piśmie
 i w oficjalnej mowie.
 
 <!-- S58 -->
-Po czesku nazwanie człowieka „ono”
+Po czesku mówienie o człowieku „ono”
 brzmiałoby dziwnie, a nawet obraźliwie.
 W mówionym fińskim to po prostu normalne.
 Słowo, które brzmi lekceważąco
@@ -437,7 +437,7 @@ w innym może być zupełnie zwyczajne.
 
 <!-- S59 -->
 Język nie pytał.
-Ale przy tłumaczeniu i tak trzeba wybrać.
+Ale tłumaczenie i tak musi zapytać.
 Przez lata Tłumacz Google zamieniał
 tureckie „o bir doktor, o bir hemşire”
 na „he is a doctor, she is a nurse”.
@@ -455,20 +455,20 @@ nie można już zmienić.
 
 <!-- S62 -->
 Język może być neutralny płciowo,
-nawet jeśli jego społeczeństwo takie nie jest.
-A język pełen rodzaju
+nawet jeśli społeczeństwo, które nim mówi, takie nie jest.
+A język, w którym rodzaj widać na każdym kroku,
 może mimo to zrobić miejsce na coś nowego.
 
 <!-- S63 -->
 Szwedzki pokazuje, jak to zrobić.
 Miał han na „on” i hon na „ona”.
 W 1966 roku pewien językoznawca zaproponował hen
-jako słowo dla obojga.
+jako zaimek, który może znaczyć „on” albo „ona”.
 Przez dziesięciolecia się nie przyjęło.
 
 <!-- S64 -->
-Potem, w 2012 roku, książka dla dzieci
-użyła hen dla głównej postaci.
+Potem, w 2012 roku, w książce dla dzieci
+użyto hen w odniesieniu do głównej postaci.
 A w 2015 roku słowo trafiło
 do wykazu słów Akademii Szwedzkiej.
 Nikt nad tym nie głosował.
@@ -484,7 +484,7 @@ znaczy to samo
 w każdym z tych języków.
 
 <!-- S66 -->
-Pyta z powodu historii.
+Pyta z powodów historycznych.
 Niektóre języki umieszczają rodzaj w jednym zaimku.
 Inne rozlewają go po każdym zdaniu.
 Jeszcze inne trzymają go tylko w piśmie.
@@ -492,8 +492,8 @@ A niektóre w ogóle nie pytają.
 
 <!-- S67 -->
 Mam więc dla ciebie pytanie.
-Gdyby dało się zaprojektować twój język ojczysty
-od zera,
-zostawić w nim rodzaj gramatyczny
-czy całkiem się go pozbyć?
+Wyobraź sobie, że projektujesz swój język ojczysty
+od zera.
+Zostawiasz w nim rodzaj gramatyczny
+czy całkiem się go pozbywasz?
 Daj znać w komentarzach.

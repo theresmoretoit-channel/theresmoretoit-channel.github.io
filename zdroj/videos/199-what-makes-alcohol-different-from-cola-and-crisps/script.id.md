@@ -36,7 +36,7 @@ Dalam setengah jam,
 gula darah Anda naik sepertiga atau lebih.
 Pankreas Anda merespons dengan melepaskan insulin,
 dan sekitar dua jam setelah minum,
-kadarnya kembali seperti semula.
+kadar gula darah kembali seperti semula.
 
 <!-- S07 -->
 Tapi separuh gula itu adalah fruktosa.
@@ -55,7 +55,7 @@ dan Anda tidak pernah menyadarinya.
 Lalu kentang goreng.
 Lemak dari makanan yang digoreng beredar dalam darah Anda
 selama berjam-jam,
-dan mencapai puncaknya sekitar tiga sampai empat jam setelah makan.
+dan kadarnya memuncak sekitar tiga sampai empat jam setelah makan.
 
 <!-- S10 -->
 Bir itu mengandung sekitar 18 gram
@@ -85,7 +85,7 @@ tidak sama dengan menghapus dampaknya.
 
 <!-- S14 -->
 Meski begitu, kemampuan tubuh mengatasi semua itu
-bukanlah keberuntungan semata.
+bukan karena keberuntungan.
 Itulah yang dilakukan tubuh Anda sepanjang hari, setiap hari.
 Namanya homeostasis:
 menjaga bagian dalam tubuh Anda tetap stabil,
@@ -110,8 +110,8 @@ jauh lebih baik dalam mengurai alkohol.
 
 <!-- S18 -->
 Simpanse liar masih hidup di dunia itu.
-Dari buah matang yang mereka makan, mereka mengasup
-diperkirakan sekitar 14 gram
+Dari buah matang yang mereka makan, mereka diperkirakan
+mengasup sekitar 14 gram
 alkohol sehari.
 Hampir sebanyak yang ada di bir itu.
 
@@ -124,7 +124,7 @@ dengan kecepatan yang sangat berbeda.
 
 <!-- S20 -->
 Itulah petunjuk pertama.
-Jarang hanya soal apa yang Anda konsumsi.
+Masalahnya jarang hanya soal apa yang Anda konsumsi.
 Ini soal berapa banyak, seberapa cepat, dan seberapa sering.
 
 <!-- S21 -->
@@ -135,7 +135,7 @@ adalah pilihan yang lebih baik di antara dua pilihan buruk.
 Anda mungkin pernah mendengar
 bahwa pada Abad Pertengahan,
 orang minum bir
-karena airnya bisa membunuh mereka.
+karena air akan membunuh mereka.
 
 <!-- S23 -->
 Itu sebagian besar mitos.
@@ -156,10 +156,10 @@ Jadi bir adalah minuman yang lebih disukai,
 bukan satu-satunya yang aman.
 Sebagian karena bir itu makanan.
 Sumber kalori yang murah
-bagi orang yang bekerja fisik keras.
+bagi orang yang melakukan kerja fisik berat.
 
 <!-- S26 -->
-Tapi mitos itu punya inti yang benar.
+Tapi mitos itu memang ada benarnya.
 Proses pembuatan bir memanaskan air.
 Fermentasi membuat minuman lebih asam.
 Dan alkohol itu sendiri menjadi penghalang bagi bakteri.
@@ -221,7 +221,7 @@ menjadi 12,5 persen.
 Teh pun menjadi minuman sehari-hari.
 
 <!-- S37 -->
-Dan teh berarti air yang dididihkan.
+Dan minum teh berarti merebus air.
 Seorang ekonom meneliti angka kematian
 di 400 paroki di Inggris.
 Setelah pajak dipotong, angka kematian paling banyak turun
@@ -242,7 +242,7 @@ Tapi yang benar-benar penting adalah air bersih.
 
 <!-- S40 -->
 Kembali ke meja kita.
-Jadi, dari mana datangnya kerugian itu?
+Jadi, dari mana datangnya dampak buruk itu?
 Dari apa yang menumpuk.
 Dan dari malam-malam yang berulang
 sebelum tubuh sempat pulih.
@@ -250,21 +250,21 @@ sebelum tubuh sempat pulih.
 <!-- S41 -->
 Ambil contoh kola.
 Satu kaleng jarang membuat Anda merasa sakit.
-Tidak ada pengar.
+Besoknya tidak pengar.
 Tidak ada kecelakaan di jalan pulang.
 
 <!-- S42 -->
 Tapi sekaleng sehari, tahun demi tahun,
-dikaitkan dengan risiko sekitar
-18 persen lebih tinggi
-terkena diabetes tipe 2.
-Dan Anda tidak pernah merasakannya terjadi.
+dikaitkan dengan risiko terkena
+diabetes tipe 2 sekitar 18 persen
+lebih tinggi.
+Dan Anda tidak pernah merasakannya.
 Itulah yang membuatnya
 mudah diremehkan.
 
 <!-- S43 -->
 Keripik kentang dan kentang goreng pun serupa.
-Kerugiannya ada pada kalori dan garam
+Dampak buruknya ada pada kalori dan garam
 yang menumpuk selama bertahun-tahun,
 bukan pada sebungkus saja.
 
@@ -286,8 +286,8 @@ meninggal karena cedera.
 Kecelakaan lalu lintas. Kekerasan. Melukai diri sendiri.
 
 <!-- S47 -->
-Kerugian semacam itu
-bisa datang dari satu malam saja.
+Dampak buruk semacam itu
+bisa ditimbulkan oleh satu malam saja.
 Dan tidak selalu menimpa
 orang yang minum.
 
@@ -300,8 +300,8 @@ bisa membuat Anda sulit berhenti.
 
 <!-- S49 -->
 Rokok adalah kebalikannya.
-Tidak ada yang dramatis terjadi malam ini.
-Kerugiannya lambat, tetapi sangat besar.
+Malam ini tidak terjadi apa-apa yang dramatis.
+Dampak buruknya datang perlahan, tetapi sangat besar.
 Sekitar separuh perokok jangka panjang
 akhirnya meninggal karenanya.
 Tidak ada tingkat merokok yang dianggap aman.
@@ -331,12 +331,12 @@ Bukan seberapa besar risikonya.
 
 <!-- S52 -->
 Makan 50 gram daging olahan sehari
-meningkatkan risiko kanker usus besar
+meningkatkan risiko kanker kolorektal
 sekitar 18 persen.
 Merokok membuat kanker paru-paru
 15 sampai 30 kali lebih mungkin terjadi.
 Kanker yang berbeda. Golongan yang sama.
-Bukan bahaya yang sama.
+Tapi bahayanya tidak sama.
 
 <!-- S53 -->
 Namun, bahkan di sini pun,
@@ -344,7 +344,7 @@ tubuh tidak menyerah.
 Sebuah studi besar di Inggris menemukan
 bahwa orang yang berhenti merokok sekitar usia 30
 terhindar dari hampir semua risiko tambahannya.
-Bahkan berhenti di usia 50 memangkasnya menjadi separuh.
+Yang berhenti di usia 50 pun memangkas risiko itu separuhnya.
 
 <!-- S54 -->
 Jadi, apa yang membedakan alkohol

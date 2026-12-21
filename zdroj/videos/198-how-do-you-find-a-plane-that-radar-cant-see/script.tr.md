@@ -26,7 +26,7 @@ nasıl bulursunuz?
 <!-- S07 -->
 Cevap bir düzeltmeyle başlıyor.
 Radar onu görebiliyordu.
-Sadece çok uzaktan değil.
+Sadece çok uzaktan göremiyordu.
 
 <!-- S08 -->
 O füze bataryasının komutanı
@@ -42,8 +42,8 @@ ve yankıyı dinler.
 <!-- S10 -->
 Darbe giderken yayılır,
 yankı da dönerken yayılır.
-Bu yüzden yankı zayıflar,
-mesafenin dördüncü kuvvetiyle.
+Bu yüzden yankı, mesafenin dördüncü
+kuvvetiyle zayıflar.
 
 <!-- S11 -->
 Bunu tersinden düşünün,
@@ -66,7 +66,7 @@ o uçağı 20 kilometreden fark eder.
 
 <!-- S15 -->
 Yani hayalet teknolojisi uçağı görünmez yapmaz.
-Ona mesafe satın alır.
+Ona mesafe kazandırır.
 Mesafe de zaman demektir.
 
 <!-- S16 -->
@@ -80,8 +80,8 @@ Hayalet uçak iki şey yapar.
 
 <!-- S18 -->
 Şekli, radar dalgasını
-başka yönlere savurur,
-sizden öteye eğilmiş bir ayna gibi.
+başka yönlere yansıtır,
+yüzü sizden başka yöne dönük bir ayna gibi.
 
 <!-- S19 -->
 Özel kaplamalar da
@@ -91,7 +91,7 @@ kalanın bir kısmını emer.
 İki hile de en iyi
 tek bir radar türüne karşı işe yarar:
 kısa dalgalar kullanan,
-dalga boyu birkaç santimetre olan radarlara.
+dalga boyu birkaç santimetre olan radarlar.
 
 <!-- S21 -->
 Ve bu, tam da füzeleri
@@ -157,10 +157,10 @@ o geceye geri getiriyor.
 Bataryanın komutanı
 Yarbay Zoltán Dani'ydi.
 Elinde iki tür radar da vardı:
-bir erken uyarı radarı,
-dalga boyu 2 metre,
-ve bir atış kontrol radarı,
-dalga boyu 3 santimetre.
+2 metre dalga boylu
+bir erken uyarı radarı
+ve 3 santimetre dalga boylu
+bir atış kontrol radarı.
 
 <!-- S33 -->
 Atış kontrol radarını açmak
@@ -177,9 +177,9 @@ yaklaşık 25 kilometre uzakta.
 
 <!-- S35 -->
 Sonra atış kontrol radarı
-her seferinde birkaç saniyeliğine açıldı,
+her seferinde birkaç saniyeliğine,
 yalnızca uzun dalga radarının
-gösterdiği yere çevrilerek.
+gösterdiği yöne çevrilip açıldı.
 
 <!-- S36 -->
 İlk taramada hiçbir şey çıkmadı.
@@ -206,8 +206,8 @@ yetmişti.
 <!-- S40 -->
 Başka şeyler de işine yaradı.
 O gece F-117'ler,
-her zamanki elektronik karıştırma uçağı
-eskortu olmadan uçtu.
+her zamanki elektronik karıştırma uçakları
+eşlik etmeden uçtu.
 
 <!-- S41 -->
 Ama bunun için nelerin gerektiğine bakın.
@@ -223,7 +223,7 @@ ihtiyaç duymadan bulabilir misiniz?
 Eğik aynayı hatırlayın.
 Hayalet uçak radar dalgasını
 yutmaz.
-Onu başka bir yere savurur.
+Onu başka bir yere yansıtır.
 
 <!-- S44 -->
 O halde alıcıyı başka bir yere koyun.
@@ -231,7 +231,7 @@ O halde alıcıyı başka bir yere koyun.
 <!-- S45 -->
 Alıcıyı vericiden
 uzaklaştırın,
-uçağın kenara savurduğu
+uçağın yana yansıttığı
 yankının bir kısmı
 tam üzerine düşer.
 
@@ -252,7 +252,7 @@ bir tür radyo gölgesi oluşturur.
 <!-- S49 -->
 Bu gölge yalnızca
 uçağın siluetine bağlıdır.
-Açılarına değil.
+Yüzeylerinin eğimine değil.
 Boyasına değil.
 
 <!-- S50 -->
@@ -284,13 +284,13 @@ ve nereden geldiklerini hesaplayabilir.
 Doğası gereği bistatiktir.
 FM ve TV yayınları, füze radarlarından
 çok daha uzun dalgalar kullanır.
-Ve düşmana nişan alacağı
+Ve pasif radar, düşmana nişan alacağı
 hiçbir şey bırakmaz.
 
 <!-- S55 -->
 2018'de bir Alman şirketi, pasif radarının
-iki F-35'i izlediğini açıkladı:
-Berlin'deki bir hava fuarından ayrılırken.
+Berlin'deki bir hava fuarından ayrılan
+iki F-35'i izlediğini açıkladı.
 
 <!-- S56 -->
 Lockheed Martin şöyle yanıt verdi:
@@ -316,10 +316,10 @@ tanımlama transponderleri,
 kendi radarları.
 
 <!-- S60 -->
-Aynı sinyali birkaç istasyonda yakalayın,
+Aynı sinyali birkaç istasyonda yakalayıp
 varış zamanlarındaki
-küçücük farkları ölçün,
-ve nereden geldiğini hesaplayabilirsiniz.
+küçücük farkları ölçerseniz,
+nereden geldiğini hesaplayabilirsiniz.
 
 <!-- S61 -->
 Bunu yapan en tanınmış
@@ -365,18 +365,18 @@ Ve uçağın kendi sesi.
 <!-- S68 -->
 Neredeyse hepsi size
 orada bir şey olduğunu söyleyebilir.
-Ama bulanık bir
-“oralarda bir yerde”yi isabete dönüştürmek
+Ama “oralarda bir yerde” gibi
+bulanık bir bilgiden isabete ulaşmak
 işin zor kısmıdır.
 
 <!-- S69 -->
 Hayalet teknolojisi hiçbir zaman görünmezlik değildi.
-Bu bir mesafe ve zaman yarışı...
+Bu, mesafe ve zamanın belirlediği bir yarış...
 ve o gece Sırbistan üzerinde
 13 kilometre yeterince yakındı.
 
 <!-- S70 -->
 O halde size bir sorum var.
-Hayalet teknolojisi yalnızca mesafe ve zaman satın alıyorsa,
+Hayalet teknolojisi yalnızca mesafe ve zaman kazandırıyorsa,
 yine de bedeline değer mi?
 Yorumlarda bana yazın.

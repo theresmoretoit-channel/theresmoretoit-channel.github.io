@@ -33,8 +33,8 @@ Det är det som hjärnan har byggt upp
 medan alkoholen fanns där.
 
 <!-- S07 -->
-Alkohol är dämpande.
-Inte i betydelsen ledsen.
+Alkohol dämpar.
+Och då menar jag inte humöret.
 Den drar ner aktiviteten i hjärnan.
 
 <!-- S08 -->
@@ -162,7 +162,7 @@ som han hade sett vid kusten i Kent.
 <!-- S27 -->
 Han gav den ett namn.
 Delirium tremens.
-Det skakande deliriet.
+Det darrande deliriet.
 Namnet fastnade.
 
 <!-- S28 -->
@@ -218,7 +218,7 @@ Slutar du, får du abstinens.
 <!-- S36 -->
 Det är hemskt. Ångest, svettningar,
 muskelkramper, kräkningar, diarré.
-Men i sig dödar det sällan.
+Men abstinensen i sig dödar sällan.
 
 <!-- S37 -->
 Så var ligger skillnaden?
@@ -234,7 +234,7 @@ som arbetar med noradrenalin.
 
 <!-- S39 -->
 Heroin skruvar ner det larmet.
-Cellerna skruvar upp sig själva
+Cellerna skruvar upp sin aktivitet
 för att kompensera.
 Ta bort heroinet,
 och larmet går.
@@ -271,7 +271,7 @@ som kan vara livshotande.
 
 <!-- S45 -->
 Heroin har sin egen fara.
-Den går bara åt andra hållet.
+Där är det bara tvärtom.
 Inte att sluta.
 Att börja igen.
 
@@ -280,20 +280,20 @@ I fängelset får många som har använt droger
 klara sig utan dem i veckor eller månader.
 
 <!-- S47 -->
-I en amerikansk studie
-var risken under de första 2 veckorna efter frigivningen
-att tidigare fångar
-skulle dö av en drogöverdos
-129 gånger högre
-än för andra invånare i delstaten.
+En amerikansk studie visade
+att tidigare fångar under de första 2 veckorna
+efter frigivningen löpte
+129 gånger så stor risk
+att dö av en drogöverdos
+som andra invånare i delstaten.
 
 <!-- S48 -->
-Den gamla dosen träffar en kropp
-som har förlorat sin tolerans.
+Kroppen får samma dos som förr,
+men har förlorat sin tolerans.
 
 <!-- S49 -->
-Två droger, och toleransen
-kan vändas mot dig åt båda hållen.
+Två droger, och i båda fallen
+jobbar toleransen mot dig, fast på olika sätt.
 Med heroin är faran att gå tillbaka.
 Med alkohol är det själva slutandet.
 
@@ -315,7 +315,7 @@ mot abstinens, till och med via dropp.
 <!-- S52 -->
 Det rekommenderas inte längre.
 Men tanken var inte dum.
-Den satte tillbaka den saknade bromsen.
+Alkoholen satte tillbaka den saknade bromsen.
 
 <!-- S53 -->
 Dagens standardbehandling
@@ -354,7 +354,7 @@ Den säger hur bra hjärnan är
 på att anpassa sig.
 
 <!-- S59 -->
-Ta bort den plötsligt,
+Ta bort alkoholen plötsligt,
 och det som blir kvar är inte den gamla hjärnan.
 Det är hjärnans svar på alkoholen,
 utan något kvar att svara på.

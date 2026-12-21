@@ -27,7 +27,7 @@ Samat sanat miehelle ja naiselle.
 Ranska välittää... mutta lähinnä paperilla.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Kirjoitettuna nainen saa ylimääräisen e:n.
+Kirjoitettuna feminiinissä on yksi e enemmän.
 Ääneen sanottuna eroa ei kuule.
 
 <!-- S06 -->
@@ -98,7 +98,7 @@ Englanti on yksi niistä.
 
 <!-- S16 -->
 Kolme: kongruenssi.
-Lauseen muut sanat mukautuvat siihen.
+Lauseen muut sanat taipuvat suvun mukaan.
 Niin kävi tšekin verbille
 ja tšekin adjektiiville.
 
@@ -107,10 +107,10 @@ Nämä ovat kolme eri paikkaa,
 joissa suku voi näkyä.
 Ne kulkevat usein yhdessä,
 mutta ne eivät ole sama asia.
-Siksi ”onko kielessäsi kieliopillista sukua?”
+Siksi ”näkyykö suku kielessäsi?”
 on väärä kysymys.
 Parempi kysymys on:
-mihin se sen sijoittaa?
+mihin se suvun laittaa?
 
 <!-- S18 -->
 Aloitetaan englannista.
@@ -129,15 +129,15 @@ joka ei ole sinä itse
 eikä se, jolle puhut.
 
 <!-- S20 -->
-Jollekulle, joka ei ole kumpikaan,
-englannin pitää siis vaihtaa vain yksi sana.
+Kun puhut ihmisestä, joka ei ole mies eikä nainen,
+englannissa pitää siis vaihtaa vain yksi sana.
 Ja sellainen oli jo valmiina.
 
 <!-- S21 -->
 ”Someone left their umbrella.”
 Tämä on niin sanottu yksikön they.
-Oxford English Dictionary jäljittää sen
-runoon noin vuodelta 1375.
+Oxford English Dictionary löytää sen
+jo runosta noin vuodelta 1375.
 
 <!-- S22 -->
 Vuonna 2019 Merriam-Webster lisäsi
@@ -183,22 +183,22 @@ Se tuli paljon myöhemmin.
 Ann Fisherin kielioppia vuodelta 1745
 pidetään usein ensimmäisenä,
 joka sanoi sen suoraan.
-Vuonna 1850 parlamentin laki
-sääti, että brittiläisessä laissa
+Vuonna 1850 parlamentti
+sääti lailla, että Britannian laeissa
 miehiä tarkoittavat sanat kattavat myös naiset.
 
 <!-- S29 -->
 Yksikön they on siis vuosisatoja vanhempi
-kuin sääntö, jonka mukaan ”he”
-hoitaisi tämän tehtävän.
+kuin sääntö, jonka mukaan
+tämä tehtävä kuuluu sanalle ”he”.
 
 <!-- S30 -->
 Saksa pitää sukunsa muualla:
 substantiiveissa.
-”I'm tired” ei paljasta mitään.
+Saksaksi ”I'm tired” ei paljasta mitään.
 ”I'm a teacher” paljastaa.
 {de} Ich bin Lehrer.
-{de} Ich bin Lehrerin.
+{de-f} Ich bin Lehrerin.
 
 <!-- S31 -->
 Ja monikossa
@@ -254,10 +254,10 @@ on vasta noin sata vuotta vanha.
 
 <!-- S39 -->
 Sitä ennen yksi merkki kattoi kaikki.
-Sitten eurooppalaisten kirjojen kääntäjät
+Sitten eurooppalaisia kirjoja kääntäneet kirjailijat
 tarvitsivat tavan kirjoittaa ”she”.
-Noin vuonna 1917 runoilija Liu Bannongin
-ansioksi luetaan ratkaisu:
+Runoilija Liu Bannongin katsotaan
+keksineen ratkaisun noin vuonna 1917:
 merkki, joka tarkoittaa ”he”,
 mutta ”ihmistä” tarkoittava osa
 vaihdettuna ”naista” tarkoittavaan.
@@ -265,12 +265,12 @@ vaihdettuna ”naista” tarkoittavaan.
 <!-- S40 -->
 Englanti siis menetti kieliopillisen sukunsa
 vuosisatojen kuluessa.
-Kiina antoi kirjoitetuille pronomineille sukupuolen
+Kiina antoi kirjoitetuille pronomineilleen suvun
 yhden sukupolven aikana.
 Eikä puhuttu mandariini tunne sitä vieläkään.
 
 <!-- S41 -->
-Muunsukupuoliselle
+Muunsukupuolisen ihmisen kannalta
 puhuttu mandariini ei vaadi mitään muutosta.
 Vain kynän on päätettävä.
 
@@ -291,26 +291,26 @@ Tšekiksi neljä kertaa.
 <!-- S44 -->
 Eikä kyse ole vain menneestä ajasta.
 Jopa ”olen väsynyt” tässä ja nyt
-vaatii maskuliini- tai feminiinipäätteen.
+vaatii tšekiksi sukua ilmaisevan päätteen.
 
 <!-- S45 -->
 Mitä muunsukupuolinen tšekinkielinen sitten sanoo?
 Yhtä vastausta ei ole,
-eikä virallista.
+eikä virallistakaan.
 
 <!-- S46 -->
 Jotkut vaihtelevat maskuliinin ja feminiinin välillä.
 Jotkut pyytävät, että heistä puhutaan monikossa.
 Jotkut käyttävät neutria:
 {cs} Bylo jsem unavené.
-Mutta tšekissä neutri on esineille
-ja lapsille ja eläinten poikasille,
+Mutta tšekissä neutria käytetään esineistä
+ja lapsista ja eläinten poikasista,
 ja monen mielestä se on kömpelö.
 
 <!-- S46b -->
 Sitä voi myös kiertää.
 Subjektiksi voi ottaa jotain muuta.
-Ei ”olin väsynyt”, vaan ”minua väsytti”:
+Ei ”olin väsynyt”, vaan ”se väsytti minut”:
 {cs} Unavilo mě to.
 Tai käyttää verbiä preesensissä,
 jossa ei ole sukua:
@@ -332,12 +332,12 @@ vain vähemmän huonoja.
 
 <!-- S47 -->
 Ja moni yksinkertaisesti valitsee toisen.
-Kielioppi tarjoaa kaksi laatikkoa,
+Kielioppi tarjoaa kaksi lokeroa,
 ja jokainen lause itsestäsi
 on pieni päätös.
 
 <!-- S47b -->
-Ja tässä puhuja, joka ei todella ole kumpikaan.
+Ja tässä puhuja, joka todellakaan ei ole mies eikä nainen.
 Kysy tekoälyavustajalta jotain tšekiksi.
 Kun se myöntää virheen,
 sen on valittava:
@@ -348,11 +348,11 @@ Tai jopa neutri:
 Ohjelmalla ei ole sukupuolta,
 mutta lause tarvitsee silti sellaisen.
 Ja joskus saman keskustelun aikana
-se vaihtelee kaikkien kolmen välillä.
+avustaja vaihtelee kaikkien kolmen välillä.
 
 <!-- S47c -->
-Ja sen on valittava myös sinun puolestasi.
-”Are you sure?”
+Ja sen on valittava sukupuoli myös sinulle.
+”Oletko varma?”
 {cs} Jsi si jistý?
 {cs} Jsi si jistá?
 Ellet ole kertonut sille, se arvaa.
@@ -362,7 +362,7 @@ Puolassa on sama ongelma,
 ja yksi vastaus tuli tieteiskirjallisuudesta.
 Vuonna 2004 Jacek Dukaj kirjoitti romaanin
 olennoista, jotka olivat jättäneet ruumiinsa,
-ja antoi niille verbimuodot, jotka eivät ole kumpaakaan.
+ja antoi niille verbimuodot, jotka eivät ole kumpaakaan sukua.
 Nyt niitä käyttää osa muunsukupuolisista puolalaisista.
 
 <!-- S49 -->
@@ -374,29 +374,29 @@ sanassa ”sinä”.
 Miehelle puhuttaessa ”sinä” on atá.
 Naiselle se on at.
 Myös preesens muuttuu.
-”You write” on miehelle kotev
+”Sinä kirjoitat” on miehelle kotev
 ja naiselle kotevet.
-Jopa ”I write” -ilmauksella on kaksi muotoa.
+Jopa lauseella ”minä kirjoitan” on kaksi muotoa.
 
 <!-- S51 -->
 Hepreaksi ei siis voi sanoa
-”you write” vieraalle ihmiselle
+”sinä kirjoitat” vieraalle ihmiselle
 arvaamatta, onko hän mies
 vai nainen.
 
 <!-- S52 -->
 Se on harvinaista.
 Samassa kartoituksessa
-vain 20 kielellä
+vain 20 kieltä
 kaikkiaan 378:sta
-on suku sanoissa ”minä” tai ”sinä”.
+erottelee suvun sanoissa ”minä” tai ”sinä”.
 
 <!-- S53 -->
 Muunsukupuoliset heprean puhujat
 ovat ehdottaneet kokonaan kolmatta päätesarjaa.
 Se ei ole yksi uusi sana.
 Se on uusi sarake
-kieliopin jokaiseen taulukkoon.
+kieliopin jokaisessa taulukossa.
 
 <!-- S54 -->
 Ja sitten on kieliä,
@@ -407,14 +407,14 @@ jotka eivät kysy koskaan.
 {hu} Ő orvos.
 {tr} O doktor.
 Suomi, unkari ja turkki.
-Kaikki kolme tarkoittavat sekä ”he is a doctor”
-että ”she is a doctor”.
+Kaikki kolme voivat tarkoittaa ”he is a doctor”
+tai ”she is a doctor”.
 Lause ei kerro, kumpi.
 
 <!-- S56 -->
 Ei uutta pronominia, ei uudistusta,
 ei erityistä päätettä.
-Muunsukupuoliselle puhujalle
+Muunsukupuolista puhujaa
 kielioppi ei pakota valitsemaan.
 
 <!-- S57 -->
@@ -422,7 +422,7 @@ Suomessa on vielä yksi erikoisuus.
 Arkipuheessa
 suomalaiset eivät usein sano ihmisestä ”hän”.
 He sanovat ”se”,
-eli sanaa, joka vastaa englannin ”it”.
+joka on tavallinen vastine sanalle ”it”.
 ”Hän” on yleiskielen sana,
 jonka löydät kirjoitetusta kielestä
 ja virallisesta puheesta.
@@ -449,9 +449,9 @@ puhujansa ajattelemaan sukupuolta vähemmän?
 
 <!-- S61 -->
 Unkarissa ei ole eri pronominia miehelle ja naiselle.
-Silti Unkarin parlamentti äänesti vuonna 2020 siitä,
-että syntymässä kirjattua sukupuolta
-ei voi enää muuttaa.
+Silti Unkarin parlamentti äänesti vuonna 2020 sen puolesta,
+ettei syntymässä kirjattua sukupuolta
+voi enää muuttaa.
 
 <!-- S62 -->
 Kieli voi olla sukupuolineutraali,
@@ -462,8 +462,8 @@ voi silti tehdä tilaa uudelle.
 <!-- S63 -->
 Ruotsi näyttää, miten.
 Siinä oli han miehestä ja hon naisesta.
-Vuonna 1966 kielitieteilijä ehdotti sanaa hen
-kummastakin.
+Vuonna 1966 kielitieteilijä ehdotti,
+että kummastakin voisi käyttää sanaa hen.
 Vuosikymmeniin se ei yleistynyt.
 
 <!-- S64 -->

@@ -124,7 +124,7 @@ que lo peor ya ha pasado.
 <!-- S21 -->
 Se llama delirium tremens.
 Confusión. No saber dónde estás.
-Fiebre, el corazón desbocado,
+Fiebre, el corazón latiendo con fuerza,
 alucinaciones aterradoras.
 
 <!-- S22 -->
@@ -271,7 +271,7 @@ que pueden poner en riesgo la vida.
 
 <!-- S45 -->
 La heroína tiene su propio peligro.
-Solo que va en sentido contrario.
+Solo que con ella es al revés.
 No es dejarla.
 Es volver a empezar.
 
@@ -293,7 +293,7 @@ que ha perdido la tolerancia.
 
 <!-- S49 -->
 Dos drogas, y la tolerancia
-juega en tu contra en los dos sentidos.
+juega en tu contra de forma distinta.
 Con la heroína, el peligro es volver.
 Con el alcohol, es el propio hecho de dejarlo.
 
@@ -315,7 +315,7 @@ contra la abstinencia, incluso por gotero.
 <!-- S52 -->
 Ya no se recomienda.
 Pero la lógica no era descabellada.
-Era volver a poner el freno que faltaba.
+El alcohol devolvía el freno que faltaba.
 
 <!-- S53 -->
 El tratamiento estándar actual

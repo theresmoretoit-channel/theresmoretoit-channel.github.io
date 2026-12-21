@@ -5,7 +5,7 @@ inuti en tråd av glas.
 Och i glas är ljuset långsamt.
 
 <!-- S02 -->
-Inte långsamt med våra mått mätt.
+Fast inte med våra mått mätt.
 Det färdas ändå tvåhundratusen
 kilometer varje sekund.
 Men det är bara två tredjedelar
@@ -30,7 +30,7 @@ Glas bromsar ljuset
 med ungefär en tredjedel.
 
 <!-- S06 -->
-Men det flyttar bara frågan.
+Men då har vi bara flyttat frågan ett steg.
 Varför bromsar glas ljuset över huvud taget?
 Ljus blir inte trött.
 Och det vadar inte genom glaset
@@ -49,9 +49,9 @@ så det färdas en längre sicksackväg.
 
 <!-- S09 -->
 Det kan vi testa.
-Mät glaset för sig,
-så är ljuset i det ungefär en tredjedel långsammare.
-Mät den färdiga fibern,
+Mät ljusets hastighet i själva glaset,
+så är den ungefär en tredjedel lägre.
+Mät den i den färdiga fibern,
 så är skillnaden mellan mätningarna
 mindre än en halv procent.
 
@@ -67,7 +67,7 @@ ett ögonblick senare.
 Många små fördröjningar som läggs ihop.
 
 <!-- S12 -->
-Det är en prydlig bild.
+Det är en snygg och enkel förklaring.
 Men det är inte så fysiker
 faktiskt förklarar det.
 Deras version är märkligare.
@@ -75,7 +75,7 @@ Och i den väntar ingenting någonsin.
 
 <!-- S13 -->
 Börja med vad ljus är:
-en våg av elektriskt fält,
+en våg i det elektriska fältet,
 som stiger och sjunker
 ungefär 200 biljoner gånger
 i sekunden i en fiberkabel.
@@ -106,7 +106,7 @@ Den sänder ut en egen liten våg,
 med samma frekvens.
 
 <!-- S18 -->
-Och den lilla vågen är ur takt.
+Och den lilla vågen är förskjuten.
 Den släpar efter
 ljuset som skapade den.
 
@@ -118,7 +118,7 @@ som ligger efter.
 
 <!-- S20 -->
 Summan är samma våg,
-bara lite tillbakaskjuten.
+bara lätt knuffad bakåt.
 Dess vågtoppar kommer fram
 en aning senare
 än de annars skulle ha gjort.
@@ -135,17 +135,17 @@ och längre efter.
 Och en verklig signal
 är inte en enda perfekt våg.
 Det är en kort puls,
-som består av ett smalt frekvensområde.
-Glaset håller tillbaka varje frekvens
+som består av vågor inom ett smalt frekvensområde.
+Glaset håller tillbaka var och en av dem
 lite olika mycket,
-så punkten där de alla sammanfaller,
+så punkten där deras vågtoppar sammanfaller,
 själva pulsen,
 hamnar ännu mer efter än vågtopparna.
 Det är den fördröjningen som spelar roll i en kabel.
 
 <!-- S23 -->
 Nu kommer det märkliga.
-De enskilda vågorna i den här bilden
+De enskilda vågorna i den här förklaringen
 färdas med full ljushastighet.
 Men de färdas inte ensamma.
 
@@ -197,10 +197,10 @@ så blir det tvärtom.
 
 <!-- S32 -->
 Ljus i en luftkärna
-studsar inte rent mot glaset.
+reflekteras inte helt av glaset.
 En del av det läcker in i glaset vid varje studs.
 Ett vanligt glasrör
-låter bara ljuset rinna bort.
+släpper bara ut ljuset.
 
 <!-- S33 -->
 För att hålla ljuset i luften
@@ -232,7 +232,7 @@ ungefär tre centimeter.
 <!-- S38 -->
 Under de följande åren
 blev den mycket bättre,
-och sedan tog det stopp.
+och sedan stötte den på en vägg.
 Dess tunna glasväggar
 hade små krusningar,
 som frusit fast när fibern drogs.
@@ -274,22 +274,22 @@ för vissa färger och släcker ut varandra för andra.
 Vid rätt tjocklek
 för ljuset i din kabel
 interfererar de två reflexerna
-så att glasväggen blir
-en dålig väg ut för ljuset.
+så att ljuset har svårt att ta sig
+ut genom glasväggen.
 Det mesta av ljuset
 vänds tillbaka in i den ihåliga kärnan.
 
 <!-- S45 -->
 Så ljuset hålls inte kvar
 av en massiv vägg.
-Det hålls kvar av reflexer
-från de tunna glashinnorna,
-formade av interferens.
+Det hålls kvar av reflexer,
+formade av interferens
+i de tunna glashinnorna.
 
 <!-- S46 -->
 Samma sak som bromsar ljuset
 inuti glas
-är det som håller det borta från glaset.
+är det som håller det utanför glaset.
 
 <!-- S47 -->
 I de bästa konstruktionerna
@@ -318,7 +318,7 @@ I åratal förlorade den mycket mer ljus
 
 <!-- S51 -->
 Sedan, år 2025,
-rapporterade ett team från Microsoft
+presenterade ett team från Microsoft
 och University of Southampton
 en ihålig fiber
 som fortfarande har hälften av sitt ljus
@@ -326,7 +326,7 @@ efter 33 kilometer.
 
 <!-- S52 -->
 Den bästa massiva glasfiber som någonsin tillverkats
-klarar ungefär 21.
+klarar ungefär 21 kilometer.
 
 <!-- S53 -->
 Så en fiber full av luft
@@ -339,7 +339,7 @@ får vi gå tillbaka till 1966.
 
 <!-- S55 -->
 På den tiden var glasfiber oanvändbar
-över alla verkliga avstånd.
+på alla längre sträckor.
 Redan efter 20 meter
 var 99 procent av ljuset
 borta.
@@ -353,7 +353,7 @@ Det var föroreningarna i glaset.
 Gör glaset så rent
 att en procent av ljuset finns kvar
 efter en hel kilometer,
-så skulle fiber kunna bära telefonsamtal.
+så skulle fiber kunna överföra telefonsamtal.
 
 <!-- S58 -->
 Fyra år senare
@@ -361,8 +361,8 @@ tillverkade Corning en fiber som klarade det.
 Kao fick senare ett Nobelpris.
 
 <!-- S59 -->
-Sedan följde årtionden
-av allt renare glas,
+Sedan gjordes glaset renare
+och renare i årtionden,
 tills glaset självt blev gränsen.
 
 <!-- S60 -->
@@ -380,9 +380,9 @@ har den bästa glasfibern blivit bättre
 med mindre än tio procent.
 
 <!-- S62 -->
-Vägen förbi glasets gräns
-var inte bättre glas.
-Det var mindre av det.
+Det var inte bättre glas
+som tog oss förbi glasets gräns.
+Det var mindre glas.
 
 <!-- S63 -->
 Så vad får du ut av en ihålig fiber?
@@ -398,15 +398,15 @@ För vissa allt.
 <!-- S65 -->
 År 2010 lade ett företag
 runt 300 miljoner dollar
-på en rakare glasfiberkabel
+på en glasfiberkabel med rakare sträckning
 från Chicago till New Jersey,
 för aktiehandlare.
 En tur och retur tog 13 millisekunder.
 
 <!-- S66 -->
 Inom tre år
-slogs den av mikrovågstorn
-genom fri luft.
+slogs den tiden av mikrovågstorn
+som skickar signalen genom luften.
 Ungefär åtta millisekunder.
 
 <!-- S67 -->
@@ -417,8 +417,8 @@ En rak linje genom luft
 är svår att slå.
 
 <!-- S68 -->
-Microsoft köpte företaget i Southampton
-som står bakom tekniken år 2022.
+År 2022 köpte Microsoft företaget i Southampton
+som står bakom tekniken.
 Nu bygger Microsoft in ihålig fiber
 i nätverket för sina datacenter.
 
@@ -426,8 +426,8 @@ i nätverket för sina datacenter.
 I ett halvt sekel
 var sättet att skicka ljus längre
 att göra glaset renare.
-Det som till slut slog det
-var mest ingenting.
+Det som till slut slog glaset
+var nästan ingenting alls.
 
 <!-- S70 -->
 Så här kommer en fråga till dig.

@@ -20,7 +20,7 @@ damla geri gelir.
 Neredeyse tam başladığı yere.
 
 <!-- S05 -->
-Bu, geriye sarılmış bir film değil.
+Bu, tersten oynatılan bir film değil.
 Gerçek bir gösterim;
 ilk kez 1960'ta anlatıldı
 ve hâlâ fizik derslerinde gösteriliyor.
@@ -36,7 +36,7 @@ her yerde yapmanı ne engelliyor?
 Daha önceki bir videoda,
 düşen bir yumurtanın neden kırıldığına
 ve neden asla yeniden birleşmediğine baktık.
-Kırık olmanın, bütün olmaktan
+Kırık olmanın, bütün olmaya göre
 çok çok daha fazla yolu var.
 
 <!-- S08 -->
@@ -72,13 +72,13 @@ ve gaz ayrışırdı.
 Denklemlerde bunu yasaklayan hiçbir şey yok.
 
 <!-- S14 -->
-Zamanı tek yönde akıtan şey her neyse,
-diye savundu Loschmidt,
-yalnızca bu yasalardan gelemez.
+Loschmidt'in savı şuydu:
+zamanı tek yönde akıtan şey her neyse,
+yalnızca bu yasalardan kaynaklanıyor olamaz.
 
 <!-- S15 -->
 Akla gelen cevap şu:
-kimse her molekülü tersine çeviremez.
+kimse her molekülün yönünü tersine çeviremez.
 Ama durum bundan da kötü.
 Çevirebilsen bile,
 bunu kusursuz yapman gerekirdi.
@@ -94,16 +94,16 @@ tek bir gram maddeyi
 bir santimetre kaydır.
 
 <!-- S18 -->
-Onun Dünya'daki çekim etkisi
+O gramın Dünya'daki çekim etkisi
 gülünç derecede küçük bir miktar değişir.
 Yine de saniyenin milyonda biri içinde
 buradaki bir kavanoz havanın molekülleri
 farklı yollar izlemeye başlardı.
 
 <!-- S19 -->
-Yani bir gazı tersine çevirmek,
-her molekülü bilmek demek değil.
-Geri kalan her şeyi de bilmek demek.
+Yani bir gazın hareketini tersine çevirmek için
+her molekülü bilmek yetmez.
+Geri kalan her şeyi de bilmek gerekir.
 
 <!-- S20 -->
 Kulağa umutsuz geliyor.
@@ -118,8 +118,8 @@ Her biri minicik, dönen bir topaç gibi
 alanın etrafında yalpalar.
 
 <!-- S22 -->
-Hepsine birlikte bir itme ver,
-uyum içinde yalpalarlar
+Hepsini aynı anda it,
+hepsi aynı ritimde yalpalar
 ve bu, bir bobinle
 yakalayabileceğin bir sinyal üretir.
 
@@ -129,14 +129,14 @@ biraz farklı bir alanda durur,
 bu yüzden her biri
 biraz farklı bir hızla yalpalar.
 Saniyenin küçük bir kesrinde
-uyumları bozulur
+bu ortak ritim bozulur
 ve sinyal sönüp gider.
 
 <!-- S24 -->
 Düzen, pusa dönüşüyor.
 
 <!-- S25 -->
-Sonra Hahn onları
+Sonra Hahn onlara
 ikinci bir radyo dalgası darbesi gönderdi.
 
 <!-- S26 -->
@@ -147,7 +147,7 @@ yavaşlar geride kalıyor.
 
 <!-- S27 -->
 Şimdi herkes arkasını dönüyor
-ve aynı hızla geri koşuyor.
+ve kendi hızıyla geri koşuyor.
 Hızlıların gideceği yol daha uzun,
 ama onlar hızlı.
 Hepsi başlangıç çizgisine
@@ -166,10 +166,10 @@ bunlara dayanıyor.
 
 <!-- S30 -->
 Ama Hahn'ın hilesi
-yalnızca tek bir tür düzensizliği geri alıyordu.
+yalnızca bir tür düzensizliği giderebiliyordu.
 Çekirdekler ayrıca
 birbirlerini itip çekiyordu
-ve eko bunu geri alamıyordu.
+ve eko bunu gideremiyordu.
 
 <!-- S31 -->
 Bu yüzden 1970'te
@@ -189,7 +189,7 @@ Ve bunu kendileri de söylediler,
 Ve işe yaradı.
 Sinyal geri geldi.
 Ama tamamen değil.
-Ve tersine çevirmeden önce
+Ve kuvvetleri tersine çevirmeden önce
 ne kadar uzun beklerlerse,
 o kadar azı geri geliyordu.
 
@@ -201,13 +201,13 @@ boya molekülleri de kendi kendine
 rastgele biraz dolaşır.
 
 <!-- S36 -->
-Silindiri geri çevirmek
-çekilip uzamayı geri alır.
-Dolaşmayı geri almaz.
+Silindiri geri döndürmek
+uzamayı tersine çevirir.
+Rastgele dolaşmayı tersine çevirmez.
 
 <!-- S37 -->
 Hâlâ kontrolünde olan
-her şeyi geri alabilirsin.
+her şeyi tersine çevirebilirsin.
 
 <!-- S38 -->
 Bilginin bir kısmı
@@ -230,8 +230,8 @@ Ve foton
 <!-- S42 -->
 Tek bir foton, olabilecek
 en basit sistemlerden biri sayılır.
-Ama yöntemin hakkında hiçbir şey bilmediği
-bir değişimin gerçek bir geri sarımıydı.
+Ama yöntem, hakkında hiçbir şey bilmediği
+bir değişimi gerçekten geri sarmıştı.
 
 <!-- S43 -->
 Ve Kasım 2026'da
@@ -246,14 +246,14 @@ nerede durduğuna bağlı olarak
 biraz farklı bir hızda işler.
 
 <!-- S45 -->
-Ve kuantum bir nesne
+Ve bir kuantum nesnesi
 aynı anda iki durumda bulunabilir.
 Öyleyse içinde atomlar olan kapalı bir kutuyu,
 zamanın iki farklı hızda aktığı
 bu türden iki duruma aynı anda koy.
 
 <!-- S46 -->
-İki sürüm yeniden
+Kutunun iki versiyonu yeniden
 bir araya getirildiğinde birbiriyle girişim yapar.
 Ardından son bir kontrol gelir
 ve denemelerin neredeyse hepsi buna takılır.
@@ -265,19 +265,19 @@ geriye akmış gibi davranır.
 Bunu görmenin bir yolunu bile öneriyorlar.
 Atomları uyar, enerjilerini ışık olarak
 vermeye başlamalarına izin ver,
-sonra işlemi çalıştır.
+sonra işlemi uygula.
 
 <!-- S48 -->
 İşe yararsa,
-bazı atomlar girdiklerinden
-daha uyarılmış olarak çıkar.
-Geri alınmış bir bozunma.
+bazı atomlar işlemin sonunda
+başlangıçtakinden daha uyarılmış olur.
+Tersine çevrilmiş bir ışıma.
 
 <!-- S49 -->
 Bu yalnızca bir düşünce deneyi.
-En umutlu örneklerinde bile
-kabaca 1'in ardından 23 sıfır gelen
-sayıda denemeden yalnızca biri
+En iyimser örneklerinde bile
+kabaca 23 sıfırlı bir sayı kadar
+denemeden yalnızca biri
 kontrolü geçerdi.
 Yazarların kendileri de
 bu tür sayılara saçma diyor.
@@ -292,13 +292,13 @@ milyonda biri boyunca,
 hâlâ hatırladığı sürece.
 
 <!-- S52 -->
-Ondan sonra iki sürüm
+Ondan sonra iki versiyon
 artık yetmez.
 Çok daha fazlası gerekir
 ve kontrolü geçen denemeler
-katlanarak seyrekleşir.
-Saniyenin milyarda birini geri almak
-yaklaşık bir milyon sürüm gerektirirdi.
+üstel olarak seyrekleşir.
+Saniyenin milyarda birini geri sarmak için
+yaklaşık bir milyon versiyon gerekirdi.
 
 <!-- S53 -->
 Onların sözleriyle,
@@ -313,7 +313,7 @@ frekans aralığı demek.
 Bu aralık ne kadar genişse,
 çevre, atomların ne yaptığını
 o kadar çabuk unutur
-ve geri yöneltmek o kadar zorlaşır.
+ve süreci geri çevirmek o kadar zorlaşır.
 
 <!-- S55 -->
 Yine aynı ders.
@@ -399,13 +399,13 @@ ve biraz ısıya dönüştü.
 
 <!-- S69 -->
 O tek saniyeyi bile geri sarmak için
-hepsini eve geri getirmen gerekirdi.
+hepsini geri getirmen gerekirdi.
 
 <!-- S70 -->
 İşte gereken bu.
 Yeni bir fizik yasası değil.
-Sadece her şey.
-Geriye.
+Sadece her şeyin
+geri gelmesi.
 
 <!-- S71 -->
 O zaman sana bir sorum var.

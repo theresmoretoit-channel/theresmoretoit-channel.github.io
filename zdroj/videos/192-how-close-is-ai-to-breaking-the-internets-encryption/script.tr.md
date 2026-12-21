@@ -10,8 +10,8 @@ Elon Musk yanıt verdi:
 “Bunu birkaç kişiden duydum.”
 Tanınmış bir bilgisayar bilimci de
 “neredeyse emin” olduğunu yazdı:
-laboratuvarlar elinde bomba gibi bulgular tutuyordu,
-hem de kriptografi için.
+laboratuvarların elinde, kriptografi dünyasında
+bomba etkisi yaratacak bulgular vardı.
 
 <!-- S03 -->
 Sonra, 2 Aralık'ta
@@ -34,12 +34,12 @@ kısımdan başlayalım.
 
 <!-- S06 -->
 Eylül 2026'da
-herkese açık bir rekor kırıldı.
+kayıtlara geçmiş bir rekor kırıldı.
 Bir araştırmacı, Claude'u kullanarak,
 yani Anthropic'in yapay zekâ modelini,
 Anthropic'in bilgisayarlarında,
-şimdiye kadar herkesin önünde kırılmış
-en büyük RSA sayısını kırdı.
+bugüne kadar çözüldüğü açıklanan
+en büyük RSA sayısını çözdü.
 
 <!-- S08 -->
 Bu rekorun ne anlama geldiğini görmek için
@@ -74,7 +74,7 @@ yine o iki asala.
 <!-- S11c -->
 Hepsini tek tek deneyemezsin de.
 O büyüklükteki asal sayıların sayısı
-kabaca 1'in ardından 305 sıfır gelen bir sayı.
+kabaca 1'in yanına 305 sıfır koyunca çıkan sayı kadar.
 Bu, tüm evrendeki atomların
 sayısından çok daha fazla.
 
@@ -102,16 +102,16 @@ Rekorlar da tam olarak bununla ilgili.
 İnsanlar bunu
 neredeyse elli yıldır deniyor.
 Ve sürekli güncellenen bir skor tablosu var:
-herkese açık meydan okuma sayılarından bir liste,
+çarpanlarına ayrılması için yayımlanan sayılar,
 her biri bir öncekinden daha büyük.
 
 <!-- S16 -->
 Şubat 2020'de
 altı araştırmacıdan oluşan bir ekip
 829 bitlik bir sayıyı çarpanlarına ayırdı.
-Bu, kabaca
+Yapılan hesaplama,
 tek bir bilgisayar çekirdeğinin
-2700 yıl çalışmasına denk bir hesaplamaydı
+2700 yıl çalışmasına denkti
 ve birçok makineye dağıtılmıştı.
 
 <!-- S17 -->
@@ -145,7 +145,7 @@ işin nereye gittiği apaçık görünüyor.
 Ama yapay zekânın gerçekte ne yaptığına bak.
 
 <!-- S23 -->
-İki rekor da aynı yöntemi kullandı:
+İki rekor da aynı yöntemle kırıldı:
 genel sayı cismi eleği.
 Büyük bir sayıyı çarpanlarına ayırmanın
 bilinen en iyi yolu bu,
@@ -160,15 +160,15 @@ yöntemin kendisini kayda değer ölçüde iyileştirmedi.
 
 <!-- S25 -->
 Yapay zekânın yaptığı mühendislikti.
-Yazılımı yeniden yazdı,
-grafik çiplerinde çalışsın diye,
-sıradan işlemcilerin yerine.
+Yazılımı, sıradan işlemciler yerine
+grafik çiplerinde çalışacak şekilde
+yeniden yazdı.
 
 <!-- S26 -->
 Sonra hesaplamayı
-başka işlerin arasındaki boşluklarda çalıştırdı,
-yani aksi hâlde
-boşta bekleyecek makinelerde.
+başka işlerden arta kalan zamanlarda,
+aksi hâlde boşta bekleyecek
+makinelerde çalıştırdı.
 
 <!-- S27 -->
 Weis 2048'e kadar çip kullandı,
@@ -179,14 +179,14 @@ yaklaşık 400 bin dolara mal olurdu.
 <!-- S28 -->
 Bu gerçek bir ilerleme.
 İki durumda da bir araştırmacı ve bir yapay zekâ
-uzmanlık gerektiren bir yazılımı
+bu işe özel bir yazılımı
 yeni donanıma uyarladı
 ve altı yıllık bir rekoru kırdı.
 
 <!-- S29 -->
-Ama bu, aynı eski yöntem,
+Ama bu hâlâ aynı eski yöntem,
 sadece daha hızlı çalışıyor.
-Ve hız bir duvara çarpıyor.
+Ve daha hızlısı da bir yerde duvara tosluyor.
 
 <!-- S30 -->
 Her ek bit
@@ -198,7 +198,7 @@ sabit bir miktar iş eklemiyor.
 896 bitten 1024 bite çıkmak
 işi kabaca 30 kat zorlaştırıyor.
 Lu'nun tahminine göre
-1024 bitlik bir sayıyı bugün ayırmak
+1024 bitlik bir sayıyı bugün çarpanlarına ayırmak
 yaklaşık 30 milyon dolara mal olurdu.
 
 <!-- S32 -->
@@ -227,10 +227,10 @@ Ama işin iki “aması” var.
 <!-- S37 -->
 Birincisi eski anahtarlar.
 Weis, hesaplamasının şunu gösterdiğini yazdı:
-1024 bitlik anahtarlar artık
-pek çok kuruluşun ulaşabileceği yerde,
-veri merkezi büyüklüğünde
-grafik çipi filosu olan kuruluşların.
+elinde veri merkezi ölçeğinde
+grafik çipi olan pek çok kuruluş
+artık 1024 bitlik anahtarları
+kırabilecek durumda.
 
 <!-- S38 -->
 Bu anahtarlar yıllar önce emekliye ayrıldı.
@@ -247,8 +247,8 @@ mesela eski bir SSH giriş anahtarı,
 <!-- S39 -->
 Kasım 2026'da
 Google DeepMind'ın bildirdiğine göre
-yapay zekâ ajanları yeni yollar bulmuştu:
-tam da bu anahtarlara saldırmanın.
+yapay zekâ ajanları tam da bu anahtarlara
+saldırmanın yeni yollarını bulmuştu.
 
 <!-- S40 -->
 Biri RSA'nın imza atma şeklini hedef aldı,
@@ -263,8 +263,8 @@ yaklaşık üç buçuk kat azalttı.
 <!-- S41 -->
 Diğeri ise gerçekten sayıların peşine düştü.
 Zaten bu boyutta
-çok sayıda anahtarı ayırıyorsan,
-her ek anahtar
+çok sayıda anahtarı kırıyorsan,
+her ek anahtarı kırmak
 yaklaşık 30 kat daha ucuza gelirdi.
 Yine, sadece kâğıt üzerinde.
 
@@ -273,19 +273,19 @@ Yine, sadece kâğıt üzerinde.
 Ama neyin değiştiğine dikkat et.
 Bu sefer yapay zekâ sadece
 eski bir yöntemi daha hızlı çalıştırmadı.
-Daha iyi bir matematik buldu.
+Matematiksel olarak daha iyi bir yöntem buldu.
 En azından kâğıt üzerinde.
 
 <!-- S43 -->
 Ve işte ikinci “ama” bu.
 
 <!-- S44 -->
-Şimdiye kadar ölçtüğümüz her şey
-yöntemin aynı kaldığını varsayıyor.
+Şimdiye kadarki bütün ölçümlerimizde
+yöntemin aynı kaldığını varsaydık.
 Yalnızca donanım gelişiyor.
 
 <!-- S45 -->
-Büyük sayıları ayırmanın zor olduğunu
+Büyük sayıları çarpanlarına ayırmanın zor olduğunu
 bugüne kadar kimse kanıtlamadı.
 Sadece kimsenin
 henüz hızlı bir yol bulmadığını biliyoruz.
@@ -302,7 +302,7 @@ kilitlenmiş bir mesaj.
 <!-- S48 -->
 İçlerinden biri, Ron Rivest,
 şöyle bir tahminde bulundu:
-yaklaşık bu büyüklükte bir sayıyı ayırmak
+yaklaşık bu büyüklükte bir sayıyı çarpanlarına ayırmak
 40 katrilyon yıl sürerdi.
 
 <!-- S49 -->
@@ -324,10 +324,10 @@ Tahmin birkaç bitle şaşmadı.
 çünkü biri daha iyi bir fikir buldu.
 
 <!-- S52 -->
-Yani “ne kadar yakın” sorusu
+Yani “ne kadar yakın” olduğu
 aslında bitlerle ölçülemez.
 Daha iyi bir yöntem
-biraz daha yakın ya da biraz daha uzak olmaz.
+bir bit daha yakın ya da bir bit daha uzak olmaz.
 Ya vardır,
 ya da yoktur.
 
@@ -340,8 +340,8 @@ söyleyen bilim insanı,
 sonradan şunu ekledi: emin olduğu kısımlar
 büyük sayıları hızla çarpanlarına ayıracak
 bir yöntemin çok gerisinde kalıyordu.
-Söylenti, diye yazdı,
-söylentidir, söylentidir.
+Şöyle yazdı:
+Söylenti söylentidir, söylentidir.
 
 <!-- S55 -->
 Ama 5 Aralık'ta
@@ -350,12 +350,12 @@ ortak bir açıklama yaptı.
 
 <!-- S56 -->
 İki şirketteki araştırmacılar,
-birbirinden bağımsız çalışarak,
-zayıflıklar bulmuştu:
-“internetin güvenliğini sağlayan
-kriptografinin bir kısmında”,
+birbirinden bağımsız olarak,
 henüz kamuya açık olmayan
-modelleri test ederken.
+modelleri test ederken
+“internetin güvenliğini sağlayan
+kriptografinin bir kısmında”
+zayıflıklar bulmuştu.
 
 <!-- S56b -->
 Bunları
@@ -371,10 +371,10 @@ ve başından beri vardı.”
 <!-- S58 -->
 Söylediklerine göre bulgular
 kamu için acil bir tehdit değil
-ve şunları etkilemiyor:
-yeni kuantum sonrası standartlar.
-Bunlar “farklı matematik ilkelerine dayanıyor
-ve aynı zayıflıkları taşımıyor.”
+ve yeni kuantum sonrası
+standartları etkilemiyor.
+Bu standartlar “aynı zayıflıkları taşımayan
+farklı matematik ilkelerine dayanıyor.”
 
 <!-- S58b -->
 Söylemedikleri şu:
@@ -383,17 +383,17 @@ Ve bunu nasıl yaptıklarını yayımlamayacaklar.
 
 <!-- S59 -->
 Bir şey daha söylediler.
-İki şirket de öne çekiyor:
-kendi sistemlerinin
-kuantum sonrası kriptografiye geçişini,
-yani gelecekteki kuantum bilgisayarlara dayanacak şifrelemeye,
-birkaç yıl sonrasından
-2027'nin ilk yarısına.
+İki şirket de kendi sistemlerinin
+kuantum sonrası kriptografiye geçişini
+öne çekiyor. Bu kriptografi, gelecekteki
+kuantum bilgisayarlara direnecek şekilde tasarlandı.
+Geçiş artık birkaç yıl sonraya değil,
+2027'nin ilk yarısına planlanıyor.
 
 <!-- S59b -->
 Peki kuantum bilgisayarlar işin neresinde?
 1994'te Peter Shor adlı bir matematikçi
-büyük sayıları hızla ayırmanın bir yolunu buldu.
+büyük sayıları hızla çarpanlarına ayırmanın yolunu buldu.
 Ama bunun için büyük bir kuantum bilgisayar gerekiyor
 ve henüz kimse yeterince büyüğünü yapamadı.
 

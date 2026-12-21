@@ -19,16 +19,16 @@ Biały Dom, NSA i CISA
 wydały wspólne oświadczenie.
 Amerykańskie firmy AI, jak czytamy,
 zgłosiły odkrycia,
-które dotyczą części kryptografii
+które mają wpływ na część kryptografii
 używanej obecnie.
 
 <!-- S04 -->
 Której kryptografii?
-Tego nie powiedzieli.
+Tego nie ujawniono.
 
 <!-- S05 -->
-Więc jak blisko jest AI
-złamania szyfrowania internetu?
+Więc jak blisko złamania szyfrowania
+internetu jest AI?
 Zacznijmy od tej części,
 którą naprawdę da się zmierzyć.
 
@@ -38,8 +38,8 @@ padł publiczny rekord.
 Badacz korzystający z Claude'a,
 modelu AI firmy Anthropic,
 na komputerach Anthropic,
-złamał największą liczbę RSA,
-jaką kiedykolwiek publicznie złamano.
+rozłożył na czynniki największą liczbę RSA,
+jaką kiedykolwiek publicznie rozłożono.
 
 <!-- S08 -->
 Żeby zrozumieć, co oznacza ten rekord,
@@ -73,8 +73,8 @@ Nie ma żadnego małego dzielnika, który dałoby się znaleźć najpierw.
 
 <!-- S11c -->
 I nie da się po prostu wypróbować wszystkich.
-Liczb pierwszych tej wielkości
-jest mniej więcej tyle, ile wynosi 1 z 305 zerami.
+Ile jest liczb pierwszych tej wielkości?
+Mniej więcej jedynka i 305 zer.
 To o wiele więcej, niż jest atomów
 w całym wszechświecie.
 
@@ -93,10 +93,10 @@ na przykład w wielu certyfikatach,
 którymi strony internetowe dowodzą, kim są.
 
 <!-- S14 -->
-Więc najprostszy sposób, żeby złamać RSA,
+Więc najbardziej bezpośredni sposób na złamanie RSA
 to rozłożyć tę publiczną liczbę
 z powrotem na dwie liczby pierwsze.
-I o tym właśnie są te rekordy.
+Tego właśnie dotyczą te rekordy.
 
 <!-- S15 -->
 Ludzie próbują tego
@@ -109,10 +109,10 @@ każda większa od poprzedniej.
 W lutym 2020
 zespół sześciu badaczy
 rozłożył liczbę o długości 829 bitów.
-Zajęło to tyle,
-co jeden rdzeń procesora
-pracujący przez 2700 lat,
-rozłożone na wiele maszyn.
+Jednemu rdzeniowi procesora
+zajęłoby to 2700 lat,
+ale pracę rozdzielono
+między wiele maszyn.
 
 <!-- S17 -->
 Potem nic.
@@ -133,7 +133,7 @@ Steve Weis, pracując z Claude'em,
 rozłożył liczbę o długości 896 bitów.
 
 <!-- S20 -->
-Sześć lat niczego,
+Przez sześć lat nic,
 a potem dwa rekordy w szesnaście dni,
 oba z AI.
 
@@ -145,7 +145,7 @@ wydaje się oczywiste, dokąd to zmierza.
 Ale zobacz, co AI tak naprawdę zrobiła.
 
 <!-- S23 -->
-Oba rekordy użyły tej samej metody:
+W obu rekordach użyto tej samej metody:
 ogólnego sita ciała liczbowego.
 To najlepszy znany sposób
 na rozłożenie dużej liczby,
@@ -185,13 +185,13 @@ i pobili rekord sprzed sześciu lat.
 
 <!-- S29 -->
 Ale to ta sama stara metoda,
-tylko działająca szybciej.
-A szybsze liczenie prędzej czy później uderza w ścianę.
+tylko że działa szybciej.
+A „szybciej” w końcu dochodzi do ściany.
 
 <!-- S30 -->
-Każdy dodatkowy bit
-nie dokłada stałej porcji pracy.
-Praca rośnie o wiele szybciej
+To nie tak, że każdy kolejny bit
+dokłada tyle samo pracy.
+Nakład pracy rośnie o wiele szybciej
 niż sama liczba.
 
 <!-- S31 -->
@@ -204,7 +204,7 @@ kosztowałoby około 30 milionów dolarów.
 <!-- S32 -->
 A przejście z 1024 na 2048,
 czyli rozmiar, który naprawdę chroni sieć,
-sprawia, że jest jeszcze
+sprawia, że zadanie jest jeszcze
 mniej więcej miliard razy trudniejsze.
 
 <!-- S33 -->
@@ -228,19 +228,19 @@ Ale są dwa haczyki.
 Pierwszy to stare klucze.
 Weis napisał, że jego obliczenia pokazują,
 że klucze 1024-bitowe są teraz w zasięgu
-wielu organizacji
-z flotami układów graficznych
-na skalę centrum danych.
+wielu organizacji,
+które mają tyle układów graficznych
+co całe centrum danych.
 
 <!-- S38 -->
 Te klucze wycofano lata temu.
-Ale wycofane nie znaczy zniknęły.
+Ale to, że je wycofano, nie znaczy, że zniknęły.
 Niektóre stare urządzenia i systemy
 wciąż ich używają
 i nie zawsze da się je zaktualizować.
 
 <!-- S38b -->
-Jeśli sam wciąż używasz klucza 1024-bitowego,
+Jeśli ty też wciąż używasz klucza 1024-bitowego,
 na przykład starego klucza do logowania przez SSH,
 to dobry moment, żeby go wymienić.
 
@@ -264,7 +264,7 @@ mniej więcej trzy i pół raza.
 Drugi rzeczywiście brał się za liczby.
 Jeśli już rozkładasz
 wiele kluczy tej wielkości,
-każdy kolejny kosztowałby
+rozłożenie każdego kolejnego kosztowałoby
 mniej więcej 30 razy mniej.
 Znowu tylko na papierze.
 
@@ -273,15 +273,15 @@ Znowu tylko na papierze.
 Ale zauważ, co się zmieniło.
 Tym razem AI nie tylko
 przyspieszyła starą metodę.
-Wymyśliła lepszą matematykę.
+Wymyśliła lepsze podejście matematyczne.
 Przynajmniej na papierze.
 
 <!-- S43 -->
 I to jest ten drugi haczyk.
 
 <!-- S44 -->
-Wszystko, co do tej pory zmierzyliśmy,
-zakłada, że metoda się nie zmienia.
+We wszystkich dotychczasowych pomiarach
+zakładaliśmy, że metoda się nie zmienia.
 Lepszy staje się tylko sprzęt.
 
 <!-- S45 -->
@@ -291,7 +291,7 @@ Wiemy tylko, że nikt
 nie znalazł jeszcze szybkiego sposobu.
 
 <!-- S46 -->
-A już raz nas to zaskoczyło.
+A już kiedyś nas to zaskoczyło.
 
 <!-- S47 -->
 W 1977 trzej twórcy RSA
@@ -319,15 +319,15 @@ Ukryta wiadomość brzmiała:
 <!-- S51 -->
 Komputery przyspieszyły, owszem.
 Ale przede wszystkim zmieniła się metoda.
-Szacunek nie pomylił się o kilka bitów.
-Zawiódł,
+Oszacowanie nie chybiło o kilka bitów.
+Chybiło,
 bo ktoś miał lepszy pomysł.
 
 <!-- S52 -->
 Więc „jak blisko”
 nie da się tak naprawdę zmierzyć w bitach.
 Lepsza metoda
-nie jest odrobinę bliżej ani odrobinę dalej.
+nie jest ani o bit bliżej, ani o bit dalej.
 Albo istnieje,
 albo nie.
 
@@ -379,16 +379,16 @@ niemających tych samych słabości”.
 <!-- S58b -->
 Nie powiedzieli,
 której kryptografii to dotyczy.
-I nie opublikują, jak to zrobili.
+I nie ujawnią, jak to zrobili.
 
 <!-- S59 -->
 Powiedzieli jeszcze jedno.
 Obie firmy przyspieszają
 przejście własnych systemów
 na kryptografię postkwantową,
-zaprojektowaną tak, by przetrwała przyszłe komputery kwantowe,
-z „za kilka lat”
-na pierwszą połowę 2027.
+która ma się oprzeć przyszłym komputerom kwantowym.
+Przejście miało nastąpić za kilka lat,
+teraz ma nastąpić w pierwszej połowie 2027.
 
 <!-- S59b -->
 Skąd tu komputery kwantowe?
@@ -400,17 +400,17 @@ a dostatecznie dużego nikt jeszcze nie zbudował.
 <!-- S59c -->
 Kryptografia postkwantowa to nowe zamki,
 zbudowane na innej matematyce,
-których żadna znana metoda nie otworzy szybko,
+których żadna znana metoda szybko nie sforsuje,
 na żadnym rodzaju komputera.
 
 <!-- S60 -->
-Nic z tego nie mówi, że RSA jest złamane.
-Mówi nam tylko, co te dwie firmy
+Z tego wszystkiego nie wynika, że RSA złamano.
+Wiemy tylko, co te dwie firmy
 robią z własnymi systemami.
 
 <!-- S63 -->
-Więc jak blisko jest AI
-złamania szyfrowania internetu?
+Więc jak blisko złamania szyfrowania
+internetu jest AI?
 
 <!-- S64 -->
 Metodą siłową:
@@ -420,7 +420,7 @@ poza laboratoriami nikt tego nie wie.
 
 <!-- S65 -->
 Więc prawdziwe pytanie nie brzmi,
-jak trudno jest dziś otworzyć zamek.
+jak trudno jest dziś sforsować zamek.
 Tylko jak szybko zdążymy wymienić zamki,
 kiedy ktoś już wpadnie na ten pomysł.
 

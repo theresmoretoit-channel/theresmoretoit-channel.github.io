@@ -19,7 +19,7 @@ vydaly Bílý dům, NSA a CISA
 společné prohlášení.
 Americké AI firmy podle něj
 nahlásily objevy,
-které se týkají části kryptografie,
+které mají dopad na část kryptografie,
 jež se dnes používá.
 
 <!-- S04 -->
@@ -30,7 +30,7 @@ To neřekli.
 Jak blízko je tedy AI
 k prolomení šifrování internetu?
 Začněme tou částí,
-kterou se dá skutečně změřit.
+která se dá skutečně změřit.
 
 <!-- S06 -->
 V září 2026
@@ -38,8 +38,8 @@ padl veřejný rekord.
 Výzkumník s pomocí Clauda,
 modelu AI od Anthropicu,
 na počítačích Anthropicu
-prolomil největší číslo RSA,
-jaké se kdy veřejně podařilo prolomit.
+rozlouskl největší číslo RSA,
+jaké kdy kdo veřejně rozlouskl.
 
 <!-- S08 -->
 Abychom pochopili, co ten rekord znamená,
@@ -73,8 +73,8 @@ Nemá žádného malého dělitele, který by šel najít dřív.
 
 <!-- S11c -->
 A všechna se vyzkoušet nedají.
-Prvočísel téhle velikosti je zhruba
-jednička a za ní 305 nul.
+Počet takhle velkých prvočísel
+je zhruba jednička a za ní 305 nul.
 To je mnohem víc, než kolik je atomů
 v celém vesmíru.
 
@@ -145,7 +145,7 @@ zdá se jasné, kam to směřuje.
 Jenže se podívej, co AI doopravdy udělala.
 
 <!-- S23 -->
-Oba rekordy použily stejnou metodu:
+Oba rekordy padly stejnou metodou:
 obecné síto číselného tělesa.
 Je to nejlepší známý způsob,
 jak rozložit velké číslo,
@@ -166,7 +166,7 @@ místo na běžných procesorech.
 
 <!-- S26 -->
 Pak výpočet pouštěla
-v mezerách mezi jinou prací,
+ve chvílích mezi jinou prací,
 na strojích, které by jinak
 stály nečinně.
 
@@ -186,25 +186,25 @@ a překonal šest let starý rekord.
 <!-- S29 -->
 Jenže je to pořád stará metoda,
 jen běží rychleji.
-A rychlost narazí na zeď.
+A zrychlování jednou narazí na zeď.
 
 <!-- S30 -->
-Každý bit navíc
-nepřidá pevné množství práce.
-Práce roste mnohem rychleji
+Práce nepřibývá
+s každým bitem stejně.
+Roste mnohem rychleji
 než samotné číslo.
 
 <!-- S31 -->
-Skok z 896 bitů na 1024
-udělá úlohu zhruba 30krát těžší.
+Při skoku z 896 bitů na 1024
+je úloha zhruba 30krát těžší.
 Lu odhadl, že rozložit
 1024bitové číslo by dnes
 stálo kolem 30 milionů dolarů.
 
 <!-- S32 -->
-A skok z 1024 na 2048,
+A při skoku z 1024 na 2048,
 tedy na velikost, která web skutečně chrání,
-ji udělá zhruba
+je zhruba
 ještě miliardkrát těžší.
 
 <!-- S33 -->
@@ -219,7 +219,7 @@ dnešní standardní 2048bitové klíče neohrožují.
 
 <!-- S35 -->
 Podle tohohle měřítka
-tedy AI není ani zdaleka blízko.
+tedy AI není vůbec blízko.
 
 <!-- S36 -->
 Má to ale dva háčky.
@@ -233,14 +233,14 @@ které mají grafických čipů
 na celé datové centrum.
 
 <!-- S38 -->
-Tyhle klíče se přestaly používat už před lety.
-Jenže vyřazené neznamená zmizelé.
+Tyhle klíče byly vyřazeny už před lety.
+Jenže vyřazené ještě neznamená pryč.
 Některá stará zařízení a systémy
 je pořád používají
 a ne vždy se dají aktualizovat.
 
 <!-- S38b -->
-Jestli sám ještě používáš 1024bitový klíč,
+Jestli i ty ještě používáš 1024bitový klíč,
 třeba starý SSH klíč k přihlašování,
 teď je dobrá chvíle ho vyměnit.
 
@@ -256,9 +256,9 @@ aniž by číslo vůbec rozkládal.
 Na papíře zlevnil padělání podpisu
 zhruba 1600krát,
 v jednom konkrétním nastavení.
-Při skutečném běhu na známém testu
-snížil potřebnou práci
-asi třiapůlkrát.
+Když ho opravdu vyzkoušeli na známém testu,
+vyšla práce
+asi třiapůlkrát menší.
 
 <!-- S41 -->
 Druhý šel opravdu po číslech.
@@ -271,8 +271,8 @@ Zase jen na papíře.
 <!-- S42 -->
 Ani jeden se nedotýká 2048bitových klíčů.
 Ale všimni si, co se změnilo.
-Tentokrát AI nejen
-pustila starou metodu rychleji.
+Tentokrát AI jen
+nezrychlila starou metodu.
 Přišla s lepší matematikou.
 Aspoň na papíře.
 
@@ -280,8 +280,8 @@ Aspoň na papíře.
 A to je ten druhý háček.
 
 <!-- S44 -->
-Všechno, co jsme zatím měřili,
-předpokládá, že metoda zůstane stejná.
+Ve všem, co jsme zatím měřili,
+počítáme s tím, že metoda zůstane stejná.
 Zlepšuje se jen hardware.
 
 <!-- S45 -->
@@ -319,15 +319,15 @@ Skrytá zpráva zněla:
 <!-- S51 -->
 Počítače zrychlily, to ano.
 Hlavně se ale změnila metoda.
-Odhad neselhal o pár bitů.
-Selhal,
+Odhad se nespletl o pár bitů.
+Spletl se,
 protože někdo přišel na něco lepšího.
 
 <!-- S52 -->
 „Jak blízko“ se tedy
 v bitech pořádně měřit nedá.
 Lepší metoda
-není o kousek blíž ani o kousek dál.
+není ani o bit blíž, ani o bit dál.
 Buď existuje,
 nebo ne.
 
@@ -386,7 +386,7 @@ A jak to udělali, nezveřejní.
 Obě firmy uspíší
 přechod vlastních systémů
 na postkvantovou kryptografii,
-která odolá budoucím kvantovým počítačům:
+která má odolat budoucím kvantovým počítačům:
 místo za několik let
 už v první polovině roku 2027.
 
@@ -394,14 +394,14 @@ už v první polovině roku 2027.
 Co s tím mají společného kvantové počítače?
 V roce 1994 matematik Peter Shor
 přišel na rychlý způsob, jak rozkládat velká čísla.
-Potřebuje ale velký kvantový počítač
+Je k tomu ale potřeba velký kvantový počítač
 a dost velký zatím nikdo nepostavil.
 
 <!-- S59c -->
 Postkvantová kryptografie znamená nové zámky
 postavené na jiné matematice,
-které žádná známá metoda rychle nevypáčí,
-na žádném druhu počítače.
+které žádnou známou metodou rychle nevypáčíš,
+ať máš jakýkoli počítač.
 
 <!-- S60 -->
 Nic z toho neříká, že je RSA prolomené.

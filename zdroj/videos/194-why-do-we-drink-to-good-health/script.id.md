@@ -1,11 +1,11 @@
 <!-- S01 -->
-Angkat gelas di banyak negara Eropa,
-dan kata yang Anda ucapkan berarti kesehatan.
+Kalau Anda angkat gelas di banyak negara Eropa,
+kata yang Anda ucapkan berarti kesehatan.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
 Padahal minuman di gelas itu
-digolongkan karsinogenik bagi manusia.
+digolongkan sebagai karsinogen bagi manusia.
 Satu golongan dengan asap tembakau.
 
 <!-- S03 -->
@@ -25,7 +25,7 @@ Orang Yunani mencampur anggur mereka dengan air,
 di mangkuk besar yang disebut krater.
 Lalu sang dewa berkata:
 untuk orang yang berakal sehat,
-aku hanya mencampur 3 mangkuk.
+aku hanya menyiapkan 3 mangkuk.
 
 <!-- S06 -->
 Mangkuk pertama untuk kesehatan.
@@ -55,10 +55,10 @@ Ia bercanda tentang perkelahian,
 memar, dan gugatan hukum.
 
 <!-- S11 -->
-Tapi bentuk masalahnya
-sudah ada di sana.
+Tapi pola masalahnya
+sudah terlihat sejak saat itu.
 Kesehatan adalah hal pertama yang Anda harapkan.
-Masalahnya datang bersama semua yang menyusul.
+Yang jadi masalah adalah semua yang sesudahnya.
 
 <!-- S12 -->
 Jadi kalau orang sudah melihatnya sejak dulu,
@@ -71,7 +71,7 @@ sama sekali tidak berawal dari minum.
 
 <!-- S14 -->
 Dalam Iliad, Odysseus mengisi cawan
-dan minum untuk Achilles.
+dan bersulang untuk Achilles.
 Tapi yang ia ucapkan hanyalah:
 salam, Achilles.
 Sebuah sapaan.
@@ -79,7 +79,7 @@ Sebuah sapaan.
 <!-- S15 -->
 Dalam bahasa Inggris Kuno, sapaan yang umum
 adalah wes hāl.
-Sehatlah. Utuhlah.
+Sehatlah. Semoga tak kurang suatu apa.
 
 <!-- S16 -->
 Dalam Beowulf, begitulah sang pahlawan
@@ -90,7 +90,7 @@ Tanpa minuman sama sekali.
 Lalu muncul sebuah kitab sejarah Britania,
 yang ditulis sekitar tahun 1136.
 Di dalamnya, seorang perempuan muda bernama Rowena
-membawakan raja secawan emas berisi anggur.
+membawakan raja sebuah cawan emas berisi anggur.
 Ia menyapanya dalam bahasanya sendiri,
 dengan kata-kata yang berarti: Tuanku Raja, sehatlah.
 
@@ -113,15 +113,15 @@ kata kronik itu,
 Iblis masuk ke dalam hatinya.
 
 <!-- S21 -->
-Tapi sapaan itu telanjur melekat pada cawan.
+Tapi sapaan itu telanjur lekat dengan cawan.
 Wes hāl berubah menjadi wassail.
-Ucapan semoga sehat,
+Harapan akan kesehatan,
 yang diucapkan sambil minum.
 
 <!-- S22 -->
 Lalu pada akhir Abad Pertengahan,
 sebuah minuman baru yang lebih keras
-dibuat sebagai obat.
+sudah dibuat sebagai obat.
 
 <!-- S23 -->
 Para penyuling menyebut produk terkuat mereka
@@ -130,8 +130,8 @@ Air kehidupan.
 
 <!-- S24 -->
 Nama itu masih ada di rak toko.
-Whisky berasal dari bahasa Gaelik
-untuk air kehidupan.
+Whisky berasal dari ungkapan Gaelik
+yang berarti air kehidupan.
 Begitu juga eau-de-vie dari Prancis,
 okowita dari Polandia,
 dan aquavit dari Skandinavia.
@@ -155,11 +155,11 @@ Dan para dokter masa itu
 menganggap anggur
 sebagai minuman paling sehat yang ada.
 Seorang dokter Italia
-menyebut air minuman paling hina,
+menyebut air sebagai minuman paling hina,
 karena binatang pun meminumnya.
 
 <!-- S28 -->
-Jadi, hampir sepanjang sejarah,
+Jadi, selama sebagian besar sejarah,
 bersulang untuk kesehatan seseorang
 bukanlah paradoks.
 Kedengarannya seperti resep dokter.
@@ -185,22 +185,22 @@ Keberatan utama Prynne bersifat religius.
 Ia memandang bersulang
 sebagai persembahan kafir bagi Bacchus,
 dewa anggur.
-Dan ia berpendapat bahwa itu menjerumuskan
+Dan menurutnya, itu menjerumuskan orang
 langsung ke kemabukan.
 
 <!-- S33 -->
-Tapi ada satu kalimat yang terdengar sangat modern.
+Tapi ada satu kalimat yang anehnya terdengar modern.
 Ia menulis tentang orang-orang yang,
 sambil menenggak demi kesehatan orang lain,
 justru menelan kesehatan mereka sendiri.
 
 <!-- S34 -->
-Bersulanglah untuk kesehatan cukup banyak orang,
-dan Anda kehilangan kesehatan Anda sendiri.
+Kalau cukup sering minum demi kesehatan orang lain,
+Anda kehilangan kesehatan Anda sendiri.
 
 <!-- S35 -->
 Pandangan itu tidak populer.
-Waktu itu, menolak minum
+Waktu itu, menolak bersulang
 untuk kesehatan raja
 bisa membuat Anda dicap Puritan.
 
@@ -211,13 +211,13 @@ Dan mereka mendapat kesempatan
 untuk mengubah keberatan itu menjadi hukum.
 
 <!-- S37 -->
-Pada tahun 1639, Pengadilan Umum
-Koloni Teluk Massachusetts
+Pada tahun 1639, General Court,
+badan pemerintahan Koloni Teluk Massachusetts,
 menyoroti kebiasaan
 saling bersulang.
 
 <!-- S38 -->
-Pengadilan menyebutnya upacara yang tak berguna,
+Badan itu menyebutnya upacara yang tak berguna,
 yang menjerumuskan orang ke praktik keji
 bersulang untuk kesehatan orang.
 
@@ -255,7 +255,7 @@ Begitu kuat kuasa kebiasaan.
 
 <!-- S45 -->
 6 tahun kemudian, pada tahun 1645,
-pengadilan menariknya kembali.
+General Court menariknya kembali.
 Perintah yang melarang
 saling bersulang
 dengan ini dicabut.
@@ -272,10 +272,10 @@ Ia cukup menjadi kebiasaan.
 
 <!-- S48 -->
 Tapi Prynne dan Winthrop
-punya batas.
+punya keterbatasan.
 Mereka bisa melihat akibat kemabukan.
 Yang tidak bisa mereka ukur
-adalah apa yang dilakukan alkohol
+adalah dampak alkohol
 terhadap kesehatan seluruh penduduk.
 
 <!-- S49 -->
@@ -286,7 +286,7 @@ ketika akhirnya kita bisa mengukurnya?
 Pada tahun 1987, Badan Internasional
 untuk Penelitian Kanker,
 bagian dari Organisasi Kesehatan Dunia,
-meninjau bukti
+meninjau bukti ilmiah
 tentang minuman beralkohol.
 
 <!-- S51 -->
@@ -294,22 +294,22 @@ Dan memasukkannya ke Golongan 1.
 Karsinogenik bagi manusia.
 
 <!-- S52 -->
-Kini, alkohol terbukti kuat berkaitan
-dengan 7 jenis kanker.
+Kini ada bukti kuat bahwa alkohol
+berkaitan dengan 7 jenis kanker.
 Mulut. Tenggorokan. Laring.
 Kerongkongan. Hati.
 Usus besar dan rektum. Dan payudara.
-Bagaimana alkohol melakukannya,
-ada di video kami
-tentang apa yang dilakukan tubuh Anda terhadap alkohol.
+Bagaimana itu terjadi,
+kami jelaskan di video kami
+tentang cara tubuh Anda mengolah alkohol.
 
 <!-- S53 -->
 Nah, Golongan 1 kedengarannya dramatis,
 dan sering disalahpahami.
 
 <!-- S54 -->
-Golongan ini tidak mengatakan seberapa berbahaya sesuatu.
-Ia mengatakan seberapa yakin kita
+Golongan ini tidak menunjukkan seberapa berbahaya sesuatu.
+Yang ditunjukkannya: seberapa yakin kita
 bahwa sesuatu memang menyebabkan kanker.
 
 <!-- S55 -->
@@ -321,7 +321,7 @@ dan radiasi matahari.
 <!-- S56 -->
 Golongan ini tidak menyamakan segelas anggur
 dengan sebatang rokok.
-Ia mengatakan bahwa kaitannya
+Yang ditunjukkannya: kaitannya dengan kanker
 sudah tidak diragukan lagi.
 
 <!-- S57 -->
@@ -345,8 +345,8 @@ cenderung hidup sedikit lebih lama
 daripada orang yang sama sekali tidak minum.
 
 <!-- S60 -->
-Salah satu jebakan besarnya ada pada siapa yang dihitung
-sebagai bukan peminum.
+Satu jebakan besarnya: siapa yang dimasukkan
+ke kelompok yang tidak minum.
 Banyak di antara mereka berhenti minum
 karena sudah sakit.
 
@@ -354,7 +354,7 @@ karena sudah sakit.
 Pada tahun 2023, sebuah tinjauan
 atas 107 studi,
 yang mencakup hampir 5 juta orang,
-mengoreksi faktor mantan peminum
+memperhitungkan mantan peminum
 dan kelemahan lain dalam studi-studi itu.
 Manfaat minum sedikit
 tidak lagi jelas.
@@ -363,7 +363,7 @@ tidak lagi jelas.
 Beberapa analisis besar
 masih menemukan manfaat keseluruhan yang kecil
 pada orang berusia di atas 40 tahun,
-terutama lewat jantung.
+terutama berkat efeknya pada jantung.
 Perdebatan itu belum selesai.
 Tapi itu perdebatan yang terpisah.
 Kaitannya dengan kanker tidak termasuk di dalamnya.
@@ -386,7 +386,7 @@ Alasan yang diberikan: ketidakpastian perdagangan.
 
 <!-- S66 -->
 Jadi, orang memang melihat masalahnya.
-Seorang penyair Yunani menertawakannya
+Seorang penyair Yunani bercanda soal itu
 24 abad yang lalu.
 Seorang pengacara Puritan melihatnya
 400 tahun yang lalu.

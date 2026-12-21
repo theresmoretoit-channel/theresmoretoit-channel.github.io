@@ -36,7 +36,7 @@ Puolessa tunnissa
 verensokerisi nousee kolmanneksen tai enemmän.
 Haimasi vastaa insuliinilla,
 ja noin kaksi tuntia juomisen jälkeen
-se on palannut lähtötasolle.
+verensokeri on palannut lähtötasolle.
 
 <!-- S07 -->
 Mutta puolet siitä sokerista on fruktoosia.
@@ -55,12 +55,12 @@ etkä huomaa mitään.
 Sitten ranskalaiset.
 Friteeratun ruoan rasva kiertää veressäsi
 tuntikausia,
-ja sen huippu on noin 3–4 tuntia syömisen jälkeen.
+ja pitoisuus on huipussaan noin 3–4 tuntia syömisen jälkeen.
 
 <!-- S10 -->
 Oluessa on noin 18 grammaa
 alkoholia.
-Kehollasi ei ole paikkaa varastoida sitä,
+Kehosi ei pysty varastoimaan sitä,
 joten maksa hoitaa sen ensimmäisenä.
 Sen määrän poistamiseen menee noin
 2–2,5 tuntia.
@@ -159,7 +159,7 @@ Halpa kalorien lähde
 raskasta ruumiillista työtä tekeville.
 
 <!-- S26 -->
-Mutta myytissä on todellinen ydin.
+Mutta myytissä on totuuden siemen.
 Oluenpanossa vesi kuumennetaan.
 Käyminen tekee juomasta happamampaa.
 Ja alkoholi itse estää bakteerien kasvua.
@@ -190,7 +190,7 @@ etteivät he juoneet vettä lainkaan.
 
 <!-- S31 -->
 Muutaman oven päässä eräs tehdas
-piti kahta saavia pumpun vettä
+piti kahta saavillista pumpun vettä
 työntekijöitään varten.
 Heistä 18 kuoli.
 
@@ -199,9 +199,9 @@ Oliko se siis olut?
 Panimolla oli oma syvä kaivonsa.
 
 <!-- S33 -->
-Ja läheinen köyhäintalo,
+Ja läheisessä köyhäintalossa,
 jolla oli oma kaivo,
-menetti 5 ihmistä
+kuoli 5 ihmistä
 yli 500:sta.
 
 <!-- S34 -->
@@ -275,7 +275,7 @@ Useat syöpätyypit.
 
 <!-- S45 -->
 Mutta sillä on myös nopea puoli,
-jota millään muulla pöydällä ei ole.
+jota millään muulla pöydällä olevalla ei ole.
 Se humalluttaa.
 
 <!-- S46 -->
@@ -283,7 +283,7 @@ Vuonna 2019 alkoholi yhdistettiin
 2,6 miljoonaan kuolemaan.
 Yli 700 000 ihmistä
 kuoli vammoihin.
-Liikenneonnettomuudet. Väkivalta. Itsetuhoisuus.
+Liikenneonnettomuudet. Väkivalta. Itsensä vahingoittaminen.
 
 <!-- S47 -->
 Sellainen haitta
@@ -301,7 +301,7 @@ voi tehdä lopettamisesta vaikeaa.
 <!-- S49 -->
 Tupakka on päinvastainen tapaus.
 Tänä iltana ei tapahdu mitään dramaattista.
-Sen haitta on hidas ja hyvin suuri.
+Sen haitta tulee hitaasti, mutta on hyvin suuri.
 Noin puolet pitkäaikaisista tupakoitsijoista
 kuolee lopulta siihen.
 Mikään tupakoinnin määrä ei ole turvallinen.
@@ -333,18 +333,18 @@ Ei sitä, kuinka paljon.
 50 grammaa lihavalmisteita päivässä
 nostaa suolistosyövän riskiä
 noin 18 %.
-Tupakointi tekee keuhkosyövästä
-15–30 kertaa todennäköisemmän.
+Tupakointi nostaa keuhkosyövän riskin
+15–30-kertaiseksi.
 Eri syöpiä. Sama ryhmä.
 Ei sama vaara.
 
 <!-- S53 -->
-Ja silti tässäkin
+Ja silti tässäkään
 keho ei luovuta.
 Suuri brittitutkimus havaitsi,
 että noin 30-vuotiaina lopettaneet
 välttivät lähes kaiken lisäriskin.
-Jopa 50-vuotiaana lopettaminen puolitti sen.
+Jopa 50-vuotiaina lopettaneiden riski puolittui.
 
 <!-- S54 -->
 Mikä siis erottaa alkoholin
@@ -375,7 +375,7 @@ Heidän kehonsa pärjäsivät silti.
 
 <!-- S59 -->
 Terveellinen elämä ei ole riskitöntä elämää.
-Se on sen tietämistä, mitä riskejä otat
+Kyse on siitä, että tiedät, mitä riskejä otat
 ja kuinka suuria ne oikeasti ovat.
 
 <!-- S60 -->

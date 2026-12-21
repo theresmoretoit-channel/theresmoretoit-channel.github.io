@@ -1,6 +1,6 @@
 <!-- S01 -->
-Levanta tu copa en buena parte de Europa
-y la palabra que dices significa salud.
+En buena parte de Europa, al alzar la copa,
+la palabra que dices significa salud.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -46,7 +46,7 @@ Y la décima, de la locura.
 
 <!-- S09 -->
 Fíjate dónde está la salud.
-Es justo la primera crátera.
+Justo en la primera crátera.
 A partir de ahí, todo va cuesta abajo.
 
 <!-- S10 -->
@@ -55,8 +55,8 @@ Bromeaba sobre peleas,
 moratones y pleitos.
 
 <!-- S11 -->
-Pero la forma del problema
-ya estaba ahí.
+Pero el patrón del problema
+ya se veía entonces.
 La salud es lo primero que deseas.
 Los problemas llegan con todo lo que viene después.
 
@@ -71,7 +71,7 @@ ni siquiera nació con la bebida.
 
 <!-- S14 -->
 En la Ilíada, Odiseo llena una copa
-y bebe por Aquiles.
+y brinda por Aquiles.
 Pero lo que dice es simplemente:
 salve, Aquiles.
 Un saludo.
@@ -79,7 +79,7 @@ Un saludo.
 <!-- S15 -->
 En inglés antiguo, un saludo habitual
 era wes hāl.
-Que estés bien. Que estés entero.
+Que estés bien. Que estés sano.
 
 <!-- S16 -->
 En Beowulf, así es como el héroe
@@ -113,7 +113,7 @@ cuenta la crónica,
 Satanás entró en su corazón.
 
 <!-- S21 -->
-Pero el saludo se quedó pegado a la copa.
+Pero el saludo quedó unido a la copa.
 Wes hāl se convirtió en wassail.
 Un deseo de salud
 pronunciado con una bebida en la mano.
@@ -121,7 +121,7 @@ pronunciado con una bebida en la mano.
 <!-- S22 -->
 Y a finales de la Edad Media,
 una bebida nueva y más fuerte
-se elaboraba como medicina.
+ya se elaboraba como medicina.
 
 <!-- S23 -->
 Los destiladores llamaban a su producto más fuerte
@@ -130,8 +130,8 @@ Agua de vida.
 
 <!-- S24 -->
 El nombre sigue en las estanterías.
-Whisky viene del gaélico
-para «agua de vida».
+Whisky viene de una expresión gaélica
+que significa «agua de vida».
 Igual que el eau-de-vie francés,
 la okowita polaca
 y el aquavit escandinavo.
@@ -147,8 +147,8 @@ y devolver la juventud perdida.
 Otro texto de la misma tradición
 prometía algo más atrevido.
 Úsala como es debido, decía,
-y no morirás de nada
-que no sea de muerte natural.
+y no morirás
+más que de muerte natural.
 
 <!-- S27 -->
 Y los médicos de la época
@@ -159,7 +159,7 @@ llamó al agua la más vil de las bebidas,
 porque hasta los animales la beben.
 
 <!-- S28 -->
-Así que durante casi toda la historia,
+Así que durante la mayor parte de la historia,
 brindar por la salud de alguien
 no era una paradoja.
 Sonaba a receta médica.
@@ -211,19 +211,19 @@ Y tuvieron la ocasión
 de convertir la objeción en ley.
 
 <!-- S37 -->
-En 1639, el Tribunal General
-de la bahía de Massachusetts
+En 1639, la General Court,
+asamblea de la colonia de Massachusetts Bay,
 examinó la costumbre
-de beber unos a la salud de otros.
+de brindar unos por otros.
 
 <!-- S38 -->
 La calificó de mera ceremonia inútil,
 que lleva a la abominable práctica
-de beber a la salud.
+de beber a la salud de los demás.
 
 <!-- S39 -->
 Así que se prohibió.
-Nadie debía beber a la salud de nadie.
+Nadie podía brindar por otra persona.
 La multa era de 12 peniques.
 Los recién llegados tenían una semana de gracia
 para aprender la norma.
@@ -255,9 +255,9 @@ Tanto puede la costumbre.
 
 <!-- S45 -->
 6 años después, en 1645,
-el tribunal dio marcha atrás.
-La orden contra beber
-unos a la salud de otros
+la asamblea dio marcha atrás.
+La orden que prohíbe brindar
+unos por otros
 queda por la presente derogada.
 
 <!-- S46 -->
@@ -272,11 +272,11 @@ Le basta con ser un hábito.
 
 <!-- S48 -->
 Pero Prynne y Winthrop
-tenían un límite.
+tenían sus limitaciones.
 Veían lo que hacía la borrachera.
 Lo que no podían medir
-era lo que hacía el alcohol
-con la salud de toda una población.
+era cómo afectaba el alcohol
+a la salud de toda una población.
 
 <!-- S49 -->
 ¿Y qué pasa
@@ -286,7 +286,7 @@ cuando por fin podemos medirlo?
 En 1987, la Agencia Internacional
 para la Investigación del Cáncer,
 que forma parte de la Organización Mundial de la Salud,
-examinó las pruebas
+examinó las pruebas científicas
 sobre las bebidas alcohólicas.
 
 <!-- S51 -->
@@ -345,7 +345,7 @@ tendían a vivir un poco más
 que quienes no bebían nada.
 
 <!-- S60 -->
-Una gran trampa estaba en quién contaba
+Un gran problema era a quién se contaba
 como no bebedor.
 Muchos lo habían dejado
 porque ya estaban enfermos.
@@ -354,8 +354,8 @@ porque ya estaban enfermos.
 En 2023, una revisión
 de 107 estudios,
 con casi 5 millones de personas,
-tuvo en cuenta a los exbebedores
-y también otras debilidades de los estudios.
+ajustó los resultados para tener en cuenta
+a los exbebedores y otras debilidades de los estudios.
 El beneficio de beber poco
 ya no estaba claro.
 
@@ -379,14 +379,14 @@ Existe un vínculo directo
 entre el alcohol y los cánceres mortales.
 
 <!-- S65 -->
-Debía entrar en vigor en mayo de 2026.
+La norma debía entrar en vigor en mayo de 2026.
 En 2025, el Gobierno la aplazó
 hasta 2028.
 El motivo alegado: la incertidumbre comercial.
 
 <!-- S66 -->
 Así que la gente sí vio el problema.
-Un poeta griego bromeaba con él
+Un poeta griego bromeaba sobre ello
 hace 24 siglos.
 Un abogado puritano lo vio
 hace 400 años.

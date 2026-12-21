@@ -1,6 +1,6 @@
 <!-- S01 -->
-Erheben Sie in weiten Teilen Europas ein Glas,
-und das Wort, das Sie sagen, bedeutet Gesundheit.
+Wenn Sie in weiten Teilen Europas ein Glas erheben,
+bedeutet das Wort, das Sie sagen, Gesundheit.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -25,7 +25,7 @@ Die Griechen mischten ihren Wein mit Wasser,
 in großen Schalen, den sogenannten Krateren.
 Und der Gott sagt:
 Für vernünftige Leute
-mische ich nur drei Schalen.
+mische ich nur drei Schalen Wein.
 
 <!-- S06 -->
 Die erste Schale ist für die Gesundheit.
@@ -34,7 +34,7 @@ Die dritte für den Schlaf.
 
 <!-- S07 -->
 Danach gehören die Schalen nicht mehr ihm.
-Die vierte gehört der Überheblichkeit.
+Die vierte gehört der Unverschämtheit.
 Die fünfte dem Geschrei.
 Die sechste der wilden Zecherei.
 
@@ -56,7 +56,7 @@ blaue Flecken und Prozesse.
 
 <!-- S11 -->
 Aber das Muster des Problems
-war schon da.
+war schon damals zu erkennen.
 Gesundheit wünscht man sich gleich am Anfang.
 Der Ärger kommt mit allem, was danach folgt.
 
@@ -102,25 +102,25 @@ Trink, und sei gesund.
 
 <!-- S19 -->
 Und der Autor fügt hinzu,
-dass dieser Brauch noch gepflegt wird,
-in Britannien, zu seiner eigenen Zeit.
+dass dieser Brauch in Britannien
+noch zu seiner Zeit gepflegt wird.
 
 <!-- S20 -->
-Das ist eine Legende, keine Geschichte.
+Das ist eine Legende, keine historische Tatsache.
 Und sie geht nicht gut aus.
 Als der König betrunken war,
 so die Chronik,
 fuhr der Satan in sein Herz.
 
 <!-- S21 -->
-Doch der Gruß blieb am Becher hängen.
+Doch der Gruß blieb mit dem Becher verbunden.
 Aus wes hāl wurde wassail.
 Ein Wunsch nach Gesundheit,
-ausgesprochen über einem Getränk.
+ausgesprochen beim Anstoßen.
 
 <!-- S22 -->
 Und im Spätmittelalter
-wurde ein neues, stärkeres Getränk
+wurde bereits ein neues, stärkeres Getränk
 als Arznei hergestellt.
 
 <!-- S23 -->
@@ -146,7 +146,7 @@ und die verlorene Jugend zurückzubringen.
 <!-- S26 -->
 Ein anderer Text aus derselben Tradition
 versprach sogar noch mehr.
-Richtig angewendet, hieß es dort,
+Wendet man es richtig an, hieß es dort,
 stirbt man keines anderen Todes
 als eines natürlichen.
 
@@ -176,9 +176,9 @@ Gesundheiten: Krankheit.
 Damals bedeutete „eine Gesundheit“ einen Trinkspruch.
 
 <!-- S31 -->
-Laut Untertitel ist das Gesundheittrinken
+Laut Untertitel ist das Trinken auf die Gesundheit
 sündhaft
-und für Christen völlig unerlaubt.
+und Christen ganz und gar verboten.
 
 <!-- S32 -->
 Prynnes Hauptvorwurf war religiös.
@@ -202,7 +202,7 @@ und Sie verlieren Ihre eigene.
 Das war keine beliebte Ansicht.
 Wer sich damals weigerte,
 auf die Gesundheit des Königs zu trinken,
-galt schnell als Puritaner.
+konnte als Puritaner abgestempelt werden.
 
 <!-- S36 -->
 Auf der anderen Seite des Atlantiks
@@ -230,9 +230,9 @@ um die Regel zu lernen.
 
 <!-- S40 -->
 Der Gouverneur, John Winthrop,
-hatte Trinksprüche schon abgeschafft,
-an seiner eigenen Tafel,
-bereits 1630.
+hatte die Trinksprüche
+an seiner eigenen Tafel
+schon 1630 abgeschafft.
 
 <!-- S41 -->
 Als das Verbot kam, schrieb er auf, warum.
@@ -243,9 +243,9 @@ nur um jeden Trinkspruch zu erwidern.
 
 <!-- S42 -->
 Und doch, schrieb er,
-trennten sich manche, selbst gottesfürchtige Leute,
-nur sehr ungern
-von dieser müßigen Zeremonie.
+sträubten sich manche, selbst gottesfürchtige Leute,
+sehr dagegen,
+diese müßige Zeremonie aufzugeben.
 
 <!-- S43 -->
 Dann fügte er vier Worte hinzu.
@@ -255,7 +255,7 @@ So mächtig ist Gewohnheit.
 
 <!-- S45 -->
 Sechs Jahre später, 1645,
-nahm das Gericht es zurück.
+nahm der General Court es zurück.
 Die Anordnung gegen das gegenseitige
 Zutrinken
 wird hiermit aufgehoben.
@@ -286,7 +286,7 @@ wenn wir es endlich können?
 1987 prüfte die Internationale Agentur
 für Krebsforschung,
 ein Teil der Weltgesundheitsorganisation,
-die Belege
+die wissenschaftlichen Erkenntnisse
 zu alkoholischen Getränken.
 
 <!-- S51 -->
@@ -313,9 +313,9 @@ Sie sagt, wie sicher wir sind,
 dass es überhaupt Krebs verursacht.
 
 <!-- S55 -->
-Deshalb teilt sich Alkohol die Gruppe
-mit Tabakrauch,
-verarbeitetem Fleisch
+Deshalb ist Alkohol in derselben Gruppe
+wie Tabakrauch,
+verarbeitetes Fleisch
 und Sonnenstrahlung.
 
 <!-- S56 -->
@@ -335,8 +335,8 @@ Das sind rund 46 pro Stunde.
 
 <!-- S58 -->
 Aber was ist mit dem Glas am Tag,
-das angeblich
-gut fürs Herz sein sollte?
+von dem es hieß,
+es sei gut fürs Herz?
 
 <!-- S59 -->
 Jahrzehntelang zeigten Studien,
@@ -351,11 +351,11 @@ Viele von ihnen hatten aufgehört,
 weil sie schon krank waren.
 
 <!-- S61 -->
-2023 hat eine Übersichtsarbeit
-aus 107 Studien
+2023 rechnete eine Übersichtsarbeit
+zu 107 Studien
 mit fast fünf Millionen Menschen
-die Daten um ehemalige Trinker bereinigt
-und um weitere Schwächen der Studien.
+den Einfluss ehemaliger Trinker
+und weitere Schwächen der Studien heraus.
 Der Nutzen von wenig Alkohol
 war danach nicht mehr eindeutig.
 
@@ -363,7 +363,7 @@ war danach nicht mehr eindeutig.
 Manche großen Analysen
 finden noch immer einen kleinen Gesamtnutzen
 bei Menschen über 40,
-vor allem über das Herz.
+vor allem dank der Wirkung aufs Herz.
 Diese Debatte ist nicht beendet.
 Aber es ist eine andere Debatte.
 Der Zusammenhang mit Krebs gehört nicht dazu.
@@ -373,16 +373,16 @@ Und genau hier
 wiederholt sich die alte Geschichte.
 
 <!-- S64 -->
-2023 beschloss Irland eine Vorschrift,
-dass Alkoholetiketten eine Warnung tragen müssen.
+2023 beschloss Irland eine Vorschrift:
+Auf alkoholische Getränke muss ein Warnhinweis.
 Es besteht ein direkter Zusammenhang
 zwischen Alkohol und tödlichen Krebserkrankungen.
 
 <!-- S65 -->
-Sie sollte ab Mai 2026 gelten.
+Die Vorschrift sollte ab Mai 2026 gelten.
 2025 verschob die Regierung sie
 auf 2028.
-Die offizielle Begründung: Unsicherheit im Handel.
+Die Begründung: Unsicherheit rund um den Handel.
 
 <!-- S66 -->
 Die Menschen haben das Problem also gesehen.

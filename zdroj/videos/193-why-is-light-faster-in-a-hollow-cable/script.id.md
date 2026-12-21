@@ -5,7 +5,7 @@ di dalam seutas benang kaca.
 Dan di dalam kaca, cahaya itu lambat.
 
 <!-- S02 -->
-Bukan lambat menurut ukuran kita.
+Tentu tidak lambat menurut ukuran kita.
 Cahaya tetap menempuh 200.000
 kilometer setiap detik.
 Tapi itu hanya dua pertiga
@@ -30,11 +30,11 @@ Kaca memperlambat cahaya
 sekitar sepertiga.
 
 <!-- S06 -->
-Tapi itu cuma memindahkan pertanyaannya.
+Tapi itu cuma memunculkan pertanyaan berikutnya.
 Kenapa kaca memperlambat cahaya?
 Cahaya tidak bisa lelah.
-Dan cahaya tidak mengarungi kaca
-seperti kita mengarungi air.
+Dan cahaya tidak bersusah payah menembus kaca
+seperti kita saat berjalan di dalam air.
 
 <!-- S07 -->
 Ada dua gambaran populer
@@ -49,9 +49,9 @@ jadi jalurnya lebih panjang dan zigzag.
 
 <!-- S09 -->
 Itu bisa kita uji.
-Ukur kacanya saja,
-dan cahaya di dalamnya sekitar sepertiga lebih lambat.
-Ukur serat yang sudah jadi,
+Ukur kecepatan cahaya di kaca saja,
+dan hasilnya sekitar sepertiga lebih rendah.
+Ukur di serat yang sudah jadi,
 dan selisih antara keduanya
 kurang dari setengah persen.
 
@@ -67,7 +67,7 @@ sesaat kemudian.
 Banyak tundaan kecil yang menumpuk.
 
 <!-- S12 -->
-Gambarannya memang rapi.
+Penjelasan ini memang sederhana dan menarik.
 Tapi fisikawan
 sebenarnya tidak menjelaskannya begitu.
 Versi mereka lebih aneh.
@@ -106,7 +106,7 @@ Ia memancarkan gelombang kecilnya sendiri,
 dengan frekuensi yang sama.
 
 <!-- S18 -->
-Dan gelombang kecil itu tidak seirama.
+Dan gelombang kecil itu tidak serempak.
 Ia tertinggal
 di belakang cahaya yang membuatnya.
 
@@ -121,13 +121,13 @@ Hasilnya gelombang yang sama,
 hanya sedikit tergeser ke belakang.
 Puncak-puncaknya tiba
 sedikit lebih lambat
-daripada seharusnya.
+daripada tanpa gelombang kecil itu.
 
 <!-- S21 -->
-Satu atom hanya memberi dorongan mungil.
+Satu atom hanya menggesernya sedikit sekali.
 Tapi cahaya melewati jutaan atom
 di setiap milimeter.
-Dorongan demi dorongan,
+Pergeseran demi pergeseran,
 puncak-puncaknya tertinggal
 makin lama makin jauh.
 
@@ -135,29 +135,29 @@ makin lama makin jauh.
 Dan sinyal sungguhan
 bukan satu gelombang sempurna.
 Ia berupa pulsa pendek,
-yang tersusun dari rentang frekuensi sempit.
-Kaca menahan masing-masing frekuensi
-dengan kadar yang sedikit berbeda,
-sehingga titik tempat semuanya sejajar,
+gabungan gelombang dalam rentang frekuensi sempit.
+Kaca menunda masing-masing gelombang
+selama waktu yang sedikit berbeda,
+sehingga titik tempat semua puncaknya bertemu,
 yaitu pulsa itu sendiri,
-tertinggal lebih jauh lagi daripada puncaknya.
+tertinggal lebih jauh lagi daripada puncak-puncak itu.
 Tundaan itulah yang penting dalam kabel.
 
 <!-- S23 -->
 Ini bagian yang aneh.
 Masing-masing gelombang dalam gambaran ini
-merambat dengan kecepatan penuh cahaya.
+merambat secepat cahaya di ruang hampa.
 Tapi mereka tidak merambat sendirian.
 
 <!-- S24 -->
 Tidak ada yang berhenti.
 Tidak ada yang menunggu.
-Yang tertinggal adalah jumlahnya.
+Yang tertinggal adalah hasil penjumlahannya.
 
 <!-- S25 -->
 Dan kaca itu padat.
 Begitu banyak elektron,
-begitu banyak dorongan,
+begitu banyak pergeseran,
 sampai-sampai cahaya akhirnya
 sepertiga lebih lambat daripada di ruang hampa.
 
@@ -197,10 +197,10 @@ maka yang terjadi justru sebaliknya.
 
 <!-- S32 -->
 Cahaya di inti udara
-tidak memantul dengan bersih dari kaca.
+tidak dipantulkan sepenuhnya oleh kaca.
 Sebagian bocor ke kaca di setiap pantulan.
 Tabung kaca biasa
-membiarkan cahaya terkuras begitu saja.
+membiarkan cahaya lolos begitu saja.
 
 <!-- S33 -->
 Untuk menahan cahaya di udara,
@@ -232,7 +232,7 @@ sejauh sekitar tiga sentimeter.
 <!-- S38 -->
 Selama beberapa tahun berikutnya
 serat itu jauh membaik,
-lalu mentok.
+lalu mentok di dinding.
 Dinding kacanya yang tipis
 punya riak-riak kecil,
 yang terbentuk saat serat ditarik.
@@ -249,13 +249,13 @@ Pada 2014, Francesco Poletti,
 dari University of Southampton,
 mengusulkan serat yang hampir tidak punya apa-apa
 di sekeliling intinya
-selain cincin tabung kaca tipis,
-dengan tabung-tabung lebih kecil di dalamnya.
+selain deretan melingkar tabung kaca tipis,
+yang masing-masing berisi tabung lebih kecil.
 
 <!-- S41 -->
 Versi modern memakai dinding
 setebal sekitar setengah mikrometer.
-Hanya secuil
+Hanya sebagian kecil
 dari tebal sehelai rambut manusia.
 
 <!-- S42 -->
@@ -264,7 +264,7 @@ dinding kaca melakukan sesuatu
 yang pernah kamu lihat pada gelembung sabun.
 
 <!-- S43 -->
-Warna gelembung berasal dari tipisnya.
+Gelembung berwarna-warni karena lapisannya tipis.
 Cahaya memantul dari sisi depan lapisannya,
 dan dari sisi belakangnya,
 lalu kedua pantulan itu saling menguatkan
@@ -284,12 +284,12 @@ Jadi cahaya tidak ditahan
 oleh dinding padat.
 Ia ditahan oleh pantulan
 dari lapisan-lapisan kaca tipis itu,
-yang dibentuk oleh interferensi.
+dan interferensilah yang membentuk pantulan itu.
 
 <!-- S46 -->
-Hal yang sama yang memperlambat cahaya
+Hal yang memperlambat cahaya
 di dalam kaca
-adalah hal yang menjauhkannya dari kaca.
+juga mencegahnya masuk ke kaca.
 
 <!-- S47 -->
 Pada desain terbaik,
@@ -305,7 +305,7 @@ Tapi serat berongga
 punya kejutan kedua.
 
 <!-- S49 -->
-Setiap serat kehilangan cahaya di sepanjang jalan.
+Di setiap serat, cahaya hilang sedikit demi sedikit.
 Pada serat standar,
 separuh cahaya sudah hilang
 setelah sekitar 15 kilometer.
@@ -326,7 +326,7 @@ sejauh 33 kilometer.
 
 <!-- S52 -->
 Serat kaca padat terbaik yang pernah dibuat
-hanya mampu sekitar 21.
+hanya mampu mencapai sekitar 21 kilometer.
 
 <!-- S53 -->
 Jadi serat yang berisi udara
@@ -339,7 +339,7 @@ mari kembali ke 1966.
 
 <!-- S55 -->
 Waktu itu, serat kaca tidak berguna
-untuk jarak yang berarti.
+untuk jarak yang agak jauh.
 Setelah hanya 20 meter,
 99 persen cahayanya
 sudah hilang.
@@ -361,22 +361,22 @@ Corning membuat serat yang berhasil melakukannya.
 Kao kemudian meraih Hadiah Nobel.
 
 <!-- S59 -->
-Lalu datanglah puluhan tahun
-kaca yang makin lama makin bersih,
+Lalu, selama puluhan tahun,
+kaca dibuat makin lama makin murni,
 sampai kaca itu sendiri menjadi batasnya.
 
 <!-- S60 -->
 Bahkan kaca yang benar-benar murni
-punya riak-riak beku yang mungil
+punya variasi kecil yang permanen
 dalam kerapatannya.
-Riak itu menghamburkan cahaya,
+Variasi itu menghamburkan cahaya,
 sama seperti udara menghamburkan sinar matahari
 dan membuat langit biru.
 
 <!-- S61 -->
-Itu tidak bisa dibersihkan.
+Itu tidak bisa dihilangkan.
 Dalam 40 tahun terakhir,
-serat kaca terbaik membaik
+kinerja serat kaca terbaik meningkat
 kurang dari 10 persen.
 
 <!-- S62 -->
@@ -398,7 +398,7 @@ Bagi sebagian orang, itu segalanya.
 <!-- S65 -->
 Pada 2010, sebuah perusahaan menghabiskan
 sekitar 300 juta dolar
-untuk kabel kaca yang lebih lurus
+untuk kabel kaca dengan rute yang lebih lurus
 dari Chicago ke New Jersey,
 untuk para pedagang saham.
 Perjalanan pulang-pergi memakan waktu 13 milidetik.
@@ -406,7 +406,7 @@ Perjalanan pulang-pergi memakan waktu 13 milidetik.
 <!-- S66 -->
 Dalam tiga tahun,
 menara gelombang mikro mengalahkannya
-lewat udara terbuka.
+dengan mengirim sinyal lewat udara.
 Sekitar 8 milidetik.
 
 <!-- S67 -->
@@ -417,7 +417,7 @@ Garis lurus di udara
 sulit dikalahkan.
 
 <!-- S68 -->
-Microsoft membeli perusahaan Southampton
+Microsoft membeli perusahaan asal Southampton
 di balik teknologi ini pada 2022.
 Kini Microsoft membawa serat berongga
 ke jaringan pusat datanya.
@@ -425,9 +425,9 @@ ke jaringan pusat datanya.
 <!-- S69 -->
 Selama setengah abad,
 cara mengirim cahaya lebih jauh
-adalah membuat kaca lebih bersih.
-Yang akhirnya mengalahkannya
-sebagian besar hanyalah kekosongan.
+adalah membuat kaca lebih murni.
+Yang akhirnya mengalahkan kaca
+justru serat yang nyaris kosong.
 
 <!-- S70 -->
 Jadi, ini pertanyaan untukmu.

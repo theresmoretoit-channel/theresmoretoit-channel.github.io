@@ -19,7 +19,7 @@ To ale neznamená,
 
 <!-- S04 -->
 Když to tedy tělo zvládá tak dobře,
-co ty věci vlastně dělá škodlivými?
+proč tyhle věci vlastně škodí?
 A čím se alkohol liší
 od coly a brambůrek?
 
@@ -46,16 +46,16 @@ Jen malý zlomek na tuk.
 
 <!-- S08 -->
 Dál brambůrky.
-Malý sáček zní jako solná bomba.
+Malý sáček působí jako solná bomba.
 Má asi třetinu gramu soli.
-Ledviny přebytek pustí ven
+Ledviny přebytek vyloučí
 a vy nic nepoznáte.
 
 <!-- S09 -->
 Pak hranolky.
 Tuk ze smaženého jídla koluje v krvi
 celé hodiny
-a vrcholí zhruba tři až čtyři hodiny po jídle.
+a nejvíc ho tam je tři až čtyři hodiny po jídle.
 
 <!-- S10 -->
 Pivo obsahuje asi 18 gramů
@@ -81,14 +81,14 @@ Do rána je ho většina pryč.
 Cukr. Sůl. Tuk. Alkohol. Kouř.
 Každé z nich zpracuje jiný systém.
 Ale vypořádat se s něčím
-není totéž co to odčinit.
+není totéž co smazat následky.
 
 <!-- S14 -->
 Že to tělo vůbec zvládá,
 není žádná náhoda.
 Dělá to celý den, každý den.
 Říká se tomu homeostáze:
-udržovat vnitřek těla stálý,
+udržovat stálé vnitřní prostředí,
 ať zvenku přijde cokoli.
 
 <!-- S15 -->
@@ -104,9 +104,9 @@ víc času na zemi,
 kde spadané ovoce dozrává a kvasí.
 
 <!-- S17 -->
-A zhruba v té době jediná mutace
-udělala jeden z jejich enzymů
-mnohem lepším v odbourávání alkoholu.
+A zhruba v té době jediná mutace způsobila,
+že jeden z jejich enzymů
+odbourával alkohol mnohem lépe.
 
 <!-- S18 -->
 Divocí šimpanzi v tom světě žijí dodnes.
@@ -117,7 +117,7 @@ Skoro tolik, kolik je v tom pivu.
 
 <!-- S19 -->
 Jenže rozložené do celého dne
-a do několika kil ovoce.
+a v několika kilech ovoce.
 Stejná látka.
 Úplně jiná dávka
 a úplně jiná rychlost.
@@ -125,7 +125,7 @@ a úplně jiná rychlost.
 <!-- S20 -->
 To je první vodítko.
 Málokdy jde jen o to, co přijmete.
-Jde o to kolik, jak rychle a jak často.
+Jde o to, kolik, jak rychle a jak často.
 
 <!-- S21 -->
 A někdy byl kompromis
@@ -153,13 +153,13 @@ nebo vodu, když pivo nemám.
 
 <!-- S25 -->
 Pivo tedy lidé pili radši,
-ale nebylo jediné bezpečné.
+ale nebyl to jediný bezpečný nápoj.
 Zčásti proto, že to bylo jídlo.
 Levný zdroj kalorií
 pro lidi, kteří těžce fyzicky pracovali.
 
 <!-- S26 -->
-Ten mýtus ale má skutečné jádro.
+Ten mýtus ale má jádro pravdy.
 Při vaření piva se voda ohřeje.
 Kvašení nápoj okyselí.
 A alkohol sám je bariéra.
@@ -176,7 +176,7 @@ V roce 1854 se prohnala cholera
 londýnskou ulicí Broad Street.
 Zemřely stovky lidí.
 Lékař John Snow
-ji vystopoval k jediné pumpě na vodu.
+vypátral, že ji šíří jediná pumpa na vodu.
 
 <!-- S29 -->
 Nedaleko pumpy stál pivovar
@@ -231,7 +231,7 @@ tam, kde byla voda nejhorší.
 Nikdo se nesnažil nic sterilizovat.
 Lidé prostě měli rádi čaj.
 Změnil se zvyk
-a náhodou to byl zdravější zvyk.
+a ten nový byl náhodou zdravější.
 
 <!-- S39 -->
 Alkohol tedy v tom příběhu
@@ -264,8 +264,8 @@ to podcenit.
 
 <!-- S43 -->
 Brambůrky a hranolky fungují podobně.
-Škoda je v kaloriích a soli,
-které se sčítají roky,
+Škodí kalorie a sůl,
+které se roky sčítají,
 ne v jednom sáčku.
 
 <!-- S44 -->
@@ -286,8 +286,8 @@ zemřelo na zranění.
 Dopravní nehody. Násilí. Sebepoškození.
 
 <!-- S47 -->
-Taková škoda
-může přijít z jediného večera.
+Takovou škodu
+může způsobit jediný večer.
 A nemusí dopadnout
 na toho, kdo pil.
 
@@ -296,7 +296,7 @@ A alkohol může způsobit
 těžkou fyzickou závislost
 s abstinenčními příznaky, které můžou být nebezpečné.
 Totéž, co vás uvolní,
-může ztížit s tím přestat.
+vám může ztížit odvykání.
 
 <!-- S49 -->
 Cigareta je opačný případ.
@@ -331,20 +331,20 @@ Ne jak moc.
 
 <!-- S52 -->
 Padesát gramů zpracovaného masa denně
-zvyšuje riziko rakoviny tlustého střeva
+zvyšuje riziko rakoviny tlustého střeva a konečníku
 asi o 18 procent.
 Kouření zvyšuje pravděpodobnost rakoviny plic
 patnáctkrát až třicetkrát.
-Různé rakoviny. Stejná skupina.
-Ne stejné nebezpečí.
+Různé druhy rakoviny. Stejná skupina.
+Ale ne stejné riziko.
 
 <!-- S53 -->
 A přece ani tady
 to tělo nevzdává.
 Velká britská studie zjistila,
 že lidé, kteří přestali kolem třicítky,
-se vyhnuli skoro celému riziku navíc.
-I přestat v padesáti ho snížilo na polovinu.
+se zvýšenému riziku skoro úplně vyhnuli.
+Kdo přestal v padesáti, měl ho poloviční.
 
 <!-- S54 -->
 Čím se tedy alkohol liší
@@ -357,9 +357,9 @@ jako u všeho ostatního na tom stole.
 A jedny rychlé. Dnes večer.
 
 <!-- S56 -->
-A co kteroukoli z těch věcí dělá škodlivou,
-málokdy bývá jedna sklenice, jedna plechovka nebo jeden sáček.
-Jde o to kolik, jak často
+A u kterékoli z nich
+málokdy škodí jedna sklenice, jedna plechovka nebo jeden sáček.
+Jde o to, kolik, jak často
 a jak dlouho.
 
 <!-- S57 -->
@@ -370,12 +370,12 @@ na život bez rizika.
 
 <!-- S58 -->
 Lidé nikdy nežili
-dokonale zdravé životy.
+dokonale zdravě.
 Jejich těla si stejně poradila.
 
 <!-- S59 -->
 Zdravý život není život bez rizika.
-Je to vědět, jaká rizika podstupujete
+Je to vědomí, jaká rizika podstupujete
 a jak velká doopravdy jsou.
 
 <!-- S60 -->
@@ -388,5 +388,5 @@ svůj vlastní stůl.
 Takže tady je otázka pro vás.
 Který každodenní zvyk
 lidé odsuzují moc přísně?
-A kterému naopak moc snadno odpouštíme?
+A ke kterému jsme naopak moc shovívaví?
 Napište mi to do komentářů.

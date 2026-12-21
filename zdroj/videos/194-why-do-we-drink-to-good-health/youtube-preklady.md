@@ -24,7 +24,7 @@ s anglickým originálem a překladem v závorce, jak ho uvádí scénář); *Su
 S44 (cs *Taková je moc zvyku*, es *Tanto puede la costumbre*); Group 1 jako S51 (*skupina 1*,
 *Golongan 1*, *Nhóm 1*); aqua vitae / voda života jako S23; mísy vína jako S05 (fr/it *cratères/
 crateri*, es *cráteras*, pt-BR *tigelas*, cs *mísy*); tabákový kouř jako S02 (pt-BR *fumaça do
-cigarro*). Registr jako ve scénářích: cs vykání, de *Sie*, fr *vous*, it *voi*, pl *wy*, uk *ви*,
+tabaco*). Registr jako ve scénářích: cs vykání, de *Sie*, fr *vous*, it *voi*, pl *wy*, uk *ви*,
 tr *siz*, id *Anda*; es *tú*, pt-BR *você*, sv *du*, fi *sinä*, vi *bạn*. Množství číslicí
 (24 století, 10 mís). Popis neprozrazuje odpověď (přání a zvyk, ne lékařské tvrzení), stejně jako
 anglický.
@@ -34,11 +34,11 @@ anglický.
 ## Suomi (`fi`)
 
 ```
-Miksi juomme terveydeksi juomaa, joka aiheuttaa syöpää?
+Miksi kohotamme syöpää aiheuttavalla juomalla maljan terveydelle?
 ```
 
 ```
-Monessa Euroopan maassa sana, jonka sanot kohottaessasi maljan, tarkoittaa terveyttä. Ja lasissa oleva juoma on luokiteltu ihmiselle syöpää aiheuttavaksi, samaan ryhmään kuin tupakansavu. Se kuulostaa nykyajan ironialta, mutta ihmiset ovat huomanneet ongelman jo 24 vuosisadan ajan. Miksi siis juomme yhä terveydeksi?
+Monessa Euroopan maassa sana, jonka sanot kohottaessasi maljan, tarkoittaa terveyttä. Ja lasissa oleva juoma on luokiteltu ihmiselle syöpää aiheuttavaksi, samaan ryhmään kuin tupakansavu. Se kuulostaa nykyajan ironialta, mutta ihmiset ovat huomanneet ongelman jo 24 vuosisadan ajan. Miksi siis kohotamme yhä maljan terveydelle?
 
 Video seuraa tämän toiveen historiaa kreikkalaisesta komediasta, jossa puhutaan 10 viinikulhosta, muinaisenglantilaisen tervehdyksen ja legendaarisen kultaisen maljan kautta tislaajiin, jotka kutsuivat vahvinta tuotettaan elämän vedeksi. Sitten: mitä tapahtui, kun englantilainen juristi kutsui maljojen juomista sairaudeksi ja kun puritaaninen Massachusetts kielsi sen lailla? Mitä ryhmä 1 oikeasti tarkoittaa, mitä tapahtui lasilliselle päivässä, jonka piti olla hyväksi sydämelle, ja miksi Irlannin syöpävaroitus ei vieläkään ole pullossa?
 
@@ -73,11 +73,11 @@ Kaikki muut arkistokuvat ovat tekijänoikeusvapaita (public domain).
 ## Français (`fr`)
 
 ```
-Pourquoi boit-on à la santé avec quelque chose qui donne le cancer ?
+Pourquoi trinque-t-on à la santé avec quelque chose qui donne le cancer ?
 ```
 
 ```
-Dans une bonne partie de l'Europe, le mot que vous dites en levant votre verre veut dire santé. Et la boisson dans ce verre est classée cancérogène pour l'homme, dans le même groupe que la fumée de tabac. On dirait une ironie moderne, mais on remarque ce problème depuis 24 siècles. Alors pourquoi boit-on encore à la santé ?
+Dans une bonne partie de l'Europe, le mot que vous dites en levant votre verre veut dire santé. Et la boisson dans ce verre est classée cancérogène pour l'homme, dans le même groupe que la fumée de tabac. On dirait une ironie moderne, mais on remarque ce problème depuis 24 siècles. Alors pourquoi trinque-t-on encore à la santé ?
 
 Cette vidéo suit ce vœu depuis une comédie grecque sur 10 cratères de vin, en passant par une salutation en vieil anglais et une légendaire coupe d'or, jusqu'aux distillateurs qui appelaient leur produit le plus fort l'eau de vie. Puis : que s'est-il passé quand un juriste anglais a qualifié les toasts de maladie, et quand le Massachusetts puritain les a interdits ? Que veut vraiment dire « groupe 1 », qu'est devenu le verre par jour censé être bon pour le cœur, et pourquoi l'avertissement irlandais sur le cancer n'est-il toujours pas sur les bouteilles ?
 
@@ -235,7 +235,7 @@ Dlaczego wznosimy toast za zdrowie napojem, który wywołuje raka?
 ```
 W wielu krajach Europy słowo, które mówicie, wznosząc kieliszek, znaczy „zdrowie”. A napój w tym kieliszku jest sklasyfikowany jako rakotwórczy dla ludzi, w tej samej grupie co dym tytoniowy. Brzmi to jak współczesna ironia, ale ludzie dostrzegają ten problem od 24 stuleci. Dlaczego więc wciąż pijemy za zdrowie?
 
-Film śledzi historię tego życzenia: od greckiej komedii o 10 czarach wina, przez staroangielskie powitanie i legendarny złoty puchar, aż po gorzelników, którzy swój najmocniejszy wyrób nazywali wodą życia. A potem: co się stało, gdy angielski prawnik nazwał toasty chorobą, a purytański Massachusetts ich zakazał? Co naprawdę oznacza Grupa 1, co zostało z kieliszka dziennie, który miał być dobry dla serca, i dlaczego irlandzkie ostrzeżenie przed rakiem wciąż nie trafiło na butelki?
+Film śledzi historię tego życzenia: od greckiej komedii o 10 czarach wina, przez staroangielskie powitanie i legendarny złoty puchar, aż po gorzelników, którzy swój najmocniejszy wyrób nazywali wodą życia. A potem: co się stało, gdy angielski prawnik nazwał toasty chorobą, a purytański Massachusetts ich zakazał? Co naprawdę oznacza Grupa 1, co się stało z kieliszkiem dziennie, który miał być dobry dla serca, i dlaczego irlandzkie ostrzeżenie przed rakiem wciąż nie trafiło na butelki?
 
 Źródła: Eubulus, cyt. w: Athenaeus, Deipnosophists 2.36; Homer, Iliad 9; Geoffrey of Monmouth, History of the Kings of Britain (ok. 1136); W. Prynne, Healthes: Sicknesse (1628); Records of the Governor and Company of the Massachusetts Bay, t. 1 (1639) i t. 2 (1645); Winthrop's Journal, red. J. K. Hosmer (1908); D. Gentilcore, Social History of Medicine (2020); IARC Monographs, Agents Classified i List of Classifications by Cancer Sites; IARC Handbooks of Cancer Prevention, t. 20A (2023); WHO, komunikat prasowy z 25 czerwca 2024; A. G. Shaper et al., The Lancet (1988); J. Zhao et al., JAMA Network Open (2023); GBD 2020 Alcohol Collaborators, The Lancet (2022); Irlandia, S.I. No. 249/2023 i S.I. No. 423/2025.
 
@@ -272,7 +272,7 @@ Por que brindamos à saúde com algo que causa câncer?
 ```
 
 ```
-Em boa parte da Europa, a palavra que você diz ao erguer o copo significa saúde. E a bebida nesse copo é classificada como carcinogênica para humanos, no mesmo grupo que a fumaça do cigarro. Parece uma ironia moderna, mas as pessoas vêm percebendo o problema há 24 séculos. Então por que ainda brindamos à saúde?
+Em boa parte da Europa, a palavra que você diz ao erguer o copo significa saúde. E a bebida nesse copo é classificada como carcinogênica para humanos, no mesmo grupo que a fumaça do tabaco. Parece uma ironia moderna, mas as pessoas vêm percebendo o problema há 24 séculos. Então por que ainda brindamos à saúde?
 
 Este vídeo acompanha esse desejo desde uma comédia grega sobre 10 tigelas de vinho, passando por uma saudação em inglês antigo e uma lendária taça de ouro, até os destiladores que chamavam seu produto mais forte de água da vida. Depois: o que aconteceu quando um advogado inglês chamou os brindes de doença, e quando o Massachusetts puritano os proibiu? O que Grupo 1 significa de verdade, o que foi feito da taça por dia que deveria ser boa para o coração, e por que o aviso irlandês sobre câncer ainda não está nas garrafas?
 
@@ -313,7 +313,7 @@ Kanserojen bir içkiyle neden sağlığa kadeh kaldırıyoruz?
 ```
 Avrupa'nın pek çok yerinde kadeh kaldırırken söylediğiniz kelime "sağlık" anlamına gelir. Ve o kadehteki içki, insanlar için kanserojen olarak sınıflandırılıyor; tütün dumanıyla aynı grupta. Bu, modern bir ironi gibi geliyor, ama insanlar bu sorunu 24 yüzyıldır fark ediyor. Peki neden hâlâ sağlığa kadeh kaldırıyoruz?
 
-Bu video, bu dileği 10 kase şarabın anlatıldığı bir Yunan komedisinden başlayıp eski İngilizce bir selamlama ve efsanevi bir altın kadeh üzerinden, en sert ürünlerine hayat suyu diyen damıtıcılara kadar izliyor. Sonra: İngiliz bir avukat kadeh kaldırmayı hastalık diye nitelediğinde ve Püriten Massachusetts bunu yasakladığında ne oldu? Grup 1 aslında ne anlama geliyor, kalbe iyi geldiği söylenen günde bir kadehe ne oldu ve İrlanda'nın kanser uyarısı neden hâlâ şişelerde yok?
+Bu video, 10 kase şarabın anlatıldığı bir Yunan komedisinden başlayıp Eski İngilizce bir selamlama ve efsanevi bir altın kadeh üzerinden, en sert ürünlerine hayat suyu diyen damıtıcılara kadar bu dileğin izini sürüyor. Sonra: İngiliz bir avukat kadeh kaldırmayı hastalık diye nitelediğinde ve Püriten Massachusetts bunu yasakladığında ne oldu? Grup 1 aslında ne anlama geliyor, kalbe iyi geldiği söylenen günde bir kadehe ne oldu ve İrlanda'nın kanser uyarısı neden hâlâ şişelerde yok?
 
 Kaynaklar: Eubulus, aktaran Athenaeus, Deipnosophists 2.36; Homer, Iliad 9; Geoffrey of Monmouth, History of the Kings of Britain (yak. 1136); W. Prynne, Healthes: Sicknesse (1628); Records of the Governor and Company of the Massachusetts Bay, cilt 1 (1639) ve cilt 2 (1645); Winthrop's Journal, yay. haz. J. K. Hosmer (1908); D. Gentilcore, Social History of Medicine (2020); IARC Monographs, Agents Classified ve List of Classifications by Cancer Sites; IARC Handbooks of Cancer Prevention, cilt 20A (2023); WHO, 25 Haziran 2024 tarihli basın açıklaması; A. G. Shaper et al., The Lancet (1988); J. Zhao et al., JAMA Network Open (2023); GBD 2020 Alcohol Collaborators, The Lancet (2022); İrlanda, S.I. No. 249/2023 ve S.I. No. 423/2025.
 
@@ -352,7 +352,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 У багатьох країнах Європи слово, яке ви кажете, піднімаючи келих, означає «здоров'я». А напій у цьому келиху класифіковано як канцерогенний для людини — у тій самій групі, що й тютюновий дим. Звучить як іронія нашого часу, але люди помічають цю проблему вже 24 століття. То чому ми досі п'ємо за здоров'я?
 
-Це відео простежує побажання від грецької комедії про 10 чаш вина через давньоанглійське привітання й легендарний золотий келих до винокурів, які називали свій найміцніший продукт водою життя. А далі: що сталося, коли англійський юрист назвав тости хворобою, а пуританський Массачусетс заборонив їх? Що насправді означає група 1, що стало з ідеєю келиха на день, який мав бути корисним для серця, і чому ірландського попередження про рак досі немає на пляшках?
+Це відео простежує історію цього побажання: від грецької комедії про 10 чаш вина через давньоанглійське привітання й легендарний золотий келих до винокурів, які називали свій найміцніший продукт водою життя. А далі: що сталося, коли англійський юрист назвав тости хворобою, а пуританський Массачусетс заборонив їх? Що насправді означає група 1, що стало з ідеєю келиха на день, який мав бути корисним для серця, і чому ірландського попередження про рак досі немає на пляшках?
 
 Джерела: Eubulus, цит. за: Athenaeus, Deipnosophists 2.36; Homer, Iliad 9; Geoffrey of Monmouth, History of the Kings of Britain (бл. 1136); W. Prynne, Healthes: Sicknesse (1628); Records of the Governor and Company of the Massachusetts Bay, т. 1 (1639) і т. 2 (1645); Winthrop's Journal, за ред. J. K. Hosmer (1908); D. Gentilcore, Social History of Medicine (2020); IARC Monographs, Agents Classified і List of Classifications by Cancer Sites; IARC Handbooks of Cancer Prevention, т. 20A (2023); WHO, прес-реліз від 25 червня 2024 року; A. G. Shaper et al., The Lancet (1988); J. Zhao et al., JAMA Network Open (2023); GBD 2020 Alcohol Collaborators, The Lancet (2022); Ірландія, S.I. No. 249/2023 і S.I. No. 423/2025.
 
@@ -391,7 +391,7 @@ Tại sao ta dùng thứ gây ung thư để nâng ly chúc sức khỏe?
 ```
 Ở nhiều nước châu Âu, từ bạn nói khi nâng ly có nghĩa là sức khỏe. Thế nhưng thứ đồ uống trong ly ấy được xếp vào loại gây ung thư cho người, cùng nhóm với khói thuốc lá. Nghe như một sự trớ trêu của thời hiện đại, nhưng con người đã nhận ra vấn đề này từ 24 thế kỷ nay. Vậy tại sao ta vẫn nâng ly chúc sức khỏe?
 
-Video này lần theo lời chúc ấy từ một vở hài kịch Hy Lạp về 10 vò rượu vang, qua một lời chào tiếng Anh cổ và một chiếc chén vàng huyền thoại, đến những người chưng cất gọi sản phẩm mạnh nhất của họ là nước của sự sống. Rồi: chuyện gì đã xảy ra khi một luật sư người Anh gọi việc nâng ly chúc nhau là một căn bệnh, và khi Massachusetts của người Thanh giáo cấm nó? Nhóm 1 thực ra có nghĩa là gì, chuyện một ly mỗi ngày được cho là tốt cho tim rốt cuộc ra sao, và tại sao cảnh báo ung thư của Ireland vẫn chưa xuất hiện trên chai?
+Video này lần theo lời chúc ấy từ một vở hài kịch Hy Lạp về 10 bát rượu vang, qua một lời chào tiếng Anh cổ và một chiếc chén vàng huyền thoại, đến những người chưng cất gọi sản phẩm mạnh nhất của họ là nước của sự sống. Rồi: chuyện gì đã xảy ra khi một luật sư người Anh gọi việc nâng ly chúc nhau là một căn bệnh, và khi Massachusetts của người Thanh giáo cấm việc này? Nhóm 1 thực ra có nghĩa là gì, chuyện một ly mỗi ngày được cho là tốt cho tim rốt cuộc ra sao, và tại sao cảnh báo ung thư của Ireland vẫn chưa xuất hiện trên chai?
 
 Nguồn: Eubulus, được trích trong Athenaeus, Deipnosophists 2.36; Homer, Iliad 9; Geoffrey of Monmouth, History of the Kings of Britain (khoảng 1136); W. Prynne, Healthes: Sicknesse (1628); Records of the Governor and Company of the Massachusetts Bay, tập 1 (1639) và tập 2 (1645); Winthrop's Journal, J. K. Hosmer biên tập (1908); D. Gentilcore, Social History of Medicine (2020); IARC Monographs, Agents Classified và List of Classifications by Cancer Sites; IARC Handbooks of Cancer Prevention, tập 20A (2023); WHO, thông cáo báo chí ngày 25 tháng 6 năm 2024; A. G. Shaper et al., The Lancet (1988); J. Zhao et al., JAMA Network Open (2023); GBD 2020 Alcohol Collaborators, The Lancet (2022); Ireland, S.I. No. 249/2023 và S.I. No. 423/2025.
 
@@ -401,7 +401,7 @@ Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/v
 
 CHƯƠNG
 00:00 Nâng ly chúc sức khỏe
-00:23 10 vò rượu vang
+00:23 10 bát rượu vang
 01:34 Lời chào, không phải đồ uống
 02:41 Nước của sự sống
 03:43 Healths: Sickness (Sức khỏe: Bệnh tật)
@@ -430,7 +430,7 @@ Proč připíjíme na zdraví něčím, co způsobuje rakovinu?
 ```
 V mnoha zemích Evropy znamená slovo, které řeknete, když pozvednete sklenku, zdraví. A nápoj v té sklenici je klasifikovaný jako karcinogenní pro člověka, ve stejné skupině jako tabákový kouř. Zní to jako moderní ironie, ale lidé si toho problému všímají už 24 století. Proč tedy pořád připíjíme na zdraví?
 
-Video sleduje cestu toho přání od řecké komedie o 10 mísách vína přes staroanglický pozdrav a legendární zlatý pohár až k palírníkům, kteří svému nejsilnějšímu výrobku říkali voda života. A pak: co se stalo, když anglický právník označil připíjení za nemoc a puritánský Massachusetts ho zakázal? Co skupina 1 doopravdy znamená, co zbylo ze skleničky denně, která měla být dobrá pro srdce, a proč irské varování před rakovinou pořád není na lahvích?
+Video sleduje cestu toho přání od řecké komedie o 10 mísách vína přes staroanglický pozdrav a legendární zlatý pohár až k palírníkům, kteří svému nejsilnějšímu výrobku říkali voda života. A pak: co se stalo, když anglický právník označil připíjení za nemoc a puritánský Massachusetts ho zakázal? Co skupina 1 doopravdy znamená, jak to dopadlo se skleničkou denně, která měla být dobrá pro srdce, a proč irské varování před rakovinou pořád není na lahvích?
 
 Zdroje: Eubulus, citovaný v: Athenaeus, Deipnosophists 2.36; Homer, Iliad 9; Geoffrey of Monmouth, History of the Kings of Britain (kol. 1136); W. Prynne, Healthes: Sicknesse (1628); Records of the Governor and Company of the Massachusetts Bay, sv. 1 (1639) a sv. 2 (1645); Winthrop's Journal, ed. J. K. Hosmer (1908); D. Gentilcore, Social History of Medicine (2020); IARC Monographs, Agents Classified a List of Classifications by Cancer Sites; IARC Handbooks of Cancer Prevention, sv. 20A (2023); WHO, tisková zpráva z 25. června 2024; A. G. Shaper et al., The Lancet (1988); J. Zhao et al., JAMA Network Open (2023); GBD 2020 Alcohol Collaborators, The Lancet (2022); Irsko, S.I. No. 249/2023 a S.I. No. 423/2025.
 

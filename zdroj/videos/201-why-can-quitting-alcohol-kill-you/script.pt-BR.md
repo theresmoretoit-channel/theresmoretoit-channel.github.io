@@ -14,7 +14,7 @@ Não é passar mal. É morrer.
 E não é frase para assustar.
 As diretrizes médicas britânicas dizem o mesmo:
 quem é dependente
-deve evitar cortar a bebida de repente.
+deve evitar reduzir a bebida de repente.
 
 <!-- S04 -->
 Então parar com um veneno pode te matar?
@@ -34,7 +34,7 @@ enquanto o álcool estava lá.
 
 <!-- S07 -->
 O álcool é um depressor.
-Não no sentido de tristeza.
+Não que ele deixe você triste.
 Ele reduz a atividade do cérebro.
 
 <!-- S08 -->
@@ -88,7 +88,7 @@ Leva dias.
 Isso é a abstinência.
 Não é o álcool causando estrago ao sair,
 mas o próprio ajuste do cérebro,
-funcionando sem nada para equilibrar.
+funcionando sem nada que o equilibre.
 
 <!-- S16 -->
 Ela segue um cronograma aproximado.
@@ -124,7 +124,7 @@ que o pior já passou.
 <!-- S21 -->
 Ela se chama delirium tremens.
 Confusão. Não saber onde está.
-Febre, coração acelerado,
+Febre, coração batendo forte,
 alucinações aterrorizantes.
 
 <!-- S22 -->
@@ -144,14 +144,14 @@ bem menos provável.
 <!-- S24 -->
 E pode piorar a cada vez.
 Quem já passou
-por muitas abstinências
+por muitas crises de abstinência
 tende a ter crises mais graves.
-Em animais, a abstinência repetida
-claramente piora a seguinte.
+Em animais, repetir a abstinência
+claramente piora a crise seguinte.
 
 <!-- S25 -->
-Por muito tempo, os médicos não entenderam
-o que o desencadeava.
+Por muito tempo, os médicos se enganaram
+sobre o que o desencadeava.
 
 <!-- S26 -->
 Em 1813, um médico inglês
@@ -170,14 +170,14 @@ Alguns médicos a tratavam
 como uma inflamação do cérebro.
 Faziam sangrias e davam purgantes aos pacientes.
 Um cirurgião disse que, tratados assim,
-quase todos os pacientes se perdiam.
+quase todos os pacientes morriam.
 
 <!-- S29 -->
 Outros davam grandes doses de ópio,
 um sedativo potente.
 E Sutton percebeu
 que essa segunda abordagem
-ficava com todo o sucesso.
+era a única que dava resultado.
 
 <!-- S30 -->
 Ele tinha achado um tratamento que funcionava.
@@ -233,7 +233,7 @@ Um centro de alarme,
 que funciona com noradrenalina.
 
 <!-- S39 -->
-A heroína abaixa esse alarme.
+A heroína abaixa o volume desse alarme.
 As células aumentam a própria atividade
 para compensar.
 Tire a heroína,
@@ -265,13 +265,13 @@ Os benzodiazepínicos, como o diazepam.
 Nos EUA, todos eles
 agora trazem um alerta.
 Mesmo tomados conforme a receita,
-pará-los de repente
+parar de tomá-los de repente
 pode causar convulsões,
 que podem pôr a vida em risco.
 
 <!-- S45 -->
 A heroína tem seu próprio perigo.
-Só que ele vai no sentido oposto.
+Só que com ela é ao contrário.
 Não é parar.
 É voltar a usar.
 
@@ -293,7 +293,7 @@ que perdeu a tolerância.
 
 <!-- S49 -->
 Duas drogas, e a tolerância
-joga contra você nos dois sentidos.
+joga contra você de jeitos diferentes.
 Com a heroína, o perigo é voltar.
 Com o álcool, é o próprio ato de parar.
 
@@ -315,7 +315,7 @@ contra a abstinência, até por via intravenosa.
 <!-- S52 -->
 Isso não é mais recomendado.
 Mas a lógica não era maluca.
-Era devolver o freio que faltava.
+O álcool devolvia o freio que faltava.
 
 <!-- S53 -->
 O tratamento padrão de hoje
@@ -349,7 +349,7 @@ e parar com ele pode te matar.
 
 <!-- S58 -->
 O alerta não está dizendo
-que o álcool faz bem.
+que o álcool é bom para você.
 Está dizendo o quanto o cérebro é bom
 em se adaptar.
 
@@ -357,7 +357,7 @@ em se adaptar.
 Tire o álcool de repente,
 e o que sobra não é o cérebro de antes.
 É a resposta do cérebro ao álcool,
-sem mais nada para responder.
+sem mais nada a que responder.
 
 <!-- S60 -->
 Então, uma pergunta para você.

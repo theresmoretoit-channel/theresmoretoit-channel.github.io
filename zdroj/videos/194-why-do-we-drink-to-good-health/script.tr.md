@@ -1,5 +1,5 @@
 <!-- S01 -->
-Avrupa'nın pek çok yerinde kadeh kaldırın,
+Avrupa'nın pek çok yerinde kadeh kaldırırken
 söylediğiniz kelime "sağlık" anlamına gelir.
 Salud. Santé. Sláinte.
 
@@ -11,29 +11,29 @@ Tütün dumanıyla aynı grupta.
 <!-- S03 -->
 Bu, modern bir ironi gibi geliyor.
 Değil.
-İnsanlar bu sorunu
-24 yüzyıldır fark ediyor.
+İnsanlar 24 yüzyıldır
+bu sorunun farkında.
 
 <!-- S04 -->
 MÖ 4. yüzyılda
 Yunan komedi şairi Eubulos
-şarap tanrısına anlattırdı:
-aklı başında bir şölen nasıl olmalı.
+şarap tanrısına şunu anlattırdı:
+aklı başında insanlar nasıl eğlenir.
 
 <!-- S05 -->
 Yunanlılar şaraplarını suyla karıştırırdı,
-krater denen büyük kaselerde.
+krater denen büyük kâselerde.
 Ve tanrı der ki:
 aklı başında insanlar için
-yalnızca 3 kase karıştırırım.
+yalnızca 3 kâse şarap hazırlarım.
 
 <!-- S06 -->
-İlk kase sağlık içindir.
+İlk kâse sağlık içindir.
 İkincisi aşk ve zevk için.
 Üçüncüsü uyku için.
 
 <!-- S07 -->
-Ondan sonra kaseler artık onun değildir.
+Ondan sonra kâseler artık onun değildir.
 Dördüncüsü küstahlığa aittir.
 Beşincisi bağırış çağırışa.
 Altıncısı taşkın eğlenceye.
@@ -46,7 +46,7 @@ Ve onuncusu deliliğe.
 
 <!-- S09 -->
 Sağlığın nerede olduğuna dikkat edin.
-Daha ilk kasede.
+Daha ilk kâsede.
 Ondan sonrası hep yokuş aşağı.
 
 <!-- S10 -->
@@ -66,8 +66,8 @@ neden hâlâ
 sağlığa kadeh kaldırıyoruz?
 
 <!-- S13 -->
-Cevabın bir kısmı şu: bu dilek
-aslında içkiyle hiç başlamadı.
+Cevabın bir kısmı şu: bu dileğin
+kökeninde aslında içki yoktu.
 
 <!-- S14 -->
 İlyada'da Odysseus bir kadehi doldurur
@@ -79,7 +79,7 @@ Bir selamlama.
 <!-- S15 -->
 Eski İngilizcede yaygın bir selam
 wes hāl idi.
-Sağlıklı ol. Bütün ol.
+Sağlıklı ol. Sapasağlam ol.
 
 <!-- S16 -->
 Beowulf'ta kahraman bir kralı
@@ -113,7 +113,7 @@ diyor vakayiname,
 kalbine Şeytan girdi.
 
 <!-- S21 -->
-Ama selam kadehe yapışıp kaldı.
+Ama bu selam artık kadehle anılır oldu.
 Wes hāl, wassail'e dönüştü.
 İçki başında söylenen
 bir sağlık dileği.
@@ -130,8 +130,8 @@ Hayat suyu.
 
 <!-- S24 -->
 Bu isim hâlâ raflarda duruyor.
-Viski, Gal dilinde
-"hayat suyu" anlamına gelen ifadeden gelir.
+Viski, Gaelcede
+"hayat suyu" anlamına gelen bir ifadeden gelir.
 Fransızların eau-de-vie'si de öyle,
 Polonyalıların okowita'sı
 ve İskandinavların akvaviti de.
@@ -146,9 +146,9 @@ ve kaybolan gençliği geri getiren bir çare.
 <!-- S26 -->
 Aynı gelenekten başka bir metin
 daha da cüretkâr bir vaatte bulundu.
-Onu doğru kullanın, diyordu,
-ve ecelinizden başka
-hiçbir şeyden ölmezsiniz.
+Onu doğru kullanırsanız, diyordu,
+ölümünüz ancak
+ecelinizle olur.
 
 <!-- S27 -->
 Ve dönemin hekimleri
@@ -195,7 +195,7 @@ başkalarının sağlığına kana kana içerken
 kendi sağlıklarını da içip bitirmişler.
 
 <!-- S34 -->
-Yeterince çok insanın sağlığına için,
+Yeterince çok insanın sağlığına içerseniz,
 kendi sağlığınızı kaybedersiniz.
 
 <!-- S35 -->
@@ -212,18 +212,18 @@ fırsatını buldular.
 
 <!-- S37 -->
 1639'da Massachusetts Körfezi
-Kolonisi'nin Genel Mahkemesi
-birbirinin sağlığına içme
+Kolonisi'nin meclisi, General Court,
+insanların birbirinin şerefine içme
 alışkanlığını ele aldı.
 
 <!-- S38 -->
 Bunu sadece faydasız bir tören diye niteledi,
-insanı o iğrenç alışkanlığa götüren bir tören:
-sağlığa kadeh kaldırmaya.
+insanı sağlığa içmek gibi iğrenç
+bir alışkanlığa götüren bir tören.
 
 <!-- S39 -->
 Bu yüzden yasaklandı.
-Kimse kimsenin sağlığına içmeyecekti.
+Kimse kimsenin şerefine içmeyecekti.
 Cezası 12 peniydi.
 Yeni gelenlere kuralı öğrenmeleri için
 bir hafta verildi.
@@ -255,9 +255,9 @@ Sonra 4 kelime ekledi.
 
 <!-- S45 -->
 6 yıl sonra, 1645'te,
-mahkeme geri adım attı.
-Birbirinin sağlığına
-içmeye karşı çıkarılan emir
+meclis geri adım attı.
+Birbirinin şerefine
+içmeyi yasaklayan emir
 işbu kararla kaldırılmıştır.
 
 <!-- S46 -->
@@ -272,7 +272,7 @@ Alışkanlık olması yeter.
 
 <!-- S48 -->
 Ama Prynne ile Winthrop'un
-bir sınırı vardı.
+imkânları sınırlıydı.
 Sarhoşluğun neler yaptığını görebiliyorlardı.
 Ölçemedikleri şey ise
 alkolün koca bir toplumun sağlığına
@@ -290,7 +290,7 @@ alkollü içkilerle ilgili
 kanıtları inceledi.
 
 <!-- S51 -->
-Ve onları Grup 1'e koydu.
+Ve alkollü içkileri Grup 1'e koydu.
 İnsanlar için kanserojen.
 
 <!-- S52 -->
@@ -309,14 +309,14 @@ ve sık sık yanlış anlaşılıyor.
 
 <!-- S54 -->
 Bir şeyin ne kadar tehlikeli olduğunu söylemez.
-Ne kadar emin olduğumuzu söyler:
-o şeyin kansere yol açıp açmadığından.
+Onun kansere yol açtığından
+ne kadar emin olduğumuzu söyler.
 
 <!-- S55 -->
-Alkolün aynı grupta
-tütün dumanı,
+Alkolün tütün dumanı,
 işlenmiş et
-ve güneş ışınımıyla yer almasının nedeni bu.
+ve güneş ışınımıyla
+aynı grupta yer almasının nedeni bu.
 
 <!-- S56 -->
 Bu grup bir kadeh şarabı
@@ -335,11 +335,11 @@ Bu, saatte yaklaşık 46 kişi demek.
 
 <!-- S58 -->
 Peki ya günde bir kadeh?
-Hani şu sözde
-kalbe iyi gelen?
+Hani şu kalbe
+iyi geldiği söylenen?
 
 <!-- S59 -->
-Onlarca yıl boyunca araştırmalar şunu fark etti:
+Onlarca yıl boyunca araştırmalar şunu gösterdi:
 ölçülü içenler,
 hiç içmeyenlerden
 biraz daha uzun yaşama eğilimindeydi.
@@ -347,7 +347,7 @@ biraz daha uzun yaşama eğilimindeydi.
 <!-- S60 -->
 En büyük sorunlardan biri, kimin
 içmeyen sayıldığıydı.
-Bunların çoğu içkiyi
+Bunların birçoğu içkiyi
 zaten hasta oldukları için bırakmıştı.
 
 <!-- S61 -->
@@ -361,9 +361,9 @@ artık net değildi.
 
 <!-- S62 -->
 Bazı büyük analizler
-hâlâ küçük bir genel fayda buluyor,
-40 yaş üstündekilerde,
-özellikle kalp üzerindeki etkisiyle.
+40 yaş üstündekilerde hâlâ
+küçük bir genel fayda buluyor;
+bunun başlıca nedeni kalp üzerindeki etki.
 Bu tartışma bitmiş değil.
 Ama o ayrı bir tartışma.
 Kanserle bağlantı bunun parçası değil.

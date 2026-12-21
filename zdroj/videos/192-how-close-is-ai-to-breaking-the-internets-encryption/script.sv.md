@@ -10,8 +10,8 @@ Elon Musk svarade:
 ”Det har jag hört från några stycken.”
 En välkänd datavetare skrev
 att han var ”så gott som säker”
-på att labben satt på riktiga bomber
-för kryptografin.
+på att labben satt på upptäckter som skulle
+slå ner som en bomb i kryptografivärlden.
 
 <!-- S03 -->
 Sedan, den 2 december,
@@ -68,7 +68,7 @@ Ett primtal kan inte delas upp
 i mindre tal som multipliceras med varandra.
 Så produkten av två stora primtal
 kan bara delas upp på ett sätt:
-tillbaka i just de två.
+i just de två primtalen.
 Det finns ingen liten faktor att hitta först.
 
 <!-- S11c -->
@@ -82,7 +82,7 @@ i hela universum.
 Det är hela tricket.
 Det stora talet är offentligt.
 De två primtalen förblir hemliga.
-Den som känner till dem kan signera som du
+Den som känner till dem kan signera i ditt namn
 och läsa det som skickats till dig.
 
 <!-- S13 -->
@@ -102,17 +102,17 @@ Det är det rekorden handlar om.
 Folk har försökt
 i nästan femtio år.
 Och det finns en resultattavla som hela tiden uppdateras:
-en lista med offentliga utmaningstal,
+en lista med tal som lagts ut som utmaningar,
 vart och ett större än det förra.
 
 <!-- S16 -->
 I februari 2020
 delade ett team på sex forskare
 upp ett tal som var 829 bitar långt.
-Det motsvarade
-en enda processorkärna
-som körde i 2700 år,
-fördelat på många maskiner.
+En enda processorkärna
+skulle ha behövt 2700 år,
+men arbetet fördelades
+på många maskiner.
 
 <!-- S17 -->
 Sedan ingenting.
@@ -145,7 +145,7 @@ verkar det självklart vart det här är på väg.
 Men titta på vad AI:n faktiskt gjorde.
 
 <!-- S23 -->
-Båda rekorden använde samma metod:
+Båda rekorden sattes med samma metod:
 det allmänna talkroppssållet.
 Det är det bästa sätt som någon känner till
 för att dela upp ett stort tal,
@@ -154,14 +154,14 @@ och det har det varit sedan 1990-talet.
 <!-- S24 -->
 Ingen av AI:erna hittade en ny.
 Lu skrev att det i stort sett
-inte fanns några algoritmiska framsteg.
+inte gjordes några algoritmiska framsteg.
 Weis skrev att arbetet inte
 förbättrade själva metoden nämnvärt.
 
 <!-- S25 -->
 Det AI:n gjorde var ingenjörsarbete.
 Den skrev om programvaran
-så att den körde på grafikkretsar
+så att den kunde köras på grafikkretsar
 i stället för på vanliga processorer.
 
 <!-- S26 -->
@@ -186,12 +186,12 @@ och slog ett sex år gammalt rekord.
 <!-- S29 -->
 Men det är samma gamla metod,
 som bara går snabbare.
-Och snabbare slår till slut i en vägg.
+Och snabbare går det bara till en viss gräns.
 
 <!-- S30 -->
-Varje extra bit
-lägger inte till en fast mängd arbete.
-Arbetet växer mycket snabbare
+Arbetet ökar inte med lika mycket
+för varje extra bit.
+Det växer mycket snabbare
 än talet gör.
 
 <!-- S31 -->
@@ -204,8 +204,8 @@ skulle kosta runt 30 miljoner dollar.
 <!-- S32 -->
 Och att gå från 1024 till 2048,
 den storlek som faktiskt skyddar webben,
-gör det ungefär
-en miljard gånger svårare till.
+gör det ytterligare
+ungefär en miljard gånger svårare.
 
 <!-- S33 -->
 En miljard gånger 30 miljoner dollar.
@@ -229,12 +229,12 @@ Den första är de gamla nycklarna.
 Weis skrev att hans körning visar
 att 1024-bitarsnycklar nu är inom räckhåll
 för många organisationer
-med hela datacenter
-fulla av grafikkretsar.
+med lika många grafikkretsar
+som ett helt datacenter.
 
 <!-- S38 -->
 De nycklarna pensionerades för flera år sedan.
-Men pensionerad är inte samma sak som borta.
+Men pensionerade är inte samma sak som borta.
 Vissa gamla enheter och system
 använder dem fortfarande,
 och de går inte alltid att uppdatera.
@@ -253,19 +253,19 @@ att angripa just de nycklarna.
 <!-- S40 -->
 Det ena angrep hur RSA signerar,
 utan att dela upp talet alls.
-På pappret blev det att förfalska en signatur
-ungefär 1600 gånger billigare,
+På pappret blev det ungefär 1600 gånger billigare
+att förfalska en signatur,
 i en viss situation.
-När det faktiskt kördes, på ett känt test,
-minskade arbetet
-ungefär tre och en halv gånger.
+När det faktiskt prövades, i ett känt test,
+blev arbetet
+ungefär tre och en halv gånger mindre.
 
 <!-- S41 -->
 Det andra angrep faktiskt talen.
 Om du redan delar upp
 många nycklar av den storleken,
-skulle varje ytterligare nyckel bli
-ungefär 30 gånger billigare.
+skulle varje ny nyckel bli
+ungefär 30 gånger billigare att dela upp.
 Återigen bara på pappret.
 
 <!-- S42 -->
@@ -273,7 +273,7 @@ Inget av dem rör 2048-bitarsnycklar.
 Men lägg märke till vad som ändrades.
 Den här gången fick AI:n inte bara
 en gammal metod att gå snabbare.
-Den kom fram till bättre matematik.
+Den kom på en bättre matematisk metod.
 Åtminstone på pappret.
 
 <!-- S43 -->
@@ -294,7 +294,7 @@ har hittat ett snabbt sätt än.
 Och vi har blivit överraskade förut.
 
 <!-- S47 -->
-1977 gav RSA:s tre uppfinnare
+1977 publicerade RSA:s tre uppfinnare
 en utmaning i Scientific American:
 ett meddelande låst med ett tal
 som var 129 siffror långt.
@@ -327,7 +327,7 @@ för att någon fick en bättre idé.
 Så ”hur nära”
 går egentligen inte att mäta i bitar.
 En bättre metod
-är inte lite närmare eller lite längre bort.
+är varken en bit närmare eller en bit längre bort.
 Antingen finns den,
 eller så finns den inte.
 
@@ -338,7 +338,7 @@ Och här kommer ryktet tillbaka.
 Forskaren som sa
 ”så gott som säker”
 lade senare till att det han var säker på
-låg långt ifrån ett snabbt sätt
+var långt ifrån ett snabbt sätt
 att faktorisera stora tal.
 Ett rykte, skrev han,
 är ett rykte är ett rykte.
@@ -386,9 +386,9 @@ De sa en sak till.
 Båda företagen tidigarelägger
 flytten av sina egna system
 till postkvantkryptografi,
-som är byggd för att klara framtida kvantdatorer,
-från flera år bort
-till första halvåret 2027.
+som är byggd för att klara framtida kvantdatorer.
+Flytten låg flera år fram i tiden,
+nu ska den ske första halvåret 2027.
 
 <!-- S59b -->
 Var kommer kvantdatorer in?
@@ -401,7 +401,7 @@ och ingen har byggt en som är tillräckligt stor än.
 Postkvantkryptografi betyder nya lås,
 byggda på annan matematik,
 som ingen känd metod kan dyrka upp snabbt,
-oavsett vilken sorts dator.
+oavsett vilken sorts dator man har.
 
 <!-- S60 -->
 Inget av det säger att RSA är knäckt.

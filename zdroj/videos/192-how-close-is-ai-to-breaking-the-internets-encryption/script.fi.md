@@ -11,7 +11,7 @@ Elon Musk vastasi:
 Eräs tunnettu tietojenkäsittelytieteilijä kirjoitti
 olevansa ”käytännössä varma”,
 että laboratoriot pitävät omana tietonaan
-kryptografialle mullistavia löytöjä.
+kryptografian mullistavia löytöjä.
 
 <!-- S03 -->
 Sitten 2. joulukuuta
@@ -38,8 +38,8 @@ kaatui julkinen ennätys.
 Tutkija, joka käytti Claudea,
 Anthropicin tekoälymallia,
 Anthropicin tietokoneilla,
-murtoi suurimman RSA-luvun,
-joka on koskaan murrettu julkisesti.
+jakoi tekijöihin suurimman RSA-luvun,
+joka on koskaan julkisesti ratkaistu.
 
 <!-- S08 -->
 Jotta ymmärrät, mitä ennätys tarkoittaa,
@@ -59,8 +59,8 @@ Etsi ne kaksi alkulukua.
 
 <!-- S11 -->
 Luku 15 on 3 kertaa 5.
-Luvulle, jossa on 617 numeroa,
-kukaan ei tiedä nopeaa tapaa.
+Jos luvussa on 617 numeroa,
+kukaan ei tiedä nopeaa tapaa tehdä se.
 
 <!-- S11b -->
 Miksi juuri alkulukuja?
@@ -102,17 +102,17 @@ Siitä ennätyksissä on kyse.
 Ihmiset ovat yrittäneet sitä
 lähes 50 vuotta.
 Ja tuloksista pidetään kirjaa:
-lista julkisista haastelukuista,
+lista haasteeksi julkaistuista luvuista,
 joista jokainen on edellistä suurempi.
 
 <!-- S16 -->
 Helmikuussa 2020
 kuuden tutkijan ryhmä
 jakoi tekijöihin 829-bittisen luvun.
-Työmäärä vastasi
-yhtä prosessoriydintä,
-joka laskee 2700 vuotta,
-jaettuna monelle koneelle.
+Työmäärä vastasi sitä,
+että yksi prosessoriydin
+laskisi 2700 vuotta.
+Työ jaettiin monelle koneelle.
 
 <!-- S17 -->
 Sitten ei mitään.
@@ -152,7 +152,7 @@ jakaa suuri luku tekijöihin,
 ja on ollut sitä 1990-luvulta asti.
 
 <!-- S24 -->
-Kumpikaan tekoäly ei löytänyt uutta.
+Kumpikaan tekoäly ei löytänyt uutta menetelmää.
 Lu kirjoitti, ettei
 algoritmeissa edistytty käytännössä lainkaan.
 Weis kirjoitti, ettei työ
@@ -186,11 +186,11 @@ ja rikkoivat kuusi vuotta vanhan ennätyksen.
 <!-- S29 -->
 Mutta se on sama vanha menetelmä,
 vain nopeampana.
-Ja nopeus törmää seinään.
+Ja pelkällä nopeudella tulee seinä vastaan.
 
 <!-- S30 -->
-Jokainen lisäbitti
-ei lisää kiinteää määrää työtä.
+Työmäärä ei kasva
+jokaisen lisäbitin myötä yhtä paljon.
 Työ kasvaa paljon nopeammin
 kuin itse luku.
 
@@ -215,7 +215,7 @@ koko maailmantalouden verran.
 <!-- S34 -->
 Molemmat tutkijat sanoivat sen suoraan.
 Heidän ennätyksensä eivät uhkaa
-nykyisiä standardeja 2048-bittisiä avaimia.
+nyt vakiona käytettyjä 2048-bittisiä avaimia.
 
 <!-- S35 -->
 Tällä mittarilla
@@ -227,7 +227,7 @@ Mutta asiassa on kaksi muttaa.
 <!-- S37 -->
 Ensimmäinen on vanhat avaimet.
 Weis kirjoitti, että hänen ajonsa osoittaa
-1024-bittisten avainten olevan nyt
+1024-bittisten avainten murtamisen olevan nyt
 monien organisaatioiden ulottuvilla,
 joilla on konesalin verran
 grafiikkapiirejä.
@@ -257,31 +257,31 @@ Paperilla se teki allekirjoituksen väärentämisestä
 noin 1600 kertaa halvempaa
 yhdessä tietyssä tilanteessa.
 Kun sitä oikeasti ajettiin tunnetussa testissä,
-se pienensi työmäärän
-alle kolmasosaan.
+se teki työmäärästä
+noin 3,5 kertaa pienemmän.
 
 <!-- S41 -->
 Toinen taas kävi suoraan lukujen kimppuun.
 Kun jaat jo tekijöihin
 monta tämän kokoista avainta,
-jokainen lisäavain olisi
-noin 30 kertaa halvempi.
+jokaisen lisäavaimen jakaminen olisi
+noin 30 kertaa halvempaa.
 Taas vain paperilla.
 
 <!-- S42 -->
-Kumpikaan ei koske 2048-bittisiin avaimiin.
+Kumpikaan ei vaikuta 2048-bittisiin avaimiin.
 Mutta huomaa, mikä muuttui.
 Tällä kertaa tekoäly ei vain
 ajanut vanhaa menetelmää nopeammin.
-Se keksi parempaa matematiikkaa.
+Se keksi paremman matemaattisen menetelmän.
 Ainakin paperilla.
 
 <!-- S43 -->
 Ja se on se toinen mutta.
 
 <!-- S44 -->
-Kaikki, mitä olemme tähän asti mitanneet,
-olettaa, että menetelmä pysyy samana.
+Kaikissa tähänastisissa mittauksissa
+on oletettu, että menetelmä pysyy samana.
 Vain laitteisto paranee.
 
 <!-- S45 -->
@@ -301,8 +301,8 @@ jossa oli 129 numeroa.
 
 <!-- S48 -->
 Yksi heistä, Ron Rivest,
-arvioi, että tekijöihinjako
-noin sen kokoiselle luvulle kestäisi
+arvioi, että noin sen kokoisen luvun
+jakaminen tekijöihin kestäisi
 40 biljardia vuotta.
 
 <!-- S49 -->
@@ -327,7 +327,7 @@ koska joku keksi paremman idean.
 ”Kuinka lähellä” ei siis
 oikein ole mitattavissa biteissä.
 Parempi menetelmä
-ei ole vähän lähempänä tai vähän kauempana.
+ei ole bittiäkään lähempänä eikä kauempana.
 Se joko on olemassa
 tai ei ole.
 
@@ -379,16 +379,16 @@ joissa ei ole samoja heikkouksia”.
 <!-- S58b -->
 He eivät kertoneet,
 mitä kryptografiaa asia koskee.
-Eivätkä he julkaise, miten he sen tekivät.
+Eivätkä he aio julkistaa, miten he sen tekivät.
 
 <!-- S59 -->
 Yhden asian he vielä kertoivat.
 Molemmat yhtiöt aikaistavat
 omien järjestelmiensä siirtoa
 kvanttiturvalliseen kryptografiaan,
-joka on tehty kestämään tulevat kvanttitietokoneet,
-muutaman vuoden päästä
-vuoden 2027 alkupuoliskolle.
+joka on tehty kestämään tulevat kvanttitietokoneet:
+ei vasta useiden vuosien päästä,
+vaan jo vuoden 2027 alkupuoliskolla.
 
 <!-- S59b -->
 Mitä tekemistä tällä on kvanttitietokoneiden kanssa?
@@ -415,8 +415,8 @@ internetin salauksen murtamista?
 <!-- S64 -->
 Raa'alla laskentavoimalla
 mahdottoman kaukana.
-Uudella idealla
-sitä ei tiedä kukaan laboratorioiden ulkopuolella.
+Entä uudella idealla?
+Sitä ei tiedä kukaan laboratorioiden ulkopuolella.
 
 <!-- S65 -->
 Todellinen kysymys ei siis ole,

@@ -1,6 +1,6 @@
 <!-- S01 -->
-Kohota malja monessa Euroopan maassa,
-ja sana, jonka sanot, tarkoittaa terveyttä.
+Kun monessa Euroopan maassa nostetaan malja,
+sanotaan sana, joka tarkoittaa terveyttä.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -22,10 +22,10 @@ miten järkevät juhlat sujuvat.
 
 <!-- S05 -->
 Kreikkalaiset sekoittivat viininsä veteen
-isoissa kulhoissa, joita kutsuttiin kratereiksi.
+isoissa kulhoissa, joita kutsuttiin krateereiksi.
 Ja jumala sanoo:
 järkeville ihmisille
-sekoitan vain 3 kulhoa.
+sekoitan viiniä vain 3 kulhollista.
 
 <!-- S06 -->
 Ensimmäinen kulho on terveydelle.
@@ -46,7 +46,7 @@ Ja kymmenes hulluudelle.
 
 <!-- S09 -->
 Huomaa, missä terveys on.
-Se on ihan ensimmäinen kulho.
+Ihan ensimmäisessä kulhossa.
 Kaikki sen jälkeen menee alamäkeä.
 
 <!-- S10 -->
@@ -55,10 +55,10 @@ Hän vitsaili tappeluista,
 mustelmista ja oikeusjutuista.
 
 <!-- S11 -->
-Mutta ongelman muoto
-oli jo silloin olemassa.
+Mutta sama kuvio
+oli nähtävissä jo silloin.
 Terveyttä toivotaan heti alussa.
-Vaikeudet tulevat kaikesta, mitä seuraa.
+Vaikeudet alkavat siitä, mitä tulee sen jälkeen.
 
 <!-- S12 -->
 Jos ihmiset siis näkivät sen koko ajan,
@@ -79,7 +79,7 @@ Tervehdys.
 <!-- S15 -->
 Muinaisenglannissa yleinen tervehdys
 oli wes hāl.
-Ole terve. Ole eheä.
+Ole terve. Ole hyvissä voimissa.
 
 <!-- S16 -->
 Beowulfissa sankari
@@ -90,7 +90,7 @@ Juomaa ei ole mukana.
 Sitten tulee Britannian historia,
 joka kirjoitettiin noin vuonna 1136.
 Siinä nuori nainen nimeltä Rowena
-tuo kuninkaalle kultaisen viinimaljan.
+tuo kuninkaalle viiniä kultaisessa maljassa.
 Hän tervehtii kuningasta omalla kielellään
 sanoin, jotka tarkoittavat: herra kuningas, ole terve.
 
@@ -98,7 +98,7 @@ sanoin, jotka tarkoittavat: herra kuningas, ole terve.
 Tulkin välityksellä
 kuninkaalle kerrotaan oikea vastaus:
 drinc hail.
-Juo, ja ole terve.
+Juo ja ole terve.
 
 <!-- S19 -->
 Ja kirjoittaja lisää,
@@ -113,7 +113,7 @@ kertoo kronikka,
 Saatana astui hänen sydämeensä.
 
 <!-- S21 -->
-Mutta tervehdys jäi kiinni maljaan.
+Mutta tervehdys jäi osaksi maljannostoa.
 Wes hāl muuttui muotoon wassail.
 Terveyden toivotus,
 joka lausutaan juoman äärellä.
@@ -121,7 +121,7 @@ joka lausutaan juoman äärellä.
 <!-- S22 -->
 Ja myöhäiskeskiajalla
 uutta, vahvempaa juomaa
-valmistettiin lääkkeeksi.
+valmistettiin jo lääkkeeksi.
 
 <!-- S23 -->
 Tislaajat kutsuivat vahvinta tuotettaan
@@ -186,7 +186,7 @@ Hän piti maljaa
 pakanallisena uhrina Bakkhokselle,
 viinin jumalalle.
 Ja hän väitti, että se johti
-suoraan juopotteluun.
+suoraan juopumukseen.
 
 <!-- S33 -->
 Mutta yksi lause kuulostaa oudon nykyaikaiselta.
@@ -225,12 +225,12 @@ juoda toisten terveydeksi.
 Niinpä se kiellettiin.
 Kukaan ei saanut juoda kenenkään maljaa.
 Sakko oli 12 pennyä.
-Tulokkaat saivat viikon armonajan
-oppia säännön.
+Tulokkailla oli viikko aikaa
+opetella sääntö.
 
 <!-- S40 -->
 Kuvernööri John Winthrop
-oli lopettanut maljat
+oli tehnyt lopun maljojen nostamisesta
 omassa pöydässään
 jo vuonna 1630.
 
@@ -244,7 +244,7 @@ vain vastatakseen jokaiseen maljaan.
 <!-- S42 -->
 Ja silti, hän kirjoitti,
 jotkut, jopa hurskaat,
-luopuivat hyvin vastahakoisesti
+olivat hyvin haluttomia luopumaan
 tästä joutavasta seremoniasta.
 
 <!-- S43 -->
@@ -255,14 +255,14 @@ Sellainen on tavan valta.
 
 <!-- S45 -->
 6 vuotta myöhemmin, vuonna 1645,
-tuomioistuin perui sen.
+General Court perui kiellon.
 Määräys, joka kieltää juomasta
 toinen toisensa maljoja,
 kumotaan täten.
 
 <!-- S46 -->
 Kielto kesti lähes 6 vuotta.
-Tapa on yhä täällä.
+Tapa elää yhä.
 
 <!-- S47 -->
 Siinä siis yksi vastaus kysymykseemme.
@@ -271,12 +271,12 @@ säilyäkseen.
 Riittää, että se on tapa.
 
 <!-- S48 -->
-Mutta Prynnellä ja Winthropilla
-oli rajansa.
+Mutta Prynnen ja Winthropin
+keinot olivat rajalliset.
 He näkivät, mitä humala teki.
-Mitä he eivät pystyneet mittaamaan,
-oli se, mitä alkoholi teki
-koko väestön terveydelle.
+He eivät kuitenkaan pystyneet mittaamaan,
+miten alkoholi vaikutti
+koko väestön terveyteen.
 
 <!-- S49 -->
 Mitä siis tapahtuu,
@@ -286,7 +286,7 @@ kun vihdoin pystymme mittaamaan sen?
 Vuonna 1987 kansainvälinen
 syöväntutkimuskeskus IARC,
 joka kuuluu Maailman terveysjärjestöön,
-kävi läpi näytön
+kävi läpi tutkimusnäytön
 alkoholijuomista.
 
 <!-- S51 -->
@@ -299,9 +299,9 @@ Nykyään alkoholi on vahvasti yhdistetty
 Suu. Nielu. Kurkunpää.
 Ruokatorvi. Maksa.
 Paksu- ja peräsuoli. Ja rinta.
-Miten se sen tekee,
-kerromme videossamme
-siitä, mitä kehosi tekee alkoholille.
+Miten alkoholi aiheuttaa syöpää,
+selviää videoltamme,
+joka kertoo, mitä kehosi tekee alkoholille.
 
 <!-- S53 -->
 Ryhmä 1 kuulostaa dramaattiselta,
@@ -354,8 +354,8 @@ koska oli jo valmiiksi sairas.
 Vuonna 2023 katsaus,
 joka kattoi 107 tutkimusta
 ja lähes 5 miljoonaa ihmistä,
-huomioi entiset juojat
-ja tutkimusten muut heikkoudet.
+korjasi tuloksia entisten juojien
+ja tutkimusten muiden heikkouksien osalta.
 Vähäisen juomisen hyöty
 ei ollut enää selvä.
 
@@ -363,7 +363,7 @@ ei ollut enää selvä.
 Jotkin suuret analyysit
 löytävät yhä pienen kokonaishyödyn
 yli 40-vuotiaille,
-lähinnä sydämen kautta.
+lähinnä sydänvaikutusten ansiosta.
 Se kiista ei ole ohi.
 Mutta se on eri kiista.
 Yhteys syöpään ei kuulu siihen.
@@ -374,12 +374,12 @@ toistaa itseään.
 
 <!-- S64 -->
 Vuonna 2023 Irlanti sääti,
-että alkoholin etiketeissä on oltava varoitus.
+että alkoholijuomien etiketeissä on oltava varoitus.
 On olemassa suora yhteys
 alkoholin ja kuolemaan johtavien syöpien välillä.
 
 <!-- S65 -->
-Sen piti tulla voimaan toukokuussa 2026.
+Määräyksen piti tulla voimaan toukokuussa 2026.
 Vuonna 2025 hallitus siirsi sitä
 vuoteen 2028.
 Syyksi kerrottiin kauppaan liittyvä epävarmuus.
@@ -398,7 +398,7 @@ Ja silti kohotamme yhä maljoja.
 
 <!-- S68 -->
 Ehkä se johtuu siitä, että malja
-ei koskaan ollut lääketieteellinen väite.
+ei oikeastaan koskaan ollut lääketieteellinen väite.
 Monissa kielissä
 sana, joka sanotaan juoman äärellä,
 on sama sana, joka sanotaan,

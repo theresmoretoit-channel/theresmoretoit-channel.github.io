@@ -1,6 +1,6 @@
 <!-- S01 -->
-Pozvedněte sklenku v mnoha zemích Evropy
-a slovo, které řeknete, znamená zdraví.
+Když v mnoha zemích Evropy pozvednete sklenku,
+slovo, které řeknete, znamená zdraví.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
@@ -66,20 +66,20 @@ proč pořád připíjíme
 na zdraví?
 
 <!-- S13 -->
-Část odpovědi je, že to přání
-vůbec nezačalo u pití.
+Zčásti proto, že to přání
+původně vůbec nepatřilo k pití.
 
 <!-- S14 -->
 V Íliadě Odysseus naplní pohár
 a připije Achilleovi.
 Ale řekne jen:
-zdráv buď, Achilleu.
+buď pozdraven, Achilleu.
 Pozdrav.
 
 <!-- S15 -->
 Ve staré angličtině byl běžným pozdravem
 wes hāl.
-Buď zdráv. Buď celý.
+Buď zdráv. Buď v pořádku.
 
 <!-- S16 -->
 V Beowulfovi takhle hrdina
@@ -87,8 +87,8 @@ zdraví krále.
 Bez pití.
 
 <!-- S17 -->
-Pak přicházejí dějiny Británie,
-sepsané kolem roku 1136.
+Pak je tu kronika dějin Británie,
+sepsaná kolem roku 1136.
 Mladá žena jménem Rowena v nich
 přináší králi zlatý pohár vína.
 Zdraví ho ve vlastním jazyce
@@ -116,7 +116,7 @@ vstoupil mu do srdce Satan.
 Pozdrav už ale u poháru zůstal.
 Z wes hāl se stalo wassail.
 Přání zdraví
-pronesené nad pitím.
+pronesené nad sklenkou.
 
 <!-- S22 -->
 A v pozdním středověku
@@ -132,7 +132,7 @@ Voda života.
 To jméno najdete v regálu dodnes.
 Whisky pochází z gaelského výrazu
 pro vodu života.
-Stejně tak francouzská eau-de-vie,
+Vodou života je i francouzská eau-de-vie,
 polská okowita
 a skandinávský akvavit.
 
@@ -147,8 +147,8 @@ a vrátit ztracené mládí.
 Jiný text z téže tradice
 sliboval ještě víc.
 Užívejte ji správně, stálo v něm,
-a nezemřete na nic jiného
-než přirozenou smrtí.
+a nic jiného
+než přirozená smrt vás nečeká.
 
 <!-- S27 -->
 A tehdejší lékaři
@@ -195,20 +195,20 @@ když připíjeli na zdraví druhých,
 propili to své vlastní.
 
 <!-- S34 -->
-Připijte na zdraví dost lidem
+Vypijte dost na zdraví druhých
 a přijdete o to svoje.
 
 <!-- S35 -->
 Nebyl to oblíbený názor.
 Kdo tehdy odmítl připít
 na zdraví krále,
-snadno si vysloužil nálepku puritána.
+mohl si vysloužit nálepku puritána.
 
 <!-- S36 -->
 Za Atlantikem ale
 vládli puritáni.
 A dostali příležitost
-udělat z námitky zákon.
+proměnit svou námitku v zákon.
 
 <!-- S37 -->
 V roce 1639 se Všeobecný soud
@@ -225,8 +225,8 @@ pití na zdraví.
 Proto ho zakázal.
 Nikdo neměl nikomu připíjet.
 Pokuta byla 12 pencí.
-Nově příchozím se týden promíjelo,
-než se pravidlo naučili.
+Nově příchozí měli týden na to,
+aby se pravidlo naučili.
 
 <!-- S40 -->
 Guvernér John Winthrop
@@ -244,7 +244,7 @@ jen aby odpověděli na každý přípitek.
 <!-- S42 -->
 A přesto, napsal,
 se někteří, i ti zbožní,
-jen velmi neradi vzdávali
+velmi zdráhali vzdát
 toho prázdného obřadu.
 
 <!-- S43 -->
@@ -272,7 +272,7 @@ Stačí mu, že je zvykem.
 
 <!-- S48 -->
 Prynne a Winthrop ale
-naráželi na hranici.
+měli omezené možnosti.
 Viděli, co dělá opilost.
 Změřit ale nemohli,
 co dělá alkohol
@@ -286,7 +286,7 @@ když to konečně změřit umíme?
 V roce 1987 Mezinárodní agentura
 pro výzkum rakoviny,
 součást Světové zdravotnické organizace,
-prozkoumala důkazy
+zhodnotila poznatky
 o alkoholických nápojích.
 
 <!-- S51 -->
@@ -309,14 +309,14 @@ a často se chápe špatně.
 
 <!-- S54 -->
 Neříká, jak nebezpečné něco je.
-Říká, jak jistě víme,
+Říká, jak moc jsme si jistí,
 že to rakovinu vůbec způsobuje.
 
 <!-- S55 -->
-Proto alkohol sdílí skupinu
-s tabákovým kouřem,
-zpracovaným masem
-a slunečním zářením.
+Proto je alkohol ve stejné skupině
+jako tabákový kouř,
+zpracované maso
+a sluneční záření.
 
 <!-- S56 -->
 Skupina nestaví skleničku vína
@@ -329,7 +329,7 @@ A celosvětově
 nejde o žádný malý dopad.
 Světová zdravotnická organizace odhaduje,
 že asi 400 000 lidí
-umírá na nádory způsobené alkoholem
+umírá na rakovinu způsobenou alkoholem
 každý rok.
 To je zhruba 46 za hodinu.
 
@@ -354,7 +354,7 @@ protože už byli nemocní.
 V roce 2023 přehled
 107 studií
 s téměř 5 miliony lidí
-očistil výsledky o bývalé pijáky
+zohlednil bývalé pijáky
 i o další slabiny těch studií.
 Přínos mírného pití
 už nebyl jasný.
@@ -374,13 +374,13 @@ opakuje.
 
 <!-- S64 -->
 V roce 2023 Irsko nařídilo,
-že etikety alkoholu musí nést varování.
-Mezi alkoholem a smrtelnými nádory
+že na etiketách alkoholu musí být varování.
+Mezi alkoholem a smrtelnou rakovinou
 existuje přímá souvislost.
 
 <!-- S65 -->
-Mělo platit od května 2026.
-V roce 2025 ho vláda odložila
+Platit to mělo od května 2026.
+V roce 2025 to vláda odložila
 na rok 2028.
 Uvedený důvod: nejistota kolem obchodu.
 
@@ -398,10 +398,10 @@ A pořád zvedáme sklenky.
 
 <!-- S68 -->
 Možná proto, že přípitek
-nikdy nebyl lékařské tvrzení.
+nikdy vlastně nebyl lékařským tvrzením.
 V mnoha jazycích
-je slovo, které se říká nad sklenkou,
-totéž, které se říká,
+se nad sklenkou říká
+stejné slovo, jaké se říká,
 když někdo kýchne.
 
 <!-- S69 -->

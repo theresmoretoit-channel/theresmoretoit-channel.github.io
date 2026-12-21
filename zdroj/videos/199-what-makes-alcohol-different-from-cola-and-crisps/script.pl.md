@@ -46,7 +46,7 @@ Tylko niewielki ułamek w tłuszcz.
 
 <!-- S08 -->
 Dalej chipsy.
-Mała paczka brzmi jak bomba solna.
+Mała paczka wydaje się bombą solną.
 Ma około jednej trzeciej grama soli.
 Nerki wydalają nadmiar
 i nawet tego nie zauważacie.
@@ -55,7 +55,7 @@ i nawet tego nie zauważacie.
 Potem frytki.
 Tłuszcz ze smażonego posiłku krąży we krwi
 przez wiele godzin,
-a szczyt osiąga mniej więcej trzy do czterech godzin po jedzeniu.
+a najwyższe stężenie osiąga po mniej więcej 3–4 godzinach.
 
 <!-- S10 -->
 Piwo zawiera około 18 gramów
@@ -176,7 +176,7 @@ W 1854 roku cholera przetoczyła się
 przez Broad Street w Londynie.
 Zmarły setki osób.
 Lekarz John Snow
-powiązał epidemię z jedną pompą wodną.
+ustalił, że jej źródłem była jedna pompa wodna.
 
 <!-- S29 -->
 Niedaleko pompy stał browar
@@ -242,7 +242,7 @@ Ale naprawdę liczyła się czysta woda.
 
 <!-- S40 -->
 Wróćmy do naszego stołu.
-Skąd więc bierze się szkoda?
+Skąd więc biorą się szkody?
 Z tego, co się kumuluje.
 I z wieczorów, które się powtarzają,
 zanim ciało zdąży dojść do siebie.
@@ -264,7 +264,7 @@ Właśnie dlatego
 
 <!-- S43 -->
 Z chipsami i frytkami jest bardzo podobnie.
-Szkoda tkwi w kaloriach i soli,
+Problem tkwi w kaloriach i soli,
 które sumują się przez lata,
 a nie w jednej paczce.
 
@@ -286,9 +286,9 @@ zmarło z powodu urazów.
 Wypadki drogowe. Przemoc. Samookaleczenia.
 
 <!-- S47 -->
-Taka szkoda
-może wyniknąć z jednego wieczoru.
-I nie zawsze dotyka
+Takie szkody
+może wyrządzić jeden wieczór.
+I nie zawsze dotykają
 tego, kto pił.
 
 <!-- S48 -->
@@ -301,7 +301,7 @@ może sprawić, że trudno przestać.
 <!-- S49 -->
 Papieros to przypadek odwrotny.
 Dziś wieczorem nie stanie się nic dramatycznego.
-Szkoda przychodzi powoli, ale jest ogromna.
+Szkody pojawiają się powoli, ale są ogromne.
 Mniej więcej połowę długoletnich palaczy
 palenie w końcu zabija.
 Żaden poziom palenia nie jest uznawany za bezpieczny.
@@ -336,7 +336,7 @@ o około 18 procent.
 Palenie zwiększa ryzyko raka płuca
 od 15 do 30 razy.
 Różne nowotwory. Ta sama grupa.
-Nie to samo niebezpieczeństwo.
+Ale nie takie samo zagrożenie.
 
 <!-- S53 -->
 A jednak nawet tutaj
@@ -344,7 +344,7 @@ ciało się nie poddaje.
 Duże brytyjskie badanie wykazało,
 że osoby, które rzuciły palenie około trzydziestki,
 uniknęły prawie całego dodatkowego ryzyka.
-Nawet rzucenie w wieku 50 lat zmniejszyło je o połowę.
+Nawet ci, którzy rzucili w wieku 50 lat, zmniejszyli je o połowę.
 
 <!-- S54 -->
 Czym więc alkohol różni się

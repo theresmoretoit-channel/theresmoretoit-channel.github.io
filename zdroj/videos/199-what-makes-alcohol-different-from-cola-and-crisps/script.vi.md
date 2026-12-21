@@ -34,7 +34,7 @@ mà Tổ chức Y tế Thế giới khuyến nghị.
 <!-- S06 -->
 Trong vòng nửa tiếng,
 đường huyết của bạn tăng thêm một phần ba hoặc hơn.
-Tuyến tụy đáp lại bằng insulin,
+Tuyến tụy liền tiết ra insulin,
 và khoảng hai tiếng sau khi uống,
 đường huyết trở lại mức ban đầu.
 
@@ -55,7 +55,7 @@ và bạn chẳng hề nhận ra.
 Rồi đến khoai tây chiên.
 Chất béo từ món chiên rán lưu thông trong máu bạn
 suốt nhiều giờ,
-đạt đỉnh khoảng ba đến bốn tiếng sau khi ăn.
+nồng độ đạt đỉnh khoảng ba đến bốn tiếng sau khi ăn.
 
 <!-- S10 -->
 Chỗ bia đó chứa khoảng 18 gam
@@ -81,7 +81,7 @@ chặt hơn oxy rất nhiều.
 Đường. Muối. Chất béo. Cồn. Khói.
 Mỗi thứ được một hệ thống khác nhau xử lý.
 Nhưng xử lý được một thứ
-không có nghĩa là xóa bỏ được nó.
+không có nghĩa là xóa bỏ được tác hại của nó.
 
 <!-- S14 -->
 Dù vậy, việc cơ thể xoay xở được
@@ -89,7 +89,7 @@ không phải là nhờ may mắn.
 Đó là việc cơ thể bạn làm suốt ngày, mỗi ngày.
 Nó được gọi là cân bằng nội môi:
 giữ cho bên trong cơ thể ổn định,
-dù bên ngoài có đưa vào thứ gì.
+bất kể thứ gì từ bên ngoài đi vào.
 
 <!-- S15 -->
 Và nó đã được rèn luyện rất nhiều.
@@ -135,14 +135,14 @@ là phương án ít tệ hơn trong hai lựa chọn tồi.
 Có lẽ bạn từng nghe
 rằng vào thời Trung Cổ,
 người ta uống bia
-vì uống nước có thể chết.
+vì uống nước là sẽ chết.
 
 <!-- S23 -->
 Phần lớn đó là chuyện hoang đường.
 Người ta vẫn uống nước.
-Họ phân biệt được nước tốt với nước xấu,
+Họ phân biệt được nước sạch với nước bẩn,
 và các thành phố xây đường ống và vòi nước công cộng
-để dẫn nước tốt về.
+để dẫn nước sạch về.
 
 <!-- S24 -->
 Trong một cuốn sách học
@@ -159,9 +159,9 @@ Một nguồn calo rẻ
 cho những người làm việc chân tay nặng nhọc.
 
 <!-- S26 -->
-Nhưng chuyện hoang đường ấy có một phần cốt lõi là thật.
+Nhưng chuyện hoang đường ấy cũng có phần đúng.
 Nấu bia làm nóng nước.
-Lên men làm đồ uống chua hơn.
+Lên men làm đồ uống có tính axit cao hơn.
 Và bản thân cồn cũng là một hàng rào.
 
 <!-- S27 -->
@@ -176,7 +176,7 @@ Năm 1854, dịch tả càn quét
 phố Broad Street ở London.
 Hàng trăm người chết.
 Một bác sĩ tên là John Snow
-lần ra nguồn gốc là một chiếc máy bơm nước duy nhất.
+lần ra nguồn lây là một chiếc máy bơm nước duy nhất.
 
 <!-- S29 -->
 Gần máy bơm có một nhà máy bia
@@ -225,7 +225,7 @@ Mà uống trà thì phải đun sôi nước.
 Một nhà kinh tế học đã nghiên cứu số ca tử vong
 ở 400 giáo xứ nước Anh.
 Sau khi giảm thuế, tỷ lệ tử vong giảm mạnh nhất
-ở những nơi nước tệ nhất.
+ở những nơi nguồn nước kém nhất.
 
 <!-- S38 -->
 Không ai cố tiệt trùng thứ gì cả.
@@ -256,8 +256,8 @@ Không gặp tai nạn trên đường về nhà.
 <!-- S42 -->
 Nhưng mỗi ngày một lon, năm này qua năm khác,
 có liên quan đến nguy cơ
-cao hơn khoảng 18%
-mắc tiểu đường tuýp 2.
+mắc tiểu đường tuýp 2
+cao hơn khoảng 18%.
 Và bạn không bao giờ cảm thấy điều đó đang diễn ra.
 Chính vì thế mà nó
 dễ bị xem nhẹ.
@@ -269,12 +269,12 @@ cộng dồn qua nhiều năm,
 chứ không phải ở một gói duy nhất.
 
 <!-- S44 -->
-Rượu bia cũng có mặt chậm ấy.
+Rượu bia cũng có những tác hại chậm như thế.
 Tổn thương gan.
 Nhiều loại ung thư.
 
 <!-- S45 -->
-Nhưng nó còn có một mặt nhanh,
+Nhưng nó còn có một tác động nhanh,
 mà không thứ gì khác trên bàn có.
 Nó làm bạn say.
 
@@ -287,9 +287,9 @@ Tai nạn giao thông. Bạo lực. Tự gây thương tích.
 
 <!-- S47 -->
 Loại tác hại đó
-có thể đến chỉ từ một buổi tối.
-Và không phải lúc nào nó cũng rơi vào
-chính người đã uống.
+chỉ một buổi tối cũng có thể gây ra.
+Và người gánh hậu quả không phải lúc nào
+cũng là người đã uống.
 
 <!-- S48 -->
 Và rượu bia có thể gây ra
@@ -301,7 +301,7 @@ lại có thể khiến bạn khó dừng lại.
 <!-- S49 -->
 Thuốc lá là trường hợp ngược lại.
 Không có gì kịch tính xảy ra tối nay.
-Tác hại của nó chậm, nhưng rất nặng nề.
+Tác hại của nó đến chậm, nhưng rất nặng nề.
 Khoảng một nửa số người hút thuốc lâu năm
 cuối cùng sẽ chết vì nó.
 Không có mức hút thuốc nào được coi là an toàn.
@@ -310,7 +310,7 @@ Không có mức hút thuốc nào được coi là an toàn.
 Vậy nếu bạn biết ai đó
 hút thuốc và uống rượu cả đời
 mà vẫn sống đến 90 tuổi,
-điều đó không có nghĩa là như vậy an toàn.
+thì cũng không có nghĩa là làm vậy an toàn.
 Họ chỉ là một trong những người may mắn.
 Những người không may thì đơn giản là không còn
 để kể cho bạn nghe câu chuyện của họ.
@@ -327,7 +327,7 @@ chúng nguy hiểm ngang nhau.
 Không phải vậy.
 Nhóm này cho biết các nhà khoa học chắc chắn đến mức nào
 rằng một thứ gây ung thư.
-Chứ không phải nó gây ung thư mạnh đến đâu.
+Chứ không phải nguy cơ lớn đến đâu.
 
 <!-- S52 -->
 Ăn 50 gam thịt chế biến sẵn mỗi ngày
@@ -344,7 +344,7 @@ cơ thể vẫn không bỏ cuộc.
 Một nghiên cứu lớn ở Anh cho thấy
 những người bỏ thuốc vào khoảng tuổi 30
 tránh được gần như toàn bộ nguy cơ tăng thêm.
-Ngay cả bỏ ở tuổi 50 cũng giảm được một nửa.
+Ngay cả bỏ thuốc ở tuổi 50 cũng giảm được một nửa nguy cơ đó.
 
 <!-- S54 -->
 Vậy rượu bia khác gì
@@ -364,13 +364,13 @@ và trong bao lâu.
 
 <!-- S57 -->
 Xử lý được một thứ
-không có nghĩa là xử lý được nó vô hạn.
+không có nghĩa là xử lý bao nhiêu cũng được.
 Nhưng cơ thể chưa bao giờ được tạo ra
 cho một cuộc sống không có rủi ro.
 
 <!-- S58 -->
-Con người chưa bao giờ sống
-một cuộc đời hoàn toàn khỏe mạnh.
+Con người chưa bao giờ có
+một lối sống hoàn toàn lành mạnh.
 Vậy mà cơ thể họ vẫn xoay xở được.
 
 <!-- S59 -->

@@ -47,7 +47,7 @@ Mikä erottaa alkoholin colasta ja sipseistä?
 ```
 Perjantai-ilta. Puoli litraa olutta, tölkki colaa, pussi sipsejä, lautasellinen ranskalaisia ja illallisen jälkeen tupakka. Mikään niistä ei ole sinulle hyväksi, ja kehosi käsittelee ne kaikki aamuun mennessä. Mikä siis oikeastaan tekee näistä asioista haitallisia, ja mikä erottaa alkoholin muista?
 
-Video seuraa pöytää läpi yhden yön: mitä kehosi tekee sokerille, suolalle, rasvalle, alkoholille ja savulle, ja miksi jonkin käsitteleminen ei ole sama kuin sen jälkien pyyhkiminen. Sitten poiketaan historiaan: joivatko keskiajan ihmiset todella olutta, koska vesi olisi tappanut heidät, miksi Broad Streetin panimon työntekijät välttyivät vuoden 1854 koleralta ja miten teeveron alennus vuonna 1784 saattoi pelastaa henkiä, vaikka kukaan ei ollut suunnitellut sitä. Ja lopuksi: miksi ”sama karsinogeenien ryhmä” ei tarkoita ”yhtä vaarallinen” ja mitä 90-vuotiaaksi elänyt tupakoitsija todistaa ja mitä ei.
+Video seuraa pöydän antimia läpi yhden yön: mitä kehosi tekee sokerille, suolalle, rasvalle, alkoholille ja savulle, ja miksi jonkin käsitteleminen ei ole sama kuin sen jälkien pyyhkiminen. Sitten poiketaan historiaan: joivatko keskiajan ihmiset todella olutta, koska vesi olisi tappanut heidät, miksi Broad Streetin panimon työntekijät välttyivät vuoden 1854 koleralta ja miten teeveron alennus vuonna 1784 saattoi pelastaa henkiä, vaikka kukaan ei ollut suunnitellut sitä. Ja lopuksi: miksi ”sama karsinogeenien ryhmä” ei tarkoita ”yhtä vaarallinen” ja mitä 90-vuotiaaksi elänyt tupakoitsija todistaa ja mitä ei.
 
 Lähteet: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (n. 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -67,7 +67,7 @@ LUVUT
 05:10 Juoma, joka todella pelasti henkiä
 05:57 Mistä haitta tulee
 06:40 Nopea puoli
-07:16 Tupakka: hidas mutta suuri haitta
+07:16 Tupakka: haitta tulee hitaasti mutta on suuri
 07:45 Sama ryhmä, ei sama vaara
 08:34 Mikä siis tekee alkoholista erilaisen?
 
@@ -89,7 +89,7 @@ Qu'est-ce qui distingue l'alcool du cola et des chips ?
 ```
 Vendredi soir. Un demi-litre de bière, une canette de cola, un paquet de chips, une assiette de frites et, après le dîner, une cigarette. Rien de tout ça n'est bon pour vous, et votre corps aura tout géré d'ici le matin. Alors, qu'est-ce qui rend vraiment ces choses nocives, et qu'est-ce qui distingue l'alcool du reste ?
 
-Cette vidéo suit la table pendant une nuit : ce que votre corps fait du sucre, du sel, des graisses, de l'alcool et de la fumée, et pourquoi faire face à quelque chose, ce n'est pas l'effacer. Puis un détour par l'histoire : si, au Moyen Âge, les gens buvaient vraiment de la bière parce que l'eau les aurait tués, pourquoi les ouvriers de la brasserie de Broad Street ont échappé au choléra de 1854, et comment une baisse de la taxe sur le thé en 1784 a peut-être sauvé des vies sans que personne l'ait prévu. Et enfin, pourquoi « le même groupe de cancérogènes » ne veut pas dire « aussi dangereux », et ce que prouve, ou ne prouve pas, un fumeur qui a vécu jusqu'à 90 ans.
+Cette vidéo suit ce qu'il y a sur la table pendant une nuit : ce que votre corps fait du sucre, du sel, des graisses, de l'alcool et de la fumée, et pourquoi faire face à quelque chose, ce n'est pas l'effacer. Puis un détour par l'histoire : si, au Moyen Âge, les gens buvaient vraiment de la bière parce que l'eau les aurait tués, pourquoi les ouvriers de la brasserie de Broad Street ont échappé au choléra de 1854, et comment une baisse de la taxe sur le thé en 1784 a peut-être sauvé des vies sans que personne l'ait prévu. Et enfin, pourquoi « le même groupe de cancérogènes » ne veut pas dire « aussi dangereux », et ce que prouve, ou ne prouve pas, un fumeur qui a vécu jusqu'à 90 ans.
 
 Sources : C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (vers l'an 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -109,7 +109,7 @@ CHAPITRES
 05:10 La boisson qui a vraiment sauvé des vies
 05:57 D'où viennent les dégâts
 06:40 Le côté rapide
-07:16 La cigarette : lente, mais lourde
+07:16 La cigarette : des dégâts lents à venir, mais lourds
 07:45 Même groupe, pas le même danger
 08:34 Alors, qu'est-ce qui distingue l'alcool ?
 
@@ -131,7 +131,7 @@ Apa yang membedakan alkohol dari kola dan keripik kentang?
 ```
 Jumat malam. Setengah liter bir, sekaleng kola, sebungkus keripik kentang, sepiring kentang goreng, dan sebatang rokok setelah makan malam. Tak satu pun yang baik untuk Anda, dan menjelang pagi tubuh Anda sudah menangani semuanya. Jadi, apa sebenarnya yang membuat semua ini berbahaya, dan apa yang membedakan alkohol dari yang lain?
 
-Video ini mengikuti meja itu sepanjang satu malam: apa yang dilakukan tubuh Anda terhadap gula, garam, lemak, alkohol, dan asap, dan mengapa menangani sesuatu tidak sama dengan menghapus dampaknya. Lalu menengok sejarah: benarkah orang pada Abad Pertengahan minum bir karena airnya bisa membunuh mereka, mengapa para pekerja pabrik bir di Broad Street lolos dari kolera tahun 1854, dan bagaimana pemotongan pajak teh pada tahun 1784 mungkin telah menyelamatkan nyawa tanpa ada yang merencanakannya. Dan terakhir, mengapa "golongan karsinogen yang sama" tidak berarti "sama berbahayanya", dan apa yang dibuktikan dan tidak dibuktikan oleh seorang perokok yang hidup sampai 90 tahun.
+Video ini mengikuti isi meja itu sepanjang satu malam: apa yang dilakukan tubuh Anda terhadap gula, garam, lemak, alkohol, dan asap, dan mengapa menangani sesuatu tidak sama dengan menghapus dampaknya. Lalu menengok sejarah: benarkah orang pada Abad Pertengahan minum bir karena airnya akan membunuh mereka, mengapa para pekerja pabrik bir di Broad Street lolos dari kolera tahun 1854, dan bagaimana pemotongan pajak teh pada tahun 1784 mungkin telah menyelamatkan nyawa tanpa ada yang merencanakannya. Dan terakhir, mengapa "golongan karsinogen yang sama" tidak berarti "sama berbahayanya", dan apa yang dibuktikan dan tidak dibuktikan oleh seorang perokok yang hidup sampai 90 tahun.
 
 Sumber: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (sekitar tahun 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -149,9 +149,9 @@ BAB
 03:23 Bir sebagai ganti air?
 04:21 Broad Street, 1854
 05:10 Minuman yang benar-benar menyelamatkan nyawa
-05:57 Dari mana datangnya kerugian
+05:57 Dari mana datangnya dampak buruk
 06:40 Sisi cepat
-07:16 Rokok: lambat, tetapi sangat besar
+07:16 Rokok: dampaknya lambat, tetapi sangat besar
 07:45 Golongan sama, bahayanya tidak sama
 08:34 Jadi, apa yang membedakan alkohol?
 
@@ -173,7 +173,7 @@ Che cosa distingue l'alcol dalla cola e dalle patatine?
 ```
 Venerdì sera. Mezzo litro di birra, una lattina di cola, un sacchetto di patatine, un piatto di patate fritte e, dopo cena, una sigaretta. Niente di tutto questo vi fa bene, e il vostro corpo smaltisce tutto entro il mattino. Quindi che cosa rende davvero dannose queste cose, e che cosa distingue l'alcol dal resto?
 
-Il video segue il tavolo per tutta una notte: che cosa fa il vostro corpo con lo zucchero, il sale, i grassi, l'alcol e il fumo, e perché occuparsi di qualcosa non è come annullarlo. Poi una deviazione nella storia: se nel Medioevo la gente beveva davvero birra perché l'acqua l'avrebbe uccisa, perché gli operai del birrificio di Broad Street sfuggirono al colera del 1854, e come un taglio della tassa sul tè nel 1784 potrebbe aver salvato vite senza che nessuno l'avesse previsto. E infine, perché «lo stesso gruppo di cancerogeni» non significa «pericolosi allo stesso modo», e che cosa dimostra, e che cosa no, un fumatore arrivato a 90 anni.
+Il video segue ciò che c'è sul tavolo per tutta una notte: che cosa fa il vostro corpo con lo zucchero, il sale, i grassi, l'alcol e il fumo, e perché occuparsi di qualcosa non è come annullarlo. Poi una deviazione nella storia: se nel Medioevo la gente beveva davvero birra perché l'acqua l'avrebbe uccisa, perché gli operai del birrificio di Broad Street sfuggirono al colera del 1854, e come un taglio della tassa sul tè nel 1784 potrebbe aver salvato vite senza che nessuno l'avesse previsto. E infine, perché «lo stesso gruppo di cancerogeni» non significa «pericolosi allo stesso modo», e che cosa dimostra, e che cosa no, un fumatore arrivato a 90 anni.
 
 Fonti: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (circa 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -193,7 +193,7 @@ CAPITOLI
 05:10 La bevanda che salvò davvero vite
 05:57 Da dove viene il danno
 06:40 Il lato veloce
-07:16 La sigaretta: lenta, ma grave
+07:16 La sigaretta: danni lenti, ma gravi
 07:45 Stesso gruppo, non lo stesso pericolo
 08:34 Quindi che cosa distingue l'alcol?
 
@@ -215,7 +215,7 @@ Was unterscheidet Alkohol von Cola und Chips?
 ```
 Freitagabend. Ein halber Liter Bier, eine Dose Cola, eine Tüte Chips, ein Teller Pommes und nach dem Essen eine Zigarette. Nichts davon ist gut für Sie, und Ihr Körper wird bis zum Morgen mit allem fertig. Was macht diese Dinge also eigentlich schädlich, und was unterscheidet Alkohol vom Rest?
 
-Dieses Video begleitet den Tisch durch eine Nacht: was Ihr Körper mit dem Zucker, dem Salz, dem Fett, dem Alkohol und dem Rauch macht und warum mit etwas fertigzuwerden nicht dasselbe ist, wie es ungeschehen zu machen. Dann ein Abstecher in die Geschichte: ob die Menschen im Mittelalter wirklich Bier tranken, weil das Wasser sie umgebracht hätte, warum die Arbeiter der Brauerei in der Broad Street von der Cholera des Jahres 1854 verschont blieben und wie eine Senkung der Teesteuer im Jahr 1784 womöglich Leben rettete, ohne dass es jemand geplant hatte. Und schließlich, warum „dieselbe Gruppe von Karzinogenen“ nicht „gleich gefährlich“ bedeutet und was ein Raucher, der 90 geworden ist, beweist und was nicht.
+Dieses Video begleitet alles, was auf dem Tisch steht, durch eine Nacht: was Ihr Körper mit dem Zucker, dem Salz, dem Fett, dem Alkohol und dem Rauch macht und warum mit etwas fertigzuwerden nicht dasselbe ist, wie es ungeschehen zu machen. Dann ein Abstecher in die Geschichte: ob die Menschen im Mittelalter wirklich Bier tranken, weil das Wasser sie umgebracht hätte, warum die Arbeiter der Brauerei in der Broad Street von der Cholera des Jahres 1854 verschont blieben und wie eine Senkung der Teesteuer im Jahr 1784 womöglich Leben rettete, ohne dass es jemand geplant hatte. Und schließlich, warum „dieselbe Gruppe von Karzinogenen“ nicht „gleich gefährlich“ bedeutet und was ein Raucher, der 90 geworden ist, beweist und was nicht.
 
 Quellen: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (um 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -257,7 +257,7 @@ Czym alkohol różni się od coli i chipsów?
 ```
 Piątkowy wieczór. Pół litra piwa, puszka coli, paczka chipsów, talerz frytek, a po kolacji papieros. Nic z tego wam nie służy, a wasze ciało upora się z tym wszystkim do rana. Co więc właściwie sprawia, że te rzeczy szkodzą, i czym alkohol różni się od reszty?
 
-Film śledzi nasz stół przez jedną noc: co wasze ciało robi z cukrem, solą, tłuszczem, alkoholem i dymem i dlaczego poradzić sobie z czymś to nie to samo, co cofnąć skutki. Potem wycieczka w historię: czy ludzie w średniowieczu naprawdę pili piwo, bo woda by ich zabiła, dlaczego robotnicy browaru przy Broad Street uniknęli cholery w 1854 roku i jak obniżka podatku od herbaty w 1784 roku mogła ocalić życie wielu ludzi, choć nikt tego nie planował. I wreszcie: dlaczego „ta sama grupa czynników rakotwórczych” nie znaczy „równie niebezpieczne” i czego dowodzi, a czego nie, palacz, który dożył 90 lat.
+Film śledzi przez jedną noc to, co mamy na stole: co wasze ciało robi z cukrem, solą, tłuszczem, alkoholem i dymem i dlaczego poradzić sobie z czymś to nie to samo, co cofnąć skutki. Potem wycieczka w historię: czy ludzie w średniowieczu naprawdę pili piwo, bo woda by ich zabiła, dlaczego robotnicy browaru przy Broad Street uniknęli cholery w 1854 roku i jak obniżka podatku od herbaty w 1784 roku mogła uratować ludziom życie, choć nikt tego nie planował. I wreszcie: dlaczego „ta sama grupa czynników rakotwórczych” nie znaczy „równie niebezpieczne” i czego dowodzi, a czego nie, palacz, który dożył 90 lat.
 
 Źródła: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (ok. 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -276,8 +276,8 @@ ROZDZIAŁY
 04:21 Broad Street, 1854
 05:10 Napój, który naprawdę ratował życie
 05:57 Skąd bierze się szkoda
-06:40 Szybka strona
-07:16 Papieros: szkoda powolna, ale ogromna
+06:40 Szybkie skutki
+07:16 Papieros: szkoda przychodzi powoli, ale jest ogromna
 07:45 Ta sama grupa, nie to samo zagrożenie
 08:34 Czym więc różni się alkohol?
 
@@ -319,7 +319,7 @@ CAPÍTULOS
 05:10 A bebida que realmente salvou vidas
 05:57 De onde vem o dano
 06:40 O lado rápido
-07:16 O cigarro: lento, mas severo
+07:16 O cigarro: dano lento, mas grave
 07:45 Mesmo grupo, não o mesmo perigo
 08:34 Então, o que diferencia o álcool?
 
@@ -341,7 +341,7 @@ Alkolü koladan ve cipsten farklı kılan ne?
 ```
 Cuma akşamı. Yarım litre bira, bir kutu kola, bir paket cips, bir tabak patates kızartması ve yemekten sonra bir sigara. Hiçbiri sağlığınıza iyi gelmez ve vücudunuz sabaha kadar hepsiyle başa çıkar. Peki bu şeyleri asıl zararlı yapan ne ve alkolü diğerlerinden farklı kılan ne?
 
-Bu video, masayı bir gece boyunca takip ediyor: vücudunuz şekerle, tuzla, yağla, alkolle ve dumanla ne yapıyor ve bir şeyle başa çıkmak neden etkisini silmekle aynı şey değil. Sonra tarihe kısa bir sapma: Orta Çağ'da insanlar gerçekten su onları öldüreceği için mi bira içiyordu, Broad Street'teki bira fabrikasının işçileri 1854 kolerasından neden kurtuldu ve 1784'te çay vergisinde yapılan bir indirim, kimse planlamadan nasıl hayat kurtarmış olabilir? Son olarak da "aynı kanserojen grubu" neden "eşit derecede tehlikeli" anlamına gelmiyor ve 90 yaşına kadar yaşamış bir sigara içicisi neyi kanıtlıyor, neyi kanıtlamıyor.
+Bu video, masadakileri bir gece boyunca takip ediyor: vücudunuz şekerle, tuzla, yağla, alkolle ve dumanla ne yapıyor ve bir şeyle başa çıkmak neden etkisini silmekle aynı şey değil? Sonra tarihe kısa bir sapma: Orta Çağ'da insanlar gerçekten su onları öldüreceği için mi bira içiyordu, Broad Street'teki bira fabrikasının işçileri 1854 kolerasından neden kurtuldu ve 1784'te çay vergisinde yapılan bir indirim, kimse planlamadan nasıl hayat kurtarmış olabilir? Son olarak da "aynı kanserojen grubu" neden "eşit derecede tehlikeli" anlamına gelmiyor ve 90 yaşına kadar yaşamış bir sigara içicisi neyi kanıtlıyor, neyi kanıtlamıyor?
 
 Kaynaklar: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (y. 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -360,7 +360,7 @@ BÖLÜMLER
 04:21 Broad Street, 1854
 05:10 Gerçekten hayat kurtaran içecek
 05:57 Zarar nereden geliyor
-06:40 Hızlı yüz
+06:40 Hızlı etkiler
 07:16 Sigara: yavaş ama çok ağır
 07:45 Aynı grup, aynı tehlike değil
 08:34 Peki alkolü farklı kılan ne?
@@ -383,7 +383,7 @@ John Snow'un kolera haritası (1854) ve George Morland'ın "The Tea Garden" adl�
 ```
 П'ятниця, вечір. Пів літра пива, бляшанка коли, пакетик чипсів, тарілка картоплі фрі, а після вечері — цигарка. Ніщо з цього вам не корисне, і до ранку ваше тіло з усім цим упорається. То що ж насправді робить ці речі шкідливими і чим алкоголь відрізняється від решти?
 
-Це відео стежить за столом протягом однієї ночі: що ваше тіло робить із цукром, сіллю, жиром, алкоголем і димом і чому впоратися з чимось ще не означає стерти наслідки. Потім — екскурс в історію: чи справді в Середньовіччі люди пили пиво, бо вода їх убила б, чому робітники пивоварні на Брод-стріт уникли холери 1854 року і як зниження податку на чай 1784 року могло врятувати життя, хоча ніхто цього не планував. І нарешті, чому «та сама група канцерогенів» не означає «однаково небезпечні» і що доводить, а чого не доводить курець, який дожив до 90.
+Це відео простежує, що протягом однієї ночі відбувається з усім, що є на столі: що ваше тіло робить із цукром, сіллю, жиром, алкоголем і димом і чому впоратися з чимось ще не означає усунути наслідки. Потім — екскурс в історію: чи справді в Середньовіччі люди пили пиво, бо вода їх убила б, чому робітники пивоварні на Брод-стріт уникли холери 1854 року і як зниження податку на чай 1784 року могло врятувати життя, хоча ніхто цього не планував. І нарешті, чому «та сама група канцерогенів» не означає «однаково небезпечні» і що доводить, а чого не доводить курець, який дожив до 90.
 
 Джерела: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (бл. 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -402,8 +402,8 @@ John Snow'un kolera haritası (1854) ve George Morland'ın "The Tea Garden" adl�
 04:21 Брод-стріт, 1854
 05:10 Напій, який справді рятував життя
 05:57 Звідки береться шкода
-06:40 Швидкий бік
-07:16 Цигарка: шкода повільна, але велика
+06:40 Швидкі наслідки
+07:16 Цигарка: шкода накопичується повільно, але велика
 07:45 Та сама група, не та сама небезпека
 08:34 То чим відрізняється алкоголь?
 
@@ -425,7 +425,7 @@ Rượu bia khác gì so với cola và snack khoai tây?
 ```
 Tối thứ Sáu. Nửa lít bia, một lon cola, một gói snack khoai tây, một đĩa khoai tây chiên và một điếu thuốc lá sau bữa tối. Chẳng thứ nào trong số đó tốt cho bạn, và đến sáng, cơ thể bạn đã xử lý xong tất cả. Vậy điều gì thực sự khiến những thứ này có hại, và rượu bia khác gì so với những thứ còn lại?
 
-Video này theo chân chiếc bàn qua một đêm: cơ thể bạn làm gì với đường, muối, chất béo, cồn và khói, và vì sao xử lý được một thứ không có nghĩa là xóa bỏ được nó. Sau đó là một chuyến rẽ vào lịch sử: có thật người thời Trung Cổ uống bia vì uống nước có thể chết, vì sao công nhân nhà máy bia trên phố Broad Street thoát khỏi dịch tả năm 1854, và việc giảm thuế trà năm 1784 có thể đã cứu nhiều mạng người ra sao dù không ai tính trước. Và cuối cùng, vì sao "cùng một nhóm tác nhân gây ung thư" không có nghĩa là "nguy hiểm ngang nhau", và một người hút thuốc sống đến 90 tuổi chứng minh được gì và không chứng minh được gì.
+Video này theo chân những thứ trên bàn qua một đêm: cơ thể bạn làm gì với đường, muối, chất béo, cồn và khói, và vì sao xử lý được một thứ không có nghĩa là xóa bỏ được tác động của nó. Sau đó, ta cùng ngược dòng lịch sử: có thật người thời Trung Cổ uống bia vì uống nước sẽ chết, vì sao công nhân nhà máy bia trên phố Broad Street thoát khỏi dịch tả năm 1854, và việc giảm thuế trà năm 1784 có thể đã cứu được mạng người ra sao dù không ai tính trước. Và cuối cùng, vì sao "cùng một nhóm tác nhân gây ung thư" không có nghĩa là "nguy hiểm ngang nhau", và một người hút thuốc sống đến 90 tuổi chứng minh được gì và không chứng minh được gì.
 
 Nguồn: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (khoảng năm 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -442,9 +442,9 @@ CHƯƠNG
 02:31 Mười triệu năm luyện tập
 03:23 Uống bia thay nước?
 04:21 Broad Street, 1854
-05:10 Thức uống thực sự đã cứu nhiều mạng người
+05:10 Thức uống thực sự đã cứu mạng người
 05:57 Tác hại đến từ đâu
-06:40 Mặt nhanh
+06:40 Tác động nhanh
 07:16 Thuốc lá: chậm nhưng rất nặng nề
 07:45 Cùng nhóm, không cùng mức nguy hiểm
 08:34 Vậy rượu bia khác ở điểm nào?
@@ -467,7 +467,7 @@ Bản đồ dịch tả của John Snow (1854) và bức tranh "The Tea Garden" 
 ```
 Pátek večer. Půllitr piva, plechovka coly, sáček brambůrek, talíř hranolek a po večeři cigareta. Nic z toho vám neprospívá a vaše tělo si s tím vším do rána poradí. Co tedy ty věci vlastně dělá škodlivými a čím se alkohol liší od zbytku?
 
-Video sleduje stůl během jedné noci: co vaše tělo udělá s cukrem, solí, tukem, alkoholem a kouřem a proč vypořádat se s něčím není totéž co to odčinit. Pak odbočka do historie: jestli lidé ve středověku opravdu pili pivo, protože by je voda zabila, proč dělníci z pivovaru v Broad Street unikli choleře z roku 1854 a jak snížení daně z čaje v roce 1784 mohlo zachránit životy, aniž to kdokoli plánoval. A nakonec proč „stejná skupina karcinogenů“ neznamená „stejně nebezpečné“ a co dokazuje a nedokazuje kuřák, který se dožil devadesáti.
+Video sleduje, co se během jedné noci děje s tím, co je na stole: co vaše tělo udělá s cukrem, solí, tukem, alkoholem a kouřem a proč vypořádat se s něčím není totéž co to odčinit. Pak odbočka do historie: jestli lidé ve středověku opravdu pili pivo, protože by je voda zabila, proč dělníci z pivovaru v Broad Street unikli choleře z roku 1854 a jak snížení daně z čaje v roce 1784 mohlo zachránit životy, aniž to kdokoli plánoval. A nakonec proč „stejná skupina karcinogenů“ neznamená „stejně nebezpečné“ a co dokazuje a nedokazuje kuřák, který se dožil devadesáti.
 
 Zdroje: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (kolem r. 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -486,7 +486,7 @@ KAPITOLY
 04:21 Broad Street, 1854
 05:10 Nápoj, který opravdu zachraňoval životy
 05:57 Odkud se bere škoda
-06:40 Rychlá stránka
+06:40 Rychlý účinek
 07:16 Cigareta: pomalu, ale hodně
 07:45 Stejná skupina, ne stejné nebezpečí
 08:34 Čím se tedy alkohol liší?
@@ -509,7 +509,7 @@ Mapa cholery Johna Snowa (1854) a obraz George Morlanda The Tea Garden jsou voln
 ```
 Viernes por la noche. Medio litro de cerveza, una lata de cola, una bolsa de patatas chips, un plato de patatas fritas y, después de cenar, un cigarrillo. Nada de eso es bueno para ti, y tu cuerpo se ocupa de todo antes de que llegue la mañana. Entonces, ¿qué hace realmente dañinas estas cosas, y qué diferencia al alcohol del resto?
 
-Este vídeo sigue la mesa a lo largo de una noche: qué hace tu cuerpo con el azúcar, la sal, la grasa, el alcohol y el humo, y por qué ocuparse de algo no es lo mismo que deshacerlo. Luego, un desvío por la historia: si de verdad la gente de la Edad Media bebía cerveza porque el agua la habría matado, por qué los trabajadores de la fábrica de cerveza de Broad Street se libraron del cólera de 1854, y cómo una rebaja del impuesto sobre el té en 1784 pudo salvar vidas sin que nadie lo planeara. Y, por último, por qué «el mismo grupo de cancerígenos» no significa «igual de peligrosos», y qué demuestra y qué no un fumador que llegó a los 90.
+Este vídeo sigue lo que hay en la mesa a lo largo de una noche: qué hace tu cuerpo con el azúcar, la sal, la grasa, el alcohol y el humo, y por qué ocuparse de algo no es lo mismo que deshacerlo. Luego, un desvío por la historia: si de verdad la gente de la Edad Media bebía cerveza porque el agua la habría matado, por qué los trabajadores de la fábrica de cerveza de Broad Street se libraron del cólera de 1854, y cómo una rebaja del impuesto sobre el té en 1784 pudo salvar vidas sin que nadie lo planeara. Y, por último, por qué «el mismo grupo de cancerígenos» no significa «igual de peligrosos», y qué demuestra y qué no un fumador que llegó a los 90.
 
 Fuentes: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (hacia el año 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -529,7 +529,7 @@ CAPÍTULOS
 05:10 La bebida que de verdad salvó vidas
 05:57 De dónde viene el daño
 06:40 El lado rápido
-07:16 El cigarrillo: lento, pero muy grave
+07:16 El cigarrillo: daño lento, pero muy grave
 07:45 Mismo grupo, no el mismo peligro
 08:34 Entonces, ¿qué diferencia al alcohol?
 
@@ -551,7 +551,7 @@ Vad skiljer alkohol från cola och chips?
 ```
 Fredagskväll. En halvliter öl, en burk cola, en påse chips, en tallrik pommes frites och efter middagen en cigarett. Inget av det är bra för dig, och din kropp har tagit hand om alltihop till morgonen. Så vad är det egentligen som gör de här sakerna skadliga, och vad skiljer alkohol från resten?
 
-Videon följer bordet genom en natt: vad din kropp gör med sockret, saltet, fettet, alkoholen och röken, och varför det inte är samma sak att ta hand om något som att göra det ogjort. Sedan en utflykt i historien: om människor på medeltiden verkligen drack öl för att vattnet skulle ha tagit livet av dem, varför arbetarna på bryggeriet vid Broad Street klarade sig undan koleran 1854, och hur en sänkt teskatt 1784 kan ha räddat liv utan att någon hade planerat det. Och till sist: varför ”samma grupp av cancerframkallande ämnen” inte betyder ”lika farliga”, och vad en rökare som blev 90 bevisar och inte bevisar.
+Videon följer det som står på bordet genom en natt: vad din kropp gör med sockret, saltet, fettet, alkoholen och röken, och varför det inte är samma sak att ta hand om något som att göra det ogjort. Sedan en utflykt i historien: om människor på medeltiden verkligen drack öl för att vattnet skulle ha tagit livet av dem, varför arbetarna på bryggeriet vid Broad Street klarade sig undan koleran 1854, och hur en sänkt teskatt 1784 kan ha räddat liv utan att någon hade planerat det. Och till sist: varför ”samma grupp av cancerframkallande ämnen” inte betyder ”lika farliga”, och vad en rökare som blev 90 bevisar och inte bevisar.
 
 Källor: C. R. Markus, P. J. Rogers, Physiology & Behavior (2020); L. Sun, M. W. Empie, Nutrition & Metabolism (2012); M. A. Carrigan et al., PNAS (2015); A. Maro et al., Science Advances (2025); Ælfric's Colloquy (ca 1000, Fordham Medieval Sourcebook); F. Vriesekoop et al., Journal of the Institute of Brewing (2012); A. Çobo et al., Journal of Food Protection (2023); J. Snow, On the Mode of Communication of Cholera (1855); F. M. Antman, Review of Economics and Statistics (2023); F. Imamura et al., BMJ (2015); WHO, Global status report on alcohol and health and treatment of substance use disorders (2024); R. Doll et al., BMJ (1994, 2004); IARC Monographs, Questions and Answers.
 
@@ -571,7 +571,7 @@ KAPITEL
 05:10 Drycken som verkligen räddade liv
 05:57 Var skadan kommer ifrån
 06:40 Den snabba sidan
-07:16 Cigaretten: långsam, men mycket stor skada
+07:16 Cigaretten: skadan kommer långsamt men blir mycket stor
 07:45 Samma grupp, inte samma fara
 08:34 Så vad gör alkohol annorlunda?
 

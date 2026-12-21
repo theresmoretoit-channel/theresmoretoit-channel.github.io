@@ -35,7 +35,7 @@ l'a résumé ainsi, des années plus tard :
 Seulement des avions moins visibles. »
 
 <!-- S09 -->
-À quel point moins visibles ?
+Voyons à quel point.
 Un radar envoie une impulsion
 et guette l'écho.
 
@@ -66,7 +66,7 @@ repérerait cet avion-là à 20.
 
 <!-- S15 -->
 La furtivité ne rend donc pas un avion invisible.
-Elle lui achète de la distance.
+Elle lui fait gagner de la distance.
 Et la distance, c'est du temps.
 
 <!-- S16 -->
@@ -124,7 +124,7 @@ Face à une onde de 2 mètres,
 ça fait un demi-mètre de peinture.
 
 <!-- S26 -->
-Les ondes longues voient donc les avions furtifs.
+Les ondes longues peuvent donc voir les avions furtifs.
 Pourquoi tout le monde ne les utilise-t-il pas ?
 
 <!-- S27 -->
@@ -178,8 +178,8 @@ Quatre ou cinq échos faibles,
 <!-- S35 -->
 Puis le radar de conduite de tir s'allumait
 quelques secondes à chaque fois,
-pointé uniquement là où le radar à ondes longues
-indiquait de regarder.
+pointé uniquement dans la direction indiquée
+par le radar à ondes longues.
 
 <!-- S36 -->
 La première recherche n'a rien donné.
@@ -252,7 +252,7 @@ il projette une sorte d'ombre radio.
 <!-- S49 -->
 Cette ombre ne dépend
 que de la silhouette de l'avion.
-Pas de ses angles.
+Pas de l'inclinaison de ses faces.
 Pas de sa peinture.
 
 <!-- S50 -->
@@ -343,8 +343,8 @@ qu'un Tamara tchèque avait aidé
 <!-- S64 -->
 C'était impossible.
 Le F-117 n'avait aucun radar,
-et en mission, il gardait tout le reste
-aussi silencieux que possible.
+et en mission, il réduisait toutes ses autres
+émissions au strict minimum.
 Il n'y avait rien à écouter.
 
 <!-- S65 -->
@@ -365,18 +365,18 @@ Et la voix de l'avion lui-même.
 <!-- S68 -->
 Presque toutes ces méthodes peuvent vous dire
 qu'il y a quelque chose.
-Mais transformer un vague
-« quelque part par là » en coup au but,
+Mais passer d'un vague
+« quelque part par là » à un coup au but,
 c'est ça, le plus dur.
 
 <!-- S69 -->
 La furtivité n'a jamais été l'invisibilité.
-C'est une course à la distance et au temps...
+C'est un duel où tout se joue sur la distance et le temps...
 et cette nuit-là au-dessus de la Serbie,
 13 kilomètres, c'était assez près.
 
 <!-- S70 -->
 Alors, une question pour vous.
-Si la furtivité n'achète que de la distance et du temps,
+Si la furtivité ne fait gagner que de la distance et du temps,
 vaut-elle encore ce qu'elle coûte ?
 Dites-le-moi dans les commentaires.

@@ -49,9 +49,9 @@ donc elle suit un chemin plus long, en zigzag.
 
 <!-- S09 -->
 On peut le vérifier.
-Mesure le verre tout seul,
-et la lumière y est environ un tiers plus lente.
-Mesure la fibre finie,
+Mesure la vitesse de la lumière dans le verre seul,
+et elle est environ un tiers plus basse.
+Mesure-la dans la fibre finie,
 et l'écart entre les deux
 est de moins d'un demi pour cent.
 
@@ -67,7 +67,7 @@ un instant plus tard.
 Plein de petits retards qui s'additionnent.
 
 <!-- S12 -->
-C'est une explication bien propre.
+C'est joliment simple.
 Mais ce n'est pas comme ça que les physiciens
 l'expliquent vraiment.
 Leur version est plus étrange.
@@ -121,7 +121,7 @@ La somme, c'est la même onde,
 légèrement décalée vers l'arrière.
 Ses crêtes arrivent
 un tout petit peu plus tard
-qu'elles ne l'auraient fait.
+qu'elles ne l'auraient fait sans ça.
 
 <!-- S21 -->
 Un atome la décale à peine.
@@ -135,10 +135,10 @@ de plus en plus de retard.
 Et un vrai signal
 n'est pas une seule onde parfaite.
 C'est une impulsion brève,
-faite d'une étroite gamme de fréquences.
-Le verre retient chacune d'elles
-d'une quantité légèrement différente,
-si bien que le point où elles s'alignent toutes,
+faite d'ondes d'une étroite gamme de fréquences.
+Le verre retarde chacune d'elles
+un peu différemment,
+si bien que le point où leurs crêtes coïncident,
 l'impulsion elle-même,
 prend encore plus de retard que les crêtes.
 C'est ce retard-là qui compte dans un câble.
@@ -146,7 +146,7 @@ C'est ce retard-là qui compte dans un câble.
 <!-- S23 -->
 Voici la partie étrange.
 Dans cette description, chaque onde
-voyage à la pleine vitesse de la lumière.
+voyage à la vitesse de la lumière dans le vide.
 Mais elles ne voyagent pas seules.
 
 <!-- S24 -->
@@ -158,8 +158,8 @@ Ce qui prend du retard, c'est la somme.
 Et le verre est dense.
 Tant d'électrons,
 tant de décalages,
-que la lumière finit
-un tiers plus lente que dans le vide.
+qu'au final, la lumière va
+un tiers moins vite que dans le vide.
 
 <!-- S26 -->
 L'air aussi a des électrons,
@@ -192,15 +192,15 @@ encore et encore, sur des kilomètres.
 <!-- S31 -->
 Mais ça ne marche
 que si le cœur est la partie la plus lente.
-Fais le cœur en air,
-et c'est l'inverse.
+Si tu fais un cœur d'air,
+c'est l'inverse.
 
 <!-- S32 -->
 La lumière dans un cœur d'air
-ne rebondit pas proprement sur le verre.
-À chaque rebond, une partie s'y échappe.
+n'est pas entièrement réfléchie par le verre.
+À chaque rebond, une partie passe dans le verre.
 Un simple tube de verre
-laisse tout bonnement la lumière s'écouler.
+laisse tout bonnement la lumière s'échapper.
 
 <!-- S33 -->
 Pour garder la lumière dans l'air,
@@ -233,7 +233,7 @@ sur environ trois centimètres.
 Les années suivantes,
 elle s'est beaucoup améliorée,
 puis elle s'est heurtée à un mur.
-Ses fines parois de verre
+Ses propres murs, de fines parois de verre,
 avaient de minuscules ondulations,
 figées au moment de l'étirage de la fibre.
 Elles diffusaient la lumière,
@@ -241,7 +241,7 @@ et la fibre en perdait encore bien plus
 qu'une fibre ordinaire.
 
 <!-- S39 -->
-Finalement, la voie à suivre
+Finalement, la solution
 a été d'utiliser moins de verre, pas plus.
 
 <!-- S40 -->
@@ -264,16 +264,16 @@ une paroi de verre fait quelque chose
 que tu as déjà vu sur une bulle de savon.
 
 <!-- S43 -->
-Les couleurs d'une bulle viennent de sa finesse.
+Une bulle est colorée parce que son film est fin.
 La lumière se réfléchit sur l'avant du film,
 et sur l'arrière,
-et les deux reflets s'additionnent
+et les deux réflexions s'additionnent
 pour certaines couleurs et s'annulent pour d'autres.
 
 <!-- S44 -->
 À la bonne épaisseur
 pour la lumière de ton câble,
-les deux reflets interfèrent
+les deux réflexions interfèrent
 de sorte que la paroi de verre devient
 une bien mauvaise porte de sortie.
 La majeure partie de la lumière
@@ -282,9 +282,9 @@ est renvoyée dans le cœur creux.
 <!-- S45 -->
 Donc la lumière n'est pas retenue
 par une paroi pleine.
-Elle est retenue par des reflets
+Elle est retenue par des réflexions
 sur ces fins films de verre,
-façonnés par l'interférence.
+façonnées par l'interférence.
 
 <!-- S46 -->
 Ce qui ralentit la lumière
@@ -292,8 +292,8 @@ dans le verre
 est aussi ce qui la tient hors du verre.
 
 <!-- S47 -->
-Dans les meilleures conceptions,
-seule une part sur dix mille environ
+Dans les meilleures fibres,
+seul un dix-millième environ
 de la lumière se trouve dans le verre.
 Le reste voyage dans l'air,
 à plus de 99 %
@@ -339,7 +339,7 @@ revenons en 1966.
 
 <!-- S55 -->
 À l'époque, la fibre de verre était inutile
-sur n'importe quelle distance réelle.
+sur une distance un tant soit peu longue.
 Après à peine 20 mètres,
 99 % de la lumière
 avaient disparu.
@@ -361,20 +361,20 @@ Corning a fabriqué une fibre qui y arrivait.
 Kao a plus tard reçu un prix Nobel.
 
 <!-- S59 -->
-Puis sont venues des décennies
-de verre de plus en plus propre,
+Puis, pendant des décennies,
+on a fabriqué du verre de plus en plus pur,
 jusqu'à ce que le verre lui-même devienne la limite.
 
 <!-- S60 -->
 Même un verre parfaitement pur
-présente de minuscules ondulations figées
-dans sa densité.
+présente d'infimes variations de densité,
+figées dans la masse.
 Elles diffusent la lumière,
 comme l'air diffuse la lumière du soleil
 et rend le ciel bleu.
 
 <!-- S61 -->
-Ça, on ne peut pas le nettoyer.
+Et ça, impossible de l'éliminer.
 Ces quarante dernières années,
 la meilleure fibre de verre s'est améliorée
 de moins de 10 %.
@@ -392,21 +392,21 @@ pour chaque millier de kilomètres.
 
 <!-- S64 -->
 Pour la plupart d'entre nous,
-rien qu'on remarquerait un jour.
+ça ne changerait rien de perceptible.
 Pour certains, ça change tout.
 
 <!-- S65 -->
 En 2010, une entreprise a dépensé
 environ 300 millions de dollars
-pour un câble de verre plus droit
+pour un câble de verre au tracé plus direct
 entre Chicago et le New Jersey,
-destiné aux traders.
+destiné aux traders en Bourse.
 Un aller-retour prenait 13 millisecondes.
 
 <!-- S66 -->
 En moins de trois ans,
 des tours à micro-ondes l'ont battu
-en passant par l'air libre.
+en transmettant le signal dans l'air.
 Environ 8 millisecondes.
 
 <!-- S67 -->
@@ -425,8 +425,8 @@ au réseau de ses centres de données.
 <!-- S69 -->
 Pendant un demi-siècle,
 pour envoyer la lumière plus loin,
-il fallait rendre le verre plus propre.
-Ce qui l'a finalement battu,
+il fallait rendre le verre plus pur.
+Et ce qui a fini par battre le verre,
 c'est presque rien.
 
 <!-- S70 -->

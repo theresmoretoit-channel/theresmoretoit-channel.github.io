@@ -33,8 +33,8 @@ Gefährlich ist, was das Gehirn aufgebaut hat,
 solange der Alkohol da war.
 
 <!-- S07 -->
-Alkohol ist ein dämpfendes Mittel.
-Nicht im Sinne von traurig.
+Alkohol wirkt dämpfend.
+Damit ist nicht gemeint, dass er traurig macht.
 Er fährt die Aktivität im Gehirn herunter.
 
 <!-- S08 -->
@@ -81,7 +81,7 @@ gegen den Alkohol anzuarbeiten.
 Jetzt nehmen Sie den Alkohol weg.
 Die Bremsen sind immer noch schwach.
 Das Gaspedal ist immer noch durchgedrückt.
-Und das Gehirn stellt sich nicht über Nacht zurück.
+Und das Gehirn stellt sich nicht über Nacht um.
 Das dauert Tage.
 
 <!-- S15 -->
@@ -99,7 +99,7 @@ Angst, Übelkeit, Schlafprobleme.
 
 <!-- S17 -->
 Bei vielen geht es nicht weiter.
-Eine Qual, aber meist nach einer Woche vorbei.
+Eine Qual, aber meist innerhalb einer Woche vorbei.
 
 <!-- S18 -->
 Aber bei manchen geht es weiter.
@@ -124,7 +124,7 @@ als wäre das Schlimmste überstanden.
 <!-- S21 -->
 Man nennt es Delirium tremens.
 Verwirrung. Man weiß nicht, wo man ist.
-Fieber, Herzrasen,
+Fieber, heftiges Herzklopfen,
 furchterregende Halluzinationen.
 
 <!-- S22 -->
@@ -150,7 +150,7 @@ Bei Tieren macht wiederholter Entzug
 den nächsten eindeutig schlimmer.
 
 <!-- S25 -->
-Lange Zeit verstanden Ärzte falsch,
+Lange Zeit irrten sich Ärzte darüber,
 was es auslöst.
 
 <!-- S26 -->
@@ -177,7 +177,7 @@ Andere gaben hohe Dosen Opium,
 ein starkes Beruhigungsmittel.
 Und Sutton bemerkte,
 dass dieser zweite Ansatz
-den ganzen Erfolg brachte.
+als einziger wirkte.
 
 <!-- S30 -->
 Er hatte eine Behandlung gefunden, die wirkte.
@@ -188,14 +188,14 @@ Billigen Schnaps, von Schmugglern ins Land gebracht.
 <!-- S31 -->
 Der Beweis, dass es am Aufhören liegt,
 kam viel später.
-Aus einer Studie, veröffentlicht 1955,
-aus einem Bundeskrankenhaus
+Aus einer 1955 veröffentlichten Studie
+eines Bundeskrankenhauses
 in Lexington, Kentucky.
 
 <!-- S32 -->
 Forscher gaben einer Gruppe von Patienten Alkohol,
 wochenlang ohne Unterbrechung, und hörten dann auf.
-Alle kamen in den Entzug.
+Bei allen traten Entzugserscheinungen auf.
 Einige bekamen ein Delirium tremens.
 So ein Experiment
 wäre heute nicht erlaubt.
@@ -218,7 +218,7 @@ Hört man auf, kommt der Entzug.
 <!-- S36 -->
 Das ist furchtbar. Angst, Schwitzen,
 Muskelkrämpfe, Erbrechen, Durchfall.
-Aber für sich allein tötet es selten.
+Aber für sich allein tötet der Entzug selten.
 
 <!-- S37 -->
 Wo liegt also der Unterschied?
@@ -271,7 +271,7 @@ die lebensbedrohlich sein können.
 
 <!-- S45 -->
 Heroin hat seine eigene Gefahr.
-Sie verläuft nur in die andere Richtung.
+Hier ist es nur genau umgekehrt.
 Nicht das Aufhören.
 Das Wiederanfangen.
 
@@ -285,15 +285,15 @@ war in den ersten 2 Wochen nach der Entlassung
 für ehemalige Häftlinge
 das Risiko 129-mal so hoch,
 an einer Drogenüberdosis zu sterben,
-als für andere Menschen im selben Bundesstaat.
+wie für andere Menschen im selben Bundesstaat.
 
 <!-- S48 -->
-Die alte Dosis trifft auf einen Körper,
+Die gewohnte Dosis trifft auf einen Körper,
 der seine Toleranz verloren hat.
 
 <!-- S49 -->
-Zwei Drogen, und die Toleranz
-kann sich in beide Richtungen gegen Sie wenden.
+Zwei Drogen, und bei beiden
+wendet sich die Toleranz gegen Sie, nur anders.
 Bei Heroin ist die Rückkehr gefährlich.
 Bei Alkohol das Aufhören selbst.
 
@@ -315,7 +315,7 @@ gegen den Entzug, sogar per Infusion.
 <!-- S52 -->
 Empfohlen wird das heute nicht mehr.
 Aber die Logik war nicht verrückt.
-Sie setzte die fehlende Bremse wieder ein.
+Der Alkohol setzte die fehlende Bremse wieder ein.
 
 <!-- S53 -->
 Die heutige Standardbehandlung
@@ -339,7 +339,7 @@ hören Sie nicht plötzlich auf eigene Faust auf.
 <!-- S56 -->
 Holen Sie sich zuerst ärztliche Hilfe.
 Aufzuhören ist trotzdem das Richtige.
-Es muss nur sicher passieren.
+Es muss nur auf sichere Weise geschehen.
 
 <!-- S57 -->
 Zurück zu dem Satz auf der Regelseite.

@@ -55,7 +55,7 @@ ve siz hiç fark etmezsiniz.
 Sonra patates kızartması.
 Kızartılmış bir yemekten gelen yağ kanınızda
 saatlerce dolaşır
-ve yemekten yaklaşık 3-4 saat sonra zirve yapar.
+ve düzeyi yemekten yaklaşık 3-4 saat sonra zirve yapar.
 
 <!-- S10 -->
 Birada yaklaşık 18 gram
@@ -100,7 +100,7 @@ olduğu bir dünyada şekillenmedi.
 Alkol de herhangi bir bira fabrikasından daha eski.
 Yaklaşık 10 milyon yıl önce
 insansı maymun atalarımız
-daha çok zamanı yerde geçirmeye başladı;
+yerde daha çok zaman geçirmeye başladı;
 orada düşen meyveler olgunlaşır ve mayalanır.
 
 <!-- S17 -->
@@ -124,12 +124,12 @@ Aynı madde.
 
 <!-- S20 -->
 İlk ipucu bu.
-Mesele nadiren yalnızca ne aldığınızdır.
+Mesele çoğu zaman sadece ne aldığınız değildir.
 Mesele ne kadar, ne hızla ve ne sıklıkla aldığınız.
 
 <!-- S21 -->
 Ve bazen bir uzlaşma,
-iki kötü seçenekten daha iyisiydi.
+iki kötü seçenek arasında daha iyi olanıydı.
 
 <!-- S22 -->
 Muhtemelen duymuşsunuzdur:
@@ -159,7 +159,7 @@ Ağır bedensel iş yapan insanlar için
 ucuz bir kalori kaynağı.
 
 <!-- S26 -->
-Ama efsanenin gerçek bir özü var.
+Ama bu efsanenin de bir gerçek payı var.
 Bira yapımında su ısıtılır.
 Fermantasyon içeceği daha asidik yapar.
 Ve alkolün kendisi de bakterilere karşı bir engeldir.
@@ -176,7 +176,7 @@ Yaklaşık %3 alkol eklendiğinde
 Londra'daki Broad Street'i kasıp kavurdu.
 Yüzlerce kişi öldü.
 John Snow adında bir doktor
-salgının kaynağını tek bir su pompasına kadar izledi.
+salgının tek bir su pompasından çıktığını buldu.
 
 <!-- S29 -->
 Pompanın yakınında,
@@ -249,7 +249,7 @@ tekrar eden akşamlardan.
 
 <!-- S41 -->
 Kolayı ele alalım.
-Tek bir kutu sizi nadiren hasta eder.
+Tek bir kutudan sonra nadiren kendinizi kötü hissedersiniz.
 Akşamdan kalmalık yok.
 Eve dönerken kaza yok.
 
@@ -286,8 +286,8 @@ yaralanmalar nedeniyle öldü.
 Trafik kazaları. Şiddet. Kendine zarar verme.
 
 <!-- S47 -->
-Bu tür bir zarar
-tek bir akşamdan doğabilir.
+Bu tür bir zarara
+tek bir akşam bile yol açabilir.
 Ve her zaman
 içen kişinin başına gelmez.
 
@@ -301,7 +301,7 @@ bırakmanızı da zorlaştırabilir.
 <!-- S49 -->
 Sigara ise tam tersi bir örnek.
 Bu gece dramatik hiçbir şey olmaz.
-Zararı yavaştır ve çok ağırdır.
+Zararı yavaş yavaş ortaya çıkar ama çok ağırdır.
 Uzun süre sigara içenlerin yaklaşık yarısı
 sonunda sigara yüzünden ölür.
 Hiçbir sigara içme düzeyi güvenli sayılmaz.
@@ -312,14 +312,14 @@ yine de 90 yaşına kadar yaşamış
 birini tanıyorsanız,
 bu, bunun güvenli olduğu anlamına gelmez.
 O, şanslı olanlardan biriydi.
-Şanssız olanlar ise
-size hikâyelerini anlatmak için burada değil.
+Şanssız olanlarsa artık hayatta değil ki
+size hikâyelerini anlatsınlar.
 
 <!-- S50 -->
 Tütün dumanı, alkol
 ve işlenmiş et,
 bilinen kanser nedenleri arasında
-aynı en üst grupta yer alır.
+en üstteki aynı grupta yer alır.
 Bu, sanki hepsi
 eşit derecede tehlikeliymiş gibi gelir kulağa.
 
@@ -331,7 +331,7 @@ Riskin ne kadar büyük olduğunu değil.
 
 <!-- S52 -->
 Günde 50 gram işlenmiş et,
-kalın bağırsak kanseri riskini
+kolorektal kanser riskini
 yaklaşık %18 artırır.
 Sigara, akciğer kanseri olasılığını
 15 ila 30 kat artırır.
@@ -344,7 +344,7 @@ vücut pes etmez.
 Büyük bir İngiliz araştırması,
 30 yaş civarında bırakanların
 ek riskin neredeyse tamamından kurtulduğunu buldu.
-50 yaşında bırakmak bile riski yarıya indirdi.
+50 yaşında bırakmak bile bu ek riski yarıya indirdi.
 
 <!-- S54 -->
 Peki alkolü koladan ve cipsten
@@ -360,7 +360,7 @@ Hızlı olanıysa bu gece.
 Ve bunlardan herhangi birini zararlı yapan şey
 nadiren tek bir bardak, tek bir kutu ya da tek bir pakettir.
 Mesele ne kadar, ne sıklıkla
-ve ne kadar süreyle olduğu.
+ve ne kadar süreyle tükettiğiniz.
 
 <!-- S57 -->
 Bir şeyle başa çıkabilmek,
@@ -370,7 +370,7 @@ risksiz bir hayat için yapılmadı.
 
 <!-- S58 -->
 İnsanlar hiçbir zaman
-kusursuz sağlıklı hayatlar yaşamadı.
+tamamen sağlıklı hayatlar yaşamadı.
 Bedenleri yine de idare etti.
 
 <!-- S59 -->
@@ -388,5 +388,5 @@ kendi masasını topluyor.
 O halde size bir sorum var.
 Hangi gündelik alışkanlık
 insanlar tarafından fazla sert yargılanıyor?
-Hangisine de fazla kolay göz yumuyoruz?
+Peki hangisine fazla kolay göz yumuyoruz?
 Yorumlarda bana yazın.

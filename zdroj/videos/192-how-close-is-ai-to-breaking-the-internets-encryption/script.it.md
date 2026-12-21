@@ -19,7 +19,7 @@ la Casa Bianca, la NSA e la CISA
 hanno diffuso una dichiarazione congiunta.
 Aziende americane di IA, diceva,
 avevano comunicato scoperte
-che riguardano una parte della crittografia
+che hanno un impatto su parte della crittografia
 in uso oggi.
 
 <!-- S04 -->
@@ -38,8 +38,8 @@ A settembre 2026
 Un ricercatore che usava Claude,
 il modello di IA di Anthropic,
 sui computer di Anthropic,
-ha violato il numero RSA più grande
-mai violato pubblicamente.
+ha scomposto il più grande numero RSA
+mai scomposto pubblicamente.
 
 <!-- S08 -->
 Per capire cosa significa quel record,
@@ -73,9 +73,9 @@ Non c'è nessun fattore piccolo da trovare prima.
 
 <!-- S11c -->
 E non puoi semplicemente provarli tutti.
-I numeri primi di quella grandezza
-sono circa un 1 seguito da 305 zeri.
-Molti di più degli atomi
+Il numero di primi di quella grandezza
+è all'incirca un 1 seguito da 305 zeri.
+Sono molti di più degli atomi
 dell'intero universo.
 
 <!-- S12 -->
@@ -96,13 +96,13 @@ con cui i siti web dimostrano chi sono.
 Quindi il modo più diretto per violare RSA
 è scomporre quel numero pubblico
 nei suoi due primi.
-È di questo che parlano i record.
+È in questo che consistono i record.
 
 <!-- S15 -->
 La gente ci prova
 da quasi cinquant'anni.
 E c'è una classifica sempre aperta:
-un elenco di numeri pubblici da sfidare,
+un elenco di numeri pubblicati come sfida,
 ognuno più grande del precedente.
 
 <!-- S16 -->
@@ -110,9 +110,9 @@ A febbraio 2020
 un gruppo di sei ricercatori
 ha scomposto un numero di 829 bit.
 Ci è voluto l'equivalente
-di un solo core di processore
-al lavoro per 2700 anni,
-distribuito su tante macchine.
+di 2700 anni di lavoro
+di un solo core di processore,
+distribuiti su tante macchine.
 
 <!-- S17 -->
 Poi più niente.
@@ -145,7 +145,7 @@ sembra ovvio dove si andrà a finire.
 Ma guarda cosa ha fatto davvero l'IA.
 
 <!-- S23 -->
-Entrambi i record hanno usato lo stesso metodo:
+Entrambi i record si basano sullo stesso metodo:
 il crivello dei campi di numeri generale.
 È il modo migliore che si conosca
 per scomporre un numero grande,
@@ -166,7 +166,7 @@ invece che sui normali processori.
 
 <!-- S26 -->
 Poi ha fatto girare il calcolo
-nei buchi tra un lavoro e l'altro,
+nei tempi morti tra un lavoro e l'altro,
 su macchine che altrimenti
 sarebbero rimaste ferme.
 
@@ -186,7 +186,7 @@ e battuto un record vecchio di sei anni.
 <!-- S29 -->
 Ma è lo stesso vecchio metodo,
 che gira più veloce.
-E prima o poi la velocità va a sbattere contro un muro.
+E a forza di andare più veloce, si sbatte contro un muro.
 
 <!-- S30 -->
 Ogni bit in più
@@ -229,18 +229,18 @@ Il primo sono le vecchie chiavi.
 Weis ha scritto che il suo calcolo dimostra
 che le chiavi di 1024 bit ora sono alla portata
 di molte organizzazioni
-con parchi di chip grafici
-grandi come un data center.
+con tanti chip grafici
+quanti ne ha un intero data center.
 
 <!-- S38 -->
 Quelle chiavi sono state ritirate anni fa.
-Ma ritirato non vuol dire sparito.
+Ma ritirate non vuol dire sparite.
 Alcuni vecchi dispositivi e sistemi
 le usano ancora,
 e non sempre si possono aggiornare.
 
 <!-- S38b -->
-Se usi ancora tu stesso una chiave di 1024 bit,
+Se anche tu usi ancora una chiave di 1024 bit,
 per esempio una vecchia chiave di accesso SSH,
 è il momento giusto per sostituirla.
 
@@ -252,7 +252,7 @@ per attaccare proprio quelle chiavi.
 
 <!-- S40 -->
 Uno prendeva di mira il modo in cui RSA firma,
-senza scomporre il numero affatto.
+senza nemmeno scomporre il numero.
 Sulla carta, rendeva la falsificazione di una firma
 circa 1600 volte più economica,
 in una situazione particolare.
@@ -264,7 +264,7 @@ di circa tre volte e mezzo.
 L'altro invece puntava proprio ai numeri.
 Se stai già scomponendo
 molte chiavi di questa dimensione,
-ogni chiave in più costerebbe
+scomporne una in più costerebbe
 circa 30 volte meno.
 Di nuovo, solo sulla carta.
 
@@ -273,7 +273,7 @@ Nessuno dei due tocca le chiavi di 2048 bit.
 Ma nota cosa è cambiato.
 Stavolta l'IA non si è limitata
 a far girare più veloce un vecchio metodo.
-Ha trovato una matematica migliore.
+Ha trovato un approccio matematico migliore.
 Almeno sulla carta.
 
 <!-- S43 -->
@@ -319,15 +319,15 @@ Il messaggio nascosto diceva:
 <!-- S51 -->
 I computer erano diventati più veloci, sì.
 Ma soprattutto era cambiato il metodo.
-La stima non ha sbagliato di qualche bit.
-È crollata
+La stima non si è rivelata sbagliata solo di qualche bit.
+Si è rivelata sbagliata
 perché qualcuno ha avuto un'idea migliore.
 
 <!-- S52 -->
-Quindi il «quanto vicina»
+Quindi «quanto è vicina»
 non si misura davvero in bit.
 Un metodo migliore
-non è un po' più vicino o un po' più lontano.
+non è né un bit più vicino, né un bit più lontano.
 O esiste,
 o non esiste.
 
@@ -371,7 +371,7 @@ e sono sempre esistiti».
 <!-- S58 -->
 Hanno detto che queste scoperte
 non sono una minaccia immediata per il pubblico,
-e che non riguardano
+e che non toccano
 i nuovi standard post-quantistici,
 che «si basano su principi matematici diversi
 che non hanno gli stessi punti deboli».
@@ -379,16 +379,16 @@ che non hanno gli stessi punti deboli».
 <!-- S58b -->
 Non hanno detto
 quale crittografia è colpita.
-E non pubblicheranno come ci sono riusciti.
+E non renderanno pubblico il metodo.
 
 <!-- S59 -->
 Hanno detto però un'altra cosa.
 Le due aziende anticipano
 il passaggio dei propri sistemi
 alla crittografia post-quantistica,
-pensata per resistere ai futuri computer quantistici,
-previsto tra diversi anni,
-al primo semestre del 2027.
+pensata per resistere ai futuri computer quantistici.
+Era previsto tra diversi anni,
+sarà nel primo semestre del 2027.
 
 <!-- S59b -->
 E i computer quantistici cosa c'entrano?
@@ -404,7 +404,7 @@ che nessun metodo noto riesce a scassinare in fretta,
 su nessun tipo di computer.
 
 <!-- S60 -->
-Niente di tutto questo dice che RSA è violato.
+Niente di tutto questo significa che RSA sia stato violato.
 Ci dice solo cosa stanno facendo le due aziende
 con i propri sistemi.
 
@@ -414,7 +414,7 @@ a violare la crittografia di Internet?
 
 <!-- S64 -->
 Con la forza bruta,
-è lontanissima.
+è a una distanza impossibile.
 Con un'idea nuova,
 fuori dai laboratori nessuno lo sa.
 

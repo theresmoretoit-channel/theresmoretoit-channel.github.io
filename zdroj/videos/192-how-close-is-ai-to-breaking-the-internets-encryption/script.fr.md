@@ -7,10 +7,10 @@ qu'Internet utilise encore.
 
 <!-- S02 -->
 Elon Musk a répondu :
-« J'ai entendu ça de plusieurs personnes. »
+«J'ai entendu ça de plusieurs personnes.»
 Un informaticien réputé a écrit
-qu'il était « pratiquement certain »
-que les labos cachaient des révélations explosives
+qu'il était «pratiquement certain»
+que les labos détenaient des découvertes explosives
 pour la cryptographie.
 
 <!-- S03 -->
@@ -24,10 +24,10 @@ utilisée aujourd'hui.
 
 <!-- S04 -->
 Quelle cryptographie ?
-Ils ne l'ont pas dit.
+Elles ne l'ont pas dit.
 
 <!-- S05 -->
-Alors, à quel point l'IA est-elle près
+Alors, l'IA est-elle encore loin
 de casser le chiffrement d'Internet ?
 Commençons par la partie
 qu'on peut vraiment mesurer.
@@ -38,8 +38,8 @@ un record public est tombé.
 Un chercheur qui utilisait Claude,
 le modèle d'IA d'Anthropic,
 sur les ordinateurs d'Anthropic,
-a cassé le plus grand nombre RSA
-jamais cassé publiquement.
+a décomposé le plus grand nombre RSA
+jamais décomposé publiquement.
 
 <!-- S08 -->
 Pour comprendre ce que veut dire ce record,
@@ -82,7 +82,7 @@ dans tout l'univers.
 Voilà toute l'astuce.
 Le grand nombre est public.
 Les deux nombres premiers restent secrets.
-Celui qui les connaît peut signer à ta place
+Celui qui les connaît peut signer en ton nom
 et lire ce qu'on t'a envoyé.
 
 <!-- S13 -->
@@ -96,13 +96,13 @@ avec lesquels les sites web prouvent qui ils sont.
 Donc le moyen le plus direct de casser RSA,
 c'est de décomposer ce nombre public
 en ses deux nombres premiers.
-C'est de ça que parlent les records.
+C'est là-dessus que portent les records.
 
 <!-- S15 -->
 Les gens essaient
 depuis près de cinquante ans.
 Et il existe un classement tenu à jour :
-une liste de nombres publics à défier,
+une liste de nombres publiés comme défis,
 chacun plus grand que le précédent.
 
 <!-- S16 -->
@@ -110,9 +110,9 @@ En février 2020,
 une équipe de six chercheurs
 a décomposé un nombre de 829 bits.
 Ça a demandé l'équivalent
-d'un seul cœur de processeur
-qui tournerait pendant 2700 ans,
-réparti sur de nombreuses machines.
+de 2700 ans de calcul
+sur un seul cœur de processeur,
+le tout réparti sur de nombreuses machines.
 
 <!-- S17 -->
 Puis plus rien.
@@ -128,7 +128,7 @@ a décomposé un nombre de 862 bits.
 
 <!-- S19 -->
 Seize jours plus tard,
-il est retombé.
+il est tombé de nouveau.
 Steve Weis, avec Claude,
 en a décomposé un de 896 bits.
 
@@ -145,7 +145,7 @@ la suite paraît évidente.
 Mais regarde ce que l'IA a vraiment fait.
 
 <!-- S23 -->
-Les deux records ont utilisé la même méthode :
+Les deux records reposent sur la même méthode :
 le crible algébrique général.
 C'est le meilleur moyen connu
 de décomposer un grand nombre,
@@ -166,7 +166,7 @@ au lieu de processeurs ordinaires.
 
 <!-- S26 -->
 Puis elle a lancé le calcul
-dans les creux entre d'autres tâches,
+dans les temps morts entre d'autres tâches,
 sur des machines qui, sinon,
 seraient restées inutilisées.
 
@@ -185,13 +185,13 @@ et battu un record vieux de six ans.
 
 <!-- S29 -->
 Mais c'est la même vieille méthode,
-en plus rapide.
-Et la vitesse finit par se heurter à un mur.
+qui va juste plus vite.
+Et à force d'aller plus vite, on se heurte à un mur.
 
 <!-- S30 -->
 Chaque bit en plus
 n'ajoute pas une quantité fixe de travail.
-Le travail grandit beaucoup plus vite
+Le travail augmente beaucoup plus vite
 que le nombre lui-même.
 
 <!-- S31 -->
@@ -219,7 +219,7 @@ les clés standard de 2048 bits d'aujourd'hui.
 
 <!-- S35 -->
 Donc, selon ce critère,
-l'IA n'est pas près du tout.
+l'IA en est encore très loin.
 
 <!-- S36 -->
 Mais il y a deux hics.
@@ -234,7 +234,7 @@ qui ont des parcs de puces graphiques
 
 <!-- S38 -->
 Ces clés ont été retirées il y a des années.
-Mais retiré, ça ne veut pas dire disparu.
+Mais retirées, ça ne veut pas dire disparues.
 Certains vieux appareils et systèmes
 les utilisent encore,
 et on ne peut pas toujours les mettre à jour.
@@ -252,20 +252,20 @@ d'attaquer justement ces clés.
 
 <!-- S40 -->
 L'une s'en prenait à la façon dont RSA signe,
-sans décomposer le nombre du tout.
+sans même décomposer le nombre.
 Sur le papier, elle rendait la falsification d'une signature
 environ 1600 fois moins chère,
 dans un cas bien particulier.
-Testée pour de vrai, sur un cas connu,
-elle a réduit le travail
-d'environ trois fois et demie.
+Mise en pratique, sur un test connu,
+elle a divisé le travail
+par trois et demi environ.
 
 <!-- S41 -->
 L'autre s'en prenait bien aux nombres.
 Quand tu décomposes déjà
 beaucoup de clés de cette taille,
-chaque clé en plus coûterait
-environ 30 fois moins.
+en décomposer une de plus coûterait
+environ 30 fois moins cher.
 Là encore, seulement sur le papier.
 
 <!-- S42 -->
@@ -273,7 +273,7 @@ Aucune des deux ne touche aux clés de 2048 bits.
 Mais remarque ce qui a changé.
 Cette fois, l'IA ne s'est pas contentée
 de faire tourner plus vite une vieille méthode.
-Elle a trouvé de meilleures maths.
+Elle a trouvé une meilleure approche mathématique.
 Sur le papier, du moins.
 
 <!-- S43 -->
@@ -314,20 +314,20 @@ En 1994,
 environ 600 bénévoles ont travaillé ensemble.
 Le calcul lui-même a pris huit mois.
 Le message caché disait :
-« Les mots magiques sont squeamish ossifrage. »
+«Les mots magiques sont squeamish ossifrage.»
 
 <!-- S51 -->
 Les ordinateurs étaient devenus plus rapides, oui.
 Mais surtout, la méthode avait changé.
-L'estimation ne s'est pas trompée de quelques bits.
-Elle s'est effondrée
+L'estimation ne s'est pas juste trompée de quelques bits.
+Elle s'est trompée
 parce que quelqu'un a eu une meilleure idée.
 
 <!-- S52 -->
-Donc « à quel point »
-ne se mesure pas vraiment en bits.
+Donc «loin» ou «près»,
+ça ne se mesure pas vraiment en bits.
 Une meilleure méthode
-n'est pas un peu plus près ou un peu plus loin.
+n'est ni un bit plus près, ni un bit plus loin.
 Soit elle existe,
 soit elle n'existe pas.
 
@@ -336,7 +336,7 @@ Et c'est là que la rumeur revient.
 
 <!-- S54 -->
 Le scientifique qui avait dit
-« pratiquement certain »
+«pratiquement certain»
 a ajouté plus tard que ce dont il était sûr
 restait bien en deçà d'un moyen rapide
 de factoriser de grands nombres.
@@ -352,8 +352,8 @@ ont publié une déclaration commune.
 Des chercheurs des deux entreprises,
 chacun de leur côté,
 avaient trouvé des failles
-« dans une partie de la cryptographie
-qui protège Internet »,
+«dans une partie de la cryptographie
+qui protège Internet»,
 en testant des modèles
 qui ne sont pas encore publics.
 
@@ -361,34 +361,34 @@ qui ne sont pas encore publics.
 Ils les avaient signalées
 au gouvernement américain.
 C'étaient les découvertes
-derrière la déclaration du 2 décembre.
+à l'origine de la déclaration du 2 décembre.
 
 <!-- S57 -->
 Ces failles, ont-ils écrit,
-« sont dans les mathématiques sous-jacentes
-et ont toujours existé ».
+«sont dans les mathématiques sous-jacentes
+et ont toujours existé».
 
 <!-- S58 -->
 Ils ont dit que ces découvertes
 ne sont pas une menace immédiate pour le public,
 et qu'elles ne touchent pas
 les nouvelles normes post-quantiques,
-qui « reposent sur d'autres principes mathématiques
-qui n'ont pas les mêmes failles ».
+qui «reposent sur d'autres principes mathématiques
+qui n'ont pas les mêmes failles».
 
 <!-- S58b -->
 Ils n'ont pas dit
 quelle cryptographie est concernée.
-Et ils ne publieront pas comment ils ont fait.
+Et ils ne rendront pas leur méthode publique.
 
 <!-- S59 -->
 Ils ont dit encore une chose.
 Les deux entreprises avancent
 le passage de leurs propres systèmes
 à la cryptographie post-quantique,
-conçue pour résister aux futurs ordinateurs quantiques,
-prévu dans plusieurs années,
-au premier semestre 2027.
+conçue pour résister aux futurs ordinateurs quantiques.
+Il était prévu dans plusieurs années,
+ce sera au premier semestre 2027.
 
 <!-- S59b -->
 Et les ordinateurs quantiques, là-dedans ?
@@ -400,8 +400,8 @@ et personne n'en a encore construit d'assez grand.
 <!-- S59c -->
 La cryptographie post-quantique, ce sont de nouveaux verrous,
 fondés sur d'autres maths,
-qu'aucune méthode connue ne sait crocheter vite,
-sur aucun type d'ordinateur.
+qu'aucune méthode connue ne permet de crocheter vite,
+quel que soit le type d'ordinateur.
 
 <!-- S60 -->
 Rien de tout ça ne dit que RSA est cassé.
@@ -409,13 +409,13 @@ Rien de tout ça ne dit que RSA est cassé.
 font de leurs propres systèmes.
 
 <!-- S63 -->
-Alors, à quel point l'IA est-elle près
+Alors, l'IA est-elle encore loin
 de casser le chiffrement d'Internet ?
 
 <!-- S64 -->
 Par la force brute,
 c'est hors de portée, et de loin.
-Par une nouvelle idée,
+Avec une nouvelle idée,
 personne en dehors des labos ne le sait.
 
 <!-- S65 -->

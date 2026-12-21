@@ -27,7 +27,7 @@ As mesmas palavras para homem e mulher.
 O francês liga... mas principalmente no papel.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Por escrito, a mulher ganha um e a mais.
+Por escrito, a forma feminina ganha um e a mais.
 Em voz alta, não dá para ouvir a diferença.
 
 <!-- S06 -->
@@ -62,7 +62,7 @@ não têm palavras diferentes para ele e ela.
 É uma amostra, não um censo.
 Mas o padrão é claro.
 Ter palavras separadas para ele e ela
-não é a regra entre os humanos.
+não é a regra nas línguas humanas.
 É um hábito de algumas línguas.
 
 <!-- S11 -->
@@ -92,7 +92,7 @@ O tcheco faz o mesmo:
 
 <!-- S15 -->
 Dois: os pronomes.
-Algumas línguas separam ele de ela,
+Algumas línguas distinguem ele de ela,
 mesmo quando os substantivos não têm gênero nenhum.
 O inglês é uma delas.
 
@@ -136,8 +136,8 @@ E ele já tinha uma.
 <!-- S21 -->
 “Someone left their umbrella.”
 Isso é o they singular.
-O Oxford English Dictionary remonta esse uso
-a um poema de por volta de 1375.
+O Oxford English Dictionary já registra esse uso
+em um poema de cerca de 1375.
 
 <!-- S22 -->
 Em 2019, o Merriam-Webster incluiu
@@ -195,8 +195,8 @@ deve cumprir esse papel.
 <!-- S30 -->
 O alemão guarda o gênero em outro lugar:
 nos substantivos.
-“I'm tired” não revela nada.
-“I'm a teacher”, sim.
+“I'm tired”, em alemão, não revela nada.
+“I'm a teacher”, em alemão, sim.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
 
@@ -207,7 +207,7 @@ o masculino tradicionalmente vale para todos.
 são, ao todo, 100 Lehrer.
 
 <!-- S32 -->
-Por isso a discussão no alemão
+Por isso o debate sobre a língua alemã
 gira em torno dos substantivos.
 Algumas pessoas escrevem a palavra
 com um asterisco no meio,
@@ -230,7 +230,7 @@ E se o gênero só existir na escrita?
 Já ouvimos o francês.
 Fatigué e fatiguée soam iguais.
 Então, com algumas palavras,
-em francês dá para ficar no vago ao falar,
+em francês dá para não revelar nada ao falar,
 mas, assim que você escreve,
 tem que escolher uma letra.
 
@@ -244,7 +244,7 @@ que a escrita inclusiva não era o futuro do francês.
 <!-- S37 -->
 O chinês vai além.
 No mandarim falado,
-existe uma única palavra para ele, ela e isso:
+existe uma única palavra para “he”, “she” e “it”:
 tā.
 
 <!-- S38 -->
@@ -254,10 +254,10 @@ só tem uns cem anos.
 
 <!-- S39 -->
 Antes disso, um único caractere servia para todos.
-Aí, quem traduzia livros europeus
-precisou de um jeito de escrever “ela”.
-Por volta de 1917, o poeta Liu Bannong
-recebe o crédito pela solução:
+Aí, escritores que traduziam livros europeus
+precisaram de um jeito de escrever “ela”.
+A solução, de cerca de 1917,
+é atribuída ao poeta Liu Bannong:
 o caractere de “ele”,
 com a parte que significa “pessoa”
 trocada pela parte que significa “mulher”.
@@ -291,12 +291,12 @@ Em tcheco, quatro vezes.
 <!-- S44 -->
 E não é só o passado.
 Até “I am tired”, no presente,
-precisa de uma terminação com gênero.
+precisa, em tcheco, de uma terminação de gênero.
 
 <!-- S45 -->
 Então, o que diz uma pessoa não binária em tcheco?
 Não existe uma resposta única,
-nem oficial.
+nem uma oficial.
 
 <!-- S46 -->
 Algumas pessoas alternam entre masculino e feminino.
@@ -310,7 +310,7 @@ e muita gente acha isso estranho.
 <!-- S46b -->
 E existem jeitos de driblar isso.
 Dá para fazer outra coisa virar o sujeito.
-Não “eu estava cansada”, mas “isso me cansou”:
+Não “I was tired”, mas “isso me cansou”:
 {cs} Unavilo mě to.
 Ou usar um verbo no presente,
 que não tem gênero:
@@ -325,19 +325,19 @@ Mas não dá para falar uma barra em voz alta.
 <!-- S46d -->
 Cada truque funciona para uma ou duas frases.
 Tente levar uma conversa inteira assim
-e tudo soa evasivo,
-ou como um formulário oficial.
+e você parece estar fugindo do assunto,
+ou soa como um formulário oficial.
 O tcheco não tem uma boa solução,
 só algumas menos ruins.
 
 <!-- S47 -->
-E muita gente simplesmente escolhe uma das duas.
+E muita gente simplesmente escolhe um dos dois gêneros.
 A gramática oferece duas caixinhas,
-e cada frase sobre você
+e cada frase que você diz sobre si
 é uma pequena decisão.
 
 <!-- S47b -->
-E aqui está algo que fala e que realmente não é nem uma coisa nem outra.
+E eis algo que fala e, de fato, não é homem nem mulher.
 Pergunte algo em tcheco a um assistente de IA.
 Quando admite um erro,
 tem que escolher:
@@ -348,11 +348,11 @@ Ou até o neutro:
 Um programa não tem gênero,
 mas a frase precisa de um mesmo assim.
 E às vezes, numa mesma conversa,
-alterna entre as três formas.
+o assistente alterna entre as três formas.
 
 <!-- S47c -->
 E também tem que escolher uma para você.
-“Are you sure?”
+“Tem certeza?”
 {cs} Jsi si jistý?
 {cs} Jsi si jistá?
 Se você não contou, é chute.
@@ -363,7 +363,7 @@ e uma resposta veio da ficção científica.
 Em 2004, Jacek Dukaj escreveu um romance
 sobre seres que tinham deixado o corpo para trás,
 e deu a eles formas verbais nem masculinas nem femininas.
-Hoje, algumas pessoas não binárias na Polônia usam essas formas.
+Hoje, algumas pessoas polonesas não binárias usam essas formas.
 
 <!-- S49 -->
 O hebraico faz a pergunta
@@ -374,13 +374,13 @@ na palavra “você”.
 Falando com um homem, “você” é atá.
 Falando com uma mulher, é at.
 E o presente também muda.
-“You write” é kotev para um homem
+“Você escreve” é kotev para um homem
 e kotevet para uma mulher.
-Até “I write” tem duas formas.
+Até “eu escrevo” tem duas formas.
 
 <!-- S51 -->
 Então, em hebraico, você não consegue dizer
-“you write” a uma pessoa desconhecida
+“você escreve” a uma pessoa desconhecida
 sem adivinhar se ela é homem
 ou mulher.
 
@@ -389,7 +389,7 @@ Isso é raro.
 No mesmo levantamento,
 só 20
 das 378 línguas
-têm gênero nas palavras para “eu” ou “você”.
+distinguem gênero nas palavras para “eu” ou “você”.
 
 <!-- S53 -->
 Pessoas não binárias que falam hebraico
@@ -412,23 +412,23 @@ ou “ela é médica”.
 A frase não diz.
 
 <!-- S56 -->
-Nenhum pronome novo, nenhuma reforma,
-nenhuma terminação especial.
+Não é preciso pronome novo, nem reforma,
+nem terminação especial.
 Para uma pessoa não binária,
 a gramática não obriga a escolher.
 
 <!-- S57 -->
 O finlandês tem mais uma surpresa.
 Na fala do dia a dia,
-muitas vezes não se chama uma pessoa de hän.
-Usa-se “se”,
-a palavra comum para “isso”.
+muitas vezes não se usa hän para falar de alguém.
+As pessoas dizem “se”,
+a palavra comum para “it”.
 Hän é a palavra padrão,
 a que você encontra na escrita
 e na fala formal.
 
 <!-- S58 -->
-Em tcheco, chamar uma pessoa de “isso”
+Em tcheco, usar o pronome neutro para uma pessoa
 soaria estranho, até ofensivo.
 No finlandês falado, é normal.
 Uma palavra que soa desrespeitosa
@@ -449,14 +449,14 @@ fazem quem as fala pensar menos em gênero?
 
 <!-- S61 -->
 O húngaro não tem palavra para ele ou ela.
-Mesmo assim, em 2020, o Parlamento da Hungria aprovou
+Mas, em 2020, o Parlamento húngaro decidiu em votação
 que o sexo registrado no nascimento
 não pode mais ser alterado.
 
 <!-- S62 -->
 Uma língua pode ser neutra em gênero
-sem que a sociedade dela seja.
-E uma língua cheia de gênero
+mesmo que a sociedade que a fala não seja.
+E uma língua que marca o gênero a cada passo
 ainda pode abrir espaço para algo novo.
 
 <!-- S63 -->
@@ -468,7 +468,7 @@ Por décadas, não pegou.
 
 <!-- S64 -->
 Aí, em 2012, um livro infantil
-usou hen para o protagonista.
+usou hen para quem protagoniza a história.
 E, em 2015, a palavra entrou
 na lista de palavras da Academia Sueca.
 Ninguém votou.
@@ -484,8 +484,8 @@ quer dizer a mesma coisa
 em todas essas línguas.
 
 <!-- S66 -->
-Ela pergunta por causa da história.
-Algumas línguas põem o gênero em um pronome.
+Ela pergunta por razões históricas.
+Algumas línguas marcam o gênero em um só pronome.
 Outras o espalham por todas as frases.
 Outras o guardam só na escrita.
 E algumas nunca perguntam.

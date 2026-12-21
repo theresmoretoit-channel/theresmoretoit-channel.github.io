@@ -98,7 +98,7 @@ L'inglese è una di queste.
 
 <!-- S16 -->
 Tre: l'accordo.
-Le altre parole della frase cambiano per concordare.
+Altre parole della frase cambiano per concordare.
 È quello che è successo al verbo ceco
 e all'aggettivo ceco.
 
@@ -136,8 +136,8 @@ E quella parola ce l'aveva già.
 <!-- S21 -->
 «Someone left their umbrella.»
 È il they singolare.
-L'Oxford English Dictionary lo fa risalire
-a una poesia del 1375 circa.
+L'Oxford English Dictionary lo attesta già
+in una poesia del 1375 circa.
 
 <!-- S22 -->
 Nel 2019 il Merriam-Webster ha aggiunto
@@ -166,7 +166,7 @@ era maschile,
 perché la sua ultima parte era «man».
 
 <!-- S26 -->
-Poi le desinenze che portavano tutto questo
+Poi le desinenze che indicavano tutto questo
 si sono lentamente consumate.
 Nei secoli successivi
 l'intero sistema è crollato.
@@ -188,14 +188,14 @@ stabilì che nel diritto britannico
 le parole per gli uomini includono le donne.
 
 <!-- S29 -->
-Il they singolare è quindi più vecchio di secoli
-della regola per cui «he»
-doveva fare quel lavoro.
+Il they singolare precede quindi di secoli
+la regola per cui «he»
+doveva svolgere quella funzione.
 
 <!-- S30 -->
 Il tedesco mette il genere altrove:
 nei sostantivi.
-«I'm tired» non rivela niente.
+In tedesco «I'm tired» non rivela niente.
 «I'm a teacher» sì.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
@@ -254,9 +254,9 @@ ha solo un centinaio d'anni.
 
 <!-- S39 -->
 Prima, un solo carattere valeva per tutti.
-Poi chi traduceva libri europei
-ha avuto bisogno di un modo per scrivere «lei».
-Intorno al 1917, la soluzione
+Poi gli scrittori che traducevano libri europei
+hanno avuto bisogno di un modo per scrivere «lei».
+La soluzione, trovata intorno al 1917,
 viene attribuita al poeta Liu Bannong:
 il carattere per «lui»,
 con la parte che significa «persona»
@@ -291,7 +291,7 @@ In ceco, quattro volte.
 <!-- S44 -->
 E non è solo il passato.
 Anche «I am tired», adesso,
-in ceco vuole una desinenza con il genere.
+in ceco richiede una desinenza che indichi il genere.
 
 <!-- S45 -->
 Allora, cosa dice una persona non binaria che parla ceco?
@@ -300,7 +300,7 @@ né tantomeno una ufficiale.
 
 <!-- S46 -->
 C'è chi alterna maschile e femminile.
-C'è chi chiede che si parli di sé al plurale.
+Altre persone chiedono che si parli di loro al plurale.
 C'è chi usa il neutro:
 {cs} Bylo jsem unavené.
 Ma il ceco usa il neutro per gli oggetti
@@ -325,7 +325,7 @@ Ma una barra non la puoi pronunciare.
 <!-- S46d -->
 Ogni trucco funziona per una frase o due.
 Prova a reggere così un'intera conversazione,
-e dai l'impressione di sfuggire,
+e dai l'impressione di voler svicolare,
 o di parlare come un modulo burocratico.
 Il ceco non ha una buona soluzione,
 solo dei mali minori.
@@ -337,7 +337,7 @@ e ogni frase che dici su di te
 è una piccola decisione.
 
 <!-- S47b -->
-Ed ecco chi parla senza essere davvero né l'uno né l'altro.
+Ed ecco un parlante che davvero non è né uomo né donna.
 Fai una domanda in ceco a un assistente IA.
 Quando ammette un errore,
 deve scegliere:
@@ -348,14 +348,14 @@ O perfino il neutro:
 Un programma non ha genere,
 ma la frase ne vuole comunque uno.
 E a volte, nella stessa conversazione,
-alterna tutti e tre.
+l'assistente li alterna tutti e tre.
 
 <!-- S47c -->
 E deve sceglierne uno anche per te.
 «Are you sure?»
 {cs} Jsi si jistý?
 {cs} Jsi si jistá?
-Finché non gliel'hai detto, tira a indovinare.
+Finché non glielo dici, tira a indovinare.
 
 <!-- S48 -->
 Il polacco ha lo stesso problema,
@@ -363,7 +363,7 @@ e una risposta è arrivata dalla fantascienza.
 Nel 2004 Jacek Dukaj ha scritto un romanzo
 su esseri che avevano abbandonato il proprio corpo,
 e ha dato loro forme verbali né maschili né femminili.
-Oggi alcune persone non binarie in Polonia le usano.
+Oggi alcune persone non binarie polacche le usano.
 
 <!-- S49 -->
 L'ebraico fa la domanda
@@ -371,16 +371,16 @@ dove l'inglese non la farebbe mai:
 nella parola «tu».
 
 <!-- S50 -->
-Rivolgendosi a un uomo, «tu» è atá.
+Se parli a un uomo, «tu» è atá.
 A una donna, è at.
 E cambia anche il presente.
-«You write», a un uomo, è kotev,
+«Tu scrivi», a un uomo, è kotev,
 e a una donna kotevet.
-Perfino «I write» ha due forme.
+Perfino «io scrivo» ha due forme.
 
 <!-- S51 -->
 Quindi in ebraico non puoi dire
-«you write» a una persona che non conosci
+«tu scrivi» a una persona che non conosci
 senza tirare a indovinare se è un uomo
 o una donna.
 
@@ -389,12 +389,12 @@ o una donna.
 Nello stesso studio,
 solo 20 lingue
 su 378
-hanno il genere nelle parole per «io» o «tu».
+distinguono il genere nelle parole per «io» o «tu».
 
 <!-- S53 -->
 Le persone non binarie che parlano ebraico
 hanno proposto un'intera terza serie di desinenze.
-Non è una parola nuova.
+Non è una sola parola nuova.
 È una nuova colonna
 in ogni tabella della grammatica.
 
@@ -412,15 +412,15 @@ o «lei è medico».
 La frase non lo dice.
 
 <!-- S56 -->
-Nessun nuovo pronome, nessuna riforma,
-nessuna desinenza speciale.
+Non serve un nuovo pronome, né una riforma,
+né una desinenza speciale.
 Per una persona non binaria,
 la grammatica non impone alcuna scelta.
 
 <!-- S57 -->
 Il finlandese ha un'altra sorpresa.
 Nella lingua di tutti i giorni,
-spesso i finlandesi non chiamano una persona hän.
+spesso i finlandesi non usano hän per una persona.
 Dicono «se»,
 la parola comune per «esso».
 Hän è la parola standard,
@@ -428,7 +428,7 @@ quella che trovi per iscritto
 e nel parlato formale.
 
 <!-- S58 -->
-In ceco, chiamare una persona «esso»
+In ceco, usare «esso» per una persona
 suonerebbe strano, perfino offensivo.
 Nel finlandese parlato è del tutto normale.
 Una parola che suona irrispettosa
@@ -444,19 +444,19 @@ in «he is a doctor, she is a nurse».
 Nel 2018 ha cominciato a mostrare entrambe le versioni.
 
 <!-- S60 -->
-Allora, queste lingue fanno pensare meno al genere
-chi le parla?
+Allora, queste lingue portano chi le parla
+a pensare meno al genere?
 
 <!-- S61 -->
 L'ungherese non ha una parola per «lui» o «lei».
-Eppure nel 2020 il parlamento ungherese ha votato
-che il sesso registrato alla nascita
-non possa più essere cambiato.
+Eppure nel 2020 il parlamento ungherese ha votato:
+il sesso registrato alla nascita
+non può più essere cambiato.
 
 <!-- S62 -->
 Una lingua può essere neutra rispetto al genere
 senza che lo sia la sua società.
-E una lingua piena di genere
+E una lingua in cui il genere è dappertutto
 può comunque fare spazio a qualcosa di nuovo.
 
 <!-- S63 -->
@@ -468,10 +468,10 @@ Per decenni non ha attecchito.
 
 <!-- S64 -->
 Poi, nel 2012, un libro per bambini
-ha usato hen per il suo protagonista.
+ha usato hen per il personaggio principale.
 E nel 2015 è entrato
 nella lista di parole dell'Accademia svedese.
-Nessuno l'ha votato.
+Non c'è stata nessuna votazione.
 Abbastanza persone hanno cominciato a usarlo,
 e tutti gli altri hanno capito.
 
@@ -484,7 +484,7 @@ significa la stessa cosa
 in ognuna di queste lingue.
 
 <!-- S66 -->
-Lo chiede per via della storia.
+Lo chiede per via della sua storia.
 Alcune lingue mettono il genere in un pronome.
 Altre lo spargono in ogni frase.
 Altre lo tengono solo per iscritto.

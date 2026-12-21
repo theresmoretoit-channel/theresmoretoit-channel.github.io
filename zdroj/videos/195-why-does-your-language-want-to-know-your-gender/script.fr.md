@@ -19,12 +19,12 @@ qui n'a rien à voir avec la fatigue.
 
 <!-- S04 -->
 L'allemand est célèbre pour ses trois genres.
-Et pourtant, ici, ça lui est égal.
+Et pourtant, ici, il ne s'en soucie pas.
 {de} Ich war müde.
 Les mêmes mots pour un homme et pour une femme.
 
 <!-- S05 -->
-Le français, lui, veut savoir... mais surtout sur le papier.
+Le français, lui, s'en soucie... mais surtout sur le papier.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
 À l'écrit, la femme a droit à un e de plus.
@@ -136,8 +136,8 @@ Et ce mot, il l'avait déjà.
 <!-- S21 -->
 «Someone left their umbrella.»
 C'est le they singulier.
-L'Oxford English Dictionary le fait remonter
-à un poème de 1375 environ.
+L'Oxford English Dictionary le relève déjà
+dans un poème des environs de 1375.
 
 <!-- S22 -->
 En 2019, le Merriam-Webster a ajouté
@@ -166,7 +166,7 @@ Un autre mot pour «femme», wifmann,
 parce que sa dernière partie était «man».
 
 <!-- S26 -->
-Puis les terminaisons qui portaient tout ça
+Puis les terminaisons qui marquaient tout ça
 se sont lentement usées.
 Au cours des siècles suivants,
 tout le système s'est effondré.
@@ -195,7 +195,7 @@ devait faire ce travail.
 <!-- S30 -->
 L'allemand, lui, met le genre ailleurs :
 dans les noms.
-«I'm tired» ne trahit rien.
+«I'm tired», en allemand, ne trahit rien.
 «I'm a teacher», si.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
@@ -244,7 +244,7 @@ que l'écriture inclusive n'était pas l'avenir du français.
 <!-- S37 -->
 Le chinois va plus loin.
 En mandarin parlé,
-il y a un seul mot pour «il», «elle» et pour les choses :
+il y a un seul mot pour he, she et it :
 tā.
 
 <!-- S38 -->
@@ -254,10 +254,10 @@ n'a qu'une centaine d'années.
 
 <!-- S39 -->
 Avant, un seul caractère servait pour tout le monde.
-Puis les traducteurs de livres européens
+Puis des écrivains qui traduisaient des livres européens
 ont eu besoin d'une façon d'écrire «elle».
-Vers 1917, on attribue la solution
-au poète Liu Bannong :
+La solution, trouvée vers 1917,
+est attribuée au poète Liu Bannong :
 le caractère pour «il»,
 où la partie qui signifie «personne»
 est remplacée par celle qui signifie «femme».
@@ -267,7 +267,7 @@ L'anglais a donc perdu son genre grammatical
 en plusieurs siècles.
 Le chinois a donné un genre à ses pronoms écrits
 en une génération.
-Et le mandarin parlé ne l'a toujours pas.
+Et le mandarin parlé n'en a toujours pas.
 
 <!-- S41 -->
 Pour une personne non binaire,
@@ -309,7 +309,7 @@ et beaucoup trouvent ça bizarre.
 
 <!-- S46b -->
 Et il y a des façons de l'esquiver.
-Tu peux mettre autre chose en sujet.
+Tu peux choisir autre chose comme sujet.
 Pas «I was tired», mais «it tired me» :
 {cs} Unavilo mě to.
 Ou prendre un verbe au présent,
@@ -337,8 +337,8 @@ et chaque phrase que tu dis sur toi
 est une petite décision.
 
 <!-- S47b -->
-Et voici un locuteur qui n'est vraiment ni l'un ni l'autre.
-Pose une question en tchèque à une IA.
+Et voici un locuteur qui n'est vraiment ni homme ni femme.
+Pose une question en tchèque à un assistant IA.
 Au moment d'admettre une erreur,
 il lui faut choisir :
 {cs} Spletl jsem se.
@@ -348,14 +348,14 @@ Ou même le neutre :
 Un programme n'a pas de genre,
 mais la phrase en exige un quand même.
 Et parfois, dans une même conversation,
-ça alterne entre les trois.
+il alterne entre les trois.
 
 <!-- S47c -->
-Et pour toi aussi, il faut en choisir un.
+Et pour toi aussi, il doit en choisir un.
 «Are you sure?»
 {cs} Jsi si jistý?
 {cs} Jsi si jistá?
-Tant que tu ne lui as rien dit, elle devine.
+Tant que tu ne le lui as pas dit, il ne fait que supposer.
 
 <!-- S48 -->
 Le polonais a le même problème,
@@ -363,7 +363,7 @@ et une réponse est venue de la science-fiction.
 En 2004, Jacek Dukaj a écrit un roman
 sur des êtres qui avaient laissé leur corps derrière eux,
 et leur a donné des formes verbales ni masculines ni féminines.
-Certaines personnes non binaires en Pologne les utilisent aujourd'hui.
+Des personnes non binaires polonaises les utilisent aujourd'hui.
 
 <!-- S49 -->
 L'hébreu pose la question
@@ -374,13 +374,13 @@ dans le mot «tu».
 À un homme, «tu» se dit atá.
 À une femme, at.
 Et le présent change aussi.
-«You write» se dit kotev à un homme,
+«Tu écris» se dit kotev à un homme,
 et kotevet à une femme.
-Même «I write» a deux formes.
+Même «j'écris» a deux formes.
 
 <!-- S51 -->
 En hébreu, tu ne peux donc pas dire
-«you write» à quelqu'un que tu ne connais pas
+«tu écris» à quelqu'un que tu ne connais pas
 sans deviner si c'est un homme
 ou une femme.
 
@@ -389,12 +389,12 @@ C'est rare.
 Dans la même étude,
 seules 20 langues
 sur 378
-ont un genre dans les mots pour «je» ou «tu».
+marquent le genre dans les mots pour «je» ou «tu».
 
 <!-- S53 -->
 Des personnes non binaires qui parlent hébreu
 ont proposé toute une troisième série de terminaisons.
-Ce n'est pas un nouveau mot.
+Ce n'est pas juste un nouveau mot.
 C'est une nouvelle colonne
 dans chaque tableau de la grammaire.
 
@@ -412,15 +412,15 @@ ou «elle est médecin».
 La phrase ne le dit pas.
 
 <!-- S56 -->
-Pas de nouveau pronom, pas de réforme,
-pas de terminaison spéciale.
+Pas besoin de nouveau pronom, ni de réforme,
+ni de terminaison spéciale.
 Pour une personne non binaire,
 la grammaire n'impose aucun choix.
 
 <!-- S57 -->
 Le finnois réserve encore une surprise.
 Dans la langue de tous les jours,
-les Finnois n'appellent souvent pas une personne hän.
+pour une personne, les Finnois ne disent souvent pas hän.
 Ils disent «se»,
 le mot ordinaire pour «ça».
 Hän, c'est le mot standard,
@@ -428,10 +428,10 @@ celui que tu trouveras à l'écrit
 et dans les situations formelles.
 
 <!-- S58 -->
-En tchèque, appeler une personne «ça»
+En tchèque, utiliser «ça» pour une personne
 semblerait bizarre, voire insultant.
 En finnois parlé, c'est tout à fait normal.
-Un mot qui sonne irrespectueux
+Un mot qui paraît irrespectueux
 dans une langue
 peut être parfaitement banal dans une autre.
 
@@ -484,7 +484,7 @@ veut dire la même chose
 dans chacune de ces langues.
 
 <!-- S66 -->
-Elle pose la question à cause de l'histoire.
+Elle pose la question à cause de son histoire.
 Certaines langues mettent le genre dans un pronom.
 D'autres le répandent dans chaque phrase.
 D'autres ne le gardent qu'à l'écrit.
@@ -493,7 +493,7 @@ Et certaines ne posent jamais la question.
 <!-- S67 -->
 Alors voici une question pour toi.
 Si tu pouvais repenser ta langue maternelle
-de zéro,
+en partant de zéro,
 tu garderais le genre grammatical,
 ou tu le supprimerais complètement ?
 Dis-le-moi en commentaire.

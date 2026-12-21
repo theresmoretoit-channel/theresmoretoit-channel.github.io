@@ -11,8 +11,8 @@ puis en une légère brume bleue.
 On dirait que tout est bien mélangé.
 
 <!-- S03 -->
-Maintenant, fais tourner le cylindre en arrière
-du même nombre de tours.
+Maintenant, fais faire au cylindre
+le même nombre de tours dans l'autre sens.
 
 <!-- S04 -->
 Et la brume se rassemble,
@@ -72,13 +72,13 @@ et le mélange se déferait.
 Rien dans les équations ne l'interdit.
 
 <!-- S14 -->
-Quoi que ce soit qui oriente le temps,
+Donc, ce qui fait aller le temps dans un seul sens,
 affirmait Loschmidt,
-ça ne peut pas venir uniquement de ces lois.
+ne peut pas venir uniquement de ces lois.
 
 <!-- S15 -->
-La réponse évidente, c'est que
-personne ne peut inverser chaque molécule.
+La réponse évidente, c'est que personne
+ne peut inverser le mouvement de chaque molécule.
 Mais c'est pire que ça.
 Même si tu le pouvais,
 il faudrait le faire parfaitement.
@@ -94,16 +94,16 @@ d'un centimètre,
 sur une étoile.
 
 <!-- S18 -->
-Son attraction sur la Terre change
+Sur Terre, l'attraction de ce gramme change
 d'une quantité absurdement minuscule.
 Et pourtant, en un millionième de seconde,
-les molécules d'un bocal d'air, ici,
+les molécules d'air d'un bocal, ici,
 suivraient des trajectoires différentes.
 
 <!-- S19 -->
-Inverser un gaz, ce n'est donc pas
-connaître chaque molécule.
-C'est aussi connaître tout le reste.
+Pour inverser le mouvement d'un gaz,
+il ne suffit donc pas de connaître chaque molécule.
+Il faut aussi connaître tout le reste.
 
 <!-- S20 -->
 Ça paraît désespéré.
@@ -119,7 +119,7 @@ qui vacille autour de la direction du champ.
 
 <!-- S22 -->
 Donne-leur à tous une impulsion en même temps,
-et ils vacillent en cadence,
+et ils vacillent à l'unisson,
 et ça produit un signal
 que tu peux capter avec une bobine.
 
@@ -129,7 +129,7 @@ dans un champ légèrement différent,
 donc chacun vacille
 à un rythme légèrement différent.
 En une fraction de seconde,
-ils perdent la cadence,
+ils se désynchronisent,
 et le signal s'éteint.
 
 <!-- S24 -->
@@ -137,7 +137,7 @@ L'ordre qui se dissout en brume.
 
 <!-- S25 -->
 Puis Hahn leur a envoyé
-avec une deuxième impulsion d'ondes radio.
+une deuxième impulsion d'ondes radio.
 
 <!-- S26 -->
 Imagine des coureurs sur une piste,
@@ -146,8 +146,8 @@ les rapides prennent de l'avance,
 les lents restent derrière.
 
 <!-- S27 -->
-Maintenant, tout le monde fait demi-tour
-et repart à la même vitesse.
+Maintenant, chacun fait demi-tour
+et repart à la même vitesse qu'à l'aller.
 Les rapides ont plus de chemin à faire,
 mais ils sont rapides.
 Ils arrivent tous à la ligne de départ
@@ -155,21 +155,21 @@ au même moment.
 
 <!-- S28 -->
 C'est ce qu'a fait la deuxième impulsion.
-Et de nulle part,
+Et, surgi de nulle part,
 le signal est revenu.
 Hahn a appelé ça un écho de spin.
 
 <!-- S29 -->
-Les échos de spin servent aujourd'hui en permanence.
+On utilise aujourd'hui les échos de spin en permanence.
 De nombreux examens d'IRM à l'hôpital
 reposent sur eux.
 
 <!-- S30 -->
-Mais l'astuce de Hahn ne défaisait
+Mais l'astuce de Hahn n'annulait
 qu'un seul type de désordre.
 Les noyaux s'attirent aussi
 et se repoussent les uns les autres,
-et l'écho ne pouvait pas défaire ça.
+et l'écho ne pouvait pas annuler ça.
 
 <!-- S31 -->
 Alors en 1970,
@@ -190,28 +190,28 @@ Et ça a marché.
 Le signal est revenu.
 Mais pas entièrement.
 Et plus ils attendaient
-avant d'inverser,
+avant d'inverser les forces,
 moins il en revenait.
 
 <!-- S35 -->
 C'est pareil pour la goutte de colorant.
 Elle ne revient jamais parfaitement,
 parce que pendant que le cylindre tourne,
-les molécules de colorant dérivent aussi un peu
+les molécules de colorant errent aussi un peu
 toutes seules, au hasard.
 
 <!-- S36 -->
-Faire tourner le cylindre en arrière
-défait l'étirement.
-Ça ne défait pas la dérive.
+Faire tourner le cylindre dans l'autre sens
+annule l'étirement.
+Ça n'annule pas l'errance des molécules.
 
 <!-- S37 -->
-Tu peux défaire tout ce qui
+Tu peux annuler tout ce qui
 est encore sous ton contrôle.
 
 <!-- S38 -->
 Dès qu'une partie de l'information
-s'échappe là où tu n'as plus la main,
+s'échappe là où tu ne peux pas la contrôler,
 cette partie est perdue pour toi.
 
 <!-- S40 -->
@@ -230,8 +230,8 @@ tel qu'il était avant.
 <!-- S42 -->
 Un seul photon, c'est à peu près
 le système le plus simple qui soit.
-Mais c'était un vrai rembobinage,
-d'une transformation dont la méthode ne savait rien.
+Mais on a vraiment inversé
+une transformation dont la méthode ne savait rien.
 
 <!-- S43 -->
 Et en novembre 2026,
@@ -271,13 +271,13 @@ puis lance la procédure.
 Si ça marche,
 certains atomes ressortent
 plus excités qu'au départ.
-Une désexcitation qui a été défaite.
+Une désexcitation qu'on a inversée.
 
 <!-- S49 -->
 Ce n'est qu'une expérience de pensée.
 Même dans leur exemple le plus optimiste,
-environ un essai sur 1 suivi
-de 23 zéros
+à peu près un seul essai,
+sur un nombre à 23 zéros,
 passerait la vérification.
 Les auteurs eux-mêmes
 qualifient ces nombres d'absurdes.
@@ -297,7 +297,7 @@ ne suffisent plus.
 Il en faut beaucoup plus,
 et les essais qui passent la vérification
 deviennent exponentiellement plus rares.
-Défaire un milliardième de seconde
+Remonter le temps d'un milliardième de seconde
 demanderait environ un million de versions.
 
 <!-- S53 -->
@@ -339,7 +339,7 @@ Et en 1998,
 une expérience du CERN appelée CPLEAR
 a testé directement le temps lui-même.
 La transformation d'un kaon en son antiparticule
-et le retour de l'antiparticule en kaon
+et celle de l'antiparticule en kaon
 ne se produisent pas tout à fait à la même fréquence.
 
 <!-- S59 -->
@@ -369,9 +369,9 @@ et, en pratique,
 le mélange ne se défait jamais.
 
 <!-- S63 -->
-Donc la direction que l'on voit dans le temps
-n'est pas inscrite dans les lois.
-Ce qui laisse la question de fond.
+Donc le sens dans lequel on voit le temps s'écouler
+n'est pas inscrit dans les lois.
+Reste une question plus profonde.
 Si les lois permettent les deux sens,
 pourquoi n'en voit-on jamais qu'un seul ?
 
@@ -399,13 +399,13 @@ et s'est changé en un peu de chaleur.
 
 <!-- S69 -->
 Pour inverser ne serait-ce que cette seconde-là,
-il faudrait tout ramener à la maison.
+il faudrait ramener tout ça à la maison.
 
 <!-- S70 -->
 Voilà ce qu'il faudrait.
 Pas une nouvelle loi de la physique.
-Juste tout.
-En arrière.
+Juste que tout
+revienne.
 
 <!-- S71 -->
 Alors, une question pour toi.

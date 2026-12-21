@@ -34,7 +34,7 @@ beyninizin kurduğu düzen.
 
 <!-- S07 -->
 Alkol bir depresandır.
-Üzüntü anlamında değil.
+Sizi depresyona sokar anlamında değil.
 Beyindeki etkinliği azaltır.
 
 <!-- S08 -->
@@ -74,21 +74,21 @@ alkollü araç kullanma sınırının
 <!-- S13 -->
 Bunların yarısında
 etkiler şaşırtıcı derecede hafifti.
-Beyinleri içkiye karşı
-çalışmayı öğrenmişti.
+Beyinleri içkinin etkisini
+dengelemeyi öğrenmişti.
 
 <!-- S14 -->
 Şimdi alkolü ortadan kaldırın.
 Frenler hâlâ zayıf.
-Gaz pedalı hâlâ sonuna kadar basılı.
+Gaz pedalı hâlâ basılı.
 Ve beyin bir gecede sıfırlanmaz.
 Bu günler sürer.
 
 <!-- S15 -->
 İşte yoksunluk budur.
-Vücuttan çıkarken zarar veren alkol değil,
-beynin kendi uyum mekanizması;
-dengeleyecek bir şey kalmadığı hâlde çalışmayı sürdürüyor.
+Sorun, alkolün çıkarken zarar vermesi değil.
+Beynin kendi uyum mekanizması,
+artık onu dengeleyen bir şey olmadan çalışmayı sürdürüyor.
 
 <!-- S16 -->
 Kabaca belli bir takvimi vardır.
@@ -104,7 +104,7 @@ Birçok kişide iş bundan öteye gitmez.
 <!-- S18 -->
 Ama bazılarında daha ileri gider.
 Nöbetler, son içkiden
-8 saat sonra bile başlayabilir
+henüz 8 saat geçmişken bile başlayabilir
 ve en sık
 ilk günün sonuna doğru görülür.
 
@@ -173,10 +173,10 @@ Bir cerrah, bu şekilde tedavi edildiğinde
 neredeyse her hastanın kaybedildiğini söyledi.
 
 <!-- S29 -->
-Diğerleri yüksek dozda afyon verdi,
-güçlü bir yatıştırıcı.
+Diğerleri güçlü bir yatıştırıcı olan
+afyonu yüksek dozda verdi.
 Sutton da şunu fark etti:
-bütün başarıyı getiren
+işe yarayan tek yöntem
 bu ikinci yöntemdi.
 
 <!-- S30 -->
@@ -243,10 +243,10 @@ alarm çalmaya başlar.
 Huzursuzluk, kaygı, perişanlık.
 Ama çalan bir alarm
 genellikle alkol yoksunluğundaki
-nöbetleri ya da deliryumu getirmez.
+nöbetlere ya da deliryuma yol açmaz.
 
 <!-- S41 -->
-Alkol çok daha geniş bir şeye etki eder.
+Alkolün etkisi çok daha geniş bir alana yayılır.
 GABA, bütün beyindeki
 sinir hücrelerinin frenidir.
 
@@ -271,12 +271,12 @@ ve bu nöbetler hayatı tehdit edebilir.
 
 <!-- S45 -->
 Eroinin de kendine özgü bir tehlikesi var.
-Sadece ters yönde işliyor.
+Sadece tam tersi.
 Bırakmak değil.
 Yeniden başlamak.
 
 <!-- S46 -->
-Cezaevinde uyuşturucu kullanan birçok kişi
+Cezaevinde, daha önce uyuşturucu kullanmış birçok kişi
 haftalarca ya da aylarca uyuşturucusuz kalır.
 
 <!-- S47 -->
@@ -292,8 +292,8 @@ Eskiden alınan doz,
 toleransı kalmamış bir bedeni vurur.
 
 <!-- S49 -->
-İki madde ve tolerans
-iki yönden de size karşı işliyor.
+İki madde var ve tolerans
+ikisinde de size farklı yoldan zarar veriyor.
 Eroinde tehlike, geri dönmek.
 Alkolde ise bırakmanın kendisi.
 
@@ -363,6 +363,6 @@ ama cevap verdiği alkol artık ortada yoktur.
 O zaman size bir soru.
 Kuru Ocak gibi kampanyalar
 insanları bu konuda daha yüksek sesle uyarmalı mı,
-yoksa bu, yardım etmeye çalıştıkları
-insanların ta kendisini mi caydırır?
+yoksa bu, tam da yardım etmeye çalıştıkları
+insanları mı caydırır?
 Yorumlarda bana yazın.

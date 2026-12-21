@@ -19,7 +19,7 @@ que no tiene nada que ver con el cansancio.
 
 <!-- S04 -->
 El alemán es famoso por sus tres géneros.
-Y sin embargo, aquí le da igual.
+Y sin embargo, aquí no le importa.
 {de} Ich war müde.
 Las mismas palabras para un hombre y una mujer.
 
@@ -27,7 +27,7 @@ Las mismas palabras para un hombre y una mujer.
 Al francés sí le importa... pero sobre todo en el papel.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Por escrito, la mujer lleva una e de más.
+Por escrito, la forma femenina lleva una e más.
 En voz alta, no se oye la diferencia.
 
 <!-- S06 -->
@@ -62,7 +62,7 @@ no tienen palabras distintas para él y ella.
 Es una muestra, no un censo.
 Pero el patrón está claro.
 Tener palabras distintas para él y ella
-no es la norma humana.
+no es lo habitual en las lenguas humanas.
 Es una costumbre de algunas lenguas.
 
 <!-- S11 -->
@@ -99,7 +99,7 @@ El inglés es una de ellas.
 <!-- S16 -->
 Tres: la concordancia.
 Otras palabras de la frase cambian para concordar.
-Es lo que le pasó al verbo checo
+Es lo que les pasó al verbo checo
 y al adjetivo checo.
 
 <!-- S17 -->
@@ -117,16 +117,16 @@ Empecemos por el inglés.
 Su gramática pregunta por el género
 en un solo sitio:
 he y she.
-A «I», «you», «we» y «they» les da igual.
-Tampoco a los adjetivos. Tampoco a los verbos.
+A «I», «you», «we» y «they» no les importa.
+A los adjetivos, tampoco. A los verbos, tampoco.
 
 <!-- S19 -->
 También hay algunos sustantivos,
 como actor y actress.
 Pero la gramática solo pregunta
-cuando hablas de una persona
+cuando hablas de una sola persona
 que no eres tú
-ni es con quien estás hablando.
+ni quien te escucha.
 
 <!-- S20 -->
 Así que, para alguien que no es ni hombre ni mujer,
@@ -136,15 +136,15 @@ Y ya la tenía.
 <!-- S21 -->
 «Someone left their umbrella.»
 Eso es el they singular.
-El Oxford English Dictionary lo remonta
-a un poema de hacia 1375.
+El Oxford English Dictionary lo documenta
+ya en un poema de hacia 1375.
 
 <!-- S22 -->
 En 2019, Merriam-Webster añadió
 un nuevo significado:
 «they» para una sola persona
 cuya identidad de género es no binaria.
-El precio es pequeño.
+El precio es mínimo.
 Se dice «they are», no «they is».
 
 <!-- S23 -->
@@ -195,7 +195,7 @@ debe cumplir esa función.
 <!-- S30 -->
 El alemán guarda el género en otro sitio:
 en los sustantivos.
-«I'm tired» no revela nada.
+En alemán, «I'm tired» no revela nada.
 «I'm a teacher», sí.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
@@ -254,10 +254,10 @@ tiene solo unos cien años.
 
 <!-- S39 -->
 Antes, un solo carácter servía para todos.
-Luego, quienes traducían libros europeos
+Luego, los escritores que traducían libros europeos
 necesitaron una forma de escribir «ella».
-Hacia 1917, al poeta Liu Bannong
-se le atribuye la solución:
+Al poeta Liu Bannong se le atribuye
+la solución, hacia 1917:
 el carácter de «él»,
 con la parte que significa «persona»
 cambiada por la parte que significa «mujer».
@@ -291,7 +291,7 @@ En checo, cuatro veces.
 <!-- S44 -->
 Y no es solo el pasado.
 Hasta «I am tired», en presente,
-necesita una terminación que marque el género.
+necesita en checo una terminación de género.
 
 <!-- S45 -->
 Entonces, ¿qué dice una persona no binaria en checo?
@@ -310,7 +310,7 @@ y a mucha gente le resulta raro.
 <!-- S46b -->
 Y hay formas de esquivarlo.
 Puedes hacer que el sujeto sea otra cosa.
-No «estaba cansada», sino «me cansó»:
+No «estaba cansada», sino «eso me cansó»:
 {cs} Unavilo mě to.
 O usar un verbo en presente,
 que no tiene género:
@@ -337,7 +337,7 @@ y cada frase que dices sobre ti
 es una pequeña decisión.
 
 <!-- S47b -->
-Y aquí hay algo que habla y que de verdad no es ni lo uno ni lo otro.
+Y hay algo que habla y de verdad no es hombre ni mujer.
 Pregúntale algo en checo a un asistente de IA.
 Cuando reconoce un error,
 tiene que elegir:
@@ -348,7 +348,7 @@ O incluso el neutro:
 Un programa no tiene género,
 pero la frase lo necesita igual.
 Y a veces, en una misma conversación,
-alterna entre las tres formas.
+el asistente alterna entre las tres formas.
 
 <!-- S47c -->
 Y también tiene que elegir una para ti.
@@ -363,7 +363,7 @@ y una respuesta llegó de la ciencia ficción.
 En 2004, Jacek Dukaj escribió una novela
 sobre seres que habían dejado atrás sus cuerpos,
 y les dio formas verbales ni masculinas ni femeninas.
-Hoy las usan algunas personas no binarias en Polonia.
+Hoy las usan algunas personas polacas no binarias.
 
 <!-- S49 -->
 El hebreo hace la pregunta
@@ -374,13 +374,13 @@ en la palabra «tú».
 Si le hablas a un hombre, «tú» es atá.
 Si le hablas a una mujer, es at.
 Y el presente también cambia.
-«You write» se dice kotev a un hombre
-y kotevet a una mujer.
-Incluso «I write» tiene dos formas.
+«Tú escribes» es kotev si hablas con un hombre
+y kotevet si hablas con una mujer.
+Incluso «yo escribo» tiene dos formas.
 
 <!-- S51 -->
 Así que en hebreo no puedes decir
-«you write» a una persona desconocida
+«tú escribes» a una persona desconocida
 sin adivinar si es un hombre
 o una mujer.
 
@@ -389,12 +389,12 @@ Eso es poco común.
 En el mismo estudio,
 solo 20
 de las 378 lenguas
-tienen género en las palabras para «yo» o «tú».
+distinguen el género en las palabras para «yo» o «tú».
 
 <!-- S53 -->
 Personas no binarias que hablan hebreo
 han propuesto toda una tercera serie de terminaciones.
-Eso no es una palabra nueva.
+Eso no es solo una palabra nueva.
 Es una columna nueva
 en cada tabla de la gramática.
 
@@ -422,13 +422,13 @@ El finés guarda una sorpresa más.
 En el habla cotidiana,
 a menudo no se usa hän para una persona.
 Se dice «se»,
-la palabra corriente para «eso».
+la palabra corriente para «ello».
 Hän es la palabra estándar,
 la que encontrarás por escrito
 y en el habla formal.
 
 <!-- S58 -->
-En checo, llamar «eso» a una persona
+En checo, hablar de una persona como «ello»
 sonaría raro, incluso ofensivo.
 En el finés hablado, es lo más normal.
 Una palabra que suena irrespetuosa
@@ -449,14 +449,14 @@ hacen que quienes las hablan piensen menos en el género?
 
 <!-- S61 -->
 El húngaro no tiene palabra para él o ella.
-Y aun así, en 2020, el Parlamento húngaro aprobó
+Aun así, en 2020, el Parlamento húngaro aprobó en votación
 que el sexo inscrito al nacer
 ya no se pueda cambiar.
 
 <!-- S62 -->
 Una lengua puede ser neutra en cuanto al género
 sin que su sociedad lo sea.
-Y una lengua llena de género
+Y una lengua con género por todas partes
 aún puede hacer sitio a algo nuevo.
 
 <!-- S63 -->
@@ -484,8 +484,8 @@ significa lo mismo
 en todas estas lenguas.
 
 <!-- S66 -->
-Pregunta por su historia.
-Algunas lenguas ponen el género en un pronombre.
+Lo pregunta por razones históricas.
+Algunas lenguas marcan el género en un pronombre.
 Otras lo reparten por cada frase.
 Otras lo guardan solo por escrito.
 Y otras nunca preguntan.

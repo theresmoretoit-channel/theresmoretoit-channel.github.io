@@ -38,7 +38,7 @@ Miksi valo on nopeampaa ontossa kaapelissa?
 ```
 Lähes jokainen lähettämäsi viesti kulkee suurimman osan matkastaan ohuen lasisäikeen sisällä, ja lasissa valon nopeus on vain kaksi kolmasosaa sen nopeudesta tyhjiössä. Nyt insinöörit ovat rakentaneet kaapelin, jonka keskellä ei ole mitään muuta kuin ilmaa, ja valon nopeus siinä on yli 99 prosenttia sen huippunopeudesta. Miksi valo siis on nopeampaa ontossa kaapelissa?
 
-Video käy läpi kaksi suosittua selitystä sille, miksi lasi hidastaa valoa, ja sen, miksi fyysikot eivät oikeasti selitä asiaa kummallakaan niistä. Sitten: miten valo pidetään ilmaputken sisällä, kun juuri lasi tavallisesti pitää sen sisällään? Mitä tekemistä saippuakuplalla on asian kanssa, miksi ilmaa täynnä oleva kuitu päätyi menettämään vähemmän valoa kuin paras koskaan valmistettu lasi, ja kuka on valmis maksamaan muutamasta millisekunnista?
+Video käy läpi kaksi suosittua selitystä sille, miksi lasi hidastaa valoa, ja sen, miksi fyysikot eivät oikeasti selitä asiaa kummallakaan niistä. Sitten: miten valo pidetään ilmaputken sisällä, kun juuri lasi tavallisesti pitää sen sisällään? Mitä tekemistä saippuakuplalla on asian kanssa, miksi ilmalla täytetyssä kuidussa hävisi lopulta vähemmän valoa kuin parhaassa koskaan valmistetussa lasissa, ja kuka on valmis maksamaan muutamasta millisekunnista?
 
 Lähteet I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 
@@ -75,7 +75,7 @@ Pourquoi la lumière va-t-elle plus vite dans un câble creux ?
 ```
 Presque chaque message que tu envoies passe l'essentiel de son trajet dans un fil de verre, et dans le verre, la lumière ne va qu'aux deux tiers de sa vitesse dans le vide. Aujourd'hui, des ingénieurs ont construit un câble qui n'a rien au milieu, juste de l'air, et la lumière y file à plus de 99 % de sa vitesse maximale. Alors pourquoi la lumière va-t-elle plus vite dans un câble creux ?
 
-Cette vidéo passe en revue les deux explications populaires du ralentissement de la lumière dans le verre, et pourquoi aucune des deux n'est la façon dont les physiciens l'expliquent vraiment. Ensuite : comment garder la lumière dans un tube d'air, alors que c'est justement le verre qui la retient d'habitude ? Qu'est-ce qu'une bulle de savon vient faire là-dedans, pourquoi une fibre remplie d'air a-t-elle fini par perdre moins de lumière que le meilleur verre jamais fabriqué, et qui est prêt à payer pour quelques millisecondes ?
+Cette vidéo passe en revue les deux explications populaires du ralentissement de la lumière dans le verre, et montre pourquoi les physiciens n'utilisent en réalité ni l'une ni l'autre. Ensuite : comment garder la lumière dans un tube d'air, alors que c'est justement le verre qui la retient d'habitude ? Qu'est-ce qu'une bulle de savon vient faire là-dedans, pourquoi une fibre remplie d'air a-t-elle fini par perdre moins de lumière que le meilleur verre jamais fabriqué, et qui est prêt à payer pour quelques millisecondes ?
 
 Sources : I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 
@@ -112,7 +112,7 @@ Kenapa cahaya lebih cepat di dalam kabel berongga?
 ```
 Hampir setiap pesan yang kamu kirim menghabiskan sebagian besar perjalanannya di dalam seutas benang kaca, dan di dalam kaca, kecepatan cahaya hanya dua pertiga dari kecepatannya di ruang hampa. Kini para insinyur membuat kabel yang bagian tengahnya hanya berisi udara, dan cahaya melaju di dalamnya dengan lebih dari 99 persen kecepatan tertingginya. Jadi, kenapa cahaya lebih cepat di dalam kabel berongga?
 
-Video ini membahas dua gambaran populer tentang kenapa kaca memperlambat cahaya, dan kenapa fisikawan sebenarnya tidak menjelaskannya dengan cara mana pun dari keduanya. Lalu: bagaimana menahan cahaya di dalam tabung berisi udara, padahal justru kacalah yang biasanya menahannya di dalam? Apa hubungannya dengan gelembung sabun, kenapa serat yang berisi udara akhirnya kehilangan lebih sedikit cahaya daripada kaca terbaik yang pernah dibuat, dan siapa yang mau membayar demi beberapa milidetik?
+Video ini membahas dua gambaran populer tentang kenapa kaca memperlambat cahaya, dan kenapa fisikawan sebenarnya tidak memakai satu pun dari keduanya. Lalu: bagaimana menahan cahaya di dalam tabung berisi udara, padahal justru kacalah yang biasanya menahannya di dalam? Apa hubungannya dengan gelembung sabun, kenapa serat yang berisi udara akhirnya kehilangan lebih sedikit cahaya daripada kaca terbaik yang pernah dibuat, dan siapa yang mau membayar demi beberapa milidetik?
 
 Sumber: I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 
@@ -149,7 +149,7 @@ Perché la luce è più veloce in un cavo vuoto?
 ```
 Quasi ogni messaggio che mandi passa gran parte del suo viaggio dentro un filo di vetro, e nel vetro la luce va solo a due terzi della sua velocità nel vuoto. Ora alcuni ingegneri hanno costruito un cavo che al centro non ha niente, solo aria, e la luce ci corre dentro a più del 99% della sua velocità massima. Allora perché la luce è più veloce in un cavo vuoto?
 
-Questo video esamina le due spiegazioni popolari del perché il vetro rallenta la luce, e perché nessuna delle due è il modo in cui i fisici lo spiegano davvero. Poi: come si tiene la luce dentro un tubo d'aria, se di solito è proprio il vetro a trattenerla? Che cosa c'entra una bolla di sapone, perché una fibra piena d'aria è arrivata a perdere meno luce del miglior vetro mai prodotto, e chi è disposto a pagare per qualche millisecondo?
+Questo video esamina le due spiegazioni popolari del perché il vetro rallenta la luce, e mostra perché in realtà i fisici non usano nessuna delle due. Poi: come si tiene la luce dentro un tubo d'aria, se di solito è proprio il vetro a trattenerla? Che cosa c'entra una bolla di sapone, perché una fibra piena d'aria è arrivata a perdere meno luce del miglior vetro mai prodotto, e chi è disposto a pagare per qualche millisecondo?
 
 Fonti: I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 
@@ -260,7 +260,7 @@ Por que a luz é mais rápida num cabo oco?
 ```
 Quase toda mensagem que você envia passa a maior parte da viagem dentro de um fio de vidro, e, no vidro, a luz anda a só dois terços da sua velocidade no vácuo. Agora, engenheiros construíram um cabo que não tem nada no meio, só ar, e a luz corre por ele a mais de 99% da sua velocidade máxima. Então, por que a luz é mais rápida num cabo oco?
 
-Este vídeo examina as duas explicações populares para o vidro desacelerar a luz, e por que nenhuma delas é como os físicos explicam isso de verdade. Depois: como manter a luz dentro de um tubo de ar, se é justamente o vidro que normalmente a segura lá dentro? O que uma bolha de sabão tem a ver com isso, por que uma fibra cheia de ar acabou perdendo menos luz que o melhor vidro já fabricado, e quem está disposto a pagar por alguns milissegundos?
+Este vídeo examina as duas explicações populares para o vidro desacelerar a luz, e mostra por que, na verdade, os físicos não usam nenhuma delas. Depois: como manter a luz dentro de um tubo de ar, se é justamente o vidro que normalmente a segura lá dentro? O que uma bolha de sabão tem a ver com isso, por que uma fibra cheia de ar acabou perdendo menos luz que o melhor vidro já fabricado, e quem está disposto a pagar por alguns milissegundos?
 
 Fontes: I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 
@@ -332,7 +332,7 @@ Lisans: creativecommons.org/licenses/by-sa/3.0
 ```
 
 ```
-Майже кожне повідомлення, яке ти надсилаєш, проводить більшу частину свого шляху всередині скляної нитки, а в склі світло має лише дві третини своєї швидкості у вакуумі. А тепер інженери створили кабель, у якого посередині немає нічого, крім повітря, і світло мчить ним зі швидкістю понад 99 відсотків від своєї максимальної. То чому світло швидше в порожнистому кабелі?
+Майже кожне повідомлення, яке ти надсилаєш, долає більшу частину свого шляху всередині скляної нитки, а в склі світло має лише дві третини своєї швидкості у вакуумі. А тепер інженери створили кабель, у якого посередині немає нічого, крім повітря, і світло мчить ним зі швидкістю понад 99 відсотків від своєї максимальної. То чому світло швидше в порожнистому кабелі?
 
 Це відео розбирає два популярні уявлення про те, чому скло сповільнює світло, і чому фізики насправді не пояснюють це жодним із них. Далі: як утримати світло в трубці з повітрям, коли саме скло зазвичай і тримає його всередині? До чого тут мильна бульбашка, чому волокно, наповнене повітрям, зрештою стало втрачати менше світла, ніж найкраще скло, яке будь-коли виготовляли, і хто готовий платити за кілька мілісекунд?
 
@@ -369,7 +369,7 @@ Tại sao ánh sáng lại nhanh hơn trong sợi cáp rỗng?
 ```
 
 ```
-Gần như mọi tin nhắn bạn gửi đi đều dành phần lớn hành trình bên trong một sợi thủy tinh, mà trong thủy tinh, ánh sáng chỉ đi với hai phần ba tốc độ của nó trong chân không. Giờ đây, các kỹ sư đã tạo ra một sợi cáp mà ở giữa chẳng có gì ngoài không khí, và ánh sáng chạy qua đó với hơn 99% tốc độ tối đa của nó. Vậy tại sao ánh sáng lại nhanh hơn trong một sợi cáp rỗng?
+Gần như mọi tin nhắn bạn gửi đều đi phần lớn hành trình bên trong một sợi thủy tinh, mà trong thủy tinh, ánh sáng chỉ đi với hai phần ba tốc độ của nó trong chân không. Giờ đây, các kỹ sư đã tạo ra một sợi cáp mà ở giữa chẳng có gì ngoài không khí, và ánh sáng chạy qua đó với hơn 99% tốc độ tối đa của nó. Vậy tại sao ánh sáng lại nhanh hơn trong một sợi cáp rỗng?
 
 Video này xem xét hai cách hình dung phổ biến về lý do thủy tinh làm ánh sáng chậm lại, và vì sao các nhà vật lý thực ra không giải thích theo cách nào trong hai cách đó. Rồi: làm sao giữ ánh sáng bên trong một ống chứa không khí, khi chính thủy tinh mới là thứ thường giữ nó ở bên trong? Bong bóng xà phòng thì liên quan gì, vì sao một sợi quang chứa đầy không khí rốt cuộc lại mất ít ánh sáng hơn cả loại thủy tinh tốt nhất từng được chế tạo, và ai sẵn sàng trả tiền cho vài mili giây?
 
@@ -445,7 +445,7 @@ Licence: creativecommons.org/licenses/by-sa/3.0
 ```
 Casi todos los mensajes que envías pasan la mayor parte de su viaje dentro de un hilo de vidrio, y en el vidrio la luz va solo a dos tercios de su velocidad en el vacío. Ahora unos ingenieros han construido un cable que no tiene nada en el centro salvo aire, y la luz lo recorre a más del 99 % de su velocidad máxima. Entonces, ¿por qué la luz es más rápida en un cable hueco?
 
-Este vídeo repasa las dos explicaciones populares de por qué el vidrio frena la luz, y por qué ninguna de las dos es como los físicos lo explican de verdad. Después: ¿cómo mantienes la luz dentro de un tubo de aire, si precisamente el vidrio es lo que normalmente la retiene? ¿Qué tiene que ver una pompa de jabón con todo esto, por qué una fibra llena de aire acabó perdiendo menos luz que el mejor vidrio jamás fabricado, y quién está dispuesto a pagar por unos pocos milisegundos?
+Este vídeo repasa las dos explicaciones populares de por qué el vidrio frena la luz, y muestra por qué los físicos en realidad no usan ninguna de las dos. Después: ¿cómo mantienes la luz dentro de un tubo de aire, si precisamente el vidrio es lo que normalmente la retiene? ¿Qué tiene que ver una pompa de jabón con todo esto, por qué una fibra llena de aire acabó perdiendo menos luz que el mejor vidrio jamás fabricado, y quién está dispuesto a pagar por unos pocos milisegundos?
 
 Fuentes: I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 
@@ -482,7 +482,7 @@ Varför är ljuset snabbare i en ihålig kabel?
 ```
 Nästan varje meddelande du skickar tillbringar större delen av sin resa inuti en tråd av glas, och i glas färdas ljuset med bara två tredjedelar av sin hastighet i vakuum. Nu har ingenjörer byggt en kabel med ingenting annat än luft i mitten, och ljuset färdas genom den i mer än 99 procent av sin högsta hastighet. Så varför är ljuset snabbare i en ihålig kabel?
 
-Den här videon går igenom de två populära bilderna av varför glas bromsar ljuset, och varför fysiker faktiskt inte förklarar det med någon av dem. Sedan: hur håller man kvar ljuset i ett rör fullt av luft, när det är just glaset som normalt håller det inne? Vad har en såpbubbla med saken att göra, hur kom det sig att en fiber full av luft till slut förlorade mindre ljus än det bästa glas som någonsin tillverkats, och vem är beredd att betala för några millisekunder?
+Den här videon går igenom de två populära förklaringarna till varför glas bromsar ljuset, och varför fysiker i själva verket inte använder någon av dem. Sedan: hur håller man kvar ljuset i ett rör fullt av luft, när det är just glaset som normalt håller det inne? Vad har en såpbubbla med saken att göra, hur kom det sig att en fiber full av luft till slut förlorade mindre ljus än det bästa glas som någonsin tillverkats, och vem är beredd att betala för några millisekunder?
 
 Källor: I. H. Malitson, JOSA (1965); R. F. Cregan et al., Science (1999); P. St. J. Russell, Science (2003); F. Poletti, Optics Express (2014); Petrovich et al., Nature Photonics (2025); Hong et al., Microsoft, ECOC (2025); M. Mansuripur, Optics & Photonics News (1998); V. Cooray et al., arXiv (2024); Corning SMF-28e+ product information (2014); Nobel Foundation, Physics 2009; IEEE Milestone, first low-loss optical fibre (1970); Microsoft, acquisition of Lumenisity (2022); Azure Networking Blog (2025); The Register (2013).
 

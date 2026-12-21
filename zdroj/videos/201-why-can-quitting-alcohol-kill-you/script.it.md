@@ -2,7 +2,7 @@
 Ogni gennaio, tante persone
 smettono di bere per un mese.
 E nella pagina delle regole del Dry January
-c'è una frase che quasi tutti saltano.
+c'è una frase che la maggior parte salta.
 
 <!-- S02 -->
 Le persone con una dipendenza
@@ -24,7 +24,7 @@ ma di per sé raramente uccide.
 
 <!-- S05 -->
 Allora perché smettere di bere può uccidere,
-quando smettere con l'eroina raramente lo fa?
+quando smettere con l'eroina raramente uccide?
 
 <!-- S06 -->
 La risposta breve:
@@ -34,7 +34,7 @@ mentre l'alcol c'era.
 
 <!-- S07 -->
 L'alcol è un depressore.
-Non nel senso della tristezza.
+Non nel senso che vi rende tristi.
 Riduce l'attività del cervello.
 
 <!-- S08 -->
@@ -138,20 +138,20 @@ quando smette o riduce il bere.
 Solo da tre a cinque su cento di loro
 arrivano al delirium tremens.
 Può uccidere.
-Le cure moderne l'hanno reso
+Le cure moderne hanno reso la morte
 molto meno probabile.
 
 <!-- S24 -->
 E può peggiorare ogni volta.
-Chi è passato
-per molte astinenze
+Chi ha già avuto
+molte crisi d'astinenza
 tende ad averne di più gravi.
-Negli animali, l'astinenza ripetuta
-peggiora chiaramente quella successiva.
+Negli animali, le crisi ripetute
+peggiorano chiaramente quella successiva.
 
 <!-- S25 -->
-Per molto tempo, i medici non capirono
-che cosa la scatenasse.
+Per molto tempo, i medici si sbagliarono
+su che cosa la scatenasse.
 
 <!-- S26 -->
 Nel 1813, un medico inglese
@@ -177,13 +177,13 @@ Altri davano grandi dosi di oppio,
 un potente sedativo.
 E Sutton notò
 che questo secondo approccio
-otteneva tutto il successo.
+era l'unico che funzionava.
 
 <!-- S30 -->
 Aveva trovato una cura che funzionava.
 Ma pensava che la causa
 fosse il bere in sé.
-Liquori scadenti, portati dai contrabbandieri.
+Liquori a buon mercato, portati dai contrabbandieri.
 
 <!-- S31 -->
 La prova che a scatenarla è lo smettere
@@ -222,7 +222,7 @@ Ma di per sé raramente uccide.
 
 <!-- S37 -->
 Allora dov'è la differenza?
-Sta in quale parte del cervello
+Dipende da quale parte del cervello
 la droga teneva a bada.
 
 <!-- S38 -->
@@ -233,8 +233,8 @@ Un centro d'allarme,
 che funziona con la noradrenalina.
 
 <!-- S39 -->
-L'eroina abbassa quell'allarme.
-Le cellule alzano il proprio volume
+L'eroina abbassa il volume di quell'allarme.
+Le cellule lo rialzano da sole
 per compensare.
 Togliete l'eroina,
 e l'allarme scatta.
@@ -271,7 +271,7 @@ che possono mettere a rischio la vita.
 
 <!-- S45 -->
 L'eroina ha il suo pericolo.
-Solo che va nella direzione opposta.
+Solo che qui è al contrario.
 Non è smettere.
 È ricominciare.
 
@@ -288,7 +288,7 @@ di morire di overdose
 rispetto agli altri abitanti dello Stato.
 
 <!-- S48 -->
-La vecchia dose colpisce un corpo
+La stessa dose di prima colpisce un corpo
 che ha perso la tolleranza.
 
 <!-- S49 -->
@@ -315,7 +315,7 @@ contro l'astinenza, perfino tramite flebo.
 <!-- S52 -->
 Oggi non è più raccomandato.
 Ma la logica non era assurda.
-Rimetteva al suo posto il freno mancante.
+L'alcol rimetteva al suo posto il freno mancante.
 
 <!-- S53 -->
 La cura standard di oggi
@@ -332,7 +332,7 @@ Riduce le convulsioni e i casi di delirium tremens.
 <!-- S55 -->
 Ecco cosa vuol dire in pratica.
 Se bevete molto ogni giorno
-e vi vengono tremori, sudori o state male
+e tremate, sudate o state male
 quando non bevete,
 non smettete all'improvviso da soli.
 
@@ -350,8 +350,8 @@ e smettere può uccidervi.
 <!-- S58 -->
 L'avvertenza non sta dicendo
 che l'alcol vi fa bene.
-Sta dicendo quanto il cervello è bravo
-ad adattarsi.
+Sta dicendo quanto bene il cervello
+sa adattarsi.
 
 <!-- S59 -->
 Toglietelo all'improvviso,

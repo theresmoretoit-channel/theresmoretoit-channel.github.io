@@ -271,7 +271,7 @@ yang bisa mengancam nyawa.
 
 <!-- S45 -->
 Heroin punya bahayanya sendiri.
-Hanya saja arahnya terbalik.
+Hanya saja kebalikannya.
 Bukan saat berhenti.
 Tapi saat mulai lagi.
 

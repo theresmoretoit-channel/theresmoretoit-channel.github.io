@@ -27,7 +27,7 @@ Erkek de kadın da aynı kelimeleri kullanır.
 Fransızca umursar... ama çoğunlukla kâğıt üzerinde.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Yazıda kadın fazladan bir e alır.
+Yazıda dişil biçim fazladan bir e alır.
 Sesli söyleyince farkı duyamazsın.
 
 <!-- S06 -->
@@ -52,17 +52,17 @@ yalnızca bu ikisini sunuyor.
 
 <!-- S09 -->
 Peki asıl sıra dışı olan hangi diller?
-Büyük bir araştırma şunlara baktı:
-378 dil,
-dünyanın dört bir yanından.
+Büyük bir araştırma
+dünyanın dört bir yanından
+378 dili inceledi.
 Üçte ikisinde
 erkek ve kadın için ayrı zamir yok.
 
 <!-- S10 -->
-Bu bir örneklem, nüfus sayımı değil.
+Bu bir örneklem, tam sayım değil.
 Ama örüntü açık.
 Erkek ve kadın için ayrı zamir
-insan dillerinin varsayılanı değil.
+insan dillerinin genel kuralı değil.
 Bu sadece bazı dillerin bir alışkanlığı.
 
 <!-- S11 -->
@@ -184,18 +184,18 @@ Ann Fisher'ın 1745 tarihli dilbilgisi kitabı,
 bunu açıkça yazan ilk kitap
 olarak sık sık anılır.
 1850'de bir parlamento yasası,
-İngiliz hukukunda erkekleri anlatan
-kelimelerin kadınları da kapsadığını söyledi.
+Britanya hukukunda erkekleri anlatan
+kelimelerin kadınları da kapsadığını hükme bağladı.
 
 <!-- S29 -->
-Yani tekil “they”, yüzyıllarca daha eski;
-bu işi “he”nin görmesi gerektiğini
-söyleyen kuraldan.
+Yani tekil “they”, bu işi “he”nin
+görmesi gerektiğini söyleyen kuraldan
+birkaç yüzyıl daha eski.
 
 <!-- S30 -->
 Almanca cinsiyeti başka bir yerde tutar:
 isimlerde.
-“I'm tired” hiçbir şey ele vermez.
+Almancada “I'm tired” hiçbir şey ele vermez.
 “I'm a teacher” ise verir.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
@@ -256,8 +256,8 @@ sadece yüz yıl kadar önce ortaya çıktı.
 Ondan önce tek bir karakter herkes içindi.
 Sonra Avrupa kitaplarını çeviren yazarlar
 “she”yi yazmanın bir yoluna ihtiyaç duydu.
-1917 civarında şair Liu Bannong'a
-şu çözüm atfedilir:
+1917 civarında bulunan çözüm
+şair Liu Bannong'a atfedilir:
 “he” karakteri,
 ama “insan” anlamına gelen parçası
 “kadın” anlamına gelen parçayla değiştirilmiş.
@@ -282,8 +282,8 @@ Bütün cümleye yayılır.
 <!-- S43 -->
 “Yesterday I was tired,
 so I went home early and made dinner.”
-İngilizcede hiç cinsiyet yok.
-Çekçede dört kez.
+İngilizcesinde cinsiyet hiç geçmiyor.
+Çekçesinde ise dört kez.
 {cs} Včera jsem byla unavená,
 {cs} tak jsem šla dřív domů
 {cs} a uvařila jsem si večeři.
@@ -291,7 +291,7 @@ so I went home early and made dinner.”
 <!-- S44 -->
 Ve mesele yalnızca geçmiş zaman da değil.
 Şu an “yorgunum” demek bile
-cinsiyet belirten bir ek ister.
+Çekçede cinsiyet belirten bir ek ister.
 
 <!-- S45 -->
 Peki Çekçe konuşan non-binary biri ne der?
@@ -312,7 +312,7 @@ Bundan kaçmanın yolları da var.
 Cümlenin öznesini değiştirebilirsin.
 “Yorgundum” değil, “beni yordu”:
 {cs} Unavilo mě to.
-Ya da şimdiki zamanda bir fiil,
+Ya da şimdiki zamanda bir fiil kullanabilirsin,
 çünkü onun cinsiyeti yok:
 {cs} Potřebuju se vyspat.
 “Uyumam lazım.”
@@ -346,9 +346,9 @@ seçmek zorunda:
 Hatta nötr biçimi bile:
 {cs} Spletlo jsem se.
 Bir programın cinsiyeti yoktur,
-ama cümle yine de birini ister.
+ama cümle yine de bir cinsiyet ister.
 Ve bazen aynı sohbet içinde
-üçü arasında gidip gelir.
+asistan üçü arasında gidip gelir.
 
 <!-- S47c -->
 Senin için de birini seçmek zorunda.
@@ -374,13 +374,13 @@ Bazı non-binary Polonyalılar bugün bunları kullanıyor.
 Erkeğe hitap ederken “sen” atá olur.
 Kadına hitap ederken ise at.
 Şimdiki zaman da değişir.
-“You write” bir erkeğe kotev,
-bir kadına kotevet.
-“I write”ın bile iki biçimi var.
+“Yazıyorsun” bir erkeğe söylenince kotev,
+bir kadına söylenince kotevet olur.
+“Yazıyorum”un bile iki biçimi var.
 
 <!-- S51 -->
 Yani İbranicede bir yabancıya
-“you write” diyemezsin;
+“yazıyorsun” diyemezsin;
 önce erkek mi kadın mı olduğunu
 tahmin etmen gerekir.
 
@@ -389,11 +389,11 @@ Bu nadirdir.
 Aynı araştırmada
 378 dilden
 yalnızca 20'sinde
-“ben” ya da “sen” kelimelerinde cinsiyet var.
+“ben” ya da “sen” kelimelerinde cinsiyet ayrımı var.
 
 <!-- S53 -->
 İbranice konuşan non-binary kişiler
-koca bir üçüncü ek takımı önerdi.
+eksiksiz bir üçüncü ek takımı önerdi.
 Bu tek bir yeni kelime değil.
 Bu, dilbilgisindeki her tabloda
 yeni bir sütun demek.
@@ -412,7 +412,7 @@ hem de “she is a doctor” demek.
 Cümle hangisi olduğunu söylemez.
 
 <!-- S56 -->
-Ne yeni bir zamir ne bir reform,
+Ne yeni bir zamir gerekiyor ne bir reform,
 ne de özel bir ek.
 Non-binary biri için
 dilbilgisi bir seçim dayatmıyor.
@@ -421,14 +421,14 @@ dilbilgisi bir seçim dayatmıyor.
 Fincenin bir sürprizi daha var.
 Günlük konuşmada
 Finler bir insandan çoğu zaman hän diye söz etmez.
-“Se” derler,
-İngilizcedeki “it”in karşılığı olan sıradan kelime.
+“Se” derler;
+bu, İngilizcedeki “it”in sıradan karşılığıdır.
 Hän standart kelimedir,
 yazıda karşına çıkan
 ve resmî konuşmada kullanılan.
 
 <!-- S58 -->
-Çekçede bir insandan “it” karşılığıyla söz etmek
+Çekçede birinden “it”in karşılığı olan zamirle söz etmek
 tuhaf, hatta aşağılayıcı gelirdi.
 Konuşulan Fincede ise bu gayet normal.
 Bir dilde kulağa saygısız gelen
@@ -451,12 +451,12 @@ cinsiyeti daha az düşünmesini mi sağlıyor?
 Macarcada erkek ve kadın için ayrı zamir yok.
 Yine de 2020'de Macaristan parlamentosu
 doğumda kayda geçen cinsiyetin
-artık değiştirilemeyeceğine oy verdi.
+artık değiştirilememesi yönünde oy kullandı.
 
 <!-- S62 -->
 Bir dil cinsiyet açısından nötr olabilir,
 toplumu öyle olmasa bile.
-Cinsiyetle dolu bir dil de
+Cinsiyetin her adımda karşına çıktığı bir dil de
 yeni bir şeye yer açabilir.
 
 <!-- S63 -->
@@ -484,7 +484,7 @@ aynı anlama gelir,
 bu dillerin her birinde.
 
 <!-- S66 -->
-Tarih yüzünden sorar.
+Bunu tarihsel nedenlerle sorar.
 Bazı diller cinsiyeti tek bir zamire koyar.
 Bazıları her cümleye yayar.
 Bazıları yalnızca yazıda tutar.

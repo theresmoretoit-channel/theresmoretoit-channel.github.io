@@ -1,12 +1,12 @@
 <!-- S01 -->
-Erga um copo em boa parte da Europa,
-e a palavra que você diz significa saúde.
+Quando você ergue um copo em boa parte da Europa,
+a palavra que você diz significa saúde.
 Salud. Santé. Sláinte.
 
 <!-- S02 -->
 E a bebida nesse copo
 é classificada como carcinogênica para humanos.
-No mesmo grupo que a fumaça do cigarro.
+No mesmo grupo que a fumaça do tabaco.
 
 <!-- S03 -->
 Parece uma ironia moderna.
@@ -25,7 +25,7 @@ Os gregos misturavam o vinho com água,
 em grandes tigelas chamadas crateras.
 E o deus diz:
 para as pessoas sensatas,
-eu misturo só 3 tigelas.
+eu preparo só 3 tigelas de vinho.
 
 <!-- S06 -->
 A primeira tigela é para a saúde.
@@ -46,7 +46,7 @@ E a décima, da loucura.
 
 <!-- S09 -->
 Repare onde está a saúde.
-É logo a primeira tigela.
+Está logo na primeira tigela.
 Tudo o que vem depois é ladeira abaixo.
 
 <!-- S10 -->
@@ -55,8 +55,8 @@ Ele fazia piada com brigas,
 hematomas e processos na justiça.
 
 <!-- S11 -->
-Mas o formato do problema
-já estava ali.
+Mas o padrão
+já era visível.
 A saúde é o que você deseja logo de cara.
 O problema vem com tudo o que vem depois.
 
@@ -71,7 +71,7 @@ nem começou com a bebida.
 
 <!-- S14 -->
 Na Ilíada, Odisseu enche uma taça
-e bebe a Aquiles.
+e faz um brinde a Aquiles.
 Mas o que ele diz é simplesmente:
 salve, Aquiles.
 Um cumprimento.
@@ -79,7 +79,7 @@ Um cumprimento.
 <!-- S15 -->
 No inglês antigo, um cumprimento comum
 era wes hāl.
-Tenha saúde. Seja inteiro.
+Tenha saúde. Esteja são e salvo.
 
 <!-- S16 -->
 Em Beowulf, é assim que o herói
@@ -103,7 +103,7 @@ Beba, e tenha saúde.
 <!-- S19 -->
 E o autor acrescenta
 que o costume ainda é mantido
-na Grã-Bretanha em sua época.
+na Grã-Bretanha da época dele.
 
 <!-- S20 -->
 É lenda, não história.
@@ -113,7 +113,7 @@ diz a crônica,
 Satanás entrou em seu coração.
 
 <!-- S21 -->
-Mas a saudação ficou presa ao copo.
+Mas a saudação não largou mais o copo.
 Wes hāl virou wassail.
 Um desejo de saúde,
 dito com uma bebida na mão.
@@ -121,7 +121,7 @@ dito com uma bebida na mão.
 <!-- S22 -->
 E, no fim da Idade Média,
 uma bebida nova e mais forte
-passou a ser feita como remédio.
+já era feita como remédio.
 
 <!-- S23 -->
 Os destiladores chamavam seu produto mais forte
@@ -130,8 +130,8 @@ de aqua vitae.
 
 <!-- S24 -->
 O nome continua na prateleira.
-Whisky vem do gaélico
-para água da vida.
+Whisky vem de uma expressão gaélica
+que significa água da vida.
 E também o francês eau-de-vie,
 a polonesa okowita
 e o aquavit escandinavo.
@@ -147,15 +147,15 @@ e trazer de volta a juventude perdida.
 Outro texto da mesma tradição
 fez uma promessa mais ousada.
 Use-a do jeito certo, dizia,
-e você não vai morrer de nada
-além de causas naturais.
+e você só vai morrer
+de causas naturais.
 
 <!-- S27 -->
 E os médicos da época
 consideravam o vinho
 a bebida mais saudável que existia.
 Um médico italiano
-chamou a água de a mais vil das bebidas,
+disse que a água era a mais vil das bebidas,
 porque até os animais a bebem.
 
 <!-- S28 -->
@@ -195,7 +195,7 @@ de tanto entornar a saúde dos outros,
 engoliram a própria saúde.
 
 <!-- S34 -->
-Brinde à saúde de gente demais,
+Beba à saúde de gente demais,
 e você perde a sua.
 
 <!-- S35 -->
@@ -211,10 +211,10 @@ E eles tiveram a chance
 de transformar a objeção em lei.
 
 <!-- S37 -->
-Em 1639, o Tribunal Geral
+Em 1639, o General Court
 da colônia da Baía de Massachusetts
 examinou o hábito
-de beber uns à saúde dos outros.
+de brindar uns aos outros.
 
 <!-- S38 -->
 Chamou-o de mera cerimônia inútil,
@@ -223,7 +223,7 @@ de beber saúdes.
 
 <!-- S39 -->
 Então foi proibido.
-Ninguém podia beber à saúde de ninguém.
+Ninguém podia brindar a ninguém.
 A multa era de 12 pence.
 Os recém-chegados tinham uma semana de tolerância
 para aprender a regra.
@@ -255,9 +255,9 @@ Tanto pode o costume.
 
 <!-- S45 -->
 6 anos depois, em 1645,
-o tribunal voltou atrás.
-A ordem contra beber
-uns à saúde dos outros
+o General Court voltou atrás.
+A ordem que proibia brindar
+uns aos outros
 fica por meio desta revogada.
 
 <!-- S46 -->
@@ -272,7 +272,7 @@ Basta ser um hábito.
 
 <!-- S48 -->
 Mas Prynne e Winthrop
-tinham um limite.
+esbarravam em um limite.
 Eles viam o que a embriaguez fazia.
 O que não conseguiam medir
 era o que o álcool fazia
@@ -299,8 +299,8 @@ a 7 tipos de câncer.
 Boca. Garganta. Laringe.
 Esôfago. Fígado.
 Cólon e reto. E mama.
-Como ele faz isso
-está no nosso vídeo
+A gente explica como isso acontece
+no nosso vídeo
 sobre o que o seu corpo faz com o álcool.
 
 <!-- S53 -->
@@ -309,12 +309,12 @@ e muita gente entende errado.
 
 <!-- S54 -->
 Ele não diz o quão perigosa uma coisa é.
-Diz o quanto temos certeza
+Diz quanta certeza temos
 de que ela causa câncer.
 
 <!-- S55 -->
-É por isso que o álcool divide o grupo
-com a fumaça do cigarro,
+É por isso que o álcool está no mesmo grupo
+que a fumaça do tabaco,
 a carne processada
 e a radiação solar.
 
@@ -335,18 +335,18 @@ São umas 46 por hora.
 
 <!-- S58 -->
 Mas e aquela taça por dia
-que deveria ser
+que diziam ser
 boa para o coração?
 
 <!-- S59 -->
-Durante décadas, estudos notaram
+Durante décadas, estudos mostraram
 que quem bebia com moderação
 tendia a viver um pouco mais
 do que quem não bebia nada.
 
 <!-- S60 -->
-Uma grande pegadinha estava em quem contava
-como não bebedor.
+Um grande problema era quem entrava
+no grupo dos que não bebiam.
 Muitos tinham parado
 porque já estavam doentes.
 
@@ -354,8 +354,8 @@ porque já estavam doentes.
 Em 2023, uma revisão
 de 107 estudos,
 com quase 5 milhões de pessoas,
-fez ajustes para ex-bebedores
-e para outras falhas dos estudos.
+ajustou os resultados considerando ex-bebedores
+e outras falhas dos estudos.
 O benefício de beber pouco
 deixou de ser claro.
 
@@ -363,7 +363,7 @@ deixou de ser claro.
 Algumas grandes análises
 ainda encontram um pequeno benefício geral
 para pessoas com mais de 40 anos,
-principalmente pelo coração.
+principalmente pelos efeitos no coração.
 Essa discussão não acabou.
 Mas é uma discussão à parte.
 A ligação com o câncer não faz parte dela.
@@ -400,7 +400,7 @@ E continuamos erguendo nossos copos.
 Talvez porque um brinde
 nunca foi, de fato, uma afirmação médica.
 Em muitas línguas,
-a palavra que se diz sobre uma bebida
+a palavra que se diz com a bebida na mão
 é a mesma que se diz
 quando alguém espirra.
 

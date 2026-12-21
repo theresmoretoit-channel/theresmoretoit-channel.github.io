@@ -18,7 +18,7 @@ pitäisi välttää juomisen äkillistä vähentämistä.
 
 <!-- S04 -->
 Eli myrkyn lopettaminen voi tappaa?
-Eikä se päde jokaiseen huumeeseen.
+Eikä se päde jokaiseen päihteeseen.
 Heroiinin lopettaminen on kurjaa,
 mutta yksinään se tappaa harvoin.
 
@@ -34,12 +34,12 @@ sillä aikaa, kun alkoholia oli elimistössä.
 
 <!-- S07 -->
 Alkoholi on lamaava aine.
-Ei masentavassa mielessä.
+Ei siinä mielessä, että se masentaisi.
 Se vaimentaa aivojen toimintaa.
 
 <!-- S08 -->
-Se voimistaa GABA:n vaikutusta,
-aivojen tärkeimmän jarrun,
+Se voimistaa GABA:n eli
+aivojen tärkeimmän jarrun vaikutusta
 ja vaimentaa glutamaattia,
 aivojen tärkeintä kaasupoljinta.
 
@@ -53,7 +53,7 @@ päivästä toiseen, aivot panevat vastaan.
 Ne höllentävät omia jarrujaan.
 Jarrureseptorit muuttuvat
 ja reagoivat heikommin.
-Ja ne painavat kaasupoljinta
+Ja aivot painavat kaasupoljinta
 lisäämällä glutamaattireseptoreita.
 
 <!-- S11 -->
@@ -169,15 +169,15 @@ Nimi jäi käyttöön.
 Jotkut lääkärit hoitivat sitä
 aivojen tulehduksena.
 He iskivät potilailta suonta ja antoivat ulostuslääkkeitä.
-Eräs kirurgi sanoi, että niin hoidettuina
+Eräs kirurgi sanoi, että niin hoidettuna
 lähes jokainen potilas menehtyi.
 
 <!-- S29 -->
 Toiset antoivat suuria annoksia oopiumia,
 voimakasta rauhoittavaa ainetta.
 Ja Sutton huomasi,
-että kaikki onnistumiset tulivat
-tällä toisella hoitotavalla.
+että tämä toinen hoitotapa
+oli ainoa, joka tehosi.
 
 <!-- S30 -->
 Hän oli löytänyt toimivan hoidon.
@@ -213,7 +213,7 @@ kysymyksen toiseen puoliskoon.
 Myös heroiini muuttaa aivoja.
 Jos käytät sitä joka päivä,
 aivot sopeutuvat siihen.
-Jos lopetat, tulee vieroitus.
+Jos lopetat, tulee vieroitusoireita.
 
 <!-- S36 -->
 Se on kamalaa. Ahdistusta, hikoilua,
@@ -223,10 +223,10 @@ Mutta yksinään se tappaa harvoin.
 <!-- S37 -->
 Missä siis on ero?
 Kyse on siitä, mitä aivojen osaa
-huume piti vaimennettuna.
+päihde piti vaimennettuna.
 
 <!-- S38 -->
-Suuri osa heroiinivieroituksesta
+Suuri osa heroiinin vieroitusoireista
 on peräisin pienestä solurykelmästä
 aivorungossa.
 Kyse on hälytyskeskuksesta,
@@ -242,8 +242,8 @@ hälytys laukeaa.
 <!-- S40 -->
 Hermostunut, ahdistunut, kurja olo.
 Mutta laukeava hälytys
-ei yleensä tuo kouristuksia
-eikä deliriumia, kuten alkoholivieroitus.
+ei yleensä aiheuta niitä kouristuksia
+eikä deliriumia, joita alkoholivieroitus tuo.
 
 <!-- S41 -->
 Alkoholi vaikuttaa paljon laajempaan asiaan.
@@ -271,7 +271,7 @@ jotka voivat olla hengenvaarallisia.
 
 <!-- S45 -->
 Heroiinilla on oma vaaransa.
-Se vain kulkee toiseen suuntaan.
+Siinä asia on vain päinvastoin.
 Ei lopettaminen.
 Vaan uudelleen aloittaminen.
 
@@ -288,12 +288,12 @@ riski kuolla huumeiden yliannostukseen
 muihin osavaltion asukkaisiin verrattuna.
 
 <!-- S48 -->
-Vanha annos osuu kehoon,
-joka on menettänyt toleranssinsa.
+Elimistö saa saman annoksen kuin ennen,
+vaikka se on menettänyt toleranssinsa.
 
 <!-- S49 -->
-Kaksi huumetta, ja toleranssi
-kääntyy sinua vastaan kumpaankin suuntaan.
+Kaksi päihdettä, ja kummassakin
+toleranssi kääntyy sinua vastaan, eri tavoin.
 Heroiinissa vaara on palaaminen.
 Alkoholissa itse lopettaminen.
 
@@ -315,7 +315,7 @@ vieroitusoireisiin, jopa tiputuksena.
 <!-- S52 -->
 Sitä ei enää suositella.
 Mutta logiikka ei ollut hullu.
-Se pani puuttuvan jarrun takaisin paikalleen.
+Alkoholi pani puuttuvan jarrun takaisin paikalleen.
 
 <!-- S53 -->
 Nykyinen vakiohoito
@@ -355,7 +355,7 @@ sopeutuvat.
 
 <!-- S59 -->
 Vie se äkkiä pois,
-eikä jäljelle jää vanhat aivot.
+eivätkä jäljelle jää entiset aivot.
 Jäljelle jää aivojen vastaus alkoholiin,
 eikä enää mitään, mihin vastata.
 

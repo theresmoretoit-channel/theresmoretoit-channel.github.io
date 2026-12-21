@@ -1,6 +1,6 @@
 <!-- S01 -->
 Ini sebuah kalimat
-yang sama sekali tidak menyebut gendermu.
+yang sama sekali tidak mengungkap gendermu.
 "I was tired yesterday."
 
 <!-- S02 -->
@@ -85,7 +85,7 @@ dan buku itu netral.
 Semua itu tidak ada hubungannya dengan jenis kelamin.
 Kata "gadis" dalam bahasa Jerman itu netral:
 {de} das Mädchen.
-Akhiran yang membuat kata jadi bentuk kecil
+Akhiran yang memberi makna "kecil" pada kata
 selalu membuat kata itu netral.
 Bahasa Ceko juga begitu:
 {cs} to děvče.
@@ -98,7 +98,7 @@ Bahasa Inggris salah satunya.
 
 <!-- S16 -->
 Tiga: kesesuaian.
-Kata-kata lain dalam kalimat ikut berubah menyesuaikan.
+Kata-kata lain dalam kalimat ikut menyesuaikan bentuknya.
 Itulah yang terjadi pada kata kerja Ceko
 dan kata sifat Ceko tadi.
 
@@ -129,15 +129,15 @@ yang bukan dirimu,
 dan bukan orang yang sedang kamu ajak bicara.
 
 <!-- S20 -->
-Jadi, untuk orang yang bukan keduanya,
+Jadi, untuk orang yang bukan laki-laki maupun perempuan,
 bahasa Inggris cukup mengganti satu kata.
 Dan bahasa Inggris sudah punya kata itu.
 
 <!-- S21 -->
 "Someone left their umbrella."
 Itulah "they" tunggal.
-Oxford English Dictionary melacaknya
-sampai ke sebuah puisi dari sekitar tahun 1375.
+Oxford English Dictionary menemukan jejaknya
+dalam sebuah puisi dari sekitar tahun 1375.
 
 <!-- S22 -->
 Pada 2019, Merriam-Webster menambahkan
@@ -166,7 +166,7 @@ bergender maskulin,
 karena bagian akhirnya adalah "man".
 
 <!-- S26 -->
-Lalu akhiran-akhiran yang membawa semua ini
+Lalu akhiran-akhiran yang menandai semua ini
 pelan-pelan terkikis.
 Dalam beberapa abad berikutnya,
 seluruh sistem itu runtuh.
@@ -195,7 +195,7 @@ seharusnya dipegang oleh "he".
 <!-- S30 -->
 Bahasa Jerman menyimpan gendernya di tempat lain:
 di kata benda.
-"I'm tired" tidak membocorkan apa-apa.
+Dalam bahasa Jerman, "I'm tired" tidak membocorkan apa-apa.
 "I'm a teacher" membocorkannya.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
@@ -218,7 +218,7 @@ di sekolah dan kantor-kantor pemerintahannya.
 
 <!-- S33 -->
 Bagi penutur bahasa Jerman yang nonbiner,
-masalahnya bukan terutama di kata ganti.
+masalah utamanya sebenarnya bukan kata ganti.
 Masalahnya ada di setiap kata benda yang menyebut orang.
 Guru, dokter, mahasiswa, teman.
 
@@ -229,8 +229,8 @@ Bagaimana kalau gender hanya ada dalam tulisan?
 <!-- S35 -->
 Kita sudah mendengar bahasa Prancis.
 Fatigué dan fatiguée bunyinya sama.
-Jadi untuk sebagian kata,
-penutur bahasa Prancis bisa tetap samar saat bicara,
+Jadi untuk sebagian kata, penutur bahasa Prancis
+bisa bicara tanpa mengungkapkan gendernya,
 tapi begitu menuliskannya,
 dia harus memilih satu huruf.
 
@@ -256,15 +256,15 @@ baru berumur sekitar 100 tahun.
 Sebelumnya, satu aksara dipakai untuk semua orang.
 Lalu para penulis yang menerjemahkan buku-buku Eropa
 butuh cara untuk menulis "she".
-Sekitar tahun 1917, penyair Liu Bannong
-disebut sebagai pencetus jawabannya:
+Solusinya muncul sekitar tahun 1917,
+dan disebut sebagai gagasan penyair Liu Bannong:
 aksara untuk "he",
 dengan bagian yang berarti "orang"
 diganti bagian yang berarti "perempuan".
 
 <!-- S40 -->
 Jadi bahasa Inggris kehilangan gender gramatikalnya
-selama berabad-abad.
+secara bertahap selama berabad-abad.
 Bahasa Tionghoa memberi gender pada kata ganti tertulisnya
 dalam satu generasi.
 Dan bahasa Mandarin lisan sampai sekarang tetap tidak punya.
@@ -290,12 +290,12 @@ Dalam bahasa Ceko, empat kali.
 
 <!-- S44 -->
 Dan bukan hanya bentuk lampau.
-Bahkan "aku lelah", saat ini juga,
-butuh akhiran yang menunjukkan gender.
+Bahkan "I am tired", saat ini juga,
+butuh akhiran penanda gender dalam bahasa Ceko.
 
 <!-- S45 -->
 Jadi, apa yang dikatakan penutur bahasa Ceko yang nonbiner?
-Tidak ada satu jawaban yang pasti,
+Tidak ada jawaban tunggal,
 dan tidak ada jawaban resmi.
 
 <!-- S46 -->
@@ -303,14 +303,14 @@ Sebagian berganti-ganti antara maskulin dan feminin.
 Sebagian minta dibicarakan dalam bentuk jamak.
 Sebagian memakai bentuk netral:
 {cs} Bylo jsem unavené.
-Tapi bahasa Ceko memakai bentuk netral untuk benda
-dan untuk anak-anak dan anak hewan,
+Tapi bahasa Ceko memakai bentuk netral untuk benda,
+anak-anak, dan anak hewan,
 dan banyak orang merasa itu janggal.
 
 <!-- S46b -->
 Ada juga cara untuk menghindarinya.
 Kamu bisa menjadikan hal lain sebagai subjek.
-Bukan "aku lelah", tapi "itu membuatku lelah":
+Bukan "tadi aku lelah", tapi "itu membuatku lelah":
 {cs} Unavilo mě to.
 Atau pakai kata kerja dalam bentuk kini,
 yang tidak punya gender:
@@ -328,7 +328,7 @@ Coba pakai cara itu sepanjang percakapan,
 dan kamu akan terdengar mengelak,
 atau seperti formulir resmi.
 Bahasa Ceko tidak punya solusi yang bagus,
-hanya yang kurang buruk.
+hanya yang agak mendingan.
 
 <!-- S47 -->
 Dan banyak orang memilih salah satu saja.
@@ -337,7 +337,7 @@ dan setiap kalimat tentang dirimu sendiri
 adalah sebuah keputusan kecil.
 
 <!-- S47b -->
-Dan inilah penutur yang benar-benar bukan keduanya.
+Dan ini penutur yang memang bukan laki-laki maupun perempuan.
 Tanyakan sesuatu dalam bahasa Ceko ke asisten AI.
 Saat ia mengakui kesalahan,
 ia harus memilih:
@@ -362,7 +362,7 @@ Bahasa Polandia punya masalah yang sama,
 dan salah satu jawabannya datang dari fiksi ilmiah.
 Pada 2004, Jacek Dukaj menulis novel
 tentang makhluk yang telah meninggalkan tubuh mereka,
-dan memberi mereka bentuk kata kerja yang bukan keduanya.
+dan memberi mereka bentuk kata kerja selain maskulin dan feminin.
 Kini sebagian orang Polandia yang nonbiner memakainya.
 
 <!-- S49 -->
@@ -374,13 +374,13 @@ di kata "kamu".
 Kepada laki-laki, "kamu" adalah atá.
 Kepada perempuan, at.
 Bentuk kini juga ikut berubah.
-"You write" adalah kotev kepada laki-laki,
-dan kotevet kepada perempuan.
-Bahkan "I write" punya dua bentuk.
+"Kamu menulis" kepada laki-laki adalah kotev,
+dan kepada perempuan kotevet.
+Bahkan "aku menulis" punya dua bentuk.
 
 <!-- S51 -->
 Jadi dalam bahasa Ibrani, kamu tidak bisa bilang
-"you write" kepada orang asing
+"kamu menulis" kepada orang asing
 tanpa menebak apakah dia laki-laki
 atau perempuan.
 
@@ -389,12 +389,12 @@ Itu langka.
 Dalam survei yang sama,
 hanya 20 dari
 378 bahasa
-yang punya gender di kata untuk "aku" atau "kamu".
+yang membedakan gender dalam kata untuk "aku" atau "kamu".
 
 <!-- S53 -->
 Penutur bahasa Ibrani yang nonbiner
 telah mengusulkan satu set akhiran ketiga.
-Itu bukan satu kata baru.
+Itu bukan sekadar satu kata baru.
 Itu kolom baru
 di setiap tabel tata bahasa.
 
@@ -412,28 +412,28 @@ atau "she is a doctor".
 Kalimatnya tidak memberi tahu.
 
 <!-- S56 -->
-Tidak ada kata ganti baru, tidak ada reformasi,
-tidak ada akhiran khusus.
+Tidak perlu kata ganti baru, tidak perlu reformasi,
+tidak perlu akhiran khusus.
 Bagi penutur yang nonbiner,
-tata bahasanya tidak memaksa untuk memilih.
+tata bahasanya tidak memaksakan pilihan.
 
 <!-- S57 -->
 Bahasa Finlandia punya satu kejutan lagi.
 Dalam percakapan sehari-hari,
-orang Finlandia sering tidak menyebut orang dengan hän.
+orang Finlandia sering tidak memakai hän untuk orang.
 Mereka bilang "se",
 kata biasa yang setara dengan "it".
 Hän adalah kata bakunya,
 yang kamu temukan dalam tulisan
-dan ucapan resmi.
+dan percakapan formal.
 
 <!-- S58 -->
-Dalam bahasa Ceko, menyebut orang dengan "it"
+Dalam bahasa Ceko, memakai "it" untuk orang
 akan terdengar aneh, bahkan menghina.
 Dalam bahasa Finlandia lisan, itu biasa saja.
 Kata yang terdengar tidak sopan
 dalam satu bahasa
-bisa sepenuhnya biasa dalam bahasa lain.
+bisa jadi sangat lumrah dalam bahasa lain.
 
 <!-- S59 -->
 Bahasanya tidak bertanya.
@@ -449,14 +449,14 @@ membuat penuturnya lebih jarang memikirkan gender?
 
 <!-- S61 -->
 Bahasa Hungaria tidak punya kata untuk he atau she.
-Namun pada 2020, parlemen Hungaria memutuskan
-bahwa jenis kelamin yang dicatat saat lahir
+Namun pada 2020, lewat pemungutan suara, parlemen Hungaria
+memutuskan bahwa jenis kelamin yang dicatat saat lahir
 tidak bisa lagi diubah.
 
 <!-- S62 -->
 Sebuah bahasa bisa netral gender
-tanpa masyarakatnya netral gender.
-Dan bahasa yang penuh gender
+tanpa masyarakatnya ikut netral gender.
+Dan bahasa yang gendernya ada di mana-mana
 tetap bisa memberi ruang bagi sesuatu yang baru.
 
 <!-- S63 -->
@@ -473,7 +473,7 @@ Dan pada 2015, kata itu masuk ke
 daftar kata Akademi Swedia.
 Tidak pernah ada pemungutan suara.
 Cukup banyak orang mulai memakainya,
-dan semua orang lain mengerti.
+dan semua yang lain pun mengerti.
 
 <!-- S65 -->
 Jadi, kenapa bahasamu
@@ -484,7 +484,7 @@ artinya sama persis
 di semua bahasa ini.
 
 <!-- S66 -->
-Bahasamu bertanya karena sejarah.
+Bahasamu bertanya karena sejarahnya.
 Sebagian bahasa menaruh gender di satu kata ganti.
 Sebagian menyebarkannya ke setiap kalimat.
 Sebagian menyimpannya hanya dalam tulisan.

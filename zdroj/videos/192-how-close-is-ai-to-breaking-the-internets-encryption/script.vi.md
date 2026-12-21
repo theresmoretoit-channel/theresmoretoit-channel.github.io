@@ -19,16 +19,16 @@ Nhà Trắng, NSA và CISA
 ra một tuyên bố chung.
 Theo tuyên bố, các công ty AI Mỹ
 đã báo cáo những phát hiện
-ảnh hưởng đến một phần mật mã
+ảnh hưởng đến một số hệ mật mã
 đang được sử dụng.
 
 <!-- S04 -->
-Phần mật mã nào?
+Những hệ mật mã nào?
 Họ không nói.
 
 <!-- S05 -->
-Vậy AI còn cách bao xa
-việc bẻ khóa mã hóa của internet?
+Vậy AI còn bao xa nữa
+mới phá được mã hóa của internet?
 Hãy bắt đầu với phần
 mà ta thật sự đo được.
 
@@ -38,8 +38,8 @@ một kỷ lục công khai bị phá.
 Một nhà nghiên cứu dùng Claude,
 mô hình AI của Anthropic,
 trên máy tính của Anthropic,
-đã bẻ được số RSA lớn nhất
-từng bị bẻ một cách công khai.
+đã giải được số RSA lớn nhất
+trong các kết quả từng được công bố.
 
 <!-- S08 -->
 Để hiểu kỷ lục đó có nghĩa là gì,
@@ -68,7 +68,7 @@ Số nguyên tố không thể tách ra
 thành tích của các số nhỏ hơn.
 Nên tích của hai số nguyên tố lớn
 chỉ tách được theo một cách duy nhất:
-trở lại đúng hai số đó.
+thành chính hai số đó.
 Không có ước số nhỏ nào để tìm ra trước.
 
 <!-- S11c -->
@@ -82,7 +82,7 @@ trong toàn bộ vũ trụ.
 Toàn bộ mẹo nằm ở đó.
 Số lớn thì công khai.
 Hai số nguyên tố thì giữ bí mật.
-Ai biết chúng có thể ký thay bạn
+Ai biết chúng có thể ký dưới tên bạn
 và đọc những gì người ta gửi cho bạn.
 
 <!-- S13 -->
@@ -96,13 +96,13 @@ mà các trang web dùng để chứng minh danh tính.
 Vậy cách trực tiếp nhất để bẻ khóa RSA
 là tách số công khai đó
 trở lại thành hai số nguyên tố của nó.
-Các kỷ lục chính là về việc này.
+Các kỷ lục được lập chính là ở việc này.
 
 <!-- S15 -->
 Người ta đã thử làm điều này
 suốt gần 50 năm.
 Và có hẳn một bảng thành tích liên tục được cập nhật:
-danh sách các số thử thách công khai,
+danh sách các số được công bố làm thử thách,
 số sau lớn hơn số trước.
 
 <!-- S16 -->
@@ -139,13 +139,13 @@ cả hai đều có AI tham gia.
 
 <!-- S21 -->
 Nếu chỉ nhìn vào đó,
-có vẻ rõ ràng mọi chuyện đang đi về đâu.
+thì có vẻ đã rõ mọi chuyện đang đi về đâu.
 
 <!-- S22 -->
 Nhưng hãy xem AI thực sự đã làm gì.
 
 <!-- S23 -->
-Cả hai kỷ lục đều dùng cùng một phương pháp:
+Cả hai kỷ lục đều được lập bằng cùng một phương pháp:
 sàng trường số tổng quát.
 Đó là cách tốt nhất mà người ta biết
 để tách một số lớn,
@@ -166,31 +166,31 @@ thay vì bộ xử lý thông thường.
 
 <!-- S26 -->
 Rồi nó chạy tác vụ
-trong những khoảng trống giữa các việc khác,
-trên những máy mà nếu không
-thì sẽ nằm không.
+vào những lúc trống giữa các việc khác,
+trên những máy mà đáng lẽ
+sẽ nằm không.
 
 <!-- S27 -->
 Weis dùng tới 2048 chip,
 trong khoảng 10 ngày.
-Lượt chạy của Lu sẽ tốn
-khoảng 400.000 đô la theo giá thị trường.
+Lượt chạy của Lu, nếu tính theo giá thị trường,
+thì tốn khoảng 400.000 đô la.
 
 <!-- S28 -->
 Đó là tiến bộ thật sự.
 Trong cả hai trường hợp, một nhà nghiên cứu và một AI
 đã điều chỉnh phần mềm chuyên dụng
 cho phần cứng mới,
-và phá một kỷ lục đã đứng sáu năm.
+và phá một kỷ lục đã đứng vững sáu năm.
 
 <!-- S29 -->
 Nhưng đó vẫn là phương pháp cũ,
 chỉ chạy nhanh hơn.
-Mà nhanh hơn thì rồi cũng đụng tường.
+Mà nhanh hơn thì rồi cũng sẽ chạm trần.
 
 <!-- S30 -->
 Mỗi bit thêm vào
-không chỉ cộng thêm một lượng công việc cố định.
+không làm công việc tăng một lượng cố định.
 Khối lượng công việc tăng nhanh hơn nhiều
 so với bản thân con số.
 
@@ -227,14 +227,14 @@ Nhưng có hai điều đáng lưu ý.
 <!-- S37 -->
 Điều thứ nhất là các khóa cũ.
 Weis viết rằng lượt chạy của ông cho thấy
-các khóa 1024 bit giờ đã nằm trong tầm tay
+việc phá khóa 1024 bit giờ nằm trong tầm tay
 của nhiều tổ chức
-có những dàn máy cỡ trung tâm dữ liệu
-toàn chip đồ họa.
+có dàn chip đồ họa
+quy mô cỡ trung tâm dữ liệu.
 
 <!-- S38 -->
-Những khóa đó đã bị loại bỏ từ nhiều năm trước.
-Nhưng loại bỏ không có nghĩa là biến mất.
+Những khóa đó đã “về hưu” từ nhiều năm trước.
+Nhưng “về hưu” không có nghĩa là biến mất.
 Một số thiết bị và hệ thống cũ
 vẫn dùng chúng,
 và không phải lúc nào cũng cập nhật được.
@@ -264,7 +264,7 @@ khoảng 3,5 lần.
 Cách còn lại thì đúng là nhắm vào các con số.
 Một khi đã tách
 nhiều khóa cỡ này,
-thì mỗi khóa tiếp theo
+thì tách thêm mỗi khóa nữa
 sẽ rẻ hơn khoảng 30 lần.
 Lại chỉ là trên lý thuyết.
 
@@ -273,15 +273,15 @@ Không cách nào động đến khóa 2048 bit.
 Nhưng hãy để ý điều đã thay đổi.
 Lần này, AI không chỉ
 chạy một phương pháp cũ nhanh hơn.
-Nó đã nghĩ ra toán học tốt hơn.
+Nó đã nghĩ ra một phương pháp toán học tốt hơn.
 Ít nhất là trên lý thuyết.
 
 <!-- S43 -->
 Và đó là điều đáng lưu ý thứ hai.
 
 <!-- S44 -->
-Mọi thứ ta đo được đến giờ
-đều giả định phương pháp giữ nguyên.
+Mọi phép đo của ta đến giờ
+đều dựa trên giả định phương pháp giữ nguyên.
 Chỉ có phần cứng tốt lên.
 
 <!-- S45 -->
@@ -319,7 +319,7 @@ Thông điệp ẩn là:
 <!-- S51 -->
 Máy tính đã nhanh hơn, đúng vậy.
 Nhưng chủ yếu là phương pháp đã thay đổi.
-Ước tính không sai lệch vài bit.
+Ước tính đó không sai ở chỗ lệch vài bit.
 Nó sai
 vì có người nghĩ ra ý tưởng hay hơn.
 
@@ -327,7 +327,7 @@ vì có người nghĩ ra ý tưởng hay hơn.
 Vậy “bao xa”
 thì không thật sự đo được bằng bit.
 Một phương pháp tốt hơn
-không gần hơn một chút hay xa hơn một chút.
+không gần hơn một bit hay xa hơn một bit.
 Nó hoặc là có,
 hoặc là không.
 
@@ -338,7 +338,7 @@ Và đây là lúc tin đồn quay trở lại.
 Nhà khoa học từng nói
 “gần như chắc chắn”
 sau đó bổ sung rằng những gì ông chắc chắn
-vẫn còn kém xa một cách nhanh
+vẫn còn cách rất xa một phương pháp nhanh
 để phân tích các số lớn ra thừa số.
 Tin đồn, ông viết,
 thì vẫn là tin đồn, là tin đồn.
@@ -352,7 +352,7 @@ ra một tuyên bố chung.
 Các nhà nghiên cứu ở cả hai công ty,
 làm việc độc lập với nhau,
 đã tìm thấy điểm yếu
-“trong một phần mật mã
+“trong một số hệ mật mã
 đang bảo vệ internet”,
 khi thử nghiệm các mô hình
 chưa được công bố.
@@ -366,7 +366,7 @@ cho chính phủ Mỹ.
 <!-- S57 -->
 Họ viết, những điểm yếu này
 “nằm ở chính nền tảng toán học
-và đã luôn tồn tại.”
+và xưa nay vẫn luôn tồn tại.”
 
 <!-- S58 -->
 Họ nói các phát hiện này
@@ -378,7 +378,7 @@ không có cùng những điểm yếu đó”.
 
 <!-- S58b -->
 Họ không nói
-phần mật mã nào bị ảnh hưởng.
+những hệ mật mã nào bị ảnh hưởng.
 Và họ sẽ không công bố cách họ làm.
 
 <!-- S59 -->
@@ -400,7 +400,7 @@ và chưa ai chế tạo được chiếc nào đủ lớn.
 <!-- S59c -->
 Mật mã hậu lượng tử nghĩa là những ổ khóa mới,
 dựa trên nền toán học khác,
-mà chưa phương pháp nào đã biết có thể cạy nhanh,
+mà các phương pháp đã biết đều không cạy nhanh được,
 trên bất kỳ loại máy tính nào.
 
 <!-- S60 -->
@@ -409,11 +409,11 @@ Nó chỉ cho ta biết hai công ty
 đang làm gì với hệ thống của chính họ.
 
 <!-- S63 -->
-Vậy AI còn cách bao xa
-việc bẻ khóa mã hóa của internet?
+Vậy AI còn bao xa nữa
+mới phá được mã hóa của internet?
 
 <!-- S64 -->
-Nếu vét cạn bằng sức mạnh tính toán,
+Nếu chỉ dựa vào sức mạnh tính toán,
 thì xa đến mức không tưởng.
 Nếu nhờ một ý tưởng mới,
 thì ngoài các phòng thí nghiệm, chẳng ai biết.
@@ -427,7 +427,7 @@ một khi có người tìm ra ý tưởng đó.
 <!-- S66 -->
 Vậy đây là câu hỏi dành cho bạn.
 Nếu một phòng thí nghiệm tìm ra cách
-bẻ khóa thứ mã hóa mà ai cũng dùng,
+phá được loại mã hóa mà ai cũng dùng,
 họ nên công bố phương pháp,
 hay giữ bí mật?
 Hãy cho mình biết trong phần bình luận.

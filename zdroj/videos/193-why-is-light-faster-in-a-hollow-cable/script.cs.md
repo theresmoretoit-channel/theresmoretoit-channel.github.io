@@ -5,14 +5,14 @@ uvnitř skleněného vlákna.
 A ve skle je světlo pomalé.
 
 <!-- S02 -->
-Ne pomalé podle našich měřítek.
+Tedy ne podle našich měřítek.
 Pořád urazí dvě stě tisíc
 kilometrů za sekundu.
 Jenže to jsou jen dvě třetiny
 jeho rychlosti ve vakuu.
 
 <!-- S03 -->
-Teď inženýři postavili kabel,
+Teď inženýři vyrobili kabel,
 který uvnitř nemá nic.
 Jen vzduch.
 A světlo jím běží
@@ -49,10 +49,10 @@ takže urazí delší, klikatou dráhu.
 
 <!-- S09 -->
 To se dá vyzkoušet.
-Změř samotné sklo
-a světlo v něm je zhruba o třetinu pomalejší.
-Změř hotové vlákno
-a rozdíl mezi nimi
+Změř rychlost světla v samotném skle
+a vyjde zhruba o třetinu nižší.
+Změř ji v hotovém vlákně
+a rozdíl mezi oběma čísly
 je menší než půl procenta.
 
 <!-- S10 -->
@@ -67,7 +67,7 @@ o chvilku později.
 Spousta drobných zdržení, která se sčítají.
 
 <!-- S12 -->
-Je to úhledná představa.
+Zní to hezky jednoduše.
 Jenže fyzici
 si to ve skutečnosti vysvětlují jinak.
 Jejich verze je podivnější.
@@ -76,9 +76,9 @@ A nic v ní nikdy nečeká.
 <!-- S13 -->
 Začněme tím, co světlo je:
 vlna elektrického pole,
-která stoupá a klesá
+která v optickém kabelu stoupá a klesá
 zhruba dvě stě bilionůkrát
-za sekundu, v optickém kabelu.
+za sekundu.
 
 <!-- S14 -->
 Když ta vlna vstoupí do skla,
@@ -127,25 +127,25 @@ než by dorazily jinak.
 Jeden atom ji postrčí jen nepatrně.
 Jenže světlo mine miliony atomů
 v každém milimetru.
-Postrčení za postrčením,
-a hřebeny zaostávají
+Postrčení za postrčením
+hřebeny zaostávají
 čím dál víc.
 
 <!-- S22 -->
 A skutečný signál
 není jedna dokonalá vlna.
 Je to krátký pulz
-složený z úzkého rozsahu frekvencí.
+složený z vln z úzkého rozsahu frekvencí.
 Sklo každou z nich zdrží
 o trochu jinak,
-takže místo, kde se všechny sejdou,
+takže místo, kde se jejich hřebeny sejdou,
 tedy samotný pulz,
 zaostává ještě víc než hřebeny.
 A právě tohle zpoždění v kabelu rozhoduje.
 
 <!-- S23 -->
 A teď ta podivná část.
-Jednotlivé vlny v tomhle obrázku
+Jednotlivé vlny v téhle představě
 se šíří plnou rychlostí světla.
 Jenže nešíří se samy.
 
@@ -158,8 +158,8 @@ Zaostává součet.
 A sklo je husté.
 Tolik elektronů,
 tolik postrkování,
-že světlo nakonec
-je o třetinu pomalejší než ve vakuu.
+že je světlo nakonec
+o třetinu pomalejší než ve vakuu.
 
 <!-- S26 -->
 Vzduch má elektrony taky,
@@ -184,10 +184,10 @@ které světlo zpomaluje o trochu víc
 než sklo kolem něj.
 
 <!-- S30 -->
-Světlo, které narazí na okraj
-pod mělkým úhlem, nemůže ven.
-Odrazí se zpátky, celé,
-znovu a znovu, na kilometry.
+Světlo, které na okraj dopadne
+skoro rovnoběžně s ním, nemůže ven.
+Všechno se odrazí zpátky,
+znovu a znovu, celé kilometry.
 
 <!-- S31 -->
 Jenže to funguje, jen když
@@ -197,10 +197,10 @@ a je to naopak.
 
 <!-- S32 -->
 Světlo ve vzduchovém jádru
-se od skla čistě neodráží.
+se od skla neodráží úplně.
 Při každém odrazu část pronikne do skla.
-Obyčejná skleněná trubka
-světlo prostě nechá vytéct.
+Z obyčejné skleněné trubky
+světlo prostě uteče.
 
 <!-- S33 -->
 Aby světlo zůstalo ve vzduchu,
@@ -215,7 +215,7 @@ v roce 1999.
 <!-- S35 -->
 Jeho sklo bylo prošpikované dírkami
 v přesné mřížce,
-každá jen pár vlnových délek široká.
+širokými jen pár vlnových délek.
 
 <!-- S36 -->
 Ten pravidelný vzor
@@ -232,7 +232,7 @@ asi tři centimetry.
 <!-- S38 -->
 Během dalších několika let
 se hodně zlepšilo,
-a pak narazilo na zeď.
+a pak narazilo na stěnu.
 Jeho tenké skleněné stěny
 měly drobné zvlnění,
 zamrzlé v nich při tažení vlákna.
@@ -241,8 +241,8 @@ a vlákno ho pořád ztrácelo mnohem víc
 než obyčejné vlákno.
 
 <!-- S39 -->
-Cesta dál nakonec
-vedla přes méně skla, ne víc.
+Nakonec pomohlo
+použít skla méně, ne víc.
 
 <!-- S40 -->
 V roce 2014 Francesco Poletti
@@ -264,11 +264,11 @@ dělá skleněná stěna něco,
 co znáš z mýdlové bubliny.
 
 <!-- S43 -->
-Barvy bubliny dělá její tenkost.
+Bublina je barevná, protože je tenká.
 Světlo se odráží od přední plochy blány
 i od zadní,
-a ty dva odrazy se sečtou
-pro některé barvy a pro jiné vyruší.
+a ty dva odrazy se u některých barev
+sečtou a u jiných vyruší.
 
 <!-- S44 -->
 Při správné tloušťce
@@ -302,7 +302,7 @@ své rychlosti ve vakuu.
 <!-- S48 -->
 Tolik k rychlosti.
 Jenže duté vlákno
-mělo ještě druhé překvapení.
+překvapilo ještě jednou.
 
 <!-- S49 -->
 Každé vlákno cestou ztrácí světlo.
@@ -322,7 +322,7 @@ tým z Microsoftu
 a Univerzity v Southamptonu
 ohlásil duté vlákno,
 které si polovinu světla udrží
-na třiceti třech kilometrech.
+i po třiceti třech kilometrech.
 
 <!-- S52 -->
 Nejlepší plné skleněné vlákno, jaké kdy vzniklo,
@@ -339,7 +339,7 @@ vraťme se do roku 1966.
 
 <!-- S55 -->
 Tehdy bylo skleněné vlákno
-na jakoukoli skutečnou vzdálenost k ničemu.
+na jakoukoli větší vzdálenost k ničemu.
 Už po dvaceti metrech
 bylo devadesát devět procent světla
 pryč.
@@ -380,9 +380,9 @@ se nejlepší skleněné vlákno zlepšilo
 o méně než deset procent.
 
 <!-- S62 -->
-Cesta za hranici skla
-nevedla přes lepší sklo.
-Vedla přes méně skla.
+Hranici skla
+nepřekonalo lepší sklo.
+Překonalo ji méně skla.
 
 <!-- S63 -->
 Co ti tedy duté vlákno přinese?
@@ -392,28 +392,28 @@ na každých tisíc kilometrů.
 
 <!-- S64 -->
 Většina z nás
-si toho nikdy nevšimne.
+by si toho nikdy nevšimla.
 Pro někoho je to všechno.
 
 <!-- S65 -->
 V roce 2010 utratila jedna firma
 kolem tří set milionů dolarů
-za rovnější skleněný kabel
+za skleněný kabel s přímější trasou
 z Chicaga do New Jersey,
 pro burzovní obchodníky.
 Cesta tam a zpět trvala třináct milisekund.
 
 <!-- S66 -->
 Do tří let
-ho porazily mikrovlnné věže
-přes volný vzduch.
+ho porazily mikrovlnné věže,
+které signál posílají vzduchem.
 Zhruba osm milisekund.
 
 <!-- S67 -->
 A i duté vlákno
 položené po téže trase kabelu
 by s věžemi pořád prohrálo.
-Přímku vzduchem
+Přímou cestu vzduchem
 jen tak něco nepřekoná.
 
 <!-- S68 -->
@@ -426,8 +426,8 @@ do sítě svých datových center.
 Půl století
 platilo, že poslat světlo dál
 znamená vyčistit sklo.
-Nakonec ho porazilo
-z velké části nic.
+Nakonec sklo porazilo
+skoro úplné nic.
 
 <!-- S70 -->
 Takže tady je otázka pro tebe.
@@ -435,5 +435,5 @@ Většina dálkového internetového provozu
 pořád putuje sklem,
 zhruba dvěma třetinami rychlosti světla.
 Kde podle tebe
-ta chybějící třetina vadí nejvíc?
+na té chybějící třetině záleží nejvíc?
 Napiš to do komentářů.

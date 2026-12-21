@@ -66,13 +66,13 @@ würde dieses Flugzeug auf 20 erfassen.
 
 <!-- S15 -->
 Tarnkappentechnik macht ein Flugzeug also nicht unsichtbar.
-Sie erkauft Entfernung.
+Sie verschafft Entfernung.
 Und Entfernung ist Zeit.
 
 <!-- S16 -->
 Jede Methode, ein Tarnkappenflugzeug zu finden,
-ist eine Methode, sich einen Teil
-dieser Entfernung zurückzuholen.
+ist eine Methode, einen Teil
+dieser Entfernung zurückzugewinnen.
 
 <!-- S17 -->
 Zuerst: Womit haben wir es zu tun?
@@ -151,7 +151,7 @@ Sie können es nur nicht anvisieren.
 
 <!-- S31 -->
 Und das bringt uns zurück
-zu jener Nacht über Serbien.
+zu jener Nacht in Serbien.
 
 <!-- S32 -->
 Die Batterie befehligte
@@ -171,7 +171,7 @@ würde fast sicher
 eine Antiradarrakete anlocken.
 
 <!-- S34 -->
-Das Finden übernahm also das Meterwellenradar.
+Das Aufspüren übernahm also das Meterwellenradar.
 Vier oder fünf schwache Echos,
 etwa 25 Kilometer entfernt.
 
@@ -223,7 +223,7 @@ ohne all das zu brauchen?
 Denken Sie an den gekippten Spiegel.
 Ein Tarnkappenflugzeug schluckt
 die Radarwelle nicht.
-Es wirft sie woandershin.
+Es lenkt sie woandershin ab.
 
 <!-- S44 -->
 Also stellen Sie einen Empfänger woandershin.
@@ -232,8 +232,8 @@ Also stellen Sie einen Empfänger woandershin.
 Rücken Sie den Empfänger weg
 vom Sender,
 und ein Teil des Echos,
-das das Flugzeug zur Seite geworfen hat,
-landet genau darauf.
+das das Flugzeug zur Seite abgelenkt hat,
+trifft genau auf ihn.
 
 <!-- S46 -->
 Das nennt man bistatisches Radar.
@@ -252,7 +252,7 @@ wirft es eine Art Funkschatten.
 <!-- S49 -->
 Dieser Schatten hängt nur
 vom Umriss des Flugzeugs ab.
-Nicht von seinen Winkeln.
+Nicht von der Neigung seiner Flächen.
 Nicht von seinem Anstrich.
 
 <!-- S50 -->
@@ -343,8 +343,8 @@ eine tschechische Tamara habe geholfen,
 <!-- S64 -->
 Das war gar nicht möglich.
 Die F-117 hatte überhaupt kein Radar,
-und im Einsatz hielt sie alles andere
-so still wie möglich.
+und im Einsatz strahlte sie auch sonst
+so wenig ab wie möglich.
 Es gab nichts zu belauschen.
 
 <!-- S65 -->
@@ -367,16 +367,16 @@ Fast jede dieser Methoden kann Ihnen sagen,
 dass da etwas ist.
 Aber aus einem unscharfen
 „irgendwo da drüben“ einen Treffer zu machen,
-ist der schwierige Teil.
+ist das eigentlich Schwierige.
 
 <!-- S69 -->
-Tarnkappentechnik war nie Unsichtbarkeit.
-Sie ist ein Wettlauf um Entfernung und Zeit...
+Tarnkappentechnik bedeutete nie Unsichtbarkeit.
+Sie ist ein Ringen um Entfernung und Zeit...
 und in jener Nacht über Serbien
 waren 13 Kilometer nah genug.
 
 <!-- S70 -->
 Deshalb eine Frage an Sie.
-Wenn Tarnkappentechnik nur Entfernung und Zeit erkauft,
+Wenn Tarnkappentechnik nur Entfernung und Zeit verschafft,
 ist sie dann ihren Preis noch wert?
 Schreiben Sie es in die Kommentare.

@@ -43,7 +43,7 @@ Mitä tarvittaisiin, jotta aika kulkisi taaksepäin?
 ```
 Tippa sinistä väriainetta on venynyt siirappipurkissa haaleaksi usvaksi. Pyöritä purkin sisempää sylinteriä takaisin, niin tippa palaa. Se on oikea koe, jonka kuvaus julkaistiin ensi kerran 1960, ja fysiikan lait toimivat yhtä hyvin myös takaperin. Miksi aika siis kulkee vain eteenpäin, ja mitä oikeasti tarvittaisiin, jotta se kulkisi taaksepäin?
 
-Video seuraa niitä, jotka yrittivät. Loschmidtin vastaväite Boltzmannille, Borelin laskelma siitä, kuinka täydellistä kääntämisen pitäisi olla, Hahnin spinkaiku, MIT:n koe, jossa käännettiin itse ytimien väliset voimat, Wienissä takaisin kelattu fotoni ja vuoden 2026 ehdotus atomeja täynnä olevasta laatikosta, jossa aika kulkee taaksepäin. Kuinka pitkälle taaksepäin kukin niistä pääsee, ja mikä ne pysäyttää? Ja voivatko fysiikan lait itse missään erottaa suunnan eteenpäin suunnasta taaksepäin?
+Video seuraa niitä, jotka yrittivät. Loschmidtin vastaväite Boltzmannille, Borelin laskelma siitä, kuinka täydellistä kääntämisen pitäisi olla, Hahnin spinkaiku, MIT:n koe, jossa käännettiin itse ytimien väliset voimat, Wienissä takaisin kelattu fotoni ja vuoden 2026 ehdotus atomeja täynnä olevasta laatikosta, jossa aika kulkee taaksepäin. Kuinka pitkälle taaksepäin kukin niistä pääsee, ja mikä ne pysäyttää? Ja pystyvätkö fysiikan lait itse missään erottamaan, kulkeeko aika eteenpäin vai taaksepäin?
 
 Lähteet: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -57,7 +57,7 @@ LUVUT
 01:58 Kuinka täydellistä sen pitäisi olla?
 02:27 Hahnin spinkaiku
 03:53 Itse voimien kääntäminen
-04:24 Mikä on peruttavissa
+04:24 Minkä voi palauttaa ennalleen
 04:53 Fotonin takaisinkelaus
 05:19 Laatikko, jossa aika kulkee taaksepäin
 06:29 Missä takaisinkelaus loppuu
@@ -82,7 +82,7 @@ Que faudrait-il pour faire reculer le temps ?
 ```
 Une goutte de colorant bleu, étirée dans un bocal de sirop jusqu'à n'être plus qu'une légère brume. Fais tourner le cylindre intérieur du bocal en sens inverse, et la goutte réapparaît. C'est une vraie expérience, décrite pour la première fois en 1960, et les lois de la physique marchent tout aussi bien à l'envers. Alors pourquoi le temps ne fait-il qu'avancer, et que faudrait-il vraiment pour le faire reculer ?
 
-Cette vidéo suit ceux qui ont essayé. L'objection de Loschmidt à Boltzmann, le calcul de Borel sur le degré de perfection qu'exigerait une inversion, l'écho de spin de Hahn, l'expérience du MIT qui a inversé les forces entre les noyaux, un photon rembobiné à Vienne, et une proposition de 2026 : une boîte d'atomes où le temps s'écoule à l'envers. Jusqu'où chacun d'eux peut-il remonter, et qu'est-ce qui l'arrête ? Et existe-t-il un endroit où les lois de la physique elles-mêmes distinguent l'avant de l'arrière ?
+Cette vidéo suit ceux qui ont essayé. L'objection de Loschmidt à Boltzmann, le calcul de Borel sur le degré de perfection qu'exigerait une inversion, l'écho de spin de Hahn, l'expérience du MIT qui a inversé les forces entre les noyaux, un photon rembobiné à Vienne, et une proposition de 2026 : une boîte d'atomes où le temps s'écoule à l'envers. Jusqu'où chacun d'eux peut-il remonter, et qu'est-ce qui l'arrête ? Et existe-t-il un endroit où les lois de la physique elles-mêmes savent distinguer les deux sens du temps ?
 
 Sources : J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -93,7 +93,7 @@ Transcription complète, sources et traductions : https://theresmoretoit-channe
 CHAPITRES
 00:00 Une goutte qui revient
 01:08 L'objection de Loschmidt
-01:58 À quel point faudrait-il être parfait ?
+01:58 À quel point faudrait-il que ce soit parfait ?
 02:27 L'écho de spin de Hahn
 03:53 Inverser les forces elles-mêmes
 04:24 Ce qu'on peut défaire
@@ -119,9 +119,9 @@ Apa yang dibutuhkan agar waktu berjalan mundur?
 ```
 
 ```
-Setetes pewarna biru, tersebar di dalam stoples sirop sampai jadi kabut samar. Putar balik silinder bagian dalam stoples itu, dan tetesannya kembali. Ini peragaan sungguhan, pertama kali dipaparkan tahun 1960, dan hukum-hukum fisika bekerja sama baiknya jika dibalik. Jadi, kenapa waktu hanya berjalan maju, dan apa yang sebenarnya dibutuhkan agar waktu berjalan mundur?
+Setetes pewarna biru, tersebar di dalam stoples sirop sampai jadi kabut samar. Putar balik silinder bagian dalam stoples itu, dan tetesannya kembali. Ini peragaan sungguhan, pertama kali dipaparkan tahun 1960, dan hukum-hukum fisika berlaku sama baiknya ke arah sebaliknya. Jadi, kenapa waktu hanya berjalan maju, dan apa yang sebenarnya dibutuhkan agar waktu berjalan mundur?
 
-Video ini mengikuti orang-orang yang mencobanya. Keberatan Loschmidt terhadap Boltzmann, perhitungan Borel tentang seberapa sempurna pembalikan itu harus dilakukan, gema spin Hahn, eksperimen di MIT yang membalik gaya-gaya antara inti atom, sebuah foton yang diputar mundur di Wina, dan sebuah usulan tahun 2026 tentang kotak berisi atom tempat waktu berjalan mundur. Seberapa jauh masing-masing bisa mundur, dan apa yang menghentikannya? Dan adakah tempat di mana hukum fisika sendiri bisa membedakan maju dari mundur?
+Video ini mengikuti orang-orang yang mencobanya. Keberatan Loschmidt terhadap Boltzmann, perhitungan Borel tentang seberapa sempurna pembalikan itu harus dilakukan, gema spin Hahn, eksperimen di MIT yang membalik gaya-gaya antara inti atom, sebuah foton yang diputar mundur di Wina, dan sebuah usulan tahun 2026 tentang kotak berisi atom tempat waktu berjalan mundur. Seberapa jauh masing-masing bisa mundur, dan apa yang menghentikannya? Dan adakah tempat di mana hukum fisika sendiri bisa membedakan apakah waktu berjalan maju atau mundur?
 
 Sumber: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -160,7 +160,7 @@ Cosa servirebbe per far andare il tempo all'indietro?
 ```
 Una goccia di colorante blu, stirata in un barattolo di sciroppo fino a diventare una tenue foschia. Gira all'indietro il cilindro interno del barattolo, e la goccia ritorna. È una vera dimostrazione, descritta per la prima volta nel 1960, e le leggi della fisica funzionano altrettanto bene al contrario. Allora perché il tempo va solo avanti, e cosa servirebbe davvero per farlo andare all'indietro?
 
-Questo video segue chi ci ha provato. L'obiezione di Loschmidt a Boltzmann, il calcolo di Borel su quanto perfetta dovrebbe essere un'inversione, l'eco di spin di Hahn, l'esperimento del MIT che invertì le forze tra i nuclei, un fotone riavvolto a Vienna e una proposta del 2026: una scatola di atomi in cui il tempo scorre all'indietro. Fin dove può tornare indietro ciascuno di loro, e cosa lo ferma? E c'è un posto in cui le leggi della fisica stesse distinguono l'avanti dall'indietro?
+Questo video segue chi ci ha provato. L'obiezione di Loschmidt a Boltzmann, il calcolo di Borel su quanto perfetta dovrebbe essere un'inversione, l'eco di spin di Hahn, l'esperimento del MIT che invertì le forze tra i nuclei, un fotone riavvolto a Vienna e una proposta del 2026: una scatola di atomi in cui il tempo scorre all'indietro. Fin dove può tornare indietro ciascuno di loro, e cosa lo ferma? E c'è un posto in cui le leggi stesse della fisica sanno distinguere se il tempo va avanti o all'indietro?
 
 Fonti: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -174,7 +174,7 @@ CAPITOLI
 01:58 Con quanta perfezione bisognerebbe farlo?
 02:27 L'eco di spin di Hahn
 03:53 Invertire le forze stesse
-04:24 Cosa si può annullare
+04:24 Cosa si può disfare
 04:53 Riavvolgere un fotone
 05:19 Una scatola dove il tempo va all'indietro
 06:29 Dove si ferma il riavvolgimento
@@ -238,7 +238,7 @@ Czego by trzeba, żeby czas popłynął wstecz?
 ```
 Kropla niebieskiego barwnika, rozmazana w słoiku syropu w bladą mgiełkę. Obróć wewnętrznym cylindrem słoika z powrotem, a kropla wróci. To prawdziwy pokaz, po raz pierwszy opisany w 1960 roku, a prawa fizyki działają równie dobrze wstecz. Dlaczego więc czas płynie tylko do przodu i czego naprawdę by trzeba, żeby popłynął wstecz?
 
-Ten film opowiada o ludziach, którzy próbowali. Zarzut Loschmidta wobec Boltzmanna, wyliczenie Borela, jak idealne musiałoby być takie odwrócenie, echo spinowe Hahna, eksperyment w MIT, który odwrócił siły między jądrami, foton przewinięty wstecz w Wiedniu i propozycja z 2026 roku: pudełko z atomami, w którym czas płynie wstecz. Jak daleko wstecz sięga każda z tych prób i co ją zatrzymuje? I czy jest gdzieś miejsce, w którym same prawa fizyki potrafią odróżnić kierunek naprzód od kierunku wstecz?
+Ten film opowiada o ludziach, którzy próbowali. Zarzut Loschmidta wobec Boltzmanna, wyliczenie Borela, jak idealne musiałoby być takie odwrócenie, echo spinowe Hahna, eksperyment w MIT, który odwrócił siły między jądrami, foton przewinięty wstecz w Wiedniu i propozycja z 2026 roku: pudełko z atomami, w którym czas płynie wstecz. Jak daleko da się cofnąć w każdej z tych prób i co nie pozwala pójść dalej? I czy jest gdzieś miejsce, w którym same prawa fizyki potrafią rozpoznać, czy czas płynie do przodu, czy wstecz?
 
 Źródła: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -277,7 +277,7 @@ O que seria preciso para fazer o tempo andar para trás?
 ```
 Uma gota de corante azul, espalhada num pote de xarope até virar uma leve névoa. Gire o cilindro interno do pote no sentido contrário, e a gota reaparece. É uma demonstração real, descrita pela primeira vez em 1960, e as leis da física funcionam igualmente bem ao contrário. Então por que o tempo só anda para frente, e o que seria preciso, de verdade, para fazê-lo andar para trás?
 
-Este vídeo acompanha as pessoas que tentaram. A objeção de Loschmidt a Boltzmann, o cálculo de Borel sobre o quão perfeita uma inversão teria de ser, o eco de spin de Hahn, o experimento do MIT que inverteu as forças entre os núcleos, um fóton que voltou atrás em Viena e uma proposta de 2026: uma caixa com átomos em que o tempo corre para trás. Até onde cada um deles consegue voltar, e o que os detém? E existe algum lugar onde as próprias leis da física distinguem o sentido para frente do sentido para trás?
+Este vídeo acompanha as pessoas que tentaram. A objeção de Loschmidt a Boltzmann, o cálculo de Borel sobre o quão perfeita uma inversão teria de ser, o eco de spin de Hahn, o experimento do MIT que inverteu as forças entre os núcleos, um fóton levado de volta ao estado anterior em Viena e uma proposta de 2026: uma caixa com átomos em que o tempo corre para trás. Até onde cada um deles consegue voltar, e o que os detém? E existe algum lugar onde as próprias leis da física conseguem distinguir se o tempo anda para frente ou para trás?
 
 Fontes: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -294,7 +294,7 @@ CAPÍTULOS
 04:24 O que dá para desfazer
 04:53 Fazendo um fóton voltar atrás
 05:19 Uma caixa onde o tempo corre para trás
-06:29 Onde a volta atrás para
+06:29 Até onde dá para voltar atrás
 07:22 As leis ligam para o sentido do tempo?
 08:38 O que seria preciso
 
@@ -316,7 +316,7 @@ Zamanın geriye akması için ne gerekirdi?
 ```
 Bir kavanoz şurubun içinde soluk bir pusa dönüşene kadar yayılmış bir damla mavi boya. Kavanozun içteki silindirini geri çevir, damla geri gelir. Bu gerçek bir gösterim; ilk kez 1960'ta anlatıldı ve fizik yasaları tersine de aynı derecede iyi işliyor. Peki zaman neden yalnızca ileri akıyor ve onu geriye akıtmak için gerçekte ne gerekirdi?
 
-Bu video, bunu deneyenlerin izini sürüyor. Loschmidt'in Boltzmann'a itirazı, Borel'in bir tersine çevirmenin ne kadar kusursuz olması gerektiğine dair hesabı, Hahn'ın spin ekosu, MIT'de çekirdekler arasındaki kuvvetleri tersine çeviren deney, Viyana'da geri sarılan bir foton ve 2026'da önerilen, içinde zamanın geriye aktığı atomlu bir kutu. Bunların her biri ne kadar geriye gidebilir ve onları ne durdurur? Peki fizik yasalarının kendisinin ileriyi geriden ayırt edebildiği bir yer var mı?
+Bu video, bunu deneyenlerin izini sürüyor. Loschmidt'in Boltzmann'a itirazı, Borel'in bir tersine çevirmenin ne kadar kusursuz olması gerektiğine dair hesabı, Hahn'ın spin ekosu, MIT'de çekirdekler arasındaki kuvvetleri tersine çeviren deney, Viyana'da geri sarılan bir foton ve 2026'da önerilen, içinde atomların bulunduğu ve zamanın geriye aktığı bir kutu. Bunların her biri ne kadar geriye gidebilir ve onları ne durdurur? Peki fizik yasalarının kendisinin zamanın ileri ve geri yönünü ayırt edebildiği bir yer var mı?
 
 Kaynaklar: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -355,7 +355,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 Крапля синього барвника, розмазана в банці сиропу в ледь помітний серпанок. Покрути внутрішній циліндр банки назад, і крапля повернеться. Це справжній дослід, уперше описаний 1960 року, а закони фізики так само добре працюють і у зворотному напрямку. То чому ж час біжить лише вперед і що насправді знадобилося б, щоб він побіг назад?
 
-Це відео — про тих, хто пробував. Заперечення Лошмідта Больцманові, розрахунок Бореля, наскільки бездоганним мало б бути таке обернення, спінове відлуння Гана, експеримент у MIT, який обернув дію сил між ядрами, фотон, відмотаний назад у Відні, і пропозиція 2026 року — коробка з атомами, у якій час іде назад. Як далеко назад може дійти кожна з цих спроб і що її зупиняє? І чи є десь місце, де самі закони фізики відрізняють «вперед» від «назад»?
+Це відео — про тих, хто пробував. Заперечення Лошмідта Больцманові, розрахунок Бореля, наскільки бездоганним мало б бути таке обернення, спінове відлуння Гана, експеримент у MIT, який обернув дію сил між ядрами, фотон, відмотаний назад у Відні, і пропозиція 2026 року — коробка з атомами, у якій час іде назад. Як далеко назад вдається повернутися в кожній із цих спроб і що заважає піти далі? І чи є десь місце, де самі закони фізики можуть розрізнити, чи час біжить уперед, чи назад?
 
 Джерела: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -369,7 +369,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 01:58 Наскільки бездоганним це мало б бути?
 02:27 Спінове відлуння Гана
 03:53 Обернути самі сили
-04:24 Що можна скасувати
+04:24 Що можна повернути назад
 04:53 Відмотати фотон
 05:19 Коробка, де час іде назад
 06:29 Де закінчується відмотування
@@ -392,9 +392,9 @@ Cần những gì để thời gian chạy ngược lại?
 ```
 
 ```
-Một giọt thuốc nhuộm màu xanh, bị kéo loang trong lọ siro thành một làn mờ nhạt. Xoay ngược ống trụ bên trong lọ, và giọt màu quay trở lại. Đây là một thí nghiệm thật, được mô tả lần đầu năm 1960, và các định luật vật lý vẫn đúng y như thế khi chạy ngược. Vậy vì sao thời gian chỉ trôi về phía trước, và thực sự cần những gì để nó chạy ngược lại?
+Một giọt thuốc nhuộm màu xanh lam, bị kéo loang trong lọ siro thành một làn sương mờ nhạt. Xoay ngược ống trụ bên trong lọ, và giọt màu quay trở lại. Đây là một thí nghiệm thật, được mô tả lần đầu năm 1960, và các định luật vật lý vẫn đúng y như thế khi mọi thứ diễn ra ngược lại. Vậy vì sao thời gian chỉ trôi về phía trước, và thực sự cần những gì để nó chạy ngược lại?
 
-Video này đi theo những người đã thử làm điều đó. Phản bác của Loschmidt đối với Boltzmann, phép tính của Borel về việc một sự đảo ngược phải hoàn hảo đến mức nào, tiếng vọng spin của Hahn, thí nghiệm ở MIT đã đảo ngược các lực giữa các hạt nhân, một photon được tua ngược ở Vienna, và một đề xuất năm 2026 về một chiếc hộp chứa nguyên tử, trong đó thời gian chạy ngược. Mỗi cách có thể lùi lại được bao xa, và điều gì chặn chúng lại? Và liệu có nơi nào mà chính các định luật vật lý phân biệt được chiều tới với chiều lui?
+Video này đi theo những người đã thử làm điều đó. Phản bác của Loschmidt đối với Boltzmann, phép tính của Borel về việc một sự đảo ngược phải hoàn hảo đến mức nào, tiếng vọng spin của Hahn, thí nghiệm ở MIT đã đảo ngược các lực giữa các hạt nhân, một photon được tua ngược ở Vienna, và một đề xuất năm 2026 về một chiếc hộp chứa nguyên tử, trong đó thời gian chạy ngược. Với mỗi cách, ta quay ngược được bao xa, và điều gì chặn ta lại? Và liệu có nơi nào mà chính các định luật vật lý phân biệt được thời gian đang trôi xuôi hay trôi ngược?
 
 Nguồn: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -433,7 +433,7 @@ Co by bylo potřeba, aby čas běžel pozpátku?
 ```
 Kapka modrého barviva, rozmazaná ve sklenici sirupu do slabého oparu. Otoč vnitřním válcem sklenice zpátky a kapka se vrátí. Je to skutečný pokus, poprvé popsaný v roce 1960, a fyzikální zákony fungují stejně dobře i pozpátku. Proč tedy čas běží jen dopředu a co by doopravdy bylo potřeba, aby běžel pozpátku?
 
-Video sleduje lidi, kteří to zkusili. Loschmidtovu námitku proti Boltzmannovi, Borelův výpočet, jak dokonalé by takové obrácení muselo být, Hahnovo spinové echo, pokus na MIT, který obrátil síly mezi jádry, foton přetočený zpátky ve Vídni a návrh z roku 2026 na krabici s atomy, ve které čas běží pozpátku. Jak daleko zpátky se kterýkoli z nich dostane a co ho zastaví? A existuje vůbec místo, kde samy fyzikální zákony rozliší dopředu od dozadu?
+Video sleduje lidi, kteří to zkusili. Loschmidtovu námitku proti Boltzmannovi, Borelův výpočet, jak dokonalé by takové obrácení muselo být, Hahnovo spinové echo, pokus na MIT, který obrátil síly mezi jádry, foton přetočený zpátky ve Vídni a návrh z roku 2026 na krabici s atomy, ve které čas běží pozpátku. Jak daleko zpátky se kterýkoli z nich dostane a co ho zastaví? A existuje vůbec místo, kde samy fyzikální zákony poznají, jestli čas běží dopředu, nebo pozpátku?
 
 Zdroje: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 
@@ -472,7 +472,7 @@ Všechny ostatní archivní snímky jsou volné dílo.
 ```
 Una gota de tinte azul, estirada en un frasco de jarabe hasta quedar en una tenue neblina. Gira el cilindro interior del frasco hacia atrás, y la gota reaparece. Es una demostración real, descrita por primera vez en 1960, y las leyes de la física funcionan igual de bien al revés. Entonces, ¿por qué el tiempo solo avanza, y qué haría falta de verdad para que corriera hacia atrás?
 
-Este vídeo sigue a quienes lo intentaron. La objeción de Loschmidt a Boltzmann, el cálculo de Borel sobre lo perfecta que tendría que ser una inversión, el eco de espín de Hahn, el experimento del MIT que invirtió las fuerzas entre los núcleos, un fotón al que se hizo retroceder en Viena y una propuesta de 2026: una caja de átomos en la que el tiempo corre hacia atrás. ¿Hasta dónde puede retroceder cada uno, y qué lo detiene? ¿Y hay algún lugar donde las propias leyes de la física distingan hacia delante de hacia atrás?
+Este vídeo sigue a quienes lo intentaron. La objeción de Loschmidt a Boltzmann, el cálculo de Borel sobre lo perfecta que tendría que ser una inversión, el eco de espín de Hahn, el experimento del MIT que invirtió las fuerzas entre los núcleos, un fotón al que se hizo retroceder en Viena y una propuesta de 2026: una caja de átomos en la que el tiempo corre hacia atrás. ¿Hasta dónde puede retroceder cada uno, y qué lo detiene? ¿Y hay algún lugar donde las propias leyes de la física puedan distinguir si el tiempo avanza o retrocede?
 
 Fuentes: J. P. Heller, Am. J. Phys. (1960); Stanford Encyclopedia of Philosophy, Boltzmann's Work in Statistical Physics; É. Borel, J. Phys. (1913), Introduction géométrique à quelques théories physiques (1914); E. L. Hahn, Phys. Rev. (1950); W.-K. Rhim, A. Pines, J. S. Waugh, Phys. Rev. Lett. (1970), Phys. Rev. B (1971); P. Schiansky et al., Optica (2023); Y. Aharonov, A. C. Elitzur, arXiv:2611.12971 (2026); J. H. Christenson, J. W. Cronin, V. L. Fitch, R. Turlay, Phys. Rev. Lett. (1964); CPLEAR Collaboration, Phys. Lett. B (1998); BaBar Collaboration, Phys. Rev. Lett. (2012); J. Orban, A. Bellemans, Phys. Lett. A (1967); D. Levesque, L. Verlet, J. Stat. Phys. (1993).
 

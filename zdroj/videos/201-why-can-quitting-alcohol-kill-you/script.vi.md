@@ -11,13 +11,13 @@ nếu đột ngột ngừng uống hoàn toàn.
 
 <!-- S03 -->
 Không phải thấy khó chịu. Mà là chết.
-Và đây không phải câu dọa.
+Và đây không phải lời dọa suông.
 Hướng dẫn y khoa của Anh cũng nói như vậy:
 người đã phụ thuộc rượu
 nên tránh giảm uống đột ngột.
 
 <!-- S04 -->
-Vậy ngừng một chất độc lại có thể giết bạn?
+Vậy ngừng dùng một chất độc lại có thể giết bạn?
 Và điều này không đúng với mọi chất gây nghiện.
 Cai heroin rất khổ sở,
 nhưng tự bản thân nó hiếm khi gây tử vong.
@@ -87,11 +87,11 @@ Phải mất nhiều ngày.
 <!-- S15 -->
 Đó chính là hội chứng cai.
 Không phải rượu gây hại trên đường rời khỏi cơ thể,
-mà là sự điều chỉnh của chính bộ não,
-vẫn tiếp tục chạy dù không còn gì để cân bằng.
+mà là cơ chế thích nghi của chính bộ não,
+vẫn tiếp tục hoạt động mà không còn gì cân bằng nó.
 
 <!-- S16 -->
-Nó diễn ra theo một lịch trình đại khái.
+Triệu chứng diễn ra theo các mốc, đại khái như sau.
 Trong vòng 6 đến 24 giờ
 sau ly rượu cuối cùng:
 run tay, đổ mồ hôi, tim đập nhanh,
@@ -136,7 +136,7 @@ khi họ ngừng hoặc giảm uống.
 
 <!-- S23 -->
 Chỉ 3 đến 5 trên 100 người trong số đó
-tiến triển thành delirium tremens.
+về sau bị delirium tremens.
 Nó có thể gây tử vong.
 Điều trị hiện đại đã khiến khả năng đó
 thấp hơn nhiều.
@@ -144,8 +144,8 @@ thấp hơn nhiều.
 <!-- S24 -->
 Và nó có thể nặng hơn sau mỗi lần.
 Những người đã trải qua
-nhiều lần cai
-thường bị những đợt cai nặng hơn.
+nhiều đợt hội chứng cai
+thường bị những đợt sau nặng hơn.
 Ở động vật, việc cai lặp đi lặp lại
 rõ ràng khiến lần sau tệ hơn.
 
@@ -211,9 +211,9 @@ nửa còn lại của câu hỏi.
 
 <!-- S35 -->
 Heroin cũng làm thay đổi não.
-Dùng nó mỗi ngày,
-và não sẽ thích nghi với nó.
-Ngừng lại, và bạn rơi vào hội chứng cai.
+Nếu dùng nó mỗi ngày,
+não sẽ thích nghi với nó.
+Khi ngừng lại, bạn sẽ bị hội chứng cai.
 
 <!-- S36 -->
 Rất kinh khủng. Lo âu, đổ mồ hôi,
@@ -246,13 +246,13 @@ thường không gây ra co giật
 hay mê sảng như khi cai rượu.
 
 <!-- S41 -->
-Rượu tác động lên một thứ rộng hơn nhiều.
+Rượu tác động trên một phạm vi rộng hơn nhiều.
 GABA là chiếc phanh
 của các tế bào thần kinh trên khắp não.
 
 <!-- S42 -->
-Làm yếu chiếc phanh đó ở mọi nơi,
-và các tế bào thần kinh có thể bắt đầu phóng điện cùng lúc,
+Khi chiếc phanh đó yếu đi ở mọi nơi,
+các tế bào thần kinh có thể bắt đầu phóng điện cùng lúc,
 mất kiểm soát.
 Đó chính là cơn co giật.
 
@@ -271,7 +271,7 @@ và có thể đe dọa tính mạng.
 
 <!-- S45 -->
 Heroin có mối nguy riêng của nó.
-Chỉ là theo chiều ngược lại.
+Chỉ có điều là ngược lại.
 Không phải lúc ngừng.
 Mà là lúc dùng lại.
 
@@ -288,12 +288,12 @@ cao gấp 129 lần
 so với những người khác trong bang.
 
 <!-- S48 -->
-Liều cũ giáng vào một cơ thể
+Vẫn là liều như trước, nhưng cơ thể
 đã mất khả năng dung nạp.
 
 <!-- S49 -->
-Hai chất, và sự dung nạp
-chống lại bạn theo cả hai chiều.
+Với hai chất này, sự dung nạp
+gây hại cho bạn theo hai cách ngược nhau.
 Với heroin, nguy hiểm là quay lại dùng.
 Với rượu, nguy hiểm chính là việc ngừng.
 
@@ -321,7 +321,7 @@ Nó lắp lại chiếc phanh bị thiếu.
 Phương pháp điều trị tiêu chuẩn ngày nay
 làm điều tương tự, nhưng an toàn hơn.
 Một loại benzodiazepine.
-Nó tác động lên cùng chiếc phanh như rượu.
+Nó tác động lên chính chiếc phanh mà rượu tác động.
 
 <!-- S54 -->
 Liều được điều chỉnh theo triệu chứng,
@@ -350,14 +350,14 @@ và ngừng rượu lại có thể giết bạn.
 <!-- S58 -->
 Lời cảnh báo đó không nói
 rằng rượu tốt cho bạn.
-Nó cho thấy não giỏi đến mức nào
-trong việc thích nghi.
+Nó cho thấy não có thể thích nghi
+tốt đến mức nào.
 
 <!-- S59 -->
 Lấy rượu đi đột ngột,
 và thứ còn lại không phải bộ não cũ.
 Mà là câu trả lời của não dành cho rượu,
-khi chẳng còn rượu nào để đáp lại nữa.
+khi chẳng còn gì để não đáp lại nữa.
 
 <!-- S60 -->
 Vậy đây là câu hỏi dành cho bạn.

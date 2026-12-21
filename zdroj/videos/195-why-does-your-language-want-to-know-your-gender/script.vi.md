@@ -27,7 +27,7 @@ Vậy mà ở đây, nó chẳng quan tâm.
 Tiếng Pháp thì có quan tâm... nhưng chủ yếu là trên giấy.
 {fr} J'étais fatigué.
 {fr} J'étais fatiguée.
-Khi viết, phụ nữ được thêm một chữ e.
+Khi viết, dạng giống cái có thêm một chữ e.
 Khi nói, bạn không nghe ra sự khác biệt.
 
 <!-- S06 -->
@@ -62,13 +62,13 @@ không có từ riêng cho "he" và "she".
 Đó là một mẫu, không phải tổng điều tra.
 Nhưng xu hướng thì rõ ràng.
 Có từ riêng cho "he" và "she"
-không phải là mặc định của con người.
+không phải là quy luật chung của ngôn ngữ loài người.
 Đó chỉ là thói quen của một số ngôn ngữ.
 
 <!-- S11 -->
 Vậy tại sao ngôn ngữ của bạn lại muốn biết?
 Và liệu đó có phải cùng một câu hỏi
-ở mọi ngôn ngữ có hỏi điều đó?
+ở mọi ngôn ngữ muốn biết điều đó?
 
 <!-- S12 -->
 Trước hết, có ba thứ
@@ -85,8 +85,8 @@ còn quyển sách là giống trung.
 Chẳng điều gì trong đó liên quan đến giới tính sinh học.
 Trong tiếng Đức, "cô bé" là giống trung:
 {de} das Mädchen.
-Đuôi từ biến một từ thành dạng nhỏ
-luôn khiến nó thành giống trung.
+Đuôi từ chỉ sự nhỏ bé
+luôn khiến từ đó thành giống trung.
 Tiếng Séc cũng vậy:
 {cs} to děvče.
 
@@ -104,13 +104,13 @@ và tính từ tiếng Séc lúc nãy.
 
 <!-- S17 -->
 Đó là ba chỗ khác nhau
-mà giới tính có thể xuất hiện.
+mà giống ngữ pháp có thể xuất hiện.
 Chúng thường đi cùng nhau,
 nhưng không phải là một.
-Vì vậy "ngôn ngữ của bạn có mang giới tính không?"
+Vì vậy "ngôn ngữ của bạn có phân biệt giống không?"
 là một câu hỏi sai.
 Câu hỏi đúng hơn là:
-nó đặt giới tính ở đâu?
+nó thể hiện giống ở đâu?
 
 <!-- S18 -->
 Hãy bắt đầu với tiếng Anh.
@@ -129,15 +129,15 @@ không phải là bạn,
 và cũng không phải người bạn đang nói chuyện cùng.
 
 <!-- S20 -->
-Vậy với người không thuộc giới nào trong hai,
+Vậy với người không phải nam cũng không phải nữ,
 tiếng Anh chỉ cần đổi đúng một từ.
 Và nó đã có sẵn từ đó rồi.
 
 <!-- S21 -->
 "Someone left their umbrella."
 Đó là "they" số ít.
-Từ điển Oxford English Dictionary truy nguồn gốc của nó
-đến một bài thơ từ khoảng năm 1375.
+Từ điển Oxford English Dictionary ghi nhận cách dùng này
+trong một bài thơ từ khoảng năm 1375.
 
 <!-- S22 -->
 Năm 2019, Merriam-Webster đã thêm
@@ -193,9 +193,9 @@ so với quy tắc rằng "he"
 phải đảm nhận vai trò đó.
 
 <!-- S30 -->
-Tiếng Đức giữ giới tính ở một chỗ khác:
+Tiếng Đức thể hiện giống ở một chỗ khác:
 trong danh từ.
-"I'm tired" không để lộ gì.
+Trong tiếng Đức, "I'm tired" không để lộ gì.
 "I'm a teacher" thì có.
 {de} Ich bin Lehrer.
 {de-f} Ich bin Lehrerin.
@@ -203,7 +203,7 @@ trong danh từ.
 <!-- S31 -->
 Và ở số nhiều,
 theo truyền thống, giống đực bao gồm tất cả mọi người.
-99 phụ nữ và 1 đàn ông
+99 phụ nữ và 1 người đàn ông
 gộp lại là 100 Lehrer.
 
 <!-- S32 -->
@@ -217,7 +217,7 @@ cùng các ký hiệu tương tự,
 trong trường học và cơ quan công quyền của bang.
 
 <!-- S33 -->
-Với một người nói tiếng Đức phi nhị nguyên giới,
+Với một người phi nhị nguyên giới nói tiếng Đức,
 vấn đề thật ra không nằm ở đại từ.
 Mà ở mọi danh từ chỉ người.
 Giáo viên, bác sĩ, sinh viên, bạn bè.
@@ -230,7 +230,7 @@ Sẽ thế nào nếu giới tính chỉ tồn tại trong chữ viết?
 Chúng ta đã nghe tiếng Pháp rồi.
 Fatigué và fatiguée phát âm giống nhau.
 Vậy với một số từ,
-người nói tiếng Pháp có thể giữ mơ hồ khi nói,
+người nói tiếng Pháp có thể không để lộ gì khi nói,
 nhưng ngay khi viết ra,
 họ phải chọn một chữ cái.
 
@@ -256,8 +256,8 @@ mới chỉ có khoảng 100 năm tuổi.
 Trước đó, một chữ dùng cho tất cả mọi người.
 Rồi những nhà văn dịch sách châu Âu
 cần một cách để viết "she".
-Khoảng năm 1917, nhà thơ Liu Bannong
-được cho là người đưa ra lời giải:
+Nhà thơ Liu Bannong được cho là
+người đưa ra lời giải vào khoảng năm 1917:
 chữ dành cho "he",
 với bộ thủ mang nghĩa "người"
 được thay bằng bộ thủ mang nghĩa "phụ nữ".
@@ -265,7 +265,7 @@ với bộ thủ mang nghĩa "người"
 <!-- S40 -->
 Vậy tiếng Anh mất đi giống ngữ pháp
 qua nhiều thế kỷ.
-Tiếng Trung gán giới tính cho đại từ viết của mình
+Tiếng Trung lại thêm giống cho đại từ trong chữ viết
 chỉ trong một thế hệ.
 Còn khẩu ngữ tiếng Quan Thoại đến nay vẫn chưa có.
 
@@ -276,13 +276,13 @@ Chỉ có ngòi bút là phải quyết định.
 
 <!-- S42 -->
 Giờ quay lại tiếng Séc,
-nơi giới tính không chỉ nằm trong một từ.
+nơi giống ngữ pháp không chỉ nằm trong một từ.
 Nó lan ra khắp cả câu.
 
 <!-- S43 -->
 "Yesterday I was tired,
 so I went home early and made dinner."
-Trong tiếng Anh, không có giới tính nào cả.
+Trong tiếng Anh, giống không xuất hiện lần nào.
 Trong tiếng Séc, có tới bốn lần.
 {cs} Včera jsem byla unavená,
 {cs} tak jsem šla dřív domů
@@ -291,10 +291,10 @@ Trong tiếng Séc, có tới bốn lần.
 <!-- S44 -->
 Và không chỉ ở thì quá khứ.
 Ngay cả "tôi mệt", ngay lúc này,
-cũng cần một đuôi từ theo giới tính.
+trong tiếng Séc cũng cần đuôi từ theo giống.
 
 <!-- S45 -->
-Vậy một người nói tiếng Séc phi nhị nguyên giới sẽ nói gì?
+Vậy một người phi nhị nguyên giới nói tiếng Séc sẽ nói gì?
 Không có một câu trả lời duy nhất,
 và cũng không có câu trả lời chính thức.
 
@@ -324,8 +324,8 @@ Nhưng bạn không thể đọc to một dấu gạch chéo.
 
 <!-- S46d -->
 Mỗi mẹo chỉ dùng được cho một hai câu.
-Thử nói cả một cuộc trò chuyện theo cách đó,
-và bạn sẽ nghe như đang lảng tránh,
+Thử nói theo cách đó suốt cả cuộc trò chuyện xem,
+nghe sẽ như bạn đang lảng tránh,
 hoặc như một tờ khai hành chính.
 Tiếng Séc không có giải pháp tốt,
 chỉ có những giải pháp đỡ tệ hơn.
@@ -337,7 +337,7 @@ và mỗi câu nói về bản thân
 là một quyết định nhỏ.
 
 <!-- S47b -->
-Và đây là một người nói thực sự không thuộc giới nào.
+Và đây là một "người nói" thực sự chẳng phải nam hay nữ.
 Hãy hỏi một trợ lý AI điều gì đó bằng tiếng Séc.
 Khi nó thừa nhận mắc lỗi,
 nó phải chọn:
@@ -348,7 +348,7 @@ Hoặc thậm chí là giống trung:
 Một chương trình không có giới tính,
 nhưng câu nói vẫn cần có.
 Và đôi khi, ngay trong một cuộc trò chuyện,
-nó chuyển qua lại giữa cả ba.
+trợ lý chuyển qua lại giữa cả ba.
 
 <!-- S47c -->
 Và nó cũng phải chọn một giống cho bạn.
@@ -362,7 +362,7 @@ Tiếng Ba Lan cũng gặp vấn đề tương tự,
 và một lời giải đến từ khoa học viễn tưởng.
 Năm 2004, Jacek Dukaj viết một cuốn tiểu thuyết
 về những sinh thể đã rời bỏ thân xác của mình,
-và cho họ những dạng động từ không thuộc giống nào.
+và cho họ dạng động từ không thuộc giống đực hay giống cái.
 Ngày nay, một số người Ba Lan phi nhị nguyên giới dùng chúng.
 
 <!-- S49 -->
@@ -372,15 +372,15 @@ trong từ "bạn".
 
 <!-- S50 -->
 Khi nói với đàn ông, "bạn" là atá.
-Khi nói với phụ nữ, là at.
+Còn khi nói với phụ nữ thì là at.
 Và thì hiện tại cũng thay đổi.
-"You write" là kotev khi nói với đàn ông,
+"Bạn viết" là kotev khi nói với đàn ông,
 và kotevet khi nói với phụ nữ.
-Ngay cả "I write" cũng có hai dạng.
+Ngay cả "tôi viết" cũng có hai dạng.
 
 <!-- S51 -->
 Vậy trong tiếng Hebrew, bạn không thể nói
-"you write" với một người lạ
+"bạn viết" với một người lạ
 mà không phải đoán họ là đàn ông
 hay phụ nữ.
 
@@ -389,12 +389,12 @@ hay phụ nữ.
 Trong cùng cuộc khảo sát đó,
 chỉ 20 trong số
 378 ngôn ngữ
-có giới tính trong từ chỉ "tôi" hoặc "bạn".
+phân biệt giống trong từ chỉ "tôi" hoặc "bạn".
 
 <!-- S53 -->
-Những người nói tiếng Hebrew phi nhị nguyên giới
+Những người phi nhị nguyên giới nói tiếng Hebrew
 đã đề xuất cả một bộ đuôi từ thứ ba.
-Đó không phải là một từ mới.
+Đó không chỉ là một từ mới.
 Đó là một cột mới
 trong mọi bảng ngữ pháp.
 
@@ -407,20 +407,20 @@ không bao giờ hỏi gì cả.
 {hu} Ő orvos.
 {tr} O doktor.
 Tiếng Phần Lan, tiếng Hungary và tiếng Thổ Nhĩ Kỳ.
-Cả ba câu đều có nghĩa là "he is a doctor",
-hoặc "she is a doctor".
+Cả ba câu đều có nghĩa là "anh ấy là bác sĩ",
+hoặc "cô ấy là bác sĩ".
 Câu nói không cho biết.
 
 <!-- S56 -->
-Không có đại từ mới, không cải cách,
-không có đuôi từ đặc biệt.
+Không cần đại từ mới, không cần cải cách,
+không cần đuôi từ đặc biệt.
 Với một người phi nhị nguyên giới,
 ngữ pháp không ép phải chọn.
 
 <!-- S57 -->
 Tiếng Phần Lan còn một điều bất ngờ nữa.
 Trong lời nói hằng ngày,
-người Phần Lan thường không gọi một người là hän.
+người Phần Lan thường không dùng hän để chỉ một người.
 Họ nói "se",
 từ thông thường tương đương với "it".
 Hän là từ chuẩn,
@@ -428,9 +428,9 @@ từ mà bạn sẽ thấy trong văn viết
 và lời nói trang trọng.
 
 <!-- S58 -->
-Trong tiếng Séc, gọi một người là "it"
+Trong tiếng Séc, dùng từ tương đương "it" cho một người
 sẽ nghe kỳ quặc, thậm chí xúc phạm.
-Khi nói tiếng Phần Lan, điều đó hoàn toàn bình thường.
+Trong khẩu ngữ Phần Lan, điều đó hoàn toàn bình thường.
 Một từ nghe thiếu tôn trọng
 trong ngôn ngữ này
 có thể hoàn toàn bình thường trong ngôn ngữ khác.
@@ -456,7 +456,7 @@ không thể thay đổi được nữa.
 <!-- S62 -->
 Một ngôn ngữ có thể trung tính về giới
 mà xã hội của nó không hề trung tính về giới.
-Và một ngôn ngữ mà giới tính có mặt khắp nơi
+Và một ngôn ngữ mà giống ngữ pháp có mặt khắp nơi
 vẫn có thể nhường chỗ cho điều mới.
 
 <!-- S63 -->
@@ -472,7 +472,7 @@ dùng hen cho nhân vật chính.
 Và năm 2015, nó được đưa vào
 danh mục từ của Viện Hàn lâm Thụy Điển.
 Không ai bỏ phiếu về nó cả.
-Đủ nhiều người bắt đầu dùng từ này,
+Có đủ nhiều người bắt đầu dùng từ này,
 và những người còn lại đều hiểu.
 
 <!-- S65 -->
@@ -484,8 +484,8 @@ có nghĩa y hệt nhau
 trong mọi ngôn ngữ kể trên.
 
 <!-- S66 -->
-Nó hỏi vì lịch sử.
-Một số ngôn ngữ đặt giới tính vào một đại từ.
+Nó hỏi vì lý do lịch sử.
+Một số ngôn ngữ thể hiện giống ngữ pháp ở một đại từ.
 Một số rải nó khắp mọi câu.
 Một số chỉ giữ nó trong chữ viết.
 Và một số không bao giờ hỏi gì cả.

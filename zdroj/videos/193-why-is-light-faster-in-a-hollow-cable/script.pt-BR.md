@@ -5,7 +5,7 @@ dentro de um fio de vidro.
 E, no vidro, a luz é lenta.
 
 <!-- S02 -->
-Não lenta pelos nossos padrões.
+Quer dizer, não para os nossos padrões.
 Ela ainda percorre duzentos mil
 quilômetros a cada segundo.
 Mas isso são só dois terços
@@ -49,10 +49,10 @@ então percorre um caminho mais longo, em zigue-zague.
 
 <!-- S09 -->
 Dá para testar isso.
-Meça o vidro sozinho,
-e a luz nele é cerca de um terço mais lenta.
-Meça a fibra pronta,
-e a diferença entre os dois
+Meça a velocidade da luz só no vidro,
+e ela é cerca de um terço menor.
+Meça na fibra pronta,
+e a diferença entre as duas medidas
 é de menos de meio por cento.
 
 <!-- S10 -->
@@ -106,7 +106,7 @@ Ele emite uma pequena onda própria,
 na mesma frequência.
 
 <!-- S18 -->
-E essa pequena onda está fora de compasso.
+E essa pequena onda está defasada.
 Ela fica para trás
 em relação à luz que a criou.
 
@@ -120,8 +120,8 @@ que está atrasada.
 A soma é a mesma onda,
 empurrada um pouquinho para trás.
 As cristas chegam
-uma fração mais tarde
-do que chegariam.
+um instante mais tarde
+do que chegariam sem isso.
 
 <!-- S21 -->
 Um átomo dá um empurrãozinho minúsculo.
@@ -135,10 +135,10 @@ cada vez mais para trás.
 E um sinal de verdade
 não é uma única onda perfeita.
 É um pulso curto,
-feito de uma faixa estreita de frequências.
+feito de ondas numa faixa estreita de frequências.
 O vidro segura cada uma delas
 por um tempo um pouco diferente,
-então o ponto onde todas se alinham,
+então o ponto onde as cristas delas se alinham,
 o próprio pulso,
 fica ainda mais para trás que as cristas.
 Esse é o atraso que importa num cabo.
@@ -146,7 +146,7 @@ Esse é o atraso que importa num cabo.
 <!-- S23 -->
 Aí vem a parte estranha.
 Nessa descrição, cada onda individual
-viaja à velocidade total da luz.
+viaja à velocidade máxima da luz.
 Mas elas não viajam sozinhas.
 
 <!-- S24 -->
@@ -184,23 +184,23 @@ que desacelera a luz um pouco mais
 que o vidro em volta dele.
 
 <!-- S30 -->
-A luz que bate na borda
-num ângulo raso não consegue sair.
-Ela é refletida de volta, por completo,
-de novo e de novo, por quilômetros.
+A luz que chega à borda
+quase paralela a ela não consegue sair.
+É toda refletida de volta,
+vez após vez, por quilômetros.
 
 <!-- S31 -->
 Mas isso só funciona
 quando o núcleo é a parte mais lenta.
 Faça o núcleo de ar,
-e é o contrário.
+e acontece o contrário.
 
 <!-- S32 -->
 A luz num núcleo de ar
-não quica direitinho no vidro.
-A cada quique, um pouco dela vaza para dentro dele.
-Um simples tubo de vidro
-deixa a luz simplesmente escorrer para fora.
+não é refletida por inteiro pelo vidro.
+A cada quique, um pouco dela vaza para dentro do vidro.
+Um tubo de vidro comum
+simplesmente deixa a luz escapar.
 
 <!-- S33 -->
 Para manter a luz no ar,
@@ -232,7 +232,7 @@ por uns três centímetros.
 <!-- S38 -->
 Nos anos seguintes,
 ela melhorou muito,
-e aí bateu num muro.
+e aí deu de cara com uma parede.
 Suas finas paredes de vidro
 tinham ondulações minúsculas,
 congeladas ali quando a fibra foi puxada.
@@ -264,7 +264,7 @@ uma parede de vidro faz uma coisa
 que você já viu numa bolha de sabão.
 
 <!-- S43 -->
-As cores de uma bolha vêm de ela ser tão fina.
+Uma bolha tem cores porque é muito fina.
 A luz reflete na face da frente da película,
 e na de trás,
 e os dois reflexos se somam
@@ -274,14 +274,14 @@ para algumas cores e se cancelam para outras.
 Na espessura certa
 para a luz do seu cabo,
 os dois reflexos interferem
-de um jeito que a parede de vidro vira
-uma rota de saída ruim.
+de um jeito que fica difícil
+a luz escapar pela parede de vidro.
 A maior parte da luz
 volta para o núcleo oco.
 
 <!-- S45 -->
 Ou seja, quem segura a luz lá dentro
-não é uma parede sólida.
+não é uma parede maciça.
 São reflexos
 nessas finas películas de vidro,
 moldados pela interferência.
@@ -339,7 +339,7 @@ vamos voltar a 1966.
 
 <!-- S55 -->
 Naquela época, a fibra de vidro era inútil
-em qualquer distância de verdade.
+para qualquer distância maior.
 Depois de só 20 metros,
 99% da luz
 já tinha sumido.
@@ -361,20 +361,20 @@ a Corning fez uma fibra que conseguia isso.
 Mais tarde, Kao ganhou um Prêmio Nobel.
 
 <!-- S59 -->
-Depois vieram décadas
-de vidro cada vez mais limpo,
+Depois, durante décadas,
+o vidro foi ficando cada vez mais puro,
 até que o próprio vidro virou o limite.
 
 <!-- S60 -->
 Mesmo o vidro perfeitamente puro
-tem minúsculas ondulações congeladas
-na sua densidade.
+tem minúsculas variações de densidade
+congeladas nele.
 Elas espalham a luz,
 do mesmo jeito que o ar espalha a luz do sol
 e deixa o céu azul.
 
 <!-- S61 -->
-Isso não dá para limpar.
+Isso não dá para eliminar.
 Nos últimos quarenta anos,
 a melhor fibra de vidro melhorou
 menos de 10%.
@@ -398,15 +398,15 @@ Para algumas pessoas, é tudo.
 <!-- S65 -->
 Em 2010, uma empresa gastou
 cerca de 300 milhões de dólares
-num cabo de vidro mais reto
+num cabo de vidro com um trajeto mais reto
 de Chicago a Nova Jersey,
 para quem negocia ações.
 Uma ida e volta levava 13 milissegundos.
 
 <!-- S66 -->
-Em menos de três anos,
-torres de micro-ondas o superaram
-pelo ar.
+Em três anos,
+torres de micro-ondas já batiam esse tempo,
+mandando o sinal pelo ar.
 Cerca de 8 milissegundos.
 
 <!-- S67 -->
@@ -425,9 +425,9 @@ para a rede dos seus data centers.
 <!-- S69 -->
 Por meio século,
 o jeito de mandar a luz mais longe
-era deixar o vidro mais limpo.
-O que finalmente o superou
-foi quase nada.
+era deixar o vidro mais puro.
+No fim, o que venceu o vidro
+foi praticamente o nada.
 
 <!-- S70 -->
 Então aqui vai uma pergunta para você.

@@ -26,7 +26,7 @@ pertama kali dipaparkan tahun 1960,
 dan masih ditunjukkan di kuliah fisika.
 
 <!-- S06 -->
-Jadi, pencampuran bisa dibatalkan.
+Jadi, pencampuran bisa dibalikkan.
 Setidaknya di stoples ini.
 Dan itu memunculkan pertanyaan yang mengganjal.
 Kalau kamu bisa melakukannya di sini,
@@ -36,8 +36,8 @@ apa yang menghalangimu melakukannya di mana saja?
 Di video sebelumnya, kita sudah membahas
 kenapa telur yang jatuh pecah
 dan tidak pernah menyatu kembali.
-Cara untuk pecah jauh lebih banyak
-daripada cara untuk tetap utuh.
+Ada jauh lebih banyak cara bagi telur
+untuk berada dalam keadaan pecah daripada utuh.
 
 <!-- S08 -->
 Kali ini, kita mengajukan
@@ -63,7 +63,7 @@ mematuhi hukum yang berlaku sama baiknya
 dalam arah terbalik.
 Jadi ambil gas apa saja yang baru bercampur,
 lalu balikkan arah gerak
-setiap molekulnya, satu per satu.
+setiap molekulnya, tanpa terkecuali.
 
 <!-- S13 -->
 Hukum-hukum itu akan membawa masing-masing
@@ -78,7 +78,7 @@ itu tidak mungkin berasal dari hukum-hukum itu saja.
 
 <!-- S15 -->
 Jawaban yang paling jelas adalah
-tidak ada yang bisa membalik setiap molekul.
+tidak ada yang bisa membalik gerak setiap molekul.
 Tapi masalahnya lebih parah lagi.
 Bahkan kalau kamu bisa,
 kamu harus melakukannya dengan sempurna.
@@ -86,7 +86,7 @@ kamu harus melakukannya dengan sempurna.
 <!-- S16 -->
 Tahun 1913, matematikawan Prancis
 Émile Borel menghitung
-seberapa tepat hal itu harus dilakukan.
+seberapa sempurna hal itu harus dilakukan.
 
 <!-- S17 -->
 Pindahkan satu gram materi saja
@@ -94,16 +94,16 @@ sejauh satu sentimeter,
 di sebuah bintang.
 
 <!-- S18 -->
-Gravitasinya di Bumi berubah
-dengan jumlah yang kecilnya tidak masuk akal.
+Di Bumi, tarikan gravitasi materi itu berubah
+sangat sedikit, sampai tidak masuk akal.
 Namun, dalam sepersejuta detik,
-molekul-molekul dalam stoples udara di sini
+molekul-molekul udara dalam stoples di sini
 akan mengikuti lintasan yang berbeda.
 
 <!-- S19 -->
-Jadi membalik gas bukan berarti
-mengetahui setiap molekul.
-Artinya juga mengetahui segala hal lainnya.
+Jadi, untuk membalikkan gerak suatu gas,
+tidak cukup hanya tahu keadaan setiap molekul.
+Segala hal lainnya juga harus kamu ketahui.
 
 <!-- S20 -->
 Kedengarannya tanpa harapan.
@@ -136,8 +136,8 @@ dan sinyalnya memudar.
 Keteraturan yang berubah jadi kabut.
 
 <!-- S25 -->
-Lalu Hahn menembak mereka
-dengan pulsa gelombang radio kedua.
+Lalu Hahn memberi inti-inti itu
+pulsa gelombang radio kedua.
 
 <!-- S26 -->
 Bayangkan para pelari di lintasan,
@@ -146,8 +146,8 @@ yang cepat melaju di depan,
 yang lambat tertinggal di belakang.
 
 <!-- S27 -->
-Sekarang semua orang berbalik
-dan berlari kembali dengan kecepatan yang sama.
+Sekarang masing-masing berbalik
+dan berlari kembali dengan kecepatannya semula.
 Pelari yang cepat harus menempuh jarak lebih jauh,
 tapi mereka cepat.
 Mereka semua tiba di garis start
@@ -165,11 +165,11 @@ Banyak pemindaian MRI di rumah sakit
 bertumpu padanya.
 
 <!-- S30 -->
-Tapi trik Hahn hanya membatalkan
+Tapi trik Hahn hanya meniadakan
 satu jenis ketidakteraturan.
 Inti-inti itu juga saling mendorong
 dan menarik satu sama lain,
-dan gema itu tidak bisa membatalkannya.
+dan gema itu tidak bisa meniadakannya.
 
 <!-- S31 -->
 Jadi pada tahun 1970,
@@ -190,35 +190,35 @@ Dan itu berhasil.
 Sinyalnya kembali.
 Tapi tidak sepenuhnya.
 Dan makin lama mereka menunggu
-sebelum membalik,
+sebelum membalik gaya-gaya itu,
 makin sedikit yang kembali.
 
 <!-- S35 -->
 Hal yang sama berlaku untuk tetesan pewarna.
 Tetesan itu tidak pernah kembali sempurna,
 karena selama silinder berputar,
-molekul pewarna juga sedikit berkeliaran
+molekul pewarna juga bergerak sedikit
 dengan sendirinya, secara acak.
 
 <!-- S36 -->
 Memutar balik silinder
-membatalkan peregangannya.
-Tapi tidak membatalkan keluyuran itu.
+membalikkan efek peregangannya.
+Tapi tidak membalikkan efek gerak acak itu.
 
 <!-- S37 -->
-Kamu bisa membatalkan apa pun
+Kamu bisa membalikkan apa pun
 yang masih ada di bawah kendalimu.
 
 <!-- S38 -->
 Begitu sebagian informasi
 bocor ke tempat yang tidak bisa kamu kendalikan,
-bagian itu hilang bagimu.
+bagian itu tak bisa kamu dapatkan lagi.
 
 <!-- S40 -->
 Tahun 2023, sebuah tim di Wina
-memutar mundur satu partikel cahaya
-melewati sebuah perubahan
-yang tidak pernah perlu diketahui oleh metode mereka.
+mengembalikan satu partikel cahaya
+ke keadaan sebelum suatu perubahan
+yang tak pernah perlu diketahui metode mereka.
 
 <!-- S41 -->
 Metode itu hanya perlu menjalankan
@@ -230,13 +230,13 @@ seperti keadaannya semula.
 <!-- S42 -->
 Satu foton kira-kira adalah sistem
 paling sederhana yang mungkin ada.
-Tapi itu pemutaran mundur sungguhan,
-atas perubahan yang tak diketahui metodenya sama sekali.
+Tapi sebuah perubahan benar-benar dibalikkan,
+padahal metodenya tak tahu apa pun tentangnya.
 
 <!-- S43 -->
 Dan pada November 2026,
 dua fisikawan mengusulkan
-untuk membawa gagasan ini jauh lebih jauh.
+untuk mengembangkan gagasan ini jauh lebih lanjut.
 
 <!-- S44 -->
 Yakir Aharonov dan Avshalom Elitzur
@@ -248,7 +248,7 @@ di mana jam itu berada dalam medan gravitasi.
 <!-- S45 -->
 Dan sebuah objek kuantum bisa berada
 dalam dua situasi sekaligus.
-Jadi, taruh sebuah kotak tertutup berisi atom
+Jadi, taruh kotak tertutup rapat berisi atom
 ke dalam dua situasi seperti itu sekaligus,
 di mana waktu berjalan dengan dua laju berbeda.
 
@@ -271,14 +271,14 @@ lalu jalankan prosedurnya.
 Kalau berhasil,
 sebagian atom akan keluar
 lebih tereksitasi daripada sebelumnya.
-Peluruhan yang dibatalkan.
+Pelepasan energi yang dibalikkan.
 
 <!-- S49 -->
 Ini hanya eksperimen pikiran.
 Bahkan dalam contoh mereka yang paling optimis,
-kira-kira satu percobaan dari
-angka 1 yang diikuti 23 nol
-akan lolos pemeriksaan.
+hanya sekitar satu percobaan,
+dari jumlah dengan 23 angka nol,
+yang akan lolos pemeriksaan.
 Para penulisnya sendiri
 menyebut angka seperti itu absurd.
 
@@ -297,7 +297,7 @@ tidak lagi cukup.
 Kamu butuh jauh lebih banyak,
 dan percobaan yang lolos pemeriksaan
 jadi makin langka secara eksponensial.
-Membatalkan sepermiliar detik
+Memundurkan waktu sepermiliar detik
 butuh sekitar satu juta versi.
 
 <!-- S53 -->
@@ -332,7 +332,7 @@ Tidak juga.
 Tahun 1964, James Cronin dan Val Fitch
 menemukan bahwa partikel tertentu bernama kaon
 melanggar sebuah simetri
-yang dikira fisikawan sempurna.
+yang dianggap sempurna oleh para fisikawan.
 
 <!-- S58 -->
 Lalu pada tahun 1998,
@@ -353,7 +353,7 @@ pada partikel yang lebih berat.
 <!-- S60 -->
 Jadi setidaknya ada satu tempat
 di mana hukum fisika
-bisa membedakan maju dari mundur.
+bisa membedakan waktu maju dan mundur.
 
 <!-- S61 -->
 Dan itu sama sekali tidak menjelaskan
@@ -382,7 +382,7 @@ persamaannya mengizinkan
 semua itu berjalan mundur.
 Yang membuatnya mustahil
 adalah segala sesuatu yang sudah
-membawa informasi pergi.
+membawa pergi informasi.
 
 <!-- S67 -->
 Sebagian cahaya yang dipancarkan layarmu

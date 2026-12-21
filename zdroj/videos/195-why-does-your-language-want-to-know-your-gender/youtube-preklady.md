@@ -49,7 +49,7 @@ Miksi kielesi haluaa tietää sukupuolesi?
 ```
 Englanniksi ”I was tired yesterday” ei kerro sinusta mitään. Tšekiksi lausetta ei voi sanoa tekemättä valintaa: mies sanoo yhden asian, nainen toisen. Miksi siis jotkin kielet haluavat tietää sukupuolesi ja toiset eivät kysy sitä koskaan?
 
-Video tarkastelee, mihin kielet oikeastaan sijoittavat suvun: yhteen ainoaan pronominiin (englanti), substantiiveihin (saksa), vain kirjoitukseen (ranska ja kiina), lähes jokaiseen lauseeseen (tšekki ja puola), sanaan ”sinä” (heprea) tai ei mihinkään (suomi, unkari, turkki). Matkan varrella: miten englanti menetti kieliopilliset sukunsa, miksi yksikön they on vuosisatoja vanhempi kuin sääntö, jonka mukaan englannin ”he” kattaa kaikki, miten naisesta käytettävä kiinan merkki syntyi noin sata vuotta sitten, mitä tekoälyavustaja tekee, kun tšekin kielioppi pakottaa sen valitsemaan suvun, ja miten ruotsi sai uuden pronominin ilman, että kukaan äänesti siitä.
+Video tarkastelee, mihin kielet oikeastaan sijoittavat suvun: yhteen ainoaan pronominiin (englanti), substantiiveihin (saksa), vain kirjoitukseen (ranska ja kiina), lähes jokaiseen lauseeseen (tšekki ja puola), sanaan ”sinä” (heprea) tai ei mihinkään (suomi, unkari, turkki). Matkan varrella: miten englanti menetti kieliopilliset sukunsa, miksi yksikön they on vuosisatoja vanhempi kuin sääntö, jonka mukaan englannin ”he” kattaa kaikki, miten kiinan merkki, joka vastaa englannin sanaa ”she”, syntyi noin sata vuotta sitten, mitä tekoälyavustaja tekee, kun tšekin kielioppi pakottaa sen valitsemaan suvun, ja miten ruotsi sai uuden pronominin ilman, että kukaan äänesti siitä.
 
 Lähteet: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, piirre 44A; Oxford English Dictionary ja Merriam-Webster yksikön they -pronominista; A. Fisher, A New Grammar (1745); Interpretation Act 1850, 4 §; Baijerin osavaltion hallitus, päätös 19. maaliskuuta 2024; Le Robert -verkkosanakirja, hakusana ”iel” (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Unkarin kansalliskokous, äänestys 19. toukokuuta 2020; Svenska Akademiens ordlista (2015).
 
@@ -143,7 +143,7 @@ Kenapa bahasamu ingin tahu gendermu?
 ```
 Dalam bahasa Inggris, "I was tired yesterday" sama sekali tidak menyebut apa pun tentang dirimu. Dalam bahasa Ceko, kamu tidak bisa mengatakannya tanpa harus memilih: laki-laki mengatakan satu hal, perempuan mengatakan hal lain. Jadi, kenapa sebagian bahasa ingin tahu gendermu, sementara yang lain tidak pernah bertanya?
 
-Video ini menelusuri di mana sebenarnya bahasa-bahasa menaruh gender: di satu kata ganti saja (bahasa Inggris), di kata benda (bahasa Jerman), hanya dalam tulisan (bahasa Prancis dan Tionghoa), di hampir setiap kalimat (bahasa Ceko dan Polandia), di kata "kamu" (bahasa Ibrani), atau tidak di mana pun (bahasa Finlandia, Hungaria, dan Turki). Di sepanjang jalan: bagaimana bahasa Inggris kehilangan gender gramatikalnya, kenapa "they" tunggal berabad-abad lebih tua daripada aturan bahwa "he" mencakup semua orang, bagaimana aksara Tionghoa untuk "she" diciptakan sekitar seratus tahun lalu, apa yang dilakukan asisten AI ketika tata bahasa Ceko memaksanya memilih gender, dan bagaimana bahasa Swedia mendapat kata ganti baru tanpa pemungutan suara sama sekali.
+Video ini menelusuri di mana sebenarnya bahasa-bahasa menaruh gender: di satu kata ganti saja (bahasa Inggris), di kata benda (bahasa Jerman), hanya dalam tulisan (bahasa Prancis dan Tionghoa), di hampir setiap kalimat (bahasa Ceko dan Polandia), di kata "kamu" (bahasa Ibrani), atau tidak di mana pun (bahasa Finlandia, Hungaria, dan Turki). Video ini juga membahas bagaimana bahasa Inggris kehilangan gender gramatikalnya, kenapa "they" tunggal berabad-abad lebih tua daripada aturan bahwa "he" mencakup semua orang, bagaimana aksara Tionghoa untuk "she" diciptakan sekitar seratus tahun lalu, apa yang dilakukan asisten AI ketika tata bahasa Ceko memaksanya memilih gender, dan bagaimana bahasa Swedia mendapat kata ganti baru tanpa pemungutan suara sama sekali.
 
 Sumber: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, fitur 44A; Oxford English Dictionary dan Merriam-Webster tentang "they" tunggal; A. Fisher, A New Grammar (1745); Interpretation Act 1850, pasal 4; pemerintah negara bagian Bavaria, keputusan 19 Maret 2024; kamus daring Le Robert, entri "iel" (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Majelis Nasional Hungaria, pemungutan suara 19 Mei 2020; Svenska Akademiens ordlista (2015).
 
@@ -237,7 +237,7 @@ Warum will deine Sprache dein Geschlecht wissen?
 ```
 Auf Englisch verrät „I was tired yesterday“ nichts über dich. Auf Tschechisch kannst du den Satz nicht sagen, ohne dich zu entscheiden: Ein Mann sagt das eine, eine Frau das andere. Warum wollen manche Sprachen also dein Geschlecht wissen, und andere fragen nie danach?
 
-Dieses Video schaut sich an, wo Sprachen das Geschlecht tatsächlich unterbringen: in einem einzigen Pronomen (Englisch), in den Substantiven (Deutsch), nur in der Schrift (Französisch und Chinesisch), in fast jedem Satz (Tschechisch und Polnisch), im Wort „du“ (Hebräisch) oder nirgends (Finnisch, Ungarisch, Türkisch). Unterwegs: wie das Englische seine grammatischen Geschlechter verlor, warum das Singular-they Jahrhunderte älter ist als die Regel, dass „he“ alle einschließt, wie das chinesische Schriftzeichen für „sie“ vor etwa hundert Jahren entstand, was ein KI-Assistent tut, wenn ihn die tschechische Grammatik zwingt, ein Geschlecht zu wählen, und wie das Schwedische ein neues Pronomen bekam, ohne dass jemand darüber abgestimmt hätte.
+Dieses Video schaut sich an, wo Sprachen das Geschlecht tatsächlich unterbringen: in einem einzigen Pronomen (Englisch), in den Substantiven (Deutsch), nur in der Schrift (Französisch und Chinesisch), in fast jedem Satz (Tschechisch und Polnisch), im Wort „du“ (Hebräisch) oder nirgends (Finnisch, Ungarisch, Türkisch). Dabei erfährst du, wie das Englische seine grammatischen Geschlechter verlor, warum das Singular-they Jahrhunderte älter ist als die Regel, dass „he“ alle einschließt, wie das chinesische Schriftzeichen für „sie“ vor etwa hundert Jahren entstand, was ein KI-Assistent tut, wenn ihn die tschechische Grammatik zwingt, ein Geschlecht zu wählen, und wie das Schwedische ein neues Pronomen bekam, ohne dass jemand darüber abgestimmt hätte.
 
 Quellen: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, Merkmal 44A; Oxford English Dictionary und Merriam-Webster zum Singular-they; A. Fisher, A New Grammar (1745); Interpretation Act 1850, § 4; Bayerische Staatsregierung, Beschluss vom 19. März 2024; Online-Wörterbuch Le Robert, Eintrag „iel“ (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Ungarische Nationalversammlung, Abstimmung vom 19. Mai 2020; Svenska Akademiens ordlista (2015).
 
@@ -331,7 +331,7 @@ Por que a sua língua quer saber o seu gênero?
 ```
 Em inglês, “I was tired yesterday” não diz nada sobre você. Em tcheco, não dá para dizer essa frase sem fazer uma escolha: um homem diz uma coisa, uma mulher diz outra. Então, por que algumas línguas querem saber o seu gênero, e outras nunca perguntam?
 
-Este vídeo mostra onde as línguas realmente colocam o gênero: num único pronome (inglês), nos substantivos (alemão), só na escrita (francês e chinês), em quase toda frase (tcheco e polonês), na palavra “você” (hebraico) ou em lugar nenhum (finlandês, húngaro, turco). No caminho: como o inglês perdeu os seus gêneros gramaticais, por que o they singular é séculos mais antigo do que a regra de que “he” inclui todo mundo, como o caractere chinês para “ela” foi criado há cerca de cem anos, o que um assistente de IA faz quando a gramática tcheca o obriga a escolher um gênero, e como o sueco ganhou um pronome novo sem que ninguém votasse nele.
+Este vídeo mostra onde as línguas realmente colocam o gênero: num único pronome (inglês), nos substantivos (alemão), só na escrita (francês e chinês), em quase toda frase (tcheco e polonês), na palavra “você” (hebraico) ou em lugar nenhum (finlandês, húngaro, turco). No caminho: como o inglês perdeu os seus gêneros gramaticais, por que o they singular é séculos mais antigo do que a regra de que “he” inclui todo mundo, como o caractere chinês para “ela” foi criado há cerca de cem anos, o que um assistente de IA faz quando a gramática tcheca o obriga a escolher um gênero, e como o sueco ganhou um pronome novo sem que houvesse nenhuma votação.
 
 Fontes: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, traço 44A; Oxford English Dictionary e Merriam-Webster sobre o they singular; A. Fisher, A New Grammar (1745); Interpretation Act 1850, seção 4; governo estadual da Baviera, decisão de 19 de março de 2024; dicionário on-line Le Robert, verbete “iel” (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Assembleia Nacional da Hungria, votação de 19 de maio de 2020; Svenska Akademiens ordlista (2015).
 
@@ -378,7 +378,7 @@ Dilin neden senin cinsiyetini bilmek istiyor?
 ```
 İngilizcede “I was tired yesterday” senin hakkında hiçbir şey söylemez. Çekçede bu cümleyi bir seçim yapmadan söyleyemezsin: erkek bir şey söyler, kadın başka bir şey. Peki neden bazı diller senin cinsiyetini bilmek istiyor da bazıları hiç sormuyor?
 
-Bu video, dillerin cinsiyeti aslında nereye koyduğuna bakıyor: tek bir zamire (İngilizce), isimlere (Almanca), yalnızca yazıya (Fransızca ve Çince), neredeyse her cümleye (Çekçe ve Lehçe), “sen” kelimesine (İbranice) ya da hiçbir yere (Fince, Macarca, Türkçe). Yol boyunca: İngilizcenin dilbilgisel cinsiyetlerini nasıl kaybettiği, tekil “they”in neden “he”nin herkesi kapsadığı kuralından yüzyıllarca daha eski olduğu, Çincede “she” için kullanılan karakterin yaklaşık yüz yıl önce nasıl yaratıldığı, Çek dilbilgisi bir yapay zekâ asistanını cinsiyet seçmeye zorladığında onun ne yaptığı ve İsveççenin kimse oylamadan nasıl yeni bir zamir edindiği.
+Bu video, dillerin cinsiyeti aslında nereye koyduğuna bakıyor: tek bir zamire (İngilizce), isimlere (Almanca), yalnızca yazıya (Fransızca ve Çince), neredeyse her cümleye (Çekçe ve Lehçe), “sen” kelimesine (İbranice) ya da hiçbir yere (Fince, Macarca, Türkçe). Videoda şu konulara da değiniliyor: İngilizcenin dilbilgisel cinsiyetlerini nasıl kaybettiği, tekil “they”in neden “he”nin herkesi kapsadığı kuralından yüzyıllarca daha eski olduğu, Çincede “she” için kullanılan karakterin yaklaşık yüz yıl önce nasıl yaratıldığı, Çek dilbilgisi bir yapay zekâ asistanını cinsiyet seçmeye zorladığında onun ne yaptığı ve İsveççenin kimse oylamadan nasıl yeni bir zamir edindiği.
 
 Kaynaklar: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, özellik 44A; Oxford English Dictionary ve Merriam-Webster, tekil “they” üzerine; A. Fisher, A New Grammar (1745); Interpretation Act 1850, madde 4; Bavyera eyalet hükümeti, 19 Mart 2024 tarihli karar; Le Robert çevrimiçi sözlüğü, “iel” maddesi (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Macaristan Ulusal Meclisi, 19 Mayıs 2020 tarihli oylama; Svenska Akademiens ordlista (2015).
 
@@ -425,7 +425,7 @@ Lisans: creativecommons.org/licenses/by/4.0
 ```
 Англійською «I was tired yesterday» нічого про тебе не каже. Чеською це речення не скажеш, не зробивши вибору: чоловік каже одне, жінка — інше. То чому одні мови хочуть знати твою стать, а інші ніколи не питають?
 
-У цьому відео ми дивимося, куди мови насправді кладуть рід: в один-єдиний займенник (англійська), в іменники (німецька), лише в письмо (французька й китайська), майже в кожне речення (чеська й польська), у слово «ти» (іврит) або нікуди (фінська, угорська, турецька). Дорогою: як англійська втратила граматичні роди, чому «they» в однині на століття старше за правило, що «he» охоплює всіх, як близько ста років тому з'явився китайський ієрогліф для «вона», що робить ШІ-асистент, коли чеська граматика змушує його вибрати рід, і як шведська отримала новий займенник, хоча ніхто за нього не голосував.
+У цьому відео ми дивимося, де мови насправді позначають рід: в одному-єдиному займеннику (англійська), в іменниках (німецька), лише на письмі (французька й китайська), майже в кожному реченні (чеська й польська), у слові «ти» (іврит) або ніде (фінська, угорська, турецька). А ще: як англійська втратила граматичні роди, чому «they» в однині на кілька століть старше за правило, що «he» охоплює всіх, як близько ста років тому з'явився китайський ієрогліф для «вона», що робить ШІ-асистент, коли чеська граматика змушує його вибрати рід, і як шведська отримала новий займенник без жодного голосування.
 
 Джерела: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, ознака 44A; Oxford English Dictionary і Merriam-Webster про «they» в однині; A. Fisher, A New Grammar (1745); Interpretation Act 1850, розд. 4; уряд Баварії, рішення від 19 березня 2024 року; онлайн-словник Le Robert, стаття «iel» (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Національні збори Угорщини, голосування 19 травня 2020 року; Svenska Akademiens ordlista (2015).
 
@@ -472,7 +472,7 @@ Tại sao ngôn ngữ của bạn lại muốn biết giới tính của bạn?
 ```
 Trong tiếng Anh, câu "I was tired yesterday" chẳng nói gì về bạn. Trong tiếng Séc, bạn không thể nói câu đó mà không phải lựa chọn: đàn ông nói một kiểu, phụ nữ nói một kiểu khác. Vậy tại sao có những ngôn ngữ muốn biết giới tính của bạn, còn những ngôn ngữ khác thì không bao giờ hỏi?
 
-Video này tìm hiểu xem các ngôn ngữ thực sự đặt giới tính ở đâu: trong một đại từ duy nhất (tiếng Anh), trong danh từ (tiếng Đức), chỉ trong chữ viết (tiếng Pháp và tiếng Trung), trong gần như mọi câu (tiếng Séc và tiếng Ba Lan), trong từ "bạn" (tiếng Hebrew), hoặc chẳng ở đâu cả (tiếng Phần Lan, tiếng Hungary, tiếng Thổ Nhĩ Kỳ). Trên đường đi: tiếng Anh đã mất các giống ngữ pháp như thế nào, vì sao "they" số ít lâu đời hơn hàng thế kỷ so với quy tắc rằng "he" bao gồm tất cả mọi người, chữ Hán dành cho "she" ra đời cách đây khoảng một trăm năm như thế nào, một trợ lý AI làm gì khi ngữ pháp tiếng Séc buộc nó phải chọn giới tính, và tiếng Thụy Điển có thêm một đại từ mới mà không cần ai bỏ phiếu ra sao.
+Video này tìm hiểu xem các ngôn ngữ thực sự thể hiện giống ngữ pháp ở đâu: trong một đại từ duy nhất (tiếng Anh), trong danh từ (tiếng Đức), chỉ trong chữ viết (tiếng Pháp và tiếng Trung), trong gần như mọi câu (tiếng Séc và tiếng Ba Lan), trong từ "bạn" (tiếng Hebrew), hoặc chẳng ở đâu cả (tiếng Phần Lan, tiếng Hungary, tiếng Thổ Nhĩ Kỳ). Video cũng giải thích tiếng Anh đã mất các giống ngữ pháp như thế nào, vì sao "they" số ít lâu đời hơn hàng thế kỷ so với quy tắc rằng "he" bao gồm tất cả mọi người, chữ Hán dành cho "she" ra đời cách đây khoảng một trăm năm như thế nào, một trợ lý AI làm gì khi ngữ pháp tiếng Séc buộc nó phải chọn giống ngữ pháp, và làm thế nào tiếng Thụy Điển có thêm một đại từ mới mà không hề có cuộc bỏ phiếu nào.
 
 Nguồn: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, đặc điểm 44A; Oxford English Dictionary và Merriam-Webster về "they" số ít; A. Fisher, A New Grammar (1745); Interpretation Act 1850, mục 4; chính quyền bang Bayern, quyết định ngày 19 tháng 3 năm 2024; từ điển trực tuyến Le Robert, mục từ "iel" (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Quốc hội Hungary, cuộc bỏ phiếu ngày 19 tháng 5 năm 2020; Svenska Akademiens ordlista (2015).
 
@@ -483,13 +483,13 @@ Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/v
 CHƯƠNG
 00:00 "I was tired yesterday"
 01:11 Ngôn ngữ nào mới là khác thường?
-01:43 Ba nơi giới tính ẩn mình
+01:43 Ba nơi giống ngữ pháp ẩn mình
 02:43 Tiếng Anh: một góc nhỏ
 03:38 Tiếng Anh đã mất các giống như thế nào
 04:12 Lâu đời hơn cả quy tắc
 04:37 Tiếng Đức: danh từ
 05:25 Tiếng Pháp và tiếng Trung: chỉ trong chữ viết
-06:49 Tiếng Séc: giới tính trong mọi câu
+06:49 Tiếng Séc: giống ngữ pháp trong mọi câu
 08:23 AI buộc phải chọn
 08:59 Tiếng Ba Lan và tiếng Hebrew
 10:03 Những ngôn ngữ không bao giờ hỏi
@@ -613,7 +613,7 @@ Varför vill ditt språk veta ditt kön?
 ```
 På engelska säger ”I was tired yesterday” ingenting om dig. På tjeckiska kan du inte säga meningen utan att göra ett val: en man säger en sak, en kvinna en annan. Så varför vill vissa språk veta ditt kön, medan andra aldrig frågar?
 
-Den här videon tittar på var språk faktiskt markerar kön: i ett enda pronomen (engelska), i substantiven (tyska), bara i skrift (franska och kinesiska), i nästan varje mening (tjeckiska och polska), i ordet ”du” (hebreiska) eller ingenstans alls (finska, ungerska, turkiska). På vägen: hur engelskan förlorade sina grammatiska genus, varför singular they är århundraden äldre än regeln att ”he” omfattar alla, hur det kinesiska tecknet för ”hon” skapades för ungefär hundra år sedan, vad en AI-assistent gör när tjeckisk grammatik tvingar den att välja kön, och hur svenskan fick ett nytt pronomen utan att någon röstade om det.
+Den här videon tittar på var språk faktiskt markerar genus: i ett enda pronomen (engelska), i substantiven (tyska), bara i skrift (franska och kinesiska), i nästan varje mening (tjeckiska och polska), i ordet ”du” (hebreiska) eller ingenstans alls (finska, ungerska, turkiska). På vägen: hur engelskan förlorade sina grammatiska genus, varför singular they är århundraden äldre än regeln att ”he” omfattar alla, hur det kinesiska tecknet för ”hon” skapades för ungefär hundra år sedan, vad en AI-assistent gör när tjeckisk grammatik tvingar den att välja genus, och hur svenskan fick ett nytt pronomen utan att någon röstade om det.
 
 Källor: A. Siewierska, Gender Distinctions in Independent Personal Pronouns, WALS Online, drag 44A; Oxford English Dictionary och Merriam-Webster om singular they; A. Fisher, A New Grammar (1745); Interpretation Act 1850, § 4; Bayerns delstatsregering, beslut den 19 mars 2024; nätordboken Le Robert, uppslagsordet ”iel” (2021); C. Jortay, Gender as a linguistic battleground, Westminster Contemporary China blog; J. Dukaj, Perfekcyjna niedoskonałość (2004); A. Caliskan et al., Science (2017); Google, Reducing gender bias in Google Translate (2018); Ungerns nationalförsamling, omröstning den 19 maj 2020; Svenska Akademiens ordlista (2015).
 
@@ -624,13 +624,13 @@ Hela texten, källor och översättningar: https://theresmoretoit-channel.github
 KAPITEL
 00:00 ”I was tired yesterday”
 01:11 Vilka språk är ovanliga?
-01:43 Tre ställen där kön gömmer sig
+01:43 Tre ställen där genus gömmer sig
 02:43 Engelskan: ett litet hörn
 03:38 Hur engelskan förlorade sina genus
 04:12 Äldre än regeln
 04:37 Tyskan: substantiven
 05:25 Franska och kinesiska: bara i skrift
-06:49 Tjeckiskan: kön i varje mening
+06:49 Tjeckiskan: genus i varje mening
 08:23 AI:n som måste välja
 08:59 Polska och hebreiska
 10:03 Språk som aldrig frågar
