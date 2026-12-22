@@ -84,7 +84,7 @@ Les sous-titres sont écrits pour cette vidéo, pas générés automatiquement. 
 Transcription complète, sources et traductions : https://theresmoretoit-channel.github.io/fr/videos/why-dont-we-send-messages-through-the-earth/
 
 CHAPITRES
-00:00 De Londres à Tokyo, tout droit
+00:00 De Londres à Tokyo, tout droit à travers la Terre
 00:55 C'est déjà fait
 01:59 Comment diriger des neutrinos
 03:07 Des milliers d'émetteurs ?
@@ -116,7 +116,7 @@ Mengapa kita tidak mengirim pesan menembus Bumi?
 ```
 Kirim pesan dari London ke Tokyo, dan pesan itu akan mengikuti lengkung Bumi lewat kabel di bawah laut. Kalau lurus menembus planet, pesan itu akan tiba 18 milidetik lebih cepat. Radio dan cahaya tidak bisa menembus batuan padat, tetapi neutrino bisa: triliunan neutrino menembus tubuhmu setiap detik. Jadi, mengapa kita tidak memakainya?
 
-Video ini dimulai dari satu-satunya saat hal ini benar-benar pernah dilakukan. Pada tahun 2012, fisikawan di Fermilab mengirim pesan satu kata menembus 240 meter batuan. Lalu video ini membahas apa saja yang dibutuhkan sambungan yang sungguhan: cara membidikkan partikel yang tak bisa didorong magnet mana pun, cara ribuan pemancar menjangkau pendengar yang tepat tanpa frekuensi yang bisa disetel, usulan untuk berkomunikasi dengan kapal selam menembus seluruh planet, detektor yang menyusut dari lebih dari 150 ton menjadi beberapa kilogram, dan satu-satunya energi yang mungkin dipilih alien untuk menghubungi kita.
+Video ini dimulai dari satu-satunya saat hal ini benar-benar pernah dilakukan. Pada tahun 2012, fisikawan di Fermilab mengirim pesan satu kata menembus 240 meter batuan. Lalu video ini membahas apa saja yang dibutuhkan untuk sambungan yang sesungguhnya: cara membidikkan partikel yang tak bisa didorong magnet mana pun, cara ribuan pemancar menjangkau pendengar yang tepat tanpa frekuensi yang bisa disetel, usulan untuk berkomunikasi dengan kapal selam menembus seluruh planet, detektor yang menyusut dari lebih dari 150 ton menjadi beberapa kilogram, dan satu-satunya energi yang mungkin dipilih alien untuk menghubungi kita.
 
 Sumber: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -157,7 +157,7 @@ Perché non mandiamo messaggi attraverso la Terra?
 ```
 Manda un messaggio da Londra a Tokyo e seguirà la curvatura della Terra, nei cavi sotto il mare. In linea retta attraverso il pianeta, arriverebbe 18 millisecondi prima. Né la radio né la luce attraversano la roccia solida, ma i neutrini sì: migliaia di miliardi ti attraversano ogni secondo. E allora perché non li usiamo?
 
-Il video parte dall’unica volta in cui è stato fatto davvero. Nel 2012 alcuni fisici del Fermilab hanno inviato un messaggio di una sola parola attraverso 240 metri di roccia. Poi guarda cosa servirebbe per un collegamento vero: come indirizzare particelle che nessun magnete può spingere, come migliaia di trasmettitori raggiungerebbero l’ascoltatore giusto senza frequenze su cui sintonizzarsi, una proposta per parlare con i sottomarini attraverso tutto il pianeta, un rivelatore passato da oltre 150 tonnellate a pochi chili, e l’unica energia che gli alieni potrebbero scegliere per chiamarci.
+Il video parte dall’unica volta in cui è stato fatto davvero. Nel 2012 alcuni fisici del Fermilab hanno inviato un messaggio di una sola parola attraverso 240 metri di roccia. Poi esamina che cosa servirebbe per un collegamento vero: come indirizzare particelle che nessun magnete può spingere, come migliaia di trasmettitori raggiungerebbero l’ascoltatore giusto senza frequenze su cui sintonizzarsi, una proposta per parlare con i sottomarini attraverso tutto il pianeta, un rivelatore passato da oltre 150 tonnellate a pochi chili, e l’unica energia che gli alieni potrebbero scegliere per chiamarci.
 
 Fonti: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -166,7 +166,7 @@ I sottotitoli sono scritti per questo video, non generati automaticamente. Come 
 Trascrizione completa, fonti e traduzioni: https://theresmoretoit-channel.github.io/it/videos/why-dont-we-send-messages-through-the-earth/
 
 CAPITOLI
-00:00 Da Londra a Tokyo, in linea retta
+00:00 Da Londra a Tokyo, in linea retta attraverso la Terra
 00:55 L’abbiamo già fatto
 01:59 Come dirigere un neutrino
 03:07 Migliaia di trasmettitori?
@@ -198,7 +198,7 @@ Warum schicken wir keine Nachrichten durch die Erde?
 ```
 Schick eine Nachricht von London nach Tokio, und sie folgt der Erdkrümmung, durch Kabel unter dem Meer. Quer durch den Planeten wäre sie 18 Millisekunden früher da. Funk und Licht kommen nicht durch massiven Fels, Neutrinos schon: Jede Sekunde fliegen Billionen von ihnen durch dich hindurch. Warum nutzen wir sie also nicht?
 
-Das Video beginnt mit dem einzigen Mal, bei dem es wirklich gemacht wurde. 2012 schickten Physiker am Fermilab eine Nachricht aus einem einzigen Wort durch 240 Meter Fels. Dann geht es darum, was eine echte Verbindung bräuchte: wie man Teilchen, die sich von keinem Magneten schieben lassen, in die gewünschte Richtung schickt, und wie Tausende Sender den richtigen Zuhörer erreichen sollen, ohne Frequenzen, auf die man sich einstellen kann. Außerdem geht es um einen Vorschlag, mit U-Booten quer durch den ganzen Planeten zu kommunizieren, um einen Detektor, der von über 150 Tonnen auf ein paar Kilogramm geschrumpft ist, und um die eine Energie, die Außerirdische wählen könnten, um uns anzurufen.
+Das Video beginnt mit dem einzigen Fall, in dem es tatsächlich gemacht wurde. 2012 schickten Physiker am Fermilab eine Nachricht aus einem einzigen Wort durch 240 Meter Fels. Dann geht es darum, was eine echte Verbindung bräuchte: wie man Teilchen, die sich von keinem Magneten schieben lassen, in die gewünschte Richtung schickt, und wie Tausende Sender den richtigen Zuhörer erreichen sollen, ohne Frequenzen, auf die man sich einstellen kann. Außerdem geht es um einen Vorschlag, mit U-Booten quer durch den ganzen Planeten zu kommunizieren, um einen Detektor, der von über 150 Tonnen auf ein paar Kilogramm geschrumpft ist, und um die eine Energie, die Außerirdische wählen könnten, um uns anzurufen.
 
 Quellen: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -237,9 +237,9 @@ Dlaczego nie wysyłamy wiadomości przez Ziemię?
 ```
 
 ```
-Wyślij wiadomość z Londynu do Tokio, a pójdzie wzdłuż krzywizny Ziemi, kablami pod morzem. Na wprost przez planetę dotarłaby o 18 milisekund szybciej. Ani radio, ani światło nie przejdą przez litą skałę, ale neutrina tak: co sekundę przelatują przez ciebie ich biliony. Dlaczego więc z nich nie korzystamy?
+Wyślij wiadomość z Londynu do Tokio, a pójdzie wzdłuż krzywizny Ziemi, kablami pod morzem. Prosto przez planetę dotarłaby o 18 milisekund szybciej. Ani radio, ani światło nie przejdą przez litą skałę, ale neutrina tak: co sekundę przelatują przez ciebie ich biliony. Dlaczego więc z nich nie korzystamy?
 
-Film zaczyna się od jedynego przypadku, kiedy naprawdę się to udało. W 2012 roku fizycy z Fermilabu wysłali wiadomość złożoną z jednego słowa przez 240 metrów skały. Potem sprawdza, czego wymagałoby prawdziwe łącze: jak nakierować cząstki, których żaden magnes nie popchnie, i jak tysiące nadajników miałyby trafić do właściwego słuchacza bez częstotliwości, na które można się dostroić. Jest też propozycja rozmowy z okrętami podwodnymi przez całą planetę, detektor, który skurczył się z ponad 150 ton do kilku kilogramów, i jedyna energia, którą kosmici mogliby wybrać, żeby do nas zadzwonić.
+Film zaczyna się od jedynego przypadku, kiedy naprawdę się to udało. W 2012 roku fizycy z Fermilabu wysłali wiadomość złożoną z jednego słowa przez 240 metrów skały. Potem sprawdza, czego wymagałoby prawdziwe łącze: jak nakierować cząstki, których żaden magnes nie popchnie, i jak tysiące nadajników miałyby trafić do właściwego słuchacza bez częstotliwości, do których można się dostroić. Jest też propozycja rozmowy z okrętami podwodnymi przez całą planetę, detektor, który skurczył się z ponad 150 ton do kilku kilogramów, i jedyna energia, którą kosmici mogliby wybrać, żeby do nas zadzwonić.
 
 Źródła: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -248,7 +248,7 @@ Napisy są pisane do tego filmu, nie generowane automatycznie. Jako druga ście�
 Pełna transkrypcja, źródła i tłumaczenia: https://theresmoretoit-channel.github.io/pl/videos/why-dont-we-send-messages-through-the-earth/
 
 ROZDZIAŁY
-00:00 Z Londynu do Tokio, na wprost
+00:00 Z Londynu do Tokio, prosto przez Ziemię
 00:55 Już to zrobiono
 01:59 Jak wycelować neutrina
 03:07 Tysiące nadajników?
@@ -289,7 +289,7 @@ As legendas foram escritas para este vídeo, não geradas automaticamente. Como 
 Transcrição completa, fontes e traduções: https://theresmoretoit-channel.github.io/pt-br/videos/why-dont-we-send-messages-through-the-earth/
 
 CAPÍTULOS
-00:00 De Londres a Tóquio, em linha reta
+00:00 De Londres a Tóquio, em linha reta através da Terra
 00:55 A gente já fez isso
 01:59 Como direcionar um neutrino
 03:07 Milhares de transmissores?
@@ -319,9 +319,9 @@ Neden Dünya'nın içinden mesaj göndermiyoruz?
 ```
 
 ```
-Londra'dan Tokyo'ya bir mesaj gönder: Mesaj, denizin altındaki kablolardan geçerek Dünya'nın eğriliğini izler. Doğrudan gezegenin içinden geçseydi 18 milisaniye daha erken ulaşırdı. Radyo dalgaları ve ışık katı kayadan geçemez, ama neutrinolar geçebilir: Her saniye trilyonlarcası senin içinden geçer. O hâlde neden onları kullanmıyoruz?
+Londra'dan Tokyo'ya bir mesaj gönder: Mesaj, denizin altındaki kablolardan geçerek Dünya'nın eğriliğini izler. Doğrudan gezegenin içinden geçseydi 18 milisaniye daha erken ulaşırdı. Radyo dalgaları ve ışık katı kayadan geçemez, ama nötrinolar geçebilir: Her saniye trilyonlarcası senin içinden geçer. O hâlde neden onları kullanmıyoruz?
 
-Video, bunun gerçekten yapıldığı tek seferle başlıyor. 2012'de Fermilab'deki fizikçiler tek kelimelik bir mesajı 240 metre kayanın içinden gönderdi. Ardından gerçek bir bağlantı için neler gerektiğine bakıyor: Hiçbir mıknatısın itemediği parçacıkların nasıl hedefe yöneltileceğine, ayarlanacak frekanslar olmadan binlerce vericinin doğru dinleyiciye nasıl ulaşacağına, denizaltılarla tüm gezegenin içinden konuşmak için yapılmış bir öneriye, 150 tonun üzerinden birkaç kilograma küçülen bir dedektöre ve uzaylıların bizi aramak için seçebileceği o tek enerjiye.
+Video, bunun gerçekten yapıldığı tek seferle başlıyor. 2012'de Fermilab'deki fizikçiler tek kelimelik bir mesajı 240 metre kayanın içinden gönderdi. Ardından gerçek bir bağlantı için neler gerektiğine bakıyor: Hiçbir mıknatısın itemediği parçacıkların nasıl hedefe yöneltileceğine, ayarlanacak frekanslar olmadan binlerce vericinin doğru dinleyiciye nasıl ulaşacağına, denizaltılarla tüm gezegenin içinden konuşmak için yapılmış bir öneriye, kütlesi 150 tonun üzerindeyken birkaç kilograma kadar düşen bir dedektöre ve uzaylıların bizi aramak için seçebileceği o tek enerjiye.
 
 Kaynaklar: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -332,7 +332,7 @@ Metnin tamamı, kaynaklar ve çeviriler: https://theresmoretoit-channel.github.i
 BÖLÜMLER
 00:00 Londra'dan Tokyo'ya, Dünya'nın içinden
 00:55 Bunu zaten yaptık
-01:59 Neutrinolar nasıl yönlendirilir?
+01:59 Nötrinolar nasıl yönlendirilir?
 03:07 Binlerce verici mi?
 04:30 Zor kısım: alıcı
 05:36 Üç seçenek
@@ -362,7 +362,7 @@ Lisanslar: creativecommons.org/licenses/by-sa/4.0, creativecommons.org/licenses/
 ```
 Надішли повідомлення з Лондона до Токіо, і воно піде вздовж поверхні Землі, повторюючи її кривизну, кабелями під морем. Навпростець крізь планету воно прибуло б на 18 мілісекунд раніше. Радіо і світло не проходять крізь суцільну породу, а нейтрино проходять: щосекунди крізь тебе пролітають їх трильйони. То чому ж ми ними не користуємося?
 
-Відео починається з єдиного випадку, коли це справді зробили. У 2012 році фізики з Фермілабу надіслали повідомлення з одного слова крізь 240 метрів породи. Далі воно розбирає, що знадобилося б для справжнього зв'язку: як націлити частинки, яких не штовхне жоден магніт, як тисячі передавачів знайшли б потрібного слухача без частот, на які можна налаштуватися. Також ідеться про пропозицію розмовляти з підводними човнами крізь усю планету, про детектор, що зменшився з понад 150 тонн до кількох кілограмів, і про ту єдину енергію, яку прибульці могли б вибрати, щоб нам подзвонити.
+Відео починається з єдиного випадку, коли це справді зробили. У 2012 році фізики з Фермілабу надіслали повідомлення з одного слова крізь 240 метрів породи. Далі у відео розглядається, що знадобилося б для справжнього зв'язку: як націлити частинки, яких не штовхне жоден магніт, як тисячі передавачів знайшли б потрібного слухача без частот, на які можна налаштуватися. Також ідеться про пропозицію розмовляти з підводними човнами крізь усю планету, про детектор, що зменшився з понад 150 тонн до кількох кілограмів, і про ту єдину енергію, яку прибульці могли б вибрати, щоб нам подзвонити.
 
 Джерела: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -371,7 +371,7 @@ Lisanslar: creativecommons.org/licenses/by-sa/4.0, creativecommons.org/licenses/
 Повний текст, джерела та переклади: https://theresmoretoit-channel.github.io/uk/videos/why-dont-we-send-messages-through-the-earth/
 
 РОЗДІЛИ
-00:00 З Лондона до Токіо навпростець
+00:00 З Лондона до Токіо навпростець крізь Землю
 00:55 Це вже зробили
 01:59 Як націлити нейтрино
 03:07 Тисячі передавачів?
@@ -403,7 +403,7 @@ Vì sao chúng ta không gửi tin nhắn xuyên qua Trái Đất?
 ```
 Khi bạn gửi một tin nhắn từ London đến Tokyo, nó sẽ đi theo đường cong của Trái Đất, qua các tuyến cáp dưới biển. Nếu đi thẳng xuyên qua hành tinh, nó sẽ đến sớm hơn 18 mili giây. Sóng vô tuyến và ánh sáng không thể xuyên qua đá rắn, nhưng neutrino thì có thể: mỗi giây có hàng nghìn tỷ hạt xuyên qua bạn. Vậy tại sao chúng ta không dùng chúng?
 
-Video bắt đầu từ lần duy nhất việc này thực sự được làm. Năm 2012, các nhà vật lý ở Fermilab đã gửi một tin nhắn chỉ có một từ xuyên qua 240 mét đá. Sau đó, video xem xét một đường liên lạc thật sự cần những gì: cách định hướng những hạt mà không nam châm nào đẩy được, cách hàng nghìn máy phát tìm đến đúng người nghe khi không có tần số để dò, một đề xuất liên lạc với tàu ngầm xuyên qua cả hành tinh, một máy dò đã thu nhỏ từ hơn 150 tấn xuống còn vài kilôgam, và mức năng lượng duy nhất mà người ngoài hành tinh có thể chọn để gọi cho chúng ta.
+Video mở đầu bằng câu chuyện về lần duy nhất người ta thực sự làm được điều này. Năm 2012, các nhà vật lý ở Fermilab đã gửi một tin nhắn chỉ có một từ xuyên qua 240 mét đá. Sau đó, video xem xét một đường liên lạc thật sự cần những gì: cách định hướng những hạt mà không nam châm nào đẩy được, cách hàng nghìn máy phát tìm đến đúng người nghe khi không có tần số để dò, một đề xuất liên lạc với tàu ngầm xuyên qua cả hành tinh, một máy dò có khối lượng giảm từ hơn 150 tấn xuống còn vài kilôgam, và mức năng lượng duy nhất mà người ngoài hành tinh có thể chọn để gọi cho chúng ta.
 
 Nguồn: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 
@@ -412,7 +412,7 @@ Phụ đề được viết riêng cho video này, không phải tạo tự đ�
 Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/vi/videos/why-dont-we-send-messages-through-the-earth/
 
 CHƯƠNG
-00:00 Từ London đến Tokyo, đi thẳng xuyên qua
+00:00 Từ London đến Tokyo, đi thẳng xuyên qua Trái Đất
 00:55 Chúng ta đã làm rồi
 01:59 Cách định hướng neutrino
 03:07 Hàng nghìn máy phát?
@@ -454,7 +454,7 @@ Celý text, zdroje a překlady: https://theresmoretoit-channel.github.io/cs/vide
 
 KAPITOLY
 00:00 Z Londýna do Tokia přímo skrz Zemi
-00:55 Už se to stalo
+00:55 Už jsme to udělali
 01:59 Jak zamířit neutrino
 03:07 Tisíce vysílačů?
 04:30 Ta těžší půlka: přijímač
@@ -494,7 +494,7 @@ Los subtítulos están escritos para este vídeo, no generados automáticamente.
 Transcripción completa, fuentes y traducciones: https://theresmoretoit-channel.github.io/es/videos/why-dont-we-send-messages-through-the-earth/
 
 CAPÍTULOS
-00:00 De Londres a Tokio, en línea recta
+00:00 De Londres a Tokio, en línea recta a través de la Tierra
 00:55 Ya lo hemos hecho
 01:59 Cómo dirigir un neutrino
 03:07 ¿Miles de transmisores?
@@ -526,7 +526,7 @@ Varför skickar vi inte meddelanden genom jorden?
 ```
 Skicka ett meddelande från London till Tokyo, så följer det jordens krökning, genom kablar under havet. Rakt genom planeten skulle det komma fram 18 millisekunder tidigare. Radio och ljus tar sig inte igenom fast berg, men neutriner gör det: biljoner av dem passerar genom dig varje sekund. Så varför använder vi dem inte?
 
-Videon börjar med den enda gången det faktiskt har gjorts. 2012 skickade fysiker vid Fermilab ett meddelande på ett enda ord genom 240 meter berg. Sedan tittar den på vad en riktig förbindelse skulle kräva: hur man riktar partiklar som ingen magnet kan knuffa, hur tusentals sändare skulle nå rätt lyssnare utan frekvenser att ställa in sig på, ett förslag om att prata med ubåtar rakt genom hela planeten, en detektor som krympte från mer än 150 ton till några kilo, och den enda energi som utomjordingar kanske skulle välja för att ringa oss.
+Videon börjar med den enda gången det faktiskt har gjorts. 2012 skickade fysiker vid Fermilab ett meddelande på ett enda ord genom 240 meter berg. Sedan handlar det om vad en riktig förbindelse skulle kräva: hur man riktar partiklar som ingen magnet kan knuffa, hur tusentals sändare skulle nå rätt lyssnare utan frekvenser att ställa in sig på, ett förslag om att prata med ubåtar rakt genom hela planeten, en detektor som krympte från mer än 150 ton till några kilo, och den enda energi som utomjordingar kanske skulle välja för att ringa oss.
 
 Källor: Stancil et al., Demonstration of Communication using Neutrinos, Modern Physics Letters A (2012); Adamson et al., The NuMI Neutrino Beam, Nuclear Instruments and Methods A (2016); Huber, Submarine neutrino communication, Physics Letters B (2010); Freedman, Coherent effects of a weak neutral current, Physical Review D (1974); Akimov et al. (COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science (2017); Ackermann et al. (CONUS+), Nature (2025); Formaggio & Zeller, From eV to EeV: Neutrino cross sections across energy scales, Reviews of Modern Physics (2012); Learned, Pakvasa & Zee, Galactic Neutrino Communication, Physics Letters B (2009); IceCube Collaboration, Detection of a particle shower at the Glashow resonance with IceCube, Nature (2021).
 

@@ -115,9 +115,9 @@ madenin on iki kilometre ötesinde yeniden çıktı.
 
 <!-- S22 -->
 Kaya ise neredeyse hiç engel oluşturmadı.
-Bunun gibi nötrinoları
-gezegenin tamamından geçir,
-ancak beş binde biri kadarı
+Bu tür nötrinoları
+gezegenin bir ucundan öbürüne göndersen,
+yalnızca beş binde biri kadarı
 herhangi bir şeye çarpardı.
 
 <!-- S23 -->
@@ -140,7 +140,7 @@ Senin radyon tek bir dalgaya ayarlanır
 ve diğerlerinin hepsini yok sayar.
 
 <!-- S23d -->
-Bir nötrino demetinde ayarlanacak bir şey yok.
+Nötrino demetinde alıcını ayarlayacağın bir frekans yok.
 Bir parçacık sağanağıdır,
 şekil verebileceğin bir dalga değil.
 Dedektör yalnızca, tesadüfen ona çarpan
@@ -169,7 +169,7 @@ birkaç kilometre genişliğe yayılmış olur.
 
 <!-- S23h -->
 O alanda dedektörü olan herkes
-kulak misafiri olabilir.
+mesajı dinleyebilirdi.
 Yani adresin, mesajın
 tam içinde taşınması gerekirdi,
 tıpkı Wi-Fi'da olduğu gibi.
@@ -233,7 +233,7 @@ neler gerektiğini hesapladı.
 
 <!-- S33 -->
 Denizaltılara ulaşmak zordur.
-Deniz suyu radyoyu yutar.
+Deniz suyu radyo dalgalarını yutar.
 Derindeki bir denizaltıya ulaşabilen tek dalgalar
 dakikada yaklaşık bir bit taşır.
 
@@ -338,7 +338,7 @@ doğanın temel kuvvetlerinden biri.
 
 <!-- S50 -->
 Hiçbir malzeme zayıf kuvveti değiştiremez.
-Daha soğuk hiçbir sensör, bir nötrinoyu
+En soğuk sensör bile bir nötrinoyu
 komutla etkileşime sokamaz.
 Kurabileceğimiz her dedektör
 aynı nadir olayı bekliyor.
@@ -363,9 +363,9 @@ milisaniyeleri kazanmak için.
 <!-- S54 -->
 Bazıları da, uzaylılar acaba
 böyle mi konuşuyor diye merak etti.
-Bir öneri, tam olarak belirli bir enerji seçti:
-Fermilab demetindeki nötrinolardan
-yaklaşık iki milyon kat yüksek.
+Bir öneri, tek bir kesin enerji seçti:
+Fermilab demetindeki nötrinolarınkinden
+yaklaşık iki milyon kat daha yüksek.
 
 <!-- S54b -->
 Bu enerjide özel bir şey olur.

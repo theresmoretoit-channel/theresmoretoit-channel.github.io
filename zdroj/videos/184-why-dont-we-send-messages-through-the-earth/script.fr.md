@@ -11,7 +11,7 @@ environ 47 millisecondes.
 
 <!-- S03 -->
 Mais il existe un chemin plus court.
-Tout droit, à travers.
+Tout droit, de part en part.
 On descend sous Londres, on traverse la planète,
 à plus de 1 700 kilomètres de profondeur,
 et on remonte sous Tokyo.
@@ -93,13 +93,13 @@ Eux, ils ont une charge.
 
 <!-- S18 -->
 Des aimants concentrent les pions en un faisceau.
-Un instant plus tard, ils se désintègrent,
+Un instant plus tard, les pions se désintègrent,
 et les neutrinos qu'ils laissent derrière eux
 continuent dans la même direction.
 
 <!-- S19 -->
 C'est comme ça que le Fermilab oriente ce faisceau.
-Pas le long du sol, mais dedans,
+Pas le long du sol, mais dans le sol,
 incliné de plus de trois degrés vers le bas.
 
 <!-- S20 -->
@@ -115,9 +115,9 @@ que douze kilomètres après la mine.
 
 <!-- S22 -->
 Et la roche n'y changeait presque rien.
-Envoie des neutrinos comme ceux-là
+Si tu envoyais des neutrinos comme ceux-là
 à travers la planète entière,
-et seulement un sur cinq mille environ
+seul un sur cinq mille environ
 heurterait quoi que ce soit.
 
 <!-- S23 -->
@@ -140,7 +140,7 @@ Ta radio se cale sur une onde
 et ignore toutes les autres.
 
 <!-- S23d -->
-Un faisceau de neutrinos n'a rien sur quoi se caler.
+Un faisceau de neutrinos n'offre rien sur quoi se caler.
 C'est une gerbe de particules,
 pas une onde qu'on peut façonner.
 Un détecteur compte juste les rares neutrinos
@@ -165,11 +165,11 @@ Et l'adresse ?
 Un faisceau ne va que là où on le dirige,
 plutôt comme une lampe torche qu'une antenne radio.
 Mais après des milliers de kilomètres,
-il s'est élargi sur quelques kilomètres.
+il fait déjà quelques kilomètres de large.
 
 <!-- S23h -->
 Quiconque a un détecteur dans cette zone
-pourrait écouter.
+pourrait intercepter le message.
 Donc l'adresse devrait voyager
 à l'intérieur même du message,
 comme sur le Wi-Fi.
@@ -233,15 +233,15 @@ pour parler ainsi à un sous-marin.
 
 <!-- S33 -->
 Les sous-marins sont difficiles à joindre.
-L'eau de mer avale la radio.
+L'eau de mer avale les ondes radio.
 Les seules ondes qui atteignent un sous-marin en plongée profonde
 transportent environ un bit par minute.
 
 <!-- S34 -->
 L'émetteur de Huber serait
 un anneau de muons en circulation,
-bien au-delà de tous ceux déjà construits,
-consommant environ 65 mégawatts.
+qui dépasserait de loin tous ceux construits à ce jour,
+et consommerait environ 65 mégawatts.
 
 <!-- S35 -->
 Et le récepteur ?
@@ -338,7 +338,7 @@ l'une des forces fondamentales de la nature.
 
 <!-- S50 -->
 Aucun matériau ne peut modifier l'interaction faible.
-Aucun capteur plus froid ne peut faire
+Même le capteur le plus froid ne peut pas faire
 interagir un neutrino sur commande.
 Tous les détecteurs qu'on pourrait construire
 attendent le même événement rare.

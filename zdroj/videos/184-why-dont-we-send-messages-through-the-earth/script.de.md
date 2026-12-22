@@ -93,7 +93,7 @@ Die haben sehr wohl eine Ladung.
 
 <!-- S18 -->
 Magnete bündeln die Pionen zu einem Strahl.
-Einen Moment später zerfallen sie,
+Einen Moment später zerfallen die Pionen,
 und die Neutrinos, die sie hinterlassen,
 fliegen in dieselbe Richtung weiter.
 
@@ -234,8 +234,8 @@ um so mit einem U-Boot zu kommunizieren.
 <!-- S33 -->
 U-Boote sind schwer zu erreichen.
 Meerwasser verschluckt Funkwellen.
-Was ein tief getauchtes U-Boot noch erreicht,
-überträgt etwa ein Bit pro Minute.
+Die einzigen Wellen, die ein tief getauchtes U-Boot erreichen,
+übertragen etwa ein Bit pro Minute.
 
 <!-- S34 -->
 Hubers Sender wäre
@@ -316,7 +316,7 @@ Und die energiearmen Neutrinos,
 die wir in großen Mengen erzeugen können,
 stammen aus Reaktoren
 oder von Teilchen, die stoppen, bevor sie zerfallen.
-Beide versprühen sie in alle Richtungen.
+Beide schleudern sie in alle Richtungen.
 
 <!-- S47 -->
 Ein Strahl, den man ausrichten kann,
@@ -332,14 +332,14 @@ Was, wenn Neutrinos einfach
 
 <!-- S49 -->
 Das kann keine Technik ändern.
-Wie oft ein Neutrino reagiert,
+Wie oft ein Neutrino mit Materie wechselwirkt,
 legt die schwache Wechselwirkung fest,
 eine der Grundkräfte der Natur.
 
 <!-- S50 -->
 Kein Material ändert die schwache Wechselwirkung.
-Kein kälterer Sensor bringt ein Neutrino dazu,
-auf Kommando zu reagieren.
+Kein noch so kalter Sensor bringt ein Neutrino
+auf Kommando zur Wechselwirkung.
 Jeder Detektor, den wir bauen könnten,
 wartet auf dasselbe seltene Ereignis.
 
@@ -393,8 +393,8 @@ einen Absender verraten.
 2016 fing IceCube, ein Detektor,
 eingebaut in einen Kubikkilometer
 antarktisches Eis,
-eines ein,
-mit fast genau dieser Energie.
+eines
+mit fast genau dieser Energie ein.
 
 <!-- S56 -->
 Soweit man sagen kann,

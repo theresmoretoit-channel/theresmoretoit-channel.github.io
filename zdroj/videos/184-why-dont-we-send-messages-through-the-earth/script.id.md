@@ -21,7 +21,7 @@ Di sepanjang garis itu, sinyal
 yang bergerak secepat cahaya
 akan tiba dalam 29 milidetik.
 Lebih cepat 18 milidetik daripada serat optik.
-Bagi pedagang saham, itu bisa jadi harta karun.
+Bagi pedagang saham, itu bernilai sangat besar.
 
 <!-- S05 -->
 Tentu saja, tak ada yang bisa menembus batuan padat.
@@ -133,7 +133,7 @@ Bagaimana setiap pesan menemukan pendengarnya?
 
 <!-- S23c -->
 Radio mengatasinya dengan frekuensi.
-Setiap stasiun punya gelombang pembawa sendiri,
+Setiap stasiun memancarkan gelombang pembawanya sendiri,
 dan pesannya menumpang di atasnya,
 berupa perubahan kecil pada kuat sinyal atau frekuensinya.
 Radiomu disetel ke satu gelombang
@@ -157,7 +157,7 @@ dan detektor hanya bisa mengukurnya secara kasar.
 Jadi, pesannya harus menumpang pada pulsa,
 seperti lampu yang berkedip-kedip mengirim kode Morse.
 Fermilab menyalakan dan mematikan berkasnya.
-Usulan-usulan berikutnya justru memakai waktu,
+Usulan-usulan berikutnya justru memakai pengaturan waktu,
 yaitu saat persis setiap pulsa dikirim.
 
 <!-- S23g -->
@@ -238,10 +238,10 @@ Satu-satunya gelombang yang sampai ke kapal selam di kedalaman
 hanya membawa sekitar satu bit per menit.
 
 <!-- S34 -->
-Pemancar Huber berupa
+Pemancar Huber akan berupa
 cincin berisi muon yang berputar-putar,
 jauh melampaui apa pun yang pernah dibangun,
-yang membutuhkan daya sekitar 65 megawatt.
+dengan daya sekitar 65 megawatt.
 
 <!-- S35 -->
 Lalu penerimanya?
@@ -252,7 +252,7 @@ seperti wallpaper.
 <!-- S36 -->
 Di atas kertas, hasilnya sekitar
 sepuluh bit per detik,
-bahkan dengan seluruh planet di antaranya.
+bahkan jika harus menembus seluruh planet.
 Seratus kali lebih cepat daripada Fermilab.
 
 <!-- S37 -->
@@ -275,8 +275,8 @@ meramalkan hal lain.
 <!-- S40 -->
 Neutrino berenergi rendah bisa menyenggol
 seluruh inti atom sekaligus.
-Itu membuat tumbukan
-lebih dari seratus kali lebih mungkin terjadi.
+Peluang terjadinya tumbukan pun naik
+lebih dari seratus kali lipat.
 
 <!-- S41 -->
 Masalahnya ada pada senggolan itu.
@@ -287,7 +287,7 @@ mungkin merupakan "sebuah kesombongan".
 <!-- S42 -->
 Butuh empat puluh tiga tahun.
 Pada tahun 2017, di Tennessee,
-sebuah kristal seberat
+sebuah kristal yang beratnya
 hanya empat belas setengah kilogram
 akhirnya berhasil menangkapnya.
 
@@ -305,7 +305,7 @@ Dan tangkapannya sekitar tiga sehari.
 
 <!-- S45 -->
 Jadi, kenapa tidak dipakai untuk pesan?
-Karena detektor ini paling baik bekerja
+Karena detektor ini bekerja paling baik
 dengan neutrino berenergi rendah.
 Neutrino berenergi tinggi tidak melihat
 inti atom sebagai satu kesatuan.
@@ -354,7 +354,7 @@ Jadi, apakah semua ini sekadar hal menarik dalam sains?
 Tidak semua orang berpikir begitu.
 
 <!-- S53 -->
-Pada tahun 2012, seorang fisikawan dan mantan trader
+Pada tahun 2012, seorang fisikawan dan seorang mantan trader
 mengusulkan pengiriman sinyal pasar
 menembus Bumi,
 demi mendapat keunggulan beberapa milidetik,
@@ -369,7 +369,7 @@ daripada neutrino di berkas Fermilab.
 
 <!-- S54b -->
 Pada energi itu, terjadi sesuatu yang istimewa.
-Ketika satu jenisnya, antineutrino elektron,
+Ketika salah satu jenisnya, antineutrino elektron,
 menabrak sebuah elektron,
 keduanya punya energi yang pas
 untuk menciptakan boson W,
@@ -378,8 +378,8 @@ partikel pembawa gaya lemah.
 <!-- S54c -->
 Ini disebut resonansi,
 seperti gelas yang berdenting pada satu nada tertentu.
-Tepat pada energi itu, antineutrino ini
-jadi lebih dari seratus kali lebih mudah ditangkap.
+Tepat pada energi itu, peluang antineutrino ini
+tertangkap naik lebih dari seratus kali lipat.
 
 <!-- S54d -->
 Dari antineutrino yang melewati detektor

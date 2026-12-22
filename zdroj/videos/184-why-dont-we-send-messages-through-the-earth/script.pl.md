@@ -55,7 +55,7 @@ Neutrino.
 
 <!-- S11 -->
 Dotarła.
-Przeszło 99 procent bitów.
+Dotarło 99 procent bitów.
 Ale szybkość wynosiła około jednego bitu
 na dziesięć sekund.
 
@@ -81,26 +81,26 @@ Czego więc by trzeba,
 
 <!-- S16 -->
 Zacznijmy od łatwiejszej połowy.
-Neutrin nie da się kierować bezpośrednio.
+Neutrinami nie da się kierować bezpośrednio.
 Nie mają ładunku elektrycznego,
 więc żaden magnes nie może ich nigdzie popchnąć.
 
 <!-- S17 -->
-Więc zamiast nich kieruje się ich rodzicami.
-Wystrzeliwuje się protony w tarczę,
+Więc zamiast nich kierujesz ich rodzicami.
+Wystrzeliwujesz protony w tarczę,
 a wylatują z niej cząstki zwane pionami.
 One już ładunek mają.
 
 <!-- S18 -->
 Magnesy skupiają piony w strumień.
-Chwilę później się rozpadają,
+Chwilę później piony się rozpadają,
 a neutrina, które po nich zostają,
 lecą dalej w tym samym kierunku.
 
 <!-- S19 -->
 Tak właśnie Fermilab celuje tą wiązką.
-Nie wzdłuż ziemi, tylko w nią,
-pochyloną o ponad trzy stopnie w dół.
+Nie wzdłuż powierzchni, tylko w głąb ziemi,
+pod kątem ponad trzech stopni w dół.
 
 <!-- S20 -->
 734 kilometry dalej,
@@ -108,7 +108,7 @@ w starej kopalni rudy żelaza w Minnesocie,
 stał detektor.
 
 <!-- S21 -->
-Wiązka po drodze ani razu nie ujrzała dnia.
+Po drodze wiązka nie ujrzała światła dziennego.
 Przeszła prosto przez skałę
 i wyszła na powierzchnię dopiero
 dwanaście kilometrów za kopalnią.
@@ -155,9 +155,9 @@ a detektory mierzą je tylko z grubsza.
 
 <!-- S23f -->
 Więc wiadomość trzeba zakodować w impulsach,
-jak lampa mrugająca alfabetem Morse'a.
+jak w alfabecie Morse'a nadawanym lampą.
 Fermilab włączał i wyłączał wiązkę.
-Późniejsze propozycje wykorzystują raczej czas:
+Późniejsze propozycje wykorzystują raczej czas nadania:
 dokładny moment, w którym wylatuje każdy impuls.
 
 <!-- S23g -->
@@ -165,11 +165,11 @@ A adres?
 Wiązka leci tylko tam, gdzie się ją wyceluje,
 bardziej jak latarka niż maszt radiowy.
 Ale po tysiącach kilometrów
-rozchodzi się na kilka kilometrów szerokości.
+wiązka ma już kilka kilometrów szerokości.
 
 <!-- S23h -->
 Każdy z detektorem w tym obszarze
-mógłby podsłuchiwać.
+mógłby podsłuchać wiadomość.
 Więc adres musiałby podróżować
 w samej wiadomości,
 tak jak w Wi-Fi.
@@ -202,7 +202,7 @@ trafiających w skałę przed nim.
 <!-- S28 -->
 Od czasu do czasu neutrino uderza
 w jądro atomu w skale,
-a na jego miejsce wylatuje mion,
+a zamiast neutrina wylatuje mion,
 cięższy kuzyn elektronu.
 Mion leci dalej do detektora
 i to właśnie on zostaje policzony.
@@ -240,7 +240,7 @@ przenoszą mniej więcej jeden bit na minutę.
 <!-- S34 -->
 Nadajnikiem Hubera byłby
 pierścień krążących mionów,
-znacznie potężniejszy od wszystkich dotąd zbudowanych,
+daleko wykraczający poza wszystkie dotąd zbudowane,
 pobierający około 65 megawatów.
 
 <!-- S35 -->
@@ -252,7 +252,7 @@ jak tapetą.
 <!-- S36 -->
 Na papierze daje to około
 dziesięciu bitów na sekundę,
-nawet z całą planetą pomiędzy.
+nawet przez całą planetę.
 Sto razy szybciej niż w Fermilabie.
 
 <!-- S37 -->
@@ -304,7 +304,7 @@ od rdzenia reaktora.
 I łapał mniej więcej trzy neutrina dziennie.
 
 <!-- S45 -->
-To czemu nie użyć go do wiadomości?
+To czemu nie użyć go do odbierania wiadomości?
 Bo działa najlepiej
 z neutrinami o niskiej energii.
 Neutrino o wysokiej energii nie widzi
@@ -338,7 +338,7 @@ jedno z podstawowych oddziaływań przyrody.
 
 <!-- S50 -->
 Żaden materiał nie zmieni oddziaływania słabego.
-Żaden chłodniejszy czujnik nie sprawi,
+Nawet najzimniejszy czujnik nie sprawi,
 że neutrino oddziała na zawołanie.
 Każdy detektor, jaki moglibyśmy zbudować,
 czeka na to samo rzadkie zdarzenie.
@@ -371,7 +371,7 @@ niż energia neutrin w wiązce Fermilabu.
 Przy tej energii dzieje się coś szczególnego.
 Kiedy jeden z ich rodzajów, antyneutrino elektronowe,
 trafi w elektron,
-oba mają akurat tyle energii,
+obie cząstki mają akurat tyle energii,
 żeby stworzyć bozon W,
 cząstkę przenoszącą oddziaływanie słabe.
 
@@ -421,7 +421,7 @@ Może nigdy nie będziemy mieli praktycznego sposobu,
 <!-- S60 -->
 Mam więc dla ciebie pytanie.
 Gdybyśmy kiedyś nauczyli się łatwo łapać neutrina,
-czy wiadomości przez planetę
-zrewolucjonizowałyby komunikację,
-czy zostałyby ciekawostką?
+czy przesyłanie wiadomości przez planetę
+zrewolucjonizowałoby komunikację,
+czy zostałoby ciekawostką?
 Daj znać w komentarzach.

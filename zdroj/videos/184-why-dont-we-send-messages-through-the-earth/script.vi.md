@@ -93,7 +93,7 @@ Những hạt này thì có điện tích.
 
 <!-- S18 -->
 Nam châm hội tụ các pion thành một dòng.
-Ngay sau đó, chúng phân rã,
+Ngay sau đó, các pion phân rã,
 và các neutrino chúng để lại
 tiếp tục bay theo cùng hướng đó.
 
@@ -111,14 +111,14 @@ có một máy dò.
 Cả chặng đường, chùm tia không thấy ánh mặt trời.
 Nó đi thẳng xuyên qua đá,
 và chỉ lên lại mặt đất
-ở chỗ cách khu mỏ mười hai kilômét về phía sau.
+sau khi đi thêm mười hai kilômét qua khỏi khu mỏ.
 
 <!-- S22 -->
 Và đá gần như chẳng đáng kể.
 Hãy gửi những neutrino như thế
 xuyên qua cả hành tinh,
-và chỉ khoảng một trong năm nghìn hạt
-va phải bất cứ thứ gì.
+thì cứ khoảng năm nghìn hạt
+mới có một hạt va phải thứ gì đó.
 
 <!-- S23 -->
 Với một máy phát, điều đó thật hoàn hảo.
@@ -140,8 +140,8 @@ Radio của bạn dò đúng một sóng
 và bỏ qua tất cả những sóng khác.
 
 <!-- S23d -->
-Một chùm neutrino chẳng có gì để dò đài.
-Nó là một làn hạt phun ra,
+Với chùm neutrino, chẳng có gì để dò đài cả.
+Nó là một luồng hạt phun ra,
 chứ không phải sóng để bạn định hình.
 Máy dò chỉ đếm được số ít hạt
 tình cờ va vào nó.
@@ -247,10 +247,10 @@ tiêu thụ khoảng 65 megawatt.
 Còn máy thu?
 Chính chiếc tàu ngầm.
 Thân tàu phủ kín máy dò hạt,
-như dán giấy tường.
+như giấy dán tường.
 
 <!-- S36 -->
-Trên giấy, con số đó là khoảng
+Trên giấy, tốc độ sẽ vào khoảng
 mười bit mỗi giây,
 dù có cả hành tinh nằm ở giữa.
 Nhanh gấp trăm lần Fermilab.
@@ -258,7 +258,7 @@ Nhanh gấp trăm lần Fermilab.
 <!-- S37 -->
 Nhưng đó là phép tính, không phải thử nghiệm.
 Chưa ai chế tạo vành đai đó,
-hay lớp giấy tường kia.
+hay lớp giấy dán tường kia.
 Và kể cả vậy, một từ như neutrino
 cũng mất tới bốn giây.
 
@@ -304,7 +304,7 @@ lõi lò phản ứng hai mươi mét.
 Và nó bắt được khoảng ba hạt mỗi ngày.
 
 <!-- S45 -->
-Vậy sao không dùng nó để gửi tin nhắn?
+Vậy sao không dùng nó để nhận tin nhắn?
 Vì nó hoạt động tốt nhất
 với neutrino năng lượng thấp.
 Một neutrino năng lượng cao không "thấy"
@@ -364,8 +364,8 @@ giống như ta nói lúc đầu.
 Những người khác thì tự hỏi
 liệu người ngoài hành tinh có liên lạc như vậy.
 Một đề xuất chọn đúng một mức năng lượng,
-cao khoảng hai triệu lần
-so với neutrino trong chùm tia của Fermilab.
+cao gấp khoảng hai triệu lần
+năng lượng neutrino trong chùm tia của Fermilab.
 
 <!-- S54b -->
 Ở mức năng lượng đó, có điều đặc biệt xảy ra.
@@ -394,7 +394,7 @@ Năm 2016, IceCube, một máy dò
 được xây trong một kilômét khối
 băng Nam Cực,
 đã bắt được một hạt
-ở gần như chính xác mức năng lượng đó.
+có năng lượng gần như đúng bằng mức đó.
 
 <!-- S56 -->
 Theo những gì người ta biết được,

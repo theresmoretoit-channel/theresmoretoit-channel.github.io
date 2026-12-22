@@ -46,7 +46,7 @@ a cerca de un kilómetro de distancia.
 
 <!-- S09 -->
 Un pulso de neutrinos significaba uno.
-Sin pulso, significaba cero.
+Si no había pulso, significaba cero.
 Y el mensaje que escribieron así
 fue una sola palabra.
 
@@ -93,13 +93,13 @@ Esas sí tienen carga.
 
 <!-- S18 -->
 Unos imanes concentran los piones en un chorro.
-Un instante después se desintegran,
+Un instante después, los piones se desintegran,
 y los neutrinos que dejan atrás
 siguen volando en la misma dirección.
 
 <!-- S19 -->
 Así apunta el Fermilab este haz.
-No a ras de suelo, sino hacia dentro de él,
+No a ras de suelo, sino hacia el subsuelo,
 inclinado más de tres grados hacia abajo.
 
 <!-- S20 -->
@@ -115,10 +115,10 @@ hasta doce kilómetros más allá de la mina.
 
 <!-- S22 -->
 Y la roca casi no importaba.
-Envía neutrinos como estos
+Si enviaras neutrinos como estos
 a través del planeta entero,
-y solo uno de cada cinco mil, más o menos,
-chocaría con algo.
+solo uno de cada cinco mil, más o menos,
+llegaría a chocar con algo.
 
 <!-- S23 -->
 Para un transmisor, eso es perfecto.
@@ -140,7 +140,7 @@ Tu radio sintoniza una onda
 e ignora todas las demás.
 
 <!-- S23d -->
-Un haz de neutrinos no tiene nada que sintonizar.
+En un haz de neutrinos no hay nada que sintonizar.
 Es una lluvia de partículas,
 no una onda a la que puedas dar forma.
 Un detector solo cuenta las pocas
@@ -157,7 +157,7 @@ y los detectores solo las miden a grandes rasgos.
 Así que el mensaje tiene que ir en los pulsos,
 como una lámpara que parpadea en morse.
 El Fermilab encendía y apagaba el haz.
-Propuestas posteriores usan, en cambio, el tiempo:
+Propuestas posteriores usan, en cambio, la temporización:
 el instante exacto en que sale cada pulso.
 
 <!-- S23g -->
@@ -169,7 +169,7 @@ ya mide unos pocos kilómetros de ancho.
 
 <!-- S23h -->
 Cualquiera con un detector dentro de esa zona
-podría escucharlo.
+podría interceptarlo.
 Así que la dirección tendría que viajar
 dentro del propio mensaje,
 como ocurre en el wifi.
@@ -233,7 +233,7 @@ para comunicarse así con un submarino.
 
 <!-- S33 -->
 Comunicarse con un submarino es difícil.
-El agua de mar se traga la radio.
+El agua de mar se traga las ondas de radio.
 Las únicas ondas que alcanzan un submarino a gran profundidad
 transmiten más o menos un bit por minuto.
 
@@ -274,7 +274,7 @@ predijo otra cosa.
 
 <!-- S40 -->
 Un neutrino de baja energía podría empujar
-un núcleo entero a la vez.
+un núcleo entero de una sola vez.
 Eso hace que un impacto sea
 más de cien veces más probable.
 
@@ -338,7 +338,7 @@ una de las fuerzas fundamentales de la naturaleza.
 
 <!-- S50 -->
 Ningún material puede cambiar la fuerza débil.
-Ningún sensor más frío puede hacer que un neutrino
+Ningún sensor, por frío que sea, hará que un neutrino
 interactúe cuando queramos.
 Todos los detectores que podríamos construir
 esperan el mismo suceso raro.
@@ -399,7 +399,7 @@ casi exactamente a esa energía.
 <!-- S56 -->
 Por lo que se sabe,
 vino de la naturaleza.
-No de alguien enviando un mensaje.
+No de alguien que enviara un mensaje.
 
 <!-- S57 -->
 Entonces, ¿por qué no enviamos mensajes

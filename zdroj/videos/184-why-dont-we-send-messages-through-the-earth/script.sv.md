@@ -2,7 +2,7 @@
 Skicka ett meddelande från London till Tokyo,
 så färdas det längs jordens yta.
 Genom kablar under havet,
-över kontinenter, runt jordens krökning.
+över kontinenter, längs jordens krökning.
 
 <!-- S02 -->
 Även på kortast möjliga väg
@@ -93,14 +93,14 @@ De har faktiskt laddning.
 
 <!-- S18 -->
 Magneter fokuserar pionerna till en stråle.
-Ett ögonblick senare sönderfaller de,
+Ett ögonblick senare sönderfaller pionerna,
 och neutrinerna de lämnar efter sig
 fortsätter i samma riktning.
 
 <!-- S19 -->
 Det är så Fermilab riktar den här strålen.
 Inte längs marken, utan ner i den,
-lutad mer än tre grader nedåt.
+med mer än tre graders lutning nedåt.
 
 <!-- S20 -->
 734 kilometer bort,
@@ -202,7 +202,7 @@ som träffade berget framför den.
 <!-- S28 -->
 Då och då träffar en neutrino
 en atomkärna i berget,
-och en myon kommer ut i dess ställe,
+och en myon kommer ut i neutrinons ställe,
 en tyngre kusin till elektronen.
 Myonen flyger vidare in i detektorn,
 och det är den som räknas.
@@ -316,7 +316,7 @@ Och de lågenergetiska neutriner
 som vi kan skapa i stora mängder
 kommer från reaktorer
 eller från partiklar som stannar innan de sönderfaller.
-Båda sprutar ut dem åt alla håll.
+Båda sänder ut dem åt alla håll.
 
 <!-- S47 -->
 En stråle man kan rikta
@@ -338,7 +338,7 @@ en av naturens grundläggande krafter.
 
 <!-- S50 -->
 Inget material kan ändra den svaga växelverkan.
-Ingen kallare sensor kan få en neutrino
+Inte ens den kallaste sensorn kan få en neutrino
 att växelverka på kommando.
 Varje detektor vi skulle kunna bygga
 väntar på samma sällsynta händelse.
@@ -363,13 +363,13 @@ som vi började med.
 <!-- S54 -->
 Andra har funderat på
 om utomjordingar kanske pratar så här.
-Ett förslag valde en exakt energi,
+I ett förslag valde man en exakt energi,
 ungefär två miljoner gånger högre
-än neutrinerna i Fermilabs stråle.
+än energin hos neutrinerna i Fermilabs stråle.
 
 <!-- S54b -->
 Vid den energin händer något speciellt.
-När en sort, elektronantineutrinon,
+När en av sorterna, elektronantineutrinon,
 träffar en elektron,
 har de två precis tillräckligt med energi
 för att skapa en W-boson,
@@ -415,13 +415,13 @@ i andra änden.
 <!-- S59 -->
 Vi har lärt oss att skicka ett meddelande
 genom fast berg.
-Kanske får vi aldrig något praktiskt sätt
+Kanske hittar vi aldrig något praktiskt sätt
 att höra det.
 
 <!-- S60 -->
 Så här kommer en fråga till dig.
 Om vi någon gång lärde oss att enkelt fånga neutriner,
-skulle meddelanden genom planeten
+skulle meddelanden skickade genom planeten
 revolutionera kommunikationen,
 eller förbli en kuriositet?
 Skriv gärna i kommentarerna.

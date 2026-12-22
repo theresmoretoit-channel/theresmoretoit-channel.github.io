@@ -20,7 +20,7 @@ ja taas ylös Tokion alta.
 Sitä linjaa pitkin signaali,
 joka kulkee valon nopeudella,
 olisi perillä 29 millisekunnissa.
-18 millisekuntia ennen kuitua.
+18 millisekuntia nopeammin kuin kuitu.
 Pörssikauppiaalle se on omaisuus.
 
 <!-- S05 -->
@@ -93,7 +93,7 @@ Niillä varaus sen sijaan on.
 
 <!-- S18 -->
 Magneetit kokoavat pionit suihkuksi.
-Hetken päästä ne hajoavat,
+Hetken päästä pionit hajoavat,
 ja niistä jäävät neutriinot
 jatkavat lentoaan samaan suuntaan.
 
@@ -136,7 +136,7 @@ Radio ratkaisee sen taajuuksilla.
 Jokainen asema lähettää omaa kantoaaltoaan,
 ja viesti kulkee sen mukana
 pieninä muutoksina sen voimakkuudessa tai taajuudessa.
-Radiosi virittyy yhteen aaltoon
+Radiosi virittyy yhdelle aallolle
 ja jättää kaikki muut huomiotta.
 
 <!-- S23d -->
@@ -155,9 +155,9 @@ ja ilmaisimet mittaavat niitä vain karkeasti.
 
 <!-- S23f -->
 Viestin on siis kuljettava pulsseissa,
-kuin lamppu, joka vilkuttaa morsekoodia.
+kuin lampun vilkuttama morsekoodi.
 Fermilab kytki suihkun päälle ja pois.
-Myöhemmät ehdotukset käyttävät ajoitusta,
+Myöhemmät ehdotukset käyttävät sen sijaan ajoitusta,
 sitä tarkkaa hetkeä, jolloin kukin pulssi lähtee.
 
 <!-- S23g -->
@@ -240,7 +240,7 @@ jotka kuljettavat noin bitin minuutissa.
 <!-- S34 -->
 Huberin lähetin olisi
 kiertävien myonien rengas,
-paljon tehokkaampi kuin mikään tähän asti rakennettu,
+joka ylittäisi kaukaa kaiken tähän asti rakennetun,
 ja se kuluttaisi noin 65 megawattia.
 
 <!-- S35 -->
@@ -250,8 +250,8 @@ Sen runko päällystettynä hiukkasilmaisimilla
 kuin tapetilla.
 
 <!-- S36 -->
-Paperilla se antaa noin
-kymmenen bittiä sekunnissa,
+Paperilla sillä päästäisiin noin
+kymmeneen bittiin sekunnissa,
 vaikka välissä olisi koko planeetta.
 Sata kertaa nopeammin kuin Fermilabissa.
 
@@ -316,7 +316,7 @@ Ja matalaenergiset neutriinot,
 joita pystymme tuottamaan suuria määriä,
 tulevat reaktoreista
 tai hiukkasista, jotka pysähtyvät ennen hajoamistaan.
-Molemmat suihkuttavat niitä joka suuntaan.
+Molemmat syytävät niitä joka suuntaan.
 
 <!-- S47 -->
 Suihku, jota voi suunnata,
@@ -332,14 +332,14 @@ useammin?
 
 <!-- S49 -->
 Sitä ei mikään tekniikka voi muuttaa.
-Se, kuinka usein neutriino reagoi,
-määräytyy heikosta vuorovaikutuksesta,
-joka on yksi luonnon perusvoimista.
+Kuinka usein neutriino vuorovaikuttaa,
+sen määrää heikko vuorovaikutus,
+yksi luonnon perusvoimista.
 
 <!-- S50 -->
 Mikään materiaali ei muuta heikkoa vuorovaikutusta.
-Mikään kylmempi anturi ei saa neutriinoa
-reagoimaan käskystä.
+Mikään anturi, kuinka kylmä tahansa, ei saa neutriinoa
+vuorovaikuttamaan käskystä.
 Jokainen ilmaisin, jonka voisimme rakentaa,
 odottaa samaa harvinaista tapahtumaa.
 
@@ -421,7 +421,7 @@ kuulla sitä.
 <!-- S60 -->
 Joten tässä on sinulle kysymys.
 Jos joskus oppisimme nappaamaan neutriinoja helposti,
-mullistaisivatko viestit planeetan läpi
+mullistaisivatko planeetan läpi kulkevat viestit
 viestinnän,
 vai jäisivätkö ne kuriositeetiksi?
 Kerro kommenteissa.

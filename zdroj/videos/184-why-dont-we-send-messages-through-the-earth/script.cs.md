@@ -202,7 +202,7 @@ která zasáhla skálu před ním.
 <!-- S28 -->
 Tu a tam neutrino narazí
 do jádra atomu ve skále
-a místo něj vyletí mion,
+a místo neutrina vyletí mion,
 těžší příbuzný elektronu.
 Mion letí dál do detektoru
 a právě ten se započítá.

@@ -5,6 +5,10 @@ Stav: ✅ doloženo · ⚠️ doloženo s výhradou · ✏️ charakteristika ne
 **Street 2010** = „Why Does Blizzard Hate Healers?“, worldofwarcraft.blizzard.com/news/1179708 (primární, přečteno celé). **Vyšlo 19. 11. 2010** (`datePublished` ve zdroji stránky); do 2026-12-20 tu chybně stálo 2009 a s ním i v obraze S07 a S24.
 **Street 2011** = „Wow, Dungeons are Hard!“, worldofwarcraft.blizzard.com/en-us/news/2053469 (primární, přečtena podstatná část).
 **PCG** = PC Gamer 17. 6. 2024 o stávce. **GR25** = GamesRadar 11. 3. 2025. **GR26** = GamesRadar 26. 4. 2026 (Fan Fest, Anaheim).
+URL (dohledané 2026-12-21, datum a citace ověřené na stránce):
+- PCG: https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-s-healers-have-had-enough-and-are-going-on-strike-after-streamer-tears-through-dawntrail-s-first-dungeon-preview-without-needing-them-at-all/
+- GR25: https://www.gamesradar.com/games/final-fantasy/as-final-fantasy-14-raiders-tear-through-the-mmos-hardest-duty-with-no-healers-and-then-no-tanks-the-community-can-only-see-this-going-one-way-now-its-time-to-clear-without-dps/
+- GR26: https://www.gamesradar.com/games/final-fantasy/after-13-years-final-fantasy-14-is-finally-letting-healers-be-healers-by-removing-cast-times-for-attack-spells-and-changing-gcd-heals-we-want-healing-to-be-a-healers-main-priority/
 
 ## S01–S03 — stávka a kobka bez healera
 *Kotva: „announced a strike"*

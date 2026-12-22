@@ -14,7 +14,7 @@ Ma c'è una strada più corta.
 Dritto, da parte a parte.
 Giù sotto Londra, attraverso il pianeta,
 a più di 1700 chilometri di profondità,
-e di nuovo su sotto Tokyo.
+per poi risalire sotto Tokyo.
 
 <!-- S04 -->
 Lungo quella linea, un segnale
@@ -93,13 +93,13 @@ Quelle sì che hanno carica.
 
 <!-- S18 -->
 Dei magneti concentrano i pioni in un flusso.
-Un attimo dopo decadono,
+Un attimo dopo i pioni decadono,
 e i neutrini che si lasciano dietro
 continuano a volare nella stessa direzione.
 
 <!-- S19 -->
 È così che il Fermilab punta questo fascio.
-Non lungo il terreno, ma dentro,
+Non lungo la superficie, ma nel sottosuolo,
 inclinato di oltre tre gradi verso il basso.
 
 <!-- S20 -->
@@ -108,16 +108,16 @@ in una vecchia miniera di ferro del Minnesota,
 c'era un rivelatore.
 
 <!-- S21 -->
-Per strada, il fascio non ha mai visto la luce.
-Ha attraversato dritto la roccia
+In viaggio, il fascio non ha mai visto il sole.
+Ha tirato dritto attraverso la roccia
 ed è tornato in superficie solo
 dodici chilometri oltre la miniera.
 
 <!-- S22 -->
 E la roccia quasi non contava.
-Manda neutrini come questi
+Se mandassi neutrini come questi
 attraverso il pianeta intero,
-e solo circa uno su cinquemila
+solo circa uno su cinquemila
 colpirebbe qualcosa.
 
 <!-- S23 -->
@@ -129,7 +129,7 @@ Per i neutrini, la Terra intera
 Ora immagina di usare i neutrini
 come usiamo la radio,
 con migliaia di trasmettitori insieme.
-Come troverebbe ogni messaggio chi lo ascolta?
+Come farebbe ogni messaggio a trovare chi lo ascolta?
 
 <!-- S23c -->
 La radio lo risolve con le frequenze.
@@ -140,7 +140,7 @@ La tua radio si sintonizza su un'onda
 e ignora tutte le altre.
 
 <!-- S23d -->
-Un fascio di neutrini non ha niente su cui sintonizzarsi.
+Nel fascio di neutrini non c'è nulla su cui sintonizzarsi.
 È uno spruzzo di particelle,
 non un'onda che puoi modellare.
 Un rivelatore conta solo le poche
@@ -157,7 +157,7 @@ e i rivelatori le misurano solo a grandi linee.
 Quindi il messaggio deve viaggiare sugli impulsi,
 come una lampada che lampeggia in Morse.
 Il Fermilab accendeva e spegneva il fascio.
-Proposte successive usano invece i tempi:
+Proposte successive sfruttano invece la temporizzazione:
 l'istante esatto in cui parte ogni impulso.
 
 <!-- S23g -->
@@ -165,11 +165,11 @@ E l'indirizzo?
 Un fascio va solo dove lo punti,
 più una torcia che un'antenna radio.
 Ma dopo migliaia di chilometri,
-si è allargato fino a qualche chilometro.
+è ormai largo qualche chilometro.
 
 <!-- S23h -->
 Chiunque abbia un rivelatore dentro quell'area
-potrebbe ascoltare.
+potrebbe intercettare il messaggio.
 Quindi l'indirizzo dovrebbe viaggiare
 dentro il messaggio stesso,
 come succede nel Wi-Fi.
@@ -191,7 +191,7 @@ meno di un neutrino per impulso.
 Secondo il gruppo,
 solo circa un neutrino su dieci miliardi
 è stato rilevato.
-E anche quello ha avuto bisogno di aiuto.
+E anche per arrivare a questo ci è voluto un aiuto.
 
 <!-- S27 -->
 La maggior parte del segnale non veniva
@@ -204,7 +204,7 @@ Ogni tanto, un neutrino colpisce
 un nucleo nella roccia,
 e al suo posto esce un muone,
 un cugino più pesante dell'elettrone.
-Il muone prosegue fino al rivelatore,
+Il muone prosegue fin dentro il rivelatore,
 ed è quello che viene contato.
 
 <!-- S29 -->
@@ -240,7 +240,7 @@ trasportano circa un bit al minuto.
 <!-- S34 -->
 Il trasmettitore di Huber sarebbe
 un anello di muoni in circolo,
-ben oltre qualsiasi anello costruito finora,
+che supererebbe di gran lunga ogni anello costruito finora,
 con un consumo di circa 65 megawatt.
 
 <!-- S35 -->
@@ -338,7 +338,7 @@ una delle forze fondamentali della natura.
 
 <!-- S50 -->
 Nessun materiale può cambiare la forza debole.
-Nessun sensore più freddo può far
+Nemmeno il sensore più freddo può far
 interagire un neutrino a comando.
 Ogni rivelatore che potremmo costruire
 aspetta lo stesso evento raro.

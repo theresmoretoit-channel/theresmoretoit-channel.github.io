@@ -6,7 +6,7 @@ cruzando continentes, seguindo a curvatura.
 
 <!-- S02 -->
 Mesmo pela rota mais curta possível,
-a luz numa fibra de vidro leva
+a luz numa fibra óptica de vidro leva
 cerca de 47 milissegundos.
 
 <!-- S03 -->
@@ -25,7 +25,7 @@ Para um operador da bolsa, isso é uma fortuna.
 
 <!-- S05 -->
 Claro que nada atravessa rocha sólida.
-O rádio não consegue. A luz não consegue.
+As ondas de rádio não conseguem. A luz não consegue.
 Quase nada consegue.
 
 <!-- S06 -->
@@ -42,7 +42,7 @@ A gente já fez isso.
 Em 2012, físicos do Fermilab, perto de Chicago,
 dispararam um feixe de neutrinos num detector
 a cerca de um quilômetro de distância.
-240 metros desse trajeto eram rocha.
+240 metros desse trajeto eram de rocha.
 
 <!-- S09 -->
 Um pulso de neutrinos significava um.
@@ -93,13 +93,13 @@ Essas, sim, têm carga.
 
 <!-- S18 -->
 Ímãs concentram os píons num fluxo.
-Um instante depois, eles decaem,
+Um instante depois, os píons decaem,
 e os neutrinos que deixam para trás
 continuam voando na mesma direção.
 
 <!-- S19 -->
 É assim que o Fermilab aponta este feixe.
-Não ao longo do chão, mas para dentro dele,
+Não rente ao solo, mas para dentro da terra,
 inclinado mais de três graus para baixo.
 
 <!-- S20 -->
@@ -157,7 +157,7 @@ e os detectores só as medem por alto.
 Então a mensagem tem que ir nos pulsos,
 como uma lâmpada piscando em código Morse.
 O Fermilab ligava e desligava o feixe.
-Propostas posteriores usam, em vez disso, o tempo:
+Propostas posteriores usam, em vez disso, a temporização:
 o momento exato em que sai cada pulso.
 
 <!-- S23g -->
@@ -165,11 +165,11 @@ E o endereço?
 Um feixe só vai para onde é apontado,
 mais lanterna do que antena de rádio.
 Mas depois de milhares de quilômetros,
-ele já se abriu para alguns quilômetros de largura.
+ele já tem alguns quilômetros de largura.
 
 <!-- S23h -->
 Qualquer um com um detector dentro dessa área
-poderia escutar.
+poderia interceptar a mensagem.
 Então o endereço teria que viajar
 dentro da própria mensagem,
 como acontece no Wi-Fi.
@@ -201,8 +201,8 @@ atingindo a rocha na frente dele.
 
 <!-- S28 -->
 De vez em quando, um neutrino atinge
-um núcleo da rocha,
-e sai um múon no lugar dele,
+o núcleo de um átomo da rocha,
+e sai um múon no lugar do neutrino,
 um primo mais pesado do elétron.
 O múon segue voando até o detector,
 e é isso que é contado.
@@ -233,7 +233,7 @@ para falar assim com um submarino.
 
 <!-- S33 -->
 Submarinos são difíceis de alcançar.
-A água do mar engole o rádio.
+A água do mar engole as ondas de rádio.
 As únicas ondas que chegam a um submarino em grande profundidade
 transmitem cerca de um bit por minuto.
 
@@ -338,7 +338,7 @@ uma das forças fundamentais da natureza.
 
 <!-- S50 -->
 Nenhum material pode mudar a força fraca.
-Nenhum sensor mais frio pode fazer um neutrino
+Nem o sensor mais frio pode fazer um neutrino
 interagir quando a gente quiser.
 Todo detector que poderíamos construir
 está esperando o mesmo evento raro.
@@ -369,7 +369,7 @@ que a dos neutrinos do feixe do Fermilab.
 
 <!-- S54b -->
 Nessa energia, acontece algo especial.
-Quando um tipo, o antineutrino do elétron,
+Quando um tipo deles, o antineutrino do elétron,
 atinge um elétron,
 os dois têm exatamente a energia necessária
 para criar um bóson W,
@@ -386,8 +386,8 @@ Dos que atravessam um detector
 de um quilômetro de largura,
 cerca de um em cada cem seria pego.
 E não se achava que a natureza os produzisse,
-então até dois vindos da mesma direção
-denunciariam quem estivesse transmitindo.
+então bastariam dois da mesma direção
+para denunciar quem estivesse transmitindo.
 
 <!-- S55 -->
 Em 2016, o IceCube, um detector
@@ -421,7 +421,7 @@ de ouvi-la.
 <!-- S60 -->
 Então aqui vai uma pergunta para você.
 Se um dia a gente aprendesse a pegar neutrinos com facilidade,
-mensagens através do planeta
-revolucionariam a comunicação
-ou continuariam sendo uma curiosidade?
+mandar mensagens através do planeta
+revolucionaria a comunicação
+ou continuaria sendo uma curiosidade?
 Me conta nos comentários.
