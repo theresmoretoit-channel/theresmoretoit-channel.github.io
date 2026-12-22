@@ -30,9 +30,9 @@ Co się z nimi stało?
 
 <!-- S07 -->
 Badacze mieli odpowiedź.
-W badaniu opublikowanym w 1969 roku
-przebadano te dzieci
-w piątym roku nauki.
+Badanie opublikowane w 1969 roku
+sprawdzało te dzieci
+w ich piątym roku nauki.
 W testach czytania ze zrozumieniem
 i ogólnej znajomości angielskiego
 dzieci, które zaczynały
@@ -41,7 +41,7 @@ wciąż miały przewagę.
 
 <!-- S08 -->
 Tak wyszło w badaniu.
-Ale same dzieci pamiętają to inaczej.
+Ale oni pamiętają to inaczej.
 
 <!-- S09 -->
 Zapytaj ludzi, którzy przez to przeszli,
@@ -62,7 +62,7 @@ i tylko 26 liter,
 żeby je zapisać.
 
 <!-- S12 -->
-Więc głoski muszą się dzielić literami,
+Więc litery muszą się nimi dzielić,
 i to niezbyt sprawiedliwie.
 Though. Through. Tough. Cough.
 Te same cztery litery na końcu
@@ -72,7 +72,7 @@ i cztery różne dźwięki.
 Ludzie próbowali to naprawić
 od stuleci.
 A w XX wieku
-dwie z najsłynniejszych prób
+dwie najsłynniejsze próby
 poniosły porażkę na zupełnie różne sposoby.
 
 <!-- S14 -->
@@ -80,7 +80,7 @@ Pierwsza przyszła z góry.
 W 1906 roku grupa z Nowego Jorku,
 finansowana przez Andrew Carnegiego,
 opublikowała listę 300 słów,
-których pisownię chciała uprościć.
+które chciała pisać prościej.
 
 <!-- S15 -->
 W sierpniu tego roku prezydent
@@ -93,10 +93,10 @@ polecił drukarni rządowej,
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Uczciwie mówiąc, mniej więcej połowę słów z listy
-w Ameryce już zwykle tak pisano.
+Uczciwie trzeba przyznać, że mniej więcej połowa listy
+była już zwykłą amerykańską pisownią.
 Color. Center. Labor.
-Ale z drugą połową tak nie było,
+Ale druga połowa nie była,
 a gazety miały używanie.
 
 <!-- S18 -->
@@ -107,9 +107,9 @@ pisownię 300 słów,
 to może zmienić i 30 000.
 
 <!-- S19 -->
-Izba Reprezentantów stosunkiem 142 do 25 postanowiła
-nie płacić za druki
-niezgodne z uznanymi słownikami.
+Izba Reprezentantów głosowała stosunkiem 142 do 25,
+żeby nie płacić za druki,
+które nie trzymają się uznanych słowników.
 Następnego dnia przyjęła rezolucję
 wzywającą drukarnię, żeby się ich trzymała.
 
@@ -160,7 +160,7 @@ dopracował projekt.
 W 1962 roku sztuka Shawa
 Androkles i lew
 ukazała się w nowym alfabecie,
-z tekstem w zwykłej pisowni na stronie obok.
+ze zwykłym angielskim na sąsiedniej stronie.
 
 <!-- S27 -->
 Reforma finansowana z prywatnych pieniędzy
@@ -252,14 +252,14 @@ A drugi dla całego pokolenia dzieci.
 Ten dziecięcy szybko się rozpowszechnił.
 W 1966 roku używała go
 1 na 11 szkół dla najmłodszych,
-w okręgach 140
+na terenie 140
 lokalnych władz oświatowych.
 
 <!-- S42 -->
-Autorzy niezależnego przeglądu
-zamówionego przez krajową
+Niezależny przegląd
+zamówiony przez krajową
 Radę ds. Szkół (Schools Council)
-doszli do uderzającego wniosku.
+doszedł do uderzającego wniosku.
 
 <!-- S43 -->
 „Wydaje się,
@@ -273,9 +273,9 @@ Więc gdzie coś poszło nie tak?
 
 <!-- S45 -->
 Odpowiedź tkwi w przejściu.
-Nie odbywało się dla wszystkich tego samego dnia
-ani w tym samym wieku.
-Każde dziecko przechodziło na zwykłą pisownię,
+Nie odbywało się jednego dnia
+ani w jednym wieku.
+Każde dziecko przechodziło,
 kiedy nauczyciel uznał, że jest gotowe,
 zwykle w drugim roku nauki.
 
@@ -283,7 +283,7 @@ zwykle w drugim roku nauki.
 A w pierwotnym eksperymencie
 nikt nie powiedział nauczycielom,
 jak to zrobić.
-W przeglądzie z 1967 roku odnotowano,
+Przegląd z 1967 roku odnotował,
 że nikt nie pomógł im
 zaplanować przejścia
 ani nawet nie doradził, kiedy je przeprowadzić.
@@ -292,9 +292,9 @@ ani nawet nie doradził, kiedy je przeprowadzić.
 A potem była następna szkoła.
 
 <!-- S48 -->
-W Anglii siedmiolatki często przechodziły
+W Anglii dzieci często przechodziły
 ze szkoły dla najmłodszych
-do osobnej szkoły dla starszych dzieci.
+do osobnej szkoły dla starszych w wieku siedmiu lat.
 A nie każda taka szkoła
 wierzyła w nowy alfabet.
 
@@ -306,22 +306,22 @@ w ogóle książek w nowym alfabecie.
 
 <!-- S50 -->
 Dzieci przychodziły
-i dostawały książki w zwykłej pisowni,
+i dostawały do ręki zwykłą pisownię,
 „niezależnie od tego,
 czy poradziły sobie z przejściem”.
 
 <!-- S51 -->
 Nauczycielka, która w 1968 roku uczyła
 w Luton, opisała to później tak.
-Dzieci wcześniej nauczyły się czytać,
+Dzieci uczyły się czytać szybciej,
 „ale... niektóre nie potrafiły
 przejść na zwykłą pisownię”.
 
 <!-- S52 -->
-A do zamieszania mogło dojść
-także w odwrotnej sytuacji.
-Jedno dziecko po przeprowadzce z Londynu
-trafiło do szkoły w Newcastle,
+A zamieszanie mogło działać
+także w drugą stronę.
+Jedno dziecko przeprowadziło się z Londynu
+do szkoły w Newcastle,
 która dopuszczała tylko nowy alfabet,
 i powiedziało rodzicom,
 że ludzie na północy
@@ -329,7 +329,7 @@ piszą w innym języku.
 
 <!-- S53 -->
 Nikt nigdy nie zakazał tego alfabetu.
-Po prostu stopniowo wyszedł z użycia.
+Po prostu wyblakł.
 Dwa komplety książek kosztowały więcej.
 Rodzice mieli w domu te zwykłe.
 A wielu nauczycieli nigdy go nie lubiło.
@@ -338,7 +338,7 @@ A wielu nauczycieli nigdy go nie lubiło.
 Jeszcze w 1973 roku używała go
 mniej więcej 1 na 10 szkół dla najmłodszych.
 W 1980 roku nawet rząd
-mógł tylko przypuszczać, że używa się go rzadziej.
+mógł tylko przypuszczać, że jest go mniej.
 
 <!-- S55 -->
 W 1981 roku ktoś w Izbie Lordów
@@ -353,8 +353,8 @@ Kto ma rację?
 Badania czy wspomnienia?
 
 <!-- S57 -->
-W badaniach nie znaleziono
-wyraźnych dowodów, że szkodził.
+Badania nie znalazły
+wyraźnych dowodów na szkodę.
 W niektórych badaniach dzieci utrzymały przewagę,
 w innych reszta dogoniła je
 mniej więcej po trzech latach.
@@ -364,16 +364,16 @@ na niekorzystne skutki uboczne
 na późniejszym etapie”.
 
 <!-- S58 -->
-Ale „późniejszy etap” to wiek dziewięciu, dziesięciu lat.
+Ale „późniejszy etap” oznaczał dziewięć albo dziesięć lat.
 Najdłuższe brytyjskie badanie skończyło się
 na piątym roku nauki.
 Prowadzili je ludzie,
 którzy wierzyli w ten alfabet,
-a pod koniec badania wiele dzieci
-już w nim nie uczestniczyło.
+a pod koniec wiele dzieci
+nie brało już udziału w badaniu.
 
 <!-- S59 -->
-Ze wspomnieniami też jest problem.
+Wspomnienia też mają swoje problemy.
 Głos zabierają raczej
 ci, którzy
 mieli trudności.
@@ -383,7 +383,7 @@ więc kusi, żeby zwalić winę na alfabet.
 <!-- S60 -->
 I jedno, i drugie może być prawdą naraz.
 Średnia może wyglądać zupełnie dobrze,
-a jednocześnie ukrywać trudności dzieci,
+a jednocześnie ukrywać dzieci,
 którym następna szkoła odebrała
 rusztowanie za wcześnie.
 
@@ -393,8 +393,8 @@ setki tysięcy dzieci
 czytać w innym alfabecie.
 
 <!-- S62 -->
-Badacze mierzyli,
-jak dzieci radziły sobie w szkole podstawowej.
+Badacze zmierzyli,
+co działo się w szkole podstawowej.
 
 <!-- S63 -->
 Potem dzieci dorosły.
@@ -411,7 +411,7 @@ Bo nikt tego nie zmierzył.
 <!-- S65 -->
 Mam więc do ciebie pytanie.
 Zdarzyło ci się kiedyś natknąć
-na inny alfabet do zapisu angielskiego?
+na inny alfabet dla angielskiego?
 I myślisz, że angielska pisownia
 kiedyś doczeka się reformy?
 Napisz w komentarzu.

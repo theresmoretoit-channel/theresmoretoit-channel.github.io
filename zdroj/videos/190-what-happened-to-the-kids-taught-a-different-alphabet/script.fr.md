@@ -41,13 +41,13 @@ avec cet alphabet étrange
 
 <!-- S08 -->
 Voilà ce qu'a trouvé l'étude.
-Les intéressés, eux, s'en souviennent autrement.
+Ce n'est pas ce dont ils se souviennent.
 
 <!-- S09 -->
 Demande à ceux qui sont passés par là,
 et beaucoup te diront
 la même chose :
-c'est pour ça qu'ils ne maîtrisent toujours pas l'orthographe.
+c'est pour ça qu'ils font toujours des fautes d'orthographe.
 
 <!-- S10 -->
 Quelqu'un se trompe.
@@ -62,7 +62,7 @@ et seulement 26 lettres
 pour les écrire.
 
 <!-- S12 -->
-Alors les lettres sont réparties entre les sons,
+Alors les lettres se partagent les sons,
 et pas très équitablement.
 Though. Through. Tough. Cough.
 Les mêmes quatre lettres à la fin,
@@ -80,10 +80,10 @@ La première est venue d'en haut.
 En 1906, un groupe new-yorkais,
 financé par Andrew Carnegie,
 a publié une liste de 300 mots
-dont il voulait simplifier l'orthographe.
+qu'il voulait écrire plus simplement.
 
 <!-- S15 -->
-En août de la même année, le président
+Au mois d'août, le président
 des États-Unis,
 Theodore Roosevelt,
 a ordonné à l'imprimerie du gouvernement
@@ -93,10 +93,10 @@ de les utiliser.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Pour être juste, environ la moitié des mots de la liste
-s'écrivaient déjà ainsi aux États-Unis.
+Pour être juste, environ la moitié de la liste
+était déjà l'orthographe américaine courante.
 Color. Center. Labor.
-Mais pas l'autre moitié,
+Mais l'autre moitié ne l'était pas,
 et les journaux s'en sont donné à cœur joie.
 
 <!-- S18 -->
@@ -133,7 +133,7 @@ trouvait que l'orthographe anglaise
 
 <!-- S23 -->
 À sa mort en 1950,
-son testament léguait l'essentiel de sa fortune
+son testament a légué l'essentiel de sa fortune
 à un tout nouvel alphabet.
 Au moins 40 lettres,
 une pour chaque son.
@@ -141,7 +141,7 @@ une pour chaque son.
 <!-- S24 -->
 Puis Pygmalion est devenu une comédie musicale,
 My Fair Lady,
-et soudain, l'héritage valait la peine qu'on se le dispute.
+et l'héritage valait désormais qu'on se batte pour lui.
 En 1957, un juge a décidé
 que la clause du testament sur l'alphabet
 était nulle.
@@ -252,7 +252,7 @@ Et l'autre pour toute une génération d'enfants.
 Celui des enfants s'est vite répandu.
 En 1966, on le trouvait dans
 une école pour les petits sur 11,
-dans le ressort de 140
+réparties dans 140
 autorités éducatives locales.
 
 <!-- S42 -->
@@ -272,8 +272,8 @@ dans l'alphabet d'enseignement initial. »
 Alors, où est-ce que ça a déraillé ?
 
 <!-- S45 -->
-La réponse, c'est le passage d'un alphabet à l'autre.
-Il ne se faisait pas pour tous le même jour,
+La réponse est dans le passage.
+Il ne se faisait pas le même jour,
 ni au même âge.
 Chaque enfant passait à l'alphabet normal
 quand son enseignant le jugeait prêt,
@@ -306,7 +306,7 @@ aucun livre dans le nouvel alphabet.
 
 <!-- S50 -->
 Les enfants arrivaient,
-et on leur donnait des livres en orthographe ordinaire,
+et on leur donnait l'orthographe ordinaire,
 « qu'ils aient réussi
 la transition ou non ».
 
@@ -320,8 +320,8 @@ Les enfants apprenaient à lire plus tôt,
 <!-- S52 -->
 Et la confusion pouvait aller
 dans l'autre sens aussi.
-Un enfant a quitté Londres pour Newcastle
-et s'est retrouvé dans une école
+Un enfant a déménagé de Londres
+dans une école de Newcastle
 qui n'autorisait que le nouvel alphabet,
 et a dit à ses parents
 que dans le Nord, les gens
@@ -354,7 +354,7 @@ La recherche, ou les souvenirs ?
 
 <!-- S57 -->
 La recherche n'a trouvé
-aucune preuve claire que l'alphabet ait été nuisible.
+aucune preuve claire d'un préjudice.
 Dans certaines études, les enfants restaient en avance,
 dans d'autres, les autres les rattrapaient
 au bout de trois ans environ.
@@ -364,7 +364,7 @@ d'effets secondaires négatifs
 à un stade ultérieur ».
 
 <!-- S58 -->
-Mais « ultérieur », ça voulait dire à neuf ou dix ans.
+Mais « ultérieur », ça voulait dire neuf ou dix ans.
 La plus longue étude britannique s'est arrêtée
 à la cinquième année d'école.
 Elle était menée par des gens
@@ -373,7 +373,7 @@ et à la fin, beaucoup d'enfants
 avaient quitté l'échantillon.
 
 <!-- S59 -->
-Les souvenirs posent aussi problème.
+Les souvenirs ont aussi leurs problèmes.
 Ceux qui prennent la parole
 sont plus souvent
 ceux qui ont eu du mal.
@@ -394,7 +394,7 @@ L'expérience a appris
 
 <!-- S62 -->
 Les chercheurs ont mesuré
-les résultats à l'école primaire.
+ce qui s'est passé à l'école primaire.
 
 <!-- S63 -->
 Puis les enfants ont grandi.

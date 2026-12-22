@@ -25,13 +25,13 @@ Gli altri le pecore le vedevano davvero.
 Oggi questa cosa ha un nome: afantasia.
 Da 1 persona su 100
 a 1 su 25
-ha in testa un'immagine debole, o nessuna.
+ha poche o nessuna immagine in testa.
 
 <!-- S06 -->
 Nel 1880, Francis Galton chiese
 a 100 uomini di immaginare
 la tavola della colazione di quella mattina.
-Alcuni dissero che l'immagine era luminosa
+Alcuni dissero che l'immagine era nitida
 come la realtà.
 
 <!-- S07 -->
@@ -41,11 +41,11 @@ sapevano descrivere quello che avevano visto
 con dettagli vividi.
 
 <!-- S08 -->
-Allora, chi descriveva bene la propria mente?
+Allora, chi aveva ragione sulla propria mente?
 Per molto tempo, l'unica prova
 era ciò che diceva la gente.
 Poi i ricercatori trovarono il modo
-di testare l'occhio della mente senza fare domande.
+di mettere alla prova l'occhio della mente senza chiedere.
 
 <!-- S09 -->
 Le tue pupille reagiscono alla luce.
@@ -64,24 +64,24 @@ e si aprono.
 È una risposta automatica.
 Così, nel 2022, un gruppo di Sydney
 l'ha usata come un test
-che non si supera solo a parole.
+che non si può aggirare con le parole.
 
 <!-- S12 -->
 I partecipanti guardavano uno schermo uniforme
 e immaginavano forme chiare o scure.
 Nella maggior parte di loro,
-le pupille cambiavano con l'immagine.
+le pupille seguivano l'immagine.
 
 <!-- S13 -->
-E più un'immagine gli sembrava vivida,
-più cambiava la dimensione delle pupille.
+E più un'immagine sembrava vivida,
+più le pupille si muovevano.
 Non sono due gruppi.
 È una scala.
 
 <!-- S14 -->
 A un estremo ci sono persone
 le cui immagini mentali sono vivide quasi
-come ciò che vedono davvero.
+come la vista reale.
 Si chiama iperfantasia,
 e potrebbe essere più comune
 che non avere nessuna immagine.
@@ -89,41 +89,41 @@ che non avere nessuna immagine.
 <!-- S15 -->
 All'altro estremo,
 nelle persone con afantasia,
-tra chiaro e scuro non c'era quasi differenza.
+chiaro o scuro non faceva quasi differenza.
 Le loro pupille cambiavano appena.
 
 <!-- S16 -->
 I loro occhi funzionavano benissimo.
-Con una luce vera,
-le pupille si restringevano come in chiunque altro.
-Con un compito più difficile,
-le pupille si dilatavano per lo sforzo.
+Mostra loro una luce vera
+e le pupille si restringevano come in chiunque altro.
+Dai loro un compito più difficile
+e le pupille si dilatavano per lo sforzo.
 
 <!-- S17 -->
 Quindi ci stavano provando.
-Alla luce che immaginavano, invece,
-le pupille reagivano appena.
+La risposta alla luce immaginata
+arrivava appena.
 Ora "non vedo niente"
 aveva lasciato una traccia misurabile
-anche al di fuori delle parole.
+da qualche parte che non erano le parole.
 
 <!-- S18 -->
 Non è stato l'unico test.
 Qualche anno prima,
-un altro gruppo aveva provato
+un altro esperimento aveva provato
 un trucco con entrambi gli occhi.
 
 <!-- S19 -->
 Mostra a un occhio strisce verdi
 e all'altro strisce rosse,
 e il cervello non riesce a fonderle.
-Il cervello passa da un'immagine all'altra.
+Il cervello alterna tra le due.
 
 <!-- S20 -->
 Se prima immagini strisce verdi,
 è più probabile che tu veda il verde
 quando comincia l'alternanza.
-L'immagine che hai in mente
+L'immagine immaginata
 dà un vantaggio a quella reale.
 
 <!-- S21 -->
@@ -136,8 +136,8 @@ che mancasse qualcosa.
 Ma il cervello non era in silenzio.
 
 <!-- S23 -->
-Nel 2025, alcuni ricercatori hanno scansionato
-persone con afantasia che cercavano
+Nel 2025, alcuni ricercatori hanno esaminato con lo scanner persone
+con afantasia mentre cercavano
 di immaginare semplici motivi.
 Hanno guardato la prima area del cervello
 che elabora ciò che vediamo.
@@ -148,7 +148,7 @@ Quanto bastava perché un computer riconoscesse
 quale motivo stavano cercando di immaginare.
 
 <!-- S25 -->
-Ma non era come quando si vede.
+Ma non assomigliava al vedere.
 Nelle altre persone,
 immaginare un motivo e guardarlo
 lasciano tracce simili in quell'area.
@@ -158,7 +158,7 @@ le tracce erano diverse.
 <!-- S26 -->
 Il cervello stava facendo qualcosa
 con l'idea di quel motivo.
-Solo che non ne faceva un'immagine.
+Solo non ciò che diventa un'immagine.
 Che cosa sia quel qualcosa,
 ancora nessuno lo sa.
 
@@ -182,17 +182,17 @@ di un'immagine che puoi vedere.
 Ed ecco cosa sorprende di più.
 Le persone senza l'occhio della mente
 riescono comunque a fare cose
-che si crederebbe lo richiedano.
+che penseresti richiedano di averlo.
 
 <!-- S30 -->
 L'uomo da cui è partita la ricerca moderna,
 chiamato negli studi MX,
-da sessantenne perse di colpo le immagini mentali,
+perse all'improvviso le immagini mentali dopo i 60 anni,
 in seguito a un intervento al cuore.
 
 <!-- S31 -->
 Riusciva comunque a risolvere problemi
-che in teoria richiedevano immagini mentali,
+che in teoria le richiedevano,
 come capire se due figure fatte di blocchi
 fossero lo stesso oggetto ruotato.
 
@@ -239,8 +239,8 @@ a conoscere dei fatti che a riviverli.
 
 <!-- S37 -->
 I sondaggi suggeriscono che i loro ricordi
-siano meno dettagliati
-e che si sentano meno presenti.
+hanno meno dettagli
+e meno la sensazione di esserci.
 Lo stesso vale quando immaginano il futuro.
 
 <!-- S38 -->
@@ -251,7 +251,7 @@ mentre dei sensori sulla pelle
 registravano la reazione del corpo.
 
 <!-- S39 -->
-Nella maggior parte dei lettori, quella reazione aumentava
+Nella maggior parte dei lettori, quella reazione saliva
 mentre leggevano.
 Nelle persone con afantasia,
 cambiava appena.
@@ -272,7 +272,7 @@ con un'immagine proiettata sopra.
 
 <!-- S42 -->
 L'afantasia suggerisce che sia qualcos'altro.
-Il cervello può conservare l'idea di una mela:
+Il cervello può tenere a mente una mela:
 il suo colore, la sua forma,
 dove si trova sul tavolo,
 e usare tutto questo per pensare,
@@ -280,7 +280,7 @@ ricordare e risolvere problemi...
 senza mai mostrarti un'immagine.
 
 <!-- S43 -->
-Per chi riesce a vederne una,
+Per chi riesce a vederla,
 l'immagine è reale.
 Ma forse l'immagine è solo lo schermo,
 non il meccanismo

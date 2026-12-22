@@ -25,7 +25,7 @@ nel 1952, a Linz, in Austria.
 Da allora sono arrivati i jumbo jet,
 il microchip, internet.
 Eppure la maggior parte dell'acciaio del mondo
-si fa ancora con il metodo del 1952.
+si fa ancora come nel 1952.
 
 <!-- S06 -->
 Allora perché non l'abbiamo sostituito?
@@ -115,7 +115,7 @@ liquefacendo l'aria.
 Il secondo problema era il recipiente.
 Soffiato dal basso,
 l'ossigeno puro era così violento
-da perforare gli ugelli
+da bruciare gli ugelli
 e il rivestimento.
 
 <!-- S22 -->
@@ -226,7 +226,7 @@ In ogni caso, niente altoforno.
 Soprattutto, tanta elettricità.
 
 <!-- S38 -->
-Ed è qui che le strade si dividono.
+Ed è qui che il mondo si divide.
 Negli Stati Uniti
 circa 7 tonnellate di acciaio su 10
 ormai vengono da forni elettrici.
@@ -247,13 +247,13 @@ nei convertitori a ossigeno.
 La sola Cina produce circa due terzi
 di tutto l'acciaio da convertitore della Terra.
 Se lasci fuori la Cina,
-con il metodo del 1952 si produce già
-una minoranza: poco meno della metà.
+il metodo del 1952 è già
+una minoranza, poco meno della metà.
 
 <!-- S42 -->
 Quindi «la maggior parte dell'acciaio del mondo»
 è, in larga misura,
-una faccenda cinese.
+un dato sulla Cina.
 
 <!-- S43 -->
 Perché la Cina non cambia e basta?
@@ -271,13 +271,13 @@ quasi solo con quello.
 
 <!-- S44 -->
 Il rottame è acciaio arrivato a fine vita.
-Vecchie auto, vecchi macchinari,
+Vecchie auto, vecchie macchine,
 vecchi ponti, vecchi edifici.
 
 <!-- S45 -->
 L'acciaio americano si accumula
 da ben più di un secolo.
-Gran parte di quello cinese è stata prodotta
+Gran parte di quello cinese è stato prodotto
 negli ultimi 25 anni,
 ed è ancora in uso.
 
@@ -287,14 +287,14 @@ mentre ci abita ancora la gente.
 
 <!-- S47 -->
 E il rottame ha un secondo problema: il rame.
-I cavi di vecchie auto e vecchi macchinari
+I cavi di vecchie auto e macchine
 finiscono nel mucchio di rottame,
 e una volta che il rame è nell'acciaio,
-con i normali processi siderurgici
-non si riesce più a toglierlo.
+la normale siderurgia
+non riesce più a toglierlo.
 
 <!-- S48 -->
-Troppo rame crea crepe nell'acciaio
+Troppo rame fa spaccare l'acciaio
 durante la laminazione a caldo.
 Quindi più spesso l'acciaio viene riciclato,
 più è difficile mantenerlo pulito.
@@ -333,19 +333,19 @@ E il convertitore è costruito
 per lavorare con l'altoforno.
 Stanno uno accanto all'altro,
 e il ferro fuso passa
-direttamente dall'altoforno al convertitore.
+direttamente dall'uno all'altro.
 
 <!-- S54 -->
 Quindi il convertitore non è davvero
 una macchina del 1952.
 È una metà di un sistema
 più vecchio di secoli.
-Ed è difficile sostituirne
-solo una metà.
+Ed è difficile sostituire una metà
+da sola.
 
 <!-- S55 -->
 Secondo i dati dello stesso settore,
-la produzione da altoforno emette
+la via dell'altoforno emette
 più di 2 tonnellate di anidride carbonica
 per ogni tonnellata di acciaio.
 Fondere rottame con l'elettricità:
@@ -353,9 +353,9 @@ meno di tre quarti di tonnellata.
 
 <!-- S56 -->
 Non è un confronto del tutto equo.
-Anche il rottame, un tempo, è stato ricavato dal minerale.
-Le sue emissioni risalgono
-a quando è stato prodotto la prima volta.
+Anche il rottame un tempo è stato fatto dal minerale.
+Il suo carbonio è stato rilasciato
+quando è stato prodotto la prima volta.
 
 <!-- S57 -->
 Il confronto equo
@@ -376,12 +376,12 @@ Niente altoforno. Niente convertitore.
 <!-- S59 -->
 Svezia e Germania
 stanno costruendo impianti così.
-Ma produrre idrogeno richiede quantità enormi
+Ma l'idrogeno richiede quantità enormi
 di elettricità pulita,
-e l'avvio dei primi grandi impianti continua a slittare.
+e i primi grandi impianti continuano a slittare.
 
 <!-- S60 -->
-Perché sostituire la produzione da altoforno
+Perché sostituire la via dell'altoforno
 significa sostituire molto più
 di una macchina.
 Le cokerie, gli impianti che producono la ghisa,
@@ -419,7 +419,7 @@ di quanto il suo acciaio vecchio possa restituire.
 
 <!-- S65 -->
 Gran parte dell'acciaio
-che oggi entra in uso nel mondo
+che si produce oggi nel mondo
 sarà il rottame degli anni 2060 e oltre.
 Finché non ce ne sarà abbastanza,
 qualcuno, da qualche parte,

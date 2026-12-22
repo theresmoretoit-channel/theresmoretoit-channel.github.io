@@ -5,13 +5,13 @@ sebuah kabel internet baru saja putus.
 
 <!-- S02 -->
 Di darat, para teknisi mengirim denyut cahaya
-lewat serat kaca dan mengukur kapan gemanya kembali.
+menyusuri kaca dan mengukur waktu gemanya.
 Tak lama kemudian, mereka bisa tahu seberapa jauh
 letak putusnya di sepanjang kabel,
 dengan sangat presisi.
 
 <!-- S03 -->
-Lalu sebuah kapal berlayar ke laut,
+Lalu sebuah kapal berlayar keluar,
 menurunkan kait dengan tali panjang,
 dan menyeretnya di dasar laut.
 Tanpa bisa melihat apa-apa.
@@ -41,16 +41,16 @@ Karena itu, di dekat pantai,
 kabel dibungkus kawat baja
 dan sering dikubur.
 Di tengah laut dalam,
-tempat hampir tak ada yang sampai ke kabel,
+tempat hampir tak ada yang menjangkaunya,
 kabelnya bisa kira-kira setebal
 selang taman.
 
 <!-- S08 -->
-Di laut dalam, kabel lebih jarang putus.
+Putus di laut dalam lebih jarang terjadi.
 Kalaupun terjadi,
-penyebabnya lebih sering faktor alam:
+penyebabnya lebih sering alam:
 gempa bumi dan longsoran bawah laut.
-Dan kerusakan seperti itulah yang paling sulit diperbaiki.
+Dan justru itulah yang paling sulit diperbaiki.
 
 <!-- S09 -->
 Jadi, mari kita ikuti perbaikan di laut dalam,
@@ -62,7 +62,7 @@ Sebagian kecil cahaya itu terhambur balik
 dari setiap titik di sepanjang kaca.
 Di tempat kacanya patah,
 gemanya berubah.
-Ukur kapan gemanya kembali, dan kamu dapat jaraknya.
+Ukur waktunya, dan kamu dapat jaraknya.
 
 <!-- S11 -->
 Tapi itu jarak di sepanjang kabel.
@@ -110,15 +110,15 @@ sambil menyeret jangkar pengait di dasar laut.
 Di dek, awak kapal mengawasi
 tegangan pada tali.
 Saat tegangan naik dan tetap tinggi,
-kemungkinan besar ada yang tersangkut di kait.
+kaitnya mungkin sudah menyangkut sesuatu.
 
 <!-- S19 -->
 Sekadar menurunkannya sampai ke dasar
 bisa memakan waktu lebih dari enam jam.
 
 <!-- S20 -->
-Kait itu tidak mengait ujung yang lepas.
-Ia mengait kabelnya
+Kait itu tidak menyangkut ujung yang lepas.
+Ia menyangkut kabelnya
 tak jauh dari titik putus,
 di bagian yang masih utuh.
 Nah, langkah yang paling jelas adalah
@@ -126,7 +126,7 @@ mengangkatnya ke kapal,
 memperbaikinya, lalu mengembalikannya.
 
 <!-- S21 -->
-Di perairan dangkal, itu bisa saja berhasil.
+Di perairan dangkal, itu bisa.
 Di perairan dalam, tidak bisa.
 
 <!-- S22 -->
@@ -142,7 +142,7 @@ kabel di kedua sisinya
 juga harus ikut naik,
 terangkat dari dasar laut
 berkilo-kilometer ke tiap arah.
-Kabel cadangan sebanyak itu memang tidak ada.
+Panjang cadangan sebanyak itu memang tidak ada.
 
 <!-- S24 -->
 Kalau kamu tetap menariknya,
@@ -173,7 +173,7 @@ yang mencengkeram, bukan memotong,
 diturunkan untuk mengambil ujung pertama.
 
 <!-- S29 -->
-Menariknya ke atas berjalan lambat.
+Menariknya naik itu lambat.
 Di kapal Jepang tadi, pada 2011,
 tegangannya naik begitu cepat
 sampai awak kapal memperlambat derek
@@ -229,20 +229,20 @@ dan memotongnya sampai ujungnya benar-benar rata.
 <!-- S37 -->
 Sebuah mesin menyejajarkan kedua inti serat,
 masing-masing kira-kira sepersepuluh
-tebal sehelai rambut manusia,
+lebar sehelai rambut manusia,
 lalu meleburkannya menjadi satu
 dengan busur listrik.
 
 <!-- S38 -->
 Setiap lasan diperiksa,
-lalu seratnya digulung ke dalam kotak sambungan logam.
+lalu digulung ke dalam kotak sambungan logam.
 Kemudian lapisan kabel lainnya
 dipasang kembali di sekelilingnya:
 tembaga yang mengalirkan listrik,
 baja, dan isolasi.
 
 <!-- S39 -->
-Membuat satu sambungan bisa memakan waktu
+Satu sambungan bisa memakan waktu
 dua belas sampai dua puluh empat jam.
 Selama itu,
 kapal harus menjaga posisinya,
@@ -257,7 +257,7 @@ sambil berlayar kembali ke pelampung,
 tempat ujung pertama menunggu.
 
 <!-- S41 -->
-Kapal mengangkat ujung itu kembali ke dek
+Kapal mengangkat ujung itu kembali ke atas
 dan membuat sambungan terakhir,
 kini dengan dua kabel
 menggantung di haluan sekaligus.
@@ -270,7 +270,7 @@ meninggalkan jejak.
 
 <!-- S43 -->
 Sambungan terakhir dibuat di permukaan.
-Jadi kabel baru harus membentang
+Jadi kabel baru harus menjangkau
 dari dasar laut naik ke kapal,
 lalu turun lagi.
 
@@ -323,7 +323,7 @@ Pada 1865, kapal Great Eastern
 sedang memasang kabel telegraf
 melintasi Samudra Atlantik,
 ketika kabelnya putus
-dan ujungnya tenggelam ke kedalaman sekitar empat kilometer.
+dan ujungnya tenggelam sekitar empat kilometer.
 
 <!-- S52 -->
 Setahun kemudian, kapal itu kembali
@@ -340,11 +340,11 @@ dan menuntaskan pemasangannya sampai ke Newfoundland.
 
 <!-- S54 -->
 Seret kait di dasar laut.
-Rasakan kapan tali menegang.
+Rasakan tegangan pada tali.
 Angkat ujungnya.
 Sambungkan kabel baru.
 Turunkan kembali ke dasar.
-Resepnya masih sama.
+Resepnya masih tetap itu.
 
 <!-- S55 -->
 Yang berubah adalah sambungannya:
@@ -369,7 +369,7 @@ tetap harus ada yang pergi memancingnya.
 
 <!-- S58 -->
 Jadi, aku punya pertanyaan untukmu.
-Tonga menunggu satu kapal selama lima minggu.
+Tonga menunggu lima minggu demi satu kapal.
 Haruskah setiap negara
 punya kapal perbaikan sendiri,
 atau menunggu memang sudah risikonya?

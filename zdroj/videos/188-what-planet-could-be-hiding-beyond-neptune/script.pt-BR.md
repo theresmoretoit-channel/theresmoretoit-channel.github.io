@@ -9,7 +9,7 @@ se move em órbitas
 surpreendentemente difíceis de explicar.
 
 <!-- S03 -->
-Agora em novembro, um novo estudo
+Neste novembro, um novo estudo
 deu nome a um possível culpado.
 Um planeta
 com uma a duas vezes a massa da Terra.
@@ -47,14 +47,14 @@ Assim como milhares de corpos menores.
 <!-- S09 -->
 A maioria se comporta.
 A gravidade de Netuno os pastoreia,
-os empurra de leve
+os empurra
 e às vezes os arremessa para longe.
 
 <!-- S10 -->
 Mas alguns não se encaixam.
 Uns poucos passam bem acima
 do plano dos planetas.
-Alguns têm órbitas tão inclinadas
+Alguns são tão inclinados
 que chegam a orbitar ao contrário.
 
 <!-- S11 -->
@@ -78,7 +78,7 @@ Sedna não está sozinha.
 Este estudo conta 11
 desses objetos extremos,
 e 6 deles, como Sedna,
-nunca chegam perto o bastante de Netuno para isso importar.
+nunca chegam perto o bastante de Netuno para sentir a gravidade dele.
 
 <!-- S15 -->
 Nos nossos modelos,
@@ -97,7 +97,7 @@ de onde os cálculos diziam que ele deveria estar.
 
 <!-- S18 -->
 Na França, Urbain Le Verrier calculou
-onde um planeta ainda não observado teria de estar
+onde um planeta invisível teria de estar
 para desviar Urano de sua órbita.
 
 <!-- S19 -->
@@ -112,7 +112,7 @@ Um dos grandes triunfos da gravidade.
 
 <!-- S21 -->
 A ideia por trás do Planeta X2 é a mesma,
-só que o processo é muito mais lento.
+só que muito mais lenta.
 Um planeta distante não precisa
 arremessar as coisas num único encontro.
 
@@ -134,7 +134,7 @@ No início do século 20, Percival Lowell
 saiu à procura do que chamava de Planeta X.
 
 <!-- S25 -->
-Ele achava que algo que ninguém tinha visto
+Ele achava que algo invisível
 ainda puxava Urano.
 Em 1930, no observatório dele,
 Clyde Tombaugh encontrou Plutão.
@@ -142,13 +142,13 @@ Clyde Tombaugh encontrou Plutão.
 <!-- S26 -->
 Mas Plutão era pequeno demais
 para puxar qualquer coisa.
-O planeta cuja posição Lowell tinha calculado
+O planeta que Lowell tinha calculado
 nunca foi encontrado.
 
 <!-- S27 -->
 O suspeito mais conhecido surgiu em 2016.
 Konstantin Batygin e Mike Brown
-propuseram a existência do Planeta Nove.
+propuseram o Planeta Nove.
 
 <!-- S28 -->
 Uma superterra,
@@ -156,7 +156,7 @@ talvez com 5 a 10 vezes a massa da Terra,
 centenas de vezes mais longe do que nós.
 
 <!-- S29 -->
-A pista era uma orientação em comum.
+A pista dele era o alinhamento.
 Alguns dos objetos mais distantes
 pareciam ter órbitas apontando
 mais ou menos na mesma direção.
@@ -165,13 +165,13 @@ mais ou menos na mesma direção.
 Mas outros astrônomos verificaram.
 Uma equipe liderada por Pedro Bernardinelli
 analisou o Dark Energy Survey
-e não encontrou nenhum sinal claro disso.
+e não encontrou nenhum sinal claro dele.
 
 <!-- S31 -->
-Essa orientação pode ser só efeito
-das regiões que os telescópios por acaso observaram.
+O alinhamento pode ser só efeito
+de para onde os telescópios por acaso olharam.
 O Planeta Nove não está descartado.
-Mas a principal evidência a favor dele enfraqueceu.
+Mas a principal pista dele ficou mais fraca.
 
 <!-- S32 -->
 Esse mesmo Bernardinelli
@@ -225,7 +225,7 @@ dos quais Netuno nunca se aproxima.
 
 <!-- S41 -->
 Depois, planetas pequenos que se formaram
-entre os gigantes e foram arremessados para a periferia.
+entre os gigantes e foram arremessados para fora.
 Não duraram.
 
 <!-- S42 -->
@@ -240,8 +240,8 @@ durante todos os 4,5 bilhões de anos.
 <!-- S44 -->
 E, desta vez, os corpos gelados
 começaram a parecer com os de verdade.
-Órbitas se afastavam de Netuno.
-Órbitas se inclinavam muito.
+Órbitas afastadas de Netuno.
+Órbitas muito inclinadas.
 
 <!-- S45 -->
 As melhores versões produziram órbitas como as
@@ -259,7 +259,7 @@ por que ninguém o fotografou?
 
 <!-- S48 -->
 Porque a luz do Sol enfraquece rápido.
-A uma distância 200 vezes maior que a da Terra,
+A 200 vezes a distância da Terra,
 o Sol é 40 mil vezes
 mais fraco do que aqui.
 
@@ -280,7 +280,7 @@ Ninguém sabe em que ponto da órbita ele está.
 Pode estar em quase qualquer lugar do céu.
 Então você não procura num ponto só.
 Você vasculha áreas enormes
-atrás de um pontinho fraco que se move muito devagar.
+atrás de um pontinho fraco e muito lento.
 
 <!-- S52 -->
 E há motivo para cautela.
@@ -289,12 +289,12 @@ Uma simulação não é uma observação.
 <!-- S53 -->
 O estudo mostra que um planeta assim
 poderia moldar as órbitas que vemos.
-Não mostra que ele de fato faz isso.
+Não que ele faça isso.
 
 <!-- S54 -->
 E os modelos não são perfeitos.
 Comparados com o Dark Energy Survey,
-eles previram objetos de menos
+eles previram poucos objetos
 nas órbitas mais amplas.
 
 <!-- S55 -->
@@ -309,7 +309,7 @@ e o que está onde nossos telescópios olharam.
 
 <!-- S57 -->
 Onze órbitas estranhas podem ser um padrão.
-Ou, em parte, um reflexo de como e onde procuramos.
+Ou, em parte, um retrato da nossa própria busca.
 
 <!-- S58 -->
 E há um alerta mais antigo.
@@ -318,11 +318,11 @@ Le Verrier tentou o mesmo truque de novo.
 
 <!-- S59 -->
 A órbita de Mercúrio girava lentamente,
-um pouco mais rápido do que a gravidade dos planetas explicava.
+um pouco mais rápido do que os planetas conseguiam explicar.
 
 <!-- S60 -->
-Então, em 1859, ele propôs a existência de
-outro planeta ainda não observado,
+Então, em 1859, ele propôs
+outro planeta invisível,
 mais perto do Sol que Mercúrio.
 Ele até ganhou um nome.
 Vulcano.
@@ -360,7 +360,7 @@ a cada poucas noites.
 
 <!-- S67 -->
 Ele vai captar objetos distantes
-muito mais fracos do que os levantamentos anteriores conseguiam captar.
+muito mais fracos do que os levantamentos anteriores conseguiam ver.
 
 <!-- S68 -->
 Se o Planeta X2 for real,
@@ -370,7 +370,7 @@ O Rubin pode até flagrar o próprio planeta.
 <!-- S69 -->
 Ou as impressões digitais não vão estar lá,
 e o Planeta X2 vai se juntar a Vulcano.
-De qualquer forma, vamos descobrir alguma coisa.
+De qualquer forma, vamos aprender alguma coisa.
 
 <!-- S70 -->
 Porque o mais estranho não é o planeta.

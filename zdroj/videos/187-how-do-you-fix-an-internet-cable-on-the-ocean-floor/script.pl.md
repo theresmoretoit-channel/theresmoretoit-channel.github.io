@@ -6,8 +6,8 @@ właśnie zerwał się kabel internetowy.
 <!-- S02 -->
 Na lądzie inżynierowie wpuszczają impuls światła
 do włókna i mierzą czas powrotu echa.
-Wkrótce potrafią powiedzieć, jak daleko,
-licząc wzdłuż kabla, jest przerwa,
+Wkrótce potrafią powiedzieć, jak daleko
+wzdłuż kabla jest przerwa,
 i to zaskakująco dokładnie.
 
 <!-- S03 -->
@@ -43,14 +43,14 @@ i często zakopuje.
 Daleko od brzegu, w głębinach oceanu,
 gdzie prawie nic do nich nie dociera,
 kabel może być mniej więcej tak gruby
-jak wąż ogrodowy.
+jak ogrodowy wąż.
 
 <!-- S08 -->
 Przerwy w głębinach są rzadsze.
 A kiedy już się zdarzają,
 częściej stoi za nimi natura:
 trzęsienia ziemi i podmorskie osuwiska.
-I właśnie takie przerwy najtrudniej naprawić.
+I te najtrudniej naprawić.
 
 <!-- S09 -->
 Prześledźmy więc naprawę w głębinach,
@@ -59,7 +59,7 @@ zaczynając od tego echa.
 <!-- S10 -->
 Impuls światła trafia do włókna.
 Maleńka jego część rozprasza się wstecz
-z każdego punktu szklanego włókna.
+z każdego punktu wzdłuż szkła.
 Tam, gdzie szkło jest pęknięte,
 echo się zmienia.
 Zmierz czas, a dostaniesz odległość.
@@ -91,8 +91,8 @@ ma około dwóch centymetrów szerokości.
 Na płytkiej wodzie załogi mogą śledzić
 sygnał elektryczny wysyłany wzdłuż kabla
 i opuścić robota z kamerami.
-Ale robot na jednym japońskim statku naprawczym
-mógł zejść tylko
+Ale robot jednego japońskiego statku naprawczego
+sięgał tylko
 na głębokość około dwóch i pół kilometra.
 
 <!-- S16 -->
@@ -108,7 +108,7 @@ ciągnąc kotwiczkę po dnie.
 
 <!-- S18 -->
 Na pokładzie załoga obserwuje
-naciąg liny.
+naprężenie liny.
 Kiedy rośnie i już nie spada,
 hak prawdopodobnie coś złapał.
 
@@ -170,12 +170,12 @@ Jeden odcinek kabla, jeden hak.
 <!-- S28 -->
 Druga kotwiczka,
 taka, która chwyta, zamiast ciąć,
-zostaje opuszczona po pierwszy koniec.
+idzie w dół po pierwszy koniec.
 
 <!-- S29 -->
 Wyciąganie jest powolne.
 Na tamtym japońskim statku w 2011 roku
-naciąg rósł tak szybko,
+naprężenie rosło tak szybko,
 że załoga zwolniła wciągarkę
 do około trzech metrów na minutę,
 żeby kabel nie pękł.
@@ -228,21 +228,21 @@ i przycina tak, by koniec był idealnie płaski.
 
 <!-- S37 -->
 Maszyna ustawia oba rdzenie naprzeciw siebie,
-każdy mniej więcej dziesięć razy
-cieńszy od ludzkiego włosa,
+każdy o grubości około jednej dziesiątej
+szerokości ludzkiego włosa,
 i stapia je ze sobą
 łukiem elektrycznym.
 
 <!-- S38 -->
 Każdy spaw jest sprawdzany,
-po czym włókno zwija się w metalowej mufie.
+a potem zwijany i układany w metalowej mufie.
 Potem wokół niej
 odbudowuje się resztę kabla:
 miedź, która przewodzi prąd,
 stal, izolację.
 
 <!-- S39 -->
-Wykonanie jednego połączenia może zająć
+Jedno połączenie może zająć
 od dwunastu do dwudziestu czterech godzin.
 Przez cały ten czas
 statek musi utrzymać pozycję,
@@ -250,14 +250,14 @@ a przez dziób zwisają
 kilometry kabla.
 
 <!-- S40 -->
-Najpierw nowy kabel łączy się
+Pierwsze połączenie łączy nowy kabel
 z końcem, który jest na pokładzie.
 Potem statek go rozwija,
 płynąc z powrotem do boi,
 gdzie czeka pierwszy koniec.
 
 <!-- S41 -->
-Statek podnosi ten koniec z powrotem na pokład
+Podnosi ten koniec z powrotem na pokład
 i robi ostatnie połączenie,
 teraz z dwoma kablami
 zwisającymi naraz przez dziób.
@@ -276,10 +276,10 @@ i z powrotem w dół.
 
 <!-- S44 -->
 Na głębokości pięciu kilometrów
-jedna naprawa może wydłużyć kabel
-o ponad dwanaście kilometrów.
-Żeby naprawić uszkodzenie,
-które może mieć ledwie kilka metrów.
+jedna naprawa może dodać
+ponad dwanaście kilometrów kabla.
+Żeby naprawić przerwę,
+która może mieć kilka metrów.
 
 <!-- S45 -->
 Tego dodatkowego kabla nie można po prostu zrzucić
@@ -297,7 +297,7 @@ jest dłuższy niż w dniu, w którym go ułożono.
 <!-- S47 -->
 Na koniec cały system jest testowany
 od brzegu do brzegu
-i ruch w sieci wraca.
+i ruch wraca.
 
 <!-- S48 -->
 Wypłynąć, szukać, przeciąć,
@@ -340,11 +340,11 @@ i dokończyły układanie aż do Nowej Fundlandii.
 
 <!-- S54 -->
 Przeciągnij hak po dnie morza.
-Wyczuj naciąg liny.
+Wyczuj naprężenie liny.
 Wyciągnij koniec.
 Dołącz nowy kabel.
 Opuść go z powrotem.
-Przepis do dziś jest ten sam.
+To wciąż jest przepis.
 
 <!-- S55 -->
 Zmieniło się połączenie:

@@ -4,7 +4,7 @@ e imagina una manzana.
 Una roja, sobre la mesa de la cocina.
 
 <!-- S02 -->
-La mayoría de la gente ve algún tipo de imagen.
+Casi todo el mundo ve algún tipo de imagen.
 Quizá tenue, pero tiene una forma
 y un color.
 
@@ -18,20 +18,20 @@ En 2016, Blake Ross,
 uno de los creadores de Firefox,
 escribió que tenía 30 años
 cuando descubrió
-que contar ovejas no era solo una forma de hablar.
+que contar ovejas no era una forma de hablar.
 Los demás podían ver las ovejas de verdad.
 
 <!-- S05 -->
 Ahora esto tiene nombre: afantasía.
 Entre el 1 % y el 4 % de la gente,
 de 1 de cada 100 a 1 de cada 25,
-ve imágenes muy débiles en su cabeza, o ninguna.
+tiene poca o ninguna imagen en la cabeza.
 
 <!-- S06 -->
 En 1880, Francis Galton pidió
 a 100 hombres que imaginaran
 la mesa en la que habían desayunado esa mañana.
-Algunos dijeron que la imagen era tan luminosa
+Algunos dijeron que la imagen era tan nítida
 como la realidad.
 
 <!-- S07 -->
@@ -41,7 +41,7 @@ podían describir lo que habían visto
 con detalles muy vivos.
 
 <!-- S08 -->
-Entonces, ¿quién describía bien su propia mente?
+Entonces, ¿quién tenía razón sobre su propia mente?
 Durante mucho tiempo, la única prueba
 era lo que decía la gente.
 Luego los investigadores encontraron formas
@@ -64,17 +64,17 @@ y se abren.
 Es una respuesta automática.
 Así que en 2022, un equipo de Sídney
 la usó como una prueba
-que no se puede superar solo con palabras.
+que no se puede engañar con palabras.
 
 <!-- S12 -->
 Los participantes miraban una pantalla lisa
 e imaginaban formas claras u oscuras.
 En la mayoría de ellos,
-las pupilas cambiaban según la imagen.
+las pupilas seguían a la imagen.
 
 <!-- S13 -->
 Y cuanto más vívida parecía una imagen,
-más cambiaban las pupilas.
+más se movían las pupilas.
 No son dos grupos.
 Es una escala.
 
@@ -89,41 +89,41 @@ que no tener ninguna imagen.
 <!-- S15 -->
 En el otro extremo,
 en las personas con afantasía,
-imaginar algo claro u oscuro casi no cambiaba nada.
-Sus pupilas apenas cambiaron.
+que fuera claro u oscuro casi no cambiaba nada.
+Sus pupilas apenas se movieron.
 
 <!-- S16 -->
 Sus ojos funcionaban perfectamente.
-Si les mostraban luz real,
-sus pupilas se contraían como las de cualquiera.
-Si les daban una tarea más difícil,
-sus pupilas se dilataban por el esfuerzo.
+Muéstrales luz real
+y sus pupilas se contraían como las de cualquiera.
+Dales una tarea más difícil
+y sus pupilas se dilataban por el esfuerzo.
 
 <!-- S17 -->
 Así que lo estaban intentando.
-Ante la luz que imaginaban,
-las pupilas apenas reaccionaban.
+La respuesta a la luz imaginada
+apenas llegó.
 Ahora, «no veo nada»
 había dejado una huella medible
-en algún lugar más allá de las palabras.
+en algún lugar fuera de las palabras.
 
 <!-- S18 -->
 No fue la única prueba.
 Unos años antes,
-en otro experimento se había probado
+otro experimento había probado
 un truco con los dos ojos.
 
 <!-- S19 -->
 Muéstrale a un ojo rayas verdes
 y al otro rayas rojas,
 y el cerebro no puede fusionarlas.
-El cerebro alterna entre las dos imágenes.
+El cerebro alterna entre las dos.
 
 <!-- S20 -->
 Si primero imaginas rayas verdes,
 es más probable que veas verde
 cuando empiece la alternancia.
-La imagen que imaginas
+La imagen imaginada
 le da ventaja a la real.
 
 <!-- S21 -->
@@ -137,7 +137,7 @@ Pero el cerebro no estaba en silencio.
 
 <!-- S23 -->
 En 2025, unos investigadores escanearon a personas
-con afantasía mientras estas intentaban
+con afantasía mientras intentaban
 imaginar patrones sencillos.
 Se fijaron en la primera parte del cerebro
 que procesa lo que vemos.
@@ -148,7 +148,7 @@ Lo suficiente para que un ordenador supiera
 qué patrón intentaban imaginar.
 
 <!-- S25 -->
-Pero no se parecía a lo que pasa al ver.
+Pero no se parecía a ver.
 En otras personas,
 imaginar un patrón y mirarlo
 dejan huellas parecidas en esa zona.
@@ -158,12 +158,12 @@ las huellas eran distintas.
 <!-- S26 -->
 El cerebro hacía algo
 con la idea de ese patrón.
-Pero no lo que da lugar a una imagen.
+Solo que no lo que se convierte en una imagen.
 Qué es ese algo,
 todavía nadie lo sabe.
 
 <!-- S27 -->
-Otro estudio analizó
+Otro estudio se fijó
 en las conexiones del cerebro.
 Las áreas visuales se activaban
 casi igual que en cualquier otra persona.
@@ -182,7 +182,7 @@ que una imagen que puedas ver.
 Y esto es lo que más sorprende.
 Las personas sin ojo de la mente
 pueden hacer cosas
-para las que creerías que hace falta uno.
+que creerías que lo necesitan.
 
 <!-- S30 -->
 El hombre con el que empezó la investigación moderna,
@@ -215,7 +215,7 @@ no veía absolutamente nada.
 Y algunas personas con afantasía
 siguen soñando con imágenes.
 Las imágenes pueden llegar.
-Solo que no a voluntad.
+Solo que no cuando se las pide.
 
 <!-- S34 -->
 Con los recuerdos, en cambio, es distinto.
@@ -238,21 +238,21 @@ Pero recordar se parece más
 a saber datos que a volver a vivirlo.
 
 <!-- S37 -->
-Las encuestas sugieren que
-recuerdan menos detalles
-y tienen menos sensación de estar allí.
+Las encuestas sugieren que sus recuerdos
+tienen menos detalles
+y menos sensación de estar allí.
 Lo mismo ocurre al imaginar el futuro.
 
 <!-- S38 -->
-La misma diferencia aparece con el miedo.
+La misma brecha aparece con el miedo.
 En un experimento, varias personas se sentaron en una sala a oscuras
 a leer historias de miedo,
 mientras unos sensores en la piel
 registraban la respuesta de su cuerpo.
 
 <!-- S39 -->
-En la mayoría de los lectores, esa respuesta
-se intensificó mientras leían.
+En la mayoría de los lectores, esa respuesta subió
+mientras leían.
 En las personas con afantasía,
 apenas cambió.
 
@@ -294,7 +294,7 @@ Y muchas personas con afantasía
 no se dan cuenta durante años.
 Usan las mismas palabras que todos los demás,
 y nadie, ni siquiera ellas mismas,
-puede oír la diferencia.
+nota la diferencia.
 
 <!-- S45 -->
 Si algo tan grande puede esconderse

@@ -7,7 +7,7 @@ un cable de internet acaba de romperse.
 En tierra, los ingenieros envían un pulso de luz
 por el vidrio y miden cuánto tarda en volver el eco.
 Al poco rato, pueden decir a qué distancia
-está la rotura, medida a lo largo del cable,
+a lo largo del cable está la rotura,
 con una precisión asombrosa.
 
 <!-- S03 -->
@@ -58,7 +58,7 @@ empezando por ese eco.
 
 <!-- S10 -->
 Un pulso de luz entra en la fibra.
-Una pequeñísima parte se dispersa hacia atrás
+Una pequeñísima parte rebota de vuelta
 desde cada punto a lo largo del vidrio.
 Donde el vidrio está roto,
 el eco cambia.
@@ -142,7 +142,7 @@ el cable a ambos lados
 también tendría que subir,
 despegado del fondo
 a lo largo de kilómetros en cada dirección.
-Simplemente no sobra tanto cable.
+Esa longitud de sobra simplemente no existe.
 
 <!-- S24 -->
 Si tiras de todos modos,
@@ -176,7 +176,7 @@ baja a buscar el primer extremo.
 Subirlo es lento.
 En aquel barco japonés, en 2011,
 la tensión subió tan rápido
-que la tripulación ralentizó el cabrestante
+que la tripulación frenó el cabrestante
 a unos tres metros por minuto
 para que el cable no se partiera.
 Tardó diecinueve horas.
@@ -221,28 +221,28 @@ se suelda a su pareja,
 una por una.
 
 <!-- S36 -->
-En una sala del barco, sellada y sin polvo,
+En una sala sellada y sin polvo del barco,
 un técnico pela cada fibra,
 la limpia
 y la corta para que el extremo quede perfectamente plano.
 
 <!-- S37 -->
 Una máquina alinea los dos núcleos,
-cada uno unas diez veces
-más fino que un cabello humano,
+cada uno de una décima parte
+del grosor de un cabello humano,
 y los funde
 con un arco eléctrico.
 
 <!-- S38 -->
 Cada soldadura se comprueba
-y luego la fibra se enrolla en una caja de empalme metálica.
+y luego se enrolla en una caja de empalme metálica.
 Después se reconstruye
 el resto del cable a su alrededor:
 el cobre que lleva la energía,
 el acero, el aislamiento.
 
 <!-- S39 -->
-Hacer un empalme puede llevar
+Un empalme puede llevar
 de doce a veinticuatro horas.
 Todo ese tiempo,
 el barco tiene que mantener su posición,
@@ -257,7 +257,7 @@ mientras navega de vuelta a la boya,
 donde espera el primer extremo.
 
 <!-- S41 -->
-El barco vuelve a subir ese extremo a bordo
+Vuelve a subir ese extremo a bordo
 y hace el empalme final,
 ahora con dos cables
 colgando a la vez por la proa.
@@ -278,8 +278,8 @@ y volver a bajar.
 A cinco kilómetros de profundidad,
 una reparación puede añadir
 más de doce kilómetros de cable.
-Para arreglar un tramo dañado
-que quizá mide solo unos pocos metros.
+Para arreglar una rotura
+que quizá mide unos pocos metros.
 
 <!-- S45 -->
 Ese cable extra no se puede tirar
@@ -297,7 +297,7 @@ es más largo que el día en que se tendió.
 <!-- S47 -->
 Por último, se prueba todo el sistema
 de costa a costa,
-y el tráfico se restablece.
+y el tráfico vuelve.
 
 <!-- S48 -->
 Zarpar, buscar, cortar,

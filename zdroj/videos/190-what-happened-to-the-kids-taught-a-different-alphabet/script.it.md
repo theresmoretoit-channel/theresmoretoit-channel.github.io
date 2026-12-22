@@ -5,7 +5,7 @@ Gran Bretagna, 1963.
 Prova a leggerla.
 
 <!-- S02 -->
-La maggior parte, più o meno, riesci a leggerla.
+Quasi tutto, più o meno, riesci a leggerlo.
 Ma alcune di queste lettere
 nel tuo alfabeto non ci sono proprio.
 
@@ -40,14 +40,14 @@ con quello strano alfabeto
 erano ancora avanti.
 
 <!-- S08 -->
-Questo è quanto è emerso dallo studio.
-Ma i bambini di allora lo ricordano diversamente.
+Questo è ciò che ha trovato lo studio.
+Ma loro non lo ricordano così.
 
 <!-- S09 -->
 Chiedi a chi ci è passato,
 e molti ti diranno
 la stessa cosa:
-che è per questo che ancora oggi hanno problemi con l'ortografia.
+che è per questo che ancora oggi non sanno scrivere correttamente.
 
 <!-- S10 -->
 Qualcuno si sbaglia.
@@ -62,7 +62,7 @@ e solo 26 lettere
 per scriverli.
 
 <!-- S12 -->
-Così le lettere vengono spartite tra i suoni,
+Così le lettere si spartiscono i suoni,
 e non in modo molto equo.
 Though. Through. Tough. Cough.
 Le stesse quattro lettere alla fine,
@@ -93,8 +93,8 @@ di usarle.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-A dire il vero, circa metà delle parole della lista
-in America si scriveva già così.
+A dire il vero, circa metà della lista
+era già la normale grafia americana.
 Color. Center. Labor.
 Ma l'altra metà no,
 e i giornali ci sono andati a nozze.
@@ -133,7 +133,7 @@ fosse un colossale spreco di tempo e d'inchiostro.
 
 <!-- S23 -->
 Quando è morto, nel 1950,
-il suo testamento lasciava gran parte del suo patrimonio
+ha lasciato nel testamento gran parte del suo patrimonio
 a un alfabeto tutto nuovo.
 Almeno 40 lettere,
 una per ogni suono.
@@ -141,7 +141,7 @@ una per ogni suono.
 <!-- S24 -->
 Poi Pigmalione è diventato un musical,
 My Fair Lady,
-e a quel punto valeva la pena contendersi l'eredità.
+e per quell'eredità è valsa la pena di litigare.
 Nel 1957, un giudice ha stabilito
 che la parte del testamento sull'alfabeto
 non era valida.
@@ -191,7 +191,7 @@ e 20 nuove.
 
 <!-- S32 -->
 Ogni carattere stava per un solo suono.
-E la maggior parte di quelli nuovi era disegnata
+E quasi tutti quelli nuovi erano disegnati
 in modo da somigliare alle coppie di lettere
 che sostituivano.
 T e H unite in una sola.
@@ -252,7 +252,7 @@ E uno per un'intera generazione di bambini.
 Quello dei bambini si è diffuso in fretta.
 Nel 1966 era già adottato
 in 1 scuola dei primi anni su 11,
-nel territorio di 140
+in 140
 autorità scolastiche locali.
 
 <!-- S42 -->
@@ -273,8 +273,8 @@ Allora, dov'è che le cose sono andate storte?
 
 <!-- S45 -->
 La risposta sta nel passaggio.
-Non avveniva per tutti lo stesso giorno,
-né alla stessa età.
+Non avveniva in un giorno preciso,
+a un'età precisa.
 Ogni bambino passava all'ortografia normale
 quando l'insegnante lo riteneva pronto,
 di solito al secondo anno.
@@ -286,7 +286,7 @@ come farlo.
 Una valutazione del 1967 ha osservato
 che nessuno li aveva aiutati
 a pianificare la transizione,
-né aveva dato loro consigli su quando farla.
+e nemmeno consigliato quando farla.
 
 <!-- S47 -->
 Poi c'era la scuola successiva.
@@ -294,7 +294,7 @@ Poi c'era la scuola successiva.
 <!-- S48 -->
 In Inghilterra, i bambini spesso passavano
 da una scuola dei primi anni
-a una scuola separata per i più grandi, a sette anni.
+a una scuola elementare separata, a sette anni.
 E non tutte queste scuole
 credevano nel nuovo alfabeto.
 
@@ -306,7 +306,7 @@ nemmeno un libro nel nuovo alfabeto.
 
 <!-- S50 -->
 I bambini arrivavano,
-e ricevevano libri in ortografia normale,
+e gli veniva data l'ortografia normale,
 «che fossero riusciti o no
 a fare il passaggio».
 
@@ -318,10 +318,10 @@ I bambini imparavano a leggere prima,
 a fare il passaggio».
 
 <!-- S52 -->
-E la confusione poteva nascere
-anche nel senso opposto.
-Un bambino, trasferitosi da Londra,
-è finito in una scuola di Newcastle
+E la confusione poteva andare
+anche al contrario.
+Un bambino si è trasferito da Londra
+in una scuola di Newcastle
 che ammetteva solo il nuovo alfabeto,
 e ha detto ai genitori
 che la gente del Nord
@@ -338,7 +338,7 @@ E a molti insegnanti non è mai piaciuto.
 Ancora nel 1973 era usato
 in circa 1 scuola dei primi anni su 10.
 Nel 1980 perfino il governo
-poteva solo supporre che l'uso fosse calato.
+poteva solo supporre che fosse in calo.
 
 <!-- S55 -->
 Nel 1981, qualcuno alla Camera dei Lord
@@ -356,7 +356,7 @@ La ricerca o i ricordi?
 La ricerca non ha trovato
 prove chiare di danni.
 In alcuni studi i bambini sono rimasti avanti,
-in altri i compagni li hanno raggiunti
+in altri gli altri bambini li hanno raggiunti
 dopo circa tre anni.
 Il rapporto del 1975 diceva che non c'era
 «alcuna prova
@@ -373,7 +373,7 @@ e alla fine molti dei bambini
 erano usciti dal campione.
 
 <!-- S59 -->
-Anche con i ricordi ci sono problemi.
+Anche i ricordi hanno i loro problemi.
 Chi si fa sentire
 tende a essere
 chi ha avuto difficoltà.
@@ -394,7 +394,7 @@ a leggere in un alfabeto diverso.
 
 <!-- S62 -->
 I ricercatori hanno misurato
-i risultati alle elementari.
+cosa è successo alle elementari.
 
 <!-- S63 -->
 Poi i bambini sono cresciuti.

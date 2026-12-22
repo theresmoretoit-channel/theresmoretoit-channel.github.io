@@ -21,18 +21,18 @@ okumayı bu yolla öğrendi.
 Belki bir milyon. Kimse saymadı.
 
 <!-- S05 -->
-Ve çok geçmeden
-şu anda senin kullandığın alfabeye
-geçmeleri bekleniyordu.
+Ve çok geçmeden,
+geçmeleri beklendi
+şu anda senin kullandığın alfabeye.
 
 <!-- S06 -->
 Peki onlara ne oldu?
 
 <!-- S07 -->
 Araştırmacıların bir cevabı vardı.
-1969'da yayımlanan bir çalışmada
-bu çocuklar
-okuldaki beşinci yıllarında test edildi.
+1969'da yayımlanan bir çalışma
+bu çocukları test etti,
+okuldaki beşinci yıllarında.
 Okuduğunu anlama
 ve genel İngilizce testlerinde,
 okumaya o tuhaf alfabeyle
@@ -41,11 +41,11 @@ hâlâ öndeydi.
 
 <!-- S08 -->
 Çalışmanın bulduğu buydu.
-Ama o çocukların hatırladığı bu değil.
+Ama onların hatırladığı bu değil.
 
 <!-- S09 -->
 Bu süreçten geçenlere sor,
-birçoğu sana
+çoğu sana
 aynı şeyi söyler:
 hâlâ kelimeleri doğru yazamamalarının sebebi bu.
 
@@ -72,7 +72,7 @@ ve dört farklı ses.
 İnsanlar bunu yüzyıllardır
 düzeltmeye çalışıyor.
 Ve yirminci yüzyılda,
-en ünlü girişimlerden ikisi
+en ünlü iki girişim
 bambaşka şekillerde başarısız oldu.
 
 <!-- S14 -->
@@ -94,7 +94,7 @@ Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
 Hakkını vermek gerekirse, listenin yaklaşık yarısı
-Amerika'da zaten böyle yazılıyordu.
+zaten normal Amerikan yazımıydı.
 Color. Center. Labor.
 Ama öbür yarısı öyle değildi,
 ve gazeteler buna bayıldı.
@@ -122,7 +122,7 @@ Sonradan, en çok sorun çıkaran kelimenin
 
 <!-- S21 -->
 Yukarıdan gelen bir reform
-doğrudan siyaset duvarına çarpmıştı.
+doğrudan siyasete çarpmıştı.
 
 <!-- S22 -->
 İkinci girişim bir yazardan geldi.
@@ -139,9 +139,9 @@ En az 40 harf,
 her ses için bir tane.
 
 <!-- S24 -->
-Sonra Pygmalion bir müzikale dönüştü:
-My Fair Lady.
-Ve miras birden uğruna kavga edilmeye değer hâle geldi.
+Sonra Pygmalion bir müzikale dönüştü,
+My Fair Lady,
+ve miras birden uğruna kavga edilmeye değer hâle geldi.
 1957'de bir yargıç,
 vasiyetin alfabeyle ilgili kısmının
 geçersiz olduğuna karar verdi.
@@ -164,11 +164,11 @@ karşı sayfada da normal İngilizcesiyle.
 
 <!-- S27 -->
 Özel parayla finanse edilen bir reform
-bu kez hukuk duvarına çarpmıştı.
+bu kez hukuka çarpmıştı.
 
 <!-- S28 -->
-Yazımı herkes için
-değiştirmeye yönelik iki girişim.
+Yazımı değiştirmeye yönelik iki girişim,
+herkes için.
 İkisi de başarısız oldu.
 
 <!-- S29 -->
@@ -251,9 +251,9 @@ Diğeri koca bir çocuk kuşağı için.
 <!-- S41 -->
 Çocuklarınki hızla yayıldı.
 1966'da artık
-en küçüklerin gittiği her 11 okuldan 1'inde
-kullanılıyordu, 140 yerel eğitim
-idaresinin bölgesinde.
+her 11 küçükler okulundan 1'inde kullanılıyordu,
+140 ayrı
+yerel eğitim idaresinde.
 
 <!-- S42 -->
 Ulusal Okullar Konseyi'nin
@@ -273,11 +273,11 @@ Peki işler nerede ters gitti?
 
 <!-- S45 -->
 Cevap geçişte yatıyor.
-Geçiş herkes için aynı günde,
-aynı yaşta olmadı.
-Her çocuk normal yazıma,
-öğretmeni hazır olduğuna karar verince geçti,
-genellikle okuldaki ikinci yılında.
+Geçiş tek bir günde,
+tek bir yaşta olmadı.
+Her çocuk geçişi,
+öğretmeni onu hazır bulduğunda yaptı,
+genellikle ikinci yılında.
 
 <!-- S46 -->
 Üstelik ilk deneyde
@@ -289,24 +289,24 @@ geçişi planlamada yardım etmediğini,
 hatta ne zaman yapacaklarını bile söylemediğini belirtti.
 
 <!-- S47 -->
-Bir de sonraki okul vardı.
+Sonra bir de sonraki okul vardı.
 
 <!-- S48 -->
-İngiltere'de çocuklar genellikle
-yedi yaşında en küçüklerin okulundan
-daha büyükler için ayrı bir okula geçerdi.
-Ve bu okulların hepsi
+İngiltere'de çocuklar sık sık
+yedi yaşında küçükler okulundan
+ayrı bir ilkokula geçerdi.
+Ve her ilkokul
 yeni alfabeyi benimsemiyordu.
 
 <!-- S49 -->
 1975 tarihli bir hükümet raporu
 sonra ne olduğunu anlatıyordu.
-Bu okulların bazılarında
+Bazı ilkokullarda
 yeni alfabeyle yazılmış tek bir kitap bile yoktu.
 
 <!-- S50 -->
 Çocuklar geldi
-ve ellerine normal yazımla basılmış kitaplar verildi,
+ve ellerine normal yazım tutuşturuldu,
 “geçişi
 başarmış olsunlar ya da olmasınlar”.
 
@@ -321,7 +321,7 @@ geçişi yapamadı”.
 Kafa karışıklığı
 ters yönde de olabiliyordu.
 Bir çocuk Londra'dan
-Newcastle'a taşındı ve bir okula başladı;
+Newcastle'da bir okula taşındı;
 okul yalnızca yeni alfabeye izin veriyordu.
 Çocuk ailesine,
 kuzeydeki insanların
@@ -332,11 +332,11 @@ Bu alfabeyi kimse yasaklamadı.
 Sadece zamanla sönüp gitti.
 İki ayrı kitap takımı daha pahalıydı.
 Evdeki anne babaların elinde normal kitaplar vardı.
-Ve pek çok öğretmen bu alfabeyi hiç sevmedi.
+Ve pek çok öğretmen onu hiç sevmedi.
 
 <!-- S54 -->
 1973'te bile hâlâ
-en küçüklerin gittiği yaklaşık her 10 okuldan 1'inde vardı.
+yaklaşık her 10 küçükler okulundan 1'inde kullanılıyordu.
 1980'de ise hükümet bile
 kullanımın azaldığını ancak tahmin edebiliyordu.
 
@@ -354,7 +354,7 @@ Araştırmalar mı, anılar mı?
 
 <!-- S57 -->
 Araştırmalar
-zarar verdiğine dair net bir kanıt bulamadı.
+açık bir zarar kanıtı bulamadı.
 Bazı çalışmalarda bu çocuklar önde kaldı,
 diğerlerinde öbür çocuklar
 yaklaşık üç yıl sonra arayı kapattı.
@@ -373,19 +373,19 @@ ve sona gelindiğinde pek çok çocuk
 örneklemden çıkmıştı.
 
 <!-- S59 -->
-Anılar da sorunsuz değil.
-Yaşadıklarını anlatanların
-zorlanmış kişiler olma ihtimali
-daha yüksek.
-Ve İngilizcenin yazımı herkesi zorlar,
+Anıların da sorunları var.
+Sesini çıkaranlar
+büyük ihtimalle
+zorlanmış olanlar.
+Ve İngilizcenin yazımı herkesin ayağını kaydırır,
 bu yüzden suçu alfabeye atmak cazip geliyor.
 
 <!-- S60 -->
 Ve ikisi aynı anda doğru olabilir.
-Ortalama gayet iyi görünürken
-bazı çocukları gizleyebilir:
-iskeleleri bir sonraki okulda
-çok erken sökülen çocukları.
+Bir ortalama gayet iyi görünürken
+şu çocukları gizleyebilir:
+bir sonraki okulun
+iskelesini çok erken söktüğü çocukları.
 
 <!-- S61 -->
 Bu deney
@@ -394,7 +394,7 @@ farklı bir alfabeyle okumayı öğretti.
 
 <!-- S62 -->
 Araştırmacılar
-çocukların ilkokuldaki durumunu ölçtü.
+ilkokulda olanları ölçtü.
 
 <!-- S63 -->
 Sonra çocuklar büyüdü.

@@ -10,7 +10,7 @@ die überraschend schwer zu erklären sind.
 
 <!-- S03 -->
 Diesen November gab eine neue Studie
-einem der möglichen Übeltäter einen Namen.
+einem möglichen Übeltäter einen Namen.
 Einem Planeten
 mit der ein- bis zweifachen Masse der Erde.
 
@@ -27,7 +27,7 @@ Die Forscher nennen ihn Planet X2.
 
 <!-- S06 -->
 Astronomen haben schon früher
-anhand ihrer Schwerkraft nach Planeten gesucht.
+Planeten anhand ihrer Schwerkraft aufgespürt.
 Einer davon entpuppte sich als Neptun.
 Ein anderer existierte überhaupt nicht.
 Zu welcher Sorte gehört also dieser?
@@ -47,14 +47,14 @@ Und Tausende kleinerer Körper.
 <!-- S09 -->
 Die meisten benehmen sich.
 Neptuns Schwerkraft hütet sie wie eine Herde,
-stupst sie an
+schubst sie an
 und schleudert sie manchmal fort.
 
 <!-- S10 -->
 Aber manche passen nicht ins Bild.
-Einige ziehen ihre Bahnen weit oberhalb
+Einige ziehen weit oberhalb
 der Ebene der Planeten.
-Manche haben so steil geneigte Bahnen,
+Manche sind so steil geneigt,
 dass sie sogar rückwärts umlaufen.
 
 <!-- S11 -->
@@ -70,8 +70,8 @@ Mehr als doppelt so weit wie Neptun.
 
 <!-- S13 -->
 Am fernsten Punkt
-ist sie etwa 900-mal
-so weit von der Sonne entfernt wie wir.
+treibt sie etwa 900-mal
+so weit von der Sonne weg wie wir.
 
 <!-- S14 -->
 Sedna ist nicht allein.
@@ -92,18 +92,18 @@ sondern indem du beobachtest, was es mit seinen Nachbarn macht.
 
 <!-- S17 -->
 So wurde Neptun selbst gefunden.
-In den 1840er-Jahren war Uranus bereits
-von seiner berechneten Position abgewichen.
+In den 1840er-Jahren wich Uranus
+von der Position ab, die die Berechnungen vorhersagten.
 
 <!-- S18 -->
 In Frankreich berechnete Urbain Le Verrier,
-wo ein noch unentdeckter Planet sein müsste,
+wo ein unsichtbarer Planet sein müsste,
 um ihn aus der Bahn zu ziehen.
 
 <!-- S19 -->
 Im September 1846
 richtete Johann Galle ein Teleskop dorthin.
-Neptun stand weniger als einen Grad
+Neptun stand weniger als ein Grad
 von der vorhergesagten Stelle entfernt.
 
 <!-- S20 -->
@@ -112,14 +112,14 @@ Einer der großen Triumphe der Gravitation.
 
 <!-- S21 -->
 Die Idee hinter Planet X2 ist dieselbe,
-nur dauert alles viel länger.
-Ein ferner Planet muss die Körper nicht
-bei einer einzigen Begegnung aus der Bahn werfen.
+nur viel langsamer.
+Ein ferner Planet muss Dinge nicht
+bei einer einzigen Begegnung herumschleudern.
 
 <!-- S22 -->
 Umlauf um Umlauf, über Milliarden Jahre,
-kann seine Anziehungskraft eine Bahn von Neptun abrücken
-oder sie stark neigen.
+kann seine Anziehungskraft eine Bahn von Neptun weg anheben
+oder sie steil kippen.
 
 <!-- S23 -->
 Und wenn viele seltsame Bahnen
@@ -135,20 +135,20 @@ nach etwas, das er Planet X nannte.
 
 <!-- S25 -->
 Er glaubte, an Uranus zerre noch immer
-etwas, das niemand je gesehen hatte.
+etwas Unsichtbares.
 1930 fand Clyde Tombaugh
-an Lowells Sternwarte Pluto.
+an seiner Sternwarte Pluto.
 
 <!-- S26 -->
 Aber Pluto war viel zu klein,
 um an irgendetwas zu zerren.
-Der Planet, dessen Position Lowell berechnet hatte,
+Der Planet, den Lowell berechnet hatte,
 wurde nie gefunden.
 
 <!-- S27 -->
 Der bekannteste Verdächtige kam 2016.
 Konstantin Batygin und Mike Brown
-postulierten Planet Neun.
+schlugen Planet Neun vor.
 
 <!-- S28 -->
 Eine Supererde,
@@ -156,7 +156,7 @@ vielleicht mit der 5- bis 10-fachen Masse der Erde,
 hunderte Male weiter draußen als wir.
 
 <!-- S29 -->
-Für ihn sprach die Ausrichtung der Bahnen.
+Sein Hinweis war die Ausrichtung.
 Einige der fernsten Objekte
 schienen Bahnen zu haben, die
 ungefähr in dieselbe Richtung zeigen.
@@ -165,13 +165,13 @@ ungefähr in dieselbe Richtung zeigen.
 Aber andere Astronomen prüften nach.
 Ein Team um Pedro Bernardinelli
 durchsuchte den Dark Energy Survey
-und fand kein klares Anzeichen für diese Ausrichtung.
+und fand kein klares Anzeichen dafür.
 
 <!-- S31 -->
 Die Ausrichtung könnte nur davon kommen,
 wohin die Teleskope zufällig geschaut hatten.
 Planet Neun ist nicht ausgeschlossen.
-Aber das wichtigste Indiz für ihn wurde schwächer.
+Aber sein wichtigster Hinweis wurde schwächer.
 
 <!-- S32 -->
 Genau dieser Bernardinelli
@@ -226,10 +226,10 @@ denen Neptun nie nahe kommt.
 <!-- S41 -->
 Als Nächstes kleine Planeten, die
 zwischen den Riesen entstanden und nach außen geschleudert wurden.
-Sie hielten sich nicht lange.
+Sie hielten nicht lange.
 
 <!-- S42 -->
-Die meisten flogen aus dem System oder wurden zerstört,
+Die meisten wurden hinausgeworfen oder zerstört,
 innerhalb von ein paar Dutzend Millionen Jahren,
 lange bevor sie irgendetwas formen konnten.
 
@@ -240,8 +240,8 @@ die ganzen 4,5 Milliarden Jahre lang.
 <!-- S44 -->
 Und diesmal begannen die eisigen Körper,
 den tatsächlich beobachteten zu ähneln.
-Bahnen rückten von Neptun ab.
-Bahnen neigten sich stark.
+Bahnen, von Neptun weg angehoben.
+Bahnen, steil gekippt.
 
 <!-- S45 -->
 Die besten Versionen erzeugten Bahnen wie die
@@ -259,7 +259,7 @@ warum hat ihn noch niemand fotografiert?
 
 <!-- S48 -->
 Weil Sonnenlicht schnell schwächer wird.
-200-mal weiter draußen als die Erde
+Beim 200-fachen Abstand der Erde
 ist die Sonne 40.000-mal
 schwächer als hier.
 
@@ -271,7 +271,7 @@ und ein Planet wirkt 16-mal schwächer.
 
 <!-- S50 -->
 Setz Neptun dorthin, wo Planet X2 wäre,
-und er erschiene 2.000-mal schwächer.
+und er sähe 2.000-mal schwächer aus.
 Und Planet X2 wäre
 viel kleiner als Neptun.
 
@@ -280,7 +280,7 @@ Niemand weiß, wo auf seiner Bahn er gerade ist.
 Er könnte fast überall am Himmel sein.
 Also suchst du nicht eine Stelle ab.
 Du durchsuchst riesige Gebiete
-nach einem schwachen, sehr langsam wandernden Punkt.
+nach einem schwachen, sehr langsamen Punkt.
 
 <!-- S52 -->
 Und es gibt einen Grund zur Vorsicht.
@@ -289,7 +289,7 @@ Eine Simulation ist keine Beobachtung.
 <!-- S53 -->
 Die Studie zeigt, dass so ein Planet
 die Bahnen formen könnte, die wir sehen.
-Nicht, dass er es tatsächlich tut.
+Nicht, dass er es tut.
 
 <!-- S54 -->
 Und die Modelle sind nicht perfekt.
@@ -303,13 +303,13 @@ passen auch ohne den Planeten zu den Modellen,
 diese Übereinstimmungen allein beweisen also nichts.
 
 <!-- S56 -->
-Und wir sehen das äußere Sonnensystem nicht überall gleich gut.
+Und wir sehen das äußere Sonnensystem nicht gleichmäßig.
 Wir finden, was hell genug ist
 und was dort liegt, wo unsere Teleskope hingeschaut haben.
 
 <!-- S57 -->
 Elf seltsame Bahnen könnten ein Muster sein.
-Oder zum Teil ein Abbild davon, wie wir gesucht haben.
+Oder zum Teil ein Abbild unserer eigenen Suche.
 
 <!-- S58 -->
 Und es gibt eine ältere Warnung.
@@ -318,11 +318,11 @@ versuchte Le Verrier denselben Trick noch einmal.
 
 <!-- S59 -->
 Die Bahn des Merkur drehte sich langsam,
-etwas schneller, als sich durch die Planeten erklären ließ.
+ein wenig schneller, als die Planeten erklären konnten.
 
 <!-- S60 -->
-Also postulierte er 1859
-einen weiteren noch unentdeckten Planeten,
+Also schlug er 1859
+einen weiteren unsichtbaren Planeten vor,
 näher an der Sonne als Merkur.
 Er bekam sogar einen Namen.
 Vulkan.
@@ -346,7 +346,7 @@ und wir hatten sie mit einem Planeten gefüllt.
 Derselbe Astronom.
 Dieselbe Methode.
 Einmal ein neuer Planet.
-Einmal ein Planet, dessen Existenz wir brauchten.
+Einmal ein Planet, den es geben musste, weil wir ihn brauchten.
 
 <!-- S65 -->
 Welcher ist also Planet X2?
@@ -360,7 +360,7 @@ alle paar Nächte.
 
 <!-- S67 -->
 Es wird ferne Objekte erfassen,
-die für frühere Durchmusterungen viel zu lichtschwach waren.
+deutlich lichtschwächer, als frühere Durchmusterungen sehen konnten.
 
 <!-- S68 -->
 Wenn Planet X2 real ist,
@@ -369,8 +369,8 @@ Rubin könnte sogar den Planeten selbst erwischen.
 
 <!-- S69 -->
 Oder die Fingerabdrücke sind nicht da,
-und Planet X2 endet wie Vulkan.
-So oder so erfahren wir etwas.
+und Planet X2 gesellt sich zu Vulkan.
+So oder so lernen wir etwas.
 
 <!-- S70 -->
 Denn das Seltsamste ist nicht der Planet.
@@ -384,5 +384,5 @@ Also hier eine Frage an dich.
 Wenn Rubin 10 Jahre lang sucht
 und nichts findet,
 würdest du Planet X2 für tot erklären
-oder nur für besser versteckt halten?
+oder nur für besser versteckt?
 Schreib's in die Kommentare.

@@ -31,7 +31,7 @@ och där slutar utdraget, mitt i ett ord.
 Ärligt talat var den första modellen
 inte heller särskilt bra.
 Den är pytteliten,
-och den hade fel om kyrkorna
+och den fick kyrkorna fel
 redan från början.
 
 <!-- S07 -->
@@ -56,15 +56,15 @@ det sällsynta.
 Statistiker kallar sällsynta värden
 i kanterna av en fördelning
 för ”svansarna”.
-Efter alla de där hararna
+Med alla de där hararna
 är det en slump.
-Men en lycklig slump.
+Men en bra slump.
 
 <!-- S11 -->
 För att se hur snabbt det går
 körde vi en enkel simulering
 av samma mekanism.
-Det är inte experimentet från artikeln.
+Inte experimentet från artikeln.
 Bara idén bakom det.
 
 <!-- S12 -->
@@ -88,7 +88,7 @@ Varje ord som försvann
 var ett sällsynt ord.
 
 <!-- S15 -->
-Och varför skulle ingen märka något?
+Och därför skulle ingen märka något.
 I vanlig text utgör de förlorade orden
 sammanlagt bara omkring 2 %
 av alla ord som används.
@@ -150,7 +150,7 @@ Vi körde alltihop
 10 000 gånger.
 Och om du tar medelvärdet av variansen
 över alla de körningarna,
-ligger det kvar precis där det började.
+ligger den kvar precis där den började.
 
 <!-- S25 -->
 Det är ingen egenhet i vår simulering.
@@ -168,16 +168,16 @@ En annan där borta.
 
 <!-- S27 -->
 Medelvärdet håller sig stabilt
-eftersom kurvorna i en handfull körningar
+eftersom en handfull körningar
 blir enormt breda,
 och de väger upp
 alla som krymper.
 
 <!-- S28 -->
 Efter 1 000 generationer
-hade variansen i 96 körningar av 100
+hade 96 körningar av 100
 krympt till under en tiondel
-av vad den var från början.
+av variansen de började med.
 
 <!-- S29 -->
 För den här enkla modellen
@@ -185,7 +185,7 @@ har forskare bevisat
 var det slutar.
 Med sannolikhet ett
 går variansen mot noll.
-I varje körning blir kurvan en enda smal topp.
+Varje körning blir en enda smal topp.
 Bara en annan topp varje gång.
 
 <!-- S30 -->
@@ -198,7 +198,7 @@ Och därför är det så svårt att upptäcka.
 Varje generation ser ut
 nästan exakt som den förra.
 Varje steg är pyttelitet
-och kan gå åt ena eller andra hållet.
+och kan gå åt vilket håll som helst.
 
 <!-- S32 -->
 Men stegen tar inte ut varandra.
@@ -217,7 +217,7 @@ Och webben fylls
 av text skriven av AI.
 
 <!-- S35 -->
-En analys gick igenom 55 000
+En analys tog 55 000
 engelska artiklar
 från ett av de där offentliga webbarkiven.
 År 2025 var ungefär hälften av alla nya artiklar
@@ -239,7 +239,7 @@ skulle kunna vara AI-genererat år 2026.
 <!-- S38 -->
 Den kom från en rapport från 2022
 av Europol, EU:s polismyndighet.
-Källan till siffran var en fotnot
+Dess källa var en fotnot
 som hänvisade till en bok.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ Den fullständiga kollapsen till en enda topp
 visades i enklare matematiska modeller.
 
 <!-- S42 -->
-Så modellkollaps finns på riktigt
+Så modellkollaps är verklig
 som mekanism.
 Om det händer
 med den AI du använder i dag
@@ -286,7 +286,7 @@ hade skrivits av andra AI-modeller.
 <!-- S45 -->
 Med flit.
 Och det fungerade.
-I Microsofts tester gav extra genomgångar
+I deras tester gav extra genomgångar
 av den AI-skrivna texten
 bättre resultat än att lägga till färsk text
 från webben.
@@ -305,9 +305,9 @@ den texten togs fram.
 Den skrevs av en starkare modell
 än den som tränades.
 Den filtrerades och kontrollerades.
-Den utgick från text skriven av människor.
-Och datan från människor
-fanns kvar i träningen hela tiden.
+Den byggde på mänskligt material.
+Och den mänskliga datan
+lämnade aldrig blandningen.
 
 <!-- S49 -->
 Jämför det med loopen
@@ -336,21 +336,21 @@ fortsatte felen att växa,
 generation efter generation.
 När den samlades på hög
 planade felen ut.
-Enligt deras beräkningar
+Enligt deras matematik
 kunde felet aldrig ens fördubblas.
 
 <!-- S53 -->
-Vår lilla simulering ger samma resultat.
+Vår lilla simulering håller med.
 Behåll bara 10 färska värden
-på varje 100,
+av varje 100,
 så har kurvan fortfarande inte kollapsat
 efter 1 000 generationer.
 
 <!-- S54 -->
 Hur mycket AI-skriven data som är säkert
 är man fortfarande oense om.
-Vissa forskare säger att det mesta kan vara säkert,
-om datan filtreras.
+Vissa forskare säger att det mesta kan vara det,
+om den filtreras.
 En teoretisk artikel hävdar
 att i vissa lägen
 kan redan 1 % skada.
@@ -369,9 +369,9 @@ som spelar roll för marginaliserade grupper.
 <!-- S57 -->
 AI-skriven text försvinner inte
 av sig själv.
-Om texterna från människor ska bestå
-måste någon bevara dem
-och hålla reda på var de kom ifrån.
+Om den mänskliga delen ska bestå
+måste någon bevara den
+och hålla reda på var den kom ifrån.
 
 <!-- S58 -->
 Så om AI kan lära sig

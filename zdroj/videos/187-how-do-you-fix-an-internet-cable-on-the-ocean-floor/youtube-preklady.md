@@ -31,9 +31,9 @@ Miten merenpohjassa oleva internetkaapeli korjataan?
 ```
 
 ```
-Noin kaksisataa kertaa vuodessa jossain päin maailmaa merenalainen internetkaapeli vikaantuu, eli lähes neljä kertaa viikossa. Rannalla insinöörit pystyvät selvittämään, kuinka kaukana kaapelia pitkin katkos on, mittaamalla, kuinka kauan valon kaiulla kestää palata lasikuidussa. Silti korjaus alkaa yhä siitä, että laiva vetää koukkua merenpohjaa pitkin sokkona.
+Noin kaksisataa kertaa vuodessa jossain päin maailmaa merenalainen internetkaapeli vikaantuu, eli lähes neljä kertaa viikossa. Rannalla insinöörit pystyvät selvittämään, kuinka kaukana kaapelia pitkin katkos on, mittaamalla, milloin valon kaiku palaa lasista. Silti korjaus alkaa yhä siitä, että laiva vetää koukkua merenpohjaa pitkin sokkona.
 
-Tässä videossa seurataan syvänmeren kaapelikorjausta alusta loppuun: miksi etäisyys kaapelia pitkin ei ole paikka kartalla, miksi miehistö katkaisee kaapelin tarkoituksella ennen kuin nostaa sen, miten lasikuidut hitsataan takaisin yhteen keinuvalla laivalla ja mitä jokainen korjaus jättää jälkeensä valtameren pohjaan. Sitten palataan lennätinkaapeliin, joka katosi Atlanttiin vuonna 1865.
+Tämä video seuraa syvänmeren korjausta alusta loppuun: miksi etäisyys kaapelia pitkin ei ole paikka kartalla, miksi miehistö katkaisee kaapelin tarkoituksella ennen kuin nostaa sen, miten lasikuidut hitsataan takaisin yhteen keinuvalla laivalla ja mitä jokainen korjaus jättää jälkeensä valtameren pohjaan. Sitten se palaa lennätinkaapeliin, joka katosi Atlanttiin vuonna 1865.
 
 Lähteet: S. Drew (TE SubCom), Problems Faced by Industry in Subsea Cable Repair, CIL/ICPC (2011); FCC CSRIC IV Working Group 8, Final Report: Spatial Separation (2014); Clare et al., Science (2023); International Cable Protection Committee; ITU, Submarine cable resilience; J. Dzieza, The cargo ships that repair the internet, The Verge (2024).
 
@@ -44,7 +44,7 @@ Koko teksti, lähteet ja käännökset: https://theresmoretoit-channel.github.io
 LUVUT
 00:00 Viiden kilometrin syvyydessä
 00:35 Neljä vikaa viikossa
-01:19 Kaiun paluuajan mittaaminen
+01:19 Kaiun mittaaminen
 02:20 Koukku pitkän köyden päässä
 02:47 Miksei sitä vain nosteta?
 03:27 Katkaistaan tarkoituksella
@@ -200,7 +200,7 @@ Vollständiger Text, Quellen und Übersetzungen: https://theresmoretoit-channel.
 KAPITEL
 00:00 Fünf Kilometer tief
 00:35 Vier Ausfälle pro Woche
-01:19 Die Laufzeit des Echos messen
+01:19 Das Echo messen
 02:20 Ein Haken an einem langen Seil
 02:47 Warum nicht einfach hochziehen?
 03:27 Absichtlich durchgeschnitten
@@ -226,9 +226,9 @@ Jak naprawia się kabel internetowy na dnie oceanu?
 ```
 
 ```
-Mniej więcej dwieście razy w roku gdzieś na świecie psuje się podmorski kabel internetowy, czyli prawie cztery razy w tygodniu. Inżynierowie na lądzie potrafią ustalić, w jakiej odległości wzdłuż kabla jest przerwa, mierząc czas powrotu echa światła w szkle. A mimo to naprawa wciąż zaczyna się od statku, który na ślepo ciągnie hak po dnie morza.
+Mniej więcej dwieście razy w roku gdzieś na świecie psuje się podmorski kabel internetowy, czyli prawie cztery razy w tygodniu. Inżynierowie na lądzie potrafią ustalić, jak daleko wzdłuż kabla jest przerwa, mierząc czas powrotu echa światła w szkle. A mimo to naprawa wciąż zaczyna się od statku, który na ślepo ciągnie hak po dnie morza.
 
-Ten film śledzi naprawę w głębinach od początku do końca: dlaczego odległość wzdłuż kabla to nie punkt na mapie, dlaczego załoga celowo przecina kabel, zanim go wyciągnie, jak szklane włókna spawa się z powrotem na kołyszącym się statku i co każda naprawa zostawia na dnie oceanu. Potem cofa się w czasie do kabla telegraficznego, który w 1865 roku przepadł w Atlantyku.
+Ten film śledzi naprawę w głębinach od początku do końca: dlaczego odległość wzdłuż kabla to nie punkt na mapie, dlaczego załoga celowo przecina kabel, zanim go wyciągnie, jak szklane włókna spawa się z powrotem na kołyszącym się statku i co każda naprawa zostawia na dnie oceanu. Potem cofa się do kabla telegraficznego, który w 1865 roku przepadł w Atlantyku.
 
 Źródła: S. Drew (TE SubCom), Problems Faced by Industry in Subsea Cable Repair, CIL/ICPC (2011); FCC CSRIC IV Working Group 8, Final Report: Spatial Separation (2014); Clare et al., Science (2023); International Cable Protection Committee; ITU, Submarine cable resilience; J. Dzieza, The cargo ships that repair the internet, The Verge (2024).
 
@@ -304,7 +304,7 @@ Okyanus tabanındaki bir internet kablosu nasıl onarılır?
 ```
 
 ```
-Yılda yaklaşık iki yüz kez, dünyanın bir yerinde bir denizaltı internet kablosu arızalanıyor; bu, haftada neredeyse dört arıza demek. Karadaki mühendisler, camın içindeki ışık yankısının geri dönüş süresini ölçerek kopukluğun kablo boyunca ne kadar uzakta olduğunu bulabiliyor. Yine de onarım hâlâ deniz tabanında körlemesine bir kanca sürükleyen bir gemiyle başlıyor.
+Yılda yaklaşık iki yüz kez, dünyanın bir yerinde bir denizaltı internet kablosu arızalanıyor; bu, haftada neredeyse dört arıza demek. Karadaki mühendisler, camın içindeki ışık yankısının süresini ölçerek kopukluğun kablo boyunca ne kadar uzakta olduğunu bulabiliyor. Yine de onarım hâlâ deniz tabanında körlemesine bir kanca sürükleyen bir gemiyle başlıyor.
 
 Bu video, bir derin deniz onarımını baştan sona izliyor: kablo boyunca ölçülen bir mesafenin neden haritada bir nokta olmadığını, ekibin kabloyu kaldırmadan önce neden bilerek kestiğini, cam fiberlerin sallanan bir gemide nasıl yeniden kaynaklandığını ve her onarımın okyanus tabanında geride ne bıraktığını. Ardından 1865'te Atlantik'te kaybolan bir telgraf kablosuna geri dönüyor.
 
@@ -317,7 +317,7 @@ Metnin tamamı, kaynaklar ve çeviriler: https://theresmoretoit-channel.github.i
 BÖLÜMLER
 00:00 Beş kilometre derinlikte
 00:35 Haftada dört arıza
-01:19 Yankının geri dönüş süresini ölçmek
+01:19 Yankının süresini ölçmek
 02:20 Uzun halatın ucunda bir kanca
 02:47 Neden doğrudan kaldırılmıyor?
 03:27 Bilerek kesmek
@@ -343,7 +343,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 
 ```
-Приблизно двісті разів на рік десь у світі виходить з ладу підводний інтернет-кабель — майже чотири рази на тиждень. Інженери на березі можуть визначити, на якій відстані вздовж кабелю стався обрив, вимірюючи час світлового відлуння у склі. І все ж ремонт досі починається з того, що судно наосліп тягне гак по морському дну.
+Приблизно двісті разів на рік десь у світі виходить з ладу підводний інтернет-кабель — майже чотири рази на тиждень. Інженери на березі можуть визначити, як далеко вздовж кабелю міститься обрив, вимірюючи час світлового відлуння у склі. І все ж ремонт досі починається з того, що судно наосліп тягне гак по морському дну.
 
 Це відео простежує глибоководний ремонт від початку до кінця: чому відстань уздовж кабелю — це не точка на мапі, чому команда навмисно перерізає кабель, перш ніж його підняти, як скляні волокна знову зварюють на судні, що гойдається на хвилях, і що кожен ремонт залишає по собі на дні океану. А потім повертається до телеграфного кабелю, втраченого в Атлантиці в 1865 році.
 
@@ -382,9 +382,9 @@ Làm thế nào để sửa cáp internet dưới đáy đại dương?
 ```
 
 ```
-Mỗi năm khoảng hai trăm lần, ở đâu đó trên thế giới, một sợi cáp internet ngầm dưới biển bị hỏng, tức là gần bốn lần mỗi tuần. Các kỹ sư trên bờ có thể biết chỗ đứt nằm cách bao xa dọc theo sợi cáp bằng cách đo xem tiếng vọng của ánh sáng mất bao lâu để quay về trong sợi thủy tinh. Vậy mà việc sửa chữa vẫn bắt đầu bằng một con tàu kéo lê cái móc trên đáy biển mà không nhìn thấy gì.
+Mỗi năm khoảng hai trăm lần, ở đâu đó trên thế giới, một sợi cáp internet ngầm dưới biển bị hỏng, tức là gần bốn lần mỗi tuần. Các kỹ sư trên bờ có thể biết chỗ đứt nằm cách bao xa dọc theo sợi cáp bằng cách đo thời gian tiếng vọng của ánh sáng trong sợi thủy tinh. Vậy mà việc sửa chữa vẫn bắt đầu bằng một con tàu kéo lê cái móc trên đáy biển mà không nhìn thấy gì.
 
-Video này theo dõi một lần sửa cáp ở biển sâu từ đầu đến cuối: vì sao một khoảng cách dọc theo sợi cáp không phải là một điểm trên bản đồ, vì sao thủy thủ đoàn cố ý cắt sợi cáp trước khi kéo nó lên, các sợi thủy tinh được hàn nối lại thế nào trên một con tàu chòng chành, và mỗi lần sửa để lại gì dưới đáy đại dương. Sau đó, video quay về một tuyến cáp điện báo bị mất dưới Đại Tây Dương năm 1865.
+Video này theo chân một lần sửa cáp ở biển sâu từ đầu đến cuối: vì sao một khoảng cách dọc theo sợi cáp không phải là một điểm trên bản đồ, vì sao thủy thủ đoàn cố ý cắt sợi cáp trước khi kéo nó lên, các sợi thủy tinh được hàn nối lại thế nào trên một con tàu chòng chành, và mỗi lần sửa để lại gì dưới đáy đại dương. Sau đó, video quay về một tuyến cáp điện báo bị mất dưới Đại Tây Dương năm 1865.
 
 Nguồn: S. Drew (TE SubCom), Problems Faced by Industry in Subsea Cable Repair, CIL/ICPC (2011); FCC CSRIC IV Working Group 8, Final Report: Spatial Separation (2014); Clare et al., Science (2023); International Cable Protection Committee; ITU, Submarine cable resilience; J. Dzieza, The cargo ships that repair the internet, The Verge (2024).
 
@@ -395,7 +395,7 @@ Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/v
 CHƯƠNG
 00:00 Sâu năm cây số
 00:35 Bốn sự cố mỗi tuần
-01:19 Đo thời gian tiếng vọng quay về
+01:19 Đo thời gian tiếng vọng
 02:20 Cái móc trên sợi dây dài
 02:47 Sao không kéo thẳng lên?
 03:27 Cố ý cắt đứt
@@ -421,7 +421,7 @@ Jak se opravuje internetový kabel na dně oceánu?
 ```
 
 ```
-Zhruba dvěstěkrát do roka se někde na světě porouchá podmořský internetový kabel, to jsou skoro čtyři poruchy týdně. Technici na pevnině dokážou zjistit, jak daleko po kabelu je zlom: změří, za jak dlouho se ve skle vrátí ozvěna světla. A přesto oprava pořád začíná tím, že loď naslepo táhne hák po mořském dně.
+Zhruba dvěstěkrát do roka se někde na světě porouchá podmořský internetový kabel, to jsou skoro čtyři poruchy týdně. Technici na pevnině dokážou zjistit, jak daleko podél kabelu je zlom: změří, za jak dlouho se ze skla vrátí ozvěna světla. A přesto oprava pořád začíná tím, že loď naslepo táhne hák po mořském dně.
 
 Tohle video sleduje opravu v hlubině od začátku do konce: proč vzdálenost podél kabelu není místo na mapě, proč posádka kabel schválně přeřízne, než ho vytáhne, jak se skleněná vlákna znovu svařují na houpající se lodi a co každá oprava zanechá na dně oceánu. Pak se vrátí k telegrafnímu kabelu, který se v roce 1865 ztratil v Atlantiku.
 
@@ -434,7 +434,7 @@ Celý text, zdroje a překlady: https://theresmoretoit-channel.github.io/cs/vide
 KAPITOLY
 00:00 Pět kilometrů hluboko
 00:35 Čtyři poruchy týdně
-01:19 Za jak dlouho se vrátí ozvěna
+01:19 Měření ozvěny
 02:20 Hák na dlouhém laně
 02:47 Proč ho prostě nevytáhnout?
 03:27 Přeříznout schválně

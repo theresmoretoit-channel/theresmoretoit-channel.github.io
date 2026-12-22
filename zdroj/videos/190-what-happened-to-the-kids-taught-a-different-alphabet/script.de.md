@@ -34,14 +34,14 @@ Eine Studie, 1969 veröffentlicht,
 testete diese Kinder
 in ihrem fünften Schuljahr.
 In Tests zum Leseverständnis
-und zu allgemeinen Englischkenntnissen
+und zu allgemeinem Englisch
 lagen die Kinder, die
 mit dem seltsamen Alphabet angefangen hatten,
 immer noch vorn.
 
 <!-- S08 -->
 Das hat die Studie herausgefunden.
-Die Kinder von damals haben es aber anders in Erinnerung.
+So haben sie es aber nicht in Erinnerung.
 
 <!-- S09 -->
 Frag die Leute, die das durchgemacht haben,
@@ -62,7 +62,7 @@ und nur 26 Buchstaben,
 um sie zu schreiben.
 
 <!-- S12 -->
-Also werden die Buchstaben auf die Laute verteilt,
+Also müssen sich die Buchstaben die Laute teilen,
 und zwar nicht besonders gerecht.
 Though. Through. Tough. Cough.
 Dieselben vier Buchstaben am Ende,
@@ -93,8 +93,8 @@ sie zu verwenden.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Fairerweise: Etwa die Hälfte der Wörter
-schrieb man in Amerika ohnehin schon so.
+Fairerweise: Etwa die Hälfte der Liste
+war schon normale amerikanische Schreibweise.
 Color. Center. Labor.
 Aber die andere Hälfte nicht,
 und die Zeitungen liebten es.
@@ -111,7 +111,7 @@ Das Repräsentantenhaus beschloss mit 142 zu 25,
 keine Druckaufträge zu bezahlen,
 die sich nicht an die gängigen Wörterbücher hielten.
 Am nächsten Tag verabschiedete es eine Resolution,
-die die Druckerei bat, sich an sie zu halten.
+die die Druckerei bat, bei ihnen zu bleiben.
 
 <!-- S20 -->
 Sie war nicht bindend.
@@ -122,7 +122,7 @@ den meisten Ärger gemacht habe, sei „thru“ gewesen.
 
 <!-- S21 -->
 Eine Reform von oben
-war direkt mit der Politik zusammengestoßen.
+war direkt in die Politik gekracht.
 
 <!-- S22 -->
 Der zweite Versuch kam von einem Schriftsteller.
@@ -133,8 +133,8 @@ für eine kolossale Verschwendung von Zeit und Tinte.
 
 <!-- S23 -->
 Als er 1950 starb,
-ging laut Testament der Großteil seines Vermögens
-an ein brandneues Alphabet.
+vermachte er den Großteil seines Vermögens
+einem brandneuen Alphabet.
 Mindestens 40 Buchstaben,
 einen für jeden Laut.
 
@@ -258,24 +258,24 @@ in den Bezirken von 140
 <!-- S42 -->
 Ein unabhängiges Gutachten
 im Auftrag des landesweiten
-Schools Council
+Schools Council,
 kam zu einem bemerkenswerten Schluss.
 
 <!-- S43 -->
 „Es scheint,
-dass man am besten
-in der traditionellen Rechtschreibung lesen lernt,
-indem man
-im Erstlesealphabet lesen lernt.“
+dass man am besten lesen lernt
+in der traditionellen Rechtschreibung,
+indem man lesen lernt
+im Erstlesealphabet.“
 
 <!-- S44 -->
 Wo ist es also schiefgelaufen?
 
 <!-- S45 -->
 Die Antwort liegt im Wechsel.
-Er kam nicht für alle am selben Tag
-und im selben Alter.
-Jedes Kind wechselte zur normalen Schreibweise,
+Er geschah nicht an einem bestimmten Tag,
+in einem bestimmten Alter.
+Jedes Kind wechselte,
 wenn die Lehrkraft es für bereit hielt,
 meist im zweiten Schuljahr.
 
@@ -306,7 +306,7 @@ Manche Schulen für die Größeren hatten
 
 <!-- S50 -->
 Die Kinder kamen an
-und bekamen Bücher in normaler Schreibweise,
+und bekamen die normale Schreibweise in die Hand,
 „ob sie nun
 den Übergang geschafft hatten oder nicht“.
 
@@ -319,9 +319,9 @@ den Übergang nicht“.
 
 <!-- S52 -->
 Und die Verwirrung konnte
-auch umgekehrt entstehen.
-Ein Kind zog von London nach Newcastle
-und kam dort an eine Schule,
+auch andersherum laufen.
+Ein Kind zog von London
+an eine Schule in Newcastle,
 die nur das neue Alphabet erlaubte,
 und erzählte seinen Eltern,
 dass die Leute oben im Norden
@@ -329,7 +329,7 @@ in einer anderen Sprache schreiben.
 
 <!-- S53 -->
 Verboten hat das Alphabet nie jemand.
-Es verschwand einfach nach und nach.
+Es verblasste einfach.
 Bücher in doppelter Ausführung kosteten mehr.
 Die Eltern hatten zu Hause die normalen.
 Und viele Lehrkräfte mochten es nie.
@@ -338,7 +338,7 @@ Und viele Lehrkräfte mochten es nie.
 Noch 1973 wurde es
 an etwa jeder zehnten Schule für die Kleinsten verwendet.
 1980 konnte selbst die Regierung
-nur vermuten, dass es seltener verwendet wurde.
+nur vermuten, dass es zurückgegangen war.
 
 <!-- S55 -->
 1981 fragte jemand im Oberhaus,
@@ -354,7 +354,7 @@ Die Forschung oder die Erinnerungen?
 
 <!-- S57 -->
 Die Forschung fand
-keinen klaren Beleg dafür, dass es schadete.
+keinen klaren Beleg für einen Schaden.
 In manchen Studien blieben die Kinder vorn,
 in anderen holten die übrigen
 nach etwa drei Jahren auf.
@@ -369,11 +369,11 @@ Die längste britische Studie endete
 im fünften Schuljahr.
 Durchgeführt wurde sie von Leuten,
 die an das Alphabet glaubten,
-und bis Studienende waren viele der Kinder
+und am Ende waren viele der Kinder
 aus der Stichprobe herausgefallen.
 
 <!-- S59 -->
-Auch mit den Erinnerungen gibt es Probleme.
+Auch die Erinnerungen haben ihre Probleme.
 Wer sich zu Wort meldet,
 gehört eher
 zu denen, die sich schwergetan haben.
@@ -394,11 +394,11 @@ in einem anderen Alphabet zu lesen.
 
 <!-- S62 -->
 Die Forscher haben gemessen,
-wie sich die Kinder in der Grundschule schlugen.
+was in der Grundschule passierte.
 
 <!-- S63 -->
 Dann wurden die Kinder erwachsen.
-Manche haben es als Katastrophe in Erinnerung.
+Manche erinnern sich daran als Katastrophe.
 Andere erinnern sich kaum daran.
 
 <!-- S64 -->

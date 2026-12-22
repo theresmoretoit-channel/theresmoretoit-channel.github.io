@@ -80,7 +80,7 @@ Det första kom uppifrån.
 1906 publicerade en grupp i New York,
 finansierad av Andrew Carnegie,
 en lista med 300 ord
-som den ville skulle stavas enklare.
+som den ville stava enklare.
 
 <!-- S15 -->
 I augusti samma år beordrade presidenten
@@ -93,10 +93,10 @@ att använda dem.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-I rättvisans namn: ungefär hälften av orden
-stavades redan så i USA.
+För att vara rättvis: ungefär halva listan
+var redan vanlig amerikansk stavning.
 Color. Center. Labor.
-Men inte den andra hälften,
+Men den andra halvan var det inte,
 och tidningarna älskade det.
 
 <!-- S18 -->
@@ -122,7 +122,7 @@ mest besvär var ”thru”.
 
 <!-- S21 -->
 En reform uppifrån
-hade krockat med politiken.
+hade kört rakt in i politiken.
 
 <!-- S22 -->
 Det andra försöket kom från en författare.
@@ -133,7 +133,7 @@ var ett kolossalt slöseri med tid och bläck.
 
 <!-- S23 -->
 När han dog 1950
-hade han testamenterat större delen av sin förmögenhet
+testamenterade han större delen av sin förmögenhet
 till ett helt nytt alfabet.
 Minst 40 bokstäver,
 en för varje ljud.
@@ -155,8 +155,8 @@ En pytteliten del av arvet.
 <!-- S26 -->
 Efter en tävling
 med över 400 bidrag
-slutförde en av vinnarna, Kingsley Read,
-utformningen.
+gjorde en av vinnarna, Kingsley Read,
+färdigt utformningen.
 1962 kom Shaws pjäs
 Androkles och lejonet
 ut i det nya alfabetet,
@@ -164,7 +164,7 @@ med vanlig engelska på motstående sida.
 
 <!-- S27 -->
 En reform som betalades med privata pengar
-hade krockat med lagen.
+hade kört in i lagen.
 
 <!-- S28 -->
 Två försök att ändra stavningen
@@ -252,7 +252,7 @@ Och ett för en hel generation barn.
 Barnens alfabet spreds snabbt.
 1966 användes det i
 var elfte skola för de minsta,
-fördelade på 140
+inom 140
 lokala skolmyndigheter.
 
 <!-- S42 -->
@@ -273,9 +273,9 @@ Så var gick det snett?
 
 <!-- S45 -->
 Svaret finns i bytet.
-Det skedde inte samma dag för alla,
-eller i samma ålder.
-Varje barn gick över till vanlig stavning
+Det skedde inte en viss dag,
+i en viss ålder.
+Varje barn gick över
 när läraren bedömde att det var redo,
 oftast under sitt andra år.
 
@@ -294,7 +294,7 @@ Sedan var det nästa skola.
 <!-- S48 -->
 I England bytte barnen ofta
 från en skola för de minsta
-till en separat skola för de större vid sju års ålder.
+till en separat skola för de större vid sju.
 Och inte alla skolor för de större
 trodde på det nya alfabetet.
 
@@ -320,8 +320,8 @@ av övergången”.
 <!-- S52 -->
 Och förvirringen kunde gå
 åt andra hållet också.
-Ett barn som hade flyttat från London
-började i en skola i Newcastle
+Ett barn flyttade från London
+till en skola i Newcastle
 som bara tillät det nya alfabetet,
 och berättade för sina föräldrar
 att folk uppe i norr
@@ -329,7 +329,7 @@ skrev på ett annat språk.
 
 <!-- S53 -->
 Ingen förbjöd någonsin alfabetet.
-Det föll bara gradvis ur bruk.
+Det bara bleknade bort.
 Två uppsättningar böcker kostade mer.
 Föräldrarna hade den vanliga sorten hemma.
 Och många lärare tyckte aldrig om det.
@@ -338,7 +338,7 @@ Och många lärare tyckte aldrig om det.
 Så sent som 1973 fanns det fortfarande
 i ungefär var tionde skola för de minsta.
 1980 kunde till och med regeringen
-bara gissa att användningen hade minskat.
+bara gissa att det hade minskat.
 
 <!-- S55 -->
 1981 frågade någon i överhuset
@@ -354,17 +354,17 @@ Forskningen eller minnena?
 
 <!-- S57 -->
 Forskningen fann
-inga tydliga belägg för att det skadade.
+inga tydliga belägg för skada.
 I vissa studier behöll barnen försprånget,
 i andra hann de övriga ikapp
 efter ungefär tre år.
-Enligt rapporten från 1975 fanns det
+Rapporten från 1975 sa att det fanns
 ”inga belägg
 för negativa bieffekter
 i ett senare skede”.
 
 <!-- S58 -->
-Men ”senare” betydde att barnen var nio eller tio år.
+Men ”senare” betydde nio eller tio år gamla.
 Den längsta brittiska studien slutade
 i femte skolåret.
 Den leddes av människor
@@ -373,7 +373,7 @@ och mot slutet hade många av barnen
 fallit bort ur urvalet.
 
 <!-- S59 -->
-Även minnena har sina brister.
+Minnena har också sina problem.
 De som hör av sig
 är oftare
 de som hade det svårt.
@@ -394,7 +394,7 @@ att läsa i ett annat alfabet.
 
 <!-- S62 -->
 Forskarna mätte
-hur det gick för barnen under de första skolåren.
+vad som hände under de första skolåren.
 
 <!-- S63 -->
 Sedan växte barnen upp.

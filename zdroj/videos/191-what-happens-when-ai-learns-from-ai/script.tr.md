@@ -28,7 +28,7 @@ Sarı kuy...
 ve alıntı orada, kelimenin ortasında bitiyor.
 
 <!-- S06 -->
-Haksızlık etmeyelim, ilk model de
+Hakkını vermek gerekirse, ilk model de
 pek iyi değildi.
 Minicik bir model,
 ve kiliseleri daha en baştan
@@ -64,8 +64,8 @@ Ama yerinde bir tesadüf.
 Bunun ne kadar hızlı olduğunu görmek için
 aynı mekanizmanın basit bir simülasyonunu
 yaptık.
-Makaledeki deney değil.
-Sadece arkasındaki fikir.
+Makaledeki deneyi değil.
+Sadece arkasındaki fikri.
 
 <!-- S12 -->
 10.000 kelime al.
@@ -88,7 +88,7 @@ Kaybolan her kelime
 nadir bir kelimeydi.
 
 <!-- S15 -->
-Peki bunu neden kimse fark etmezdi?
+İşte bu yüzden kimse fark etmezdi.
 Sıradan metinde kaybolan kelimeler,
 kullanılan tüm kelimelerin
 toplamda yalnızca %2 kadarı.
@@ -111,13 +111,13 @@ Bunu görmenin en net yolu şu.
 İstatistiğin en ünlü şekli:
 çan eğrisi.
 Değerlerin çoğu ortadadır,
-kenarlara doğru sayıları gittikçe azalır.
+kenarlara doğru gittikçe azalır.
 
 <!-- S19 -->
-Ondan rastgele 100 nokta seç.
+Ondan 100 nokta çek.
 Bu noktaların işaret ettiği eğriyi hesapla.
 O eğriden
-rastgele 100 yeni nokta seç.
+100 yeni nokta çek.
 Ve yine.
 
 <!-- S20 -->
@@ -132,8 +132,8 @@ Sonunda hepsi dengelenmeli.
 Dengelenmiyor.
 50 nesil sonra,
 tipik bir çalıştırmada,
-ortadan çok uzaktaki değerlerin görülme sıklığı
-20 kattan fazla düşmüştü,
+ortadan çok uzaktaki değerler
+20 kattan fazla nadir hâle gelmişti,
 başlangıca kıyasla.
 
 <!-- S22 -->
@@ -168,16 +168,16 @@ Bir diğeri şurada.
 
 <!-- S27 -->
 Ortalama sabit kalıyor,
-çünkü bir avuç çalıştırmada
-eğri muazzam ölçüde genişliyor
-ve daralan tüm diğerlerini
+çünkü bir avuç çalıştırma
+muazzam ölçüde genişliyor
+ve küçülen tüm çalıştırmaları
 dengeliyor.
 
 <!-- S28 -->
 1.000 nesil sonra,
-100 çalıştırmanın 96'sında
-varyans, başlangıçtakinin
-onda birinin altına düşmüştü.
+100 çalıştırmadan 96'sı
+başlangıçtaki varyansın
+onda birinin altına küçülmüştü.
 
 <!-- S29 -->
 Bu basit model için
@@ -185,7 +185,7 @@ araştırmacılar
 işin nerede biteceğini kanıtladı.
 1 olasılıkla
 varyans sıfıra gider.
-Her çalıştırmada eğri tek, dar bir sivri tepeye dönüşür.
+Her çalıştırma tek ve dar bir sivri tepeye dönüşür.
 Sadece her seferinde başka bir tepe.
 
 <!-- S30 -->
@@ -217,16 +217,16 @@ Ve web giderek
 yapay zekânın yazdığı metinlerle doluyor.
 
 <!-- S35 -->
-Bir analizde, 55.000
-İngilizce makale
-bu herkese açık web arşivlerinden birinden alınıp incelendi.
+Bir analiz, 55.000
+İngilizce makaleyi
+bu herkese açık web arşivlerinden birinden aldı.
 2025'e gelindiğinde yeni makalelerin yaklaşık yarısını
 büyük ölçüde yapay zekâ yazmıştı.
 
 <!-- S36 -->
 Ama artık yükselmiyor.
 Yaklaşık bir yıldır
-%50 civarında seyrediyor.
+yarı civarında seyrediyor.
 Üstelik yapay zekâ dedektörleri bazen
 insan yazısını da işaretliyor,
 o yüzden kesin rakama temkinli yaklaş.
@@ -239,7 +239,7 @@ Belki daha büyük bir rakam duymuşsundur.
 <!-- S38 -->
 Bu rakam 2022 tarihli bir rapordan geliyordu,
 AB'nin polis ajansı Europol'ün raporundan.
-Bu rakamın kaynağı bir dipnottu,
+Raporun kaynağı bir dipnottu,
 ve o dipnot bir kitaba atıf yapıyordu.
 
 <!-- S39 -->
@@ -260,12 +260,12 @@ kötüleştiği bir vaka.
 Ayrıca bu videonun başındaki deney
 küçüktü.
 Minicik bir model, dokuz kez yeniden eğitildi.
-Tek bir sivri tepeye varan tam çöküş
+Tek bir sivri tepeye tam çöküş
 daha basit matematiksel modellerde gösterildi.
 
 <!-- S42 -->
 Yani model çöküşü bir mekanizma olarak
-gerçekten var.
+gerçek.
 Bunun bugün kullandığın
 yapay zekâda yaşanıp yaşanmadığı
 hâlâ açık bir soru.
@@ -286,7 +286,7 @@ başka yapay zekâ modelleri yazmıştı.
 <!-- S45 -->
 Bilerek.
 Ve işe yaradı.
-Microsoft'un testlerinde, yapay zekânın yazdığı metin
+Testlerinde, yapay zekânın yazdığı metin
 üzerinde ek eğitim turları,
 web'den taze metin eklemekten
 daha iyi sonuç verdi.
@@ -305,9 +305,9 @@ o metnin nasıl üretildiğiydi.
 Metni, eğitilen modelden
 daha güçlü bir model yazmıştı.
 Metin filtrelenmiş ve kontrol edilmişti.
-İnsanların yazdığı metinlerden yola çıkmıştı.
-Ve insanların ürettiği veri
-eğitim karışımından hiç çıkarılmamıştı.
+İnsanların ürettiği malzemeden yola çıkmıştı.
+Ve insan verisi
+karışımdan hiç çıkarılmamıştı.
 
 <!-- S49 -->
 Bunu Nature makalesindeki
@@ -320,7 +320,7 @@ orijinal veri atıldı.
 
 <!-- S50 -->
 Ve görünen o ki
-en önemli olan da bu son kısım.
+en çok önemli olan da bu son kısım.
 
 <!-- S51 -->
 2024'te başka bir ekip
@@ -328,7 +328,7 @@ döngüyü tek bir değişiklikle yeniden çalıştırdı.
 Eski veriyi
 yenisiyle değiştirmek yerine
 her şeyi tuttular
-ve yeni veri eklemeye devam ettiler.
+ve eklemeye devam ettiler.
 
 <!-- S52 -->
 Veri değiştirildiğinde
@@ -340,17 +340,17 @@ Onların hesaplarına göre
 hata asla iki katına bile çıkamazdı.
 
 <!-- S53 -->
-Bizim küçük simülasyonumuz da aynı sonucu veriyor.
-Her 100 değerden yalnızca 10'u
-taze olduğunda bile
-eğri 1.000 nesil sonra
-hâlâ çökmüş değil.
+Bizim küçük simülasyonumuz da bunu doğruluyor.
+Her 100 değerin içinde
+sadece 10 taze değer tut,
+eğri 1.000 nesil sonra bile
+hâlâ çökmemiş olur.
 
 <!-- S54 -->
-Eğitim verisinin ne kadarının yapay zekâdan
-güvenle gelebileceği hâlâ tartışılıyor.
-Bazı araştırmacılara göre büyük kısmı bile,
-veriler filtrelenirse.
+Yapay zekâ verisinin ne kadarının güvenli olduğu
+hâlâ tartışılıyor.
+Bazı araştırmacılara göre çoğu güvenli olabilir,
+filtrelenirse.
 Teorik bir makale ise
 bazı koşullarda
 %1'in bile zarar verebileceğini savunuyor.
@@ -369,9 +369,9 @@ marjinalleşmiş gruplar için önemli olanlardır.
 <!-- S57 -->
 Yapay zekânın yazdığı metinler
 kendiliğinden yok olmayacak.
-İnsanların yazdıkları kalıcı olacaksa,
-birinin onları saklaması
-ve nereden geldiklerinin kaydını tutması gerekiyor.
+İnsan kısmı kalıcı olacaksa,
+birinin onu saklaması
+ve nereden geldiğinin kaydını tutması gerekiyor.
 
 <!-- S58 -->
 Peki yapay zekâ

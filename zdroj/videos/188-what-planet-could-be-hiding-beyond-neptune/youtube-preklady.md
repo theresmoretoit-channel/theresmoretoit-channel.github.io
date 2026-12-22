@@ -30,7 +30,7 @@ Mikä planeetta voisi piileskellä Neptunuksen takana?
 ```
 Tähtitieteilijät ovat jo yli 100 vuoden ajan epäilleet, että Neptunuksen takana piilee jotain. Marraskuussa 2026 uusi tutkimus antoi yhdelle epäillylle nimen: Planeetta X2, maailma, jonka massa on 1–2 kertaa Maan massa. Kukaan ei ole nähnyt sitä, eikä kukaan tiedä, mihin kaukoputki pitäisi suunnata. Mutta tietokoneessa sen painovoima selittää paljon.
 
-Tämä video seuraa vihjeitä: jäisiä kappaleita, joiden ratoja Neptunus ei selitä, Sednaa ja sen 11 000 vuoden kierrosta, sitä, miten Neptunus itse löydettiin kynällä ja paperilla, Lowellin Planeetta X:ää ja Planeetta Yhdeksän etsintää, sitä, miten uusi tutkimus rakensi aurinkokunnan uudelleen tietokoneessa, ja sitä, miksi niin kaukaista planeettaa olisi niin vaikea nähdä. Sitten se palaa toiseen planeettaan, joka aikoinaan ennustettiin samalla tavalla.
+Tämä video seuraa vihjeitä: jäisiä kappaleita, joiden ratoja Neptunus ei selitä, Sednaa ja sen 11 000 vuoden kierrosta, sitä, miten Neptunus itse löydettiin kynällä ja paperilla, Lowellin Planeetta X:ää ja Planeetta Yhdeksän etsintää, sitä, miten uusi tutkimus rakensi aurinkokunnan uudelleen tietokoneessa, ja sitä, miksi sieltä olisi niin vaikea nähdä planeettaa. Sitten se palaa toiseen planeettaan, joka aikoinaan ennustettiin samalla tavalla.
 
 Lähteet: P. S. Lykawka, P. Bernardinelli, J. Horner, Signatures of an Earth-class planet in the distant Solar system, MNRAS (2026); K. Batygin, M. Brown, The Astronomical Journal (2016); P. Bernardinelli et al., The Planetary Science Journal (2020); K. Napier et al., The Planetary Science Journal (2021); Vera C. Rubin Observatory.
 
@@ -41,7 +41,7 @@ Koko teksti, lähteet ja käännökset: https://theresmoretoit-channel.github.io
 LUVUT
 00:00 8 planeettaa vai yksi enemmän?
 00:52 Neptunuksen ohi
-02:06 Löydetty painovoimansa avulla
+02:06 Löydetty painovoiman avulla
 03:08 Lowellin Planeetta X
 03:35 Planeetta Yhdeksän
 04:17 Planeetta X2
@@ -122,7 +122,7 @@ BAB
 04:46 Tata Surya di dalam komputer
 06:11 Mengapa belum ada yang melihatnya
 06:55 Alasan untuk berhati-hati
-07:37 Peringatan yang lebih awal
+07:37 Peringatan yang lebih tua
 08:34 10 tahun pencarian
 
 KREDIT GAMBAR
@@ -152,7 +152,7 @@ Trascrizione completa, fonti e traduzioni: https://theresmoretoit-channel.github
 CAPITOLI
 00:00 8 pianeti, o uno in più?
 00:52 Oltre Nettuno
-02:06 Trovato grazie alla sua gravità
+02:06 Trovato grazie alla gravità
 03:08 Il Pianeta X di Lowell
 03:35 Il Pianeta Nove
 04:17 Il Pianeta X2
@@ -178,7 +178,7 @@ Welcher Planet könnte sich jenseits von Neptun verstecken?
 ```
 Seit mehr als 100 Jahren vermuten Astronomen, dass sich jenseits von Neptun etwas versteckt. Im November 2026 gab eine neue Studie einem Verdächtigen einen Namen: Planet X2, eine Welt mit der ein- bis zweifachen Masse der Erde. Niemand hat ihn gesehen, und niemand weiß, wohin man ein Teleskop richten soll. Aber im Computer erklärt seine Schwerkraft eine Menge.
 
-Dieses Video folgt den Spuren: den eisigen Objekten, deren Bahnen Neptun nicht erklären kann, Sedna und ihrem Umlauf von 11.000 Jahren, der Entdeckung Neptuns selbst mit Stift und Papier, Lowells Planet X und der Suche nach Planet Neun, dem Nachbau des Sonnensystems im Computer durch die neue Studie und der Frage, warum ein so ferner Planet so schwer zu sehen wäre. Dann geht es zurück zu einem anderen Planeten, der einst auf dieselbe Weise vorhergesagt wurde.
+Dieses Video folgt den Spuren: den eisigen Objekten, deren Bahnen Neptun nicht erklären kann, Sedna und ihrem Umlauf von 11.000 Jahren, wie Neptun selbst mit Stift und Papier gefunden wurde, Lowells Planet X und der Suche nach Planet Neun, wie die neue Studie das Sonnensystem im Computer nachgebaut hat und warum ein so ferner Planet so schwer zu sehen wäre. Dann geht es zurück zu einem anderen Planeten, der einst auf dieselbe Weise vorhergesagt wurde.
 
 Quellen: P. S. Lykawka, P. Bernardinelli, J. Horner, Signatures of an Earth-class planet in the distant Solar system, MNRAS (2026); K. Batygin, M. Brown, The Astronomical Journal (2016); P. Bernardinelli et al., The Planetary Science Journal (2020); K. Napier et al., The Planetary Science Journal (2021); Vera C. Rubin Observatory.
 
@@ -215,7 +215,7 @@ Jaka planeta może się ukrywać za Neptunem?
 ```
 Od ponad 100 lat astronomowie podejrzewają, że za Neptunem coś się ukrywa. W listopadzie 2026 roku nowe badanie nadało jednemu z podejrzanych nazwę: Planeta X2, świat o masie od jednej do dwóch mas Ziemi. Nikt jej nie widział i nikt nie wie, gdzie skierować teleskop. Ale w komputerze jej grawitacja wyjaśnia bardzo wiele.
 
-Ten film idzie tropem wskazówek: lodowych obiektów, których orbit Neptun nie wyjaśnia, Sedny i jej obiegu trwającego 11 tysięcy lat, tego, jak sam Neptun został odkryty za pomocą pióra i papieru, Planety X Lowella i poszukiwań Dziewiątej Planety, tego, jak nowe badanie odtworzyło Układ Słoneczny w komputerze, i tego, dlaczego tak odległą planetę byłoby tak trudno zobaczyć. Potem wraca do innej planety, którą kiedyś przewidziano w ten sam sposób.
+Ten film idzie tropem wskazówek: lodowych obiektów, których orbit Neptun nie wyjaśnia, Sedny i jej orbity trwającej 11 tysięcy lat, tego, jak sam Neptun został odkryty za pomocą pióra i papieru, Planety X Lowella i poszukiwań Dziewiątej Planety, tego, jak nowe badanie odtworzyło Układ Słoneczny w komputerze, i tego, dlaczego tak odległą planetę byłoby tak trudno zobaczyć. Potem wraca do innej planety, którą kiedyś przewidziano w ten sam sposób.
 
 Źródła: P. S. Lykawka, P. Bernardinelli, J. Horner, Signatures of an Earth-class planet in the distant Solar system, MNRAS (2026); K. Batygin, M. Brown, The Astronomical Journal (2016); P. Bernardinelli et al., The Planetary Science Journal (2020); K. Napier et al., The Planetary Science Journal (2021); Vera C. Rubin Observatory.
 
@@ -226,7 +226,7 @@ Pełna transkrypcja, źródła i tłumaczenia: https://theresmoretoit-channel.gi
 ROZDZIAŁY
 00:00 8 planet czy o jedną więcej?
 00:52 Za Neptunem
-02:06 Odkryty dzięki własnej grawitacji
+02:06 Odkryty dzięki grawitacji
 03:08 Planeta X Lowella
 03:35 Dziewiąta Planeta
 04:17 Planeta X2
@@ -263,7 +263,7 @@ Transcrição completa, fontes e traduções: https://theresmoretoit-channel.git
 CAPÍTULOS
 00:00 8 planetas ou um a mais?
 00:52 Além de Netuno
-02:06 Encontrado pela própria gravidade
+02:06 Encontrado pela gravidade
 03:08 O Planeta X de Lowell
 03:35 O Planeta Nove
 04:17 O Planeta X2
@@ -326,7 +326,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 Понад 100 років астрономи підозрюють, що за Нептуном щось ховається. У листопаді 2026 року нове дослідження дало ім’я одному з підозрюваних: Планета X2, світ масою від однієї до двох мас Землі. Ніхто її не бачив, і ніхто не знає, куди навести телескоп. Але в комп’ютері її гравітація пояснює чимало.
 
-Це відео йде за підказками: крижані об’єкти, чиї орбіти Нептун не пояснює, Седна та її оберт завдовжки 11 000 років, як сам Нептун відкрили за допомогою пера й паперу, Планета X Ловелла і пошуки Дев’ятої планети, як нове дослідження відтворило Сонячну систему в комп’ютері і чому таку далеку планету було б так важко побачити. Потім воно повертається до іншої планети, яку колись передбачили так само.
+Це відео йде за підказками: крижані об’єкти, чиї орбіти Нептун не пояснює, Седна та її оберт завдовжки 11 000 років, як сам Нептун знайшли пером і папером, Планета X Ловелла і пошуки Дев’ятої планети, як нове дослідження відтворило Сонячну систему в комп’ютері і чому таку далеку планету було б так важко побачити. Потім воно повертається до іншої планети, яку колись передбачили так само.
 
 Джерела: P. S. Lykawka, P. Bernardinelli, J. Horner, Signatures of an Earth-class planet in the distant Solar system, MNRAS (2026); K. Batygin, M. Brown, The Astronomical Journal (2016); P. Bernardinelli et al., The Planetary Science Journal (2020); K. Napier et al., The Planetary Science Journal (2021); Vera C. Rubin Observatory.
 
@@ -337,7 +337,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 РОЗДІЛИ
 00:00 8 планет чи на одну більше?
 00:52 За Нептуном
-02:06 Відкритий завдяки своїй гравітації
+02:06 Знайдений за гравітацією
 03:08 Планета X Ловелла
 03:35 Дев’ята планета
 04:17 Планета X2
@@ -363,7 +363,7 @@ Hành tinh nào có thể đang ẩn sau Sao Hải Vương?
 ```
 Suốt hơn 100 năm, các nhà thiên văn vẫn ngờ rằng có thứ gì đó đang ẩn ở phía ngoài Sao Hải Vương. Tháng Mười Một năm 2026, một nghiên cứu mới đã đặt tên cho một nghi phạm: Hành tinh X2, một thế giới có khối lượng gấp một đến hai lần Trái Đất. Chưa ai nhìn thấy nó, và không ai biết phải chĩa kính thiên văn về đâu. Nhưng trong máy tính, lực hấp dẫn của nó giải thích được rất nhiều.
 
-Video này lần theo các manh mối: những vật thể băng giá có quỹ đạo mà Sao Hải Vương không giải thích được, Sedna và chu kỳ quỹ đạo 11.000 năm của nó, cách chính Sao Hải Vương được tìm ra bằng giấy và bút, Hành tinh X của Lowell và cuộc săn tìm Hành tinh Thứ Chín, cách nghiên cứu mới dựng lại Hệ Mặt Trời trong máy tính, và vì sao một hành tinh xa như vậy lại khó nhìn thấy đến thế. Rồi video quay lại với một hành tinh khác từng được dự đoán theo cùng một cách.
+Video này lần theo các manh mối: những vật thể băng giá có quỹ đạo mà Sao Hải Vương không giải thích được, Sedna và quỹ đạo dài 11.000 năm của nó, cách chính Sao Hải Vương được tìm ra bằng giấy và bút, Hành tinh X của Lowell và cuộc săn tìm Hành tinh Thứ Chín, cách nghiên cứu mới dựng lại Hệ Mặt Trời trong máy tính, và vì sao một hành tinh xa như vậy lại khó nhìn thấy đến thế. Rồi video quay lại với một hành tinh khác từng được dự đoán theo cùng một cách.
 
 Nguồn: P. S. Lykawka, P. Bernardinelli, J. Horner, Signatures of an Earth-class planet in the distant Solar system, MNRAS (2026); K. Batygin, M. Brown, The Astronomical Journal (2016); P. Bernardinelli et al., The Planetary Science Journal (2020); K. Napier et al., The Planetary Science Journal (2021); Vera C. Rubin Observatory.
 
@@ -374,7 +374,7 @@ Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/v
 CHƯƠNG
 00:00 8 hành tinh, hay thêm một nữa?
 00:52 Vượt qua Sao Hải Vương
-02:06 Tìm ra nhờ lực hấp dẫn của chính nó
+02:06 Tìm ra nhờ lực hấp dẫn
 03:08 Hành tinh X của Lowell
 03:35 Hành tinh Thứ Chín
 04:17 Hành tinh X2
@@ -400,7 +400,7 @@ Jaká planeta by se mohla skrývat za Neptunem?
 ```
 Astronomové už přes 100 let tuší, že se za Neptunem něco skrývá. V listopadu 2026 dala nová studie jednomu z podezřelých jméno: Planeta X2, svět o hmotnosti 1 až 2 Zemí. Nikdo ji neviděl a nikdo neví, kam namířit dalekohled. Ale v počítačovém modelu toho její gravitace vysvětluje hodně.
 
-Video sleduje stopy: ledová tělesa, jejichž dráhy Neptun nevysvětlí, Sednu a její oběh dlouhý 11 000 let, to, jak byl s tužkou a papírem nalezen sám Neptun, Lowellovu Planetu X a hledání Planety Devět, to, jak nová studie sestavila Sluneční soustavu znovu v počítači, a to, proč by tak vzdálenou planetu bylo tak těžké uvidět. Pak se vrací k jiné planetě, kterou kdysi předpověděli stejným způsobem.
+Video jde po stopách: po ledových tělesech, jejichž dráhy Neptun nevysvětlí, po Sedně a jejím oběhu dlouhém 11 000 let, po tom, jak byl s tužkou a papírem nalezen sám Neptun, po Lowellově Planetě X a hledání Planety Devět, po tom, jak nová studie sestavila Sluneční soustavu znovu v počítači, a po tom, proč by tak vzdálenou planetu bylo tak těžké uvidět. Pak se vrací k jiné planetě, kterou kdysi předpověděli stejným způsobem.
 
 Zdroje: P. S. Lykawka, P. Bernardinelli, J. Horner, Signatures of an Earth-class planet in the distant Solar system, MNRAS (2026); K. Batygin, M. Brown, The Astronomical Journal (2016); P. Bernardinelli et al., The Planetary Science Journal (2020); K. Napier et al., The Planetary Science Journal (2021); Vera C. Rubin Observatory.
 
@@ -411,7 +411,7 @@ Celý text, zdroje a překlady: https://theresmoretoit-channel.github.io/cs/vide
 KAPITOLY
 00:00 8 planet, nebo o jednu víc?
 00:52 Za Neptun
-02:06 Objeven díky své gravitaci
+02:06 Nalezen podle gravitace
 03:08 Lowellova Planeta X
 03:35 Planeta Devět
 04:17 Planeta X2

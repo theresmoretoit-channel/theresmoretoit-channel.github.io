@@ -23,15 +23,15 @@ Başkaları koyunları gerçekten görebiliyormuş.
 
 <!-- S05 -->
 Artık bunun bir adı var: afantazi.
-Her 100 kişiden 1'i ile
-her 25 kişiden 1'i arasında değişen bir kesimin
-kafasında ya çok silik bir görüntü var ya da hiç yok.
+100 kişiden 1'i ile
+25 kişiden 1'i arasında
+kafasında ya çok az ya da hiç görüntü yok.
 
 <!-- S06 -->
 1880'de Francis Galton,
 100 erkekten o sabah
 kahvaltı ettikleri masayı hayal etmelerini istedi.
-Bazıları görüntünün gerçeği kadar
+Bazıları görüntünün en az gerçeği kadar
 parlak olduğunu söyledi.
 
 <!-- S07 -->
@@ -63,8 +63,8 @@ genişlerler.
 <!-- S11 -->
 Bu otomatik bir tepki.
 Bu yüzden 2022'de Sidney'de bir ekip
-bunu, yalnızca söylenenlerle
-geçilemeyecek bir test olarak kullandı.
+bunu, sözlerle
+geçiştirilemeyecek bir test olarak kullandı.
 
 <!-- S12 -->
 Katılımcılar düz bir ekrana baktı
@@ -73,14 +73,14 @@ ve açık ya da koyu şekiller hayal etti.
 göz bebekleri hayal edilen görüntüye göre değişti.
 
 <!-- S13 -->
-Ve görüntü onlara ne kadar canlı geldiyse,
-göz bebeklerinin boyutu o kadar çok değişti.
-İki ayrı grup yok.
-Bir yelpaze var.
+Ve bir görüntü ne kadar canlı hissedildiyse,
+göz bebekleri o kadar çok hareket etti.
+Bu iki grup değil.
+Bu bir ölçek.
 
 <!-- S14 -->
 En uç noktada, zihinsel görüntüleri
-neredeyse gözle görmek kadar
+neredeyse gerçek görme kadar
 canlı olan insanlar var.
 Buna hiperfantazi deniyor,
 ve hiç görüntü olmamasından
@@ -89,20 +89,20 @@ daha yaygın olabilir.
 <!-- S15 -->
 Öteki uçta,
 afantazisi olan insanlarda,
-açık ve koyu şekil arasında neredeyse hiç fark yoktu.
+açık ya da koyu neredeyse hiç fark yaratmadı.
 Göz bebekleri neredeyse hiç değişmedi.
 
 <!-- S16 -->
 Gözleri gayet iyi çalışıyordu.
-Gözlerine gerçek ışık tutulduğunda,
+Onlara gerçek ışık göster,
 göz bebekleri herkesinki gibi küçülüyordu.
-Daha zor bir görev verildiğinde,
-harcadıkları çabayla göz bebekleri büyüyordu.
+Onlara daha zor bir görev ver,
+göz bebekleri çabadan büyüyordu.
 
 <!-- S17 -->
 Yani deniyorlardı.
-Hayal ettikleri ışığa ise
-göz bebekleri neredeyse hiç tepki vermedi.
+Hayal edilen ışığa tepki
+neredeyse hiç gelmedi.
 Artık "hiçbir şey görmüyorum" sözü,
 kelimelerin dışında bir yerde
 ölçülebilir bir iz bırakmıştı.
@@ -110,20 +110,20 @@ kelimelerin dışında bir yerde
 <!-- S18 -->
 Tek test bu değildi.
 Birkaç yıl önce
-başka bir deneyde araştırmacılar
-iki gözle ilgili bir numara denemişti.
+başka bir deney
+iki gözle bir numara denemişti.
 
 <!-- S19 -->
 Bir göze yeşil çizgiler,
 diğerine kırmızı çizgiler göster,
 beyin onları birleştiremez.
-İki görüntü arasında gidip gelir.
+İkisi arasında gidip gelir.
 
 <!-- S20 -->
 Önce yeşil çizgileri hayal edersen,
 gidip gelme başladığında
 yeşili görme olasılığın artar.
-Hayal ettiğin görüntü,
+Hayal edilen görüntü,
 gerçek olana bir adım önde başlama şansı verir.
 
 <!-- S21 -->
@@ -132,13 +132,13 @@ bu avantaj neredeyse sıfırdı.
 
 <!-- S22 -->
 Göz testleri
-bir şeyin eksik olduğunu düşündürüyordu.
+bir şeyin eksik olduğunu gösteriyordu.
 Ama beyin sessiz değildi.
 
 <!-- S23 -->
-2025'te araştırmacılar, basit desenleri
-hayal etmeye çalışan afantazisi olan kişilerin
-beyinlerini taradı.
+2025'te araştırmacılar afantazisi olan insanları,
+onlar basit desenleri
+hayal etmeye çalışırken taradı.
 Beynin, gördüklerimizi işleyen
 ilk bölgesine baktılar.
 
@@ -158,13 +158,13 @@ izler farklıydı.
 <!-- S26 -->
 Beyin o desen fikriyle
 bir şey yapıyordu.
-Ama bu, bir görüntüye dönüşmüyordu.
+Sadece görüntüye dönüşen şeyi değil.
 O "bir şey"in ne olduğunu
 henüz kimse bilmiyor.
 
 <!-- S27 -->
-Başka bir çalışmada araştırmacılar
-beynin bağlantılarını inceledi.
+Başka bir çalışma
+beynin bağlantılarına baktı.
 Görsel alanlar
 herkeste olduğu gibi aktifleşti.
 Daha zayıf olan, bu alanların
@@ -185,16 +185,16 @@ onu gerektirdiğini düşüneceğin
 şeyleri yine de yapabiliyor.
 
 <!-- S30 -->
-Modern araştırmaları başlatan,
-makalelerde MX olarak anılan adam,
-60'lı yaşlarında zihninde görüntü canlandırma yetisini
-kalbine yapılan bir müdahaleden sonra birden kaybetti.
+Modern araştırmaları başlatan adam,
+makalelerde MX olarak geçiyor,
+60'lı yaşlarında, bir kalp işleminden sonra
+zihinsel görüntülerini birden kaybetti.
 
 <!-- S31 -->
-Yine de bu yetiyi gerektirdiği düşünülen
+Yine de bunları gerektirdiği düşünülen
 bulmacaları çözebiliyordu,
 mesela bloklardan oluşan iki şeklin
-aynı nesnenin döndürülmüş hâlleri olup olmadığını anlamak gibi.
+döndürülmüş aynı nesne olup olmadığını anlamak gibi.
 
 <!-- S31b -->
 Ama kafasında bir görüntüyü döndürmüyordu.
@@ -213,7 +213,7 @@ hiçbir şey göremiyordu.
 
 <!-- S33 -->
 Ve afantazisi olan bazı insanlar
-yine de rüyalarında görüntüler görüyor.
+yine de görüntülerle rüya görüyor.
 Görüntüler gelebiliyor.
 Sadece istendiğinde gelmiyor.
 
@@ -240,11 +240,11 @@ yeniden yaşamaktan çok gerçekleri bilmeye benziyor.
 <!-- S37 -->
 Anketler, anılarının
 daha az ayrıntı içerdiğini
-ve orada olma hissini daha zayıf yaşadıklarını düşündürüyor.
+ve orada olma hissinin daha zayıf olduğunu gösteriyor.
 Aynısı geleceği hayal etmek için de geçerli.
 
 <!-- S38 -->
-Aynı fark korkuda da ortaya çıkıyor.
+Aynı boşluk korkuda da ortaya çıkıyor.
 Bir deneyde insanlar karanlık bir odada oturup
 korkunç hikâyeler okudu,
 bu sırada derilerindeki sensörler
@@ -266,13 +266,13 @@ görüntüydü.
 
 <!-- S41 -->
 Peki hayal etmek aslında nedir?
-Genelde bunu kafanın içinde,
-üzerine görüntü yansıtılan
-bir perde gibi düşünürüz.
+Genelde bunu kafanın içindeki
+bir perde gibi düşünürüz,
+üzerine bir görüntü yansıtılan.
 
 <!-- S42 -->
-Afantazi, bunun başka bir şey olduğunu düşündürüyor.
-Beyin bir elmayı bellekte tutabilir:
+Afantazi, bunun başka bir şey olduğunu gösteriyor.
+Beyin bir elmayı aklında tutabilir:
 rengini, şeklini,
 masanın neresinde durduğunu,
 ve bunların hepsini düşünmek,
@@ -280,7 +280,7 @@ hatırlamak ve sorun çözmek için kullanabilir...
 sana hiç görüntü göstermeden.
 
 <!-- S43 -->
-Görüntü görebilenler için
+Görüntüyü görebilenler için
 görüntü gerçektir.
 Ama görüntü belki sadece ekrandır,
 düşünmeyi mümkün kılan

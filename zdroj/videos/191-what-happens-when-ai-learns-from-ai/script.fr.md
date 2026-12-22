@@ -78,7 +78,7 @@ qu'il apparaît vraiment.
 <!-- S13 -->
 Puis construis une nouvelle liste de mots
 à partir de ce texte uniquement,
-et sers-t'en pour écrire le texte suivant.
+et écris le texte suivant avec elle.
 
 <!-- S14 -->
 Après une seule génération,
@@ -88,7 +88,7 @@ Tous les mots disparus
 étaient des mots rares.
 
 <!-- S15 -->
-Et voici pourquoi personne ne s'en apercevrait.
+Et voilà pourquoi personne ne s'en apercevrait.
 Dans un texte ordinaire, les mots perdus
 ne représentent qu'environ 2 %
 de tous les mots utilisés.
@@ -115,7 +115,7 @@ et de moins en moins vers les extrémités.
 
 <!-- S19 -->
 Tires-en 100 points.
-Calcule une nouvelle courbe à partir de ces points.
+Calcule la courbe que ces points suggèrent.
 Tire 100 nouveaux points
 de cette courbe.
 Et recommence.
@@ -156,8 +156,8 @@ elle reste exactement là où elle a commencé.
 Ce n'est pas une bizarrerie de notre simulation.
 Pour ce genre d'échantillonnage répété,
 c'est mathématiquement garanti.
-Et pourtant, presque tous les essais
-sont en train de s'effondrer.
+Et pourtant, presque chaque essai
+est en train de s'effondrer.
 
 <!-- S26 -->
 Essai après essai,
@@ -217,9 +217,9 @@ Et le web se remplit
 de textes écrits par l'IA.
 
 <!-- S35 -->
-Une analyse a porté sur 55 000
+Une analyse a pris 55 000
 articles en anglais
-tirés de l'une de ces archives publiques du web.
+dans l'une de ces archives publiques du web.
 En 2025, environ la moitié des nouveaux articles
 étaient écrits en majeure partie par l'IA.
 
@@ -239,7 +239,7 @@ pourrait être généré par l'IA d'ici 2026.
 <!-- S38 -->
 Il venait d'un rapport de 2022
 d'Europol, l'agence de police de l'UE.
-Le chiffre reposait sur une note de bas de page
+Sa source était une note de bas de page
 renvoyant à un livre.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ L'effondrement complet en un seul pic
 a été démontré sur des modèles mathématiques plus simples.
 
 <!-- S42 -->
-Donc l'effondrement des modèles existe bel et bien
+Donc l'effondrement des modèles est réel
 en tant que mécanisme.
 Savoir s'il touche
 l'IA que tu utilises aujourd'hui
@@ -286,8 +286,8 @@ avait été écrit par d'autres modèles d'IA.
 <!-- S45 -->
 Exprès.
 Et ça a marché.
-Dans les tests de Microsoft, des passes en plus
-sur le même texte écrit par l'IA
+Dans leurs tests, des passes d'entraînement en plus
+sur le texte écrit par l'IA
 ont fait mieux que l'ajout de nouveaux textes
 du web.
 
@@ -305,9 +305,9 @@ dont ce texte a été produit.
 Il a été écrit par un modèle plus puissant
 que celui qu'on entraînait.
 Il a été filtré et vérifié.
-Il partait de textes écrits par des humains.
+Il partait de contenus humains.
 Et les données humaines
-sont toujours restées dans le corpus.
+sont toujours restées dans le mélange.
 
 <!-- S49 -->
 Compare ça avec la boucle
@@ -327,14 +327,14 @@ En 2024, une autre équipe
 a refait la boucle avec un seul changement.
 Au lieu de remplacer les anciennes données
 par les nouvelles,
-l'équipe a tout gardé
-et a continué d'en ajouter.
+ils ont tout gardé
+et ont continué d'en ajouter.
 
 <!-- S52 -->
 Quand les données étaient remplacées,
 les erreurs ne cessaient de croître,
 génération après génération.
-Quand les données s'accumulaient,
+Quand elles s'accumulaient,
 les erreurs se stabilisaient.
 D'après leurs calculs,
 l'erreur ne pouvait même pas doubler.
@@ -369,9 +369,9 @@ qui comptent pour les groupes marginalisés.
 <!-- S57 -->
 Les textes écrits par l'IA ne disparaîtront pas
 d'eux-mêmes.
-Si les textes écrits par des humains doivent durer,
-quelqu'un doit les conserver
-et garder la trace de leur provenance.
+Si la part humaine doit durer,
+quelqu'un doit la conserver
+et garder la trace de sa provenance.
 
 <!-- S58 -->
 Alors, si l'IA peut apprendre

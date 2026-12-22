@@ -5,7 +5,7 @@ har en internetkabel just gått av.
 
 <!-- S02 -->
 På land skickar ingenjörer en ljuspuls
-genom glaset och mäter när ekot kommer tillbaka.
+genom glaset och tar tid på ekot.
 Snart kan de säga hur långt
 längs kabeln brottet sitter,
 anmärkningsvärt exakt.
@@ -50,7 +50,7 @@ Brott på djupet är ovanligare.
 När de väl händer
 är det oftare naturen:
 jordbävningar och undervattensskred.
-Och just de brotten är svårast att laga.
+Och de är svårast att laga.
 
 <!-- S09 -->
 Så låt oss följa en reparation på djupet,
@@ -140,9 +140,9 @@ För att lyfta en punkt på den
 fem kilometer upp
 skulle kabeln på båda sidor
 också behöva komma upp,
-och lossna från botten
-flera kilometer åt båda hållen.
-Så mycket extra kabel finns helt enkelt inte.
+lossad från botten
+i kilometervis åt båda hållen.
+Den extra längden finns helt enkelt inte.
 
 <!-- S24 -->
 Drar du ändå,
@@ -228,21 +228,21 @@ och kapar den så att änden blir helt plan.
 
 <!-- S37 -->
 En maskin riktar in de två kärnorna,
-var och en ungefär tio gånger
-tunnare än ett människohår,
+var och en ungefär en tiondel
+så bred som ett människohår,
 och smälter ihop dem
 med en ljusbåge.
 
 <!-- S38 -->
 Varje svets kontrolleras
-och därefter lindas fibern upp i en skarvlåda av metall.
+och rullas sedan ihop och läggs i en skarvlåda av metall.
 Sedan byggs resten av kabeln
 upp igen runt den:
 kopparn som leder strömmen,
 stålet, isoleringen.
 
 <!-- S39 -->
-Att göra en skarv kan ta
+En skarv kan ta
 tolv till tjugofyra timmar.
 Hela tiden
 måste fartyget hålla sin position,
@@ -276,10 +276,10 @@ och ner igen.
 
 <!-- S44 -->
 På fem kilometers djup
-kan en enda reparation göra kabeln
-mer än tolv kilometer längre.
-För att laga en skada
-som kanske bara är några meter lång.
+kan en enda reparation lägga till
+mer än tolv kilometer kabel.
+För att laga ett brott
+som kanske är några meter långt.
 
 <!-- S45 -->
 Den extra kabeln kan inte bara dumpas
@@ -297,7 +297,7 @@ Och en kabel som har lagats många gånger
 <!-- S47 -->
 Till sist testas hela systemet
 från kust till kust,
-och trafiken återupptas.
+och trafiken kommer tillbaka.
 
 <!-- S48 -->
 Segla ut, leta, kapa,
@@ -323,13 +323,13 @@ Inget av det här är nytt.
 på att lägga en telegrafkabel
 över Atlanten,
 när kabeln gick av
-och änden sjönk till ungefär fyra kilometers djup.
+och änden sjönk ungefär fyra kilometer.
 
 <!-- S52 -->
 Ett år senare kom det tillbaka
 med draggar och rep.
-Besättningarna fick kabeln på kroken,
-tappade den och fick den på kroken igen,
+Besättningarna fick tag i kabeln,
+tappade den och fick tag i den igen,
 i flera veckor.
 
 <!-- S53 -->
@@ -344,7 +344,7 @@ Känn efter spänningen i repet.
 Hiva upp änden.
 Skarva på ny kabel.
 Lägg ner den igen.
-Så ser receptet fortfarande ut.
+Det är fortfarande receptet.
 
 <!-- S55 -->
 Det som har förändrats är skarven:
@@ -355,8 +355,8 @@ med satelliter och manöverpropellrar.
 <!-- S56 -->
 Resten har inte förändrats,
 eftersom problemet inte har det.
-En två centimeter bred kabel,
-flera kilometer ner,
+En kabel två centimeter bred,
+kilometer ner,
 på en havsbotten som ingen kan se.
 
 <!-- S57 -->

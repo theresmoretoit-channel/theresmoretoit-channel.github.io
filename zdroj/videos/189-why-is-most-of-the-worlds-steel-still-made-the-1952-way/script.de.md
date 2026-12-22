@@ -6,7 +6,7 @@ das Gerüst des Gebäudes,
 in dem du vielleicht gerade sitzt.
 
 <!-- S02 -->
-Etwa 40 Tonnen davon
+Etwa 40 dieser Tonnen
 kommen aus einer einzigen Art von Gefäß.
 Ein riesiger Topf, der sich kippen lässt
 und in den von oben ein Rohr hinabgelassen wird.
@@ -25,7 +25,7 @@ Ihre moderne Form bekam diese Bauart
 Seitdem kamen Jumbojets,
 der Mikrochip, das Internet.
 Und der meiste Stahl der Welt
-wird immer noch nach dem Verfahren von 1952 hergestellt.
+wird immer noch wie 1952 hergestellt.
 
 <!-- S06 -->
 Warum haben wir das also nicht ersetzt?
@@ -86,7 +86,7 @@ indem man ihn mit Sauerstoff verbrennt.
 <!-- S16 -->
 1856 tat Henry Bessemer genau das,
 indem er Luft durch flüssiges Eisen blies.
-Es funktionierte hervorragend.
+Es funktionierte spektakulär.
 Eine Charge dauerte etwa 20 Minuten.
 
 <!-- S17 -->
@@ -114,7 +114,7 @@ indem sie Luft verflüssigten.
 <!-- S21 -->
 Das zweite Problem war das Gefäß.
 Von unten eingeblasen,
-reagierte reiner Sauerstoff so heftig,
+war reiner Sauerstoff so heftig,
 dass er die Düsen
 und die Ausmauerung durchbrannte.
 
@@ -148,8 +148,8 @@ LD, für Linz-Donawitz.
 <!-- S26 -->
 Anderswo nennt man es meist
 Sauerstoffaufblasverfahren.
-1970 kamen schon 2 von 5 Tonnen
-weltweit aus diesem Verfahren.
+1970 lieferte es schon 2 Tonnen
+von je 5 weltweit.
 
 <!-- S27 -->
 Jetzt sieh dir an, was drinnen passiert.
@@ -161,7 +161,7 @@ glühend, mit weit über
 Es wird in das gekippte Gefäß gegossen.
 Das Gefäß richtet sich auf,
 die Lanze fährt herunter,
-und der Sauerstoff strömt ein.
+und das Blasen beginnt.
 
 <!-- S29 -->
 Der meiste Kohlenstoff verbrennt
@@ -226,7 +226,7 @@ So oder so: kein Hochofen.
 Vor allem jede Menge Strom.
 
 <!-- S38 -->
-Und hier gehen die Wege auseinander.
+Und hier teilt sich die Welt.
 In den Vereinigten Staaten
 kommen heute etwa 7 von 10 Tonnen Stahl
 aus Elektroöfen.
@@ -290,8 +290,8 @@ Und Schrott hat ein zweites Problem: Kupfer.
 Kabel aus alten Autos und Maschinen
 landen auf dem Schrotthaufen,
 und ist das Kupfer erst einmal im Stahl,
-bekommt man es mit normalen Verfahren
-nicht mehr heraus.
+bekommt die normale Stahlherstellung
+es nicht mehr heraus.
 
 <!-- S48 -->
 Zu viel davon lässt Stahl reißen,
@@ -301,7 +301,7 @@ desto schwerer lässt er sich sauber halten.
 
 <!-- S49 -->
 Heute macht alter Stahl etwa ein Drittel
-des Metalls aus, aus dem neuer Stahl entsteht.
+des Metalls aus, das in neuen Stahl geht.
 Selbst mit viel mehr Recycling
 kann die Welt nicht ihren ganzen Stahl
 allein aus altem Stahl herstellen.
@@ -320,7 +320,7 @@ Seit Jahrhunderten ist dieses Etwas
 Kohlenstoff, in einem Hochofen.
 
 <!-- S52 -->
-Der Kohlenstoff bindet den Sauerstoff
+Der Kohlenstoff nimmt den Sauerstoff
 und entweicht als Kohlendioxid.
 Daher stammt der Großteil
 der Emissionen der Branche:
@@ -333,11 +333,11 @@ Und der Konverter ist dafür gebaut,
 mit dem Hochofen zusammenzuarbeiten.
 Sie stehen nebeneinander,
 und das flüssige Eisen geht
-direkt vom Hochofen in den Konverter.
+direkt vom einen zum anderen.
 
 <!-- S54 -->
-Der Konverter ist also eigentlich keine
-Maschine aus dem Jahr 1952.
+Der Konverter ist also eigentlich nicht
+eine Maschine von 1952.
 Er ist die eine Hälfte eines Systems,
 das Jahrhunderte älter ist.
 Und es ist schwer, eine Hälfte
@@ -354,12 +354,12 @@ weniger als eine Dreivierteltonne.
 <!-- S56 -->
 Das ist kein ganz fairer Vergleich.
 Auch der Schrott wurde einst aus Erz gemacht.
-Seine Emissionen entstanden,
+Sein Kohlenstoff wurde freigesetzt,
 als er zum ersten Mal hergestellt wurde.
 
 <!-- S57 -->
-Fair ist der Vergleich
-mit neuem Eisen, anders hergestellt.
+Der faire Vergleich
+ist neues Eisen, anders hergestellt.
 Erinnerst du dich an das Eisen, das ohne
 Hochofen entsteht?
 Heute macht man das meist mit Erdgas.
@@ -376,9 +376,9 @@ Kein Hochofen. Kein Konverter.
 <!-- S59 -->
 Schweden und Deutschland
 bauen solche Anlagen.
-Aber die Wasserstofferzeugung braucht enorme Mengen
+Aber Wasserstoff braucht enorme Mengen
 sauberen Stroms,
-und die ersten Großanlagen gehen immer später in Betrieb.
+und die ersten großen Anlagen verzögern sich immer wieder.
 
 <!-- S60 -->
 Denn die Hochofenroute zu ersetzen
@@ -393,8 +393,8 @@ um jahrzehntelang zu laufen.
 Was uns zurück nach Linz bringt.
 Die Stadt, die der Welt
 den Sauerstoffkonverter schenkte,
-baut jetzt anstelle eines ihrer Hochöfen
-einen Elektrolichtbogenofen,
+baut jetzt einen Elektrolichtbogenofen
+anstelle eines ihrer Hochöfen,
 der 2027 in Betrieb gehen soll.
 
 <!-- S62 -->
@@ -412,15 +412,15 @@ aber mit fallender Tendenz.
 Die Methode von 1952 gibt es also nicht deshalb noch,
 weil niemand etwas Besseres gefunden hat.
 Es gibt sie, weil sie an den Hochofen
-gekettet ist
+gekettet ist,
 und die Welt immer noch
 mehr neues Eisen braucht,
 als ihr alter Stahl zurückgeben kann.
 
 <!-- S65 -->
 Ein Großteil des Stahls,
-der heute in Gebrauch kommt,
-wird in den 2060er-Jahren und später zu Schrott.
+der heute in die Welt geht,
+wird der Schrott der 2060er-Jahre und danach sein.
 Bis es genug davon gibt,
 wird irgendwer, irgendwo
 weiter Sauerstoff
@@ -428,7 +428,7 @@ in flüssiges Eisen blasen.
 
 <!-- S66 -->
 Also hier eine Frage an dich.
-Stahl sauberer herzustellen kostet mehr.
+Sauberer Stahl kostet mehr.
 Wer sollte dafür zahlen:
 die Stahlhersteller, die Regierungen
 oder wir alle, über höhere Preise?

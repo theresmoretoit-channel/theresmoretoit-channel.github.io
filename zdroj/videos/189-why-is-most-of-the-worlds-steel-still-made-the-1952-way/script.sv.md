@@ -25,7 +25,7 @@ Konstruktionen fick sin moderna form
 Sedan dess har vi fått jumbojetar,
 mikrochippet, internet.
 Och det mesta av världens stål
-tillverkas fortfarande med 1952 års metod.
+tillverkas fortfarande på samma sätt som 1952.
 
 <!-- S06 -->
 Så varför har vi inte ersatt den?
@@ -86,7 +86,7 @@ Och sättet att få ut kolet
 <!-- S16 -->
 1856 gjorde Henry Bessemer just det
 genom att blåsa luft genom smält järn.
-Det fungerade strålande.
+Det fungerade spektakulärt.
 En sats tog ungefär 20 minuter.
 
 <!-- S17 -->
@@ -114,7 +114,7 @@ genom att göra luft flytande.
 <!-- S21 -->
 Det andra problemet var kärlet.
 När ren syrgas blåstes in underifrån
-reagerade den så våldsamt
+var den så våldsam
 att den brände igenom munstyckena
 och infodringen.
 
@@ -148,8 +148,8 @@ LD, för Linz-Donawitz.
 <!-- S26 -->
 På andra håll kallas den oftast
 syrgasprocessen.
-Redan 1970 stod den för 2 ton
-av 5 i världen.
+1970 stod den för 2 ton
+av varje 5 i världen.
 
 <!-- S27 -->
 Titta nu på vad som händer inuti.
@@ -164,10 +164,10 @@ lansen sänks ner
 och syrgasen slås på.
 
 <!-- S29 -->
-Det mesta av kolet förbränns
+Det mesta av kolet brinner
 till kolmonoxid,
 en gas som dånar ut ur kärlet.
-Moderna verk tar vara på den som bränsle.
+Moderna verk fångar in den som bränsle.
 Kislet brinner också.
 
 <!-- S30 -->
@@ -188,7 +188,7 @@ Det är ett kylmedel.
 <!-- S32 -->
 Skrotet är bara en del av satsen,
 ungefär en femtedel.
-Lägger du i för mycket räcker inte värmen
+Tar du i för mycket räcker inte värmen
 till att smälta allt.
 
 <!-- S33 -->
@@ -247,8 +247,8 @@ i syrgaskonvertrar.
 Kina ensamt tillverkar ungefär två tredjedelar
 av allt konverterstål på jorden.
 Räknar du bort Kina
-står 1952 års metod redan
-för en minoritet, strax under hälften.
+är 1952 års metod redan
+i minoritet, strax under hälften.
 
 <!-- S42 -->
 Så ”det mesta av världens stål”
@@ -290,8 +290,8 @@ Och skrot har ett andra problem: koppar.
 Ledningar från gamla bilar och maskiner
 hamnar i skrothögen,
 och när kopparn väl är i stålet
-går den inte att få ut igen
-med vanlig ståltillverkning.
+kan vanlig ståltillverkning
+inte få ut den igen.
 
 <!-- S48 -->
 För mycket gör att stålet spricker
@@ -301,7 +301,7 @@ desto svårare blir det att hålla det rent.
 
 <!-- S49 -->
 I dag utgör gammalt stål ungefär en tredjedel
-av metallen som nytt stål görs av.
+av metallen som går in i nytt stål.
 Även med mycket mer återvinning
 kan världen inte göra allt sitt stål
 av enbart gammalt stål.
@@ -316,8 +316,8 @@ Järnmalm är järn
 hårt bundet till syre.
 För att frigöra järnet
 måste något ta bort syret.
-I århundraden har den uppgiften
-fallit på kol, i en masugn.
+I århundraden har det något
+varit kol, i en masugn.
 
 <!-- S52 -->
 Kolet tar syret
@@ -333,7 +333,7 @@ Och konvertern är byggd
 för att arbeta ihop med masugnen.
 De står sida vid sida,
 och det smälta järnet går
-direkt från masugnen till konvertern.
+direkt från den ena till den andra.
 
 <!-- S54 -->
 Så konvertern är egentligen inte
@@ -345,7 +345,7 @@ bara den ena halvan.
 
 <!-- S55 -->
 Enligt branschens egna siffror
-släpper tillverkning via masugn ut
+släpper masugnsvägen ut
 mer än 2 ton koldioxid
 per ton stål.
 Skrot som smälts med el:
@@ -354,12 +354,12 @@ under tre fjärdedels ton.
 <!-- S56 -->
 Det är ingen helt rättvis jämförelse.
 Skrotet gjordes en gång av malm.
-Dess utsläpp skedde redan
+Dess kol släpptes ut
 när det först tillverkades.
 
 <!-- S57 -->
-Rättvist är att jämföra
-med nytt järn, framställt på annat sätt.
+Den rättvisa jämförelsen
+är nytt järn, framställt på annat sätt.
 Minns du järnet som görs utan
 masugn?
 I dag görs det mest med naturgas.
@@ -376,12 +376,12 @@ Ingen masugn. Ingen konverter.
 <!-- S59 -->
 Sverige och Tyskland
 bygger sådana anläggningar.
-Men att framställa vätgas kräver enorma mängder
+Men vätgas kräver enorma mängder
 ren el,
 och de första stora anläggningarna försenas gång på gång.
 
 <!-- S60 -->
-Att ersätta tillverkning via masugn innebär nämligen
+Att ersätta masugnsvägen innebär nämligen
 att ersätta mycket mer
 än en maskin.
 Koksverken, järnverken,
@@ -394,23 +394,23 @@ Vilket för oss tillbaka till Linz.
 Staden som gav världen
 syrgaskonvertern
 installerar nu en ljusbågsugn
-i stället för en av sina masugnar.
-Den nya ugnen ska tas i drift 2027.
+i stället för en av sina masugnar,
+som ska tas i drift 2027.
 
 <!-- S62 -->
 En till byggs i Donawitz,
 den andra halvan av LD.
 
 <!-- S63 -->
-Och andelen konverterstål
-i världen
+Och världens andel
+konverterstål
 har minskat tre år i rad.
 Fortfarande ungefär 7 ton av 10,
 men på väg nedåt.
 
 <!-- S64 -->
-Så att 1952 års metod finns kvar
-beror inte på att ingen hittade något bättre.
+Så om 1952 års metod finns kvar,
+är det inte för att ingen hittade något bättre.
 Den finns kvar för att den är fastkedjad
 vid masugnen,
 och världen behöver fortfarande

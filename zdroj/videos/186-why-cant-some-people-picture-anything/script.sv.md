@@ -18,14 +18,14 @@ Ingenting.
 en av skaparna av Firefox,
 att han var 30 år
 innan han upptäckte
-att ”räkna får” inte bara var ett talesätt.
+att räkna får inte bara var ett talesätt.
 Andra kunde faktiskt se fåren.
 
 <!-- S05 -->
 Det har ett namn nu: afantasi.
 Någonstans mellan 1 av 100
 och 1 av 25
-har en svag bild i huvudet eller ingen alls.
+har lite eller ingen bild i huvudet.
 
 <!-- S06 -->
 1880 bad Francis Galton
@@ -38,10 +38,10 @@ som verkligheten.
 Andra sa att de inte såg någonting alls...
 och ändå, märkte Galton,
 kunde de beskriva vad de hade sett
-levande och detaljerat.
+i livfulla detaljer.
 
 <!-- S08 -->
-Vem beskrev då sitt eget sinne rätt?
+Vem hade då rätt om sitt eget sinne?
 Länge var det enda beviset
 det som folk sa.
 Sedan hittade forskare sätt
@@ -70,11 +70,11 @@ som man inte kan snacka sig igenom.
 Deltagarna tittade på en tom skärm
 och föreställde sig ljusa eller mörka former.
 För de flesta av dem
-ändrades pupillerna efter bilden.
+följde pupillerna bilden.
 
 <!-- S13 -->
 Och ju livligare en bild kändes,
-desto mer ändrades pupillerna.
+desto mer rörde sig pupillerna.
 Det är inte två grupper.
 Det är en skala.
 
@@ -89,20 +89,20 @@ och det kan vara vanligare
 <!-- S15 -->
 I andra änden,
 hos personer med afantasi,
-var det nästan ingen skillnad på ljust och mörkt.
+gjorde ljust eller mörkt nästan ingen skillnad.
 Deras pupiller ändrades knappt.
 
 <!-- S16 -->
 Deras ögon fungerade som de skulle.
-När de fick se riktigt ljus
-krympte pupillerna som hos alla andra.
-När de fick en svårare uppgift
-vidgades pupillerna av ansträngningen.
+Visa dem verkligt ljus,
+så krympte pupillerna som hos alla andra.
+Ge dem en svårare uppgift,
+så vidgades pupillerna av ansträngningen.
 
 <!-- S17 -->
 De försökte alltså.
-Pupillerna reagerade knappt
-på ljus de bara föreställde sig.
+Reaktionen på föreställt ljus
+kom knappt.
 Nu hade ”jag ser ingenting”
 lämnat ett mätbart spår
 någon annanstans än i ord.
@@ -110,20 +110,20 @@ någon annanstans än i ord.
 <!-- S18 -->
 Det var inte det enda testet.
 Några år tidigare
-hade forskare i ett annat experiment prövat
+hade ett annat experiment prövat
 ett trick med båda ögonen.
 
 <!-- S19 -->
 Visa ena ögat gröna ränder
 och det andra röda ränder,
 så kan hjärnan inte få ihop dem.
-Den växlar mellan de två bilderna.
+Den växlar mellan de två.
 
 <!-- S20 -->
 Om du först föreställer dig gröna ränder,
 är det mer sannolikt att du ser grönt
 när växlingen börjar.
-Bilden du föreställer dig
+Den föreställda bilden
 ger den verkliga ett försprång.
 
 <!-- S21 -->
@@ -144,14 +144,14 @@ som hanterar det vi ser.
 
 <!-- S24 -->
 Något hände där.
-Så pass mycket att en dator kunde avgöra
+Tillräckligt för att en dator kunde avgöra
 vilket mönster de försökte föreställa sig.
 
 <!-- S25 -->
-Men det såg inte ut som när man ser.
-Hos andra människor ger ett mönster
-liknande spår i området, vare sig de
-föreställer sig det eller tittar på det.
+Men det såg inte ut som seende.
+Hos andra människor
+lämnar det liknande spår i området
+att föreställa sig ett mönster och att titta på det.
 Hos personer med afantasi
 var spåren olika.
 
@@ -163,7 +163,7 @@ Vad det där något är
 vet ingen ännu.
 
 <!-- S27 -->
-I en annan studie tittade forskare
+En annan studie tittade
 på hjärnans kopplingar.
 Synområdena tändes
 ungefär som hos alla andra.
@@ -187,13 +187,13 @@ som man skulle tro kräver ett.
 <!-- S30 -->
 Mannen som startade den moderna forskningen,
 kallad MX i studierna,
-förlorade i 60-årsåldern plötsligt förmågan
-att se inre bilder, efter ett ingrepp i hjärtat.
+förlorade plötsligt sina inre bilder när han var över 60,
+efter ett ingrepp i hjärtat.
 
 <!-- S31 -->
 Han kunde ändå lösa uppgifter
-som sägs kräva inre bilder,
-som att avgöra om två figurer av klossar
+som borde kräva dem,
+som att avgöra om två former av klossar
 var samma föremål, bara vridet.
 
 <!-- S31b -->
@@ -232,26 +232,26 @@ hur det kändes att vara där.
 <!-- S36 -->
 För de flesta hänger de två ihop.
 För många med afantasi
-verkar de två glida isär.
+verkar de glida isär.
 De vet vad som har hänt i deras liv.
 Men att minnas känns mer
 som att veta fakta än att uppleva det igen.
 
 <!-- S37 -->
-Enkäter tyder på att de minns
-färre detaljer
-och har mindre känsla av att vara där.
+Enkäter tyder på att deras minnen
+har färre detaljer
+och mindre känsla av att vara där.
 Detsamma gäller att föreställa sig framtiden.
 
 <!-- S38 -->
-Samma skillnad syns när det gäller rädsla.
+Samma lucka syns när det gäller rädsla.
 I ett experiment satt människor i ett mörkt rum
 och läste skrämmande berättelser,
 medan sensorer på huden
 registrerade kroppens reaktion.
 
 <!-- S39 -->
-Hos de flesta läsare blev reaktionen starkare
+Hos de flesta läsare steg reaktionen
 medan de läste.
 Hos personer med afantasi
 ändrades den knappt.
@@ -265,14 +265,14 @@ som skrämmande ord
 kan skapa i huvudet.
 
 <!-- S41 -->
-Så vad innebär det egentligen att föreställa sig något?
+Så vad är egentligen att föreställa sig?
 Vi brukar tänka på det som en duk
 inuti huvudet,
 där en bild projiceras.
 
 <!-- S42 -->
 Afantasi tyder på att det är något annat.
-Hjärnan kan hålla reda på ett äpple:
+Hjärnan kan ha ett äpple i tankarna:
 dess färg, dess form,
 var det ligger på bordet,
 och använda allt det för att tänka,
@@ -300,6 +300,6 @@ kan höra skillnaden.
 Om något så stort kan gömma sig
 i vanliga samtal,
 har jag en fråga till dig.
-Vad mer upplever vi kanske olika
+Vad mer kanske vi upplever olika
 utan att någonsin inse det?
 Skriv gärna i kommentarerna.

@@ -10,7 +10,7 @@ yang ternyata sulit sekali dijelaskan.
 
 <!-- S03 -->
 November ini, sebuah studi baru
-memberi nama pada salah satu calon pelakunya.
+memberi nama pada satu kemungkinan pelaku.
 Sebuah planet
 bermassa satu sampai dua kali massa Bumi.
 
@@ -47,14 +47,14 @@ Begitu juga ribuan benda yang lebih kecil.
 <!-- S09 -->
 Kebanyakan berperilaku baik.
 Gravitasi Neptunus menggiring mereka,
-menyenggol mereka,
+mendorong mereka,
 dan kadang melemparkan mereka jauh-jauh.
 
 <!-- S10 -->
 Tapi ada yang tidak cocok.
 Beberapa melintas jauh di atas
 bidang planet-planet.
-Ada yang orbitnya begitu miring
+Ada yang miring begitu curam
 sampai-sampai mengorbit terbalik.
 
 <!-- S11 -->
@@ -78,12 +78,12 @@ Sedna tidak sendirian.
 Studi ini menghitung 11
 objek ekstrem seperti itu,
 dan 6 di antaranya, seperti Sedna,
-tak pernah cukup dekat untuk banyak terpengaruh Neptunus.
+tidak pernah cukup dekat dengan Neptunus untuk terpengaruh.
 
 <!-- S15 -->
 Dalam model kita,
-Neptunus saja tidak bisa membawa mereka ke sana.
-Jadi, apa yang membawa mereka ke sana?
+Neptunus saja tidak bisa menaruh mereka di sana.
+Jadi, apa yang menaruh mereka di sana?
 
 <!-- S16 -->
 Kadang kamu menemukan sesuatu
@@ -97,7 +97,7 @@ dari posisi yang seharusnya menurut perhitungan.
 
 <!-- S18 -->
 Di Prancis, Urbain Le Verrier menghitung
-di mana sebuah planet yang belum terlihat harus berada
+di mana sebuah planet tak terlihat harus berada
 untuk menarik Uranus keluar jalur.
 
 <!-- S19 -->
@@ -111,15 +111,15 @@ Sebuah planet ditemukan dengan pena dan kertas.
 Salah satu kemenangan besar gravitasi.
 
 <!-- S21 -->
-Prinsip di balik Planet X2 sama,
-hanya saja makan waktu jauh lebih lama.
+Gagasan di balik Planet X2 sama,
+hanya jauh lebih lambat.
 Planet yang jauh tidak perlu
-mengacaukan benda-benda lain dalam sekali berpapasan.
+melempar benda dalam sekali berpapasan.
 
 <!-- S22 -->
 Lintasan demi lintasan, selama miliaran tahun,
 tarikannya bisa mengangkat orbit menjauh dari Neptunus,
-atau membuatnya sangat miring.
+atau memiringkannya dengan curam.
 
 <!-- S23 -->
 Dan kalau banyak orbit aneh
@@ -135,20 +135,20 @@ mencari apa yang ia sebut Planet X.
 
 <!-- S25 -->
 Ia mengira Uranus masih ditarik
-oleh sesuatu yang belum pernah terlihat.
+oleh sesuatu yang tak terlihat.
 Pada 1930, di observatoriumnya,
 Clyde Tombaugh menemukan Pluto.
 
 <!-- S26 -->
 Tapi Pluto terlalu kecil
 untuk menarik apa pun.
-Planet yang posisinya dihitung Lowell
+Planet yang dihitung Lowell
 tak pernah ditemukan.
 
 <!-- S27 -->
 Tersangka paling terkenal muncul pada 2016.
 Konstantin Batygin dan Mike Brown
-mengusulkan keberadaan Planet Kesembilan.
+mengusulkan Planet Kesembilan.
 
 <!-- S28 -->
 Sebuah super-Bumi,
@@ -168,8 +168,8 @@ memeriksa Dark Energy Survey
 dan tidak menemukan tanda yang jelas.
 
 <!-- S31 -->
-Kesejajaran itu mungkin hanya efek
-dari bagian langit yang kebetulan diamati teleskop.
+Kesejajaran itu mungkin hanya akibat
+ke mana teleskop kebetulan diarahkan.
 Planet Kesembilan belum dikesampingkan.
 Tapi petunjuk utamanya melemah.
 
@@ -180,7 +180,7 @@ Dan Planet X2 dirancang
 untuk menjelaskan hal lain.
 
 <!-- S33 -->
-Planet itu diperkirakan lebih kecil,
+Ukurannya lebih kecil,
 antara satu dan dua kali massa Bumi.
 Di titik terdekatnya,
 sekitar 200 kali
@@ -225,11 +225,11 @@ yang tak pernah didekati Neptunus.
 
 <!-- S41 -->
 Berikutnya, planet kecil yang terbentuk
-di antara para raksasa lalu terlempar ke bagian luar.
+di antara para raksasa lalu terlempar keluar.
 Mereka tidak bertahan.
 
 <!-- S42 -->
-Kebanyakan terlempar dari Tata Surya atau hancur
+Kebanyakan terlempar keluar atau hancur
 dalam beberapa puluh juta tahun,
 jauh sebelum sempat membentuk apa pun.
 
@@ -240,8 +240,8 @@ selama 4,5 miliar tahun penuh.
 <!-- S44 -->
 Dan kali ini, benda-benda es itu
 mulai mirip yang asli.
-Orbit-orbit terangkat menjauhi Neptunus.
-Orbit-orbit menjadi sangat miring.
+Orbit yang terangkat menjauh dari Neptunus.
+Orbit yang miring curam.
 
 <!-- S45 -->
 Versi terbaiknya menghasilkan orbit seperti
@@ -259,28 +259,28 @@ kenapa belum ada yang memotretnya?
 
 <!-- S48 -->
 Karena cahaya Matahari cepat meredup.
-Pada jarak 200 kali lebih jauh daripada Bumi,
+Pada 200 kali jarak Bumi,
 Matahari 40.000 kali
 lebih redup daripada di sini.
 
 <!-- S49 -->
 Dan sedikit cahaya yang dipantulkan planet itu
-harus menempuh jarak sejauh itu untuk kembali.
+harus menempuh seluruh perjalanan pulang.
 Gandakan jaraknya,
 dan sebuah planet tampak 16 kali lebih redup.
 
 <!-- S50 -->
-Taruh Neptunus di posisi perkiraan Planet X2,
+Taruh Neptunus di tempat Planet X2 berada,
 dan ia akan tampak 2.000 kali lebih redup.
 Padahal Planet X2
-diperkirakan jauh lebih kecil daripada Neptunus.
+jauh lebih kecil daripada Neptunus.
 
 <!-- S51 -->
 Tak ada yang tahu di mana ia berada di orbitnya.
 Ia bisa berada hampir di mana saja di langit.
 Jadi kamu tidak mencari di satu titik.
 Kamu menyisir area yang sangat luas
-untuk mencari satu titik redup yang bergerak sangat lambat.
+untuk satu titik redup yang bergerak sangat lambat.
 
 <!-- S52 -->
 Dan ada alasan untuk berhati-hati.
@@ -289,7 +289,7 @@ Simulasi bukanlah pengamatan.
 <!-- S53 -->
 Studi ini menunjukkan bahwa planet seperti ini
 bisa membentuk orbit yang kita lihat.
-Bukan berarti ia memang membentuknya.
+Bukan bahwa ia memang melakukannya.
 
 <!-- S54 -->
 Dan modelnya tidak sempurna.
@@ -305,24 +305,24 @@ jadi kecocokan itu saja tidak membuktikan apa-apa.
 <!-- S56 -->
 Dan kita tidak melihat Tata Surya bagian luar secara merata.
 Kita menemukan yang cukup terang,
-dan yang ada di tempat yang pernah diamati teleskop kita.
+dan yang berada di tempat teleskop kita pernah memandang.
 
 <!-- S57 -->
 Sebelas orbit aneh bisa jadi sebuah pola.
-Atau sebagian hanya cerminan cara kita mencari.
+Atau sebagian hanyalah gambaran dari pencarian kita sendiri.
 
 <!-- S58 -->
-Dan ada juga peringatan dari masa lalu.
+Dan ada peringatan yang lebih tua.
 Setelah Neptunus,
 Le Verrier mencoba trik yang sama lagi.
 
 <!-- S59 -->
 Orbit Merkurius perlahan berputar,
-sedikit terlalu cepat jika hanya karena gravitasi planet.
+sedikit lebih cepat daripada yang bisa dijelaskan planet-planet.
 
 <!-- S60 -->
-Maka pada 1859, ia mengusulkan keberadaan
-planet lain yang belum pernah terlihat,
+Maka pada 1859, ia mengusulkan
+planet tak terlihat lainnya,
 lebih dekat ke Matahari daripada Merkurius.
 Planet itu bahkan diberi nama.
 Vulkan.
@@ -346,7 +346,7 @@ dan kita mengisinya dengan sebuah planet.
 Astronom yang sama.
 Metode yang sama.
 Sekali, planet baru.
-Sekali, planet yang keberadaannya kita butuhkan.
+Kali lain, planet yang harus ada karena kita membutuhkannya.
 
 <!-- S65 -->
 Jadi, yang mana Planet X2?
@@ -369,8 +369,8 @@ Rubin bahkan mungkin menangkap planetnya sendiri.
 
 <!-- S69 -->
 Atau sidik jari itu tidak ada,
-dan Planet X2 akan bernasib sama dengan Vulkan.
-Apa pun hasilnya, kita jadi tahu sesuatu.
+dan Planet X2 akan menyusul Vulkan.
+Apa pun hasilnya, kita belajar sesuatu.
 
 <!-- S70 -->
 Karena bagian paling aneh bukanlah planetnya.
@@ -383,6 +383,6 @@ atau satu lagi.
 Jadi, ini pertanyaan untukmu.
 Kalau Rubin mencari selama 10 tahun
 dan tidak menemukan apa-apa,
-apakah kamu akan menganggap Planet X2 sudah tamat,
-atau cuma lebih pandai bersembunyi?
+apakah kamu akan menyebut Planet X2 mati,
+atau cuma bersembunyi lebih baik?
 Tulis di kolom komentar.

@@ -6,7 +6,7 @@ než sluneční světlo na Zemi.
 
 <!-- S02 -->
 Na horní hranici jeho mraků
-je teplota pod
+klesá teplota pod
 minus dvě stě stupňů Celsia.
 Studený, šerý, vzdálený svět.
 
@@ -28,7 +28,7 @@ pochází ze Slunce.
 Kde ji tedy bere Neptun?
 
 <!-- S06 -->
-První vodítko přišlo v roce 1989
+První vodítko přišlo v roce 1989,
 od sondy,
 která byla na cestě dvanáct let.
 
@@ -95,13 +95,13 @@ Podle těchto hodin trvá den na Neptunu
 něco přes šestnáct hodin.
 Ne každý vědec těm hodinám věří
 a delší den by znamenal pomalejší větry.
-Když ale počítali se šestnáctihodinovým dnem,
+Ale se šestnáctihodinovým dnem
 narazili vědci na něco zvláštního.
 
 <!-- S19 -->
 Podél rovníku se mraky
 neotáčejí spolu s planetou.
-Ženou se opačným směrem
+Unášejí se pozpátku,
 rychlostí stovek metrů za sekundu.
 
 <!-- S20 -->
@@ -112,7 +112,7 @@ po Velké tmavé skvrně nebylo ani stopy.
 
 <!-- S21 -->
 Vzduch na Neptunu tedy proudí rychle
-a během pár let se tam všechno změní.
+a během pár let se mění.
 Teď se ale vraťme k energii.
 
 <!-- S22 -->
@@ -136,8 +136,8 @@ víc než čtyřikrát rychlejší
 než nejrychlejší tryskové proudění na Zemi.
 
 <!-- S26 -->
-Ani u ostatních obřích planet
-vysvětlení teplem nesedí.
+Ani ostatní obří planety
+do vysvětlení teplem nezapadají.
 
 <!-- S27 -->
 Jupiter vydává zhruba dvacetkrát
@@ -161,7 +161,7 @@ A planeta nepotřebuje moc vlastního tepla,
 aby měla velmi silné větry.
 
 <!-- S31 -->
-Samotné vnitřní teplo to tedy nevysvětlí.
+Vnitřní teplo tedy nemůže být celá odpověď.
 Možná jsme se celou dobu ptali špatně.
 
 <!-- S32 -->
@@ -197,8 +197,8 @@ u země,
 kde se proudící vzduch potkává s povrchem.
 
 <!-- S38 -->
-Vítr na Zemi má silný pohon
-a silné brzdy.
+Vítr na Zemi je silně poháněný
+a silně brzděný.
 Neustále.
 
 <!-- S39 -->
@@ -216,8 +216,8 @@ zřejmě nesahají moc hluboko.
 
 <!-- S42 -->
 V roce 2013 se tým vědců
-podíval na jemné detaily
-Neptunova gravitačního pole.
+podíval na drobné detaily
+Neptunovy gravitace.
 
 <!-- S43 -->
 Kdyby větry sahaly hluboko do planety,
@@ -238,8 +238,8 @@ kolem obrovské planety.
 
 <!-- S46 -->
 Může tu hrát roli ještě jedna věc.
-Na Zemi sluneční světlo rozproudí vzduch,
-vznikají poryvy a víry
+Na Zemi sluneční světlo rozvíří vzduch
+do poryvů a vírů
 a tahle turbulence může pomáhat rozptýlit
 energii proudícího vzduchu.
 
@@ -276,13 +276,13 @@ A existují i jiná vysvětlení.
 <!-- S53 -->
 V některých počítačových modelech
 teplo z hloubky nutí plyn stoupat
-a rotace planety z toho pohybu dělá
-široké pásy větru.
+a rotace planety ten pohyb stáčí
+do širokých pásů větru.
 Jenže aby fungovaly, potřebují ty modely
 mnohem víc tepla, než Neptun vydává.
 
 <!-- S54 -->
-Jiní vědci poukazují na vodní páru
+Jiní vědci poukazují na vodu
 a další plyny, které kondenzací tvoří mraky
 a uvolňují teplo vysoko v atmosféře.
 

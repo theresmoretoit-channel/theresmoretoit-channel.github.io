@@ -32,7 +32,7 @@ Tak co se s nimi stalo?
 Výzkumníci měli odpověď.
 Studie zveřejněná v roce 1969
 testovala tyhle děti
-v pátém roce školní docházky.
+v jejich pátém školním roce.
 V testech čtení s porozuměním
 a obecné angličtiny
 byly děti, které začínaly
@@ -41,7 +41,7 @@ pořád napřed.
 
 <!-- S08 -->
 Tohle zjistila studie.
-Jenže ty děti si to pamatují jinak.
+Jenže tak si to oni nepamatují.
 
 <!-- S09 -->
 Zeptej se lidí, kteří tím prošli,
@@ -62,7 +62,7 @@ a k jejich zápisu
 jen 26 písmen.
 
 <!-- S12 -->
-Písmena se tedy mezi hlásky rozdělí,
+Písmena se tedy o hlásky dělí,
 a moc spravedlivě to nedopadá.
 Though. Through. Tough. Cough.
 Na konci stejná čtyři písmena
@@ -80,10 +80,10 @@ První přišel shora.
 V roce 1906 vydala skupina v New Yorku,
 placená Andrewem Carnegiem,
 seznam 300 slov,
-u kterých chtěla jednodušší pravopis.
+která chtěla psát jednodušeji.
 
 <!-- S15 -->
-V srpnu téhož roku nařídil prezident
+Ten srpen nařídil prezident
 Spojených států
 Theodore Roosevelt
 vládním tiskárnám,
@@ -93,8 +93,8 @@ aby je používaly.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Abychom byli spravedliví, zhruba půlka slov ze seznamu
-se už v Americe běžně tak psala.
+Abychom byli spravedliví, zhruba půlka seznamu
+už byla běžným americkým pravopisem.
 Color. Center. Labor.
 Jenže druhá půlka ne,
 a noviny si to užívaly.
@@ -108,8 +108,8 @@ může jich změnit i 30 000.
 
 <!-- S19 -->
 Sněmovna odhlasovala poměrem 142 : 25,
-že nebude platit za tisk,
-který se neřídí uznávanými slovníky.
+že nebude platit tisky,
+které se neřídí uznávanými slovníky.
 Druhý den přijala usnesení,
 které tiskárny vyzvalo, ať se jich drží.
 
@@ -235,7 +235,7 @@ před „přídavnými písmeny pana Pitmana“.
 Myslel tím dědečka.
 
 <!-- S39 -->
-A když správce Shawovy pozůstalosti
+A když správce Shawova dědictví
 potřeboval poradit s výběrem
 Shawovy nové abecedy,
 jedním z lidí, na které se obrátil,
@@ -252,8 +252,8 @@ A jednu pro celou generaci dětí.
 Ta dětská se rychle šířila.
 V roce 1966 ji používala
 každá jedenáctá škola pro nejmenší,
-v obvodech 140
-místních školských úřadů.
+ve 140
+místních školských úřadech.
 
 <!-- S42 -->
 Nezávislý posudek,
@@ -273,7 +273,7 @@ Kde se to tedy pokazilo?
 
 <!-- S45 -->
 Odpověď je v přechodu.
-Neproběhl pro všechny v jeden den
+Nestal se jednoho dne
 ani v jednom věku.
 Každé dítě přešlo,
 až když ho učitel uznal za připravené,
@@ -306,7 +306,7 @@ v nové abecedě vůbec žádné knihy.
 
 <!-- S50 -->
 Děti přišly
-a dostaly knihy v běžném pravopisu,
+a dostaly do ruky běžný pravopis,
 „ať už přechod
 zvládly, nebo ne“.
 
@@ -318,10 +318,10 @@ Děti se naučily číst dřív,
 přechod nezvládly“.
 
 <!-- S52 -->
-A zmatek mohl vzniknout
+A zmatek mohl běžet
 i opačně.
 Jedno dítě se přestěhovalo z Londýna
-a nastoupilo do školy v Newcastlu,
+do školy v Newcastlu,
 která povolovala jen novou abecedu,
 a řeklo rodičům,
 že lidi na severu
@@ -329,7 +329,7 @@ píšou jiným jazykem.
 
 <!-- S53 -->
 Nikdo tu abecedu nikdy nezakázal.
-Prostě postupně zmizela.
+Prostě vybledla.
 Dvě sady knih stály víc.
 Rodiče měli doma ty obyčejné.
 A spousta učitelů ji nikdy neměla ráda.
@@ -338,7 +338,7 @@ A spousta učitelů ji nikdy neměla ráda.
 Ještě v roce 1973 ji pořád používala
 zhruba každá desátá škola pro nejmenší.
 V roce 1980 už i vláda
-mohla jen hádat, že se používá míň.
+mohla jen hádat, že ubyla.
 
 <!-- S55 -->
 V roce 1981 se kdosi ve Sněmovně lordů
@@ -354,7 +354,7 @@ Výzkum, nebo vzpomínky?
 
 <!-- S57 -->
 Výzkum nenašel
-žádný jasný důkaz, že by škodila.
+žádný jasný doklad o škodě.
 V některých studiích děti zůstaly napřed,
 v jiných je ostatní dohnali
 asi po třech letech.
@@ -366,14 +366,14 @@ v pozdějším věku“.
 <!-- S58 -->
 Jenže „pozdější věk“ znamenal devět nebo deset let.
 Nejdelší britská studie skončila
-v pátém roce školní docházky.
+v pátém školním roce.
 Vedli ji lidé,
 kteří té abecedě věřili,
-a do konce studie řada dětí
+a do konce řada dětí
 ze vzorku vypadla.
 
 <!-- S59 -->
-Ani vzpomínky nejsou bez potíží.
+Vzpomínky mají taky své potíže.
 Ozývají se spíš ti,
 kdo s tím
 měli problémy.
@@ -393,8 +393,8 @@ statisíce dětí
 číst v jiné abecedě.
 
 <!-- S62 -->
-Výzkumníci měřili,
-jak si děti vedly na prvním stupni.
+Výzkumníci změřili,
+co se dělo na prvním stupni.
 
 <!-- S63 -->
 Pak děti vyrostly.

@@ -34,7 +34,7 @@ Mitä tapahtui lapsille, joille opetettiin eri aakkoset?
 ```
 
 ```
-Vuonna 1961 koulut Englannissa alkoivat opettaa viisivuotiaita lukemaan uusilla aakkosilla: 44 merkkiä, yksi jokaiselle äänteelle, ja osassa niistä kaksi tuttua kirjainta oli yhdistetty yhdeksi. Satoja tuhansia brittilapsia, ehkä miljoona, oppi lukemaan näin, ja sitten heidän piti siirtyä niihin aakkosiin, joita kaikki muut käyttävät. Tutkimusten mukaan heillä meni hyvin. Moni heistä sanoo, että juuri siksi he eivät vieläkään osaa kirjoittaa oikein. Mitä heille siis oikeasti tapahtui?
+Vuonna 1961 koulut Englannissa alkoivat opettaa viisivuotiaita lukemaan uusilla aakkosilla: 44 merkkiä, yksi jokaiselle äänteelle, ja osa niistä oli kaksi tuttua kirjainta yhdeksi liitettyinä. Satoja tuhansia brittilapsia, ehkä miljoona, oppi lukemaan näin, ja sitten heidän piti siirtyä niihin aakkosiin, joita kaikki muut käyttävät. Tutkimusten mukaan heillä meni hyvin. Moni heistä sanoo, että juuri siksi he eivät vieläkään osaa kirjoittaa oikein. Mitä heille siis oikeasti tapahtui?
 
 Video kertoo, miksi englannin oikeinkirjoitusta on niin vaikea korjata, miten presidentti Theodore Roosevelt yritti vuonna 1906 yksinkertaistaa 300 sanaa ja miksi hän luovutti, miten George Bernard Shaw testamenttasi omaisuutensa upouusille aakkosille, mikä sukunimi yhdistää kaikki kolme tarinaa ja mitä oikeasti tapahtui, kun lasten piti vaihtaa aakkosia.
 
@@ -52,9 +52,9 @@ LUVUT
 02:56 Shaw'n aakkoset
 04:02 Aakkoset aloittelijoille
 05:01 Yksi sukunimi
-05:49 Kuinka laajalle aakkosten käyttö levisi
+05:49 Kuinka laajalle se levisi
 06:17 Siirtymä
-07:36 Miten aakkosten käyttö hiipui
+07:36 Miten se hiipui
 08:11 Tutkimus vai muistot?
 09:09 Lapset kasvavat aikuisiksi
 
@@ -130,7 +130,7 @@ BAB
 05:01 Satu nama keluarga
 05:49 Seberapa luas penyebarannya
 06:17 Peralihan
-07:36 Bagaimana alfabet itu makin jarang dipakai
+07:36 Bagaimana alfabet itu memudar
 08:11 Penelitian atau ingatan?
 09:09 Tumbuh dewasa
 
@@ -168,7 +168,7 @@ CAPITOLI
 05:01 Un solo cognome
 05:49 Quanto si è diffuso
 06:17 Il passaggio
-07:36 Come è sparito poco a poco
+07:36 Come è sparito
 08:11 La ricerca o i ricordi?
 09:09 Diventati grandi
 
@@ -188,7 +188,7 @@ Was wurde aus den Kindern, die ein anderes Alphabet lernten?
 ```
 1961 begannen Schulen in England, Fünfjährigen das Lesen in einem neuen Alphabet beizubringen: 44 Zeichen, eines für jeden Laut, manche davon zwei vertraute Buchstaben, zu einem verbunden. Hunderttausende britische Kinder, vielleicht eine Million, haben so lesen gelernt und mussten dann auf das Alphabet umsteigen, das alle anderen benutzen. Laut der Forschung kamen sie gut zurecht. Viele von ihnen sagen, dass sie deshalb bis heute die Rechtschreibung nicht beherrschen. Was ist also wirklich aus ihnen geworden?
 
-Das Video zeigt, warum die englische Rechtschreibung so schwer zu reformieren ist, wie Präsident Theodore Roosevelt 1906 versuchte, 300 Wörter zu vereinfachen, und warum er aufgab, wie George Bernard Shaw sein Vermögen einem brandneuen Alphabet vermachte, welcher Familienname alle drei Geschichten verbindet und was wirklich geschah, als die Kinder wechseln mussten.
+Das Video zeigt, warum die englische Rechtschreibung so schwer zu reparieren ist, wie Präsident Theodore Roosevelt 1906 versuchte, 300 Wörter zu vereinfachen, und warum er aufgab, wie George Bernard Shaw sein Vermögen einem brandneuen Alphabet vermachte, welcher Familienname alle drei Geschichten verbindet und was wirklich geschah, als die Kinder wechseln mussten.
 
 Quellen: Congressional Record, House of Representatives, 12.–13. Dezember 1906; Androcles and the Lion, Shaw Alphabet Edition (1962); Hansard, 1957–1981; J. Downing, The i.t.a. Reading Experiment, The Reading Teacher (1964); J. Downing und W. Latham, British Journal of Educational Psychology (1969); V. Southgate, An Independent Evaluation of i.t.a. (1970); A Language for Life, der Bullock-Report (HMSO, 1975); University of Bath, Pitman Collection; BBC News (2001).
 
@@ -206,7 +206,7 @@ KAPITEL
 05:01 Ein Familienname
 05:49 Wie weit es sich verbreitete
 06:17 Der Wechsel
-07:36 Wie es allmählich verschwand
+07:36 Wie es verblasste
 08:11 Forschung oder Erinnerungen?
 09:09 Erwachsen werden
 
@@ -396,7 +396,7 @@ CHƯƠNG
 05:01 Cùng một họ
 05:49 Lan rộng đến đâu
 06:17 Bước chuyển đổi
-07:36 Dần ít được dùng đến
+07:36 Dần phai nhạt
 08:11 Nghiên cứu hay ký ức?
 09:09 Lớn lên
 
@@ -416,7 +416,7 @@ Co se stalo s dětmi, které se učily jinou abecedu?
 ```
 V roce 1961 začaly školy v Anglii učit pětileté děti číst v nové abecedě: 44 znaků, pro každou hlásku jeden, a některé z nich byly dvě známá písmena spojená v jedno. Takhle se naučily číst statisíce britských dětí, možná milion, a pak musely přejít na abecedu, kterou používají všichni ostatní. Podle výzkumu se jim dařilo dobře. Mnozí z nich říkají, že kvůli tomu dodnes neumějí pravopis. Co se s nimi tedy doopravdy stalo?
 
-Video ukazuje, proč je tak těžké reformovat anglický pravopis, jak se prezident Theodore Roosevelt v roce 1906 pokusil zjednodušit 300 slov a proč to vzdal, jak George Bernard Shaw odkázal své jmění úplně nové abecedě, které příjmení spojuje všechny tři příběhy a co se doopravdy dělo, když děti musely přejít na běžnou abecedu.
+Video ukazuje, proč se anglický pravopis tak špatně opravuje, jak se prezident Theodore Roosevelt v roce 1906 pokusil zjednodušit 300 slov a proč to vzdal, jak George Bernard Shaw odkázal své jmění úplně nové abecedě, které příjmení spojuje všechny tři příběhy a co se doopravdy dělo, když děti musely přejít.
 
 Zdroje: Congressional Record, House of Representatives, 12.–13. prosince 1906; Androcles and the Lion, Shaw Alphabet Edition (1962); Hansard, 1957–1981; J. Downing, The i.t.a. Reading Experiment, The Reading Teacher (1964); J. Downing a W. Latham, British Journal of Educational Psychology (1969); V. Southgate, An Independent Evaluation of i.t.a. (1970); A Language for Life, Bullockova zpráva (HMSO, 1975); University of Bath, Pitman Collection; BBC News (2001).
 
@@ -434,7 +434,7 @@ KAPITOLY
 05:01 Jedno příjmení
 05:49 Jak daleko se rozšířila
 06:17 Přechod
-07:36 Jak postupně zmizela
+07:36 Jak vybledla
 08:11 Výzkum, nebo vzpomínky?
 09:09 Když vyrostly
 
@@ -510,7 +510,7 @@ KAPITEL
 05:01 Ett efternamn
 05:49 Hur långt det spred sig
 06:17 Bytet
-07:36 Hur det sakta försvann
+07:36 Hur det bleknade bort
 08:11 Forskningen eller minnena?
 09:09 Att växa upp
 

@@ -5,7 +5,7 @@ Une rouge, sur une table de cuisine.
 
 <!-- S02 -->
 La plupart des gens voient une sorte d'image.
-Peut-être pâle, mais il y a une forme
+Peut-être floue, mais il y a une forme
 et une couleur.
 
 <!-- S03 -->
@@ -23,15 +23,15 @@ Les autres voyaient vraiment les moutons.
 
 <!-- S05 -->
 Aujourd'hui, ça a un nom : l'aphantasie.
-De 1 personne sur 100
-à 1 sur 25
-n'ont qu'une image faible ou aucune dans la tête.
+Entre 1 personne sur 100
+et 1 sur 25
+n'a que peu ou pas d'image dans la tête.
 
 <!-- S06 -->
 En 1880, Francis Galton a demandé
 à 100 hommes d'imaginer
 la table où ils avaient pris leur petit-déjeuner ce matin-là.
-Certains ont dit que l'image était aussi lumineuse
+Certains ont dit que l'image était aussi vive
 que la réalité.
 
 <!-- S07 -->
@@ -41,7 +41,7 @@ ils pouvaient décrire ce qu'ils avaient vu
 avec des détails très vivants.
 
 <!-- S08 -->
-Alors, qui décrivait correctement son propre esprit ?
+Alors, qui avait raison sur son propre esprit ?
 Pendant longtemps, la seule preuve
 venait de ce que les gens disaient.
 Puis des chercheurs ont trouvé des moyens
@@ -64,24 +64,24 @@ et elles s'ouvrent.
 C'est une réaction automatique.
 Alors, en 2022, une équipe de Sydney
 s'en est servie comme d'un test
-qu'on ne peut pas réussir rien qu'en parlant.
+qu'on ne peut pas contourner avec des mots.
 
 <!-- S12 -->
 Les participants regardaient un écran uni
 et imaginaient des formes claires ou sombres.
 Chez la plupart d'entre eux,
-les pupilles réagissaient à l'image.
+les pupilles suivaient l'image.
 
 <!-- S13 -->
-Et plus une image leur paraissait vive,
-plus la taille des pupilles changeait.
+Et plus une image semblait vive,
+plus les pupilles bougeaient.
 Ce ne sont pas deux groupes.
-C'est un continuum.
+C'est une échelle.
 
 <!-- S14 -->
 À l'extrême, il y a des gens
 dont les images mentales sont presque aussi vives
-que ce qu'ils voient réellement.
+que la vraie vision.
 On appelle ça l'hyperphantasie,
 et elle serait peut-être plus courante
 que le fait de n'avoir aucune image.
@@ -89,20 +89,20 @@ que le fait de n'avoir aucune image.
 <!-- S15 -->
 À l'autre bout,
 chez les personnes aphantasiques,
-imaginer clair ou sombre ne changeait presque rien.
-La taille de leurs pupilles variait à peine.
+clair ou sombre ne faisait presque aucune différence.
+Leurs pupilles bougeaient à peine.
 
 <!-- S16 -->
 Leurs yeux fonctionnaient parfaitement.
-Quand on leur montrait une vraie lumière,
-leurs pupilles rétrécissaient comme celles de tout le monde.
-Quand on leur donnait une tâche plus difficile,
-leurs pupilles se dilataient sous l'effort.
+Montre-leur une vraie lumière,
+et leurs pupilles rétrécissaient comme celles de tout le monde.
+Donne-leur une tâche plus difficile,
+et leurs pupilles se dilataient sous l'effort.
 
 <!-- S17 -->
-Elles faisaient donc bien un effort.
-À la lumière qu'elles imaginaient, en revanche,
-leurs pupilles réagissaient à peine.
+Donc, ils essayaient bien.
+La réaction à la lumière imaginée
+se manifestait à peine.
 Ainsi, « je ne vois rien »
 avait laissé une trace mesurable
 ailleurs que dans les mots.
@@ -110,20 +110,20 @@ ailleurs que dans les mots.
 <!-- S18 -->
 Ce n'était pas le seul test.
 Quelques années plus tôt,
-une autre équipe avait essayé
+une autre expérience avait tenté
 une astuce avec les deux yeux.
 
 <!-- S19 -->
 Montre des rayures vertes à un œil
 et des rayures rouges à l'autre,
 et le cerveau n'arrive pas à les fusionner.
-Il alterne entre les deux images.
+Il bascule de l'une à l'autre.
 
 <!-- S20 -->
 Si tu imagines d'abord des rayures vertes,
 tu as plus de chances de voir du vert
-quand l'alternance commence.
-L'image que tu imagines
+quand la bascule commence.
+L'image imaginée
 donne une longueur d'avance à la vraie.
 
 <!-- S21 -->
@@ -148,7 +148,7 @@ Assez pour qu'un ordinateur puisse dire
 quel motif elles essayaient d'imaginer.
 
 <!-- S25 -->
-Mais ce n'était pas comme quand on voit.
+Mais ça ne ressemblait pas à de la vision.
 Chez les autres,
 imaginer un motif et le regarder
 laissent des traces semblables dans cette zone.
@@ -158,7 +158,7 @@ les traces étaient différentes.
 <!-- S26 -->
 Le cerveau faisait quelque chose
 avec l'idée de ce motif.
-Mais pas ce qui en fait une image.
+Mais pas ce qui devient une image.
 Et ce quelque chose,
 personne ne sait encore ce que c'est.
 
@@ -182,17 +182,17 @@ qu'une image que tu peux voir.
 Et voici ce qui surprend le plus.
 Les gens sans œil intérieur
 arrivent quand même à faire des choses
-dont on penserait qu'elles en exigent un.
+qui semblent en exiger un.
 
 <!-- S30 -->
 L'homme à l'origine de la recherche moderne,
 appelé MX dans les publications,
-a soudain perdu l'imagerie mentale à la soixantaine,
+a soudain perdu ses images mentales après 60 ans,
 à la suite d'une intervention cardiaque.
 
 <!-- S31 -->
 Il arrivait quand même à résoudre des problèmes
-qui étaient censés exiger des images mentales,
+qui étaient censés les exiger,
 comme dire si deux formes faites de blocs
 étaient le même objet, simplement tourné.
 
@@ -232,15 +232,15 @@ ce que ça faisait d'être là.
 <!-- S36 -->
 Chez la plupart des gens, les deux vont ensemble.
 Chez beaucoup de personnes aphantasiques,
-les deux semblent se dissocier.
+elles semblent se séparer.
 Elles savent ce qui s'est passé dans leur vie.
 Mais se souvenir ressemble plus
 à connaître des faits qu'à revivre les choses.
 
 <!-- S37 -->
 Des enquêtes suggèrent que leurs souvenirs
-sont moins détaillés
-et qu'elles ont moins l'impression d'y être.
+comportent moins de détails
+et moins l'impression d'y être.
 C'est pareil pour imaginer l'avenir.
 
 <!-- S38 -->
@@ -251,7 +251,7 @@ pendant que des capteurs sur leur peau
 mesuraient la réaction de leur corps.
 
 <!-- S39 -->
-Chez la plupart des lecteurs, cette réaction s'intensifiait
+Chez la plupart des lecteurs, cette réaction montait
 pendant qu'ils lisaient.
 Chez les personnes aphantasiques,
 elle changeait à peine.
@@ -272,7 +272,7 @@ sur lequel on projette une image.
 
 <!-- S42 -->
 L'aphantasie suggère que c'est autre chose.
-Le cerveau peut garder une pomme en mémoire :
+Le cerveau peut garder en tête une pomme :
 sa couleur, sa forme,
 sa place sur la table,
 et se servir de tout ça pour penser,
@@ -280,10 +280,10 @@ se souvenir et résoudre des problèmes...
 sans jamais te montrer d'image.
 
 <!-- S43 -->
-Pour ceux qui peuvent en voir une,
+Pour ceux qui peuvent la voir,
 l'image est réelle.
 Mais elle n'est peut-être que l'affichage,
-pas le mécanisme
+pas la machinerie
 qui rend la pensée possible.
 
 <!-- S44 -->
@@ -300,6 +300,6 @@ n'entend la différence.
 Si quelque chose d'aussi important peut se cacher
 dans une conversation ordinaire,
 j'ai une question pour toi.
-Quoi d'autre pourrait-on vivre différemment
+Qu'est-ce qu'on vit peut-être d'une autre façon
 sans jamais s'en rendre compte ?
 Dis-le-moi dans les commentaires.

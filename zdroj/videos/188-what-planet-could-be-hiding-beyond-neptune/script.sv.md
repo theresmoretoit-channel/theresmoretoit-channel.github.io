@@ -10,7 +10,7 @@ som är förvånansvärt svåra att förklara.
 
 <!-- S03 -->
 I november satte en ny studie
-namn på en möjlig bov.
+namn på en möjlig skyldig.
 En planet
 med en till två gånger jordens massa.
 
@@ -46,15 +46,15 @@ Det gör också tusentals mindre kroppar.
 
 <!-- S09 -->
 De flesta sköter sig.
-Neptunus gravitation föser ihop dem,
-puttar lite på dem
+Neptunus gravitation fösar ihop dem,
+knuffar dem
 och slungar ibland bort dem.
 
 <!-- S10 -->
 Men några passar inte in.
 Några färdas högt över
 planeternas plan.
-Några har banor som lutar så brant
+Några lutar så brant
 att de till och med går baklänges i sin bana.
 
 <!-- S11 -->
@@ -75,7 +75,7 @@ längre från solen än vi.
 
 <!-- S14 -->
 Sedna är inte ensam.
-Den här studien tar upp 11
+Den här studien räknar 11
 sådana extrema objekt,
 och 6 av dem kommer, precis som Sedna,
 aldrig tillräckligt nära Neptunus för att det ska spela roll.
@@ -97,7 +97,7 @@ från den plats där beräkningarna sa att den borde vara.
 
 <!-- S18 -->
 I Frankrike räknade Urbain Le Verrier ut
-var en ännu osedd planet måste befinna sig
+var en osynlig planet måste befinna sig
 för att dra den ur kurs.
 
 <!-- S19 -->
@@ -112,7 +112,7 @@ En av gravitationens stora triumfer.
 
 <!-- S21 -->
 Idén bakom Planet X2 är densamma,
-bara att allt går mycket långsammare.
+bara mycket långsammare.
 En avlägsen planet behöver inte
 slunga runt saker vid ett enda möte.
 
@@ -134,7 +134,7 @@ I början av 1900-talet gav sig Percival Lowell
 ut för att leta efter det han kallade Planet X.
 
 <!-- S25 -->
-Han trodde att något ännu osett
+Han trodde att något osynligt
 fortfarande drog i Uranus.
 1930, vid hans observatorium,
 hittade Clyde Tombaugh Pluto.
@@ -142,13 +142,13 @@ hittade Clyde Tombaugh Pluto.
 <!-- S26 -->
 Men Pluto var alldeles för liten
 för att dra i någonting.
-Planeten vars position Lowell hade räknat fram
+Planeten som Lowell hade räknat fram
 hittades aldrig.
 
 <!-- S27 -->
-Den mest kända misstänkta dök upp 2016.
+Den mest kända misstänkta kom 2016.
 Konstantin Batygin och Mike Brown
-lade fram hypotesen om Planet Nio.
+föreslog Planet Nio.
 
 <!-- S28 -->
 En superjord,
@@ -156,7 +156,7 @@ kanske 5 till 10 gånger jordens massa,
 hundratals gånger längre ut än vi.
 
 <!-- S29 -->
-Ledtråden var banornas riktning.
+Dess ledtråd var att banorna låg i linje.
 Några av de mest avlägsna objekten
 verkade ha banor som pekade
 ungefär åt samma håll.
@@ -165,13 +165,13 @@ ungefär åt samma håll.
 Men andra astronomer undersökte saken.
 Ett team lett av Pedro Bernardinelli
 gick igenom Dark Energy Survey
-och hittade inga tydliga tecken på ett sådant mönster.
+och hittade inga tydliga tecken på den.
 
 <!-- S31 -->
 Mönstret kan bero på
 var teleskopen råkade titta.
 Planet Nio är inte utesluten.
-Men det främsta beviset för den blev svagare.
+Men dess främsta ledtråd blev svagare.
 
 <!-- S32 -->
 Samme Bernardinelli
@@ -189,7 +189,7 @@ längre från solen än jorden.
 <!-- S34 -->
 Som längst bort
 någonstans mellan 500 och 800.
-Neptunus ligger, som du vet, på 30.
+Neptunus, kom ihåg, ligger på 30.
 
 <!-- S35 -->
 Ett varv skulle ta
@@ -225,23 +225,23 @@ de som Neptunus aldrig kommer nära.
 
 <!-- S41 -->
 Sedan små planeter som bildades
-bland jättarna och slungades längre ut.
-De blev inte långlivade.
+bland jättarna och kastades utåt.
+De höll inte.
 
 <!-- S42 -->
-De flesta kastades ut ur solsystemet eller förstördes
+De flesta kastades ut eller förstördes
 inom några tiotals miljoner år,
 långt innan de hann forma något.
 
 <!-- S43 -->
 Sedan en planet som stannar långt ute
-under hela 4,5 miljarder år.
+under hela de 4,5 miljarderna åren.
 
 <!-- S44 -->
 Och den här gången började de isiga kropparna
 likna de verkliga.
-Banor lyftes bort från Neptunus.
-Banor lutades brant.
+Banor som lyfts bort från Neptunus.
+Banor som lutar brant.
 
 <!-- S45 -->
 De bästa versionerna gav banor som liknade banorna
@@ -259,7 +259,7 @@ varför har ingen fotograferat den?
 
 <!-- S48 -->
 För att solljuset avtar snabbt.
-På 200 gånger större avstånd än jordens
+På 200 gånger jordens avstånd
 är solen 40 000 gånger
 svagare än här.
 
@@ -280,7 +280,7 @@ Ingen vet var i sin bana den är.
 Den kan vara nästan var som helst på himlen.
 Så du söker inte på ett ställe.
 Du söker igenom enorma områden
-efter en ljussvag prick som rör sig mycket långsamt.
+efter en svag, mycket långsam prick.
 
 <!-- S52 -->
 Och det finns skäl att vara försiktig.
@@ -289,7 +289,7 @@ En simulering är ingen observation.
 <!-- S53 -->
 Studien visar att en sådan planet
 skulle kunna forma banorna vi ser.
-Inte att den faktiskt gör det.
+Inte att den gör det.
 
 <!-- S54 -->
 Och modellerna är inte perfekta.
@@ -303,26 +303,26 @@ stämmer med modellerna även utan planeten,
 så de överensstämmelserna bevisar ingenting på egen hand.
 
 <!-- S56 -->
-Och vi ser inte hela det yttre solsystemet lika bra.
+Och vi ser inte det yttre solsystemet jämnt.
 Vi hittar det som är tillräckligt ljust
 och det som ligger där våra teleskop har tittat.
 
 <!-- S57 -->
 Elva udda banor kan vara ett mönster.
-Eller delvis en spegling av hur och var vi har letat.
+Eller delvis en bild av vårt eget sökande.
 
 <!-- S58 -->
-Och det finns ett äldre varnande exempel.
+Och det finns en äldre varning.
 Efter Neptunus
 försökte Le Verrier samma knep igen.
 
 <!-- S59 -->
 Merkurius bana vred sig långsamt,
-lite snabbare än planeternas inverkan kunde förklara.
+lite snabbare än planeterna kunde förklara.
 
 <!-- S60 -->
-Så 1859 antog han att det fanns
-ännu en osedd planet,
+Så 1859 föreslog han
+ännu en osynlig planet,
 närmare solen än Merkurius.
 Den fick till och med ett namn.
 Vulkan.
@@ -346,7 +346,7 @@ och vi hade fyllt den med en planet.
 Samma astronom.
 Samma metod.
 En gång en ny planet.
-En gång en planet vars existens vi behövde.
+En gång en planet som måste finnas, för att vi behövde den.
 
 <!-- S65 -->
 Så vilken av dem är Planet X2?
@@ -360,7 +360,7 @@ med några nätters mellanrum.
 
 <!-- S67 -->
 Det kommer att fånga avlägsna objekt
-mycket ljussvagare än tidigare kartläggningar kunde upptäcka.
+mycket svagare än tidigare kartläggningar kunde se.
 
 <!-- S68 -->
 Om Planet X2 finns på riktigt,
@@ -370,7 +370,7 @@ Rubin kanske till och med fångar själva planeten.
 <!-- S69 -->
 Eller så finns fingeravtrycken inte där,
 och Planet X2 får göra Vulkan sällskap.
-Hur som helst får vi veta något.
+Hur som helst lär vi oss något.
 
 <!-- S70 -->
 För det märkligaste är inte planeten.
@@ -383,6 +383,6 @@ eller en till.
 Så här kommer en fråga till dig.
 Om Rubin letar i 10 år
 och inte hittar något,
-skulle du avskriva Planet X2,
-eller säga att den bara är bättre gömd?
+skulle du kalla Planet X2 död,
+eller bara bättre gömd?
 Skriv i kommentarerna.

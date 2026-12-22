@@ -31,7 +31,7 @@ e qui l'estratto si interrompe, a metà parola.
 A dire il vero, nemmeno il primo modello
 era granché.
 È minuscolo,
-e diceva cose sbagliate sulle chiese
+e sbagliava le chiese
 fin dall'inizio.
 
 <!-- S07 -->
@@ -58,7 +58,7 @@ ai bordi di una distribuzione
 "code".
 Con tutte quelle lepri,
 è una coincidenza.
-Ma è una bella coincidenza.
+Ma ben riuscita.
 
 <!-- S11 -->
 Per vedere quanto in fretta succede,
@@ -88,7 +88,7 @@ Ogni parola scomparsa
 era una parola rara.
 
 <!-- S15 -->
-E perché nessuno se ne accorgerebbe?
+Ed ecco perché nessuno se ne accorgerebbe.
 In un testo normale, le parole perse
 valgono in tutto solo il 2% circa
 di tutte le parole usate.
@@ -115,7 +115,7 @@ sempre meno verso i bordi.
 
 <!-- S19 -->
 Estrai 100 punti dalla curva.
-Calcola da quei punti una nuova curva.
+Calcola la curva che quei punti suggeriscono.
 Estrai 100 nuovi punti
 da quella curva.
 E poi ancora.
@@ -208,7 +208,7 @@ E i bordi spariscono per primi.
 <!-- S33 -->
 Ecco dunque il meccanismo.
 La vera domanda è
-se questo ciclo si stia verificando davvero.
+se questo ciclo stia succedendo davvero.
 
 <!-- S34 -->
 Le aziende di IA addestrano i loro modelli
@@ -239,7 +239,7 @@ potrebbe essere generato dall'IA entro il 2026.
 <!-- S38 -->
 Veniva da un rapporto del 2022
 di Europol, l'agenzia di polizia dell'UE.
-Quel numero si basava su una nota a piè di pagina
+La sua fonte era una nota a piè di pagina
 che rimandava a un libro.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ Il collasso completo in un unico picco
 è stato mostrato in modelli matematici più semplici.
 
 <!-- S42 -->
-Quindi il collasso del modello esiste davvero
+Quindi il collasso del modello è reale
 come meccanismo.
 Se stia succedendo
 all'IA che usi oggi
@@ -279,15 +279,15 @@ fanno l'esatto contrario.
 <!-- S44 -->
 Nel dicembre 2024,
 Microsoft ha rilasciato un modello chiamato Phi-4.
-Il 40% del testo
+Il 40% dei testi
 su cui è stato addestrato
 era stato scritto da altri modelli di IA.
 
 <!-- S45 -->
 Di proposito.
 E ha funzionato.
-Nei test di Microsoft, ripassare più volte
-gli stessi testi scritti dall'IA
+Nei loro test, addestrare più volte
+sui testi scritti dall'IA
 ha dato risultati migliori che aggiungere testi nuovi
 dal web.
 
@@ -305,9 +305,9 @@ in cui quel testo era stato prodotto.
 Era stato scritto da un modello più potente
 di quello che veniva addestrato.
 Era filtrato e controllato.
-Partiva da testi scritti da persone.
+Partiva da materiale umano.
 E i dati umani
-sono sempre rimasti tra i dati di addestramento.
+non sono mai usciti dal mix.
 
 <!-- S49 -->
 Confrontalo con il ciclo
@@ -327,29 +327,29 @@ Nel 2024 un altro gruppo
 ha ripetuto il ciclo con una sola modifica.
 Invece di sostituire i vecchi dati
 con quelli nuovi,
-ha tenuto tutto
-e ha continuato ad aggiungere dati.
+hanno tenuto tutto
+e hanno continuato ad aggiungere.
 
 <!-- S52 -->
 Quando i dati venivano sostituiti,
 gli errori continuavano a crescere,
 generazione dopo generazione.
-Quando i dati si accumulavano,
+Quando si accumulavano,
 gli errori si stabilizzavano.
 Nei loro calcoli,
 l'errore non poteva nemmeno raddoppiare.
 
 <!-- S53 -->
-Anche la nostra piccola simulazione concorda.
-Basta mantenere 10 valori nuovi
+La nostra piccola simulazione lo conferma.
+Basta tenere solo 10 valori freschi
 ogni 100,
 e la curva non è ancora collassata
 nemmeno dopo 1.000 generazioni.
 
 <!-- S54 -->
-Quale quota di dati dell'IA sia sicura
+Quanti dati scritti dall'IA siano sicuri
 è ancora oggetto di discussione.
-Per alcuni ricercatori può esserlo la maggior parte,
+Per alcuni ricercatori anche la maggior parte va bene,
 se viene filtrata.
 Un articolo teorico sostiene
 che in certe condizioni
@@ -369,9 +369,9 @@ che contano per i gruppi emarginati.
 <!-- S57 -->
 I testi scritti dall'IA non spariranno
 da soli.
-Se i testi scritti da persone devono durare,
-qualcuno deve conservarli
-e tenere traccia della loro provenienza.
+Se la parte umana deve durare,
+qualcuno deve conservarla
+e tenere traccia della sua provenienza.
 
 <!-- S58 -->
 Quindi, se l'IA può imparare

@@ -271,9 +271,9 @@ Dlaczego większość stali na świecie wciąż powstaje tak jak w 1952 roku?
 ```
 
 ```
-Co sekundę świat produkuje prawie 60 ton stali, a około 40 z tych ton powstaje w jednym rodzaju naczynia: olbrzymim przechylanym garnku, do którego od góry opuszcza się rurę wdmuchującą czysty tlen szybciej niż dźwięk. Nie trafia tam żadne paliwo, a metal nagrzewa się sam. Nowoczesną postać ta konstrukcja zyskała w 1952 roku w austriackim Linzu. Od tamtej pory pojawiły się jumbo jety, układ scalony i internet, a większość światowej stali wciąż powstaje tak samo. Czystszy sposób ma ponad sto lat i w Ameryce już wygrał. Dlaczego więc reszta świata się nie przestawiła?
+Co sekundę świat produkuje prawie 60 ton stali, a około 40 z tych ton powstaje w jednym rodzaju naczynia: olbrzymim przechylanym garnku, do którego od góry opuszcza się rurę wdmuchującą czysty tlen szybciej niż dźwięk. Nie trafia tam żadne paliwo, a metal nagrzewa się sam. Nowoczesną postać ta konstrukcja zyskała w 1952 roku w austriackim Linzu. Od tamtej pory mieliśmy jumbo jety, układ scalony i internet, a większość światowej stali wciąż powstaje tak samo. Czystszy sposób ma ponad sto lat i w Ameryce już wygrał. Dlaczego więc reszta świata się nie przestawiła?
 
-Ten film pokazuje, czym właściwie jest stal, jak opracowana przez Henry'ego Bessemera metoda przedmuchiwania powietrzem i powolny piec martenowski ustąpiły miejsca czystemu tlenowi, co dzieje się wewnątrz konwertora, dlaczego jeden kraj wytwarza dwie trzecie całej stali konwertorowej na Ziemi, co mają z tym wspólnego stare samochody i miedziane przewody i co mógłby zmienić wodór. Potem wraca do Linzu.
+Ten film pokazuje, czym właściwie jest stal, jak przedmuchiwanie powietrzem Henry'ego Bessemera i powolny piec martenowski ustąpiły miejsca czystemu tlenowi, co dzieje się wewnątrz konwertora, dlaczego jeden kraj wytwarza dwie trzecie całej stali konwertorowej na Ziemi, co mają z tym wspólnego stare samochody i miedziane przewody i co mógłby zmienić wodór. Potem wraca do Linzu.
 
 Źródła: worldsteel, World Steel in Figures 2021–2026 and Sustainability Indicators 2025; L. Holappa, Historical overview on the development of converter steelmaking, Mineral Processing and Extractive Metallurgy (2019); US EPA, AP-42 §12.5 Iron and Steel Production; USGS, Mineral Commodity Summaries 2026; IEA, Iron and Steel Technology Roadmap; M. Daehn, A. Cabrera Serrenho, J. Allwood, Environmental Science & Technology (2017); CREA, China steel industry decarbonisation review (2026); voestalpine.
 
@@ -285,8 +285,8 @@ ROZDZIAŁY
 00:00 60 ton co sekundę
 00:47 Dlaczego zwyciężył
 01:29 Czym naprawdę jest stal
-01:53 Bessemer i podmuch powietrza
-02:15 Tlen tanieje
+01:53 Powietrze Bessemera
+02:15 Tani tlen
 03:09 Linz, 1952
 03:32 Wewnątrz konwertora
 04:54 Piec elektryczny
@@ -334,14 +334,14 @@ CAPÍTULOS
 00:47 Por que esse método dominou
 01:29 O que o aço realmente é
 01:53 O sopro de ar de Bessemer
-02:15 O oxigênio fica barato
+02:15 Oxigênio barato
 03:09 Linz, 1952
 03:32 Dentro do conversor
 04:54 O forno elétrico
 05:19 Onde o mundo se divide
 06:01 Por que a China não muda
 07:22 Ferro a partir do minério
-08:09 Uma comparação não totalmente justa
+08:09 Uma comparação não muito justa
 08:30 Ferro com hidrogênio
 09:18 De volta a Linz
 
@@ -367,7 +367,7 @@ Dünya çeliğinin çoğu neden hâlâ 1952'deki yöntemle üretiliyor?
 ```
 
 ```
-Dünya her saniye neredeyse 60 ton çelik üretiyor ve bunun yaklaşık 40 tonu tek bir tür kaptan çıkıyor: devrilebilen dev bir kazan ve içine yukarıdan indirilen, ses hızından da hızlı saf oksijen üfleyen bir boru. İçine hiç yakıt girmiyor ve metal kendi kendini ısıtıyor. Bu tasarım modern hâlini 1952'de, Avusturya'nın Linz kentinde aldı. O zamandan beri jumbo jetler, mikroçip ve internet geldi, ama dünya çeliğinin çoğu hâlâ aynı yöntemle üretiliyor. Daha temiz bir yöntem yüz yıldan da eski ve Amerika'da çoktan kazandı. Peki dünyanın geri kalanı neden geçiş yapmadı?
+Dünya her saniye yaklaşık 60 ton çelik üretiyor ve bunun yaklaşık 40 tonu tek bir tür kaptan çıkıyor: devrilebilen dev bir kazan ve içine yukarıdan indirilen, ses hızından da hızlı saf oksijen üfleyen bir boru. İçine hiç yakıt girmiyor ve metal kendi kendini ısıtıyor. Bu tasarım modern hâlini 1952'de, Avusturya'nın Linz kentinde aldı. O zamandan beri jumbo jetler, mikroçip ve internet geldi, ama dünya çeliğinin çoğu hâlâ aynı yöntemle üretiliyor. Daha temiz bir yöntem yüz yıldan da eski ve Amerika'da çoktan kazandı. Peki dünyanın geri kalanı neden geçiş yapmadı?
 
 Bu videoda çeliğin aslında ne olduğu, Henry Bessemer'in hava üflemesinin ve yavaş Siemens-Martin fırınının yerini nasıl saf oksijene bıraktığı, bir konvertörün içinde neler olduğu, tek bir ülkenin dünyadaki tüm konvertör çeliğinin neden üçte ikisini ürettiği, eski arabaların ve bakır kabloların bununla ne ilgisi olduğu ve hidrojenin neyi değiştirebileceği ele alınıyor. Sonra video Linz'e geri dönüyor.
 
@@ -389,7 +389,7 @@ BÖLÜMLER
 05:19 Dünyanın ikiye ayrıldığı yer
 06:01 Çin neden geçiş yapmıyor
 07:22 Cevherden demir
-08:09 Tam olarak adil olmayan bir karşılaştırma
+08:09 Pek adil olmayan bir karşılaştırma
 08:30 Hidrojenle demir
 09:18 Linz'e dönüş
 
@@ -415,9 +415,9 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 
 ```
-Щосекунди світ виробляє майже 60 тонн сталі, і близько 40 із цих тонн виходить з одного типу посудини: велетенського казана, що нахиляється, з трубою, яку опускають згори і через яку з надзвуковою швидкістю вдувають чистий кисень. Жодного палива туди не потрапляє, і метал нагрівається сам. Сучасного вигляду ця конструкція набула 1952 року в австрійському Лінці. Відтоді з'явилися велетенські авіалайнери, мікрочип та інтернет, а більшість світової сталі досі виробляють так само. Чистішому способу понад сто років, і в Америці він уже переміг. То чому ж решта світу на нього не перейшла?
+Щосекунди світ виробляє майже 60 тонн сталі, і близько 40 із цих тонн виходить з одного типу посудини: велетенського казана, що нахиляється, з трубою, яку опускають згори і якою йде чистий кисень, швидше за звук. Жодного палива туди не потрапляє, і метал нагрівається сам. Сучасного вигляду ця конструкція набула 1952 року в австрійському Лінці. Відтоді з'явилися велетенські авіалайнери, мікрочип та інтернет, а більшість світової сталі досі виробляють так само. Чистішому способу понад сто років, і в Америці він уже переміг. То чому ж решта світу на нього не перейшла?
 
-Це відео розповідає, що таке сталь насправді, як запропоноване Генрі Бессемером продування повітрям і повільна мартенівська піч поступилися чистому кисню, що відбувається всередині конвертера, чому одна країна виробляє дві третини всієї конвертерної сталі на Землі, до чого тут старі автівки й мідні дроти і що міг би змінити водень. А потім повертається до Лінца.
+Це відео розповідає, що таке сталь насправді, як продування повітрям Генрі Бессемера і повільна мартенівська піч поступилися чистому кисню, що відбувається всередині конвертера, чому одна країна виробляє дві третини всієї конвертерної сталі на Землі, до чого тут старі автівки й мідні дроти і що міг би змінити водень. А потім повертається до Лінца.
 
 Джерела: worldsteel, World Steel in Figures 2021–2026 and Sustainability Indicators 2025; L. Holappa, Historical overview on the development of converter steelmaking, Mineral Processing and Extractive Metallurgy (2019); US EPA, AP-42 §12.5 Iron and Steel Production; USGS, Mineral Commodity Summaries 2026; IEA, Iron and Steel Technology Roadmap; M. Daehn, A. Cabrera Serrenho, J. Allwood, Environmental Science & Technology (2017); CREA, China steel industry decarbonisation review (2026); voestalpine.
 
@@ -429,12 +429,12 @@ Diğer tüm arşiv görselleri kamu malıdır.
 00:00 60 тонн щосекунди
 00:47 Чому він підкорив світ
 01:29 Що таке сталь насправді
-01:53 Повітряне дуття Бессемера
-02:15 Кисень дешевшає
+01:53 Дуття Бессемера
+02:15 Дешевий кисень
 03:09 Лінц, 1952
 03:32 Усередині конвертера
 04:54 Електропіч
-05:19 Де світ ділиться
+05:19 Де світ розходиться
 06:01 Чому Китай не переходить
 07:22 Залізо з руди
 08:09 Не зовсім чесне порівняння
@@ -465,7 +465,7 @@ Vì sao phần lớn thép trên thế giới vẫn được làm theo cách c�
 ```
 Mỗi giây, thế giới sản xuất gần 60 tấn thép, và khoảng 40 tấn trong số đó ra đời từ cùng một loại thiết bị: một chiếc nồi khổng lồ có thể nghiêng, với một cái ống thả từ trên xuống, thổi oxy tinh khiết nhanh hơn cả tốc độ âm thanh. Không có nhiên liệu nào được đưa vào, và kim loại tự nóng lên. Thiết kế ấy có hình dạng hiện đại vào năm 1952, ở Linz, nước Áo. Từ đó đến nay, ta đã có máy bay jumbo, vi mạch và internet, vậy mà phần lớn thép trên thế giới vẫn được làm theo đúng cách ấy. Một phương pháp sạch hơn đã có từ hơn một thế kỷ trước, và ở Mỹ nó đã thắng. Vậy tại sao phần còn lại của thế giới vẫn chưa chuyển sang?
 
-Video này tìm hiểu thép thật ra là gì, phương pháp thổi không khí của Henry Bessemer và lò Martin chậm chạp đã nhường chỗ cho oxy tinh khiết như thế nào, điều gì diễn ra bên trong lò chuyển, vì sao một quốc gia làm ra 2/3 tổng lượng thép lò chuyển trên Trái Đất, ô tô cũ và dây đồng thì liên quan gì, và hydro có thể thay đổi điều gì. Rồi video quay lại Linz.
+Video này tìm hiểu thép thật ra là gì, luồng khí thổi của Henry Bessemer và lò Martin chậm chạp đã nhường chỗ cho oxy tinh khiết như thế nào, điều gì diễn ra bên trong lò chuyển, vì sao một quốc gia làm ra 2/3 tổng lượng thép lò chuyển trên Trái Đất, ô tô cũ và dây đồng thì liên quan gì, và hydro có thể thay đổi điều gì. Rồi video quay lại Linz.
 
 Nguồn: worldsteel, World Steel in Figures 2021–2026 and Sustainability Indicators 2025; L. Holappa, Historical overview on the development of converter steelmaking, Mineral Processing and Extractive Metallurgy (2019); US EPA, AP-42 §12.5 Iron and Steel Production; USGS, Mineral Commodity Summaries 2026; IEA, Iron and Steel Technology Roadmap; M. Daehn, A. Cabrera Serrenho, J. Allwood, Environmental Science & Technology (2017); CREA, China steel industry decarbonisation review (2026); voestalpine.
 
@@ -477,8 +477,8 @@ CHƯƠNG
 00:00 60 tấn mỗi giây
 00:47 Vì sao nó chiếm lĩnh thế giới
 01:29 Thép thật ra là gì
-01:53 Phương pháp thổi không khí của Bessemer
-02:15 Hạ giá thành oxy
+01:53 Luồng khí của Bessemer
+02:15 Làm oxy trở nên rẻ
 03:09 Linz, 1952
 03:32 Bên trong lò chuyển
 04:54 Lò điện
@@ -513,7 +513,7 @@ Proč se většina světové oceli pořád vyrábí jako v roce 1952?
 ```
 Každou sekundu svět vyrobí skoro 60 tun oceli a asi 40 z nich vyjde z jednoho typu nádoby: z obřího naklápěcího hrnce se shora spuštěnou trubkou, kterou proudí čistý kyslík rychleji než zvuk. Žádné palivo se nepřidává a kov se ohřívá sám. Moderní podobu dostala tahle konstrukce v roce 1952 v rakouském Linci. Od té doby přišly jumbo jety, mikročip a internet, a většina světové oceli se pořád vyrábí stejně. Čistší způsob je starší než sto let a v Americe už vyhrál. Tak proč na něj nepřešel i zbytek světa?
 
-Video ukazuje, co ocel vlastně je, jak foukání vzduchu, které zavedl Henry Bessemer, a pomalá martinská pec ustoupily čistému kyslíku, co se děje uvnitř konvertoru, proč jedna země vyrábí 2 třetiny veškeré konvertorové oceli na Zemi, co s tím mají společného stará auta a měděné kabely a co by mohl změnit vodík. Pak se vrací do Lince.
+Video ukazuje, co ocel vlastně je, jak foukání vzduchu Henryho Bessemera a pomalá martinská pec ustoupily čistému kyslíku, co se děje uvnitř konvertoru, proč jedna země vyrábí 2 třetiny veškeré konvertorové oceli na Zemi, co s tím mají společného stará auta a měděné kabely a co by mohl změnit vodík. Pak se vrací do Lince.
 
 Zdroje: worldsteel, World Steel in Figures 2021–2026 a Sustainability Indicators 2025; L. Holappa, Historical overview on the development of converter steelmaking, Mineral Processing and Extractive Metallurgy (2019); US EPA, AP-42 §12.5 Iron and Steel Production; USGS, Mineral Commodity Summaries 2026; IEA, Iron and Steel Technology Roadmap; M. Daehn, A. Cabrera Serrenho, J. Allwood, Environmental Science & Technology (2017); CREA, China steel industry decarbonisation review (2026); voestalpine.
 
@@ -574,7 +574,7 @@ CAPÍTULOS
 00:47 Por qué se impuso
 01:29 Qué es realmente el acero
 01:53 El chorro de aire de Bessemer
-02:15 El oxígeno se abarata
+02:15 Oxígeno barato
 03:09 Linz, 1952
 03:32 Dentro del convertidor
 04:54 El horno eléctrico
@@ -622,7 +622,7 @@ KAPITEL
 00:47 Varför den tog över
 01:29 Vad stål egentligen är
 01:53 Bessemers luftblåsning
-02:15 Syrgasen blir billig
+02:15 Billig syrgas
 03:09 Linz, 1952
 03:32 Inuti konvertern
 04:54 Ljusbågsugnen

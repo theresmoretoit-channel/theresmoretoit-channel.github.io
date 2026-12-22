@@ -6,7 +6,7 @@ la charpente du bâtiment
 dans lequel tu es peut-être assis.
 
 <!-- S02 -->
-Sur ce total, environ 40 tonnes
+Environ 40 de ces tonnes
 sortent d'un seul type de cuve.
 Une marmite géante qui bascule,
 dans laquelle on descend un tuyau par le haut.
@@ -14,7 +14,7 @@ dans laquelle on descend un tuyau par le haut.
 <!-- S03 -->
 Dans ce tuyau passe de l'oxygène pur,
 plus vite que le son.
-Aucun combustible n'entre dans la cuve. Aucun.
+Aucun combustible n'y entre. Aucun.
 Le métal se chauffe tout seul.
 
 <!-- S04 -->
@@ -25,10 +25,10 @@ en 1952, à Linz, en Autriche.
 Depuis, on a eu les jumbo-jets,
 la puce électronique, Internet.
 Et la majeure partie de l'acier mondial
-est toujours fabriquée selon la méthode de 1952.
+est toujours fabriquée comme en 1952.
 
 <!-- S06 -->
-Alors pourquoi n'a-t-on pas remplacé ce procédé ?
+Alors pourquoi ne l'a-t-on pas remplacé ?
 
 <!-- S07 -->
 La réponse évidente, c'est :
@@ -37,7 +37,7 @@ parce que c'est génial.
 <!-- S08 -->
 En 1952, l'essentiel de l'acier venait
 des fours Martin-Siemens,
-chauffés au gaz.
+chauffés en brûlant du gaz.
 Une seule coulée prenait
 8 heures ou plus.
 
@@ -97,7 +97,7 @@ ce qui le rendait cassant.
 <!-- S18 -->
 Alors pendant le siècle suivant,
 une grande partie de l'acier mondial
-est venue, à la place, des fours Martin, plus lents.
+est plutôt venue du lent four Martin.
 
 <!-- S19 -->
 Tout le monde connaissait la solution :
@@ -115,7 +115,7 @@ grâce à de nouvelles machines qui liquéfient l'air.
 Le deuxième problème, c'était la cuve.
 Soufflé par le bas,
 l'oxygène pur était si violent
-qu'il perçait les tuyères
+qu'il brûlait les tuyères
 et le revêtement réfractaire.
 
 <!-- S22 -->
@@ -165,9 +165,9 @@ et on ouvre l'oxygène.
 
 <!-- S29 -->
 L'essentiel du carbone brûle
-et devient du monoxyde de carbone,
+en monoxyde de carbone,
 un gaz qui s'échappe de la cuve en rugissant.
-Les usines modernes le récupèrent comme combustible.
+Les usines modernes en font un combustible.
 Le silicium brûle aussi.
 
 <!-- S30 -->
@@ -226,7 +226,7 @@ Dans les deux cas, pas de haut fourneau.
 Surtout, beaucoup d'électricité.
 
 <!-- S38 -->
-Et c'est là que les chemins se séparent.
+Et c'est là que le monde se divise.
 Aux États-Unis,
 environ 7 tonnes d'acier sur 10
 viennent aujourd'hui de fours électriques.
@@ -253,14 +253,14 @@ minoritaire : un peu moins de la moitié.
 <!-- S42 -->
 Donc « la majeure partie de l'acier mondial »,
 c'est, dans une large mesure,
-le fait de la Chine.
+un fait qui concerne la Chine.
 
 <!-- S43 -->
 Pourquoi la Chine ne passe pas tout simplement à l'électrique ?
 Elle a essayé.
 Son objectif : 15 %
 de son acier issu de fours électriques
-en 2025.
+d'ici 2025.
 Elle a atteint environ 11 %.
 
 <!-- S43b -->
@@ -277,7 +277,7 @@ vieux ponts, vieux bâtiments.
 <!-- S45 -->
 L'acier américain s'accumule
 depuis bien plus d'un siècle.
-Une bonne partie de l'acier chinois a été produite
+En Chine, une bonne partie a été produite
 au cours des 25 dernières années,
 et elle sert encore.
 
@@ -290,8 +290,8 @@ Et la ferraille a un deuxième problème : le cuivre.
 Les câbles des vieilles voitures et machines
 finissent dans le tas de ferraille,
 et une fois que le cuivre est dans l'acier,
-les procédés classiques
-ne permettent plus de l'en retirer.
+la sidérurgie ordinaire
+ne peut plus l'en retirer.
 
 <!-- S48 -->
 Trop de cuivre, et l'acier se fissure
@@ -324,7 +324,7 @@ Le carbone prend l'oxygène
 et repart sous forme de dioxyde de carbone.
 C'est de là que vient l'essentiel
 des émissions du secteur :
-de la transformation du minerai en fonte.
+transformer le minerai en fonte.
 Pas dans le convertisseur.
 Dans le fourneau qui le précède.
 
@@ -333,15 +333,15 @@ Et le convertisseur est conçu
 pour fonctionner avec le haut fourneau.
 Ils sont côte à côte,
 et la fonte liquide passe
-directement du haut fourneau au convertisseur.
+directement de l'un à l'autre.
 
 <!-- S54 -->
 Donc le convertisseur n'est pas vraiment
 une machine de 1952.
 C'est la moitié d'un système
 plus vieux de plusieurs siècles.
-Et il est difficile de ne remplacer
-qu'une des deux moitiés.
+Et il est difficile de remplacer une moitié
+toute seule.
 
 <!-- S55 -->
 Selon les chiffres du secteur lui-même,
@@ -354,12 +354,12 @@ moins de trois quarts de tonne.
 <!-- S56 -->
 Ce n'est pas tout à fait une comparaison juste.
 La ferraille aussi a d'abord été du minerai.
-Ses émissions ont eu lieu
+Son carbone a été rejeté
 lors de sa première fabrication.
 
 <!-- S57 -->
-Pour être juste, il faut comparer
-avec du fer neuf, produit autrement.
+La comparaison juste,
+c'est le fer neuf, produit autrement.
 Tu te souviens du fer fait sans
 haut fourneau ?
 Aujourd'hui, on le fait surtout avec du gaz naturel.
@@ -376,7 +376,7 @@ Pas de haut fourneau. Pas de convertisseur.
 <!-- S59 -->
 La Suède et l'Allemagne
 construisent des usines de ce type.
-Mais produire de l'hydrogène demande d'énormes quantités
+Mais l'hydrogène demande d'énormes quantités
 d'électricité propre,
 et les premières grandes usines accumulent les retards.
 

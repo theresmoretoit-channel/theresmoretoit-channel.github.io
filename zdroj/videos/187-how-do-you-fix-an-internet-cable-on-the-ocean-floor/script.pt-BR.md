@@ -5,7 +5,7 @@ um cabo de internet acabou de se romper.
 
 <!-- S02 -->
 Em terra, engenheiros enviam um pulso de luz
-pelo vidro e medem quando o eco volta.
+pelo vidro e medem o tempo do eco.
 Pouco depois, já conseguem dizer a que distância,
 ao longo do cabo, está a ruptura,
 com uma precisão impressionante.
@@ -58,8 +58,8 @@ começando por aquele eco.
 
 <!-- S10 -->
 Um pulso de luz entra na fibra.
-Uma fração minúscula da luz é espalhada de volta
-a partir de cada ponto do vidro.
+Uma fração minúscula dele volta espalhada
+de cada ponto ao longo do vidro.
 Onde o vidro está quebrado,
 o eco muda.
 Meça o tempo e você tem uma distância.
@@ -136,13 +136,13 @@ Só o suficiente para acompanhar
 os morros e os vales.
 
 <!-- S23 -->
-Para erguer um único ponto do cabo
-cinco quilômetros para cima,
+Para erguer um único ponto dele
+cinco quilômetros,
 o cabo dos dois lados
 também teria que subir,
 descolado do fundo
 por quilômetros em cada direção.
-Simplesmente não há tanto cabo sobrando.
+Esse comprimento extra simplesmente não existe.
 
 <!-- S24 -->
 Se você puxar mesmo assim,
@@ -173,7 +173,7 @@ uma que agarra em vez de cortar,
 desce para buscar a primeira ponta.
 
 <!-- S29 -->
-Içar o cabo é demorado.
+Içar é lento.
 Naquele navio japonês, em 2011,
 a tensão subiu tão rápido
 que a tripulação desacelerou o guincho
@@ -228,21 +228,21 @@ e corta para que a ponta fique perfeitamente plana.
 
 <!-- S37 -->
 Uma máquina alinha os dois núcleos,
-cada um cerca de dez vezes
-mais fino que um fio de cabelo,
+cada um com cerca de um décimo
+da largura de um fio de cabelo,
 e os funde
 com um arco elétrico.
 
 <!-- S38 -->
 Cada solda é verificada
-e a fibra é enrolada numa caixa de emenda metálica.
+e depois enrolada numa caixa de emenda metálica.
 Então o resto do cabo
 é reconstruído ao redor dela:
 o cobre que conduz a energia,
 o aço, o isolamento.
 
 <!-- S39 -->
-Fazer uma emenda pode levar
+Uma emenda pode levar
 de doze a vinte e quatro horas.
 O tempo todo,
 o navio tem que manter a posição,
@@ -257,7 +257,7 @@ enquanto navega de volta até a boia,
 onde a primeira ponta está esperando.
 
 <!-- S41 -->
-O navio traz essa ponta de volta a bordo
+Ele traz essa ponta de volta a bordo
 e faz a emenda final,
 agora com dois cabos
 pendurados pela proa ao mesmo tempo.
@@ -278,13 +278,13 @@ e voltar para baixo.
 A cinco quilômetros de profundidade,
 um reparo pode acrescentar
 mais de doze quilômetros de cabo.
-Para consertar um dano
-que talvez tenha só alguns metros.
+Para consertar uma ruptura
+que talvez tenha poucos metros.
 
 <!-- S45 -->
 Esse cabo extra não pode simplesmente
 ser jogado num monte.
-O navio o lança formando uma longa alça
+O navio o assenta como um longo laço
 para um dos lados,
 perpendicular à rota original.
 
@@ -297,7 +297,7 @@ E um cabo consertado muitas vezes
 <!-- S47 -->
 Por fim, o sistema inteiro é testado
 de costa a costa,
-e o tráfego é restabelecido.
+e o tráfego volta.
 
 <!-- S48 -->
 Zarpar, procurar, cortar,
@@ -348,7 +348,7 @@ Essa ainda é a receita.
 
 <!-- S55 -->
 O que mudou foi a emenda:
-fio de cobre naquela época, fibra óptica hoje.
+fio de cobre naquela época, fibra de vidro hoje.
 E os navios de hoje mantêm a posição
 com satélites e propulsores.
 

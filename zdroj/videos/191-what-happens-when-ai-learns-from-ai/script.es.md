@@ -64,7 +64,7 @@ Pero de las buenas.
 Para ver lo rápido que ocurre,
 hicimos una simulación sencilla
 del mismo mecanismo.
-No es el experimento del artículo.
+No el experimento del artículo.
 Solo la idea que hay detrás.
 
 <!-- S12 -->
@@ -88,7 +88,7 @@ Todas las palabras que se perdieron
 eran poco frecuentes.
 
 <!-- S15 -->
-¿Y por qué nadie lo notaría?
+Y por eso nadie lo notaría.
 En un texto normal, las palabras perdidas
 suman apenas un 2 %
 de todas las palabras usadas.
@@ -114,9 +114,9 @@ La mayoría de los valores están en el centro,
 y cada vez menos hacia los extremos.
 
 <!-- S19 -->
-Elige al azar 100 puntos de ella.
+Saca 100 puntos de ella.
 Calcula la curva que sugieren esos puntos.
-Elige al azar 100 puntos nuevos
+Saca 100 puntos nuevos
 de esa curva.
 Y otra vez.
 
@@ -168,16 +168,16 @@ Otra, por allá.
 
 <!-- S27 -->
 La media se mantiene estable
-porque en un puñado de ejecuciones
-las curvas se ensanchan enormemente
-y compensan
+porque un puñado de ejecuciones
+se ensancha enormemente
+y compensa
 todas las que se están encogiendo.
 
 <!-- S28 -->
 Tras 1000 generaciones,
-en 96 de cada 100 ejecuciones
-la varianza había bajado a menos de una décima parte
-de su valor inicial.
+96 de cada 100 ejecuciones
+habían bajado a menos de una décima parte
+de su varianza inicial.
 
 <!-- S29 -->
 Para este modelo sencillo,
@@ -198,7 +198,7 @@ Y por eso es tan difícil de detectar.
 Cada generación se parece
 casi exactamente a la anterior.
 Cada paso es diminuto,
-y podría ir en un sentido o en el otro.
+y podría ir en cualquier dirección.
 
 <!-- S32 -->
 Pero los pasos no se anulan.
@@ -217,7 +217,7 @@ Y la web se está llenando
 de texto escrito por IA.
 
 <!-- S35 -->
-Un análisis examinó 55 000
+Un análisis tomó 55 000
 artículos en inglés
 de uno de esos archivos públicos de la web.
 En 2025, cerca de la mitad de los artículos nuevos
@@ -239,7 +239,7 @@ podría estar generado por IA en 2026.
 <!-- S38 -->
 Salió de un informe de 2022
 de Europol, la agencia policial de la UE.
-La fuente de la cifra era una nota al pie
+Su fuente era una nota al pie
 que remitía a un libro.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ El colapso total en un único pico
 se demostró en modelos matemáticos más simples.
 
 <!-- S42 -->
-Así que el colapso de modelos existe
+Así que el colapso de modelos es real
 como mecanismo.
 Si le está pasando
 a la IA que usas hoy
@@ -286,7 +286,7 @@ lo habían escrito otros modelos de IA.
 <!-- S45 -->
 A propósito.
 Y funcionó.
-En las pruebas de Microsoft, dar más pasadas
+En sus pruebas, dar más pasadas
 por el texto escrito por IA
 funcionó mejor que añadir texto nuevo
 de la web.
@@ -305,9 +305,9 @@ se creó ese texto.
 Lo escribió un modelo más potente
 que el que se estaba entrenando.
 Se filtró y se revisó.
-Partía de textos escritos por personas.
-Y los datos creados por personas
-siempre siguieron ahí.
+Partía de material humano.
+Y los datos humanos
+nunca salieron de la mezcla.
 
 <!-- S49 -->
 Compáralo con el bucle
@@ -327,29 +327,29 @@ En 2024, otro equipo
 repitió el bucle con un solo cambio.
 En lugar de sustituir los datos antiguos
 por los nuevos,
-lo conservó todo
-y siguió añadiendo datos.
+lo conservaron todo
+y siguieron añadiendo.
 
 <!-- S52 -->
 Cuando los datos se sustituían,
 los errores seguían creciendo,
 generación tras generación.
-Cuando se acumulaban los datos,
+Cuando se acumulaban,
 los errores se estabilizaban.
 Según sus cálculos,
 el error ni siquiera podía llegar a duplicarse.
 
 <!-- S53 -->
 Nuestra pequeña simulación coincide.
-Basta con que haya 10 valores nuevos
-en cada 100,
+Basta con conservar 10 valores nuevos
+de cada 100,
 y la curva sigue sin colapsar
 después de 1000 generaciones.
 
 <!-- S54 -->
-Qué parte de los datos puede ser de IA sin riesgo
+Cuántos datos escritos por IA son seguros
 todavía se discute.
-Algunos investigadores dicen que puede ser la mayoría,
+Algunos investigadores dicen que pueden ser la mayoría,
 si se filtran.
 Un artículo teórico sostiene
 que, en algunos contextos,
@@ -369,9 +369,9 @@ importan a los grupos marginados.
 <!-- S57 -->
 El texto escrito por IA no va a desaparecer
 por sí solo.
-Si los textos de personas han de perdurar,
-alguien tiene que conservarlos
-y dejar constancia de dónde proceden.
+Si la parte humana ha de perdurar,
+alguien tiene que conservarla
+y dejar constancia de dónde procede.
 
 <!-- S58 -->
 Así que, si la IA puede aprender

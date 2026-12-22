@@ -31,7 +31,7 @@ i tu fragment się urywa, w pół słowa.
 Uczciwie trzeba przyznać, że pierwszy model
 też nie był zbyt dobry.
 Jest malutki
-i mylił się co do kościołów
+i mylił kościoły
 od samego początku.
 
 <!-- S07 -->
@@ -56,16 +56,16 @@ rzadkie rzeczy.
 Statystycy nazywają rzadkie wartości
 na krańcach rozkładu
 „ogonami”.
-Po tych wszystkich zającach
-to zbieg okoliczności.
-Ale szczęśliwy.
+Przy tych wszystkich zającach
+to przypadek.
+Ale trafny.
 
 <!-- S11 -->
 Żeby zobaczyć, jak szybko to się dzieje,
 zrobiliśmy prostą symulację
 tego samego mechanizmu.
-Nie chodzi o eksperyment z artykułu.
-Tylko o ideę, która za nim stoi.
+Nie eksperyment z tego artykułu.
+Tylko ideę, która za nim stoi.
 
 <!-- S12 -->
 Weź 10 000 słów.
@@ -88,7 +88,7 @@ Każde słowo, które zniknęło,
 było rzadkie.
 
 <!-- S15 -->
-A dlaczego nikt by tego nie zauważył?
+I dlatego nikt by tego nie zauważył.
 W zwykłym tekście utracone słowa
 stanowią łącznie tylko około 2%
 wszystkich użytych słów.
@@ -115,7 +115,7 @@ a im bliżej krańców, tym mniej.
 
 <!-- S19 -->
 Wylosuj z niej 100 punktów.
-Oblicz z tych punktów nową krzywą.
+Oblicz, jaką krzywą sugerują te punkty.
 Wylosuj 100 nowych punktów
 z tej krzywej.
 I jeszcze raz.
@@ -156,8 +156,8 @@ zostaje dokładnie tam, gdzie była na początku.
 To nie jest dziwactwo naszej symulacji.
 Przy takim wielokrotnym losowaniu próbek
 jest to matematycznie pewne.
-A jednak w prawie każdym przebiegu
-dochodzi do kolapsu.
+A jednak prawie każdy pojedynczy przebieg
+się zapada.
 
 <!-- S26 -->
 Przebieg po przebiegu
@@ -168,16 +168,16 @@ Inna – tam.
 
 <!-- S27 -->
 Średnia trzyma się w miejscu,
-bo w garstce przebiegów
-krzywe rozszerzają się ogromnie
-i równoważą
+bo garstka przebiegów
+rozszerza się ogromnie
+i równoważy
 wszystkie te, które się kurczą.
 
 <!-- S28 -->
 Po 1000 pokoleniach
-w 96 przebiegach na 100
-wariancja spadła poniżej jednej dziesiątej
-wartości początkowej.
+96 przebiegów na 100
+skurczyło się poniżej jednej dziesiątej
+początkowej wariancji.
 
 <!-- S29 -->
 W przypadku tego prostego modelu
@@ -185,8 +185,8 @@ badacze udowodnili,
 jak to się kończy.
 Z prawdopodobieństwem jeden
 wariancja dąży do zera.
-W każdym przebiegu zostaje jeden wąski szczyt.
-Tylko za każdym razem inny.
+Każdy przebieg staje się jednym wąskim szczytem.
+Tylko za każdym razem innym.
 
 <!-- S30 -->
 Średnia więc właściwie nie kłamie.
@@ -239,7 +239,7 @@ może być do 2026 roku generowane przez AI.
 <!-- S38 -->
 Pochodziła z raportu z 2022 roku
 Europolu, agencji policyjnej UE.
-Źródłem tej liczby był przypis
+Jego źródłem był przypis
 odsyłający do książki.
 
 <!-- S39 -->
@@ -264,8 +264,8 @@ Pełny kolaps do jednego wąskiego szczytu
 pokazano na prostszych modelach matematycznych.
 
 <!-- S42 -->
-Jako mechanizm kolaps modelu
-więc naprawdę istnieje.
+Kolaps modelu jest więc realny
+jako mechanizm.
 Czy dotyka
 AI, której używasz dzisiaj,
 to wciąż otwarte pytanie.
@@ -279,16 +279,16 @@ robią dokładnie odwrotnie.
 <!-- S44 -->
 W grudniu 2024 roku
 Microsoft wypuścił model o nazwie Phi-4.
-40% tekstu,
-na którym go trenowano,
+40% tekstów,
+na których był trenowany,
 napisały inne modele AI.
 
 <!-- S45 -->
 Celowo.
 I to zadziałało.
-W testach Microsoftu dodatkowe przejścia
-przez tekst napisany przez AI
-dały lepsze wyniki niż dodanie świeżego tekstu
+W ich testach dodatkowe przejścia
+przez teksty napisane przez AI
+dały lepsze wyniki niż dodanie świeżych tekstów
 z internetu.
 
 <!-- S46 -->
@@ -303,11 +303,11 @@ jak ten tekst powstał.
 
 <!-- S48 -->
 Napisał go silniejszy model
-niż ten, który trenowano.
-Tekst był filtrowany i sprawdzany.
+niż ten, którego trenowano.
+Był filtrowany i sprawdzany.
 Wychodził od materiałów stworzonych przez ludzi.
 A dane od ludzi
-przez cały czas były w zestawie treningowym.
+nigdy nie zniknęły z mieszanki.
 
 <!-- S49 -->
 Porównaj to z pętlą
@@ -327,32 +327,32 @@ W 2024 roku inny zespół
 powtórzył pętlę z jedną zmianą.
 Zamiast zastępować stare dane
 nowymi,
-zachowywał wszystko
-i dokładał kolejne dane.
+zachowywali wszystko
+i dokładali kolejne.
 
 <!-- S52 -->
 Gdy dane zastępowano,
 błędy rosły dalej,
 pokolenie po pokoleniu.
-Gdy dane się kumulowały,
+Gdy się kumulowały,
 błędy się stabilizowały.
 Według ich obliczeń
 błąd nie mógł się nawet podwoić.
 
 <!-- S53 -->
-W naszej małej symulacji wychodzi tak samo.
+Nasza mała symulacja to potwierdza.
 Wystarczy zostawić tylko 10 świeżych wartości
 na każde 100,
-a krzywa wciąż się nie zapadła
-po 1000 pokoleniach.
+a krzywa nie zapada się
+nawet po 1000 pokoleniach.
 
 <!-- S54 -->
-Jaki udział danych z AI jest bezpieczny,
+Ile danych z AI jest bezpieczne,
 wciąż jest przedmiotem sporu.
-Zdaniem części badaczy może to być większość,
+Niektórzy badacze twierdzą, że nawet większość,
 jeśli dane są filtrowane.
-Według jednej pracy teoretycznej
-w pewnych warunkach
+Jeden artykuł teoretyczny dowodzi,
+że w pewnych warunkach
 zaszkodzić może nawet 1%.
 
 <!-- S55 -->
@@ -369,9 +369,9 @@ które mają znaczenie dla grup marginalizowanych.
 <!-- S57 -->
 Teksty pisane przez AI nie znikną
 same z siebie.
-Jeśli teksty od ludzi mają przetrwać,
-ktoś musi je przechowywać
-i zapisywać, skąd pochodzą.
+Jeśli ludzka część ma przetrwać,
+ktoś musi ją przechowywać
+i zapisywać, skąd pochodzi.
 
 <!-- S58 -->
 Skoro więc AI może się uczyć

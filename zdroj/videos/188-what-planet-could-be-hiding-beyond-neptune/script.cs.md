@@ -54,7 +54,7 @@ a občas je odmrští.
 Některá ale nesedí.
 Pár jich letí vysoko nad
 rovinou planet.
-Některá mají dráhy nakloněné tak strmě,
+Některá jsou nakloněná tak strmě,
 že obíhají dokonce pozpátku.
 
 <!-- S11 -->
@@ -75,7 +75,7 @@ dál od Slunce než my.
 
 <!-- S14 -->
 Sedna není sama.
-Tahle studie uvádí 11
+Tahle studie počítá 11
 takových extrémních těles
 a 6 z nich se stejně jako Sedna
 k Neptunu nikdy nepřiblíží natolik, aby na ně měl vliv.
@@ -92,12 +92,12 @@ ale tak, že sleduješ, co to dělá se sousedy.
 
 <!-- S17 -->
 Přesně tak byl objeven i samotný Neptun.
-Ve 40. letech 19. století už se Uran odchyloval
+Ve 40. letech 19. století se Uran odchýlil
 od místa, kde měl být podle výpočtů.
 
 <!-- S18 -->
 Ve Francii Urbain Le Verrier spočítal,
-kde by musela být dosud neviděná planeta,
+kde by musela být neviditelná planeta,
 aby ho vychylovala z dráhy.
 
 <!-- S19 -->
@@ -111,14 +111,14 @@ Planeta nalezená s tužkou a papírem.
 Jeden z velkých triumfů gravitace.
 
 <!-- S21 -->
-U Planety X2 je princip stejný,
-jen všechno trvá mnohem déle.
+Myšlenka za Planetou X2 je stejná,
+jen mnohem pomalejší.
 Vzdálená planeta nemusí
-rozhodit tělesa při jediném setkání.
+tělesa rozhazovat jediným setkáním.
 
 <!-- S22 -->
 Průlet za průletem, po miliardy let,
-dokáže její gravitace odsunout dráhu od Neptunu
+dokáže její gravitace odsunout dráhu od Neptunu,
 nebo ji strmě naklonit.
 
 <!-- S23 -->
@@ -135,20 +135,20 @@ vydal hledat to, čemu říkal Planeta X.
 
 <!-- S25 -->
 Myslel si, že za Uran pořád
-tahá něco, co nikdo neviděl.
+tahá něco neviditelného.
 V roce 1930 na jeho observatoři
 našel Clyde Tombaugh Pluto.
 
 <!-- S26 -->
 Jenže Pluto bylo příliš malé,
 aby za cokoli tahalo.
-Planeta, jejíž polohu Lowell spočítal,
+Planeta, kterou Lowell spočítal,
 se nikdy nenašla.
 
 <!-- S27 -->
 Nejznámější podezřelý přišel v roce 2016.
 Konstantin Batygin a Mike Brown
-přišli s Planetou Devět.
+navrhli Planetu Devět.
 
 <!-- S28 -->
 Superzemi,
@@ -156,7 +156,7 @@ možná 5 až 10krát hmotnější než Země,
 stovkykrát dál než my.
 
 <!-- S29 -->
-Její stopou byla shoda ve směru drah.
+Její stopou bylo zarovnání.
 Některá z nejvzdálenějších těles
 jako by měla dráhy natočené
 zhruba stejným směrem.
@@ -165,13 +165,13 @@ zhruba stejným směrem.
 Jenže jiní astronomové to ověřili.
 Tým vedený Pedrem Bernardinellim
 prošel data Dark Energy Survey
-a žádnou jasnou známku té shody nenašel.
+a žádnou jasnou stopu po ní nenašel.
 
 <!-- S31 -->
-Ta shoda může být jen důsledek toho,
+To zarovnání může být jen důsledek toho,
 kam se dalekohledy náhodou dívaly.
 Planeta Devět vyloučená není.
-Ale hlavní důkaz pro ni zeslábl.
+Ale její hlavní stopa zeslábla.
 
 <!-- S32 -->
 Tentýž Bernardinelli
@@ -225,7 +225,7 @@ ke kterým se Neptun nikdy nepřiblíží.
 
 <!-- S41 -->
 Pak malé planety, které vznikly
-mezi obry a byly vymrštěny dál od Slunce.
+mezi obry a byly vymrštěny ven.
 Nevydržely.
 
 <!-- S42 -->
@@ -240,8 +240,8 @@ celých 4,5 miliardy let.
 <!-- S44 -->
 A tentokrát ledová tělesa
 začala vypadat jako ta skutečná.
-Dráhy se vzdalovaly od Neptunu.
-Dráhy se strmě nakláněly.
+Dráhy oddálené od Neptunu.
+Dráhy strmě nakloněné.
 
 <!-- S45 -->
 Nejlepší verze vytvořily dráhy podobné drahám
@@ -259,7 +259,7 @@ proč ji ještě nikdo nevyfotil?
 
 <!-- S48 -->
 Protože sluneční světlo rychle slábne.
-Ve 200krát větší vzdálenosti od Slunce než Země
+Ve 200násobku vzdálenosti Země
 je Slunce 40 000krát
 slabší než tady.
 
@@ -289,7 +289,7 @@ Simulace není pozorování.
 <!-- S53 -->
 Studie ukazuje, že taková planeta
 by mohla utvářet dráhy, které vidíme.
-Ne že to opravdu dělá.
+Ne že to dělá.
 
 <!-- S54 -->
 A modely nejsou dokonalé.
@@ -308,8 +308,8 @@ Najdeme, co je dost jasné
 a co leží tam, kam se naše dalekohledy dívaly.
 
 <!-- S57 -->
-Jedenáct podivných drah může být zákonitost.
-Nebo zčásti odraz toho, jak jsme hledali.
+Jedenáct podivných drah může být vzorec.
+Nebo zčásti obraz našeho vlastního hledání.
 
 <!-- S58 -->
 A je tu ještě starší varování.
@@ -318,11 +318,11 @@ zkusil Le Verrier stejný trik znovu.
 
 <!-- S59 -->
 Merkurova dráha se pomalu stáčela,
-o kousek rychleji, než se dalo vysvětlit vlivem planet.
+o kousek rychleji, než dokázaly vysvětlit planety.
 
 <!-- S60 -->
-Tak v roce 1859 přišel
-s další dosud neviděnou planetou,
+Tak v roce 1859 navrhl
+další neviditelnou planetu,
 blíž ke Slunci než Merkur.
 Dokonce dostala jméno.
 Vulkán.
@@ -346,7 +346,7 @@ a my jsme ji zaplnili planetou.
 Tentýž astronom.
 Tatáž metoda.
 Jednou nová planeta.
-Jednou planeta, jejíž existenci jsme potřebovali.
+Jednou planeta, kterou jsme potřebovali, aby existovala.
 
 <!-- S65 -->
 Tak co je Planeta X2?
@@ -360,7 +360,7 @@ každých pár nocí.
 
 <!-- S67 -->
 Zachytí vzdálená tělesa
-mnohem slabší, než jaká zachytily dřívější přehlídky.
+mnohem slabší, než jaká dokázaly vidět dřívější přehlídky.
 
 <!-- S68 -->
 Jestli je Planeta X2 skutečná,

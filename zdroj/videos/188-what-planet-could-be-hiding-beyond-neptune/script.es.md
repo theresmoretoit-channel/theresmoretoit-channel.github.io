@@ -10,7 +10,7 @@ sorprendentemente difíciles de explicar.
 
 <!-- S03 -->
 Este noviembre, un nuevo estudio
-le puso nombre a uno de los posibles culpables.
+le puso nombre a un posible culpable.
 Un planeta
 de entre una y dos veces la masa de la Tierra.
 
@@ -47,15 +47,15 @@ Y también miles de cuerpos más pequeños.
 <!-- S09 -->
 La mayoría se porta bien.
 La gravedad de Neptuno los arrea,
-les da empujoncitos
+los empuja
 y a veces los lanza lejos.
 
 <!-- S10 -->
 Pero algunos no encajan.
 Unos pocos viajan muy por encima
 del plano de los planetas.
-Algunos tienen órbitas tan inclinadas
-que incluso giran en sentido contrario.
+Algunos están tan inclinados
+que incluso orbitan al revés.
 
 <!-- S11 -->
 Y algunos nunca se acercan siquiera a Neptuno.
@@ -78,7 +78,7 @@ Sedna no está sola.
 Este estudio cuenta 11
 de estos objetos extremos,
 y 6 de ellos, como Sedna,
-nunca se acercan tanto a Neptuno como para que les afecte mucho.
+nunca se acercan lo bastante a Neptuno como para que su gravedad influya.
 
 <!-- S15 -->
 En nuestros modelos,
@@ -97,7 +97,7 @@ de donde los cálculos decían que debía estar.
 
 <!-- S18 -->
 En Francia, Urbain Le Verrier calculó
-dónde tendría que estar un planeta aún no observado
+dónde tendría que estar un planeta invisible
 para sacarlo de su rumbo.
 
 <!-- S19 -->
@@ -112,7 +112,7 @@ Uno de los grandes triunfos de la gravedad.
 
 <!-- S21 -->
 La idea detrás del Planeta X2 es la misma,
-solo que todo lleva mucho más tiempo.
+solo que mucho más lenta.
 Un planeta lejano no necesita
 desviar objetos en un solo encuentro.
 
@@ -134,7 +134,7 @@ A principios del siglo XX, Percival Lowell
 salió a buscar lo que llamaba el Planeta X.
 
 <!-- S25 -->
-Creía que algo que nadie había visto
+Creía que algo invisible
 seguía tirando de Urano.
 En 1930, en su observatorio,
 Clyde Tombaugh encontró Plutón.
@@ -142,13 +142,13 @@ Clyde Tombaugh encontró Plutón.
 <!-- S26 -->
 Pero Plutón era demasiado pequeño
 para tirar de nada.
-El planeta cuya posición había calculado Lowell
+El planeta que Lowell había calculado
 nunca apareció.
 
 <!-- S27 -->
 El sospechoso más conocido llegó en 2016.
 Konstantin Batygin y Mike Brown
-plantearon la existencia del Planeta Nueve.
+propusieron el Planeta Nueve.
 
 <!-- S28 -->
 Una supertierra,
@@ -156,22 +156,22 @@ quizá de 5 a 10 veces la masa de la Tierra,
 cientos de veces más lejos que nosotros.
 
 <!-- S29 -->
-La pista era la orientación de las órbitas.
-En algunos de los objetos más lejanos,
-las órbitas parecían apuntar
+Su pista era la alineación.
+Algunos de los objetos más lejanos
+parecían tener sus órbitas apuntando
 más o menos en la misma dirección.
 
 <!-- S30 -->
-Pero otros astrónomos lo pusieron a prueba.
+Pero otros astrónomos lo comprobaron.
 Un equipo dirigido por Pedro Bernardinelli
 revisó el Dark Energy Survey
-y no encontró señales claras de esa orientación común.
+y no encontró señales claras de él.
 
 <!-- S31 -->
-Esa orientación común podría deberse solo
-a las zonas donde casualmente miraron los telescopios.
+La alineación podría deberse solo
+a dónde miraban los telescopios por casualidad.
 El Planeta Nueve no está descartado.
-Pero la principal pista a su favor se debilitó.
+Pero su pista principal se debilitó.
 
 <!-- S32 -->
 El propio Bernardinelli
@@ -240,8 +240,8 @@ durante los 4500 millones de años completos.
 <!-- S44 -->
 Y esta vez, los cuerpos helados
 empezaron a parecerse a los reales.
-Órbitas que se alejaban de Neptuno.
-Órbitas que se inclinaban mucho.
+Órbitas alejadas de Neptuno.
+Órbitas muy inclinadas.
 
 <!-- S45 -->
 Las mejores versiones produjeron órbitas como las
@@ -259,7 +259,7 @@ Entonces, si está ahí fuera,
 
 <!-- S48 -->
 Porque la luz del Sol se debilita rápido.
-A 200 veces nuestra distancia al Sol,
+A 200 veces la distancia de la Tierra,
 el Sol es 40.000 veces
 más tenue que aquí.
 
@@ -280,7 +280,7 @@ Nadie sabe en qué punto de su órbita está.
 Podría estar casi en cualquier parte del cielo.
 Así que no buscas en un solo punto.
 Rastreas zonas enormes
-en busca de un punto tenue que se mueve muy despacio.
+en busca de un punto tenue y muy lento.
 
 <!-- S52 -->
 Y hay motivos para ser prudentes.
@@ -289,12 +289,12 @@ Una simulación no es una observación.
 <!-- S53 -->
 El estudio muestra que un planeta así
 podría moldear las órbitas que vemos.
-No demuestra que lo haga.
+No que lo haga.
 
 <!-- S54 -->
 Y los modelos no son perfectos.
 Comparados con el Dark Energy Survey,
-predijeron menos objetos de los observados
+predijeron muy pocos objetos
 en las órbitas más grandes.
 
 <!-- S55 -->
@@ -303,13 +303,13 @@ también encajan con los modelos sin el planeta,
 así que esas coincidencias por sí solas no prueban nada.
 
 <!-- S56 -->
-Y no vemos todo el sistema solar exterior igual de bien.
+Y no vemos el sistema solar exterior de forma uniforme.
 Encontramos lo que es lo bastante brillante
 y lo que está donde han mirado nuestros telescopios.
 
 <!-- S57 -->
 Once órbitas raras podrían ser un patrón.
-O, en parte, un reflejo de cómo hemos buscado.
+O, en parte, un reflejo de nuestra propia búsqueda.
 
 <!-- S58 -->
 Y hay una advertencia más antigua.
@@ -318,11 +318,11 @@ Le Verrier volvió a intentar el mismo truco.
 
 <!-- S59 -->
 La órbita de Mercurio giraba lentamente,
-algo más rápido de lo que explicaba la gravedad planetaria.
+un poco más rápido de lo que los planetas podían explicar.
 
 <!-- S60 -->
-Así que en 1859 propuso que existía
-otro planeta aún no observado,
+Así que en 1859 propuso
+otro planeta invisible,
 más cerca del Sol que Mercurio.
 Hasta recibió un nombre.
 Vulcano.
@@ -360,17 +360,17 @@ cada pocas noches.
 
 <!-- S67 -->
 Captará objetos lejanos
-mucho más débiles que los que detectaban los sondeos anteriores.
+mucho más débiles de lo que podían ver los sondeos anteriores.
 
 <!-- S68 -->
 Si el Planeta X2 es real,
-las órbitas de esos objetos deberían llevar sus huellas.
+sus órbitas deberían mostrar sus huellas.
 Rubin incluso podría captar el propio planeta.
 
 <!-- S69 -->
 O las huellas no estarán ahí,
-y el Planeta X2 correrá la suerte de Vulcano.
-En cualquier caso, sabremos algo más.
+y el Planeta X2 se unirá a Vulcano.
+En cualquier caso, aprendemos algo.
 
 <!-- S70 -->
 Porque lo más extraño no es el planeta.
@@ -384,5 +384,5 @@ Así que aquí va una pregunta para ti.
 Si Rubin busca durante 10 años
 y no encuentra nada,
 ¿darías al Planeta X2 por muerto
-o dirías que solo está mejor escondido?
+o solo por mejor escondido?
 Cuéntamelo en los comentarios.

@@ -1,5 +1,5 @@
 <!-- S01 -->
-Đoạn văn này nói về tháp nhà thờ.
+Đoạn văn này nói về tháp chuông nhà thờ.
 Ai đã xây chúng ở nước Anh thời trung cổ,
 và xây như thế nào.
 
@@ -25,7 +25,7 @@ Thỏ rừng đuôi trắng.
 Thỏ rừng đuôi xanh lam.
 Thỏ rừng đuôi đỏ.
 Thỏ rừng đuôi vàn...
-và đoạn trích dừng ở đó, ngay giữa một từ.
+và đoạn trích dừng ở đó, giữa chừng một chữ.
 
 <!-- S06 -->
 Công bằng mà nói, mô hình đầu tiên
@@ -56,9 +56,9 @@ những thứ hiếm gặp.
 Các nhà thống kê gọi những thứ hiếm gặp
 ở rìa của một phân phối
 là “phần đuôi”.
-Sau chừng ấy chú thỏ rừng,
-thì đó chỉ là trùng hợp.
-Nhưng trùng hợp thế cũng hay thật.
+Với chừng ấy chú thỏ rừng,
+đó là một sự trùng hợp.
+Nhưng là một sự trùng hợp khéo.
 
 <!-- S11 -->
 Để thấy chuyện này diễn ra nhanh thế nào,
@@ -95,7 +95,7 @@ tổng số từ được dùng.
 
 <!-- S16 -->
 Trong mô phỏng này,
-một khi một từ biến mất khỏi dữ liệu,
+một khi một từ rơi khỏi dữ liệu,
 nó không thể được truyền lại.
 Thế hệ sau không bao giờ thấy nó,
 nên cũng không bao giờ học được nó.
@@ -103,7 +103,7 @@ nên cũng không bao giờ học được nó.
 <!-- S17 -->
 Đó là toàn bộ vấn đề
 gói gọn trong một câu.
-Mô hình lúc nào cũng chỉ thấy một mẫu,
+Mô hình chỉ luôn thấy một mẫu,
 mà một mẫu không bao giờ cho thấy toàn cảnh.
 
 <!-- S18 -->
@@ -114,17 +114,17 @@ Phần lớn giá trị nằm ở giữa,
 càng ra rìa càng ít dần.
 
 <!-- S19 -->
-Chọn ngẫu nhiên 100 điểm từ nó.
-Từ các điểm đó, tính ra một đường cong mới.
-Chọn ngẫu nhiên 100 điểm mới
+Lấy 100 điểm từ nó.
+Tính ra đường cong mà các điểm đó gợi ý.
+Lấy 100 điểm mới
 từ đường cong đó.
 Rồi lặp lại.
 
 <!-- S20 -->
 Lần nào cũng vậy,
-đường cong mới thu được
-lại hơi rộng quá,
-hoặc hơi hẹp quá.
+đường cong mới lại ra
+hơi rộng quá một chút,
+hoặc hơi hẹp quá một chút.
 Hoàn toàn ngẫu nhiên.
 Lẽ ra mọi thứ phải bù trừ cho nhau.
 
@@ -168,16 +168,16 @@ Và mỗi đường lại trôi đi một nơi khác.
 
 <!-- S27 -->
 Trung bình vẫn giữ ổn định
-vì ở một số ít lần chạy,
-đường cong phình ra cực kỳ rộng,
-và bù lại
-cho tất cả những đường đang co lại.
+vì một số ít lần chạy
+phình ra cực kỳ rộng,
+và chúng bù lại
+cho tất cả những lần đang co lại.
 
 <!-- S28 -->
 Sau 1.000 thế hệ,
-ở 96 trên 100 lần chạy,
-phương sai đã co xuống dưới một phần mười
-so với ban đầu.
+96 trên 100 lần chạy
+đã co xuống dưới một phần mười
+phương sai ban đầu.
 
 <!-- S29 -->
 Với mô hình đơn giản này,
@@ -185,7 +185,7 @@ các nhà nghiên cứu đã chứng minh
 nó kết thúc ở đâu.
 Với xác suất bằng một,
 phương sai tiến về không.
-Mỗi lần chạy, đường cong co thành một đỉnh nhọn, hẹp.
+Mỗi lần chạy co lại thành một đỉnh nhọn và hẹp.
 Chỉ là mỗi lần một đỉnh khác.
 
 <!-- S30 -->
@@ -198,7 +198,7 @@ Và đó là lý do chuyện này rất khó nhận ra.
 Mỗi thế hệ trông
 gần như y hệt thế hệ trước.
 Mỗi bước đều rất nhỏ,
-và có thể đi theo một trong hai hướng.
+và có thể đi theo hướng nào cũng được.
 
 <!-- S32 -->
 Nhưng các bước không triệt tiêu nhau.
@@ -217,7 +217,7 @@ Và web đang ngày càng đầy
 văn bản do AI viết.
 
 <!-- S35 -->
-Một phân tích đã xem xét 55.000
+Một phân tích đã lấy 55.000
 bài viết tiếng Anh
 từ một trong những kho lưu trữ web công khai đó.
 Đến năm 2025, khoảng một nửa số bài viết mới
@@ -234,12 +234,12 @@ nên hãy dè dặt với con số chính xác.
 <!-- S37 -->
 Có thể bạn từng nghe một con số lớn hơn.
 Tới 90% mọi thứ trên mạng
-đến năm 2026 có thể do AI tạo ra.
+có thể do AI tạo ra vào năm 2026.
 
 <!-- S38 -->
 Con số đó đến từ một báo cáo năm 2022
 của Europol, cơ quan cảnh sát của EU.
-Nguồn của con số ấy là một chú thích
+Nguồn của nó là một chú thích
 dẫn tới một cuốn sách.
 
 <!-- S39 -->
@@ -286,7 +286,7 @@ dùng để huấn luyện nó
 <!-- S45 -->
 Một cách có chủ đích.
 Và nó hiệu quả.
-Trong các thử nghiệm của Microsoft, việc học thêm nhiều lượt
+Trong các thử nghiệm của họ, việc học thêm nhiều lượt
 trên văn bản do AI viết
 cho kết quả tốt hơn việc thêm văn bản mới
 từ web.
@@ -305,9 +305,9 @@ văn bản đó được tạo ra.
 Nó được viết bởi một mô hình mạnh hơn
 mô hình đang được huấn luyện.
 Nó đã được lọc và kiểm tra.
-Nó xuất phát từ văn bản do con người viết.
-Và dữ liệu do con người tạo ra
-vẫn luôn nằm trong dữ liệu huấn luyện.
+Nó bắt đầu từ tư liệu của con người.
+Và dữ liệu của con người
+vẫn luôn được giữ lại trong hỗn hợp.
 
 <!-- S49 -->
 Hãy so sánh với vòng lặp
@@ -328,7 +328,7 @@ chạy lại vòng lặp với đúng một thay đổi.
 Thay vì thay dữ liệu cũ
 bằng dữ liệu mới,
 họ giữ lại tất cả,
-và tiếp tục bổ sung dữ liệu mới.
+và tiếp tục bổ sung.
 
 <!-- S52 -->
 Khi dữ liệu bị thay thế,
@@ -347,9 +347,9 @@ là đường cong vẫn chưa sụp đổ
 sau 1.000 thế hệ.
 
 <!-- S54 -->
-Dữ liệu do AI viết chiếm bao nhiêu thì an toàn
+Bao nhiêu dữ liệu do AI viết là an toàn
 vẫn còn đang được tranh cãi.
-Một số nhà nghiên cứu cho rằng chiếm phần lớn cũng được,
+Một số nhà nghiên cứu cho rằng phần lớn có thể an toàn,
 nếu được lọc.
 Một bài báo lý thuyết lập luận
 rằng trong một số điều kiện,
@@ -369,9 +369,9 @@ những điều quan trọng với các nhóm yếu thế.
 <!-- S57 -->
 Văn bản do AI viết sẽ không tự
 biến mất.
-Muốn văn bản do con người viết còn tồn tại,
-thì ai đó phải lưu giữ chúng,
-và ghi lại chúng đến từ đâu.
+Nếu phần của con người cần được giữ lại lâu dài,
+thì ai đó phải lưu giữ nó,
+và ghi lại nó đến từ đâu.
 
 <!-- S58 -->
 Vậy nếu AI có thể học

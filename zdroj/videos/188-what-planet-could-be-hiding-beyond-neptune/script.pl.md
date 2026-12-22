@@ -30,7 +30,7 @@ Astronomowie już kiedyś tropili planety
 po ich grawitacji.
 Jedna z tych planet okazała się Neptunem.
 Inna w ogóle nie istniała.
-Więc z którym przypadkiem mamy do czynienia tym razem?
+Więc którą z nich okaże się ta?
 
 <!-- S07 -->
 Żeby zobaczyć problem,
@@ -47,14 +47,14 @@ A także tysiące mniejszych ciał.
 <!-- S09 -->
 Większość z nich zachowuje się grzecznie.
 Grawitacja Neptuna zagania je jak stado,
-lekko popycha
+popycha
 i czasem wyrzuca daleko.
 
 <!-- S10 -->
 Ale niektóre nie pasują.
 Kilka krąży wysoko ponad
 płaszczyzną planet.
-Orbity niektórych są nachylone tak stromo,
+Niektóre są nachylone tak stromo,
 że krążą nawet w przeciwną stronę.
 
 <!-- S11 -->
@@ -70,12 +70,12 @@ Ponad dwa razy dalej niż Neptun.
 
 <!-- S13 -->
 W najdalszym punkcie
-znajduje się mniej więcej 900 razy
+oddala się mniej więcej 900 razy
 dalej od Słońca niż my.
 
 <!-- S14 -->
 Sedna nie jest sama.
-To badanie wymienia 11
+To badanie liczy 11
 takich ekstremalnych obiektów,
 a 6 z nich, tak jak Sedna,
 nigdy nie zbliża się do Neptuna na tyle, żeby miało to znaczenie.
@@ -92,12 +92,12 @@ ale dlatego, że obserwujesz, co robi z sąsiadami.
 
 <!-- S17 -->
 Tak właśnie odkryto samego Neptuna.
-Już w latach 40. XIX wieku Uran był
+W latach 40. XIX wieku Uran znalazł się
 gdzie indziej, niż wynikało z obliczeń.
 
 <!-- S18 -->
 We Francji Urbain Le Verrier obliczył,
-gdzie musiałaby być niezaobserwowana planeta,
+gdzie musiałaby być niewidoczna planeta,
 żeby ściągać go z kursu.
 
 <!-- S19 -->
@@ -123,7 +123,7 @@ albo mocno ją nachylić.
 
 <!-- S23 -->
 A jeśli wiele dziwnych orbit
-ma te same odciski palców,
+nosi te same odciski palców,
 to jest trop.
 Ale trop to jeszcze nie planeta.
 
@@ -134,7 +134,7 @@ Na początku XX wieku Percival Lowell
 zaczął szukać czegoś, co nazwał Planetą X.
 
 <!-- S25 -->
-Uważał, że coś niezaobserwowanego
+Uważał, że coś niewidocznego
 wciąż ciągnie Urana.
 W 1930 roku w jego obserwatorium
 Clyde Tombaugh odkrył Plutona.
@@ -142,21 +142,21 @@ Clyde Tombaugh odkrył Plutona.
 <!-- S26 -->
 Ale Pluton był o wiele za mały,
 żeby cokolwiek ciągnąć.
-Planety, której położenie obliczył Lowell,
+Planety, którą obliczył Lowell,
 nigdy nie znaleziono.
 
 <!-- S27 -->
 Najbardziej znany podejrzany pojawił się w 2016 roku.
 Konstantin Batygin i Mike Brown
-postulowali istnienie Dziewiątej Planety.
+zaproponowali Dziewiątą Planetę.
 
 <!-- S28 -->
-Superziemi,
-może 5 do 10 razy masywniejszej od Ziemi,
+Superziemię,
+może 5 do 10 razy masywniejszą od Ziemi,
 setki razy dalej niż my.
 
 <!-- S29 -->
-Wskazówką była podobna orientacja orbit.
+Jej tropem było ułożenie orbit.
 Niektóre z najdalszych obiektów
 wydawały się mieć orbity skierowane
 mniej więcej w tę samą stronę.
@@ -165,13 +165,13 @@ mniej więcej w tę samą stronę.
 Ale inni astronomowie to sprawdzili.
 Zespół kierowany przez Pedra Bernardinellego
 przejrzał dane Dark Energy Survey
-i nie znalazł wyraźnych oznak tej zgodności.
+i nie znalazł wyraźnego śladu tej planety.
 
 <!-- S31 -->
-Ta zgodność może być skutkiem tego,
+To ułożenie może być skutkiem tego,
 gdzie akurat patrzyły teleskopy.
 Dziewiąta Planeta nie jest wykluczona.
-Ale główny argument za nią osłabł.
+Ale jej główny trop osłabł.
 
 <!-- S32 -->
 Ten sam Bernardinelli
@@ -181,7 +181,7 @@ wyjaśniać coś innego.
 
 <!-- S33 -->
 Byłaby mniejsza,
-miałaby od jednej do dwóch mas Ziemi.
+od jednej do dwóch mas Ziemi.
 W najbliższym punkcie
 około 200 razy
 dalej od Słońca niż Ziemia.
@@ -189,7 +189,7 @@ dalej od Słońca niż Ziemia.
 <!-- S34 -->
 W najdalszym
 gdzieś między 500 a 800.
-Neptun, jak pamiętasz, krąży 30 razy dalej.
+Neptun, pamiętaj, jest na 30.
 
 <!-- S35 -->
 Jedno okrążenie trwałoby
@@ -225,11 +225,11 @@ tych, do których Neptun nigdy się nie zbliża.
 
 <!-- S41 -->
 Potem małe planety, które powstały
-wśród olbrzymów i zostały wypchnięte na obrzeża.
+wśród olbrzymów i zostały wyrzucone na zewnątrz.
 Nie przetrwały.
 
 <!-- S42 -->
-Większość została wyrzucona z Układu lub zniszczona
+Większość została wyrzucona lub zniszczona
 w ciągu kilkudziesięciu milionów lat,
 na długo zanim mogła cokolwiek ukształtować.
 
@@ -240,8 +240,8 @@ przez całe 4,5 miliarda lat.
 <!-- S44 -->
 I tym razem lodowe ciała
 zaczęły przypominać te prawdziwe.
-Orbity odsuwały się od Neptuna.
-Orbity mocno się nachylały.
+Orbity odsunięte od Neptuna.
+Orbity mocno nachylone.
 
 <!-- S45 -->
 Najlepsze wersje dały orbity podobne do orbit
@@ -259,7 +259,7 @@ dlaczego nikt jej nie sfotografował?
 
 <!-- S48 -->
 Bo światło słoneczne szybko słabnie.
-W odległości 200 razy większej niż ziemska
+W odległości 200 razy większej niż Ziemia
 Słońce jest 40 tysięcy razy
 słabsze niż tutaj.
 
@@ -289,7 +289,7 @@ Symulacja to nie obserwacja.
 <!-- S53 -->
 Badanie pokazuje, że taka planeta
 mogłaby kształtować orbity, które widzimy.
-Nie pokazuje jednak, że naprawdę to robi.
+Ale nie, że to robi.
 
 <!-- S54 -->
 A modele nie są doskonałe.
@@ -303,13 +303,13 @@ pasuje do modeli także bez planety,
 więc same te zgodności niczego nie dowodzą.
 
 <!-- S56 -->
-A nie każdy zakątek obrzeży Układu widzimy równie dobrze.
+A zewnętrzny Układ Słoneczny widzimy nierównomiernie.
 Znajdujemy to, co jest dość jasne,
 i to, co leży tam, gdzie patrzyły nasze teleskopy.
 
 <!-- S57 -->
-Jedenaście dziwnych orbit to może być prawidłowość.
-Albo po części odbicie tego, jak i gdzie szukaliśmy.
+Jedenaście dziwnych orbit to może być wzór.
+Albo po części obraz naszych własnych poszukiwań.
 
 <!-- S58 -->
 Jest też starsze ostrzeżenie.
@@ -318,11 +318,11 @@ Le Verrier spróbował tej samej sztuczki jeszcze raz.
 
 <!-- S59 -->
 Orbita Merkurego powoli się obracała,
-trochę szybciej, niż dało się wyjaśnić wpływem planet.
+trochę szybciej, niż planety mogły to wyjaśnić.
 
 <!-- S60 -->
-Więc w 1859 roku postulował istnienie
-kolejnej niezaobserwowanej planety,
+Więc w 1859 roku zaproponował
+kolejną niewidoczną planetę,
 bliżej Słońca niż Merkury.
 Dostała nawet nazwę.
 Wulkan.
@@ -346,7 +346,7 @@ a my wypełniliśmy ją planetą.
 Ten sam astronom.
 Ta sama metoda.
 Raz nowa planeta.
-Raz planeta, której istnienia potrzebowaliśmy.
+Raz planeta, która musiała istnieć, bo jej potrzebowaliśmy.
 
 <!-- S65 -->
 To którą z nich jest Planeta X2?
@@ -360,11 +360,11 @@ co kilka nocy.
 
 <!-- S67 -->
 Wychwyci odległe obiekty
-dużo słabsze, niż rejestrowały wcześniejsze przeglądy.
+dużo słabsze, niż mogły dostrzec wcześniejsze przeglądy.
 
 <!-- S68 -->
 Jeśli Planeta X2 istnieje,
-na ich orbitach powinny być jej odciski.
+ich orbity powinny nosić jej odciski.
 Obserwatorium może nawet wypatrzyć samą planetę.
 
 <!-- S69 -->
@@ -383,6 +383,6 @@ czy o jedną więcej.
 Mam więc do ciebie pytanie.
 Gdyby obserwatorium szukało przez 10 lat
 i nic nie znalazło,
-skreśliłbyś Planetę X2
-czy uznałbyś, że jest tylko lepiej ukryta?
+uznałbyś Planetę X2 za martwą
+czy tylko za lepiej ukrytą?
 Napisz w komentarzach.

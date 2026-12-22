@@ -26,9 +26,9 @@ Miksi jotkut eivät pysty kuvittelemaan mitään?
 ```
 
 ```
-Sulje silmäsi ja kuvittele omena. Useimmat näkevät jotain, haaleaa tai eloisaa. Jotkut eivät näe mitään, ja monet heistä huomaavat vasta aikuisena, että kaikki muut näkevät. Ilmiön nimi on afantasia.
+Sulje silmäsi ja kuvittele omena. Useimmat näkevät jotain, haalean tai eloisan. Jotkut eivät näe mitään, ja monet heistä huomaavat vasta aikuisena, että kaikki muut näkevät. Ilmiön nimi on afantasia.
 
-Yli sadan vuoden ajan ainoa todiste oli se, mitä ihmiset kertoivat omasta mielestään. Tämä video seuraa, miten tutkijat oppivat testaamaan mielen silmää kysymättä: pupillit, jotka reagoivat kuviteltuun valoon, temppu molemmilla silmillä ja aivokuvaukset, joissa etsitään itse kuvaa. Sitten video tarkastelee, mihin ihmiset ilman mielen silmää silti pystyvät, mikä muuttuu heidän muistoissaan ja pelossaan ja mitä kaikki tämä kertoo kuvittelusta.
+Yli sadan vuoden ajan ainoa todiste oli se, mitä ihmiset kertoivat omasta mielestään. Tämä video seuraa, miten tutkijat oppivat testaamaan mielen silmää kysymättä: pupillit, jotka reagoivat kuviteltuun valoon, temppu molemmilla silmillä ja aivokuvaukset, joissa etsitään itse kuvaa. Sitten se katsoo, mihin ihmiset ilman mielen silmää silti pystyvät, mikä muuttuu heidän muistoissaan ja pelossaan, ja mitä kaikki tämä kertoo kuvittelusta.
 
 Lähteet: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -66,7 +66,7 @@ Pourquoi certaines personnes ne peuvent-elles rien imaginer ?
 ```
 Ferme les yeux et imagine une pomme. La plupart des gens voient quelque chose, flou ou net. Certaines personnes ne voient rien du tout, et beaucoup découvrent seulement à l'âge adulte que les autres, eux, voient quelque chose. Ça s'appelle l'aphantasie.
 
-Pendant plus d'un siècle, la seule preuve était ce que les gens disaient de leur propre esprit. Cette vidéo retrace comment les chercheurs ont appris à tester l'œil intérieur sans poser de questions : des pupilles qui réagissent à une lumière imaginée, une astuce avec les deux yeux, et des scanners du cerveau qui cherchent l'image elle-même. Puis elle examine ce que les personnes sans œil intérieur arrivent quand même à faire, ce qui change dans leurs souvenirs et dans leur peur, et ce que tout cela dit de l'imagination.
+Pendant plus d'un siècle, la seule preuve était ce que les gens disaient de leur propre esprit. Cette vidéo suit la façon dont les chercheurs ont appris à tester l'œil intérieur sans poser de questions : des pupilles qui réagissent à une lumière imaginée, une astuce avec les deux yeux, et des scanners du cerveau qui cherchent l'image elle-même. Puis elle regarde ce que les personnes sans œil intérieur arrivent quand même à faire, ce qui change dans leurs souvenirs et dans leur peur, et ce que tout cela dit de l'imagination.
 
 Sources : Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -104,7 +104,7 @@ Kenapa Ada Orang yang Tidak Bisa Membayangkan Apa Pun?
 ```
 Pejamkan matamu dan bayangkan sebuah apel. Kebanyakan orang melihat sesuatu, samar atau jelas. Sebagian orang sama sekali tidak melihat apa-apa, dan banyak dari mereka baru sadar saat dewasa bahwa orang lain bisa melihatnya. Namanya afantasia.
 
-Selama lebih dari seabad, satu-satunya bukti adalah apa yang dikatakan orang tentang pikirannya sendiri. Video ini mengikuti bagaimana para peneliti belajar menguji gambaran di dalam pikiran tanpa bertanya: pupil yang bereaksi terhadap cahaya yang dibayangkan, trik dengan kedua mata, dan pemindaian otak yang mencari gambaran itu sendiri. Lalu video ini melihat apa yang tetap bisa dilakukan orang yang tidak punya gambaran di dalam pikiran, apa yang berubah pada kenangan dan rasa takut mereka, dan apa artinya semua itu bagi imajinasi.
+Selama lebih dari seabad, satu-satunya bukti adalah apa yang dikatakan orang tentang pikirannya sendiri. Video ini mengikuti bagaimana para peneliti belajar menguji mata batin tanpa bertanya: pupil yang bereaksi terhadap cahaya yang dibayangkan, trik dengan kedua mata, dan pemindaian otak yang mencari gambarnya sendiri. Lalu video ini melihat apa yang tetap bisa dilakukan orang tanpa mata batin, apa yang berubah pada kenangan dan rasa takut mereka, dan apa artinya semua itu bagi imajinasi.
 
 Sumber: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -142,7 +142,7 @@ Perché alcune persone non riescono a immaginare niente?
 ```
 Chiudi gli occhi e immagina una mela. La maggior parte delle persone vede qualcosa, in modo tenue o vivido. Alcune non vedono proprio niente, e molte scoprono solo da adulte che gli altri invece vedono. Si chiama afantasia.
 
-Per più di un secolo l'unica prova è stata ciò che le persone dicevano della propria mente. Questo video racconta come i ricercatori hanno imparato a mettere alla prova l'occhio della mente senza fare domande: pupille che reagiscono a una luce immaginata, un trucco con entrambi gli occhi e scansioni del cervello che cercano l'immagine stessa. Poi esamina cosa riescono comunque a fare le persone senza occhio della mente, cosa cambia nei loro ricordi e nella loro paura, e cosa dice tutto questo dell'immaginazione.
+Per più di un secolo l'unica prova è stata ciò che le persone dicevano della propria mente. Questo video segue come i ricercatori hanno imparato a mettere alla prova l'occhio della mente senza fare domande: pupille che reagiscono a una luce immaginata, un trucco con entrambi gli occhi e scansioni del cervello che cercano l'immagine stessa. Poi guarda cosa riescono comunque a fare le persone senza occhio della mente, cosa cambia nei loro ricordi e nella loro paura, e cosa dice tutto questo dell'immaginazione.
 
 Fonti: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -236,7 +236,7 @@ ROZDZIAŁY
 05:13 Dwa rodzaje pamiętania
 05:52 Straszne historie
 06:23 Czym jest wyobrażanie?
-06:55 30 lat, nie zauważając tego
+06:55 30 lat bez zauważenia
 
 ŹRÓDŁA ILUSTRACJI
 Ed Catmull at Web Summit 2015 — Web Summit, CC BY 2.0
@@ -292,9 +292,9 @@ Neden Bazı İnsanlar Hiçbir Şeyi Gözünde Canlandıramaz?
 ```
 
 ```
-Gözlerini kapat ve bir elma hayal et. Çoğu insan soluk ya da canlı bir şey görür. Bazı insanlar ise hiçbir şey görmez ve birçoğu, başkalarının gerçekten gördüğünü ancak yetişkinken fark eder. Buna afantazi deniyor.
+Gözlerini kapat ve bir elma hayal et. Çoğu insan soluk ya da canlı bir şey görür. Bazı insanlar ise hiçbir şey görmez ve çoğu, başkalarının gerçekten gördüğünü ancak yetişkinken fark eder. Buna afantazi deniyor.
 
-Yüz yılı aşkın bir süre boyunca tek kanıt, insanların kendi zihinleri hakkında söyledikleriydi. Bu video, araştırmacıların zihin gözünü soru sormadan test etmeyi nasıl öğrendiğini anlatıyor: hayal edilen ışığa tepki veren göz bebekleri, iki gözle yapılan bir numara ve görüntünün kendisini arayan beyin taramaları. Ardından zihin gözü olmayan insanların yine de neler yapabildiğine, anılarında ve korkularında nelerin değiştiğine ve tüm bunların hayal etmek hakkında ne söylediğine bakıyor.
+Yüz yılı aşkın bir süre boyunca tek kanıt, insanların kendi zihinleri hakkında söyledikleriydi. Bu video, araştırmacıların zihin gözünü soru sormadan test etmeyi nasıl öğrendiğini izliyor: hayal edilen ışığa tepki veren göz bebekleri, iki gözle yapılan bir numara ve görüntünün kendisini arayan beyin taramaları. Ardından zihin gözü olmayan insanların yine de neler yapabildiğine, anılarında ve korkularında nelerin değiştiğine ve tüm bunların hayal etmek hakkında ne söylediğine bakıyor.
 
 Kaynaklar: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -330,7 +330,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 
 ```
-Заплющ очі й уяви яблуко. Більшість людей щось бачить, бліде чи яскраве. Дехто не бачить зовсім нічого, і багато хто з них лише в дорослому віці дізнається, що інші справді бачать. Це називається афантазією.
+Заплющ очі й уяви яблуко. Більшість людей щось бачить, бліде чи яскраве. Дехто не бачить зовсім нічого, і багато хто з них лише в дорослому віці дізнається, що інші справді бачать. Це називається афантазія.
 
 Понад століття єдиним доказом було те, що люди розповідали про власний розум. Це відео простежує, як дослідники навчилися перевіряти внутрішній зір, не питаючи: зіниці, що реагують на уявне світло, трюк з обома очима і сканування мозку, які шукають сам образ. Потім воно розглядає, що люди без внутрішнього зору все одно вміють, що змінюється в їхніх спогадах і страху і що все це говорить про уяву.
 
@@ -350,7 +350,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 05:13 Два способи пам’ятати
 05:52 Страшні історії
 06:23 Що таке уява?
-06:55 30 років, не помічаючи цього
+06:55 30 років не помічаючи
 
 АВТОРИ ЗОБРАЖЕНЬ
 Ed Catmull at Web Summit 2015 — Web Summit, CC BY 2.0
@@ -370,7 +370,7 @@ Vì sao có người không thể hình dung bất cứ thứ gì?
 ```
 Hãy nhắm mắt lại và hình dung một quả táo. Hầu hết mọi người đều thấy gì đó, mờ nhạt hay rõ nét. Có những người hoàn toàn không thấy gì, và nhiều người trong số họ chỉ phát hiện khi đã trưởng thành rằng người khác thật sự nhìn thấy. Hiện tượng này gọi là aphantasia.
 
-Suốt hơn một thế kỷ, bằng chứng duy nhất là những gì người ta kể về tâm trí của chính mình. Video này kể lại cách các nhà nghiên cứu học được cách kiểm tra "con mắt tâm trí" mà không cần hỏi: đồng tử phản ứng với ánh sáng tưởng tượng, một mẹo với cả hai mắt, và việc chụp não để tìm chính hình ảnh ấy. Sau đó, video xem những người không có "con mắt tâm trí" vẫn làm được gì, điều gì thay đổi trong ký ức và nỗi sợ của họ, và tất cả những điều đó nói gì về trí tưởng tượng.
+Suốt hơn một thế kỷ, bằng chứng duy nhất là những gì người ta kể về tâm trí của chính mình. Video này theo chân cách các nhà nghiên cứu học được cách kiểm tra "con mắt tâm trí" mà không cần hỏi: đồng tử phản ứng với ánh sáng tưởng tượng, một mẹo với cả hai mắt, và những lần chụp não đi tìm chính hình ảnh ấy. Sau đó, video xem những người không có "con mắt tâm trí" vẫn làm được gì, điều gì thay đổi trong ký ức và nỗi sợ của họ, và tất cả những điều đó nói gì về trí tưởng tượng.
 
 Nguồn: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -385,7 +385,7 @@ CHƯƠNG
 02:36 Một mẹo với cả hai mắt
 03:06 Bên trong bộ não
 04:17 Không cần hình ảnh
-05:13 Hai cách nhớ lại
+05:13 Hai kiểu ghi nhớ
 05:52 Những câu chuyện đáng sợ
 06:23 Tưởng tượng là gì?
 06:55 30 năm không nhận ra
@@ -406,9 +406,9 @@ Proč si někteří lidé nedokážou nic představit?
 ```
 
 ```
-Zavři oči a představ si jablko. Většina lidí něco uvidí, matně nebo živě. Někteří ale neuvidí vůbec nic a mnozí z nich teprve v dospělosti zjistí, že ostatní opravdu něco vidí. Říká se tomu afantazie.
+Zavři oči a představ si jablko. Většina lidí něco uvidí, matně, nebo živě. Někdo ale neuvidí vůbec nic, a mnozí z nich teprve v dospělosti zjistí, že ostatní opravdu něco vidí. Říká se tomu afantazie.
 
-Přes sto let byla jediným dokladem slova lidí o jejich vlastní mysli. Tohle video sleduje, jak se vědci naučili vnitřní zrak vyzkoušet, aniž by se ptali: zornice, které reagují na pouhou představu světla, trik s oběma očima a skeny mozku, které hledají samotný obraz. Pak ukáže, co lidé bez vnitřního zraku přesto zvládnou, co se mění v jejich vzpomínkách a strachu a co to všechno říká o představivosti.
+Přes sto let byla jediným dokladem slova lidí o jejich vlastní mysli. Tohle video sleduje, jak se vědci naučili vnitřní zrak vyzkoušet, aniž by se ptali: zornice, které reagují na představené světlo, trik s oběma očima a skeny mozku, které hledají samotný obraz. Pak se dívá na to, co lidé bez vnitřního zraku přesto zvládnou, co se mění v jejich vzpomínkách a strachu, a co to všechno říká o představivosti.
 
 Zdroje: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -426,7 +426,7 @@ KAPITOLY
 05:13 Dva druhy vzpomínání
 05:52 Strašidelné příběhy
 06:23 Co je představivost?
-06:55 30 let, aniž si toho všiml
+06:55 30 let bez povšimnutí
 
 ZDROJE OBRÁZKŮ
 Ed Catmull at Web Summit 2015 — Web Summit, CC BY 2.0
@@ -446,7 +446,7 @@ Všechny ostatní archivní snímky jsou volné dílo.
 ```
 Cierra los ojos e imagina una manzana. La mayoría de la gente ve algo, tenue o vívido. Hay gente que no ve absolutamente nada, y muchos descubren ya de adultos que los demás sí ven. Se llama afantasía.
 
-Durante más de un siglo, la única prueba era lo que la gente decía sobre su propia mente. Este vídeo cuenta cómo los investigadores aprendieron a poner a prueba el ojo de la mente sin preguntar: pupilas que reaccionan a una luz imaginada, un truco con los dos ojos y escáneres cerebrales que buscan la propia imagen. Luego examina qué pueden seguir haciendo las personas sin ojo de la mente, qué cambia en sus recuerdos y en su miedo, y qué dice todo esto sobre imaginar.
+Durante más de un siglo, la única prueba era lo que la gente decía sobre su propia mente. Este vídeo sigue cómo los investigadores aprendieron a poner a prueba el ojo de la mente sin preguntar: pupilas que reaccionan a una luz imaginada, un truco con los dos ojos y escáneres cerebrales que buscan la propia imagen. Luego mira qué pueden seguir haciendo las personas sin ojo de la mente, qué cambia en sus recuerdos y en su miedo, y qué dice todo esto sobre imaginar.
 
 Fuentes: Galton, Statistics of Mental Imagery, Mind (1880); Zeman et al., Loss of imagery phenomenology with intact visuo-spatial task performance, Neuropsychologia (2010); Zeman, Dewar & Della Sala, Lives without imagery, Cortex (2015); Keogh & Pearson, The blind mind, Cortex (2018); Zeman et al., Phantasia, Cortex (2020); Dawes et al., Scientific Reports (2020); Wicken, Keogh & Pearson, Proceedings of the Royal Society B (2021); Kay, Keogh, Andrillon & Pearson, eLife (2022); Chang et al., Imageless imagery in aphantasia revealed by early visual cortex decoding, Current Biology (2025); Liu et al., Cortex (2025).
 
@@ -501,7 +501,7 @@ KAPITEL
 04:17 Utan bilder
 05:13 Två sätt att minnas
 05:52 Skrämmande berättelser
-06:23 Vad innebär det att föreställa sig?
+06:23 Vad är att föreställa sig?
 06:55 30 år utan att märka det
 
 BILDKÄLLOR

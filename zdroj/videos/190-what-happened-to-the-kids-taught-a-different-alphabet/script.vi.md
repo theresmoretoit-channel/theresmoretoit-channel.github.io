@@ -5,7 +5,7 @@ Nước Anh, năm 1963.
 Bạn thử đọc xem.
 
 <!-- S02 -->
-Phần lớn thì bạn vẫn đọc được tàm tạm.
+Phần lớn bạn vẫn đọc được tàm tạm.
 Nhưng có vài chữ cái ở đây
 hoàn toàn không có trong bảng chữ cái của bạn.
 
@@ -22,7 +22,7 @@ Có thể là một triệu. Chẳng ai đếm cả.
 
 <!-- S05 -->
 Và chẳng bao lâu sau,
-các em được kỳ vọng sẽ chuyển
+các em phải chuyển
 sang bảng chữ cái mà bạn đang dùng lúc này.
 
 <!-- S06 -->
@@ -41,7 +41,7 @@ vẫn dẫn trước.
 
 <!-- S08 -->
 Đó là điều nghiên cứu tìm ra.
-Nhưng chính những đứa trẻ ấy lại nhớ khác.
+Nhưng đó không phải điều họ nhớ.
 
 <!-- S09 -->
 Hỏi những người từng trải qua chuyện đó,
@@ -62,8 +62,8 @@ nhưng chỉ có 26 chữ cái
 để viết chúng.
 
 <!-- S12 -->
-Vậy nên các âm phải dùng chung chữ cái,
-mà chia cũng chẳng công bằng lắm.
+Vậy nên các chữ cái phải chia nhau,
+mà chia chẳng công bằng lắm.
 Though. Through. Tough. Cough.
 Cùng bốn chữ cái ở cuối,
 mà ra bốn âm khác nhau.
@@ -72,7 +72,7 @@ mà ra bốn âm khác nhau.
 Người ta đã cố sửa chuyện đó
 suốt nhiều thế kỷ.
 Và trong thế kỷ 20,
-hai trong số những nỗ lực nổi tiếng nhất
+hai nỗ lực nổi tiếng nhất
 đã thất bại theo những cách rất khác nhau.
 
 <!-- S14 -->
@@ -80,7 +80,7 @@ Nỗ lực đầu tiên đi từ trên xuống.
 Năm 1906, một nhóm ở New York,
 do Andrew Carnegie tài trợ,
 công bố danh sách 300 từ
-mà họ muốn có cách viết đơn giản hơn.
+mà họ muốn viết đơn giản hơn.
 
 <!-- S15 -->
 Tháng Tám năm đó, Tổng thống
@@ -93,8 +93,8 @@ dùng cách viết mới đó.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Nói cho công bằng, khoảng nửa số từ trong danh sách
-vốn đã được người Mỹ viết như thế.
+Nói cho công bằng, khoảng một nửa danh sách
+vốn đã là cách viết bình thường của người Mỹ.
 Color. Center. Labor.
 Nhưng nửa còn lại thì không,
 và cánh báo chí thì khoái chuyện này lắm.
@@ -122,7 +122,7 @@ nhiều rắc rối nhất là “thru”.
 
 <!-- S21 -->
 Một cuộc cải cách từ trên xuống
-đã vấp phải rào cản chính trị.
+đã đâm sầm vào chính trị.
 
 <!-- S22 -->
 Nỗ lực thứ hai đến từ một nhà văn.
@@ -164,7 +164,7 @@ kèm tiếng Anh thông thường ở trang đối diện.
 
 <!-- S27 -->
 Một cuộc cải cách bằng tiền tư nhân
-đã vấp phải rào cản pháp lý.
+đã đâm sầm vào luật pháp.
 
 <!-- S28 -->
 Hai nỗ lực thay đổi chính tả
@@ -211,7 +211,7 @@ thứ mà trẻ có thể
 “vứt đi sau này”.
 Người phát minh ra nó nói trước Nghị viện
 rằng việc chuyển đổi
-“theo đúng nghĩa đen, chỉ mất vài phút”.
+“đúng nghĩa đen chỉ mất vài phút”.
 
 <!-- S35 -->
 Người phát minh đó là Sir James Pitman,
@@ -232,7 +232,7 @@ với những chữ cái bổ sung do chính ông đặt ra.
 Trong cuộc tranh luận ở Quốc hội Mỹ năm 1906 ấy,
 một nghị sĩ đã cảnh báo về
 “những chữ cái bổ sung của ông Pitman”.
-Ý ông ta là ông nội của James Pitman.
+Ý ông ta là người ông nội.
 
 <!-- S39 -->
 Và khi người quản lý di sản của Shaw
@@ -251,7 +251,7 @@ Và một dành cho cả một thế hệ trẻ em.
 <!-- S41 -->
 Bảng chữ cái cho trẻ em lan rộng rất nhanh.
 Đến năm 1966, nó đã có mặt
-ở 1 trong 11 trường dạy các lớp đầu tiểu học,
+ở 1 trong 11 trường dành cho trẻ nhỏ,
 thuộc 140
 cơ quan giáo dục địa phương.
 
@@ -275,7 +275,7 @@ Vậy mọi chuyện hỏng ở đâu?
 Câu trả lời nằm ở bước chuyển đổi.
 Nó không diễn ra trong cùng một ngày,
 ở cùng một độ tuổi.
-Mỗi em chuyển sang chính tả thông thường
+Mỗi đứa trẻ chuyển sang
 khi giáo viên thấy em đã sẵn sàng,
 thường là vào năm thứ hai.
 
@@ -292,51 +292,51 @@ thậm chí cũng chẳng ai khuyên họ nên làm lúc nào.
 Rồi còn chuyện ngôi trường tiếp theo.
 
 <!-- S48 -->
-Ở Anh, khi lên bảy, trẻ em thường chuyển
-từ trường dạy các lớp đầu tiểu học
-sang một trường riêng dạy các lớp trên.
-Mà không phải trường nào như thế
+Ở Anh, trẻ em thường chuyển
+từ trường dành cho trẻ nhỏ
+sang một trường tiểu học riêng khi lên bảy.
+Mà không phải trường tiểu học nào
 cũng ủng hộ bảng chữ cái mới.
 
 <!-- S49 -->
 Một báo cáo của chính phủ năm 1975
 đã mô tả chuyện xảy ra sau đó.
-Một số trường như thế hoàn toàn không có
+Một số trường tiểu học ấy hoàn toàn không có
 cuốn sách nào bằng bảng chữ cái mới.
 
 <!-- S50 -->
 Các em đến trường,
-và được phát sách in theo chính tả thông thường,
+và phải học ngay với chính tả thông thường,
 “dù các em
 đã chuyển đổi được hay chưa”.
 
 <!-- S51 -->
 Một giáo viên từng dạy ở Luton
 năm 1968 sau này kể lại thế này.
-Trẻ biết đọc sớm hơn,
+Trẻ học đọc được sớm hơn,
 “nhưng... một số em không thể
 chuyển đổi được”.
 
 <!-- S52 -->
-Và chuyện nhầm lẫn cũng có thể
-xảy ra theo chiều ngược lại.
-Một đứa trẻ chuyển nhà từ London
-lên học ở một trường tại Newcastle,
-nơi chỉ cho dùng bảng chữ cái mới,
+Và sự rối rắm cũng có thể
+diễn ra theo chiều ngược lại.
+Một đứa trẻ chuyển từ London
+đến một trường ở Newcastle
+chỉ cho dùng bảng chữ cái mới,
 rồi kể với bố mẹ
 rằng người ở miền Bắc
 viết bằng một thứ tiếng khác.
 
 <!-- S53 -->
 Chưa ai từng cấm bảng chữ cái này.
-Người ta chỉ dần thôi dùng nó.
+Nó chỉ dần phai nhạt.
 Hai bộ sách thì tốn kém hơn.
 Ở nhà, bố mẹ chỉ có sách in chữ thông thường.
-Và nhiều giáo viên chưa bao giờ ưa bảng chữ cái này.
+Và nhiều giáo viên chưa bao giờ ưa nó.
 
 <!-- S54 -->
 Đến tận năm 1973, nó vẫn còn
-ở khoảng 1 trong 10 trường dạy các lớp đầu tiểu học.
+ở khoảng 1 trong 10 trường dành cho trẻ nhỏ.
 Đến năm 1980, ngay cả chính phủ
 cũng chỉ đoán được là mức sử dụng đã giảm.
 
@@ -354,7 +354,7 @@ Nghiên cứu, hay ký ức?
 
 <!-- S57 -->
 Nghiên cứu không tìm thấy
-bằng chứng rõ ràng nào cho thấy nó gây hại.
+bằng chứng rõ ràng nào về tác hại.
 Trong một số nghiên cứu, các em vẫn dẫn trước,
 trong những nghiên cứu khác, các bạn còn lại đuổi kịp
 sau khoảng ba năm.
@@ -373,8 +373,8 @@ và đến cuối, nhiều em
 đã không còn tham gia nghiên cứu.
 
 <!-- S59 -->
-Dựa vào ký ức cũng có vấn đề.
-Những người kể lại chuyện này
+Ký ức cũng có vấn đề.
+Những người lên tiếng
 nhiều khả năng là
 những người từng gặp khó khăn.
 Và chính tả tiếng Anh làm khó tất cả mọi người,
@@ -394,7 +394,7 @@ hàng trăm nghìn trẻ em
 
 <!-- S62 -->
 Các nhà nghiên cứu đã đo
-kết quả của các em ở bậc tiểu học.
+những gì xảy ra ở bậc tiểu học.
 
 <!-- S63 -->
 Rồi những đứa trẻ ấy lớn lên.

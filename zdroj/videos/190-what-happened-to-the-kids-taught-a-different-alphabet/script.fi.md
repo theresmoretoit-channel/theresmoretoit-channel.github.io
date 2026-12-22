@@ -1,6 +1,6 @@
 <!-- S01 -->
 Tältä näytti sivu
-lastenkirjasta.
+lasten kirjasta.
 Britannia, 1963.
 Yritä lukea se.
 
@@ -30,8 +30,8 @@ Mitä heille siis tapahtui?
 
 <!-- S07 -->
 Tutkijoilla oli vastaus.
-Vuonna 1969 julkaistussa tutkimuksessa
-testattiin näitä lapsia
+Vuonna 1969 julkaistu tutkimus
+testasi nämä lapset
 heidän viidentenä kouluvuotenaan.
 Luetun ymmärtämisen
 ja yleisen englannin kokeissa
@@ -41,7 +41,7 @@ olivat yhä edellä.
 
 <!-- S08 -->
 Niin tutkimus totesi.
-Lapset itse eivät muista sitä niin.
+He itse eivät muista sitä niin.
 
 <!-- S09 -->
 Kysy niiltä, jotka kävivät sen läpi,
@@ -80,7 +80,7 @@ Ensimmäinen tuli ylhäältä.
 Vuonna 1906 eräs newyorkilainen ryhmä,
 jota Andrew Carnegie rahoitti,
 julkaisi listan 300 sanasta,
-joiden oikeinkirjoitusta se halusi yksinkertaistaa.
+jotka se halusi kirjoittaa yksinkertaisemmin.
 
 <!-- S15 -->
 Saman vuoden elokuussa
@@ -93,8 +93,8 @@ käyttämään niitä.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Rehellisyyden nimissä: noin puolet sanoista
-kirjoitettiin Amerikassa jo valmiiksi niin.
+Rehellisyyden nimissä: noin puolet listasta
+oli jo tavallista amerikkalaista kirjoitusasua.
 Color. Center. Labor.
 Mutta toinen puoli ei ollut,
 ja lehdet rakastivat sitä.
@@ -111,7 +111,7 @@ Edustajainhuone päätti äänin 142–25
 olla maksamatta painotöistä,
 jotka eivät noudattaneet vakiintuneita sanakirjoja.
 Seuraavana päivänä se hyväksyi päätöslauselman,
-jossa painatuslaitosta pyydettiin noudattamaan niitä.
+jossa painatuslaitosta pyydettiin pysymään niissä.
 
 <!-- S20 -->
 Se ei ollut sitova.
@@ -133,7 +133,7 @@ valtavana ajan ja musteen tuhlauksena.
 
 <!-- S23 -->
 Kun hän kuoli vuonna 1950,
-testamentti määräsi suurimman osan omaisuudesta
+hän testamenttasi suurimman osan omaisuudestaan
 upouusille aakkosille.
 Vähintään 40 kirjainta,
 yksi jokaiselle äänteelle.
@@ -180,8 +180,8 @@ ja vain hetkeksi.
 <!-- S30 -->
 Syyskuussa 1961
 noin 20 koulua Englannissa
-alkoi opettaa nuorimpia oppilaitaan
-lukemaan uusilla aakkosilla.
+alkoi opettaa nuorimmille lapsilleen
+lukemista uusilla aakkosilla.
 
 <!-- S31 -->
 Niissä oli 44 merkkiä.
@@ -214,7 +214,7 @@ että siirtyminen oli
 ”kirjaimellisesti minuuttien asia”.
 
 <!-- S35 -->
-Keksijä oli sir James Pitman,
+Keksijä oli Sir James Pitman,
 kustantaja ja parlamentin jäsen.
 
 <!-- S36 -->
@@ -235,7 +235,7 @@ eräs kongressiedustaja varoitti
 Hän tarkoitti isoisää.
 
 <!-- S39 -->
-Ja kun Shaw'n kuolinpesän hoitaja
+Ja kun Shaw'n perinnön hoitaja
 tarvitsi neuvoja valitakseen
 Shaw'n uudet aakkoset,
 yksi niistä, joiden puoleen hän kääntyi,
@@ -256,26 +256,26 @@ joka yhdennessätoista pienten koulussa,
 paikallisen opetusviranomaisen alueella.
 
 <!-- S42 -->
-Riippumattomassa arviossa,
+Riippumaton arvio,
 jonka valtakunnallinen
 kouluneuvosto Schools Council oli tilannut,
-päädyttiin hätkähdyttävään johtopäätökseen.
+päätyi hätkähdyttävään johtopäätökseen.
 
 <!-- S43 -->
 ”Vaikuttaisi siltä,
 että paras tapa oppia lukemaan
-perinteisellä oikeinkirjoituksella
+perinteistä oikeinkirjoitusta
 on oppia lukemaan
 alkuopetuksen aakkostolla.”
 
 <!-- S44 -->
-Missä siis mentiin vikaan?
+Missä siis meni vikaan?
 
 <!-- S45 -->
 Vastaus on siirtymässä.
-Se ei tapahtunut kaikille samana päivänä
-eikä samassa iässä.
-Jokainen lapsi siirtyi tavalliseen kirjoitusasuun,
+Se ei tapahtunut tiettynä päivänä
+eikä tietyssä iässä.
+Jokainen lapsi siirtyi,
 kun opettaja katsoi lapsen olevan valmis,
 yleensä toisena kouluvuotenaan.
 
@@ -283,7 +283,7 @@ yleensä toisena kouluvuotenaan.
 Ja alkuperäisessä kokeilussa
 kukaan ei kertonut opettajille,
 miten se tehdään.
-Vuoden 1967 arviossa todettiin,
+Vuoden 1967 arvio totesi,
 ettei kukaan ollut auttanut heitä
 suunnittelemaan siirtymää
 tai edes neuvonut, milloin se pitäisi tehdä.
@@ -306,7 +306,7 @@ lainkaan kirjoja uusilla aakkosilla.
 
 <!-- S50 -->
 Lapset tulivat,
-ja heille annettiin tavallisia kirjoja,
+ja heille annettiin käteen tavallinen kirjoitusasu,
 ”riippumatta siitä,
 olivatko he selvinneet siirtymästä”.
 
@@ -318,21 +318,21 @@ Lapset oppivat lukemaan aiemmin,
 selvinneet siirtymästä”.
 
 <!-- S52 -->
-Ja hämmennystä saattoi syntyä
-myös toisin päin.
-Eräs lapsi muutti Lontoosta Newcastleen
-ja meni kouluun,
-jossa sai käyttää vain uusia aakkosia,
+Ja hämmennys saattoi kulkea
+myös toiseen suuntaan.
+Eräs lapsi muutti Lontoosta
+kouluun Newcastleen,
+joka salli vain uudet aakkoset,
 ja kertoi vanhemmilleen,
 että pohjoisessa ihmiset
 kirjoittavat eri kieltä.
 
 <!-- S53 -->
 Kukaan ei koskaan kieltänyt aakkosia.
-Niiden käyttö vain hiipui.
+Ne vain hiipuivat.
 Kaksi kirjasarjaa maksoi enemmän.
 Vanhemmilla oli kotona tavallisia kirjoja.
-Ja moni opettaja ei koskaan pitänyt uusista aakkosista.
+Ja monet opettajat eivät koskaan pitäneet niistä.
 
 <!-- S54 -->
 Vielä vuonna 1973 niitä käytettiin
@@ -369,12 +369,12 @@ Pisin brittitutkimus päättyi
 viidenteen kouluvuoteen.
 Sitä johtivat ihmiset,
 jotka uskoivat aakkosiin,
-ja tutkimuksen loppuun mennessä moni lapsista
+ja loppuun mennessä moni lapsista
 oli pudonnut otoksesta.
 
 <!-- S59 -->
-Myös muistoihin liittyy ongelmia.
-Ne, jotka kertovat kokemuksistaan,
+Myös muistoissa on ongelmansa.
+Ne, jotka ottavat asiaan kantaa,
 ovat todennäköisemmin
 niitä, joilla oli vaikeuksia.
 Ja englannin oikeinkirjoitus kompastuttaa kaikkia,
@@ -394,7 +394,7 @@ lukemaan eri aakkosilla.
 
 <!-- S62 -->
 Tutkijat mittasivat,
-miten lapsilla meni alakoulussa.
+mitä alakoulussa tapahtui.
 
 <!-- S63 -->
 Sitten lapset kasvoivat aikuisiksi.
@@ -411,7 +411,7 @@ Vaan siksi, ettei kukaan mitannut.
 <!-- S65 -->
 Tässä siis kysymys sinulle.
 Oletko koskaan törmännyt
-toisenlaisiin englannin aakkosiin?
+toisenlaisiin aakkosiin englannille?
 Ja uskotko, että englannin oikeinkirjoitusta
 uudistetaan vielä joskus?
 Kerro kommenteissa.

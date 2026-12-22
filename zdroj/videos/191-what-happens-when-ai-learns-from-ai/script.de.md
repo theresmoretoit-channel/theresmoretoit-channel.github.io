@@ -64,8 +64,8 @@ Aber ein guter.
 Um zu sehen, wie schnell das geht,
 haben wir eine einfache Simulation
 desselben Mechanismus laufen lassen.
-Es geht nicht um das Experiment aus der Studie.
-Nur um die Idee dahinter.
+Nicht das Experiment aus der Studie.
+Nur die Idee dahinter.
 
 <!-- S12 -->
 Nimm 10.000 Wörter.
@@ -88,7 +88,7 @@ Jedes Wort, das verschwand,
 war ein seltenes.
 
 <!-- S15 -->
-Und warum würde es niemand merken?
+Und deshalb würde es niemand merken.
 In normalem Text machen die verlorenen Wörter
 zusammen nur etwa 2 Prozent
 aller verwendeten Wörter aus.
@@ -150,7 +150,7 @@ Wir haben das Ganze
 10.000-mal laufen lassen.
 Und wenn du den Durchschnitt der Varianz
 über all diese Durchläufe nimmst,
-bleibt er genau da, wo er angefangen hat.
+bleibt sie genau da, wo sie angefangen hat.
 
 <!-- S25 -->
 Das ist keine Macke unserer Simulation.
@@ -217,7 +217,7 @@ Und das Web füllt sich
 mit Text, den KI geschrieben hat.
 
 <!-- S35 -->
-Eine Analyse untersuchte 55.000
+Eine Analyse nahm 55.000
 englische Artikel
 aus einem dieser öffentlichen Webarchive.
 2025 war etwa die Hälfte aller neuen Artikel
@@ -229,7 +229,7 @@ Seit etwa einem Jahr
 pendelt er um die Hälfte.
 Und KI-Detektoren schlagen manchmal
 auch bei Texten von Menschen an,
-also ist die genaue Zahl mit Vorsicht zu genießen.
+also nimm die genaue Zahl mit Vorsicht.
 
 <!-- S37 -->
 Vielleicht hast du eine größere Zahl gehört.
@@ -239,7 +239,7 @@ könnten bis 2026 KI-generiert sein.
 <!-- S38 -->
 Sie stammte aus einem Bericht von 2022
 von Europol, der Polizeibehörde der EU.
-Die Quelle der Zahl war eine Fußnote,
+Seine Quelle war eine Fußnote,
 die auf ein Buch verwies.
 
 <!-- S39 -->
@@ -264,8 +264,8 @@ Den vollständigen Kollaps zu einer einzigen Spitze
 hat man an einfacheren mathematischen Modellen gezeigt.
 
 <!-- S42 -->
-Als Mechanismus gibt es den Modellkollaps
-also wirklich.
+Modellkollaps ist also real
+als Mechanismus.
 Ob das gerade
 der KI passiert, die du heute nutzt,
 ist noch eine offene Frage.
@@ -286,7 +286,7 @@ stammten von anderen KI-Modellen.
 <!-- S45 -->
 Mit Absicht.
 Und es hat funktioniert.
-In Microsofts Tests brachten zusätzliche Durchgänge
+In ihren Tests brachten zusätzliche Durchgänge
 durch den KI-Text
 mehr, als frischen Text
 aus dem Web dazuzunehmen.
@@ -305,9 +305,9 @@ wie dieser Text entstanden ist.
 Er wurde von einem stärkeren Modell geschrieben
 als dem, das trainiert wurde.
 Er wurde gefiltert und geprüft.
-Er basierte auf Texten von Menschen.
-Und die Daten von Menschen
-waren immer mit dabei.
+Er ging von menschlichem Material aus.
+Und die menschlichen Daten
+blieben immer in der Mischung.
 
 <!-- S49 -->
 Vergleich das mit der Schleife
@@ -327,27 +327,27 @@ erweist sich als der wichtigste.
 die Schleife noch einmal laufen, mit einer Änderung.
 Statt die alten Daten
 durch die neuen zu ersetzen,
-behielt es alles
-und fügte immer weitere Daten hinzu.
+behielten sie alles
+und fügten immer weiter hinzu.
 
 <!-- S52 -->
 Wenn die Daten ersetzt wurden,
 wuchsen die Fehler immer weiter,
 Generation für Generation.
-Wenn sich die Daten anhäuften,
+Wenn sie sich anhäuften,
 pendelten sich die Fehler ein.
 Nach ihren Berechnungen
 konnte sich der Fehler nicht einmal verdoppeln.
 
 <!-- S53 -->
-Unsere kleine Simulation kommt zum selben Ergebnis.
-Es reichen 10 frische Werte
-unter je 100,
+Unsere kleine Simulation bestätigt das.
+Behalte nur 10 frische Werte
+von je 100,
 und die Kurve ist noch immer nicht kollabiert,
 auch nach 1.000 Generationen.
 
 <!-- S54 -->
-Wie hoch der Anteil an KI-Daten sein darf,
+Wie viele KI-Daten sicher sind,
 darüber wird noch gestritten.
 Laut manchen Forschern kann es sogar der Großteil sein,
 wenn die Daten gefiltert werden.
@@ -369,16 +369,16 @@ die für marginalisierte Gruppen wichtig sind.
 <!-- S57 -->
 KI-Text verschwindet nicht
 von selbst.
-Wenn die Texte von Menschen bleiben sollen,
-muss sie jemand bewahren
-und festhalten, woher sie stammen.
+Wenn der menschliche Teil bleiben soll,
+muss ihn jemand bewahren
+und festhalten, woher er stammt.
 
 <!-- S58 -->
 Wenn KI also
 von ihren eigenen Schöpfungen lernen kann,
 wie sorgen wir dafür,
 dass sie nicht irgendwann
-die Welt vergisst, von der sie erschaffen wurde?
+die Welt vergisst, die sie erschaffen hat?
 
 <!-- S59 -->
 Hier also eine Frage an dich.

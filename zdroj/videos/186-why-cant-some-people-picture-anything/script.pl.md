@@ -18,7 +18,7 @@ W 2016 roku Blake Ross,
 jeden z twórców Firefoxa,
 napisał, że miał 30 lat,
 zanim odkrył,
-że liczenie owiec to nie tylko przenośnia.
+że liczenie owiec to nie przenośnia.
 Inni naprawdę widzieli te owce.
 
 <!-- S05 -->
@@ -31,21 +31,21 @@ ma w głowie słaby obraz albo żaden.
 W 1880 roku Francis Galton poprosił
 100 mężczyzn, by wyobrazili sobie
 stół, przy którym jedli tego ranka śniadanie.
-Niektórzy mówili, że obraz był równie jasny
-jak prawdziwy widok.
+Niektórzy mówili, że obraz był tak wyraźny
+jak rzeczywistość.
 
 <!-- S07 -->
 Inni mówili, że nie widzą zupełnie nic...
 a jednak, jak zauważył Galton,
 potrafili opisać, co widzieli,
-bardzo żywo i ze szczegółami.
+z bardzo żywymi szczegółami.
 
 <!-- S08 -->
-Kto więc dobrze opisywał własny umysł?
+To kto miał rację co do własnego umysłu?
 Przez długi czas jedynym dowodem
 było to, co mówili ludzie.
 Potem badacze znaleźli sposoby,
-by bez pytania sprawdzić obrazy w wyobraźni.
+by sprawdzić oko umysłu bez zadawania pytań.
 
 <!-- S09 -->
 Twoje źrenice reagują na światło.
@@ -64,24 +64,24 @@ a się rozszerzą.
 To automatyczna reakcja.
 Dlatego w 2022 roku zespół z Sydney
 użył jej jako testu,
-którego nie da się zdać samym gadaniem.
+którego nie da się obejść słowami.
 
 <!-- S12 -->
 Badani patrzyli na jednolity ekran
 i wyobrażali sobie jasne albo ciemne kształty.
 U większości z nich
-źrenice zmieniały się zgodnie z obrazem.
+źrenice podążały za obrazem.
 
 <!-- S13 -->
 A im żywszy wydawał się obraz,
-tym bardziej zmieniały się źrenice.
+tym bardziej poruszały się źrenice.
 To nie są dwie grupy.
 To skala.
 
 <!-- S14 -->
 Na samym końcu są ludzie,
 których wyobrażenia są prawie tak żywe
-jak to, co widzą naprawdę.
+jak prawdziwe widzenie.
 To się nazywa hiperfantazja
 i może być częstsza
 niż całkowity brak obrazów.
@@ -89,20 +89,20 @@ niż całkowity brak obrazów.
 <!-- S15 -->
 Na drugim końcu,
 u osób z afantazją,
-między jasnym a ciemnym prawie nie było różnicy.
+jasne czy ciemne prawie nie robiło różnicy.
 Ich źrenice prawie się nie zmieniały.
 
 <!-- S16 -->
 Ich oczy działały bez zarzutu.
-Gdy pokazywano im prawdziwe światło,
-źrenice zwężały się jak u wszystkich.
-Gdy dostawali trudniejsze zadanie,
-źrenice rozszerzały się z wysiłku.
+Pokaż im prawdziwe światło,
+a źrenice zwężały się jak u wszystkich.
+Daj im trudniejsze zadanie,
+a źrenice rozszerzały się z wysiłku.
 
 <!-- S17 -->
 Czyli się starali.
-Na światło, które sobie wyobrażali,
-źrenice prawie nie reagowały.
+Reakcja na wyobrażone światło
+prawie się nie pojawiła.
 Teraz „nic nie widzę”
 zostawiło mierzalny ślad
 gdzieś poza słowami.
@@ -110,20 +110,20 @@ gdzieś poza słowami.
 <!-- S18 -->
 To nie był jedyny test.
 Kilka lat wcześniej
-w innym eksperymencie badacze wypróbowali
+inny eksperyment wypróbował
 sztuczkę z obojgiem oczu.
 
 <!-- S19 -->
 Pokaż jednemu oku zielone paski,
 a drugiemu czerwone,
 a mózg nie potrafi ich połączyć.
-Widzisz na przemian jeden i drugi obraz.
+Przeskakuje między nimi.
 
 <!-- S20 -->
 Jeśli najpierw wyobrazisz sobie zielone paski,
-masz większą szansę zobaczyć zielony,
-kiedy obrazy zaczną się zmieniać.
-Obraz, który sobie wyobrazisz,
+łatwiej zobaczysz zielony,
+kiedy zaczną się przeskoki.
+Wyobrażony obraz
 daje prawdziwemu przewagę.
 
 <!-- S21 -->
@@ -157,13 +157,13 @@ te ślady były różne.
 
 <!-- S26 -->
 Mózg coś robił
-z informacją o tym wzorze.
+z myślą o tym wzorze.
 Tylko nie to, z czego powstaje obraz.
 Czym jest to coś,
 na razie nikt nie wie.
 
 <!-- S27 -->
-W innym badaniu naukowcy przyjrzeli się
+Inne badanie przyjrzało się
 połączeniom w mózgu.
 Obszary wzrokowe się aktywowały
 mniej więcej tak jak u wszystkich.
@@ -180,19 +180,19 @@ co obraz, który możesz zobaczyć.
 
 <!-- S29 -->
 A to zaskakuje ludzi najbardziej.
-Ludzie bez obrazów w wyobraźni
+Ludzie bez oka umysłu
 potrafią robić rzeczy,
-które, wydawałoby się, ich wymagają.
+które twoim zdaniem by go wymagały.
 
 <!-- S30 -->
-Współczesne badania zaczęły się od mężczyzny
-nazywanego w pracach naukowych MX.
-Po sześćdziesiątce, po zabiegu na sercu,
-nagle przestał widzieć obrazy w głowie.
+Mężczyzna, od którego zaczęły się współczesne badania,
+w pracach naukowych nazywany MX,
+po sześćdziesiątce nagle stracił wyobrażenia,
+po zabiegu na sercu.
 
 <!-- S31 -->
 Wciąż potrafił rozwiązywać zadania,
-które rzekomo wymagają wyobraźni wzrokowej,
+które miały ich wymagać,
 na przykład ocenić, czy dwie figury z klocków
 to ten sam obiekt, tylko obrócony.
 
@@ -232,26 +232,26 @@ jakie to było uczucie tam być.
 <!-- S36 -->
 U większości ludzi jedno idzie w parze z drugim.
 U wielu osób z afantazją
-te dwie rzeczy jakby się rozdzielają.
+wydają się rozdzielać.
 Wiedzą, co wydarzyło się w ich życiu.
 Ale wspominanie przypomina bardziej
 znajomość faktów niż przeżywanie tego na nowo.
 
 <!-- S37 -->
-Ankiety sugerują, że pamiętają
-mniej szczegółów
-i słabiej czują, że znów tam są.
+Ankiety sugerują, że ich wspomnienia
+mają mniej szczegółów
+i słabsze poczucie bycia tam.
 To samo dotyczy wyobrażania sobie przyszłości.
 
 <!-- S38 -->
-Ta sama różnica pojawia się przy strachu.
+Ta sama luka pojawia się przy strachu.
 W jednym eksperymencie ludzie siedzieli w ciemnym pokoju
 i czytali straszne historie,
 a czujniki na skórze
 śledziły reakcję ich ciała.
 
 <!-- S39 -->
-U większości czytelników ta reakcja się nasilała
+U większości czytelników ta reakcja rosła
 w trakcie czytania.
 U osób z afantazją
 prawie się nie zmieniała.
@@ -267,12 +267,12 @@ potrafią wywołać w głowie.
 <!-- S41 -->
 Czym więc właściwie jest wyobrażanie sobie?
 Zwykle myślimy o nim jak o ekranie
-w głowie,
+w twojej głowie,
 na którym wyświetla się obraz.
 
 <!-- S42 -->
 Afantazja sugeruje, że to coś innego.
-Mózg potrafi przechować jabłko:
+Mózg potrafi mieć w głowie jabłko:
 jego kolor, kształt,
 to, gdzie leży na stole,
 i użyć tego wszystkiego, żeby myśleć,

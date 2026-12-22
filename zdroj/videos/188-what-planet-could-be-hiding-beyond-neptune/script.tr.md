@@ -41,7 +41,7 @@ Güneş'e Dünya'dan 30 kat daha uzağa.
 Orada Kuiper Kuşağı var,
 Güneş Sistemi'nin doğumundan kalan
 buzlu artıklardan oluşan dev bir halka.
-Plüton da onun bir parçası.
+Pluto da onun bir parçası.
 Binlerce daha küçük cisim de öyle.
 
 <!-- S09 -->
@@ -54,8 +54,8 @@ ve bazen uzağa fırlatır.
 Ama bazıları uymuyor.
 Birkaçı gezegenlerin düzleminin
 çok üstünden geçiyor.
-Bazılarının yörüngesi o kadar eğik ki
-ters yönde bile dolanıyorlar.
+Bazıları o kadar dik eğik ki
+ters yönde bile dolanıyor.
 
 <!-- S11 -->
 Ve bazıları Neptün'ün yakınına bile hiç gelmiyor.
@@ -66,17 +66,17 @@ Sedna'nın Güneş'in çevresinde bir tur atması
 11.000 yıldan uzun sürüyor.
 En yakın noktasında bile
 Dünya'dan 76 kat daha uzakta.
-Neptün'ün uzaklığının iki katından da fazla.
+Neptün'ün iki katından da uzak.
 
 <!-- S13 -->
 En uzak noktasında
-Güneş'e uzaklığı, bizim uzaklığımızın
-yaklaşık 900 katına çıkıyor.
+Güneş'ten bizim yaklaşık 900 katımız
+kadar uzağa sürükleniyor.
 
 <!-- S14 -->
 Sedna yalnız değil.
-Bu çalışmada bu türden 11
-uç cisim yer alıyor
+Bu çalışma bu türden 11
+uç cisim sayıyor
 ve bunların 6'sı, Sedna gibi,
 Neptün'ün onları etkileyebileceği kadar yakınına hiç gelmiyor.
 
@@ -97,7 +97,7 @@ hesaplara göre olması gereken yerden sapmıştı.
 
 <!-- S18 -->
 Fransa'da Urbain Le Verrier,
-Uranüs'ü saptırmak için henüz görülmemiş bir gezegenin
+Uranüs'ü rotasından saptırmak için görünmeyen bir gezegenin
 nerede olması gerektiğini hesapladı.
 
 <!-- S19 -->
@@ -111,15 +111,15 @@ Kâğıt ve kalemle bulunan bir gezegen.
 Kütleçekimin büyük zaferlerinden biri.
 
 <!-- S21 -->
-Gezegen X2'de de ilke aynı,
-sadece her şey çok daha uzun sürüyor.
+Gezegen X2'nin ardındaki fikir aynı,
+sadece çok daha yavaş.
 Uzak bir gezegenin
 tek bir karşılaşmada cisimleri savurması gerekmez.
 
 <!-- S22 -->
 Geçiş üstüne geçiş, milyarlarca yıl boyunca,
 çekimi bir yörüngeyi Neptün'den uzaklaştırabilir
-ya da onu iyice eğebilir.
+ya da onu dikçe eğebilir.
 
 <!-- S23 -->
 Ve birçok tuhaf yörünge
@@ -134,21 +134,21 @@ Neptün'ün ötesinde gezegen avı
 Gezegen X dediği şeyi aramaya koyuldu.
 
 <!-- S25 -->
-Uranüs'ün hâlâ çekildiğini düşünüyordu,
-henüz kimsenin görmediği bir şey tarafından.
+Uranüs'ün hâlâ görünmeyen bir şey
+tarafından çekildiğini düşünüyordu.
 1930'da onun gözlemevinde
-Clyde Tombaugh Plüton'u buldu.
+Clyde Tombaugh Pluto'yu buldu.
 
 <!-- S26 -->
-Ama Plüton, herhangi bir şeyi çekemeyecek
+Ama Pluto, herhangi bir şeyi çekemeyecek
 kadar küçüktü.
-Lowell'ın konumunu hesapladığı gezegen
+Lowell'ın hesapladığı gezegen
 hiç bulunamadı.
 
 <!-- S27 -->
 En bilinen şüpheli 2016'da geldi.
 Konstantin Batygin ve Mike Brown
-Dokuzuncu Gezegen fikrini ortaya attı.
+Dokuzuncu Gezegen'i önerdi.
 
 <!-- S28 -->
 Bir süper Dünya,
@@ -156,7 +156,7 @@ belki Dünya'nın 5 ila 10 katı kütlede,
 bizden yüzlerce kat daha uzakta.
 
 <!-- S29 -->
-İpucu, yörüngelerin benzer yönelimiydi.
+Onun ipucu hizalanmaydı.
 En uzak cisimlerden bazılarının
 yörüngeleri kabaca aynı yönü
 gösteriyor gibiydi.
@@ -165,16 +165,16 @@ gösteriyor gibiydi.
 Ama başka gökbilimciler kontrol etti.
 Pedro Bernardinelli liderliğindeki bir ekip
 Dark Energy Survey'i inceledi
-ve bu benzerliğe dair net bir iz bulamadı.
+ve buna dair net bir iz bulamadı.
 
 <!-- S31 -->
-Bu benzerlik yalnızca teleskopların tesadüfen
+Hizalanma yalnızca teleskopların tesadüfen
 nereye baktığından kaynaklanıyor olabilir.
 Dokuzuncu Gezegen dışlanmış değil.
-Ama lehindeki ana ipucu zayıfladı.
+Ama ana ipucu zayıfladı.
 
 <!-- S32 -->
-Aynı Bernardinelli
+O aynı Bernardinelli
 yeni çalışmanın yazarlarından biri.
 Ve Gezegen X2,
 başka bir şeyi açıklamak için önerildi.
@@ -189,7 +189,7 @@ daha uzak olurdu.
 <!-- S34 -->
 En uzak noktasında
 500 ile 800 arasında bir yerde.
-Hatırlarsan, Neptün 30'da.
+Neptün, hatırla, 30'da duruyor.
 
 <!-- S35 -->
 Bir tur
@@ -225,13 +225,13 @@ hiçbirini yeniden üretemedi.
 
 <!-- S41 -->
 Sonra devlerin arasında oluşup
-dış bölgelere savrulan küçük gezegenler.
+dışarı fırlatılan küçük gezegenler.
 Dayanamadılar.
 
 <!-- S42 -->
 Çoğu birkaç on milyon yıl içinde
-sistemden atıldı ya da yok oldu,
-bir şeyi şekillendirebilmelerinden çok önce.
+dışarı atıldı ya da yok oldu,
+bir şeyi şekillendiremeden çok önce.
 
 <!-- S43 -->
 Sonra 4,5 milyar yılın tamamı boyunca
@@ -240,8 +240,8 @@ Sonra 4,5 milyar yılın tamamı boyunca
 <!-- S44 -->
 Ve bu kez buzlu cisimler
 gerçeklerine benzemeye başladı.
-Yörüngeler Neptün'den uzaklaştı.
-Yörüngeler iyice eğildi.
+Neptün'den uzağa kalkmış yörüngeler.
+Dikçe eğilmiş yörüngeler.
 
 <!-- S45 -->
 En iyi sürümler, Sedna dahil,
@@ -270,7 +270,7 @@ Uzaklığı iki katına çıkar,
 gezegen 16 kat daha sönük görünür.
 
 <!-- S50 -->
-Neptün'ü Gezegen X2'nin olacağı yere koysan,
+Neptün'ü Gezegen X2'nin olacağı yere koy,
 2.000 kat daha sönük görünürdü.
 Üstelik Gezegen X2,
 Neptün'den çok daha küçük olurdu.
@@ -280,7 +280,7 @@ Yörüngesinin neresinde olduğunu kimse bilmiyor.
 Gökyüzünde neredeyse her yerde olabilir.
 Yani tek bir noktada aramazsın.
 Devasa alanları tararsın,
-çok yavaş hareket eden sönük bir nokta için.
+tek bir sönük ve çok yavaş nokta için.
 
 <!-- S52 -->
 Ve dikkatli olmak için bir sebep var.
@@ -289,13 +289,13 @@ Simülasyon gözlem değildir.
 <!-- S53 -->
 Çalışma, böyle bir gezegenin
 gördüğümüz yörüngeleri şekillendirebileceğini gösteriyor.
-Gerçekten şekillendirdiğini değil.
+Şekillendirdiğini değil.
 
 <!-- S54 -->
 Ve modeller kusursuz değil.
 Dark Energy Survey ile karşılaştırıldığında
 en büyük yörüngelerde
-gözlenenden daha az cisim öngördü.
+çok az cisim öngördüler.
 
 <!-- S55 -->
 Taramanın bazı verileri
@@ -303,7 +303,7 @@ gezegen olmadan da modellere uyuyor,
 yani bu eşleşmeler tek başına hiçbir şey kanıtlamaz.
 
 <!-- S56 -->
-Dış Güneş Sistemi'nin her yerini aynı netlikte görmüyoruz.
+Ve dış Güneş Sistemi'ni eşit biçimde görmüyoruz.
 Yeterince parlak olanı
 ve teleskoplarımızın baktığı yerde duranı buluyoruz.
 
@@ -318,12 +318,12 @@ Le Verrier aynı numarayı yeniden denedi.
 
 <!-- S59 -->
 Merkür'ün yörüngesi yavaşça dönüyordu,
-gezegenlerin çekimiyle açıklanabileceğinden biraz daha hızlı.
+gezegenlerin açıklayabileceğinden biraz daha hızlı.
 
 <!-- S60 -->
-Böylece 1859'da Güneş'e Merkür'den daha yakın,
-henüz görülmemiş başka bir gezegenin
-varlığını öne sürdü.
+Böylece 1859'da
+görünmeyen başka bir gezegen önerdi,
+Güneş'e Merkür'den daha yakın.
 Bir adı bile oldu.
 Vulkan.
 
@@ -369,13 +369,13 @@ Rubin gezegenin kendisini bile yakalayabilir.
 
 <!-- S69 -->
 Ya da parmak izleri orada olmaz
-ve Gezegen X2 de Vulkan'ın akıbetine uğrar.
+ve Gezegen X2, Vulkan'ın yanına katılır.
 Her iki durumda da bir şey öğreniyoruz.
 
 <!-- S70 -->
 Çünkü en tuhaf kısım gezegen değil.
 Yüzyıllarca gökyüzünü izledikten sonra
-hâlâ kesin olarak söyleyemememiz,
+hâlâ kesin olarak söyleyememiz,
 Güneş Sistemi'mizde 8 gezegen mi var,
 yoksa bir tane daha mı.
 
@@ -383,6 +383,6 @@ yoksa bir tane daha mı.
 O zaman sana bir sorum var.
 Rubin 10 yıl boyunca arayıp
 hiçbir şey bulamazsa,
-Gezegen X2'nin defterini kapatır mısın,
-yoksa sadece daha iyi saklandığını mı düşünürsün?
+Gezegen X2'ye ölü mü dersin,
+yoksa sadece daha iyi saklanmış mı?
 Yorumlarda yaz.

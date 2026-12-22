@@ -6,9 +6,9 @@ szkielet budynku,
 w którym być może teraz siedzisz.
 
 <!-- S02 -->
-Z tego około 40 ton
-powstaje w naczyniach jednego typu.
-To olbrzymi garnek, który się przechyla,
+Około 40 z tych ton
+powstaje w jednym rodzaju naczynia.
+Olbrzymiego garnka, który się przechyla,
 a od góry opuszcza się do niego rurę.
 
 <!-- S03 -->
@@ -22,10 +22,10 @@ Nowoczesną postać ta konstrukcja zyskała
 w 1952 roku w austriackim Linzu.
 
 <!-- S05 -->
-Od tamtej pory pojawiły się jumbo jety,
+Od tamtej pory mieliśmy jumbo jety,
 układ scalony, internet.
 A większość światowej stali
-wciąż powstaje metodą z 1952 roku.
+wciąż powstaje tak jak w 1952 roku.
 
 <!-- S06 -->
 Dlaczego więc tego nie zastąpiliśmy?
@@ -80,24 +80,24 @@ Uderz w nią, a może pęknąć.
 <!-- S15 -->
 Produkcja stali polega więc głównie na tym,
 żeby pozbyć się węgla.
-A żeby pozbyć się węgla,
-trzeba go spalić tlenem.
+A węgla pozbywa się tak,
+że się go spala tlenem.
 
 <!-- S16 -->
 W 1856 roku Henry Bessemer zrobił to,
 przedmuchując ciekłą surówkę powietrzem.
-Zadziałało to znakomicie.
+Zadziałało to spektakularnie.
 Wytop trwał około 20 minut.
 
 <!-- S17 -->
 Ale powietrze to głównie azot,
-a część azotu trafiała do stali
+a jego część trafiała do stali
 i czyniła ją kruchą.
 
 <!-- S18 -->
 Dlatego przez następne sto lat
 duża część światowej stali
-pochodziła zamiast tego z powolnego pieca martenowskiego.
+pochodziła raczej z powolnego pieca martenowskiego.
 
 <!-- S19 -->
 Wszyscy znali rozwiązanie:
@@ -108,13 +108,13 @@ Ale czysty tlen był o wiele za drogi,
 
 <!-- S20 -->
 Zmieniło się to w okresie międzywojennym,
-gdy tlen stał się tani dzięki nowym maszynom,
-które skraplały powietrze.
+gdy nowe maszyny obniżyły cenę tlenu,
+skraplając powietrze.
 
 <!-- S21 -->
 Drugim problemem było naczynie.
 Wdmuchiwany od dołu
-czysty tlen reagował tak gwałtownie,
+czysty tlen był tak gwałtowny,
 że przepalał dysze
 i wymurówkę.
 
@@ -135,7 +135,7 @@ uruchomiły to na skalę przemysłową.
 Austria miała dobry powód, żeby się spieszyć.
 Musiała odbudować przemysł zniszczony wojną
 i miała bardzo mało złomu,
-którym mogłaby karmić stare piece.
+żeby karmić nim stare piece.
 
 <!-- S25 -->
 27 listopada 1952 roku
@@ -148,7 +148,7 @@ LD, od Linz-Donawitz.
 <!-- S26 -->
 Gdzie indziej mówi się zwykle
 o procesie konwertorowo-tlenowym.
-W 1970 roku dawał już 2 tony
+Do 1970 roku dawał 2 tony
 z każdych 5 na świecie.
 
 <!-- S27 -->
@@ -167,7 +167,7 @@ i puszcza się tlen.
 Większość węgla spala się
 do tlenku węgla,
 gazu, który z rykiem uchodzi z naczynia.
-Nowoczesne zakłady wychwytują go i używają jako paliwa.
+Nowoczesne zakłady wychwytują go jako paliwo.
 Krzem też się spala.
 
 <!-- S30 -->
@@ -181,7 +181,7 @@ bez żadnego paliwa.
 <!-- S31 -->
 Właściwie ciepła jest aż za dużo.
 Dlatego zanim wleje się surówkę,
-załoga wsypuje do naczynia porcję złomu stalowego.
+załoga wsypuje do naczynia porcję złomu.
 To nie tylko surowiec.
 To chłodziwo.
 
@@ -226,7 +226,7 @@ Tak czy inaczej, żadnego wielkiego pieca.
 Głównie dużo prądu.
 
 <!-- S38 -->
-I tu drogi krajów się rozchodzą.
+I tu świat się rozchodzi.
 W Stanach Zjednoczonych
 około 7 ton stali na 10
 pochodzi dziś z pieców elektrycznych.
@@ -247,13 +247,13 @@ w konwertorach tlenowych.
 Same Chiny wytwarzają około dwóch trzecich
 całej stali konwertorowej na Ziemi.
 Jeśli pominiesz Chiny,
-sposobem z 1952 roku powstaje już
-mniejszość stali: tuż poniżej połowy.
+sposób z 1952 roku jest już
+w mniejszości: tuż poniżej połowy.
 
 <!-- S42 -->
 Więc „większość światowej stali”
 to w dużej mierze
-sprawa Chin.
+fakt dotyczący Chin.
 
 <!-- S43 -->
 Dlaczego Chiny po prostu się nie przestawią?
@@ -270,19 +270,19 @@ Piec elektryczny może pracować
 prawie wyłącznie na nim.
 
 <!-- S44 -->
-Złom to stal, która już swoje odsłużyła.
+Złom to stal, która skończyła swoje życie.
 Stare samochody, stare maszyny,
 stare mosty, stare budynki.
 
 <!-- S45 -->
 Amerykańska stal gromadzi się
-od grubo ponad stu lat.
+od ponad stu lat.
 Duża część chińskiej powstała
 w ciągu ostatnich 25 lat
 i wciąż jest w użyciu.
 
 <!-- S46 -->
-Nie poddasz recyklingowi wieżowca,
+Nie przerobisz wieżowca na złom,
 dopóki ludzie w nim mieszkają.
 
 <!-- S47 -->
@@ -290,14 +290,14 @@ A złom ma też drugi problem: miedź.
 Przewody ze starych samochodów i maszyn
 lądują na stercie złomu,
 a kiedy miedź już jest w stali,
-zwykłymi metodami hutniczymi
-nie da się jej usunąć.
+zwykła produkcja stali
+nie potrafi jej z powrotem usunąć.
 
 <!-- S48 -->
 Zbyt dużo miedzi sprawia, że stal pęka
 przy walcowaniu na gorąco.
 Więc im częściej stal trafia do recyklingu,
-tym trudniej zachować jej czystość.
+tym trudniej utrzymać ją w czystości.
 
 <!-- S49 -->
 Dziś stara stal to około jednej trzeciej
@@ -333,7 +333,7 @@ A konwertor jest zbudowany
 do pracy z wielkim piecem.
 Stoją obok siebie,
 a ciekła surówka trafia
-prosto z pieca do konwertora.
+prosto z jednego do drugiego.
 
 <!-- S54 -->
 Więc konwertor nie jest właściwie
@@ -345,7 +345,7 @@ osobno.
 
 <!-- S55 -->
 Według danych samej branży
-metoda wielkopiecowa uwalnia
+droga przez wielki piec uwalnia
 ponad 2 tony dwutlenku węgla
 na każdą tonę stali.
 Przetapianie złomu prądem:
@@ -354,12 +354,12 @@ poniżej trzech czwartych tony.
 <!-- S56 -->
 To nie jest do końca uczciwe porównanie.
 Złom też kiedyś powstał z rudy.
-Jego emisje już powstały,
-kiedy wytwarzano go po raz pierwszy.
+Jego węgiel został uwolniony,
+kiedy powstawał po raz pierwszy.
 
 <!-- S57 -->
-Uczciwie porównuje się
-z nowym żelazem, zrobionym inaczej.
+Uczciwe porównanie
+to nowe żelazo, zrobione inaczej.
 Pamiętasz żelazo wytwarzane
 bez wielkiego pieca?
 Dziś używa się do tego głównie gazu ziemnego.
@@ -376,15 +376,15 @@ pieca elektrycznego.
 <!-- S59 -->
 Szwecja i Niemcy
 budują takie zakłady.
-Ale produkcja wodoru wymaga ogromnych ilości
+Ale wodór wymaga ogromnych ilości
 czystej energii elektrycznej,
 a start pierwszych dużych zakładów ciągle się opóźnia.
 
 <!-- S60 -->
-Bo zastąpienie metody wielkopiecowej
-oznacza, że trzeba wymienić znacznie więcej
-niż jedną maszynę.
-Koksownie, huty żelaza,
+Bo zastąpienie drogi przez wielki piec
+oznacza wymianę czegoś znacznie większego
+niż jedna maszyna.
+Koksownie, wydziały wielkopiecowe,
 cały system wokół.
 A huty buduje się tak,
 żeby działały przez dziesięciolecia.
@@ -394,8 +394,8 @@ Co sprowadza nas z powrotem do Linzu.
 Miasto, które dało światu
 konwertor tlenowy,
 instaluje teraz elektryczny piec łukowy
-w miejsce jednego ze swoich wielkich pieców.
-Nowy piec ma ruszyć w 2027 roku.
+w miejsce jednego ze swoich wielkich pieców,
+z uruchomieniem w 2027 roku.
 
 <!-- S62 -->
 Kolejny powstaje w Donawitz,
@@ -420,7 +420,7 @@ niż stara stal może mu oddać.
 <!-- S65 -->
 Duża część stali,
 która dziś trafia do użytku na świecie,
-stanie się złomem w latach 60. XXI wieku i później.
+będzie złomem lat 60. XXI wieku i później.
 Dopóki nie będzie go dość,
 ktoś, gdzieś,
 będzie dalej wdmuchiwał tlen
@@ -431,5 +431,5 @@ Mam więc do ciebie pytanie.
 Czystsza stal kosztuje więcej.
 Kto powinien za nią zapłacić:
 huty, rządy
-czy my wszyscy, płacąc wyższe ceny?
+czy my wszyscy, w wyższych cenach?
 Napisz w komentarzach.
