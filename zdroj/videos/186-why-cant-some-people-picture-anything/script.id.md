@@ -22,17 +22,17 @@ bahwa menghitung domba bukan sekadar kiasan.
 Orang lain benar-benar bisa melihat dombanya.
 
 <!-- S05 -->
-Sekarang ini punya nama: afantasia.
-Antara 1 dari 100 orang
-dan 1 dari 25
-hanya punya sedikit gambar di kepala, atau tidak sama sekali.
+Sekarang kondisi ini punya nama: afantasia.
+Sekitar 1 dari 100 orang
+hingga 1 dari 25
+hanya punya gambaran samar di benak, atau tidak sama sekali.
 
 <!-- S06 -->
 Pada 1880, Francis Galton meminta
 100 pria membayangkan
 meja tempat mereka sarapan pagi itu.
 Ada yang bilang gambarnya seterang
-kenyataan.
+aslinya.
 
 <!-- S07 -->
 Yang lain bilang mereka tidak melihat apa-apa...
@@ -41,11 +41,11 @@ mereka bisa menggambarkan apa yang mereka lihat
 dengan detail yang hidup.
 
 <!-- S08 -->
-Jadi, siapa yang benar soal pikirannya sendiri?
+Jadi, siapa yang menggambarkan pikirannya dengan benar?
 Lama sekali, satu-satunya bukti
 adalah apa yang dikatakan orang.
 Lalu para peneliti menemukan cara
-menguji mata batin tanpa bertanya.
+menguji kemampuan membayangkan tanpa bertanya.
 
 <!-- S09 -->
 Pupil matamu bereaksi terhadap cahaya.
@@ -64,19 +64,19 @@ dan pupilmu melebar.
 Itu reaksi otomatis.
 Jadi, pada 2022, tim di Sydney
 memakainya sebagai tes
-yang tidak bisa dikelabui dengan kata-kata.
+yang hasilnya tidak bergantung pada kata-kata.
 
 <!-- S12 -->
 Para peserta menatap layar polos
 dan membayangkan bentuk yang terang atau gelap.
 Pada kebanyakan dari mereka,
-pupil mengikuti gambarnya.
+ukuran pupil berubah mengikuti gambarnya.
 
 <!-- S13 -->
-Dan makin hidup sebuah gambar terasa,
-makin besar gerakan pupilnya.
-Ini bukan dua kelompok.
-Ini sebuah skala.
+Dan makin hidup gambar itu bagi mereka,
+makin besar perubahan ukuran pupilnya.
+Bukan dua kelompok terpisah.
+Melainkan satu skala.
 
 <!-- S14 -->
 Di ujung paling jauh ada orang
@@ -94,36 +94,36 @@ Pupil mereka nyaris tidak berubah.
 
 <!-- S16 -->
 Mata mereka berfungsi dengan baik.
-Tunjukkan cahaya sungguhan,
-dan pupil mereka mengecil seperti orang lain.
-Beri mereka tugas yang lebih sulit,
-dan pupil mereka melebar karena berusaha keras.
+Saat terkena cahaya sungguhan,
+pupil mereka mengecil seperti orang lain.
+Saat diberi tugas yang lebih sulit,
+pupil mereka melebar karena berusaha keras.
 
 <!-- S17 -->
 Jadi mereka memang berusaha.
-Reaksi terhadap cahaya yang dibayangkan
-nyaris tidak muncul.
+Terhadap cahaya yang mereka bayangkan,
+pupil nyaris tidak bereaksi.
 Kini "aku tidak melihat apa-apa"
 telah meninggalkan jejak yang bisa diukur
-di tempat lain selain kata-kata.
+di luar kata-kata.
 
 <!-- S18 -->
 Itu bukan satu-satunya tes.
 Beberapa tahun sebelumnya,
-eksperimen lain mencoba
+tim lain mencoba
 trik dengan kedua mata.
 
 <!-- S19 -->
 Tunjukkan garis-garis hijau ke satu mata
 dan garis-garis merah ke mata yang lain,
 dan otak tidak bisa menyatukannya.
-Otak berganti-ganti di antara keduanya.
+Yang terlihat bergantian antara keduanya.
 
 <!-- S20 -->
 Kalau kamu membayangkan garis hijau lebih dulu,
 kamu lebih mungkin melihat hijau
 saat pergantian dimulai.
-Gambar yang dibayangkan
+Gambar yang kamu bayangkan
 memberi gambar nyata keunggulan awal.
 
 <!-- S21 -->
@@ -131,24 +131,24 @@ Pada orang dengan afantasia,
 keunggulan itu hampir nol.
 
 <!-- S22 -->
-Tes mata itu menunjukkan
+Tes mata itu mengisyaratkan
 bahwa ada yang hilang.
 Tapi otaknya tidak diam.
 
 <!-- S23 -->
 Pada 2025, peneliti memindai orang
-dengan afantasia saat mereka mencoba
+dengan afantasia yang sedang mencoba
 membayangkan pola sederhana.
-Mereka melihat bagian pertama otak
-yang mengolah apa yang kita lihat.
+Para peneliti mengamati bagian otak
+yang pertama mengolah apa yang kita lihat.
 
 <!-- S24 -->
 Ada sesuatu yang terjadi di sana.
-Cukup bagi komputer untuk menebak
+Cukup bagi komputer untuk mengenali
 pola mana yang sedang mereka coba bayangkan.
 
 <!-- S25 -->
-Tapi itu tidak tampak seperti melihat.
+Tapi aktivitasnya tidak seperti saat melihat.
 Pada orang lain,
 membayangkan sebuah pola dan melihatnya
 meninggalkan jejak yang mirip di area itu.
@@ -158,7 +158,7 @@ jejaknya berbeda.
 <!-- S26 -->
 Otak sedang melakukan sesuatu
 dengan gagasan tentang pola itu.
-Hanya saja bukan hal yang menjadi gambar.
+Hanya saja, bukan bagian yang menghasilkan gambar.
 Apa sebenarnya "sesuatu" itu,
 belum ada yang tahu.
 
@@ -180,25 +180,25 @@ dengan gambar yang bisa kamu lihat.
 
 <!-- S29 -->
 Dan inilah yang paling mengejutkan.
-Orang tanpa mata batin
+Orang yang tak bisa membayangkan gambar
 tetap bisa melakukan hal-hal
-yang kamu kira membutuhkannya.
+yang dikira membutuhkan kemampuan itu.
 
 <!-- S30 -->
 Pria yang mengawali penelitian modern,
 yang dalam makalah disebut MX,
-tiba-tiba kehilangan bayangan mentalnya di usia 60-an,
-setelah menjalani prosedur jantung.
+tiba-tiba tak bisa lagi membayangkan gambar
+di usia 60-an, setelah prosedur jantung.
 
 <!-- S31 -->
 Ia tetap bisa memecahkan soal
-yang seharusnya membutuhkan bayangan itu,
+yang seharusnya membutuhkan gambaran visual,
 misalnya menentukan apakah dua bentuk dari balok
 adalah benda yang sama yang diputar.
 
 <!-- S31b -->
 Tapi ia tidak memutar gambar di kepalanya.
-Ia membandingkannya sedikit demi sedikit,
+Ia membandingkannya bagian demi bagian,
 memeriksa setiap balok dan setiap sudut.
 Ia butuh waktu lebih lama,
 tapi jawabannya benar.
@@ -213,18 +213,18 @@ ia sama sekali tidak melihat apa-apa.
 
 <!-- S33 -->
 Dan sebagian orang dengan afantasia
-tetap bermimpi dalam gambar.
+tetap melihat gambar dalam mimpi.
 Gambarnya bisa datang.
 Hanya saja tidak saat diminta.
 
 <!-- S34 -->
 Tapi soal kenangan, lain ceritanya.
 Pikirkan satu hari yang kamu ingat dengan baik.
-Kamu mungkin tahu di mana kamu berada,
+Kemungkinan besar kamu tahu di mana kamu berada,
 siapa yang ada di sana, dan apa yang terjadi.
 
 <!-- S35 -->
-Itu satu jenis mengingat.
+Itu salah satu cara mengingat.
 Jenis lainnya adalah kembali ke sana:
 cahaya di ruangan, warna-warnanya,
 rasanya berada di sana.
@@ -234,24 +234,24 @@ Bagi kebanyakan orang, keduanya datang bersamaan.
 Bagi banyak orang dengan afantasia,
 keduanya seolah terpisah.
 Mereka tahu apa yang terjadi dalam hidup mereka.
-Tapi mengingat terasa lebih dekat
-ke mengetahui fakta daripada mengalaminya lagi.
+Tapi mengingat terasa lebih seperti
+mengetahui fakta daripada mengalaminya lagi.
 
 <!-- S37 -->
-Survei menunjukkan bahwa kenangan mereka
+Survei mengisyaratkan bahwa kenangan mereka
 punya lebih sedikit detail
-dan lebih sedikit rasa berada di sana.
+dan mereka kurang merasa seperti berada di sana.
 Hal yang sama berlaku saat membayangkan masa depan.
 
 <!-- S38 -->
-Celah yang sama muncul pada rasa takut.
+Perbedaan yang sama juga muncul pada rasa takut.
 Dalam satu eksperimen, orang-orang duduk di ruangan gelap
 sambil membaca cerita menakutkan,
 sementara sensor di kulit mereka
 merekam respons tubuh.
 
 <!-- S39 -->
-Pada kebanyakan pembaca, respons itu naik
+Pada kebanyakan pembaca, respons itu meningkat
 selama mereka membaca.
 Pada orang dengan afantasia,
 nyaris tidak berubah.
@@ -271,8 +271,8 @@ di dalam kepalamu,
 dengan gambar yang diproyeksikan ke sana.
 
 <!-- S42 -->
-Afantasia menunjukkan bahwa itu hal yang lain.
-Otak bisa menyimpan sebuah apel:
+Afantasia mengisyaratkan bahwa itu hal yang lain.
+Otak bisa menyimpan informasi tentang apel:
 warnanya, bentuknya,
 letaknya di atas meja,
 lalu memakai semua itu untuk berpikir,
@@ -280,11 +280,11 @@ mengingat, dan memecahkan masalah...
 tanpa pernah menunjukkan gambar kepadamu.
 
 <!-- S43 -->
-Bagi yang bisa melihatnya,
+Bagi yang bisa melihat gambar,
 gambar itu nyata.
 Tapi mungkin gambar itu hanyalah tampilannya,
 bukan mesinnya
-yang membuat berpikir jadi mungkin.
+yang memungkinkan kita berpikir.
 
 <!-- S44 -->
 Dan mungkin itulah bagian yang paling aneh.

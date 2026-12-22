@@ -7,8 +7,8 @@ internetkaapeli on juuri katkennut.
 Rannalla insinöörit lähettävät valopulssin
 lasiin ja mittaavat, milloin kaiku palaa.
 Pian he osaavat sanoa, kuinka kaukana
-kaapelia pitkin katkos on,
-ja hämmästyttävän tarkasti.
+katkos on kaapelia pitkin mitattuna,
+ja vieläpä hämmästyttävän tarkasti.
 
 <!-- S03 -->
 Ja sitten laiva lähtee merelle,
@@ -20,8 +20,8 @@ Sokkona.
 Kaikki se tarkkuus... ja koukku.
 Ja tästä tulee vielä oudompaa.
 Kun koukku vihdoin löytää kaapelin,
-ensimmäinen asia, jonka miehistö tekee,
-on katkaista se.
+miehistö ensi töikseen
+katkaisee sen.
 
 <!-- S05 -->
 Noin kaksisataa kertaa vuodessa
@@ -32,7 +32,7 @@ Se on lähes neljä viikossa.
 <!-- S06 -->
 Suurin osa noista vioista
 sattuu matalassa vedessä,
-ja useimmat aiheuttavat ihmiset:
+ja useimmat niistä ovat ihmisten aiheuttamia:
 pohjaa pitkin vedettävät kalastusvälineet
 ja laivojen ankkurit.
 
@@ -41,7 +41,7 @@ Siksi rannikon lähellä
 kaapelit kääritään teräslankaan
 ja usein haudataan.
 Syvällä avomerellä,
-minne lähes mikään ei yllä,
+missä lähes mikään ei pääse niiden luo,
 kaapeli voi olla suunnilleen yhtä paksu
 kuin puutarhaletku.
 
@@ -50,10 +50,10 @@ Katkokset syvällä ovat harvinaisempia.
 Kun niitä sattuu,
 syynä on useammin luonto:
 maanjäristykset ja merenalaiset maanvyöryt.
-Ja niitä on vaikein korjata.
+Ja sellaisia katkoksia on vaikein korjata.
 
 <!-- S09 -->
-Seurataan siis syvänmeren korjausta,
+Seurataan siis korjausta syvällä meressä,
 ja aloitetaan siitä kaiusta.
 
 <!-- S10 -->
@@ -109,7 +109,7 @@ ja vetää naaraa pohjaa pitkin.
 <!-- S18 -->
 Kannella miehistö seuraa
 köyden kireyttä.
-Kun se nousee ja pysyy korkealla,
+Kun köysi kiristyy ja pysyy kireänä,
 koukku on luultavasti tarttunut johonkin.
 
 <!-- S19 -->
@@ -138,11 +138,11 @@ mäkiä ja laaksoja.
 <!-- S23 -->
 Jotta yksi sen kohta nousisi
 viisi kilometriä ylös,
-kaapelin pitäisi molemmin puolin
-nousta myös,
-irrota pohjasta
+myös kaapelin molemmin puolin
+pitäisi nousta
+ja irrota pohjasta
 kilometrien matkalta kumpaankin suuntaan.
-Ylimääräistä pituutta ei yksinkertaisesti ole.
+Niin paljon ylimääräistä kaapelia ei yksinkertaisesti ole.
 
 <!-- S24 -->
 Vedä silti,
@@ -185,7 +185,7 @@ Siihen meni yhdeksäntoista tuntia.
 Ja kun se lopulta saatiin kannelle,
 se oli niin pahasti runneltu,
 ettei sitä ollut turvallista pitää aluksella.
-Miehistö katkaisi sen irti
+Miehistö leikkasi sen irti
 ja antoi sen vajota takaisin pohjaan.
 Se ensimmäinen korjaus kesti kuukauden.
 
@@ -234,15 +234,15 @@ ja sulattaa ne yhteen
 valokaarella.
 
 <!-- S38 -->
-Jokainen hitsaus tarkistetaan
-ja kierretään sitten metalliseen jatkoskoteloon.
-Sitten muu kaapeli
+Jokainen hitsausliitos tarkistetaan,
+ja kuitu kierretään sitten metalliseen jatkoskoteloon.
+Sen jälkeen muu kaapeli
 rakennetaan uudelleen sen ympärille:
 kupari, joka johtaa virtaa,
 teräs, eristys.
 
 <!-- S39 -->
-Yksi liitos voi viedä
+Yhden liitoksen tekeminen voi viedä
 kaksitoista–kaksikymmentäneljä tuntia.
 Koko sen ajan
 laivan on pysyttävä paikallaan,
@@ -257,7 +257,7 @@ ajaessaan takaisin poijulle,
 jossa ensimmäinen pää odottaa.
 
 <!-- S41 -->
-Se nostaa sen pään takaisin kannelle
+Laiva nostaa sen pään takaisin kannelle
 ja tekee viimeisen liitoksen,
 nyt kun kaksi kaapelia
 roikkuu keulan yli yhtä aikaa.
@@ -278,8 +278,8 @@ ja takaisin alas.
 Viiden kilometrin syvyydessä
 yksi korjaus voi lisätä
 yli kaksitoista kilometriä kaapelia.
-Jotta saataisiin korjattua katkos,
-joka voi olla muutaman metrin pituinen.
+Jotta saataisiin korjattua vaurio,
+joka voi olla vain muutaman metrin mittainen.
 
 <!-- S45 -->
 Sitä ylimääräistä kaapelia ei voi vain pudottaa
@@ -289,15 +289,15 @@ sivuun,
 kohtisuoraan alkuperäiseen reittiin nähden.
 
 <!-- S46 -->
-Niinpä jokainen syvänmeren korjaus
-jättää valtameren pohjaan muodon.
+Niinpä jokainen korjaus syvällä meressä
+jättää merenpohjaan silmukan.
 Ja kaapeli, jota on korjattu monta kertaa,
 on pidempi kuin sinä päivänä, jona se laskettiin.
 
 <!-- S47 -->
 Lopuksi koko järjestelmä testataan
 rannikolta rannikolle,
-ja liikenne palaa.
+ja tietoliikenne palautuu.
 
 <!-- S48 -->
 Merelle lähtö, etsintä, katkaisu,
@@ -336,7 +336,7 @@ viikkojen ajan.
 Saman vuoden syyskuussa
 he vihdoin nostivat pään kannelle,
 liittivät siihen uutta kaapelia
-ja laskivat sen loppuun asti Newfoundlandiin.
+ja jatkoivat laskua Newfoundlandiin asti.
 
 <!-- S54 -->
 Vedä koukkua merenpohjaa pitkin.
@@ -344,7 +344,7 @@ Tunnustele köyden kireyttä.
 Nosta pää ylös.
 Liitä jatkoksi uutta kaapelia.
 Laske se takaisin.
-Se on yhä resepti.
+Resepti on yhä sama.
 
 <!-- S55 -->
 Muuttunut on liitos:
@@ -354,7 +354,7 @@ satelliittien ja ohjauspotkurien avulla.
 
 <!-- S56 -->
 Muu ei ole muuttunut,
-koska ongelmakaan ei ole.
+koska ongelmakaan ei ole muuttunut.
 Kaksi senttimetriä leveä kaapeli
 kilometrien syvyydessä,
 merenpohjassa, jota kukaan ei näe.

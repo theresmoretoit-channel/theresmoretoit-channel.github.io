@@ -5,7 +5,7 @@ un cavo internet si è appena rotto.
 
 <!-- S02 -->
 A terra, gli ingegneri mandano un impulso di luce
-nel vetro e cronometrano la sua eco.
+nel vetro e misurano quanto ci mette l'eco a tornare.
 In poco tempo, sanno dire a che distanza
 lungo il cavo si trova la rottura,
 con una precisione notevole.
@@ -41,7 +41,7 @@ Ecco perché, vicino alla costa,
 i cavi sono avvolti in fili d'acciaio
 e spesso interrati.
 In pieno oceano, in acque profonde,
-dove non arriva quasi niente,
+dove quasi niente li raggiunge,
 il cavo può essere spesso più o meno
 quanto un tubo da giardino.
 
@@ -50,7 +50,7 @@ In profondità, le rotture sono più rare.
 Quando succedono,
 più spesso è colpa della natura:
 terremoti e frane sottomarine.
-E sono le più difficili da riparare.
+E sono i guasti più difficili da riparare.
 
 <!-- S09 -->
 Allora seguiamo una riparazione in acque profonde,
@@ -62,7 +62,7 @@ Una minuscola parte viene diffusa all'indietro
 da ogni punto lungo il vetro.
 Dove il vetro è rotto,
 l'eco cambia.
-Cronometrala, e ottieni una distanza.
+Misura quanto ci mette a tornare, e ottieni una distanza.
 
 <!-- S11 -->
 Ma è una distanza lungo il cavo.
@@ -131,18 +131,18 @@ In acque profonde, no.
 
 <!-- S22 -->
 Il cavo è stato posato
-con pochissima lunghezza in più.
+con pochissimo cavo in più.
 Quanto basta per seguire
 colline e valli.
 
 <!-- S23 -->
-Per sollevare un solo punto del cavo
-di cinque chilometri,
+Per sollevare di cinque chilometri
+un solo punto del cavo,
 anche il cavo su entrambi i lati
 dovrebbe salire,
 staccato dal fondo
 per chilometri in ogni direzione.
-Quella lunghezza in più semplicemente non c'è.
+Tutto quel cavo in più semplicemente non c'è.
 
 <!-- S24 -->
 Se tiri lo stesso,
@@ -191,8 +191,8 @@ Quella prima riparazione ha richiesto un mese.
 
 <!-- S31 -->
 Una volta che un capo buono è sul ponte,
-l'equipaggio manda luce
-indietro verso la costa.
+l'equipaggio invia un segnale luminoso
+verso la costa.
 Se passa senza problemi,
 quel lato del cavo è sano.
 
@@ -216,8 +216,8 @@ Questo significa due giunzioni.
 
 <!-- S35 -->
 E una giunzione qui non è una spina.
-Ogni fibra del cavo
-viene saldata alla sua compagna,
+Le fibre del cavo
+vengono saldate ciascuna alla sua compagna,
 una per una.
 
 <!-- S36 -->
@@ -228,21 +228,21 @@ e la taglia perché l'estremità sia perfettamente piatta.
 
 <!-- S37 -->
 Una macchina allinea i due nuclei,
-ognuno largo circa un decimo
+ognuno circa dieci volte più sottile
 di un capello umano,
 e li fonde insieme
 con un arco elettrico.
 
 <!-- S38 -->
 Ogni saldatura viene controllata,
-poi avvolta in una scatola di giunzione metallica.
+poi la fibra si avvolge in una scatola di giunzione metallica.
 Quindi il resto del cavo
 viene ricostruito intorno:
 il rame che porta l'energia,
 l'acciaio, l'isolante.
 
 <!-- S39 -->
-Una giunzione può richiedere
+Fare una giunzione può richiedere
 dalle dodici alle ventiquattro ore.
 Per tutto il tempo,
 la nave deve mantenere la posizione,
@@ -254,10 +254,10 @@ La prima giunzione collega il nuovo cavo
 al capo che è sul ponte.
 Poi la nave lo srotola
 mentre torna verso la boa,
-dove aspetta il primo capo.
+dove la aspetta il primo capo.
 
 <!-- S41 -->
-Riporta a bordo quel capo
+La nave riporta a bordo quel capo
 e fa l'ultima giunzione,
 stavolta con due cavi
 che pendono insieme dalla prua.
@@ -278,8 +278,8 @@ e poi tornare giù.
 Con cinque chilometri d'acqua,
 una sola riparazione può aggiungere
 più di dodici chilometri di cavo.
-Per riparare una rottura
-che magari è lunga pochi metri.
+Per riparare un danno
+che magari è lungo pochi metri.
 
 <!-- S45 -->
 Quel cavo in più non si può buttare giù
@@ -340,7 +340,7 @@ e finirono di posarlo fino a Terranova.
 
 <!-- S54 -->
 Trascina un gancio sul fondale.
-Senti la tensione nella fune.
+Senti quando la fune si tende.
 Tira su il capo.
 Collega del cavo nuovo.
 Rimetti tutto giù.
@@ -369,7 +369,7 @@ qualcuno deve ancora andare a pescarlo.
 
 <!-- S58 -->
 Allora, ho una domanda per te.
-Tonga ha aspettato cinque settimane una sola nave.
+Tonga ha aspettato una sola nave per cinque settimane.
 Ogni paese dovrebbe
 avere una propria nave di riparazione,
 o aspettare fa parte del gioco?

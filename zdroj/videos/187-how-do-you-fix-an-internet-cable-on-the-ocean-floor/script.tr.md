@@ -4,8 +4,8 @@ beş kilometre derinlikte,
 bir internet kablosu az önce koptu.
 
 <!-- S02 -->
-Karada mühendisler camın içine
-bir ışık darbesi gönderip yankısının süresini ölçer.
+Karada mühendisler camın içine bir ışık darbesi gönderip
+yankının ne kadar sürede döndüğünü ölçer.
 Çok geçmeden, kopukluğun kablo boyunca
 ne kadar uzakta olduğunu söyleyebilirler,
 hem de şaşırtıcı bir hassasiyetle.
@@ -41,16 +41,16 @@ Bu yüzden kıyıya yakın yerlerde
 kablolar çelik tellerle sarılır
 ve çoğu zaman gömülür.
 Açık okyanusun derinliklerinde ise,
-neredeyse hiçbir şeyin ulaşmadığı yerde,
+kablolara neredeyse hiçbir şeyin ulaşmadığı yerde,
 kablo kabaca bir bahçe hortumu
 kalınlığında olabilir.
 
 <!-- S08 -->
-Derinlerde kopmalar daha nadirdir.
-Olduklarında da
+Derinlerde kablo daha seyrek kopar.
+Koptuğunda da
 sebep daha çok doğadır:
 depremler ve denizaltı heyelanları.
-Ve en zor onarılanlar da bunlardır.
+Ve onarması en zor olan da bu derin kopmalardır.
 
 <!-- S09 -->
 O hâlde bir derin deniz onarımını izleyelim,
@@ -62,7 +62,7 @@ Bunun minicik bir kısmı geri saçılır,
 cam boyunca her noktadan.
 Camın kırık olduğu yerde
 yankı değişir.
-Süresini ölç, mesafeyi bulursun.
+Dönüş süresini ölç, mesafeyi bulursun.
 
 <!-- S11 -->
 Ama bu, kablo boyunca bir mesafe.
@@ -78,7 +78,7 @@ Bir heyelan onu alıp götürür.
 2022'de, Hunga Tonga patlamasından sonra,
 Tonga'nın kablosu, döşendiği yerden
 yaklaşık beş kilometre
-uzakta yatarken bulundu.
+uzakta, deniz dibinde bulundu.
 
 <!-- S14 -->
 Yani gemi aşağı yukarı nerede arayacağını biliyor.
@@ -122,7 +122,7 @@ Kabloya takıldı,
 kopuk yerin biraz ötesinde,
 kablonun hâlâ sağlam olduğu yerde.
 Şimdi akla gelen ilk hamle,
-onu gemiye kaldırmak,
+onu gemiye almak,
 onarmak ve yerine bırakmak olurdu.
 
 <!-- S21 -->
@@ -139,9 +139,9 @@ izlemeye yetecek kadar.
 Tek bir noktasını
 beş kilometre yukarı kaldırmak için
 iki yanındaki kablonun da
-yukarı çıkması gerekirdi,
-dipten sökülerek,
-her iki yönde kilometrelerce.
+yukarı gelmesi gerekirdi;
+her iki yönde de kilometrelerce kablo
+deniz tabanından ayrılırdı.
 Kabloda buna yetecek kadar pay yok.
 
 <!-- S24 -->
@@ -176,8 +176,8 @@ ilk ucu almak için aşağı iner.
 Yukarı çekmek yavaş bir iş.
 O Japon gemisinde, 2011'de,
 gerilim o kadar hızlı arttı ki
-ekip vinci
-dakikada yaklaşık üç metreye yavaşlattı,
+ekip vincin hızını
+dakikada yaklaşık üç metreye düşürdü,
 kablo kopmasın diye.
 On dokuz saat sürdü.
 
@@ -185,8 +185,8 @@ On dokuz saat sürdü.
 Ve sonunda güverteye ulaştığında
 öyle kötü parçalanmıştı ki
 gemide tutmak güvenli değildi.
-Ekip onu kesip saldı
-ve yeniden dibe batmasına izin verdi.
+Ekip onu kesip ayırdı
+ve yeniden dibe bıraktı.
 O ilk onarım bir ay sürdü.
 
 <!-- S31 -->
@@ -228,21 +228,21 @@ ve ucu kusursuz düz olacak şekilde keser.
 
 <!-- S37 -->
 Bir makine iki çekirdeği hizalar,
-her biri bir insan saçının
-yaklaşık onda biri genişliğinde,
-ve onları birbirine eritip kaynaştırır,
-bir elektrik arkıyla.
+her biri bir saç telinin
+yaklaşık onda biri kalınlığında,
+ve onları bir elektrik arkıyla
+eritip birbirine kaynaştırır.
 
 <!-- S38 -->
 Her kaynak kontrol edilir,
-sonra sarılarak metal bir ek kutusunun içine yerleştirilir.
-Ardından kablonun geri kalanı
-onun etrafında yeniden kurulur:
+sonra fiber sarılıp metal bir ek kutusuna yerleştirilir.
+Ardından kablonun diğer katmanları
+kutunun etrafında yeniden oluşturulur:
 elektriği taşıyan bakır,
 çelik ve yalıtım.
 
 <!-- S39 -->
-Tek bir ek
+Tek bir eki yapmak
 on iki ila yirmi dört saat sürebilir.
 Bu süre boyunca
 gemi konumunu korumak zorundadır,
@@ -297,7 +297,7 @@ döşendiği günkünden daha uzundur.
 <!-- S47 -->
 Son olarak tüm sistem
 kıyıdan kıyıya test edilir
-ve trafik geri gelir.
+ve veri akışı yeniden başlar.
 
 <!-- S48 -->
 Denize açılmak, aramak, kesmek,
@@ -321,7 +321,7 @@ Bunların hiçbiri yeni değil.
 <!-- S51 -->
 1865'te Great Eastern gemisi
 bir telgraf kablosu döşüyordu,
-Atlantik boyunca,
+Atlantik'in bir yakasından öbürüne;
 derken kablo koptu
 ve ucu yaklaşık dört kilometre derine battı.
 
@@ -340,7 +340,7 @@ ve döşemeyi Newfoundland'e kadar tamamladılar.
 
 <!-- S54 -->
 Deniz tabanında bir kanca sürükle.
-Halattaki gerilimi hisset.
+Halatın ne zaman gerildiğini hisset.
 Ucu yukarı çıkar.
 Yeni kablo ekle.
 Yeniden dibe döşe.

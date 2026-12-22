@@ -10,14 +10,14 @@ se déplacent sur des orbites
 
 <!-- S03 -->
 En novembre, une nouvelle étude
-a donné un nom à un coupable possible.
+a mis un nom sur l'un des coupables possibles.
 Une planète
 d'une à deux fois la masse de la Terre.
 
 <!-- S04 -->
 Personne ne l'a vue.
 Personne ne sait où pointer un télescope.
-Mais dans un ordinateur,
+Mais sur ordinateur,
 sa gravité explique beaucoup de choses.
 
 <!-- S05 -->
@@ -47,15 +47,15 @@ Tout comme des milliers de corps plus petits.
 <!-- S09 -->
 La plupart se tiennent tranquilles.
 La gravité de Neptune les guide,
-les pousse
+les pousse légèrement
 et parfois les éjecte au loin.
 
 <!-- S10 -->
 Mais certains ne collent pas.
 Quelques-uns passent très au-dessus
 du plan des planètes.
-Certains sont si inclinés
-qu'ils tournent même à l'envers.
+Certains ont des orbites si inclinées
+qu'ils tournent même autour du Soleil à l'envers.
 
 <!-- S11 -->
 Et certains ne s'approchent jamais de Neptune.
@@ -97,7 +97,7 @@ de la position prévue par les calculs.
 
 <!-- S18 -->
 En France, Urbain Le Verrier a calculé
-où devrait se trouver une planète invisible
+où devrait se trouver une planète encore jamais vue
 pour faire dévier Uranus de sa route.
 
 <!-- S19 -->
@@ -111,10 +111,10 @@ Une planète trouvée avec un crayon et du papier.
 L'un des grands triomphes de la gravitation.
 
 <!-- S21 -->
-L'idée derrière la Planète X2 est la même,
+Pour la Planète X2, le principe est le même,
 en beaucoup plus lent.
 Une planète lointaine n'a pas besoin
-de tout projeter en une seule rencontre.
+de tout chambouler en une seule rencontre.
 
 <!-- S22 -->
 Passage après passage, pendant des milliards d'années,
@@ -134,21 +134,21 @@ Au début du XXᵉ siècle, Percival Lowell
 s'est mis en quête de ce qu'il appelait la Planète X.
 
 <!-- S25 -->
-Il pensait que quelque chose d'invisible
+Il pensait qu'un corps encore jamais vu
 tirait encore sur Uranus.
-En 1930, dans son observatoire,
+En 1930, à l'observatoire Lowell,
 Clyde Tombaugh a découvert Pluton.
 
 <!-- S26 -->
 Mais Pluton était bien trop petit
 pour tirer sur quoi que ce soit.
-La planète calculée par Lowell
+La planète dont Lowell avait calculé la position
 n'a jamais été trouvée.
 
 <!-- S27 -->
 Le suspect le plus connu est arrivé en 2016.
 Konstantin Batygin et Mike Brown
-ont proposé la Planète Neuf.
+ont avancé l'hypothèse de la Planète Neuf.
 
 <!-- S28 -->
 Une super-Terre,
@@ -158,20 +158,20 @@ des centaines de fois plus loin que nous.
 <!-- S29 -->
 Son indice, c'était l'alignement.
 Certains des objets les plus lointains
-semblaient avoir des orbites pointées
+semblaient avoir des orbites orientées
 à peu près dans la même direction.
 
 <!-- S30 -->
 Mais d'autres astronomes ont vérifié.
 Une équipe menée par Pedro Bernardinelli
 a examiné le Dark Energy Survey
-sans y trouver de signe clair de sa présence.
+sans y trouver de signe clair d'un tel alignement.
 
 <!-- S31 -->
-L'alignement pourrait n'être qu'un effet
-des endroits où les télescopes ont regardé.
+L'alignement pourrait n'être qu'un artefact
+dû aux zones du ciel observées par hasard.
 La Planète Neuf n'est pas exclue.
-Mais son principal indice s'est affaibli.
+Mais le principal indice en sa faveur s'est affaibli.
 
 <!-- S32 -->
 Ce même Bernardinelli
@@ -187,7 +187,7 @@ environ 200 fois
 plus loin du Soleil que la Terre.
 
 <!-- S34 -->
-Au plus lointain,
+Au plus loin,
 quelque part entre 500 et 800.
 Neptune, souviens-toi, est à 30.
 
@@ -199,7 +199,7 @@ entre 6 000 et 11 000 ans.
 Alors, d'où viennent ces chiffres ?
 Les chercheurs ne se sont pas contentés de dessiner une planète
 pour voir si ça avait l'air juste.
-Ils ont reconstruit le Système solaire dans un ordinateur.
+Ils ont reconstruit le Système solaire sur ordinateur.
 
 <!-- S37 -->
 Les quatre planètes géantes.
@@ -213,7 +213,7 @@ pendant 4,5 milliards d'années.
 Toute l'histoire du Système solaire.
 
 <!-- S39 -->
-Ils l'ont relancé encore et encore,
+Ils ont relancé la simulation encore et encore,
 avec différents suspects.
 D'abord, sans aucune planète en plus.
 
@@ -240,8 +240,8 @@ pendant toute la durée des 4,5 milliards d'années.
 <!-- S44 -->
 Et cette fois, les corps glacés
 ont commencé à ressembler aux vrais.
-Des orbites éloignées de Neptune.
-Des orbites fortement inclinées.
+Des orbites s'éloignaient de Neptune.
+Des orbites s'inclinaient fortement.
 
 <!-- S45 -->
 Les meilleures versions ont produit des orbites comme celles
@@ -259,7 +259,7 @@ pourquoi personne ne l'a photographiée ?
 
 <!-- S48 -->
 Parce que la lumière du Soleil faiblit vite.
-À 200 fois la distance de la Terre,
+À 200 fois la distance Terre-Soleil,
 le Soleil est 40 000 fois
 moins lumineux qu'ici.
 
@@ -280,7 +280,7 @@ Personne ne sait où elle se trouve sur son orbite.
 Elle pourrait être presque n'importe où dans le ciel.
 Donc tu ne cherches pas à un seul endroit.
 Tu fouilles d'immenses zones
-à la recherche d'un point lumineux très faible et très lent.
+à la recherche d'un point faible qui avance très lentement.
 
 <!-- S52 -->
 Et il y a une raison d'être prudent.
@@ -289,7 +289,7 @@ Une simulation n'est pas une observation.
 <!-- S53 -->
 L'étude montre qu'une planète comme celle-ci
 pourrait façonner les orbites qu'on observe.
-Pas qu'elle le fait.
+Ça ne veut pas dire qu'elle le fait.
 
 <!-- S54 -->
 Et les modèles ne sont pas parfaits.
@@ -308,8 +308,8 @@ On trouve ce qui est assez brillant
 et ce qui se trouve là où nos télescopes ont regardé.
 
 <!-- S57 -->
-Onze orbites étranges, c'est peut-être un motif.
-Ou en partie un reflet de notre propre recherche.
+Onze orbites étranges, c'est peut-être une régularité.
+Ou en partie le reflet de notre façon de chercher.
 
 <!-- S58 -->
 Et il y a un avertissement plus ancien.
@@ -318,11 +318,11 @@ Le Verrier a retenté le même coup.
 
 <!-- S59 -->
 L'orbite de Mercure tournait lentement,
-un peu plus vite que les planètes ne pouvaient l'expliquer.
+un peu trop vite pour la seule gravité des planètes.
 
 <!-- S60 -->
-Alors, en 1859, il a proposé
-une autre planète invisible,
+Alors, en 1859, il a supposé l'existence
+d'une autre planète encore jamais vue,
 plus proche du Soleil que Mercure.
 Elle a même reçu un nom.
 Vulcain.
@@ -346,10 +346,10 @@ et nous l'avions comblée avec une planète.
 Même astronome.
 Même méthode.
 Une fois, une nouvelle planète.
-Une fois, une planète dont on avait besoin qu'elle existe.
+Une fois, une planète dont l'existence nous était nécessaire.
 
 <!-- S65 -->
-Alors, laquelle est la Planète X2 ?
+Alors, la Planète X2, c'est lequel des deux ?
 Un nouveau Neptune, ou un nouveau Vulcain ?
 
 <!-- S66 -->
@@ -369,7 +369,7 @@ Rubin pourrait même repérer la planète elle-même.
 
 <!-- S69 -->
 Ou bien les empreintes n'y seront pas,
-et la Planète X2 rejoindra Vulcain.
+et la Planète X2 connaîtra le sort de Vulcain.
 Dans les deux cas, on apprend quelque chose.
 
 <!-- S70 -->

@@ -7,7 +7,7 @@ ist gerade ein Internetkabel gerissen.
 An Land schicken Techniker einen Lichtpuls
 durchs Glas und messen die Zeit bis zum Echo.
 Schon bald können sie sagen, wie weit
-entlang des Kabels der Bruch liegt,
+der Bruch im Kabel entfernt liegt,
 und zwar erstaunlich genau.
 
 <!-- S03 -->
@@ -32,7 +32,7 @@ Das sind fast vier pro Woche.
 <!-- S06 -->
 Die meisten dieser Ausfälle
 passieren in flachem Wasser,
-und die meisten verursachen Menschen:
+und die meisten gehen auf Menschen zurück:
 Fischereigerät, das über den Grund geschleppt wird,
 und Schiffsanker.
 
@@ -50,7 +50,7 @@ Brüche in der Tiefe sind seltener.
 Wenn sie passieren,
 steckt eher die Natur dahinter:
 Erdbeben und unterseeische Hangrutschungen.
-Und die sind am schwersten zu reparieren.
+Und solche Brüche sind am schwersten zu reparieren.
 
 <!-- S09 -->
 Begleiten wir also eine Reparatur in der Tiefsee,
@@ -96,7 +96,7 @@ kam nur bis
 in etwa zweieinhalb Kilometer Tiefe.
 
 <!-- S16 -->
-Tiefer als das
+Noch tiefer
 greift die Crew auf etwas Einfacheres zurück.
 Einen Suchanker:
 einen schweren Stahlhaken an einem langen Seil.
@@ -140,13 +140,13 @@ Um einen Punkt davon
 fünf Kilometer hochzuheben,
 müsste das Kabel auf beiden Seiten
 mit hochkommen,
-vom Grund abgelöst
-über Kilometer in jede Richtung.
-Die Reservelänge ist einfach nicht da.
+vom Grund abgelöst,
+kilometerweit in jede Richtung.
+So viel Kabel in Reserve gibt es einfach nicht.
 
 <!-- S24 -->
-Zieh trotzdem,
-und es kommt nicht in einem Stück hoch.
+Ziehst du trotzdem,
+kommt es nicht in einem Stück hoch.
 
 <!-- S25 -->
 Also tut die Crew etwas,
@@ -228,15 +228,15 @@ und schneidet sie so, dass das Ende vollkommen plan ist.
 
 <!-- S37 -->
 Ein Gerät richtet die beiden Kerne aus,
-jeder etwa ein Zehntel
-so breit wie ein menschliches Haar,
+jeder etwa zehnmal
+dünner als ein menschliches Haar,
 und schmilzt sie zusammen
 mit einem Lichtbogen.
 
 <!-- S38 -->
-Jede Schweißstelle wird geprüft
-und dann in eine Muffe aus Metall gewickelt.
-Dann wird der Rest des Kabels
+Jede Schweißstelle wird geprüft,
+dann wird die Faser in einer Metallmuffe aufgewickelt.
+Danach wird der Rest des Kabels
 um sie herum neu aufgebaut:
 das Kupfer, das den Strom führt,
 der Stahl, die Isolierung.
@@ -250,15 +250,15 @@ während kilometerweise Kabel
 über den Bug hängen.
 
 <!-- S40 -->
-Die erste Verbindung schließt das neue Kabel
-an das Ende an Deck an.
+Zuerst verbindet die Crew das neue Kabel
+mit dem Ende an Deck.
 Dann spult das Schiff es ab,
 während es zurück zur Boje fährt,
 wo das erste Ende wartet.
 
 <!-- S41 -->
-Es holt dieses Ende wieder an Bord
-und macht die letzte Verbindung,
+Das Schiff holt dieses Ende wieder an Bord
+und stellt die letzte Verbindung her,
 jetzt mit zwei Kabeln,
 die gleichzeitig über den Bug hängen.
 
@@ -276,10 +276,10 @@ und wieder hinunter.
 
 <!-- S44 -->
 In fünf Kilometern Wassertiefe
-kann eine Reparatur
-mehr als zwölf Kilometer Kabel hinzufügen.
-Um einen Bruch zu reparieren,
-der vielleicht ein paar Meter lang ist.
+kann eine Reparatur das Kabel
+um mehr als zwölf Kilometer verlängern.
+Um einen Schaden zu beheben,
+der vielleicht nur ein paar Meter lang ist.
 
 <!-- S45 -->
 Dieses zusätzliche Kabel kann man nicht einfach
@@ -297,7 +297,7 @@ ist länger als am Tag seiner Verlegung.
 <!-- S47 -->
 Zum Schluss wird das ganze System getestet,
 von Küste zu Küste,
-und der Datenverkehr kehrt zurück.
+und die Daten fließen wieder.
 
 <!-- S48 -->
 Hinausfahren, suchen, schneiden,
@@ -360,7 +360,7 @@ kilometertief,
 auf einem Meeresboden, den niemand sehen kann.
 
 <!-- S57 -->
-Es trägt den größten Teil des Datenverkehrs
+Über dieses Kabel läuft der Großteil des Datenverkehrs
 zwischen den Kontinenten.
 Eines der fortschrittlichsten Dinge,
 die wir je gebaut haben.

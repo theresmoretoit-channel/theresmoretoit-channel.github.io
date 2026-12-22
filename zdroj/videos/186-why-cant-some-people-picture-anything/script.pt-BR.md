@@ -31,8 +31,8 @@ tem pouca ou nenhuma imagem na cabeça.
 Em 1880, Francis Galton pediu
 a 100 homens que imaginassem
 a mesa em que tinham tomado café da manhã naquele dia.
-Alguns disseram que a imagem era tão nítida
-quanto a realidade.
+Alguns disseram que a imagem tinha o mesmo brilho
+que a cena real.
 
 <!-- S07 -->
 Outros disseram que não viam nada...
@@ -50,7 +50,7 @@ de testar o olho da mente sem perguntar.
 <!-- S09 -->
 Suas pupilas reagem à luz.
 Saia no sol e elas diminuem.
-Entre num quarto escuro e elas dilatam.
+Entre numa sala escura e elas dilatam.
 
 <!-- S10 -->
 O mais estranho é que elas também reagem
@@ -64,24 +64,24 @@ e elas se abrem.
 É uma resposta automática.
 Por isso, em 2022, uma equipe em Sydney
 usou isso como um teste
-que não dá para enganar com palavras.
+que não dá para passar só com palavras.
 
 <!-- S12 -->
 As pessoas olhavam para uma tela lisa
 e imaginavam formas claras ou escuras.
 Na maioria delas,
-as pupilas acompanhavam a imagem.
+o tamanho das pupilas acompanhava a imagem.
 
 <!-- S13 -->
 E quanto mais viva a imagem parecia,
-mais as pupilas se mexiam.
+mais as pupilas mudavam de tamanho.
 Não são dois grupos.
 É uma escala.
 
 <!-- S14 -->
 Num extremo estão pessoas
 cujas imagens mentais são quase tão vivas
-quanto enxergar de verdade.
+quanto o que elas veem de verdade.
 Isso se chama hiperfantasia,
 e talvez seja mais comum
 do que não ter imagem nenhuma.
@@ -94,15 +94,15 @@ As pupilas mal mudaram.
 
 <!-- S16 -->
 Os olhos delas funcionavam bem.
-Mostre luz de verdade
-e as pupilas diminuíam como as de qualquer um.
-Dê uma tarefa mais difícil
-e as pupilas dilatavam com o esforço.
+Quando viam luz de verdade,
+as pupilas se contraíam como as de qualquer um.
+Quando recebiam uma tarefa mais difícil,
+as pupilas se dilatavam com o esforço.
 
 <!-- S17 -->
 Ou seja, elas estavam tentando.
-A resposta à luz imaginada
-quase não veio.
+À luz que elas imaginavam,
+as pupilas quase não reagiam.
 Agora, “não vejo nada”
 tinha deixado um rastro mensurável
 em algum lugar além das palavras.
@@ -110,20 +110,20 @@ em algum lugar além das palavras.
 <!-- S18 -->
 Não foi o único teste.
 Alguns anos antes,
-outro experimento tinha tentado
+em outro experimento, pesquisadores tinham testado
 um truque com os dois olhos.
 
 <!-- S19 -->
 Mostre listras verdes para um olho
 e listras vermelhas para o outro,
-e o cérebro não consegue juntar as duas.
+e o cérebro não consegue juntar as duas imagens.
 Ele fica alternando entre elas.
 
 <!-- S20 -->
 Se você imaginar listras verdes antes,
 tem mais chance de ver verde
 quando a alternância começar.
-A imagem imaginada
+A imagem mental
 dá uma vantagem à imagem real.
 
 <!-- S21 -->
@@ -148,7 +148,7 @@ O suficiente para um computador identificar
 qual padrão elas tentavam imaginar.
 
 <!-- S25 -->
-Mas aquilo não parecia visão.
+Mas não se parecia com o que acontece ao enxergar.
 Nas outras pessoas,
 imaginar um padrão e olhar para ele
 deixam rastros parecidos nessa área.
@@ -182,13 +182,13 @@ que uma imagem que você consegue ver.
 E é isso que mais surpreende as pessoas.
 Quem não tem o olho da mente
 ainda consegue fazer coisas
-que você acharia que exigem um.
+que você diria que dependem dele.
 
 <!-- S30 -->
 O homem que deu início à pesquisa moderna,
 chamado nos artigos de MX,
-perdeu de repente suas imagens mentais depois dos 60,
-após um procedimento no coração.
+na casa dos 60, após um procedimento no coração,
+de repente deixou de ver imagens mentais.
 
 <!-- S31 -->
 Mesmo assim, ele resolvia problemas
@@ -213,7 +213,7 @@ não via absolutamente nada.
 
 <!-- S33 -->
 E algumas pessoas com afantasia
-ainda sonham com imagens.
+ainda sonham em imagens.
 As imagens podem aparecer.
 Só não quando a pessoa quer.
 
@@ -226,26 +226,26 @@ quem estava lá e o que aconteceu.
 <!-- S35 -->
 Esse é um tipo de lembrança.
 O outro é voltar lá:
-a luz do quarto, as cores,
+a luz do cômodo, as cores,
 como era estar ali.
 
 <!-- S36 -->
 Para a maioria, as duas coisas andam juntas.
 Para muitas pessoas com afantasia,
-elas parecem se separar.
+essas duas coisas parecem se separar.
 Elas sabem o que aconteceu na vida delas.
 Mas lembrar parece mais
 saber fatos do que viver tudo de novo.
 
 <!-- S37 -->
-Pesquisas sugerem que as lembranças delas
-têm menos detalhes
-e menos a sensação de estar lá.
+Pesquisas sugerem que elas se lembram
+com menos detalhes
+e sentem menos que estão lá de novo.
 O mesmo vale para imaginar o futuro.
 
 <!-- S38 -->
-A mesma lacuna aparece com o medo.
-Num experimento, pessoas ficaram sentadas num quarto escuro
+A mesma diferença aparece com o medo.
+Num experimento, pessoas ficaram sentadas numa sala escura
 lendo histórias assustadoras,
 enquanto sensores na pele
 registravam a reação do corpo.
@@ -272,7 +272,7 @@ com uma imagem projetada nela.
 
 <!-- S42 -->
 A afantasia sugere que é outra coisa.
-O cérebro consegue manter uma maçã em mente:
+O cérebro consegue guardar uma maçã:
 a cor, a forma,
 onde ela está na mesa,
 e usar tudo isso para pensar,
@@ -280,7 +280,7 @@ lembrar e resolver problemas...
 sem nunca mostrar uma imagem para você.
 
 <!-- S43 -->
-Para quem consegue ver,
+Para quem consegue vê-la,
 a imagem é real.
 Mas talvez a imagem seja só a tela,
 não o mecanismo

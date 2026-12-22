@@ -5,7 +5,7 @@ Gran Bretaña, 1963.
 Intenta leerla.
 
 <!-- S02 -->
-Casi todo lo puedes sacar más o menos.
+La mayor parte la puedes descifrar más o menos.
 Pero algunas de estas letras
 ni siquiera están en tu alfabeto.
 
@@ -41,7 +41,7 @@ seguían yendo por delante.
 
 <!-- S08 -->
 Eso es lo que encontró el estudio.
-Pero no es lo que ellos recuerdan.
+Pero esos niños lo recuerdan de otra manera.
 
 <!-- S09 -->
 Pregunta a quienes pasaron por ello,
@@ -62,7 +62,7 @@ y solo 26 letras
 para escribirlos.
 
 <!-- S12 -->
-Así que las letras se reparten los sonidos,
+Así que las letras se reparten entre los sonidos,
 y no de forma muy justa.
 Though. Through. Tough. Cough.
 Las mismas cuatro letras al final,
@@ -80,7 +80,7 @@ El primero vino desde arriba.
 En 1906, un grupo de Nueva York,
 financiado por Andrew Carnegie,
 publicó una lista de 300 palabras
-que quería escribir de forma más sencilla.
+cuya ortografía quería simplificar.
 
 <!-- S15 -->
 Ese mismo agosto, el presidente
@@ -93,8 +93,8 @@ que las usaran.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Para ser justos, cerca de la mitad de la lista
-ya era la ortografía estadounidense normal.
+Para ser justos, cerca de la mitad de las palabras
+ya se escribían así en Estados Unidos.
 Color. Center. Labor.
 Pero la otra mitad no,
 y a los periódicos les encantó.
@@ -235,7 +235,7 @@ un congresista advirtió contra
 Se refería al abuelo.
 
 <!-- S39 -->
-Y cuando el albacea de la herencia de Shaw
+Y cuando el administrador de la herencia de Shaw
 necesitó consejo para elegir
 el nuevo alfabeto de Shaw,
 una de las personas a las que acudió
@@ -251,8 +251,8 @@ Y otro para toda una generación de niños.
 <!-- S41 -->
 El de los niños se extendió rápido.
 En 1966 ya estaba en
-1 de cada 11 escuelas de párvulos,
-en 140
+1 de cada 11 escuelas de primeros cursos,
+en las zonas de 140
 autoridades educativas locales.
 
 <!-- S42 -->
@@ -273,9 +273,9 @@ Entonces, ¿dónde estuvo el fallo?
 
 <!-- S45 -->
 La respuesta está en el cambio.
-No ocurría un día concreto,
-a una edad concreta.
-Cada niño se pasaba
+No ocurría para todos el mismo día
+ni a la misma edad.
+Cada niño pasaba a la ortografía normal
 cuando su maestro lo veía preparado,
 normalmente en su segundo año.
 
@@ -293,9 +293,9 @@ Y luego estaba la siguiente escuela.
 
 <!-- S48 -->
 En Inglaterra, los niños solían pasar
-de una escuela de párvulos
-a una escuela primaria distinta a los siete años.
-Y no todas esas escuelas primarias
+de una escuela de primeros cursos
+a otra escuela, para los mayores, a los siete años.
+Y no todas esas escuelas para mayores
 creían en el nuevo alfabeto.
 
 <!-- S49 -->
@@ -306,22 +306,22 @@ ni un solo libro en el nuevo alfabeto.
 
 <!-- S50 -->
 Los niños llegaban
-y les daban la ortografía normal,
+y les daban textos en ortografía normal,
 «hubieran logrado o no
 hacer la transición».
 
 <!-- S51 -->
 Una maestra que daba clase en Luton
-en 1968 lo contó así años después.
+en 1968 lo contó así más tarde.
 Los niños aprendían a leer antes,
 «pero... algunos no lograban
 hacer la transición».
 
 <!-- S52 -->
-Y la confusión también podía ir
-en sentido contrario.
-Un niño se mudó de Londres
-a una escuela de Newcastle
+Y la confusión también podía darse
+al revés.
+Un niño se mudó de Londres a Newcastle
+y fue a una escuela
 que solo permitía el nuevo alfabeto,
 y les contó a sus padres
 que la gente del norte
@@ -336,9 +336,9 @@ Y a muchos maestros nunca les gustó.
 
 <!-- S54 -->
 Todavía en 1973 seguía
-en más o menos 1 de cada 10 escuelas de párvulos.
+en más o menos 1 de cada 10 escuelas de primeros cursos.
 En 1980, hasta el gobierno
-solo podía suponer que había bajado.
+solo podía suponer que su uso había bajado.
 
 <!-- S55 -->
 En 1981, alguien en la Cámara de los Lores
@@ -354,7 +354,7 @@ Así que volvamos a la pregunta.
 
 <!-- S57 -->
 La investigación no encontró
-pruebas claras de daño.
+pruebas claras de que perjudicara.
 En algunos estudios los niños siguieron por delante,
 en otros los demás los alcanzaron
 al cabo de unos tres años.
@@ -369,12 +369,12 @@ El estudio británico más largo terminó
 en el quinto año de escuela.
 Lo dirigían personas
 que creían en el alfabeto,
-y al final, muchos de los niños
+y al final del estudio, muchos de los niños
 habían salido de la muestra.
 
 <!-- S59 -->
-Los recuerdos también tienen sus problemas.
-Los que alzan la voz
+Con los recuerdos también hay problemas.
+Los que cuentan su experiencia
 suelen ser más bien
 los que tuvieron dificultades.
 Y la ortografía inglesa hace tropezar a todo el mundo,
@@ -394,7 +394,7 @@ a leer con un alfabeto distinto.
 
 <!-- S62 -->
 Los investigadores midieron
-lo que pasó en la escuela primaria.
+cómo les fue a los niños en primaria.
 
 <!-- S63 -->
 Luego los niños crecieron.

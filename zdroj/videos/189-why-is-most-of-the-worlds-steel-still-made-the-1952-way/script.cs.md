@@ -25,7 +25,7 @@ v roce 1952 v rakouském Linci.
 Od té doby přišly jumbo jety,
 mikročip, internet.
 A většina světové oceli
-se pořád vyrábí jako v roce 1952.
+se pořád vyrábí způsobem z roku 1952.
 
 <!-- S06 -->
 Tak proč jsme to ještě nenahradili?
@@ -86,18 +86,18 @@ A uhlík se dostane ven tak,
 <!-- S16 -->
 Henry Bessemer to v roce 1856 udělal
 foukáním vzduchu skrz roztavené železo.
-Fungovalo to velkolepě.
+Fungovalo to úžasně.
 Tavba trvala asi 20 minut.
 
 <!-- S17 -->
 Jenže vzduch je hlavně dusík
-a část ho zůstala v oceli
-a dělala ji křehkou.
+a část ho zůstala v oceli,
+takže byla křehká.
 
 <!-- S18 -->
 A tak dalších sto let
 pocházela velká část světové oceli
-radši z pomalé martinské pece.
+místo toho z pomalé martinské pece.
 
 <!-- S19 -->
 Řešení znali všichni:
@@ -114,19 +114,19 @@ zkapalňováním vzduchu.
 <!-- S21 -->
 Druhým problémem byla nádoba.
 Čistý kyslík foukaný zespodu
-byl tak prudký,
+reagoval tak prudce,
 že propaloval trysky
 i vyzdívku.
 
 <!-- S22 -->
 Řešením bylo foukat shora.
-Vodou chlazenou trubkou,
+Vodou chlazenou kyslíkovou trubicí,
 jejíž hrot visí nad roztaveným kovem
 a nikdy se ho nedotkne.
 
 <!-- S23 -->
 Ve Švýcarsku v roce 1948
-Robert Durrer ukázal, že to funguje.
+Robert Durrer ukázal, že to může fungovat.
 Dvě státní ocelárny v Rakousku,
 v Linci a v Donawitz,
 to rozjely v průmyslovém měřítku.
@@ -148,7 +148,7 @@ LD, Linz-Donawitz.
 <!-- S26 -->
 Jinde se mu obvykle říká
 kyslíkový konvertorový pochod.
-Do roku 1970 vyráběl 2 tuny
+V roce 1970 už vyráběl 2 tuny
 z každých 5 na světě.
 
 <!-- S27 -->
@@ -160,7 +160,7 @@ přes 1 000 stupňů.
 <!-- S28 -->
 Nalije se do naklopené nádoby.
 Nádoba se postaví,
-trubka sjede dolů
+trubice sjede dolů
 a pustí se kyslík.
 
 <!-- S29 -->
@@ -181,7 +181,7 @@ bez jakéhokoli paliva.
 <!-- S31 -->
 Tepla je dokonce až příliš.
 Takže ještě než se nalije železo,
-nasype obsluha do nádoby várku šrotu.
+nasype obsluha do nádoby várku ocelového šrotu.
 Není to jen surovina.
 Je to chladivo.
 
@@ -216,7 +216,7 @@ je elektrická oblouková pec.
 Běží hlavně na elektřinu.
 Taví šrot elektrickým obloukem
 mezi obřími grafitovými elektrodami,
-jako blesk, který nepřestane.
+jako blesk, který nikdy neskončí.
 
 <!-- S37 -->
 Umí roztavit starou ocel.
@@ -233,8 +233,8 @@ pochází z elektrických pecí.
 
 <!-- S39 -->
 Země, jejíž největší ocelárny
-proslavila pomalost, s jakou konvertor zaváděly,
-ho má dnes z velké části za sebou.
+byly pověstné tím, jak pomalu konvertor zaváděly,
+ho dnes už většinou nepoužívá.
 
 <!-- S40 -->
 Čína šla opačnou cestou.
@@ -247,13 +247,13 @@ v kyslíkových konvertorech.
 Sama Čína vyrábí asi 2 třetiny
 veškeré konvertorové oceli na Zemi.
 Když Čínu vynecháš,
-je způsob z roku 1952 už teď
-v menšině, těsně pod polovinou.
+připadá na způsob z roku 1952 už teď
+menšina, těsně pod polovinou.
 
 <!-- S42 -->
 Takže „většina světové oceli“
 je z velké části
-fakt o Číně.
+věc Číny.
 
 <!-- S43 -->
 Proč Čína prostě nepřejde?
@@ -261,7 +261,7 @@ Zkoušela to.
 Jejím cílem bylo 15 %
 oceli z elektrických pecí
 do roku 2025.
-Dosáhla asi 11.
+Dostala se asi na 11.
 
 <!-- S43b -->
 Hlavním důvodem je šrot.
@@ -276,7 +276,7 @@ staré mosty, staré budovy.
 
 <!-- S45 -->
 Americká ocel se hromadí
-přes sto let.
+už hodně přes sto let.
 Velká část té čínské vznikla
 za posledních 25 let
 a pořád se používá.
@@ -291,7 +291,7 @@ Kabely ze starých aut a strojů
 skončí na hromadě šrotu,
 a jakmile je měď v oceli,
 běžná výroba oceli
-ji už nedostane ven.
+ji už neodstraní.
 
 <!-- S48 -->
 Moc mědi způsobí, že ocel
@@ -316,8 +316,8 @@ A to je ta skutečná odpověď.
 spojené s kyslíkem.
 Aby se železo uvolnilo,
 musí ten kyslík něco odebrat.
-Po staletí tím něčím
-je uhlík ve vysoké peci.
+Už po staletí je tím něčím
+uhlík ve vysoké peci.
 
 <!-- S52 -->
 Uhlík si kyslík vezme
@@ -333,19 +333,19 @@ A konvertor je postavený
 tak, aby fungoval s vysokou pecí.
 Stojí vedle sebe
 a roztavené železo jde
-rovnou z jedné do druhého.
+rovnou z pece do konvertoru.
 
 <!-- S54 -->
 Takže konvertor vlastně není
 stroj z roku 1952.
 Je to jedna polovina systému,
 který je o staletí starší.
-A jednu polovinu je těžké nahradit
-samotnou.
+A nahradit jen jednu polovinu
+je těžké.
 
 <!-- S55 -->
 Podle čísel samotného odvětví
-uvolní cesta přes vysokou pec
+uvolní výroba přes vysokou pec
 víc než 2 tuny oxidu uhličitého
 na každou tunu oceli.
 Tavení šrotu elektřinou:
@@ -354,12 +354,12 @@ necelé 3/4 tuny.
 <!-- S56 -->
 To není tak úplně férové srovnání.
 Šrot byl kdysi taky vyroben z rudy.
-Jeho uhlík se uvolnil,
+Jeho emise vznikly,
 když se poprvé vyráběl.
 
 <!-- S57 -->
-Férové srovnání
-je nové železo vyrobené jinak.
+Férově se srovnává
+s novým železem vyrobeným jinak.
 Pamatuješ na železo vyrobené
 bez vysoké pece?
 Dnes se k tomu většinou používá zemní plyn.
@@ -376,12 +376,12 @@ elektrické pece.
 <!-- S59 -->
 Švédsko a Německo
 takové závody stavějí.
-Jenže vodík potřebuje obrovské množství
+Jenže výroba vodíku potřebuje obrovské množství
 čisté elektřiny
-a první velké závody se pořád odkládají.
+a spuštění prvních velkých závodů se pořád odkládá.
 
 <!-- S60 -->
-Protože nahradit cestu přes vysokou pec
+Protože nahradit výrobu přes vysokou pec
 znamená nahradit mnohem víc
 než jeden stroj.
 Koksovny, železárny,
@@ -395,7 +395,7 @@ Město, které dalo světu
 kyslíkový konvertor,
 teď instaluje elektrickou obloukovou pec
 místo jedné ze svých vysokých pecí,
-se spuštěním v roce 2027.
+spustit ji mají v roce 2027.
 
 <!-- S62 -->
 Další vzniká v Donawitz,
@@ -404,7 +404,7 @@ v té druhé polovině LD.
 <!-- S63 -->
 A světový podíl
 konvertorové oceli
-klesl třikrát po sobě.
+klesá už třetí rok po sobě.
 Pořád asi 7 tun z 10,
 ale klesá.
 
@@ -419,8 +419,8 @@ než kolik mu stará ocel dokáže vrátit.
 
 <!-- S65 -->
 Velká část oceli,
-která dnes jde do světa,
-bude šrotem v 60. letech a později.
+která se dnes dostává do užívání,
+bude šrotem v 60. letech tohoto století i později.
 Dokud ho nebude dost,
 bude někdo, někde
 dál foukat kyslík

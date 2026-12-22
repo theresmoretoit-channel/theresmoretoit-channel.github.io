@@ -5,9 +5,9 @@ se právě přetrhl internetový kabel.
 
 <!-- S02 -->
 Na pevnině technici pošlou do skla
-světelný puls a změří čas jeho ozvěny.
+světelný puls a změří, za jak dlouho se vrátí ozvěna.
 Brzy dokážou říct, jak daleko
-podél kabelu je zlom,
+po kabelu je zlom,
 a to pozoruhodně přesně.
 
 <!-- S03 -->
@@ -20,7 +20,7 @@ Naslepo.
 Tolik přesnosti... a hák.
 A bude to ještě podivnější.
 Když hák kabel konečně najde,
-posádka ho jako první věc
+posádka ho ze všeho nejdřív
 přeřízne.
 
 <!-- S05 -->
@@ -33,7 +33,7 @@ To jsou skoro čtyři poruchy týdně.
 Většina z nich
 se stane v mělké vodě
 a většinu způsobí lidé:
-rybářské sítě tažené po dně
+rybářské náčiní vlečené po dně
 a lodní kotvy.
 
 <!-- S07 -->
@@ -41,7 +41,7 @@ Proto jsou kabely u pobřeží
 obalené ocelovými dráty
 a často zakopané.
 Venku v hlubokém oceánu,
-kam se skoro nic nedostane,
+kde se k nim skoro nic nedostane,
 může být kabel zhruba tak tlustý
 jako zahradní hadice.
 
@@ -53,13 +53,13 @@ zemětřesení a podmořské sesuvy.
 A takové poruchy se opravují nejhůř.
 
 <!-- S09 -->
-Pojďme tedy sledovat opravu v hlubině,
+Pojďme tedy sledovat opravu v hlubině
 a začněme tou ozvěnou.
 
 <!-- S10 -->
 Do vlákna se vyšle světelný puls.
 Nepatrná část světla se rozptýlí zpátky
-z každého místa podél skla.
+z každého místa ve skle.
 Tam, kde je sklo zlomené,
 se ozvěna změní.
 Změříš čas a máš vzdálenost.
@@ -69,7 +69,7 @@ Jenže je to vzdálenost podél kabelu.
 Ne bod na mapě.
 
 <!-- S12 -->
-A cokoli kabel přetrhlo,
+A to, co kabel přetrhlo,
 ho často i posunulo.
 Kotva ho odtáhne do strany.
 Sesuv ho odnese pryč.
@@ -126,7 +126,7 @@ vytáhnout ho na loď,
 opravit a zase vrátit.
 
 <!-- S21 -->
-V mělké vodě to jde.
+V mělké vodě to fungovat může.
 V hluboké ne.
 
 <!-- S22 -->
@@ -140,13 +140,13 @@ Aby se jeden jeho bod zvedl
 o pět kilometrů,
 musel by jít nahoru
 i kabel po obou stranách,
-zvednutý ze dna
-v délce kilometrů na obě strany.
-Tolik délky navíc tam prostě není.
+odlepený ode dna
+v délce kilometrů na každou stranu.
+Tolik kabelu navíc tam prostě není.
 
 <!-- S24 -->
 Když za něj přesto zatáhneš,
-nahoru nevyjede vcelku.
+vcelku nahoru nepůjde.
 
 <!-- S25 -->
 Posádka proto udělá něco,
@@ -228,21 +228,21 @@ a zkrátí ho tak, aby byl konec dokonale rovný.
 
 <!-- S37 -->
 Přístroj srovná obě jádra,
-každé o průměru zhruba desetiny
-tloušťky lidského vlasu,
+každé zhruba desetkrát
+tenčí než lidský vlas,
 a svaří je dohromady
 elektrickým obloukem.
 
 <!-- S38 -->
 Každý svar se zkontroluje
-a pak se navine do kovové spojkové krabice.
+a pak se vlákno stočí do kovové spojkové krabice.
 Kolem ní se pak
 obnoví ostatní vrstvy kabelu:
 měď, která vede proud,
 ocel a izolace.
 
 <!-- S39 -->
-Jeden spoj může trvat
+Udělat jeden spoj může trvat
 dvanáct až čtyřiadvacet hodin.
 Celou tu dobu
 musí loď držet polohu,
@@ -250,14 +250,14 @@ zatímco jí přes příď visí
 kilometry kabelu.
 
 <!-- S40 -->
-První spoj napojí nový kabel
+Prvním spojem se nový kabel napojí
 na konec, který je na palubě.
 Pak ho loď odvíjí,
 zatímco pluje zpátky k bóji,
 kde čeká první konec.
 
 <!-- S41 -->
-Ten zvedne zpátky na palubu
+Loď ho zvedne zpátky na palubu
 a udělá poslední spoj,
 teď už se dvěma kabely
 visícími přes příď naráz.
@@ -278,8 +278,8 @@ a zase zpátky dolů.
 V hloubce pěti kilometrů
 může jedna oprava přidat
 přes dvanáct kilometrů kabelu.
-Kvůli zlomu,
-který může mít pár metrů.
+Kvůli poškození,
+které může mít jen pár metrů.
 
 <!-- S45 -->
 Ten kabel navíc nejde jen tak shodit
@@ -297,7 +297,7 @@ je delší než v den, kdy ho položili.
 <!-- S47 -->
 Nakonec se celý systém otestuje
 od pobřeží k pobřeží
-a provoz se vrátí.
+a provoz se obnoví.
 
 <!-- S48 -->
 Vyplout, hledat, přeříznout,
@@ -323,7 +323,7 @@ V roce 1865 pokládala loď Great Eastern
 telegrafní kabel
 přes Atlantik,
 když se kabel přetrhl
-a konec klesl zhruba do čtyř kilometrů.
+a konec klesl do hloubky zhruba čtyř kilometrů.
 
 <!-- S52 -->
 O rok později se vrátila
@@ -340,7 +340,7 @@ a dokončily pokládku až na Newfoundland.
 
 <!-- S54 -->
 Táhni hák po mořském dně.
-Sleduj tah v laně.
+Cíť, kdy se lano napne.
 Vytáhni konec.
 Napoj nový kabel.
 Polož ho zpátky.

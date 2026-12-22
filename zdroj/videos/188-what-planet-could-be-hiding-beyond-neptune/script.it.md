@@ -10,7 +10,7 @@ sorprendentemente difficili da spiegare.
 
 <!-- S03 -->
 Questo novembre un nuovo studio
-ha dato un nome a un possibile colpevole.
+ha dato un nome a uno dei possibili colpevoli.
 Un pianeta
 con una massa da una a due volte quella della Terra.
 
@@ -45,16 +45,16 @@ Plutone ne fa parte.
 E anche migliaia di corpi più piccoli.
 
 <!-- S09 -->
-Quasi tutti si comportano bene.
+La maggior parte si comporta bene.
 La gravità di Nettuno li raduna come un gregge,
-li spinge
+dà loro qualche spintarella
 e a volte li scaglia via.
 
 <!-- S10 -->
-Ma alcuni non tornano.
+Ma alcuni non rientrano nello schema.
 Pochi viaggiano molto al di sopra
 del piano dei pianeti.
-Alcuni sono così inclinati
+Alcuni hanno orbite così inclinate
 che orbitano persino al contrario.
 
 <!-- S11 -->
@@ -78,7 +78,7 @@ Sedna non è sola.
 Questo studio ne conta 11
 di questi oggetti estremi,
 e 6 di loro, come Sedna,
-non arrivano mai abbastanza a Nettuno perché la sua gravità conti.
+non si avvicinano mai tanto a Nettuno da risentirne davvero.
 
 <!-- S15 -->
 Nei nostri modelli,
@@ -87,8 +87,8 @@ Allora, cosa li ha messi lì?
 
 <!-- S16 -->
 A volte trovi qualcosa
-non vedendolo,
-ma osservando cosa fa ai suoi vicini.
+non perché lo vedi,
+ma perché osservi cosa fa ai suoi vicini.
 
 <!-- S17 -->
 È così che fu scoperto Nettuno stesso.
@@ -97,7 +97,7 @@ da dove i calcoli dicevano che dovesse trovarsi.
 
 <!-- S18 -->
 In Francia, Urbain Le Verrier calcolò
-dove avrebbe dovuto trovarsi un pianeta invisibile
+dove avrebbe dovuto trovarsi un pianeta mai visto
 per deviarlo dalla sua rotta.
 
 <!-- S19 -->
@@ -111,10 +111,10 @@ Un pianeta trovato con carta e penna.
 Uno dei grandi trionfi della gravità.
 
 <!-- S21 -->
-L'idea dietro il Pianeta X2 è la stessa,
-solo molto più lenta.
+L'idea alla base del Pianeta X2 è la stessa,
+solo che ci vuole molto più tempo.
 Un pianeta lontano non ha bisogno
-di scagliare le cose in un unico incontro.
+di scompigliare tutto in un unico incontro.
 
 <!-- S22 -->
 Passaggio dopo passaggio, per miliardi di anni,
@@ -134,7 +134,7 @@ All'inizio del Novecento, Percival Lowell
 si mise a cercare quello che chiamava Pianeta X.
 
 <!-- S25 -->
-Pensava che qualcosa di invisibile
+Pensava che qualcosa che nessuno aveva visto
 tirasse ancora Urano.
 Nel 1930, nel suo osservatorio,
 Clyde Tombaugh trovò Plutone.
@@ -142,21 +142,21 @@ Clyde Tombaugh trovò Plutone.
 <!-- S26 -->
 Ma Plutone era troppo piccolo
 per tirare qualsiasi cosa.
-Il pianeta calcolato da Lowell
+Il pianeta di cui Lowell aveva calcolato la posizione
 non fu mai trovato.
 
 <!-- S27 -->
 Il sospettato più noto arrivò nel 2016.
 Konstantin Batygin e Mike Brown
-proposero il Pianeta Nove.
+ipotizzarono il Pianeta Nove.
 
 <!-- S28 -->
 Una super-Terra,
 forse da 5 a 10 volte la massa della Terra,
-centinaia di volte più lontano di noi.
+centinaia di volte più lontana di noi.
 
 <!-- S29 -->
-Il suo indizio era l'allineamento.
+L'indizio a suo favore era l'allineamento.
 Alcuni degli oggetti più lontani
 sembravano avere orbite orientate
 più o meno nella stessa direzione.
@@ -165,13 +165,13 @@ più o meno nella stessa direzione.
 Ma altri astronomi controllarono.
 Un gruppo guidato da Pedro Bernardinelli
 esaminò la Dark Energy Survey
-e non trovò segni chiari della sua presenza.
+e non trovò segni chiari di questo allineamento.
 
 <!-- S31 -->
 L'allineamento potrebbe dipendere solo
 da dove i telescopi avevano guardato per caso.
 Il Pianeta Nove non è escluso.
-Ma il suo indizio principale si è indebolito.
+Ma l'indizio principale a suo favore si è indebolito.
 
 <!-- S32 -->
 Lo stesso Bernardinelli
@@ -229,7 +229,7 @@ tra i giganti ed erano stati scagliati verso l'esterno.
 Non durarono.
 
 <!-- S42 -->
-Quasi tutti furono espulsi o distrutti
+La maggior parte furono espulsi o distrutti
 nel giro di qualche decina di milioni di anni,
 molto prima di poter plasmare qualcosa.
 
@@ -240,8 +240,8 @@ per tutti i 4,5 miliardi di anni.
 <!-- S44 -->
 E questa volta i corpi ghiacciati
 cominciarono a somigliare a quelli veri.
-Orbite allontanate da Nettuno.
-Orbite molto inclinate.
+Orbite che si allontanavano da Nettuno.
+Orbite che si inclinavano molto.
 
 <!-- S45 -->
 Le versioni migliori produssero orbite come quelle
@@ -259,13 +259,13 @@ perché nessuno l'ha fotografato?
 
 <!-- S48 -->
 Perché la luce del Sole si affievolisce in fretta.
-A 200 volte la distanza della Terra
+A 200 volte la distanza Terra-Sole
 il Sole è 40.000 volte
 più debole che qui.
 
 <!-- S49 -->
 E quel poco di luce che il pianeta riflette
-deve fare tutta la strada al ritorno.
+deve percorrere di nuovo tutta quella distanza.
 Raddoppia la distanza
 e un pianeta appare 16 volte più debole.
 
@@ -289,7 +289,7 @@ Una simulazione non è un'osservazione.
 <!-- S53 -->
 Lo studio mostra che un pianeta così
 potrebbe plasmare le orbite che vediamo.
-Non che lo faccia.
+Non che lo faccia davvero.
 
 <!-- S54 -->
 E i modelli non sono perfetti.
@@ -308,8 +308,8 @@ Troviamo ciò che è abbastanza luminoso
 e ciò che sta dove i nostri telescopi hanno guardato.
 
 <!-- S57 -->
-Undici orbite strane potrebbero essere uno schema.
-O in parte un ritratto della nostra stessa ricerca.
+Undici orbite strane potrebbero indicare uno schema.
+O in parte riflettere il modo in cui abbiamo cercato.
 
 <!-- S58 -->
 E c'è un avvertimento più antico.
@@ -318,11 +318,11 @@ Le Verrier ritentò lo stesso trucco.
 
 <!-- S59 -->
 L'orbita di Mercurio ruotava lentamente,
-un po' più in fretta di quanto i pianeti potessero spiegare.
+un po' troppo in fretta per la sola attrazione dei pianeti.
 
 <!-- S60 -->
-Così nel 1859 propose
-un altro pianeta invisibile,
+Così nel 1859 ipotizzò
+un altro pianeta mai osservato,
 più vicino al Sole di Mercurio.
 Ricevette perfino un nome.
 Vulcano.
@@ -346,7 +346,7 @@ e l'avevamo riempita con un pianeta.
 Stesso astronomo.
 Stesso metodo.
 Una volta, un nuovo pianeta.
-Un'altra, un pianeta che avevamo bisogno che esistesse.
+Una volta, un pianeta la cui esistenza ci serviva.
 
 <!-- S65 -->
 Allora, quale dei due è il Pianeta X2?
@@ -359,18 +359,18 @@ fotografa tutto il cielo australe
 ogni poche notti.
 
 <!-- S67 -->
-Coglierà oggetti lontani
+Individuerà oggetti lontani
 molto più deboli di quelli che vedevano le survey precedenti.
 
 <!-- S68 -->
 Se il Pianeta X2 è reale,
 le loro orbite dovrebbero portarne le impronte.
-Rubin potrebbe perfino cogliere il pianeta stesso.
+Rubin potrebbe perfino individuare il pianeta stesso.
 
 <!-- S69 -->
 Oppure le impronte non ci saranno,
 e il Pianeta X2 farà la fine di Vulcano.
-In ogni caso, impariamo qualcosa.
+In ogni caso, scopriremo qualcosa.
 
 <!-- S70 -->
 Perché la cosa più strana non è il pianeta.

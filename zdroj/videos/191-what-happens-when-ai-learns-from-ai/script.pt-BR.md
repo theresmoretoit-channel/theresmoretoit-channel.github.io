@@ -31,7 +31,7 @@ e aí o trecho termina, no meio da palavra.
 Verdade seja dita, o primeiro modelo
 também não era grande coisa.
 Ele é minúsculo,
-e errava sobre as igrejas
+e se enganava sobre as igrejas
 desde o começo.
 
 <!-- S07 -->
@@ -64,8 +64,8 @@ Mas das boas.
 Para ver com que rapidez isso acontece,
 fizemos uma simulação simples
 do mesmo mecanismo.
-Não o experimento do artigo.
-Só a ideia por trás dele.
+Não é o experimento do artigo.
+É só a ideia por trás dele.
 
 <!-- S12 -->
 Pegue 10.000 palavras.
@@ -88,7 +88,7 @@ Todas as palavras que desapareceram
 eram raras.
 
 <!-- S15 -->
-E é por isso que ninguém perceberia.
+E sabe por que ninguém perceberia?
 Num texto comum, as palavras perdidas
 somam só cerca de 2%
 de todas as palavras usadas.
@@ -156,8 +156,8 @@ ela fica exatamente onde começou.
 Isso não é uma peculiaridade da nossa simulação.
 Nesse tipo de amostragem repetida,
 é matematicamente garantido.
-E mesmo assim, quase todas as rodadas
-estão colapsando.
+E mesmo assim, em quase todas as rodadas
+a curva está colapsando.
 
 <!-- S26 -->
 Rodada após rodada,
@@ -168,16 +168,16 @@ Outra, ali.
 
 <!-- S27 -->
 A média se mantém estável
-porque um punhado de rodadas
-se alarga enormemente
-e compensa
+porque em um punhado de rodadas
+as curvas se alargam enormemente
+e compensam
 todas as que estão encolhendo.
 
 <!-- S28 -->
 Depois de 1.000 gerações,
-96 de cada 100 rodadas
-tinham encolhido para menos de um décimo
-da variância inicial.
+em 96 de cada 100 rodadas
+a variância tinha caído para menos de um décimo
+do valor inicial.
 
 <!-- S29 -->
 Para esse modelo simples,
@@ -185,7 +185,7 @@ pesquisadores provaram
 como ele termina.
 Com probabilidade um,
 a variância vai a zero.
-Cada rodada vira um único pico estreito.
+Em cada rodada, sobra um único pico estreito.
 Só que um pico diferente a cada vez.
 
 <!-- S30 -->
@@ -198,12 +198,12 @@ E é por isso que é tão difícil perceber.
 Cada geração parece
 quase exatamente igual à anterior.
 Cada passo é minúsculo,
-e poderia ir para qualquer lado.
+e poderia ir para um lado ou para o outro.
 
 <!-- S32 -->
 Mas os passos não se anulam.
 Eles se somam.
-E as extremidades vão primeiro.
+E as extremidades somem primeiro.
 
 <!-- S33 -->
 Então esse é o mecanismo.
@@ -217,7 +217,7 @@ E a web está se enchendo
 de texto escrito por IA.
 
 <!-- S35 -->
-Uma análise pegou 55.000
+Uma análise examinou 55.000
 artigos em inglês
 de um desses arquivos públicos da web.
 Em 2025, cerca de metade dos artigos novos
@@ -239,7 +239,7 @@ poderia ser gerado por IA até 2026.
 <!-- S38 -->
 Ele veio de um relatório de 2022
 da Europol, a agência policial da UE.
-A fonte era uma nota de rodapé
+A fonte do número era uma nota de rodapé
 que apontava para um livro.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ O colapso completo num único pico
 foi demonstrado em modelos matemáticos mais simples.
 
 <!-- S42 -->
-Então o colapso de modelos é real
+Então o colapso de modelos existe mesmo
 como mecanismo.
 Se ele está acontecendo
 com a IA que você usa hoje
@@ -286,9 +286,9 @@ tinham sido escritos por outros modelos de IA.
 <!-- S45 -->
 De propósito.
 E funcionou.
-Nos testes deles, passadas extras
-pelo texto escrito por IA
-se saíram melhor do que acrescentar texto novo
+Nos testes da Microsoft, repassar mais vezes
+o texto escrito por IA
+deu resultados melhores do que acrescentar texto novo
 da web.
 
 <!-- S46 -->
@@ -305,9 +305,9 @@ como aquele texto foi feito.
 Ele foi escrito por um modelo mais forte
 do que o que estava sendo treinado.
 Foi filtrado e verificado.
-Partiu de material humano.
-E os dados humanos
-nunca saíram da mistura.
+Partiu de textos escritos por pessoas.
+E os dados feitos por pessoas
+ficaram no treinamento o tempo todo.
 
 <!-- S49 -->
 Compare isso com o ciclo
@@ -327,33 +327,33 @@ Em 2024, outra equipe
 repetiu o ciclo com uma única mudança.
 Em vez de substituir os dados antigos
 pelos novos,
-guardaram tudo
-e continuaram acrescentando.
+a equipe guardou tudo
+e continuou acrescentando dados.
 
 <!-- S52 -->
 Quando os dados eram substituídos,
 os erros continuavam crescendo,
 geração após geração.
-Quando se acumulavam,
+Quando os dados se acumulavam,
 os erros se estabilizavam.
 Pelas contas deles,
 o erro não podia nem dobrar.
 
 <!-- S53 -->
-Nossa pequena simulação concorda.
+Nossa pequena simulação dá o mesmo resultado.
 Basta manter só 10 valores novos
 em cada 100,
 e a curva ainda não colapsou
 depois de 1.000 gerações.
 
 <!-- S54 -->
-Quantos dados escritos por IA são seguros
+Que proporção de dados escritos por IA é segura
 ainda é motivo de discussão.
-Alguns pesquisadores dizem que a maior parte pode ser,
-se for filtrada.
+Alguns pesquisadores dizem que pode ser a maior parte,
+se os dados forem filtrados.
 Um artigo teórico argumenta
 que, em alguns cenários,
-até 1% pode prejudicar.
+mesmo 1% já pode prejudicar.
 
 <!-- S55 -->
 Mas numa coisa eles concordam.
@@ -369,9 +369,9 @@ importam para grupos marginalizados.
 <!-- S57 -->
 O texto escrito por IA não vai sumir
 sozinho.
-Se a parte humana tiver de durar,
-alguém precisa guardá-la
-e registrar de onde ela veio.
+Se os textos de pessoas vão durar,
+alguém precisa guardá-los
+e registrar de onde eles vieram.
 
 <!-- S58 -->
 Então, se a IA pode aprender

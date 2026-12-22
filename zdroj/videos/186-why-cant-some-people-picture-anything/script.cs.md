@@ -23,8 +23,8 @@ Ostatní ty ovečky opravdu viděli.
 
 <!-- S05 -->
 Dnes to má jméno: afantazie.
-Někde mezi 1 člověkem ze 100
-a 1 z 25
+Zhruba 1 člověk ze 100
+až 1 z 25
 má v hlavě jen slabý obraz, nebo vůbec žádný.
 
 <!-- S06 -->
@@ -73,8 +73,8 @@ U většiny z nich
 se zornice řídily tím obrazem.
 
 <!-- S13 -->
-A čím živější obraz se zdál,
-tím víc se zornice pohnuly.
+A čím živější jim obraz připadal,
+tím víc se zornice měnily.
 Nejsou to dvě skupiny.
 Je to škála.
 
@@ -94,15 +94,15 @@ Zornice se téměř nezměnily.
 
 <!-- S16 -->
 Oči jim přitom fungovaly normálně.
-Ukaž jim skutečné světlo
-a zornice se zúžily jako komukoli jinému.
-Dej jim těžší úkol
-a zornice se námahou rozšířily.
+Když jim ukázali skutečné světlo,
+zornice se zúžily jako komukoli jinému.
+Když dostali těžší úkol,
+zornice se námahou rozšířily.
 
 <!-- S17 -->
 Takže se snažili.
-Jen reakce na představené světlo
-skoro nepřišla.
+Jen na světlo, které si představovali,
+zornice skoro nereagovaly.
 Věta „nevidím nic“ tak
 zanechala měřitelnou stopu
 někde jinde než ve slovech.
@@ -110,7 +110,7 @@ někde jinde než ve slovech.
 <!-- S18 -->
 Nebyl to jediný test.
 O pár let dřív
-zkusil jiný pokus
+vyzkoušeli vědci v jiném pokusu
 trik s oběma očima.
 
 <!-- S19 -->
@@ -122,8 +122,8 @@ Přepíná mezi nimi.
 <!-- S20 -->
 Když si nejdřív představíš zelené proužky,
 spíš uvidíš zelenou,
-až se obraz začne přepínat.
-Představený obraz
+až se obrazy začnou střídat.
+Obraz, který si představíš,
 dá tomu skutečnému náskok.
 
 <!-- S21 -->
@@ -136,8 +136,8 @@ Zkoušky s očima naznačovaly,
 Jenže mozek nemlčel.
 
 <!-- S23 -->
-V roce 2025 vědci skenovali lidi
-s afantazií, zatímco se snažili
+V roce 2025 vědci skenovali mozky lidí
+s afantazií, kteří se snažili
 představit si jednoduché vzory.
 Dívali se na první část mozku,
 která zpracovává to, co vidíme.
@@ -185,14 +185,14 @@ zvládnou i věci,
 o kterých by sis myslel, že ho vyžadují.
 
 <!-- S30 -->
-Muž, kterým začal moderní výzkum,
+Muž, u kterého začal moderní výzkum,
 ve studiích označovaný jako MX,
-když mu bylo přes šedesát, náhle přišel o představy,
-po zákroku na srdci.
+po šedesátce náhle ztratil obrazy v hlavě,
+a to po zákroku na srdci.
 
 <!-- S31 -->
 Pořád ale řešil úlohy,
-které měly představivost vyžadovat,
+které měly obrazovou představivost vyžadovat,
 třeba poznat, jestli jsou dvě tělesa z kostek
 stejný předmět, jen otočený.
 
@@ -230,7 +230,7 @@ světlo v pokoji, barvy,
 jaké to tam bylo.
 
 <!-- S36 -->
-U většiny lidí jde obojí spolu.
+U většiny lidí jde obojí ruku v ruce.
 U mnoha lidí s afantazií
 jako by se to rozdělilo.
 Vědí, co se v jejich životě stalo.
@@ -238,13 +238,13 @@ Jenže vzpomínat je pro ně spíš
 jako znát fakta než to znovu prožít.
 
 <!-- S37 -->
-Podle dotazníků mají jejich vzpomínky
+Podle dotazníků si vybavují
 méně podrobností
-a slabší pocit, že tam znovu jsou.
+a méně cítí, že tam znovu jsou.
 Totéž platí, když si představují budoucnost.
 
 <!-- S38 -->
-Stejná mezera se ukáže u strachu.
+Stejný rozdíl se ukáže u strachu.
 V jednom pokusu seděli lidé v tmavé místnosti
 a četli strašidelné příběhy,
 zatímco čidla na kůži
@@ -252,7 +252,7 @@ sledovala reakci jejich těla.
 
 <!-- S39 -->
 U většiny čtenářů ta reakce
-při čtení stoupla.
+při čtení zesílila.
 U lidí s afantazií
 se skoro nezměnila.
 
@@ -272,11 +272,11 @@ na které se promítá obraz.
 
 <!-- S42 -->
 Afantazie naznačuje, že je to něco jiného.
-Mozek si umí podržet jablko v hlavě:
+Mozek si umí podržet jablko:
 jeho barvu, tvar,
 kde leží na stole,
-a s tím vším přemýšlet,
-vzpomínat a řešit úlohy...
+a pracovat s tím vším, když přemýšlí,
+vzpomíná a řeší úlohy...
 aniž by ti kdy ukázal obraz.
 
 <!-- S43 -->

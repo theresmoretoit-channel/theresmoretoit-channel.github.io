@@ -56,7 +56,7 @@ hal-hal yang langka.
 Ahli statistik menyebut hal-hal langka
 di tepi sebuah distribusi
 sebagai “ekor”.
-Dengan semua terwelu tadi,
+Mengingat semua terwelu tadi,
 itu kebetulan.
 Tapi kebetulan yang pas.
 
@@ -88,7 +88,7 @@ Setiap kata yang lenyap
 adalah kata yang langka.
 
 <!-- S15 -->
-Dan inilah sebabnya tak ada yang akan sadar.
+Dan kenapa tak ada yang akan sadar?
 Dalam teks biasa, kata-kata yang hilang itu
 jumlahnya hanya sekitar 2%
 dari semua kata yang dipakai.
@@ -114,9 +114,9 @@ Sebagian besar nilai ada di tengah,
 makin ke tepi makin sedikit.
 
 <!-- S19 -->
-Ambil 100 titik darinya.
-Hitung kurva yang ditunjukkan titik-titik itu.
-Ambil 100 titik baru
+Ambil 100 titik acak darinya.
+Hitung kurva baru dari titik-titik itu.
+Ambil 100 titik acak baru
 dari kurva itu.
 Lalu ulangi.
 
@@ -131,7 +131,7 @@ Mestinya semua itu akan impas.
 <!-- S21 -->
 Ternyata tidak.
 Setelah 50 generasi,
-dalam satu percobaan yang khas,
+dalam percobaan yang tipikal,
 nilai-nilai yang jauh dari tengah
 menjadi lebih dari 20 kali lebih langka
 dibanding saat awal.
@@ -198,7 +198,7 @@ Dan itulah sebabnya ini sulit sekali dikenali.
 Setiap generasi terlihat
 hampir persis seperti sebelumnya.
 Setiap langkah sangat kecil,
-dan bisa ke arah mana saja.
+dan kurvanya bisa melebar atau menyempit.
 
 <!-- S32 -->
 Tapi langkah-langkah itu tidak saling meniadakan.
@@ -217,7 +217,7 @@ Dan web makin dipenuhi
 teks yang ditulis oleh AI.
 
 <!-- S35 -->
-Satu analisis mengambil 55.000
+Satu analisis menelaah 55.000
 artikel berbahasa Inggris
 dari salah satu arsip web publik itu.
 Pada 2025, sekitar separuh artikel baru
@@ -239,7 +239,7 @@ bisa jadi dibuat oleh AI pada 2026.
 <!-- S38 -->
 Angka itu berasal dari laporan tahun 2022
 oleh Europol, badan kepolisian Uni Eropa.
-Sumbernya adalah sebuah catatan kaki
+Sumber angka itu adalah sebuah catatan kaki
 yang merujuk ke sebuah buku.
 
 <!-- S39 -->
@@ -264,7 +264,7 @@ Keruntuhan total menjadi satu puncak
 ditunjukkan pada model matematika yang lebih sederhana.
 
 <!-- S42 -->
-Jadi keruntuhan model memang nyata
+Jadi keruntuhan model memang benar-benar ada
 sebagai mekanisme.
 Apakah itu sedang terjadi
 pada AI yang kamu pakai sekarang,
@@ -286,8 +286,8 @@ ditulis oleh model AI lain.
 <!-- S45 -->
 Dengan sengaja.
 Dan berhasil.
-Dalam pengujian mereka, pelatihan berulang
-pada teks buatan AI itu
+Dalam pengujian Microsoft, mengulang
+teks buatan AI itu beberapa kali
 hasilnya lebih baik daripada menambah teks baru
 dari web.
 
@@ -305,9 +305,9 @@ teks itu dibuat.
 Teks itu ditulis oleh model yang lebih kuat
 daripada model yang sedang dilatih.
 Teks itu disaring dan diperiksa.
-Bahan dasarnya berasal dari manusia.
-Dan data manusia
-tak pernah dikeluarkan dari campurannya.
+Bahan dasarnya adalah teks tulisan manusia.
+Dan data buatan manusia
+tak pernah dikeluarkan dari data latih.
 
 <!-- S49 -->
 Bandingkan itu dengan siklus
@@ -328,7 +328,7 @@ menjalankan siklus itu lagi dengan satu perubahan.
 Alih-alih mengganti data lama
 dengan yang baru,
 mereka menyimpan semuanya,
-dan terus menambahkan.
+dan terus menambahkan data baru.
 
 <!-- S52 -->
 Saat datanya diganti,
@@ -341,7 +341,7 @@ kesalahannya bahkan tak pernah bisa berlipat dua.
 
 <!-- S53 -->
 Simulasi kecil kami juga menunjukkan hal yang sama.
-Pertahankan 10 nilai baru saja
+Cukup pertahankan 10 nilai baru
 di setiap 100 nilai,
 dan kurvanya masih belum runtuh
 setelah 1.000 generasi.
@@ -369,7 +369,7 @@ yang penting bagi kelompok terpinggirkan.
 <!-- S57 -->
 Teks buatan AI tidak akan hilang
 dengan sendirinya.
-Kalau bagian manusianya mau bertahan,
+Kalau teks buatan manusia mau dipertahankan,
 seseorang harus menyimpannya,
 dan mencatat dari mana asalnya.
 
@@ -377,13 +377,13 @@ dan mencatat dari mana asalnya.
 Jadi kalau AI bisa belajar
 dari ciptaannya sendiri,
 bagaimana kita memastikan
-ia tidak suatu saat melupakan
+kelak ia tidak akan melupakan
 dunia yang menciptakannya?
 
 <!-- S59 -->
 Jadi, ini pertanyaan untukmu.
 Haruskah data buatan AI
-suatu saat menggantikan data buatan manusia
+sampai menggantikan data buatan manusia
 dalam pelatihan?
 Dan kalau ya, menurutmu di mana batasnya?
 Tulis di kolom komentar.

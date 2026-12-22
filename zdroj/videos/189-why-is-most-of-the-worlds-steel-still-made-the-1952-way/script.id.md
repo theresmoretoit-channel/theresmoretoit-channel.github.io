@@ -87,7 +87,7 @@ adalah membakarnya, dengan oksigen.
 Pada tahun 1856, Henry Bessemer melakukannya
 dengan meniupkan udara ke dalam besi cair.
 Hasilnya luar biasa.
-Satu kali peleburan sekitar 20 menit.
+Satu kali proses memakan waktu sekitar 20 menit.
 
 <!-- S17 -->
 Tapi udara sebagian besar adalah nitrogen,
@@ -115,8 +115,8 @@ dengan mencairkan udara.
 Masalah kedua adalah bejananya.
 Kalau ditiupkan dari bawah,
 oksigen murni begitu ganas
-sampai membakar tembus nosel
-dan lapisan tahan apinya.
+sampai nosel dan lapisan tahan apinya
+terbakar hingga berlubang.
 
 <!-- S22 -->
 Jawabannya: meniup dari atas.
@@ -126,7 +126,7 @@ tanpa pernah menyentuhnya.
 
 <!-- S23 -->
 Pada tahun 1948, di Swiss,
-Robert Durrer menunjukkan bahwa cara ini bisa.
+Robert Durrer menunjukkan bahwa cara ini bisa berfungsi.
 Dua pabrik baja milik negara di Austria,
 di Linz dan di Donawitz,
 berhasil menjalankannya dalam skala industri.
@@ -148,7 +148,7 @@ LD, singkatan dari Linz-Donawitz.
 <!-- S26 -->
 Di tempat lain, proses ini biasanya disebut
 pembuatan baja oksigen basa.
-Pada tahun 1970, proses ini menghasilkan 2 ton
+Pada tahun 1970, proses ini sudah menghasilkan 2 ton
 dari setiap 5 ton baja di dunia.
 
 <!-- S27 -->
@@ -181,7 +181,7 @@ tanpa bahan bakar sama sekali.
 <!-- S31 -->
 Malah, panasnya terlalu banyak.
 Jadi sebelum besi cairnya masuk,
-para pekerja menuang setumpuk besi tua.
+para pekerja menuang setumpuk baja bekas.
 Itu bukan sekadar bahan baku.
 Itu pendingin.
 
@@ -212,7 +212,7 @@ Yang benar-benar penting adalah makanannya.
 
 <!-- S36 -->
 Cara lain membuat baja
-adalah tanur busur listrik.
+adalah dengan tanur busur listrik.
 Tanur ini berjalan terutama dengan listrik.
 Ia melelehkan besi tua dengan busur listrik
 di antara elektroda grafit raksasa,
@@ -226,7 +226,7 @@ Bagaimanapun juga, tanpa tanur tiup.
 Yang dibutuhkan terutama listrik, banyak sekali.
 
 <!-- S38 -->
-Dan di sinilah dunia terbelah.
+Dan di sinilah jalan tiap negara berpisah.
 Di Amerika Serikat,
 sekitar 7 dari setiap 10 ton baja
 kini berasal dari tanur listrik.
@@ -247,13 +247,13 @@ dibuat di konverter oksigen.
 China sendiri membuat sekitar 2/3
 dari seluruh baja konverter di Bumi.
 Kalau China tidak dihitung,
-cara tahun 1952 sudah menjadi
-minoritas, sedikit di bawah separuh.
+baja yang dibuat dengan cara tahun 1952
+sudah minoritas, sedikit di bawah separuh.
 
 <!-- S42 -->
 Jadi “sebagian besar baja dunia”
-dalam banyak hal
-adalah fakta tentang China.
+itu terutama
+soal China.
 
 <!-- S43 -->
 Kenapa China tidak beralih saja?
@@ -276,7 +276,7 @@ jembatan tua, gedung tua.
 
 <!-- S45 -->
 Baja Amerika sudah menumpuk
-selama lebih dari seabad.
+selama jauh lebih dari seabad.
 Banyak baja China dibuat
 dalam 25 tahun terakhir,
 dan masih dipakai.
@@ -290,8 +290,8 @@ Dan besi tua punya masalah kedua: tembaga.
 Kabel dari mobil dan mesin tua
 ikut masuk ke tumpukan besi tua,
 dan begitu tembaga masuk ke dalam baja,
-proses pembuatan baja biasa
-tidak bisa mengeluarkannya lagi.
+dengan proses pembuatan baja biasa
+tembaga itu tidak bisa dikeluarkan lagi.
 
 <!-- S48 -->
 Tembaga yang terlalu banyak membuat baja retak
@@ -333,19 +333,19 @@ Dan konverter memang dibuat
 untuk bekerja bersama tanur tiup.
 Keduanya berdiri berdampingan,
 dan besi cair mengalir
-langsung dari yang satu ke yang lain.
+langsung dari tanur tiup ke konverter.
 
 <!-- S54 -->
 Jadi konverter sebenarnya bukan
 mesin dari tahun 1952.
 Ia adalah separuh dari sebuah sistem
 yang usianya berabad-abad lebih tua.
-Dan sulit mengganti salah satu separuhnya
-secara terpisah.
+Dan sulit mengganti satu bagian saja
+tanpa mengganti bagian lainnya.
 
 <!-- S55 -->
 Menurut angka industri itu sendiri,
-jalur tanur tiup melepaskan
+produksi lewat tanur tiup melepaskan
 lebih dari 2 ton karbon dioksida
 untuk setiap ton baja.
 Melelehkan besi tua dengan listrik:
@@ -354,12 +354,12 @@ kurang dari 3/4 ton.
 <!-- S56 -->
 Itu perbandingan yang kurang adil.
 Besi tua itu dulu juga dibuat dari bijih.
-Karbonnya sudah dilepaskan
+Emisinya sudah dilepaskan
 saat baja itu pertama kali dibuat.
 
 <!-- S57 -->
-Perbandingan yang adil
-adalah besi baru yang dibuat dengan cara lain.
+Agar adil, kita harus membandingkannya
+dengan besi baru yang dibuat dengan cara lain.
 Ingat besi yang dibuat tanpa
 tanur tiup tadi?
 Sekarang besi itu kebanyakan dibuat dengan gas alam.
@@ -376,14 +376,14 @@ Tanpa tanur tiup. Tanpa konverter.
 <!-- S59 -->
 Swedia dan Jerman
 sedang membangun pabrik seperti ini.
-Tapi hidrogen butuh listrik bersih
+Tapi membuat hidrogen butuh listrik bersih
 dalam jumlah sangat besar,
 dan jadwal pabrik-pabrik besar pertama terus molor.
 
 <!-- S60 -->
-Karena mengganti jalur tanur tiup
-berarti mengganti jauh lebih banyak
-daripada satu mesin.
+Karena mengganti produksi lewat tanur tiup
+berarti yang harus diganti
+jauh lebih dari satu mesin.
 Oven kokas, pabrik besi,
 seluruh sistem di sekitarnya.
 Dan pabrik baja dibangun
@@ -394,8 +394,8 @@ Ini membawa kita kembali ke Linz.
 Kota yang memberi dunia
 konverter oksigen
 kini memasang tanur busur listrik
-untuk menggantikan salah satu tanur tiupnya,
-yang dijadwalkan mulai beroperasi pada 2027.
+untuk menggantikan salah satu tanur tiupnya.
+Tanur listrik itu dijadwalkan beroperasi pada 2027.
 
 <!-- S62 -->
 Satu lagi sedang dibangun di Donawitz,
@@ -415,11 +415,11 @@ Ia bertahan karena terbelenggu
 pada tanur tiup,
 dan dunia masih membutuhkan
 lebih banyak besi baru
-daripada yang bisa dikembalikan baja lamanya.
+daripada yang bisa didapat kembali dari baja lamanya.
 
 <!-- S65 -->
 Banyak baja
-yang masuk ke dunia hari ini
+yang mulai dipakai hari ini
 akan menjadi besi tua pada tahun 2060-an dan sesudahnya.
 Sampai jumlahnya cukup,
 seseorang, di suatu tempat,
