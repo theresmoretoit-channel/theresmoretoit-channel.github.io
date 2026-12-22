@@ -365,7 +365,7 @@ Ada juga yang bertanya-tanya
 apakah alien mungkin berkomunikasi dengan cara ini.
 Satu usulan memilih satu nilai energi yang spesifik,
 sekitar dua juta kali lebih tinggi
-daripada neutrino di berkas Fermilab.
+daripada energi neutrino di berkas Fermilab.
 
 <!-- S54b -->
 Pada energi itu, terjadi sesuatu yang istimewa.
