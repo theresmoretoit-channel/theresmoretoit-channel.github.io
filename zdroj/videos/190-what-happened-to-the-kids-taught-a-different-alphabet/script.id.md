@@ -5,7 +5,7 @@ Britania Raya, 1963.
 Coba baca.
 
 <!-- S02 -->
-Sebagian besar masih bisa kamu baca.
+Sebagian besar masih bisa kamu baca, walau susah payah.
 Tapi beberapa huruf ini
 sama sekali tidak ada di alfabetmu.
 
@@ -41,7 +41,7 @@ masih unggul.
 
 <!-- S08 -->
 Itulah temuan studinya.
-Tapi bukan itu yang mereka ingat.
+Tapi anak-anak itu mengingatnya lain.
 
 <!-- S09 -->
 Tanya orang-orang yang mengalaminya,
@@ -62,7 +62,7 @@ dan hanya 26 huruf
 untuk menuliskannya.
 
 <!-- S12 -->
-Jadi huruf-hurufnya harus dibagi ke banyak bunyi,
+Jadi huruf-hurufnya harus dibagi-bagi untuk banyak bunyi,
 dan pembagiannya tidak terlalu adil.
 Though. Through. Tough. Cough.
 Empat huruf yang sama di akhir,
@@ -72,7 +72,7 @@ dan empat bunyi yang berbeda.
 Orang sudah mencoba memperbaikinya
 selama berabad-abad.
 Dan pada abad ke-20,
-dua upaya yang paling terkenal
+dua di antara upaya yang paling terkenal
 gagal dengan cara yang sangat berbeda.
 
 <!-- S14 -->
@@ -93,8 +93,8 @@ untuk memakainya.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Harus diakui, sekitar separuh daftar itu
-memang sudah ejaan Amerika yang biasa.
+Harus diakui, sekitar separuh kata dalam daftar itu
+memang sudah biasa dieja begitu di Amerika.
 Color. Center. Labor.
 Tapi separuh lainnya tidak,
 dan koran-koran senang sekali.
@@ -122,7 +122,7 @@ banyak bikin masalah adalah “thru”.
 
 <!-- S21 -->
 Reformasi dari atas
-langsung menabrak politik.
+langsung terbentur kendala politik.
 
 <!-- S22 -->
 Upaya kedua datang dari seorang penulis.
@@ -150,7 +150,7 @@ tidak sah.
 Lewat penyelesaian damai,
 alfabet itu mendapat
 8.300 pound.
-Sepotong kecil dari seluruh warisan.
+Hanya sebagian kecil dari seluruh warisan.
 
 <!-- S26 -->
 Setelah sebuah sayembara
@@ -164,7 +164,7 @@ dengan bahasa Inggris biasa di halaman sebelahnya.
 
 <!-- S27 -->
 Reformasi yang dibiayai uang pribadi
-menabrak hukum.
+terbentur kendala hukum.
 
 <!-- S28 -->
 Dua upaya mengubah ejaan
@@ -252,7 +252,7 @@ Dan satu untuk satu generasi anak-anak.
 Alfabet untuk anak-anak itu menyebar cepat.
 Tahun 1966, alfabet ini sudah dipakai di
 1 dari 11 sekolah kelas awal,
-di 140
+di wilayah 140
 dinas pendidikan daerah.
 
 <!-- S42 -->
@@ -273,9 +273,9 @@ Jadi, di mana salahnya?
 
 <!-- S45 -->
 Jawabannya ada pada peralihannya.
-Peralihan itu tidak terjadi pada satu hari,
-di satu usia.
-Setiap anak pindah
+Tidak semua anak beralih pada hari yang sama,
+atau pada usia yang sama.
+Setiap anak pindah ke ejaan biasa
 saat gurunya menilai dia sudah siap,
 biasanya di tahun kedua.
 
@@ -292,9 +292,9 @@ atau bahkan menyarankan kapan melakukannya.
 Lalu ada soal sekolah berikutnya.
 
 <!-- S48 -->
-Di Inggris, anak-anak sering pindah
+Di Inggris, pada usia tujuh tahun, anak-anak sering pindah
 dari sekolah kelas awal
-ke sekolah terpisah untuk anak yang lebih besar di usia tujuh tahun.
+ke sekolah terpisah untuk anak yang lebih besar.
 Dan tidak semua sekolah itu
 percaya pada alfabet baru.
 
@@ -306,22 +306,22 @@ buku dalam alfabet baru.
 
 <!-- S50 -->
 Anak-anak itu datang,
-dan langsung disodori ejaan biasa,
+dan langsung disodori buku berejaan biasa,
 “entah mereka sudah
 berhasil beralih atau belum”.
 
 <!-- S51 -->
 Seorang guru yang mengajar di Luton
 pada tahun 1968 kemudian menceritakannya begini.
-Anak-anak bisa membaca lebih cepat,
+Anak-anak bisa membaca lebih awal,
 “tapi... sebagian tidak berhasil
 beralih ke ejaan biasa”.
 
 <!-- S52 -->
 Dan kebingungannya bisa juga
 terjadi sebaliknya.
-Seorang anak pindah dari London
-ke sebuah sekolah di Newcastle
+Seorang anak pindah dari London ke Newcastle
+dan masuk ke sebuah sekolah
 yang hanya membolehkan alfabet baru,
 lalu bilang ke orang tuanya
 bahwa orang-orang di utara
@@ -329,10 +329,10 @@ menulis dalam bahasa lain.
 
 <!-- S53 -->
 Tidak ada yang pernah melarang alfabet itu.
-Alfabet itu cuma memudar.
+Lama-lama alfabet itu makin jarang dipakai.
 Dua set buku lebih mahal.
 Orang tua di rumah punya buku yang biasa.
-Dan banyak guru memang tidak pernah menyukainya.
+Dan banyak guru memang tidak pernah menyukai alfabet itu.
 
 <!-- S54 -->
 Bahkan hingga tahun 1973, alfabet itu masih dipakai
@@ -354,7 +354,7 @@ Penelitiannya, atau ingatan mereka?
 
 <!-- S57 -->
 Penelitian tidak menemukan
-bukti jelas adanya kerugian.
+bukti jelas bahwa alfabet itu berdampak buruk.
 Di beberapa studi anak-anak itu tetap unggul,
 di studi lain anak-anak lainnya menyusul
 setelah sekitar tiga tahun.
@@ -373,9 +373,9 @@ dan menjelang akhir, banyak anak
 sudah keluar dari sampel.
 
 <!-- S59 -->
-Ingatan juga punya masalah.
-Orang-orang yang angkat bicara
-kemungkinan besar adalah
+Ingatan juga punya kelemahan.
+Yang angkat bicara
+lebih sering
 mereka yang dulu kesulitan.
 Dan ejaan bahasa Inggris menyulitkan semua orang,
 jadi menyalahkan alfabet itu memang menggoda.
@@ -383,8 +383,8 @@ jadi menyalahkan alfabet itu memang menggoda.
 <!-- S60 -->
 Dan keduanya bisa benar sekaligus.
 Rata-rata bisa terlihat baik-baik saja
-sambil menyembunyikan anak-anak
-yang perancahnya dicabut sekolah berikutnya
+padahal menyembunyikan anak-anak
+yang perancahnya dibongkar sekolah berikutnya
 terlalu cepat.
 
 <!-- S61 -->
@@ -394,7 +394,7 @@ membaca dengan alfabet yang berbeda.
 
 <!-- S62 -->
 Para peneliti mengukur
-apa yang terjadi di sekolah dasar.
+hasil belajar di sekolah dasar.
 
 <!-- S63 -->
 Lalu anak-anak itu tumbuh dewasa.

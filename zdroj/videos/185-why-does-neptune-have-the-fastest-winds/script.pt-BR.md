@@ -101,18 +101,18 @@ os cientistas encontraram algo estranho.
 <!-- S19 -->
 Ao longo do equador, as nuvens
 não acompanham a rotação do planeta.
-Elas andam para trás,
+Elas correm no sentido contrário,
 a centenas de metros por segundo.
 
 <!-- S20 -->
-E o tempo por lá não fica parado.
+E o tempo por lá também muda.
 Quando o Telescópio Espacial Hubble
 olhou de novo em 1994,
-a Grande Mancha Escura tinha sumido.
+não havia nem sinal da Grande Mancha Escura.
 
 <!-- S21 -->
-Então, a atmosfera de Netuno é rápida
-e muda em poucos anos.
+Então, a atmosfera de Netuno se move depressa
+e tudo lá muda em poucos anos.
 Agora vamos voltar à energia.
 
 <!-- S22 -->
@@ -136,8 +136,8 @@ são mais de quatro vezes mais rápidos
 que as correntes de jato mais rápidas da Terra.
 
 <!-- S26 -->
-Os outros planetas gigantes
-também não se encaixam na explicação do calor.
+Nos outros planetas gigantes,
+a explicação pelo calor também não funciona.
 
 <!-- S27 -->
 Júpiter emite cerca de vinte vezes
@@ -161,7 +161,7 @@ E um planeta não precisa de muito calor
 próprio para ter ventos muito fortes.
 
 <!-- S31 -->
-Então o calor interno não pode ser a resposta completa.
+Então só o calor interno não explica tudo.
 Talvez a gente estivesse fazendo a pergunta errada.
 
 <!-- S32 -->
@@ -184,7 +184,7 @@ Mas não é um motor muito eficiente.
 A luz do Sol primeiro cria
 diferenças de temperatura,
 e só cerca de um por cento
-da energia dela vira ar em movimento.
+da energia dela vira movimento do ar.
 
 <!-- S36 -->
 E o vento vive perdendo essa energia.
@@ -217,7 +217,7 @@ não parecem ir muito fundo.
 <!-- S42 -->
 Em 2013, uma equipe de cientistas
 analisou detalhes minúsculos
-da gravidade de Netuno.
+do campo gravitacional de Netuno.
 
 <!-- S43 -->
 Se os ventos fossem fundo no planeta,
@@ -238,8 +238,8 @@ envolvendo um planeta enorme.
 
 <!-- S46 -->
 Pode haver mais um fator.
-Na Terra, a luz do Sol agita o ar
-em rajadas e redemoinhos,
+Na Terra, a luz do Sol agita o ar,
+formando rajadas e redemoinhos,
 e essa turbulência pode ajudar a dissipar
 a energia do ar em movimento.
 
@@ -282,8 +282,8 @@ Mas, para funcionar, esses modelos precisam
 de muito mais calor do que Netuno emite.
 
 <!-- S54 -->
-Outros cientistas apontam para a água
-e outros gases que se condensam em nuvens,
+Outros cientistas apontam para o vapor d'água
+e outros gases que se condensam e formam nuvens,
 liberando calor no alto da atmosfera.
 
 <!-- S55 -->

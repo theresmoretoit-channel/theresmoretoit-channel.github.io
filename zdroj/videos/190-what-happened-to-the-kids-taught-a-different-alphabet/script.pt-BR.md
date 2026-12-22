@@ -5,7 +5,7 @@ Grã-Bretanha, 1963.
 Tente ler.
 
 <!-- S02 -->
-A maior parte você até consegue entender.
+A maior parte você consegue ler, com algum esforço.
 Mas algumas dessas letras
 nem existem no seu alfabeto.
 
@@ -93,10 +93,10 @@ usarem essas grafias.
 Thru. Tho. Kist. Dropt.
 
 <!-- S17 -->
-Para ser justo, cerca de metade da lista
-já era a grafia americana normal.
+Para ser justo, cerca de metade das palavras da lista
+já se escrevia assim nos Estados Unidos.
 Color. Center. Labor.
-Mas a outra metade não era,
+Mas a outra metade, não,
 e os jornais adoraram.
 
 <!-- S18 -->
@@ -164,7 +164,7 @@ com o inglês comum na página ao lado.
 
 <!-- S27 -->
 Uma reforma paga com dinheiro particular
-tinha esbarrado na lei.
+tinha batido de frente com a lei.
 
 <!-- S28 -->
 Duas tentativas de mudar a ortografia
@@ -252,7 +252,7 @@ E outro para uma geração inteira de crianças.
 O das crianças se espalhou rápido.
 Em 1966, já estava em
 1 de cada 11 escolas dos primeiros anos,
-em 140
+ligadas a 140
 autoridades locais de ensino.
 
 <!-- S42 -->
@@ -273,9 +273,9 @@ Então, onde foi que deu errado?
 
 <!-- S45 -->
 A resposta está na troca.
-Ela não acontecia num dia só,
-numa idade só.
-Cada criança passava
+Ela não acontecia para todas no mesmo dia,
+nem na mesma idade.
+Cada criança fazia a transição
 quando o professor achava que ela estava pronta,
 geralmente no segundo ano.
 
@@ -286,15 +286,15 @@ como fazer isso.
 Uma avaliação de 1967 observou
 que ninguém os tinha ajudado
 a planejar a transição,
-nem sequer aconselhado quando fazê-la.
+nem sequer orientado sobre quando fazê-la.
 
 <!-- S47 -->
 E aí vinha a escola seguinte.
 
 <!-- S48 -->
-Na Inglaterra, as crianças muitas vezes passavam
+Na Inglaterra, aos sete anos, muitas crianças passavam
 de uma escola dos primeiros anos
-para outra escola, separada, aos sete anos.
+para outra, separada, dos anos seguintes.
 E nem toda escola dessas
 acreditava no novo alfabeto.
 
@@ -306,13 +306,13 @@ nenhum livro no novo alfabeto.
 
 <!-- S50 -->
 As crianças chegavam
-e recebiam a ortografia comum,
+e recebiam livros na ortografia comum,
 “tivessem ou não
 conseguido fazer a transição”.
 
 <!-- S51 -->
 Uma professora que dava aula em Luton
-em 1968 resumiu assim, anos depois.
+em 1968 resumiu isso mais tarde assim.
 As crianças aprendiam a ler mais cedo,
 “mas... algumas não conseguiam
 fazer a transição”.
@@ -321,7 +321,7 @@ fazer a transição”.
 E a confusão podia ir
 no sentido contrário também.
 Uma criança se mudou de Londres
-para uma escola em Newcastle
+e foi estudar numa escola em Newcastle
 que só permitia o novo alfabeto,
 e contou aos pais
 que o pessoal do norte
@@ -338,7 +338,7 @@ E muitos professores nunca gostaram dele.
 Ainda em 1973, ele continuava
 em cerca de 1 de cada 10 escolas dos primeiros anos.
 Em 1980, até o governo
-só podia supor que tinha diminuído.
+só podia supor que o uso tinha diminuído.
 
 <!-- S55 -->
 Em 1981, alguém na Câmara dos Lordes
@@ -354,7 +354,7 @@ A pesquisa ou as lembranças?
 
 <!-- S57 -->
 A pesquisa não encontrou
-nenhuma prova clara de dano.
+nenhuma evidência clara de que fizesse mal.
 Em alguns estudos, as crianças continuaram na frente,
 em outros, as demais as alcançaram
 depois de uns três anos.
@@ -369,11 +369,11 @@ O estudo britânico mais longo parou
 no quinto ano de escola.
 Ele era conduzido por gente
 que acreditava no alfabeto,
-e, no fim, muitas das crianças
+e, no fim do estudo, muitas das crianças
 tinham saído da amostra.
 
 <!-- S59 -->
-As lembranças também têm seus problemas.
+Com as lembranças também há um problema.
 Quem se manifesta
 costuma ser
 quem teve dificuldade.
@@ -394,7 +394,7 @@ a ler num alfabeto diferente.
 
 <!-- S62 -->
 Os pesquisadores mediram
-o que aconteceu nos primeiros anos de escola.
+como as crianças se saíram nos primeiros anos de escola.
 
 <!-- S63 -->
 Depois, as crianças cresceram.

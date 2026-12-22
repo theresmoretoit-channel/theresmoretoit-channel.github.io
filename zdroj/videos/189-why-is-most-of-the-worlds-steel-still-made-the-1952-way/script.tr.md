@@ -1,12 +1,12 @@
 <!-- S01 -->
 Dünya her saniye
-yaklaşık 60 ton çelik üretiyor.
+60 tona yakın çelik üretiyor.
 Köprüler, gemiler, arabalar, raylar,
 belki de şu an içinde oturduğun
 binanın iskeleti.
 
 <!-- S02 -->
-Bu tonların yaklaşık 40'ı
+Bu çeliğin yaklaşık 40 tonu
 tek bir tür kaptan çıkıyor.
 Devrilebilen dev bir kazan,
 içine de yukarıdan bir boru indiriliyor.
@@ -78,8 +78,8 @@ Serttir ama kırılgandır.
 Vurursan çatlayabilir.
 
 <!-- S15 -->
-Yani çelik üretmek esasen
-karbonu dışarı atmakla ilgili.
+Yani çelik üretmenin özü,
+karbonu dışarı atmak.
 Karbonu dışarı atmanın yolu da
 onu oksijenle yakmak.
 
@@ -96,8 +96,8 @@ onu kırılgan yapıyordu.
 
 <!-- S18 -->
 Bu yüzden sonraki yüz yıl boyunca
-dünya çeliğinin büyük bölümü
-bunun yerine yavaş Siemens-Martin fırınından geldi.
+dünya çeliğinin büyük bölümü bunun yerine
+yavaş çalışan Siemens-Martin fırınlarında üretildi.
 
 <!-- S19 -->
 Çözümü herkes biliyordu:
@@ -114,7 +114,7 @@ oksijeni ucuzlattı.
 <!-- S21 -->
 İkinci sorun kabın kendisiydi.
 Alttan üflendiğinde
-saf oksijen o kadar şiddetliydi ki
+saf oksijen öyle şiddetli tepkimeye giriyordu ki
 hem nozulları
 hem de astarı yakıp deliyordu.
 
@@ -160,7 +160,7 @@ kor gibi parlayarak, sıcaklığı
 <!-- S28 -->
 Eğik duran kaba dökülüyor.
 Kap dik konuma getiriliyor,
-boru aşağı iniyor
+lans aşağı iniyor
 ve oksijen üflenmeye başlıyor.
 
 <!-- S29 -->
@@ -223,43 +223,43 @@ Eski çeliği eritebilir.
 Ya da yeni demiri: cevherden,
 yüksek fırın olmadan üretilmiş demiri.
 Her iki durumda da yüksek fırın yok.
-Gereken ise çoğunlukla bolca elektrik.
+Asıl gereken ise bol miktarda elektrik.
 
 <!-- S38 -->
-İşte dünya burada ikiye ayrılıyor.
+İşte burada ülkelerin yolları ayrılıyor.
 ABD'de
 bugün her 10 ton çeliğin yaklaşık 7'si
 elektrikli fırınlardan geliyor.
 
 <!-- S39 -->
-En büyük çelik üreticileri konvertörü
-benimsemekte ağır kalmasıyla ünlü bu ülke,
-artık onu büyük ölçüde geride bıraktı.
+En büyük çelik üreticileri konvertöre
+geçmekte ağır kalmalarıyla ünlü olan bu ülke,
+bugün onu büyük ölçüde kullanmıyor.
 
 <!-- S40 -->
 Çin ise ters yöne gitti.
 Dünya çeliğinin yarısından
-biraz fazlasını üretiyor
-ve bunun yaklaşık onda dokuzunu
-oksijen konvertörlerinde.
+biraz fazlasını üretiyor,
+bunun da yaklaşık onda dokuzunu
+oksijen konvertörlerinde üretiyor.
 
 <!-- S41 -->
 Dünyadaki tüm konvertör çeliğinin
 yaklaşık üçte ikisini tek başına Çin üretiyor.
 Çin'i hesaba katmazsan
-1952 yöntemi zaten
-azınlıkta: yarıdan biraz az.
+1952 yöntemiyle üretilen çelik zaten
+azınlıkta: yarının biraz altında.
 
 <!-- S42 -->
 Yani “dünya çeliğinin çoğu”
 büyük ölçüde
-Çin'e dair bir gerçek.
+Çin'den kaynaklanan bir durum.
 
 <!-- S43 -->
 Çin neden öylece geçiş yapmıyor?
 Denedi.
 Hedefi, çeliğinin %15'ini
-elektrikli fırınlardan üretmekti,
+elektrikli fırınlarda üretmekti,
 hem de 2025'e kadar.
 Yaklaşık %11'e ulaştı.
 
@@ -276,22 +276,22 @@ eski köprüler, eski binalar.
 
 <!-- S45 -->
 Amerika'nın çeliği
-yüz yılı aşkın süredir birikiyor.
+yüz yıldan çok daha uzun süredir birikiyor.
 Çin'in çeliğinin önemli bir kısmı ise
 son 25 yılda üretildi
 ve hâlâ kullanımda.
 
 <!-- S46 -->
 İçinde hâlâ insanlar yaşarken
-bir apartman bloğunu geri dönüştüremezsin.
+çok katlı bir apartmanı geri dönüştüremezsin.
 
 <!-- S47 -->
 Hurdanın ikinci bir sorunu da var: bakır.
 Eski arabalardan ve makinelerden çıkan kablolar
 hurda yığınına karışıyor
 ve bakır bir kez çeliğe girdi mi,
-sıradan çelik üretimi
-onu bir daha çıkaramıyor.
+sıradan çelik üretim yöntemleriyle
+bir daha çıkarılamıyor.
 
 <!-- S48 -->
 Bakır fazla olursa çelik
@@ -300,7 +300,7 @@ Bu yüzden çelik ne kadar sık geri dönüştürülürse
 onu temiz tutmak o kadar zorlaşıyor.
 
 <!-- S49 -->
-Bugün yeni çeliğe giren metalin
+Bugün yeni çelik üretiminde kullanılan metalin
 yaklaşık üçte birini eski çelik oluşturuyor.
 Geri dönüşüm çok daha fazla olsa bile
 dünya tüm çeliğini
@@ -333,29 +333,29 @@ Ve konvertör, yüksek fırınla
 birlikte çalışmak üzere tasarlanmış.
 Yan yana duruyorlar
 ve erimiş demir
-doğrudan birinden diğerine gidiyor.
+doğrudan fırından konvertöre gidiyor.
 
 <!-- S54 -->
 Yani konvertör aslında
 1952'den kalma bir makine değil.
-Yüzyıllar öncesine dayanan
+Kendisinden yüzyıllarca daha eski
 bir sistemin yarısı.
-Ve yarılardan birini
-tek başına değiştirmek zor.
+Ve bu sistemin yalnızca bir yarısını
+değiştirmek zor.
 
 <!-- S55 -->
 Sektörün kendi rakamlarına göre
-yüksek fırın yolu
+yüksek fırınla üretimde
 her ton çelik için
-2 tondan fazla karbondioksit salıyor.
+2 tondan fazla karbondioksit salınıyor.
 Hurdayı elektrikle eritmek:
 dörtte üç tondan az.
 
 <!-- S56 -->
 Bu pek adil bir karşılaştırma değil.
 Hurda da bir zamanlar cevherden üretildi.
-Karbonu, ilk üretildiğinde
-zaten salınmıştı.
+Karbon salımı, ilk üretildiğinde
+zaten gerçekleşmişti.
 
 <!-- S57 -->
 Adil karşılaştırma,
@@ -376,12 +376,12 @@ Yüksek fırın yok. Konvertör yok.
 <!-- S59 -->
 İsveç ve Almanya
 bu tür tesisler kuruyor.
-Ama hidrojen, muazzam miktarda
+Ama hidrojen üretimi muazzam miktarda
 temiz elektrik gerektiriyor
-ve ilk büyük tesisler sürekli ertelenip duruyor.
+ve ilk büyük tesislerin açılışı sürekli erteleniyor.
 
 <!-- S60 -->
-Çünkü yüksek fırın yolunu değiştirmek,
+Çünkü yüksek fırına dayalı üretimi değiştirmek,
 tek bir makineden
 çok daha fazlasını değiştirmek demek.
 Kok fırınları, demir tesisleri,
@@ -418,7 +418,7 @@ eski çeliğinin geri verebileceğinden
 daha fazla yeni demire ihtiyacı var.
 
 <!-- S65 -->
-Bugün dünyaya giren
+Bugün kullanıma giren
 çeliğin büyük kısmı
 2060'larda ve sonrasında hurda olacak.
 Yeterince hurda birikene kadar

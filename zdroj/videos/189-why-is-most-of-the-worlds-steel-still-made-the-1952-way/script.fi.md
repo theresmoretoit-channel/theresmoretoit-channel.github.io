@@ -25,7 +25,7 @@ vuonna 1952 Linzissä, Itävallassa.
 Sen jälkeen on tullut jumbojetit,
 mikrosiru ja internet.
 Ja suurin osa maailman teräksestä
-tehdään yhä samoin kuin vuonna 1952.
+tehdään yhä vuoden 1952 tavalla.
 
 <!-- S06 -->
 Miksi emme siis ole korvanneet sitä?
@@ -114,7 +114,7 @@ nesteyttämällä ilmaa.
 <!-- S21 -->
 Toinen ongelma oli astia.
 Alhaalta puhallettuna
-puhdas happi oli niin voimakasta,
+puhdas happi reagoi niin rajusti,
 että se poltti puhki suuttimet
 ja vuorauksen.
 
@@ -228,7 +228,7 @@ Enimmäkseen vain paljon sähköä.
 <!-- S38 -->
 Ja tässä maailma jakautuu kahtia.
 Yhdysvalloissa
-noin 7 tonnia teräksestä 10 tonnista
+noin 7 terästonnia 10:stä
 tulee nykyään sähköuuneista.
 
 <!-- S39 -->
@@ -247,8 +247,8 @@ happikonverttereissa.
 Kiina yksin tuottaa noin kaksi kolmasosaa
 kaikesta maapallon konvertteriteräksestä.
 Jos jätät Kiinan pois laskuista,
-vuoden 1952 tapa on jo
-vähemmistössä, hieman alle puolet.
+vuoden 1952 tavalla tehdään enää
+vähemmistö, hieman alle puolet teräksestä.
 
 <!-- S42 -->
 Joten ”suurin osa maailman teräksestä”
@@ -290,8 +290,8 @@ Ja romulla on toinenkin ongelma: kupari.
 Vanhojen autojen ja koneiden johdot
 päätyvät romukasaan,
 ja kun kupari on kerran teräksessä,
-tavallinen teräksenvalmistus
-ei saa sitä enää pois.
+tavallisin valmistusmenetelmin
+sitä ei saa enää pois.
 
 <!-- S48 -->
 Liika kupari saa teräksen halkeilemaan
@@ -322,7 +322,7 @@ on ollut hiili masuunissa.
 <!-- S52 -->
 Hiili sieppaa hapen
 ja poistuu hiilidioksidina.
-Sieltä tulee suurin osa
+Juuri siinä syntyy suurin osa
 alan päästöistä:
 kun malmista tehdään rautaa.
 Ei konvertterissa.
@@ -333,7 +333,7 @@ Ja konvertteri on rakennettu
 toimimaan masuunin kanssa.
 Ne seisovat vierekkäin,
 ja sula rauta kulkee
-suoraan toisesta toiseen.
+suoraan masuunista konvertteriin.
 
 <!-- S54 -->
 Joten konvertteri ei oikeastaan ole
@@ -354,12 +354,12 @@ alle kolme neljäsosaa tonnista.
 <!-- S56 -->
 Vertailu ei ole aivan reilu.
 Romukin on aikoinaan tehty malmista.
-Sen hiili vapautui,
+Sen päästöt syntyivät,
 kun se tehtiin ensimmäisen kerran.
 
 <!-- S57 -->
-Reilu vertailu
-on uusi rauta, joka tehdään toisin.
+Reilua on verrata
+uuteen rautaan, joka tehdään toisin.
 Muistatko raudan, joka tehdään ilman
 masuunia?
 Nykyään se tehdään enimmäkseen maakaasulla.
@@ -376,7 +376,7 @@ Ei masuunia. Ei konvertteria.
 <!-- S59 -->
 Ruotsi ja Saksa
 rakentavat tällaisia laitoksia.
-Mutta vety vaatii valtavasti
+Mutta vedyn tuotanto vaatii valtavasti
 puhdasta sähköä,
 ja ensimmäiset suuret laitokset viivästyvät yhä uudelleen.
 
@@ -390,12 +390,12 @@ Ja terästehtaat rakennetaan
 toimimaan vuosikymmeniä.
 
 <!-- S61 -->
-Mikä tuo meidät takaisin Linziin.
+Tämä tuo meidät takaisin Linziin.
 Kaupunki, joka antoi maailmalle
 happikonvertterin,
-asentaa nyt valokaariuunin
-yhden masuuninsa tilalle,
-ja sen on määrä käynnistyä vuonna 2027.
+asentaa nyt yhden masuuninsa tilalle
+valokaariuunin,
+jonka on määrä käynnistyä vuonna 2027.
 
 <!-- S62 -->
 Toinen rakennetaan Donawitziin,

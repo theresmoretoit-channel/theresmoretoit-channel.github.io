@@ -48,7 +48,7 @@ Ada sesuatu di dalamnya yang masih hangat.
 Sebagian besar panas itu kemungkinan
 sisa dari kelahiran planet itu,
 empat setengah miliar tahun lalu,
-yang sejak itu perlahan merembes keluar.
+dan sejak itu perlahan merembes keluar.
 
 <!-- S11 -->
 Jadi, itulah jawabannya.
@@ -74,7 +74,7 @@ Para ilmuwan menamainya
 Bintik Gelap Besar.
 
 <!-- S15 -->
-Dengan melacak badai itu dan awan-awan kecil
+Dengan melacak badai itu dan awan-awan yang lebih kecil
 dari satu foto ke foto berikutnya,
 mereka bisa menghitung kecepatan angin.
 
@@ -95,13 +95,13 @@ Menurut jam itu, satu hari di Neptunus
 berlangsung sedikit lebih dari enam belas jam.
 Tidak semua ilmuwan memercayai jam itu,
 dan hari yang lebih panjang berarti angin yang lebih lambat.
-Tapi dengan memakai hari enam belas jam itu,
+Tapi dengan patokan hari enam belas jam itu,
 para ilmuwan menemukan sesuatu yang aneh.
 
 <!-- S19 -->
 Di sepanjang khatulistiwa, awan-awan
 tidak bergerak searah dengan rotasi planet.
-Awan-awan itu justru melayang mundur,
+Awan-awan itu justru bergerak berlawanan arah,
 dengan kecepatan ratusan meter per detik.
 
 <!-- S20 -->
@@ -112,7 +112,7 @@ Bintik Gelap Besar sudah tak terlihat di mana pun.
 
 <!-- S21 -->
 Jadi, atmosfer Neptunus bergerak cepat,
-dan berubah hanya dalam beberapa tahun.
+dan tampilannya berubah hanya dalam beberapa tahun.
 Sekarang, mari kita kembali ke soal energi.
 
 <!-- S22 -->
@@ -149,7 +149,7 @@ kilometer per jam.
 <!-- S28 -->
 Uranus, yang nyaris kembaran Neptunus,
 berbeda.
-Selama puluhan tahun, hasil pengukuran menunjukkan
+Selama puluhan tahun, hasil pengukuran mengisyaratkan
 planet itu nyaris tidak punya panas dari dalam sama sekali.
 
 <!-- S29 -->
@@ -161,7 +161,7 @@ Dan planet tidak butuh banyak panas
 dari dalam dirinya untuk punya angin yang sangat kencang.
 
 <!-- S31 -->
-Jadi, panas dari dalam tidak mungkin menjadi jawaban seutuhnya.
+Jadi, panas dari dalam saja tidak cukup menjelaskannya.
 Mungkin selama ini kita mengajukan pertanyaan yang salah.
 
 <!-- S32 -->
@@ -212,12 +212,12 @@ sampai menjadi lapisan fluida yang tebal dan rapat.
 
 <!-- S41 -->
 Dan angin yang kencang itu
-tampaknya tidak menjangkau terlalu dalam.
+tampaknya tidak sampai jauh ke dalam.
 
 <!-- S42 -->
 Pada tahun 2013, sebuah tim ilmuwan
-meneliti detail-detail kecil
-pada gravitasi Neptunus.
+meneliti detail-detail halus
+pada medan gravitasi Neptunus.
 
 <!-- S43 -->
 Kalau angin itu menjangkau jauh ke dalam planet,
@@ -233,19 +233,19 @@ yang dalamnya tidak lebih dari sekitar seribu kilometer.
 <!-- S45 -->
 Itu kurang dari lima persen
 jarak menuju pusat planet.
-Lapisan kulit tipis yang bergerak cepat
-yang membungkus sebuah planet raksasa.
+Kulit tipis yang bergerak cepat
+membungkus sebuah planet raksasa.
 
 <!-- S46 -->
 Mungkin masih ada satu faktor lagi.
 Di Bumi, sinar matahari mengaduk udara
-menjadi embusan dan pusaran,
+sehingga timbul embusan dan pusaran,
 dan turbulensi itu bisa membantu mengurangi
 energi gerak udara.
 
 <!-- S47 -->
-Di Neptunus yang jauh, sinar matahari jauh lebih sedikit
-untuk mengaduk udara seperti itu.
+Di Neptunus yang jauh, sinar matahari yang bisa
+mengaduk udara seperti itu jauh lebih sedikit.
 Sebagian ilmuwan menduga
 hal itu juga membuat remnya lebih lemah.
 
@@ -282,7 +282,7 @@ Tapi agar berhasil, model-model itu butuh
 panas yang jauh lebih banyak daripada yang dipancarkan Neptunus.
 
 <!-- S54 -->
-Ilmuwan lain menyoroti air
+Ilmuwan lain menyoroti uap air
 dan gas-gas lain yang mengembun menjadi awan,
 sambil melepaskan panas di bagian atas atmosfer.
 
@@ -297,7 +297,7 @@ daripada yang diserapnya dari Matahari.
 <!-- S56 -->
 Kelebihan itu masih jauh lebih kecil
 daripada kelebihan energi Neptunus.
-Jadi, teka-tekinya sedikit mengecil.
+Jadi, misterinya sedikit berkurang.
 Tapi tidak hilang.
 
 <!-- S57 -->

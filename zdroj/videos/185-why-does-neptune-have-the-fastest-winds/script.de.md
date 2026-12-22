@@ -16,14 +16,14 @@ Wolken um den Planeten,
 mit bis zu zweitausend Kilometern pro Stunde.
 
 <!-- S04 -->
-Das ist der schnellste Wind, der je gemessen wurde,
-auf irgendeinem Planeten unseres Sonnensystems.
+Das ist der schnellste Wind, der je auf einem Planeten
+unseres Sonnensystems gemessen wurde.
 Mehr als viermal so schnell
 wie der Jetstream auf der Erde.
 
 <!-- S05 -->
 Wetter braucht Energie.
-Auf der Erde kommt fast alles davon
+Auf der Erde kommt fast die ganze Energie
 von der Sonne.
 Aber woher bekommt Neptun sie?
 
@@ -95,13 +95,13 @@ Nach dieser Uhr dauert ein Tag auf Neptun
 etwas mehr als sechzehn Stunden.
 Nicht jeder Forscher traut dieser Uhr,
 und ein längerer Tag würde langsamere Winde bedeuten.
-Doch mit dem Sechzehn-Stunden-Tag
-stießen die Forscher auf etwas Seltsames.
+Doch als die Forscher mit sechzehn Stunden rechneten,
+stießen sie auf etwas Seltsames.
 
 <!-- S19 -->
-Am Äquator bewegen sich die Wolken
-nicht mit der Rotation des Planeten mit.
-Sie treiben rückwärts,
+Am Äquator drehen sich die Wolken
+nicht mit dem Planeten mit.
+Sie ziehen gegen seine Drehrichtung,
 mit Hunderten Metern pro Sekunde.
 
 <!-- S20 -->
@@ -111,8 +111,8 @@ Als das Hubble-Weltraumteleskop
 war vom Großen Dunklen Fleck nichts mehr zu sehen.
 
 <!-- S21 -->
-Neptuns Atmosphäre ist also schnell,
-und sie verändert sich innerhalb weniger Jahre.
+In Neptuns Atmosphäre geht es also schnell zu,
+und innerhalb weniger Jahre ändert sich dort alles.
 Jetzt zurück zur Energie.
 
 <!-- S22 -->
@@ -126,8 +126,8 @@ kommt da weniger als ein Watt zusammen.
 
 <!-- S24 -->
 Die Erde nimmt etwa
-zweihundertvierzig Watt auf,
-auf jedem Quadratmeter.
+zweihundertvierzig Watt
+pro Quadratmeter auf.
 Hunderte Male so viel.
 
 <!-- S25 -->
@@ -136,8 +136,8 @@ mehr als viermal so schnell
 wie die schnellsten Jetstreams der Erde.
 
 <!-- S26 -->
-Auch die anderen Riesenplaneten
-passen nicht zur Erklärung mit der Wärme.
+Auch bei den anderen Riesenplaneten
+geht die Erklärung mit der Wärme nicht auf.
 
 <!-- S27 -->
 Jupiter gibt etwa zwanzigmal
@@ -161,7 +161,7 @@ Und ein Planet braucht nicht viel eigene Wärme,
 um sehr starke Winde zu haben.
 
 <!-- S31 -->
-Die innere Wärme kann also nicht die ganze Antwort sein.
+Die innere Wärme allein kann es also nicht erklären.
 Vielleicht haben wir die falsche Frage gestellt.
 
 <!-- S32 -->
@@ -184,7 +184,7 @@ Aber es ist keine besonders effiziente Maschine.
 Das Sonnenlicht erzeugt zuerst
 Temperaturunterschiede,
 und nur etwa ein Prozent
-seiner Energie wird am Ende zu bewegter Luft.
+seiner Energie wird am Ende zu Luftbewegung.
 
 <!-- S36 -->
 Und der Wind verliert diese Energie ständig.
@@ -238,14 +238,14 @@ um einen riesigen Planeten.
 
 <!-- S46 -->
 Vielleicht spielt noch etwas mit.
-Auf der Erde wirbelt das Sonnenlicht die Luft
-zu Böen und Wirbeln auf,
+Auf der Erde bringt das Sonnenlicht die Luft in Bewegung,
+es entstehen Böen und Wirbel,
 und diese Turbulenz kann helfen, die Energie
 bewegter Luft abzubauen.
 
 <!-- S47 -->
 Draußen beim Neptun gibt es viel weniger Sonnenlicht,
-das so etwas aufwirbeln könnte.
+das die Luft so in Bewegung bringen könnte.
 Manche Forscher vermuten,
 dass dadurch auch die Bremsen schwächer sind.
 
@@ -282,12 +282,12 @@ Aber damit das klappt, brauchen diese Modelle
 viel mehr Wärme, als Neptun abgibt.
 
 <!-- S54 -->
-Andere Forscher verweisen auf Wasser
+Andere Forscher verweisen auf Wasserdampf
 und andere Gase, die zu Wolken kondensieren
 und dabei hoch oben in der Atmosphäre Wärme freisetzen.
 
 <!-- S55 -->
-Sogar bei Uranus hat sich das Bild verschoben.
+Sogar bei Uranus hat sich das Bild geändert.
 2025 fanden zwei Forscherteams heraus,
 dass er doch etwas eigene Wärme abgibt.
 Insgesamt gibt er etwa

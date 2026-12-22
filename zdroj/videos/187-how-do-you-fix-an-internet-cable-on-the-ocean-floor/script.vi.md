@@ -5,7 +5,7 @@ một sợi cáp internet vừa bị đứt.
 
 <!-- S02 -->
 Trên bờ, các kỹ sư gửi một xung ánh sáng
-vào sợi thủy tinh và đo thời gian tiếng vọng của nó.
+vào sợi thủy tinh và đo xem bao lâu tiếng vọng quay về.
 Chẳng bao lâu, họ đã biết được chỗ đứt
 nằm cách bao xa dọc theo sợi cáp,
 với độ chính xác đáng kinh ngạc.
@@ -41,7 +41,7 @@ Vì thế, ở gần bờ,
 cáp được quấn dây thép
 và thường được chôn xuống.
 Còn ngoài đại dương sâu thẳm,
-nơi hầu như chẳng gì chạm tới được,
+nơi hầu như chẳng gì chạm tới chúng,
 sợi cáp có thể chỉ to cỡ
 một cái vòi tưới vườn.
 
@@ -50,10 +50,10 @@ Cáp đứt ở dưới sâu thì hiếm hơn.
 Khi chuyện đó xảy ra,
 thủ phạm thường là thiên nhiên:
 động đất và sạt lở dưới đáy biển.
-Và đó là những vụ khó sửa nhất.
+Và những vụ đứt cáp này khó sửa nhất.
 
 <!-- S09 -->
-Vậy hãy cùng theo chân một lần sửa cáp dưới biển sâu,
+Vậy hãy cùng theo dõi một lần sửa cáp dưới biển sâu,
 bắt đầu từ tiếng vọng đó.
 
 <!-- S10 -->
@@ -62,7 +62,7 @@ Một phần cực nhỏ của nó tán xạ ngược lại
 từ mọi điểm dọc theo sợi thủy tinh.
 Ở chỗ thủy tinh bị gãy,
 tiếng vọng thay đổi.
-Đo thời gian, và bạn có được khoảng cách.
+Đo xem mất bao lâu là ra khoảng cách.
 
 <!-- S11 -->
 Nhưng đó là khoảng cách dọc theo sợi cáp.
@@ -77,15 +77,15 @@ Một trận sạt lở cuốn nó đi.
 <!-- S13 -->
 Năm 2022, sau vụ phun trào Hunga Tonga,
 sợi cáp của Tonga được tìm thấy nằm
-cách khoảng năm cây số
-so với chỗ nó từng được đặt.
+cách nơi nó từng được đặt
+khoảng năm cây số.
 
 <!-- S14 -->
 Vậy là con tàu biết đại khái cần tìm ở đâu.
 Nhưng ở độ sâu năm cây số,
 mọi thứ tối đen như mực,
 và thứ nó đang tìm
-chỉ rộng chừng hai xăng-ti-mét.
+chỉ có đường kính chừng hai xăng-ti-mét.
 
 <!-- S15 -->
 Ở vùng nước nông, thủy thủ có thể dò theo
@@ -109,7 +109,7 @@ kéo lê chiếc neo móc dưới đáy.
 <!-- S18 -->
 Trên boong, thủy thủ theo dõi
 lực căng của sợi dây.
-Khi lực căng tăng lên và giữ nguyên ở mức cao,
+Khi lực căng tăng lên và vẫn ở mức cao,
 nhiều khả năng cái móc đã mắc vào thứ gì đó.
 
 <!-- S19 -->
@@ -130,8 +130,8 @@ sửa xong rồi thả lại xuống.
 Ở vùng nước sâu thì không.
 
 <!-- S22 -->
-Sợi cáp được đặt
-với rất ít độ chùng.
+Khi đặt, sợi cáp
+chỉ được để chùng rất ít.
 Chỉ vừa đủ để men theo
 những ngọn đồi và thung lũng.
 
@@ -140,9 +140,9 @@ những ngọn đồi và thung lũng.
 lên cao năm cây số,
 phần cáp ở hai bên
 cũng sẽ phải lên theo,
-bị bóc khỏi đáy biển
+bị nhấc khỏi đáy biển
 hàng cây số về mỗi phía.
-Đơn giản là không có đủ chiều dài dư ra.
+Đơn giản là không có đủ cáp dư.
 
 <!-- S24 -->
 Nếu bạn vẫn cứ kéo,
@@ -152,7 +152,7 @@ nó sẽ không lên nguyên vẹn được.
 Vì thế thủy thủ đoàn làm một việc
 nghe có vẻ hoàn toàn ngược đời.
 Họ cắt sợi cáp ngay dưới đáy biển.
-Một cách cố ý.
+Cố tình đấy.
 
 <!-- S26 -->
 Có những neo móc được làm riêng cho việc này,
@@ -186,14 +186,14 @@ Và khi cuối cùng nó lên tới boong,
 nó đã bị hư hại nặng đến mức
 giữ lại trên tàu là không an toàn.
 Thủy thủ đoàn cắt bỏ nó
-và để nó chìm trở lại xuống đáy.
+và để nó chìm trở lại đáy biển.
 Lần sửa chữa đầu tiên đó kéo dài một tháng.
 
 <!-- S31 -->
 Khi một đầu cáp tốt đã lên boong,
 thủy thủ đoàn gửi ánh sáng
 ngược về phía bờ.
-Nếu ánh sáng đi qua trơn tru,
+Nếu ánh sáng truyền qua thông suốt,
 thì phía này của sợi cáp vẫn tốt.
 
 <!-- S32 -->
@@ -227,10 +227,10 @@ làm sạch nó,
 và cắt sao cho đầu sợi phẳng tuyệt đối.
 
 <!-- S37 -->
-Một chiếc máy căn thẳng hai lõi sợi,
-mỗi lõi chỉ khoảng một phần mười
-bề rộng sợi tóc người,
-rồi nung chảy chúng vào nhau
+Một chiếc máy căn chỉnh thẳng hàng hai lõi sợi,
+mỗi lõi chỉ mảnh khoảng một phần mười
+sợi tóc người,
+rồi nung chảy để hàn chúng lại với nhau
 bằng hồ quang điện.
 
 <!-- S38 -->
@@ -242,25 +242,25 @@ lớp đồng dẫn điện,
 lớp thép, lớp cách điện.
 
 <!-- S39 -->
-Một mối nối có thể mất
+Làm một mối nối có thể mất
 từ mười hai đến hai mươi bốn tiếng.
 Suốt thời gian đó,
 con tàu phải giữ nguyên vị trí,
-với hàng cây số cáp
-treo qua mũi tàu.
+trong khi hàng cây số cáp
+thõng xuống từ mũi tàu.
 
 <!-- S40 -->
-Mối nối đầu tiên nối cáp mới
+Mối nối đầu tiên gắn cáp mới
 với đầu cáp đang nằm trên boong.
 Rồi con tàu thả cáp ra dần
 trong khi chạy ngược về chỗ cái phao,
 nơi đầu thứ nhất đang chờ.
 
 <!-- S41 -->
-Nó kéo đầu đó trở lại lên tàu
+Con tàu kéo đầu đó trở lại boong
 và làm mối nối cuối cùng,
-lúc này với hai sợi cáp
-cùng lúc treo qua mũi tàu.
+trong khi giờ đây cả hai sợi cáp
+cùng thõng xuống từ mũi tàu.
 
 <!-- S42 -->
 Rồi toàn bộ
@@ -329,7 +329,7 @@ và đầu cáp chìm xuống sâu khoảng bốn cây số.
 Một năm sau, nó quay lại
 với các neo móc và dây thừng.
 Thủy thủ móc được sợi cáp,
-đánh mất, rồi lại móc được,
+để tuột mất, rồi lại móc được,
 suốt nhiều tuần liền.
 
 <!-- S53 -->
@@ -340,10 +340,10 @@ và hoàn tất việc đặt cáp tới Newfoundland.
 
 <!-- S54 -->
 Kéo lê một cái móc trên đáy biển.
-Cảm nhận lực căng trên sợi dây.
+Cảm nhận khi sợi dây căng lên.
 Kéo đầu cáp lên.
 Nối thêm cáp mới.
-Đặt nó trở lại xuống đáy.
+Đặt nó trở lại đáy biển.
 Công thức ấy đến giờ vẫn vậy.
 
 <!-- S55 -->
@@ -355,7 +355,7 @@ nhờ vệ tinh và các động cơ đẩy.
 <!-- S56 -->
 Phần còn lại thì không đổi,
 vì vấn đề cũng không đổi.
-Một sợi cáp rộng hai xăng-ti-mét,
+Một sợi cáp có đường kính hai xăng-ti-mét,
 nằm sâu hàng cây số,
 trên một đáy biển không ai nhìn thấy.
 

@@ -31,7 +31,7 @@ a tady ukázka končí, uprostřed slova.
 Abychom byli spravedliví, ani první model
 nebyl nic moc.
 Je malinký
-a kostely pletl
+a v kostelech se pletl
 hned od začátku.
 
 <!-- S07 -->
@@ -64,8 +64,8 @@ Ale povedená.
 Abychom viděli, jak rychle to jde,
 udělali jsme jednoduchou simulaci
 téhož mechanismu.
-Ne pokus z toho článku.
-Jen myšlenku, která za ním stojí.
+Nejde o pokus z toho článku.
+Jen o myšlenku, která za ním stojí.
 
 <!-- S12 -->
 Vezmi 10 000 slov.
@@ -88,7 +88,7 @@ Každé slovo, které zmizelo,
 bylo vzácné.
 
 <!-- S15 -->
-A proto by si toho nikdo nevšiml.
+A proč by si toho nikdo nevšiml?
 V běžném textu představují ztracená slova
 dohromady jen asi 2 %
 všech použitých slov.
@@ -114,9 +114,9 @@ Většina hodnot leží uprostřed,
 k okrajům jich ubývá.
 
 <!-- S19 -->
-Vytáhni z ní 100 bodů.
-Spočítej, jakou křivku ty body naznačují.
-Vytáhni 100 nových bodů
+Vyber z ní náhodně 100 bodů.
+Spočítej z těch bodů novou křivku.
+Vyber náhodně 100 nových bodů
 z té křivky.
 A znovu.
 
@@ -208,7 +208,7 @@ A okraje mizí jako první.
 <!-- S33 -->
 Takže tohle je mechanismus.
 Skutečná otázka je,
-jestli se tahle smyčka opravdu děje.
+jestli k té smyčce opravdu dochází.
 
 <!-- S34 -->
 Firmy kolem AI trénují své modely
@@ -217,7 +217,7 @@ A web se plní
 textem, který napsala AI.
 
 <!-- S35 -->
-Jedna analýza vzala 55 000
+Jedna analýza prošla 55 000
 anglických článků
 z jednoho veřejného archivu webu.
 V roce 2025 byla zhruba polovina nových článků
@@ -234,12 +234,12 @@ takže přesné číslo ber s rezervou.
 <!-- S37 -->
 Možná se k tobě doneslo větší číslo.
 Až 90 % všeho na internetu
-by do roku 2026 mohla vytvářet AI.
+by do roku 2026 mohlo pocházet od AI.
 
 <!-- S38 -->
 Pochází ze zprávy z roku 2022
 od Europolu, policejní agentury EU.
-Jejím zdrojem byla poznámka pod čarou
+Zdrojem čísla byla poznámka pod čarou
 odkazující na knihu.
 
 <!-- S39 -->
@@ -264,8 +264,8 @@ Malinký model, znovu trénovaný devětkrát.
 se ukázal na jednodušších matematických modelech.
 
 <!-- S42 -->
-Kolaps modelu je tedy skutečný
-jako mechanismus.
+Kolaps modelu tedy jako mechanismus
+opravdu existuje.
 Jestli se to děje
 s AI, kterou dnes používáš,
 je zatím otevřená otázka.
@@ -286,7 +286,7 @@ napsaly jiné modely AI.
 <!-- S45 -->
 Záměrně.
 A fungovalo to.
-V jejich testech dopadlo opakované učení
+V testech Microsoftu dopadlo opakované učení
 na textu od AI
 líp než přidání čerstvého textu
 z webu.
@@ -305,8 +305,8 @@ jak ten text vznikl.
 Napsal ho silnější model,
 než byl ten trénovaný.
 Byl filtrovaný a kontrolovaný.
-Vycházel z lidského materiálu.
-A lidská data
+Vycházel z textů od lidí.
+A data od lidí
 ze směsi nikdy nezmizela.
 
 <!-- S49 -->
@@ -340,10 +340,10 @@ Podle jejich výpočtů
 se chyba nemohla ani zdvojnásobit.
 
 <!-- S53 -->
-Naše malá simulace to potvrzuje.
+Naše malá simulace vychází stejně.
 Stačí nechat jen 10 čerstvých hodnot
 v každé stovce
-a křivka se nezhroutí
+a křivka se pořád nezhroutila
 ani po 1 000 generacích.
 
 <!-- S54 -->
@@ -357,7 +357,7 @@ může uškodit i 1 %.
 
 <!-- S55 -->
 V jednom se ale shodnou.
-Zahoď původní lidská data
+Zahoď původní data od lidí
 a okraje zmizí.
 
 <!-- S56 -->
@@ -369,9 +369,9 @@ které jsou důležité pro marginalizované skupiny.
 <!-- S57 -->
 Text od AI sám od sebe
 nezmizí.
-Jestli má lidská část vydržet,
-někdo ji musí uchovávat
-a zaznamenávat, odkud pochází.
+Jestli mají texty od lidí přetrvat,
+někdo je musí uchovávat
+a zaznamenávat, odkud pocházejí.
 
 <!-- S58 -->
 Když se tedy AI může učit

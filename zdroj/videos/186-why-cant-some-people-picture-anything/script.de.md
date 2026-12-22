@@ -16,15 +16,15 @@ Nichts.
 <!-- S04 -->
 2016 schrieb Blake Ross,
 einer der Schöpfer von Firefox,
-dass er 30 Jahre alt war,
-bevor er herausfand,
-dass Schäfchenzählen keine Redewendung ist.
+dass er erst mit 30 Jahren
+herausfand,
+dass Schäfchenzählen nicht nur eine Redewendung ist.
 Andere konnten die Schafe tatsächlich sehen.
 
 <!-- S05 -->
 Heute hat das einen Namen: Aphantasie.
-Irgendwo zwischen 1 von 100 Menschen
-und 1 von 25
+Etwa 1 von 100
+bis 1 von 25 Menschen
 hat kaum oder gar kein Bild im Kopf.
 
 <!-- S06 -->
@@ -41,7 +41,7 @@ konnten sie beschreiben, was sie gesehen hatten,
 und zwar lebensnah und detailliert.
 
 <!-- S08 -->
-Wer wusste also am besten, was im eigenen Kopf vorging?
+Wer beschrieb also richtig, was im eigenen Kopf vorging?
 Lange Zeit war der einzige Beleg
 das, was die Leute sagten.
 Dann fanden Forscher Wege,
@@ -64,17 +64,17 @@ und sie öffnen sich.
 Das ist eine automatische Reaktion.
 Deshalb nutzte ein Team in Sydney sie 2022
 als Test,
-den man nicht mit Worten umgehen kann.
+bei dem man nicht mit Worten durchkommt.
 
 <!-- S12 -->
 Die Leute schauten auf einen einfarbigen Bildschirm
 und stellten sich helle oder dunkle Formen vor.
 Bei den meisten
-folgten die Pupillen dem Bild.
+passten sich die Pupillen dem Bild an.
 
 <!-- S13 -->
 Und je lebendiger sich ein Bild anfühlte,
-desto stärker bewegten sich die Pupillen.
+desto stärker veränderten sich die Pupillen.
 Es sind nicht zwei Gruppen.
 Es ist eine Skala.
 
@@ -94,15 +94,15 @@ Ihre Pupillen veränderten sich kaum.
 
 <!-- S16 -->
 Ihre Augen funktionierten einwandfrei.
-Zeig ihnen echtes Licht,
-und ihre Pupillen wurden kleiner wie bei allen anderen.
-Gib ihnen eine schwierigere Aufgabe,
-und ihre Pupillen weiteten sich vor Anstrengung.
+Zeigte man ihnen echtes Licht,
+wurden ihre Pupillen kleiner, wie bei allen anderen.
+Gab man ihnen eine schwierigere Aufgabe,
+weiteten sich ihre Pupillen vor Anstrengung.
 
 <!-- S17 -->
 Sie haben sich also bemüht.
-Die Reaktion auf vorgestelltes Licht
-kam kaum.
+Auf Licht, das sie sich vorstellten,
+reagierten die Pupillen kaum.
 Nun hatte „Ich sehe nichts“
 eine messbare Spur hinterlassen,
 irgendwo jenseits von Worten.
@@ -110,20 +110,20 @@ irgendwo jenseits von Worten.
 <!-- S18 -->
 Es war nicht der einzige Test.
 Ein paar Jahre zuvor
-hatte ein anderes Experiment
-einen Trick mit beiden Augen versucht.
+hatten Forscher in einem anderen Experiment
+einen Trick mit beiden Augen ausprobiert.
 
 <!-- S19 -->
 Zeig einem Auge grüne Streifen
 und dem anderen rote,
 und das Gehirn kann sie nicht verschmelzen.
-Es springt zwischen beiden hin und her.
+Es springt zwischen beiden Bildern hin und her.
 
 <!-- S20 -->
 Wenn du dir zuerst grüne Streifen vorstellst,
 siehst du eher Grün,
 sobald das Hin und Her beginnt.
-Das vorgestellte Bild
+Das Bild, das du dir vorstellst,
 verschafft dem echten einen Vorsprung.
 
 <!-- S21 -->
@@ -137,7 +137,7 @@ Doch das Gehirn war nicht still.
 
 <!-- S23 -->
 2025 untersuchten Forscher Menschen
-mit Aphantasie im Scanner, während sie versuchten,
+mit Aphantasie im Scanner, während diese versuchten,
 sich einfache Muster vorzustellen.
 Sie schauten auf den ersten Bereich des Gehirns,
 der verarbeitet, was wir sehen.
@@ -148,9 +148,9 @@ Genug, damit ein Computer erkennen konnte,
 welches Muster sie sich vorzustellen versuchten.
 
 <!-- S25 -->
-Aber es sah nicht aus wie Sehen.
+Aber es sah nicht aus wie beim Sehen.
 Bei anderen Menschen
-hinterlassen das Vorstellen eines Musters und das Ansehen
+hinterlassen Vorstellen und Ansehen eines Musters
 ähnliche Spuren in diesem Bereich.
 Bei Menschen mit Aphantasie
 waren die Spuren verschieden.
@@ -192,8 +192,8 @@ nach einem Eingriff am Herzen.
 
 <!-- S31 -->
 Er konnte trotzdem Aufgaben lösen,
-die eigentlich Vorstellungskraft erfordern sollten,
-etwa ob zwei Figuren aus Würfeln
+die eigentlich bildliche Vorstellung erfordern sollten,
+etwa die Frage, ob zwei Würfelfiguren
 dasselbe Objekt sind, nur gedreht.
 
 <!-- S31b -->
@@ -225,7 +225,7 @@ wer dabei war und was passiert ist.
 
 <!-- S35 -->
 Das ist eine Art des Erinnerns.
-Die andere ist das Zurückkehren:
+Die andere ist, dorthin zurückzukehren:
 das Licht im Raum, die Farben,
 wie es sich anfühlte, dort zu sein.
 
@@ -234,24 +234,24 @@ Bei den meisten gehört beides zusammen.
 Bei vielen Menschen mit Aphantasie
 scheint es auseinanderzufallen.
 Sie wissen, was in ihrem Leben passiert ist.
-Aber Erinnern fühlt sich eher an,
-als würde man Fakten kennen, statt es noch einmal zu erleben.
+Aber Erinnern ist für sie eher
+Faktenwissen als ein zweites Erleben.
 
 <!-- S37 -->
-Umfragen deuten darauf hin, dass ihre Erinnerungen
-weniger Details haben
-und weniger das Gefühl, dabei zu sein.
+Umfragen deuten darauf hin, dass sie sich
+an weniger Details erinnern
+und weniger das Gefühl haben, wieder dort zu sein.
 Dasselbe gilt für die Vorstellung der Zukunft.
 
 <!-- S38 -->
-Dieselbe Lücke zeigt sich bei der Angst.
+Derselbe Unterschied zeigt sich bei der Angst.
 In einem Experiment saßen Leute in einem dunklen Raum
 und lasen gruselige Geschichten,
 während Sensoren auf ihrer Haut
 die Reaktion ihres Körpers aufzeichneten.
 
 <!-- S39 -->
-Bei den meisten Lesern stieg diese Reaktion,
+Bei den meisten Lesern wurde diese Reaktion stärker,
 während sie lasen.
 Bei Menschen mit Aphantasie
 änderte sie sich kaum.
@@ -272,7 +272,7 @@ auf die ein Bild projiziert wird.
 
 <!-- S42 -->
 Aphantasie legt nahe, dass es etwas anderes ist.
-Das Gehirn kann einen Apfel im Kopf behalten:
+Das Gehirn kann einen Apfel festhalten:
 seine Farbe, seine Form,
 wo er auf dem Tisch liegt,
 und all das nutzen, um zu denken,

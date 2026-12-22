@@ -12,13 +12,13 @@ Một chiếc nồi khổng lồ có thể nghiêng,
 với một cái ống thả từ trên xuống.
 
 <!-- S03 -->
-Qua cái ống đó là oxy tinh khiết,
-lao xuống nhanh hơn cả tốc độ âm thanh.
+Oxy tinh khiết lao xuống theo ống đó,
+nhanh hơn cả tốc độ âm thanh.
 Không có nhiên liệu nào được đưa vào. Không hề.
 Kim loại tự nóng lên.
 
 <!-- S04 -->
-Thiết kế ấy có hình dạng hiện đại
+Thiết kế ấy được định hình như ngày nay
 vào năm 1952, ở Linz, nước Áo.
 
 <!-- S05 -->
@@ -71,7 +71,7 @@ chỉ chứa một chút cacbon,
 thường thấp hơn 1% khá nhiều.
 
 <!-- S14 -->
-Sắt lấy thẳng từ lò cao
+Gang lấy thẳng từ lò cao
 chứa nhiều hơn hẳn: khoảng 4%,
 cộng thêm silic và các tạp chất khác.
 Nó cứng, nhưng giòn.
@@ -85,7 +85,7 @@ là đốt nó, bằng oxy.
 
 <!-- S16 -->
 Năm 1856, Henry Bessemer làm điều đó
-bằng cách thổi không khí qua sắt nóng chảy.
+bằng cách thổi không khí qua gang nóng chảy.
 Kết quả thật ngoạn mục.
 Một mẻ mất khoảng 20 phút.
 
@@ -97,12 +97,12 @@ khiến thép trở nên giòn.
 <!-- S18 -->
 Vì thế suốt một trăm năm sau đó,
 một phần lớn thép thế giới
-lại đến từ lò Martin chậm chạp.
+thay vào đó được luyện trong lò Martin chậm hơn.
 
 <!-- S19 -->
 Ai cũng biết cách khắc phục:
 dùng oxy tinh khiết.
-Chính Bessemer đã đăng ký sáng chế ý tưởng này.
+Chính Bessemer đã được cấp bằng sáng chế cho ý tưởng này.
 Nhưng oxy tinh khiết quá đắt
 để dùng với quy mô hàng tấn.
 
@@ -114,14 +114,14 @@ bằng cách hóa lỏng không khí.
 <!-- S21 -->
 Vấn đề thứ hai là chính cái lò.
 Khi thổi từ dưới lên,
-oxy tinh khiết mãnh liệt đến mức
+oxy tinh khiết phản ứng dữ dội đến mức
 đốt thủng các vòi phun
 và lớp lót lò.
 
 <!-- S22 -->
 Lời giải là thổi từ trên xuống.
 Một ống thổi làm mát bằng nước,
-đầu ống giữ phía trên kim loại nóng chảy,
+đầu ống được giữ phía trên kim loại nóng chảy,
 không bao giờ chạm vào nó.
 
 <!-- S23 -->
@@ -147,13 +147,13 @@ LD, tức Linz-Donawitz.
 
 <!-- S26 -->
 Ở những nơi khác, nó thường được gọi là
-luyện thép bằng oxy kiềm.
-Đến năm 1970, nó làm ra 2 tấn
-trong mỗi 5 tấn thép trên thế giới.
+luyện thép lò thổi oxy.
+Đến năm 1970, cứ 5 tấn thép trên thế giới
+thì 2 tấn được làm theo cách này.
 
 <!-- S27 -->
 Giờ hãy xem bên trong diễn ra điều gì.
-Sắt nóng chảy được đưa tới từ lò cao,
+Gang lỏng được đưa tới từ lò cao,
 rực sáng, ở nhiệt độ cao hơn
 1.000 độ rất nhiều.
 
@@ -161,7 +161,7 @@ rực sáng, ở nhiệt độ cao hơn
 Nó được rót vào cái lò đang nghiêng.
 Lò dựng thẳng lên,
 ống thổi hạ xuống,
-và oxy bắt đầu thổi vào.
+và oxy bắt đầu được thổi vào.
 
 <!-- S29 -->
 Phần lớn cacbon cháy
@@ -180,7 +180,7 @@ mà không cần chút nhiên liệu nào.
 
 <!-- S31 -->
 Thực ra, nhiệt còn quá nhiều.
-Nên trước khi đổ sắt vào,
+Nên trước khi rót gang vào,
 công nhân đổ vào lò một mẻ thép phế liệu.
 Nó không chỉ là nguyên liệu.
 Nó là chất làm mát.
@@ -193,7 +193,7 @@ Cho quá nhiều thì sẽ không đủ nhiệt
 
 <!-- S33 -->
 20 phút sau,
-sắt đã thành thép.
+gang đã thành thép.
 Lò nghiêng hẳn sang một bên,
 và 300 tấn thép
 chảy vào một thùng rót.
@@ -202,7 +202,7 @@ chảy vào một thùng rót.
 Đó là một quy trình tuyệt đẹp.
 Không có nhiên liệu nào được đưa vào lò chuyển.
 Nhưng phần lớn những gì được đưa vào
-phải là sắt nóng chảy,
+phải là gang lỏng,
 vừa ra khỏi lò cao.
 
 <!-- S35 -->
@@ -223,49 +223,49 @@ Nó có thể nấu chảy thép cũ.
 Hoặc sắt mới, làm từ quặng
 mà không cần lò cao.
 Dù thế nào thì cũng không có lò cao.
-Chủ yếu là rất nhiều điện.
+Cái chính là cần rất nhiều điện.
 
 <!-- S38 -->
-Và đây là chỗ thế giới chia đôi.
+Và đây là chỗ các nước rẽ theo hai hướng.
 Ở Mỹ,
 cứ 10 tấn thép thì khoảng 7 tấn
 giờ đến từ lò điện.
 
 <!-- S39 -->
 Quốc gia mà các hãng thép lớn nhất
-từng nổi tiếng chậm áp dụng lò chuyển
-giờ phần lớn đã bỏ nó lại phía sau.
+từng nổi tiếng là chậm áp dụng lò chuyển
+giờ phần lớn đã không còn dùng nó nữa.
 
 <!-- S40 -->
 Trung Quốc đi theo hướng ngược lại.
 Nước này làm ra nhỉnh hơn một nửa
 lượng thép thế giới,
 và khoảng 9/10 số đó
-là trong lò chuyển thổi oxy.
+được luyện trong lò chuyển thổi oxy.
 
 <!-- S41 -->
 Riêng Trung Quốc làm ra khoảng 2/3
 tổng lượng thép lò chuyển trên Trái Đất.
 Nếu không tính Trung Quốc,
-thì cách của năm 1952 đã là
-thiểu số, chỉ dưới một nửa.
+thì thép làm theo cách của năm 1952
+đã là thiểu số, ít hơn một nửa một chút.
 
 <!-- S42 -->
 Vậy nên “phần lớn thép trên thế giới”
 phần nhiều là
-câu chuyện về Trung Quốc.
+chuyện của Trung Quốc.
 
 <!-- S43 -->
 Sao Trung Quốc không chuyển đổi luôn?
 Họ đã thử.
 Mục tiêu là 15%
 thép từ lò điện
-vào năm 2025.
+đến năm 2025.
 Họ đạt khoảng 11%.
 
 <!-- S43b -->
 Lý do chính là phế liệu.
-Lò chuyển chỉ nhận được một ít phế liệu.
+Lò chuyển chỉ dùng được một ít phế liệu.
 Lò điện có thể chạy
 gần như hoàn toàn bằng phế liệu.
 
@@ -276,7 +276,7 @@ cầu cũ, nhà cũ.
 
 <!-- S45 -->
 Thép của Mỹ đã tích tụ
-suốt hơn một thế kỷ.
+suốt hơn một thế kỷ, thậm chí lâu hơn nhiều.
 Còn một phần lớn thép của Trung Quốc được làm ra
 trong 25 năm qua,
 và vẫn đang được sử dụng.
@@ -290,7 +290,7 @@ Và phế liệu còn vấn đề thứ hai: đồng.
 Dây điện từ ô tô và máy móc cũ
 lẫn vào đống phế liệu,
 và một khi đồng đã vào thép,
-quy trình luyện thép thông thường
+thì bằng cách luyện thép thông thường
 không thể lấy nó ra được nữa.
 
 <!-- S48 -->
@@ -301,7 +301,7 @@ càng khó giữ cho nó sạch.
 
 <!-- S49 -->
 Ngày nay, thép cũ chiếm khoảng một phần ba
-lượng kim loại đưa vào thép mới.
+lượng kim loại dùng để luyện thép mới.
 Ngay cả khi tái chế nhiều hơn hẳn,
 thế giới cũng không thể làm ra toàn bộ thép
 chỉ từ thép cũ.
@@ -326,26 +326,26 @@ và thoát ra dưới dạng cacbon dioxit.
 lượng khí thải của ngành:
 biến quặng thành sắt.
 Không phải ở lò chuyển.
-Mà ở cái lò đứng trước nó.
+Mà ở lò cao, công đoạn trước nó.
 
 <!-- S53 -->
 Và lò chuyển được thiết kế
 để làm việc cùng lò cao.
 Chúng đứng cạnh nhau,
-và sắt nóng chảy đi
-thẳng từ lò này sang lò kia.
+và gang lỏng đi
+thẳng từ lò cao sang lò chuyển.
 
 <!-- S54 -->
 Vậy lò chuyển thật ra không phải
 một cỗ máy của năm 1952.
 Nó là một nửa của một hệ thống
-đã có từ nhiều thế kỷ trước.
+lâu đời hơn nó hàng thế kỷ.
 Và thật khó thay thế
 riêng một nửa.
 
 <!-- S55 -->
 Theo chính số liệu của ngành,
-con đường lò cao thải ra
+sản xuất thép bằng lò cao thải ra
 hơn 2 tấn cacbon dioxit
 cho mỗi tấn thép.
 Nấu chảy phế liệu bằng điện:
@@ -354,12 +354,12 @@ chưa tới 3/4 tấn.
 <!-- S56 -->
 So sánh đó không hoàn toàn công bằng.
 Phế liệu cũng từng được làm từ quặng.
-Cacbon của nó đã được thải ra
+Lượng khí thải của nó đã sinh ra
 khi nó được làm ra lần đầu.
 
 <!-- S57 -->
-So sánh công bằng
-là với sắt mới, làm theo cách khác.
+Muốn so sánh công bằng,
+phải so với sắt mới làm theo cách khác.
 Còn nhớ thứ sắt làm ra mà không cần
 lò cao chứ?
 Ngày nay việc đó chủ yếu dùng khí tự nhiên.
@@ -376,12 +376,12 @@ Không lò cao. Không lò chuyển.
 <!-- S59 -->
 Thụy Điển và Đức
 đang xây những nhà máy như vậy.
-Nhưng hydro cần một lượng khổng lồ
+Nhưng sản xuất hydro cần một lượng khổng lồ
 điện sạch,
-và các nhà máy lớn đầu tiên cứ liên tục bị lùi lịch.
+và các nhà máy lớn đầu tiên cứ bị lùi ngày vận hành.
 
 <!-- S60 -->
-Bởi thay thế con đường lò cao
+Bởi thay thế cách luyện thép bằng lò cao
 nghĩa là thay thế nhiều hơn hẳn
 một cỗ máy.
 Lò luyện cốc, xưởng luyện gang,
@@ -420,16 +420,16 @@ lượng có thể thu hồi từ thép cũ.
 <!-- S65 -->
 Một phần lớn thép
 được đưa vào sử dụng hôm nay
-sẽ thành phế liệu của những năm 2060 và sau đó.
+sẽ thành phế liệu vào những năm 2060 và sau đó.
 Cho đến khi có đủ phế liệu,
 ai đó, ở đâu đó,
 sẽ còn tiếp tục thổi oxy
-vào sắt nóng chảy.
+vào gang nóng chảy.
 
 <!-- S66 -->
 Vậy đây là câu hỏi dành cho bạn.
 Thép sạch hơn thì đắt hơn.
 Ai nên trả tiền cho nó:
 các hãng thép, chính phủ,
-hay tất cả chúng ta, qua giá cả cao hơn?
+hay tất cả chúng ta, bằng việc trả giá cao hơn?
 Hãy cho mình biết trong phần bình luận.

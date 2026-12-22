@@ -10,7 +10,7 @@ joita on yllättävän vaikea selittää.
 
 <!-- S03 -->
 Tämän vuoden marraskuussa uusi tutkimus
-antoi nimen yhdelle mahdolliselle syylliselle.
+antoi nimen yhdelle mahdollisista syyllisistä.
 Planeetalle,
 jonka massa on 1–2 kertaa Maan massa.
 
@@ -47,15 +47,15 @@ Samoin tuhannet pienemmät kappaleet.
 <!-- S09 -->
 Useimmat käyttäytyvät kiltisti.
 Neptunuksen painovoima paimentaa niitä,
-tönii niitä
+tönäisee niitä kevyesti
 ja joskus sinkoaa ne pois.
 
 <!-- S10 -->
 Mutta jotkut eivät sovi kuvaan.
 Muutamat kulkevat korkealla
 planeettojen tason yläpuolella.
-Jotkut ovat niin jyrkästi kallellaan,
-että ne kiertävät jopa väärään suuntaan.
+Joidenkin radat ovat niin jyrkästi kallellaan,
+että ne kulkevat jopa toisin päin kuin planeetat.
 
 <!-- S11 -->
 Ja jotkut eivät tule koskaan lähellekään Neptunusta.
@@ -70,13 +70,13 @@ Yli kaksi kertaa niin kaukana kuin Neptunus.
 
 <!-- S13 -->
 Kaukaisimmillaan
-se ajelehtii noin 900 kertaa
-kauemmas Auringosta kuin me.
+se on noin 900 kertaa
+kauempana Auringosta kuin me.
 
 <!-- S14 -->
 Sedna ei ole yksin.
-Tämä tutkimus laskee 11
-tällaista äärimmäistä kappaletta,
+Tutkimuksessa on mukana 11
+tällaista ääritapausta,
 ja 6 niistä ei Sednan tavoin
 tule koskaan niin lähelle Neptunusta, että sillä olisi väliä.
 
@@ -87,8 +87,8 @@ Mikä ne sitten sinne vei?
 
 <!-- S16 -->
 Joskus löydät jotain
-et näkemällä sitä,
-vaan seuraamalla, mitä se tekee naapureilleen.
+näkemättä sitä,
+pelkästään seuraamalla, mitä se tekee naapureilleen.
 
 <!-- S17 -->
 Niin löydettiin myös Neptunus itse.
@@ -97,7 +97,7 @@ pois sieltä, missä sen laskelmien mukaan piti olla.
 
 <!-- S18 -->
 Ranskassa Urbain Le Verrier laski,
-missä näkymättömän planeetan pitäisi olla,
+missä havaitsemattoman planeetan pitäisi olla,
 jotta se vetäisi Uranuksen pois kurssilta.
 
 <!-- S19 -->
@@ -111,10 +111,10 @@ Planeetta, joka löydettiin kynällä ja paperilla.
 Yksi painovoiman suurista voitoista.
 
 <!-- S21 -->
-Ajatus Planeetta X2:n takana on sama,
-vain paljon hitaampi.
+Planeetta X2:n kohdalla periaate on sama,
+mutta kaikki tapahtuu paljon hitaammin.
 Kaukaisen planeetan ei tarvitse
-heitellä kappaleita yhdellä kohtaamisella.
+sotkea kappaleiden ratoja yhdellä kohtaamisella.
 
 <!-- S22 -->
 Ohitus toisensa jälkeen, miljardien vuosien ajan,
@@ -128,13 +128,13 @@ se on vihje.
 Mutta vihje ei ole planeetta.
 
 <!-- S24 -->
-Planeetan etsiminen Neptunuksen takaa
-on yli 100 vuotta vanha jahti.
+Neptunuksen takaa on etsitty planeettaa
+jo yli 100 vuotta.
 1900-luvun alussa Percival Lowell
 lähti etsimään sitä, mitä hän kutsui Planeetta X:ksi.
 
 <!-- S25 -->
-Hän uskoi, että jokin näkymätön
+Hän uskoi, että jokin, jota kukaan ei ollut nähnyt,
 kiskoi yhä Uranusta.
 Vuonna 1930 hänen observatoriossaan
 Clyde Tombaugh löysi Pluton.
@@ -142,13 +142,13 @@ Clyde Tombaugh löysi Pluton.
 <!-- S26 -->
 Mutta Pluto oli aivan liian pieni
 kiskomaan mitään.
-Lowellin laskemaa planeettaa
+Planeettaa, jonka paikan Lowell oli laskenut,
 ei koskaan löydetty.
 
 <!-- S27 -->
 Tunnetuin epäilty tuli vuonna 2016.
 Konstantin Batygin ja Mike Brown
-ehdottivat Planeetta Yhdeksää.
+esittivät hypoteesin Planeetta Yhdeksästä.
 
 <!-- S28 -->
 Supermaa,
@@ -156,7 +156,7 @@ ehkä 5–10 kertaa Maan massainen,
 satoja kertoja kauempana kuin me.
 
 <!-- S29 -->
-Sen vihje oli ratojen samansuuntaisuus.
+Siihen viittasi ratojen samansuuntaisuus.
 Joidenkin kaukaisimpien kappaleiden
 radat näyttivät osoittavan
 suunnilleen samaan suuntaan.
@@ -165,13 +165,13 @@ suunnilleen samaan suuntaan.
 Mutta muut tähtitieteilijät tarkistivat asian.
 Pedro Bernardinellin johtama ryhmä
 kävi läpi Dark Energy Surveyn
-eikä löytänyt siitä selviä merkkejä.
+eikä löytänyt selviä merkkejä samansuuntaisuudesta.
 
 <!-- S31 -->
 Samansuuntaisuus voi olla harhaa, joka johtuu siitä,
 mihin kaukoputket sattuivat katsomaan.
 Planeetta Yhdeksää ei ole suljettu pois.
-Mutta sen tärkein vihje heikkeni.
+Mutta tärkein sitä tukeva vihje heikkeni.
 
 <!-- S32 -->
 Sama Bernardinelli
@@ -189,7 +189,7 @@ kauempana Auringosta kuin Maa.
 <!-- S34 -->
 Kaukaisimmillaan
 jossain 500:n ja 800:n välillä.
-Muista, että Neptunus on 30:ssä.
+Muistathan, Neptunus on 30:n etäisyydellä.
 
 <!-- S35 -->
 Yksi kierros kestäisi
@@ -226,10 +226,10 @@ joiden lähelle Neptunus ei koskaan tule.
 <!-- S41 -->
 Seuraavaksi pienet planeetat, jotka syntyivät
 jättiläisten keskellä ja sinkoutuivat ulospäin.
-Ne eivät kestäneet.
+Ne eivät säilyneet kauan.
 
 <!-- S42 -->
-Useimmat sinkoutuivat pois tai tuhoutuivat
+Useimmat sinkoutuivat ulos aurinkokunnasta tai tuhoutuivat
 muutamassa kymmenessä miljoonassa vuodessa,
 kauan ennen kuin ehtivät muovata mitään.
 
@@ -245,7 +245,7 @@ Ratoja, jotka kallistuivat jyrkästi.
 
 <!-- S45 -->
 Parhaat versiot tuottivat ratoja, jotka muistuttivat
-kaikkien tutkimuksen 11 äärimmäisen kappaleen ratoja,
+kaikkien tutkimuksen 11 ääritapauksen ratoja,
 Sedna mukaan lukien.
 
 <!-- S46 -->
@@ -259,7 +259,7 @@ miksei kukaan ole kuvannut sitä?
 
 <!-- S48 -->
 Koska auringonvalo heikkenee nopeasti.
-200 kertaa Maan etäisyydellä
+200 kertaa Maata kauempana
 Aurinko on 40 000 kertaa
 himmeämpi kuin täällä.
 
@@ -280,7 +280,7 @@ Kukaan ei tiedä, missä kohtaa rataansa se on.
 Se voi olla melkein missä tahansa taivaalla.
 Joten et etsi yhdestä kohdasta.
 Käyt läpi valtavia alueita
-etsien yhtä himmeää, hyvin hidasta pistettä.
+etsien yhtä himmeää, hyvin hitaasti liikkuvaa pistettä.
 
 <!-- S52 -->
 Ja varovaisuuteen on syytä.
@@ -289,7 +289,7 @@ Simulaatio ei ole havainto.
 <!-- S53 -->
 Tutkimus osoittaa, että tällainen planeetta
 voisi muovata näkemiämme ratoja.
-Ei sitä, että se tekee niin.
+Ei sitä, että se todella tekee niin.
 
 <!-- S54 -->
 Eivätkä mallit ole täydellisiä.
@@ -303,13 +303,13 @@ sopii malleihin myös ilman planeettaa,
 joten nuo osumat eivät yksinään todista mitään.
 
 <!-- S56 -->
-Emmekä näe ulompaa aurinkokuntaa tasaisesti.
+Emmekä näe ulompaa aurinkokuntaa kaikkialta yhtä hyvin.
 Löydämme sen, mikä on tarpeeksi kirkasta
 ja mikä on siellä, minne kaukoputkemme ovat katsoneet.
 
 <!-- S57 -->
-Yksitoista outoa rataa voi olla kuvio.
-Tai osittain kuva omasta etsinnästämme.
+Yksitoista outoa rataa voi kertoa säännönmukaisuudesta.
+Tai osittain siitä, miten olemme etsineet.
 
 <!-- S58 -->
 Ja on myös vanhempi varoitus.
@@ -318,11 +318,11 @@ Le Verrier kokeili samaa temppua uudelleen.
 
 <!-- S59 -->
 Merkuriuksen rata kiertyi hitaasti,
-vähän nopeammin kuin planeetat pystyivät selittämään.
+hieman nopeammin kuin planeettojen vaikutus selittäisi.
 
 <!-- S60 -->
-Niinpä hän ehdotti vuonna 1859
-toista näkymätöntä planeettaa,
+Niinpä hän oletti vuonna 1859,
+että oli olemassa toinen havaitsematon planeetta,
 Merkuriusta lähempänä Aurinkoa.
 Se sai jopa nimen.
 Vulkanus.
@@ -335,7 +335,7 @@ auringonpimennysten aikana.
 <!-- S62 -->
 Vuonna 1915 Albert Einstein osoitti,
 että hänen uusi painovoimateoriansa
-selitti Merkuriuksen radan ihan itsestään.
+riitti yksinään selittämään Merkuriuksen radan.
 
 <!-- S63 -->
 Vulkanusta ei ollut.
@@ -346,7 +346,7 @@ ja olimme täyttäneet sen planeetalla.
 Sama tähtitieteilijä.
 Sama menetelmä.
 Kerran uusi planeetta.
-Kerran planeetta, jonka piti olla olemassa, koska tarvitsimme sitä.
+Kerran planeetta, jonka olemassaoloa tarvitsimme.
 
 <!-- S65 -->
 Kumpi siis on Planeetta X2?
@@ -360,7 +360,7 @@ muutaman yön välein.
 
 <!-- S67 -->
 Se havaitsee kaukaisia kappaleita,
-paljon himmeämpiä kuin aiemmat kartoitukset pystyivät näkemään.
+paljon himmeämpiä kuin mitä aiemmat kartoitukset havaitsivat.
 
 <!-- S68 -->
 Jos Planeetta X2 on todellinen,
@@ -369,8 +369,8 @@ Rubin saattaa jopa havaita itse planeetan.
 
 <!-- S69 -->
 Tai sitten sormenjälkiä ei löydy,
-ja Planeetta X2 liittyy Vulkanuksen seuraan.
-Kummin päin tahansa opimme jotain.
+ja Planeetta X2:lle käy kuin Vulkanukselle.
+Kävi miten kävi, saamme jotain selville.
 
 <!-- S70 -->
 Sillä oudointa ei ole planeetta.
@@ -383,6 +383,6 @@ vai yksi enemmän.
 Joten tässä sinulle kysymys.
 Jos Rubin etsii 10 vuotta
 eikä löydä mitään,
-sanoisitko Planeetta X2:ta kuolleeksi
-vai vain paremmin piilossa olevaksi?
+olisiko Planeetta X2 sinusta kuopattu
+vai vain paremmin piilossa?
 Kerro kommenteissa.

@@ -25,7 +25,7 @@ en 1952, en Linz, en Austria.
 Desde entonces han llegado los jumbos,
 el microchip, internet.
 Y la mayor parte del acero del mundo
-se sigue fabricando como en 1952.
+se sigue fabricando con el método de 1952.
 
 <!-- S06 -->
 Entonces, ¿por qué no lo hemos sustituido?
@@ -97,7 +97,7 @@ y lo volvía frágil.
 <!-- S18 -->
 Así que, durante los cien años siguientes,
 buena parte del acero del mundo
-salió del lento horno Martin-Siemens.
+salió en su lugar del lento horno Martin-Siemens.
 
 <!-- S19 -->
 Todos conocían la solución:
@@ -114,14 +114,14 @@ licuando el aire.
 <!-- S21 -->
 El segundo problema era el recipiente.
 Inyectado desde abajo,
-el oxígeno puro era tan violento
-que quemaba las toberas
+el oxígeno puro reaccionaba con tal violencia
+que perforaba las toberas
 y el revestimiento.
 
 <!-- S22 -->
 La solución fue soplar desde arriba.
-Con un tubo refrigerado por agua, la lanza,
-con la punta suspendida sobre el metal fundido,
+Con una lanza refrigerada por agua,
+cuya punta queda suspendida sobre el metal fundido,
 sin tocarlo nunca.
 
 <!-- S23 -->
@@ -301,7 +301,7 @@ más difícil es mantenerlo limpio.
 
 <!-- S49 -->
 Hoy, el acero viejo supone alrededor de un tercio
-del metal que entra en el acero nuevo.
+del metal con el que se fabrica el acero nuevo.
 Incluso con mucho más reciclaje,
 el mundo no puede fabricar todo su acero
 solo a partir de acero viejo.
@@ -333,7 +333,7 @@ Y el convertidor está construido
 para trabajar con el alto horno.
 Están uno al lado del otro,
 y el hierro fundido pasa
-directamente de uno a otro.
+directamente del alto horno al convertidor.
 
 <!-- S54 -->
 Así que el convertidor no es realmente
@@ -354,7 +354,7 @@ menos de tres cuartos de tonelada.
 <!-- S56 -->
 No es una comparación del todo justa.
 La chatarra también se hizo con mineral en su día.
-Su carbono se liberó
+Sus emisiones se produjeron
 cuando se fabricó por primera vez.
 
 <!-- S57 -->
@@ -376,7 +376,7 @@ Sin alto horno. Sin convertidor.
 <!-- S59 -->
 Suecia y Alemania
 están construyendo plantas así.
-Pero el hidrógeno requiere cantidades enormes
+Pero producir hidrógeno requiere cantidades enormes
 de electricidad limpia,
 y las primeras grandes plantas se siguen retrasando.
 
@@ -393,8 +393,8 @@ para funcionar durante décadas.
 Lo que nos lleva de vuelta a Linz.
 La ciudad que dio al mundo
 el convertidor de oxígeno
-está instalando un horno de arco eléctrico
-en lugar de uno de sus altos hornos,
+está sustituyendo uno de sus altos hornos
+por un horno de arco eléctrico
 que debe arrancar en 2027.
 
 <!-- S62 -->
@@ -419,8 +419,8 @@ del que su acero viejo puede devolverle.
 
 <!-- S65 -->
 Gran parte del acero
-que hoy sale al mundo
-será la chatarra de la década de 2060 y después.
+que hoy entra en uso
+será chatarra en la década de 2060 o después.
 Hasta que haya suficiente,
 alguien, en algún lugar,
 seguirá soplando oxígeno

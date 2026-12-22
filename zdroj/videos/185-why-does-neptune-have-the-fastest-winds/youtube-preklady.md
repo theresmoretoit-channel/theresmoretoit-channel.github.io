@@ -37,7 +37,7 @@ Miksi Neptunuksella puhaltavat aurinkokunnan nopeimmat tuulet?
 ```
 
 ```
-Neptunus saa noin 900 kertaa vähemmän auringonvaloa kuin Maa, ja sen pilvien yläosissa on kylmempää kuin −200 °C. Silti sen pilvet kiitävät planeetan ympäri jopa 2 000 kilometrin tuntinopeudella: ne ovat nopeimmat tuulet, jotka aurinkokunnassamme on koskaan mitattu. Sää tarvitsee energiaa. Mistä Neptunus sitä saa?
+Neptunus saa noin 900 kertaa vähemmän auringonvaloa kuin Maa, ja sen pilvien yläosissa on kylmempää kuin −200 °C. Silti sen pilvet kiitävät planeetan ympäri jopa 2 000 kilometrin tuntinopeudella. Niitä kuljettavat nopeimmat tuulet, jotka aurinkokunnassamme on koskaan mitattu. Sää tarvitsee energiaa. Mistä Neptunus sitä saa?
 
 Video alkaa vihjeestä, jonka Voyager 2 toi vuonna 1989: Neptunus säteilee yli kaksi kertaa niin paljon energiaa kuin se saa Auringosta. Sitten selvitetään, voiko tuo lämpö todella selittää tuulen: miten tuulta mitataan planeetalla, jolla ei ole maanpintaa, miksi Jupiterilla on paljon enemmän energiaa mutta paljon hitaammat tuulet, mitä Neptunuksen painovoima kertoo siitä, kuinka syvälle tuulet ulottuvat, ja miten Uranuksen uudet mittaukset vuonna 2025 muuttivat arvoitusta.
 
@@ -84,10 +84,10 @@ Les sous-titres sont écrits pour cette vidéo, pas générés automatiquement. 
 Transcription complète, sources et traductions : https://theresmoretoit-channel.github.io/fr/videos/why-does-neptune-have-the-fastest-winds/
 
 CHAPITRES
-00:00 Le vent le plus rapide, la lumière la plus faible
+00:00 Le vent le plus rapide, la lumière solaire la plus faible
 00:41 Un indice de Voyager 2
 01:17 Comment mesurer le vent sans sol ?
-02:46 Le compte n'y est pas
+02:46 Le bilan énergétique ne colle pas
 03:13 Jupiter et Uranus
 03:49 Une meilleure question
 04:04 Comment le vent terrestre perd son énergie
@@ -111,7 +111,7 @@ Mengapa Angin di Neptunus Paling Kencang di Tata Surya?
 ```
 Neptunus menerima sinar matahari sekitar 900 kali lebih sedikit daripada Bumi, dan puncak awannya lebih dingin dari −200 °C. Namun, awan-awannya melesat mengelilingi planet itu dengan kecepatan hingga 2.000 kilometer per jam: angin tercepat yang pernah diukur di Tata Surya kita. Cuaca butuh energi. Lalu, dari mana Neptunus mendapatkannya?
 
-Video ini berawal dari petunjuk yang dikirim Voyager 2 pada tahun 1989: Neptunus memancarkan lebih dari dua kali energi yang diterimanya dari Matahari. Lalu video ini menguji apakah panas itu benar-benar bisa menjelaskan anginnya: bagaimana mengukur angin di planet yang tidak punya permukaan untuk berpijak, mengapa Jupiter punya energi jauh lebih banyak tetapi anginnya jauh lebih lambat, apa yang diungkap gravitasi Neptunus tentang seberapa dalam angin itu menjangkau, dan bagaimana pengukuran baru terhadap Uranus pada tahun 2025 mengubah teka-teki ini.
+Video ini berawal dari petunjuk yang dikirim Voyager 2 pada tahun 1989: Neptunus memancarkan lebih dari dua kali energi yang diterimanya dari Matahari. Lalu video ini menguji apakah panas itu benar-benar bisa menjelaskan anginnya: bagaimana mengukur angin di planet yang tidak punya permukaan untuk berpijak, mengapa Jupiter punya energi jauh lebih banyak tetapi anginnya jauh lebih lambat, apa yang diungkap gravitasi Neptunus tentang seberapa dalam angin itu bertiup, dan bagaimana pengukuran baru terhadap Uranus pada tahun 2025 mengubah teka-teki ini.
 
 Sumber: Pearl & Conrath, The albedo, effective temperature, and energy balance of Neptune, as determined from Voyager data, Journal of Geophysical Research (1991); Limaye & Sromovsky, Winds of Neptune: Voyager observations of cloud motions, Journal of Geophysical Research (1991); Helled, Anderson & Schubert, Uranus and Neptune: Shape and rotation, Icarus (2010); Kaspi et al., Atmospheric confinement of jet streams on Uranus and Neptune, Nature (2013); Li et al., Less absorbed solar energy and more internal heat for Jupiter, Nature Communications (2018); Pearl et al., The albedo, effective temperature, and energy balance of Uranus, as determined from Voyager IRIS data, Icarus (1990); Peixoto & Oort, Physics of Climate (1992); Aurnou, Heimpel & Wicht, Icarus (2007); Irwin et al., Monthly Notices of the Royal Astronomical Society (2025); Wang et al., Geophysical Research Letters (2025).
 
@@ -127,8 +127,8 @@ BAB
 03:13 Jupiter dan Uranus
 03:49 Pertanyaan yang lebih baik
 04:04 Bagaimana angin di Bumi kehilangan energinya
-04:47 Tak ada yang mengerem
-05:03 Seberapa dalam angin itu menjangkau?
+04:47 Tak ada permukaan yang bisa mengerem angin
+05:03 Sampai kedalaman berapa angin bertiup?
 05:34 Rem yang lebih lemah?
 06:16 Penjelasan lain
 06:47 Uranus ternyata lebih hangat
@@ -145,7 +145,7 @@ Perché su Nettuno soffiano i venti più veloci del Sistema solare?
 ```
 
 ```
-Nettuno riceve circa 900 volte meno luce solare della Terra, e la sommità delle sue nubi è più fredda di −200 °C. Eppure le sue nubi sfrecciano intorno al pianeta fino a 2000 km/h: sono i venti più veloci mai misurati nel nostro Sistema solare. Il meteo ha bisogno di energia. E allora Nettuno dove la prende?
+Nettuno riceve circa 900 volte meno luce solare della Terra, e la sommità delle sue nubi è più fredda di −200 °C. Eppure le sue nubi sfrecciano intorno al pianeta fino a 2000 km/h: i venti più veloci mai misurati nel nostro Sistema solare. Il meteo ha bisogno di energia. E allora Nettuno dove la prende?
 
 Il video parte dall'indizio riportato dalla Voyager 2 nel 1989: Nettuno emette più del doppio dell'energia che riceve dal Sole. Poi verifica se quel calore possa davvero spiegare il vento: come si misura il vento su un pianeta senza suolo, perché Giove ha molta più energia e venti molto più lenti, che cosa ci dice la gravità di Nettuno su quanto in profondità arrivino i venti, e come le nuove misure di Urano del 2025 abbiano cambiato l'enigma.
 
@@ -156,10 +156,10 @@ I sottotitoli sono scritti per questo video, non generati automaticamente. Come 
 Trascrizione completa, fonti e traduzioni: https://theresmoretoit-channel.github.io/it/videos/why-does-neptune-have-the-fastest-winds/
 
 CAPITOLI
-00:00 Il vento più veloce, la luce più debole
+00:00 Il vento più veloce, la luce solare più debole
 00:41 Un indizio dalla Voyager 2
 01:17 Come si misura il vento senza suolo?
-02:46 I conti non tornano
+02:46 Il bilancio energetico non torna
 03:13 Giove e Urano
 03:49 Una domanda migliore
 04:04 Come il vento terrestre perde energia
@@ -195,7 +195,7 @@ KAPITEL
 00:00 Der schnellste Wind, das schwächste Sonnenlicht
 00:41 Ein Hinweis von Voyager 2
 01:17 Wie misst man Wind ohne Boden?
-02:46 Die Rechnung geht nicht auf
+02:46 Die Energiebilanz geht nicht auf
 03:13 Jupiter und Uranus
 03:49 Eine bessere Frage
 04:04 Wie der Wind auf der Erde Energie verliert
@@ -228,14 +228,14 @@ Napisy są pisane do tego filmu, nie generowane automatycznie. Jako druga ście�
 Pełna transkrypcja, źródła i tłumaczenia: https://theresmoretoit-channel.github.io/pl/videos/why-does-neptune-have-the-fastest-winds/
 
 ROZDZIAŁY
-00:00 Najszybszy wiatr, najsłabsze światło
+00:00 Najszybszy wiatr, najsłabsze światło słoneczne
 00:41 Wskazówka od Voyagera 2
 01:17 Jak zmierzyć wiatr bez gruntu?
 02:46 Bilans energii się nie zgadza
 03:13 Jowisz i Uran
 03:49 Lepsze pytanie
 04:04 Jak wiatr na Ziemi traci energię
-04:47 Nic go nie hamuje
+04:47 Nie ma o co hamować
 05:03 Jak głęboko sięgają wiatry?
 05:34 Słabsze hamulce?
 06:16 Inne wyjaśnienia
@@ -264,10 +264,10 @@ As legendas foram escritas para este vídeo, não geradas automaticamente. Como 
 Transcrição completa, fontes e traduções: https://theresmoretoit-channel.github.io/pt-br/videos/why-does-neptune-have-the-fastest-winds/
 
 CAPÍTULOS
-00:00 O vento mais rápido, a luz mais fraca
+00:00 O vento mais rápido, a luz solar mais fraca
 00:41 Uma pista da Voyager 2
 01:17 Como medir o vento sem chão?
-02:46 A conta não fecha
+02:46 O balanço energético não fecha
 03:13 Júpiter e Urano
 03:49 Uma pergunta melhor
 04:04 Como o vento da Terra perde energia
@@ -289,7 +289,7 @@ Güneş Sistemi'nin en hızlı rüzgârları neden Neptün'de esiyor?
 ```
 
 ```
-Neptün, Dünya'ya göre yaklaşık 900 kat daha az güneş ışığı alıyor ve bulutlarının tepesi −200 °C'den daha soğuk. Yine de bulutları gezegenin çevresinde saatte 2.000 kilometreye varan hızlarla dönüyor: bunlar Güneş Sistemimizde şimdiye kadar ölçülmüş en hızlı rüzgârlar. Hava olayları enerji ister. Peki Neptün bu enerjiyi nereden alıyor?
+Neptün, Dünya'ya göre yaklaşık 900 kat daha az güneş ışığı alıyor ve bulutlarının tepesi −200 °C'den daha soğuk. Yine de bulutları gezegenin çevresinde saatte 2.000 kilometreye varan hızlarla dönüyor. Bu bulutları Güneş Sistemimizde şimdiye kadar ölçülmüş en hızlı rüzgârlar sürüklüyor. Hava olayları enerji ister. Peki Neptün bu enerjiyi nereden alıyor?
 
 Video, Voyager 2'nin 1989'da getirdiği ipucuyla başlıyor: Neptün, Güneş'ten aldığı enerjinin iki katından fazlasını yayıyor. Ardından bu ısının rüzgârı gerçekten açıklayıp açıklayamayacağını sınıyor: zemini olmayan bir gezegende rüzgâr nasıl ölçülür, Jüpiter neden çok daha fazla enerjiye ama çok daha yavaş rüzgârlara sahip, Neptün'ün kütle çekimi rüzgârların ne kadar derine indiği hakkında ne söylüyor ve 2025'te Uranüs'le ilgili yeni ölçümler bilmeceyi nasıl değiştirdi.
 
@@ -307,7 +307,7 @@ BÖLÜMLER
 03:13 Jüpiter ve Uranüs
 03:49 Daha iyi bir soru
 04:04 Dünya'daki rüzgâr enerjisini nasıl kaybeder?
-04:47 Frenleyecek hiçbir şey yok
+04:47 Sürtünecek bir yüzey yok
 05:03 Rüzgârlar ne kadar derine iniyor?
 05:34 Daha zayıf frenler mi?
 06:16 Başka açıklamalar
@@ -336,7 +336,7 @@ Arşiv görselleri: NASA/JPL ve NASA/JPL-Caltech, kamu malı.
 Повний текст, джерела та переклади: https://theresmoretoit-channel.github.io/uk/videos/why-does-neptune-have-the-fastest-winds/
 
 РОЗДІЛИ
-00:00 Найшвидший вітер, найслабше світло
+00:00 Найшвидший вітер, найслабше сонячне світло
 00:41 Підказка від «Вояджера-2»
 01:17 Як виміряти вітер без ґрунту?
 02:46 Баланс енергії не сходиться
@@ -379,7 +379,7 @@ CHƯƠNG
 03:13 Sao Mộc và Sao Thiên Vương
 03:49 Một câu hỏi hay hơn
 04:04 Gió trên Trái Đất mất năng lượng ra sao
-04:47 Không có gì hãm gió lại
+04:47 Không có bề mặt nào để hãm gió
 05:03 Gió đi sâu đến đâu?
 05:34 Phanh yếu hơn?
 06:16 Những cách giải thích khác
@@ -433,7 +433,7 @@ Archivní snímky: NASA/JPL a NASA/JPL-Caltech, volné dílo (public domain).
 ```
 
 ```
-Neptuno recibe unas 900 veces menos luz solar que la Tierra, y la parte alta de sus nubes está a menos de −200 °C. Aun así, sus nubes giran alrededor del planeta a velocidades de hasta 2000 km/h: son los vientos más rápidos jamás medidos en nuestro sistema solar. Los fenómenos meteorológicos necesitan energía. Entonces, ¿de dónde la saca Neptuno?
+Neptuno recibe unas 900 veces menos luz solar que la Tierra, y la parte alta de sus nubes está a menos de −200 °C. Aun así, sus nubes giran alrededor del planeta a velocidades de hasta 2000 km/h: los vientos más rápidos jamás medidos en nuestro sistema solar. Los fenómenos meteorológicos necesitan energía. Entonces, ¿de dónde la saca Neptuno?
 
 El vídeo empieza con la pista que nos dejó la Voyager 2 en 1989: Neptuno desprende más del doble de la energía que recibe del Sol. Después comprueba si ese calor puede explicar de verdad el viento: cómo se mide el viento en un planeta sin suelo, por qué Júpiter tiene mucha más energía y vientos mucho más lentos, qué nos dice la gravedad de Neptuno sobre la profundidad de los vientos y cómo las nuevas mediciones de Urano de 2025 cambiaron el enigma.
 
@@ -444,10 +444,10 @@ Los subtítulos están escritos para este vídeo, no generados automáticamente.
 Transcripción completa, fuentes y traducciones: https://theresmoretoit-channel.github.io/es/videos/why-does-neptune-have-the-fastest-winds/
 
 CAPÍTULOS
-00:00 El viento más rápido, la luz más débil
+00:00 El viento más rápido, la luz solar más débil
 00:41 Una pista de la Voyager 2
 01:17 ¿Cómo se mide el viento sin suelo?
-02:46 Las cuentas no salen
+02:46 El balance energético no cuadra
 03:13 Júpiter y Urano
 03:49 Una pregunta mejor
 04:04 Cómo pierde energía el viento en la Tierra
@@ -483,7 +483,7 @@ KAPITEL
 00:00 Den snabbaste vinden, det svagaste solljuset
 00:41 En ledtråd från Voyager 2
 01:17 Hur mäter man vind utan mark?
-02:46 Kalkylen går inte ihop
+02:46 Energikalkylen går inte ihop
 03:13 Jupiter och Uranus
 03:49 En bättre fråga
 04:04 Hur jordens vind förlorar sin energi

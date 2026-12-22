@@ -9,7 +9,7 @@ onde você talvez esteja sentado.
 Cerca de 40 dessas toneladas
 saem de um único tipo de recipiente.
 Um caldeirão gigante que se inclina,
-em que um tubo desce lá de cima.
+com um tubo que desce nele lá de cima.
 
 <!-- S03 -->
 Por esse tubo desce oxigênio puro,
@@ -85,19 +85,19 @@ E o jeito de tirar o carbono
 
 <!-- S16 -->
 Em 1856, Henry Bessemer fez isso
-soprando ar através do ferro fundido.
+soprando ar através do ferro líquido.
 Funcionou de forma espetacular.
 Uma fornada levava cerca de 20 minutos.
 
 <!-- S17 -->
-Mas o ar é quase todo nitrogênio,
-e parte dele ia parar no aço,
+Mas o ar é principalmente nitrogênio,
+e parte desse nitrogênio ia parar no aço,
 deixando-o quebradiço.
 
 <!-- S18 -->
 Então, pelos cem anos seguintes,
 boa parte do aço do mundo
-veio do lento forno Siemens-Martin.
+veio, em vez disso, do lento forno Siemens-Martin.
 
 <!-- S19 -->
 Todo mundo sabia a solução:
@@ -114,8 +114,8 @@ liquefazendo o ar.
 <!-- S21 -->
 O segundo problema era o recipiente.
 Soprado por baixo,
-o oxigênio puro era tão violento
-que queimava os bicos
+o oxigênio puro reagia com tanta violência
+que queimava e furava os bicos
 e o revestimento.
 
 <!-- S22 -->
@@ -153,7 +153,7 @@ toneladas de aço do mundo.
 
 <!-- S27 -->
 Agora, veja o que acontece lá dentro.
-O ferro fundido chega do alto-forno,
+O ferro líquido chega do alto-forno,
 incandescente, a bem mais
 de 1.000 graus.
 
@@ -167,7 +167,7 @@ e começa o sopro de oxigênio.
 A maior parte do carbono queima
 e vira monóxido de carbono,
 um gás que sai rugindo do recipiente.
-Usinas modernas o captam como combustível.
+Usinas modernas o captam e o usam como combustível.
 O silício também queima.
 
 <!-- S30 -->
@@ -202,7 +202,7 @@ escorrem para uma panela de aço.
 É um processo lindo.
 Não entra combustível no conversor.
 Mas a maior parte do que entra
-tem de ser ferro fundido,
+tem de ser ferro líquido,
 recém-saído de um alto-forno.
 
 <!-- S35 -->
@@ -247,13 +247,13 @@ em conversores a oxigênio.
 Só a China produz cerca de dois terços
 de todo o aço de conversor da Terra.
 Deixe a China de fora,
-e o jeito de 1952 já é
-minoria: pouco menos da metade.
+e o jeito de 1952 já responde por
+uma minoria: pouco menos da metade.
 
 <!-- S42 -->
 Então “a maior parte do aço do mundo”
-é, em grande medida,
-um fato sobre a China.
+diz respeito, em grande medida,
+à China.
 
 <!-- S43 -->
 Por que a China não muda de uma vez?
@@ -290,8 +290,8 @@ E a sucata tem um segundo problema: o cobre.
 A fiação de carros e máquinas velhos
 vai parar no monte de sucata,
 e depois que o cobre entra no aço,
-a siderurgia comum
-não consegue mais tirá-lo.
+com a siderurgia comum
+não dá mais para tirá-lo.
 
 <!-- S48 -->
 Cobre demais faz o aço rachar
@@ -301,7 +301,7 @@ mais difícil é mantê-lo limpo.
 
 <!-- S49 -->
 Hoje, o aço velho representa cerca de um terço
-do metal que entra no aço novo.
+do metal usado para fazer aço novo.
 Mesmo com muito mais reciclagem,
 o mundo não consegue fazer todo o seu aço
 só com aço velho.
@@ -325,15 +325,15 @@ e sai como dióxido de carbono.
 É daí que vem a maior parte
 das emissões do setor:
 de transformar minério em ferro.
-Não no conversor.
-No forno antes dele.
+Não do conversor.
+Do forno que vem antes dele.
 
 <!-- S53 -->
 E o conversor é feito
 para trabalhar com o alto-forno.
 Eles ficam lado a lado,
-e o ferro fundido vai
-direto de um para o outro.
+e o ferro líquido vai
+direto do alto-forno para o conversor.
 
 <!-- S54 -->
 Então o conversor não é bem
@@ -345,7 +345,7 @@ sozinha.
 
 <!-- S55 -->
 Pelos números do próprio setor,
-a rota do alto-forno libera
+a produção via alto-forno libera
 mais de 2 toneladas de dióxido de carbono
 para cada tonelada de aço.
 Derreter sucata com eletricidade:
@@ -354,7 +354,7 @@ menos de três quartos de tonelada.
 <!-- S56 -->
 Não é bem uma comparação justa.
 A sucata também já foi feita de minério.
-O carbono dela foi liberado
+As emissões dela já ocorreram
 quando ela foi produzida pela primeira vez.
 
 <!-- S57 -->
@@ -376,15 +376,15 @@ Sem alto-forno. Sem conversor.
 <!-- S59 -->
 A Suécia e a Alemanha
 estão construindo usinas assim.
-Mas o hidrogênio exige quantidades enormes
+Mas produzir hidrogênio exige quantidades enormes
 de eletricidade limpa,
 e as primeiras grandes usinas vivem sendo adiadas.
 
 <!-- S60 -->
-Porque substituir a rota do alto-forno
+Porque substituir a produção via alto-forno
 significa substituir muito mais
 do que uma máquina.
-As coquerias, a produção de gusa,
+As coquerias, as usinas de ferro-gusa,
 todo o sistema em volta.
 E as siderúrgicas são construídas
 para funcionar por décadas.
@@ -424,7 +424,7 @@ será a sucata da década de 2060 em diante.
 Até que haja sucata suficiente,
 alguém, em algum lugar,
 vai continuar soprando oxigênio
-em ferro fundido.
+em ferro líquido.
 
 <!-- S66 -->
 Então aqui vai uma pergunta para você.

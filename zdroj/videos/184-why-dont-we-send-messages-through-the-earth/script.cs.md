@@ -48,7 +48,7 @@ vzdálený asi kilometr.
 Puls neutrin znamenal jedničku.
 Žádný puls znamenal nulu.
 A zpráva, kterou tak vyťukali,
-bylo jediné slovo.
+měla jediné slovo.
 
 <!-- S10 -->
 Neutrino.
@@ -86,14 +86,14 @@ Nemají elektrický náboj,
 takže je žádný magnet nikam nepostrčí.
 
 <!-- S17 -->
-Řídí se proto jejich rodiče.
+Řídíš proto místo nich jejich rodiče.
 Protony se vystřelí do terčíku
 a vyletí z něj částice zvané piony.
 Ty náboj mají.
 
 <!-- S18 -->
-Magnety piony soustředí do proudu.
-Za okamžik se rozpadnou
+Magnety soustředí piony do proudu.
+Za okamžik se piony rozpadnou
 a neutrina, která po nich zůstanou,
 letí dál stejným směrem.
 
@@ -137,7 +137,7 @@ Každá stanice vysílá vlastní nosnou vlnu
 a zpráva se na ní veze
 jako drobné změny její síly nebo frekvence.
 Tvoje rádio se naladí na jednu vlnu
-a všechny ostatní přeslechne.
+a všechny ostatní ignoruje.
 
 <!-- S23d -->
 U svazku neutrin není na co se naladit.
@@ -155,9 +155,9 @@ a detektory je měří jen zhruba.
 
 <!-- S23f -->
 Zpráva se tedy musí vézt na pulsech,
-jako když lampa bliká Morseovku.
+jako když lampa bliká morseovkou.
 Fermilab svazek zapínal a vypínal.
-Pozdější návrhy místo toho využívají čas,
+Pozdější návrhy místo toho pracují s načasováním,
 přesný okamžik, kdy který puls vyletí.
 
 <!-- S23g -->
@@ -165,11 +165,11 @@ A adresa?
 Svazek letí jen tam, kam ho namíříš,
 spíš jako baterka než rozhlasový stožár.
 Jenže po tisících kilometrů
-se rozšíří na pár kilometrů do šířky.
+je už pár kilometrů široký.
 
 <!-- S23h -->
-Kdokoli s detektorem uvnitř té skvrny
-by mohl poslouchat.
+Kdokoli s detektorem v té oblasti
+by ji mohl odposlechnout.
 Adresa by tedy musela cestovat
 uvnitř samotné zprávy,
 tak jako na Wi-Fi.
@@ -216,7 +216,7 @@ A v tom je ta past.
 Totéž, díky čemu neutrina
 proletí planetou,
 způsobuje, že se skoro nedají zachytit.
-Jedno bez druhého mít nejde.
+Jedno bez druhého nejde.
 
 <!-- S31 -->
 Co by se tedy muselo změnit?
@@ -233,14 +233,14 @@ aby se takhle dalo mluvit s ponorkou.
 
 <!-- S33 -->
 Spojit se s ponorkou je těžké.
-Mořská voda rádio pohltí.
+Mořská voda rádiové vlny pohltí.
 Jediné vlny, které dosáhnou k hluboko ponořené ponorce,
 přenesou zhruba jeden bit za minutu.
 
 <!-- S34 -->
 Huberovým vysílačem by byl
 prstenec kroužících mionů,
-daleko silnější než jakýkoli dosavadní,
+který by daleko předčil všechny dosavadní,
 s příkonem kolem 65 megawattů.
 
 <!-- S35 -->
@@ -316,7 +316,7 @@ A neutrina s nízkou energií,
 která umíme vyrábět ve velkém,
 pocházejí z reaktorů
 nebo z částic, které se zastaví, než se rozpadnou.
-Obojí je rozstřikuje do všech směrů.
+Obojí je chrlí do všech směrů.
 
 <!-- S47 -->
 Svazek, kterým se dá mířit,
@@ -338,7 +338,7 @@ jedna ze základních sil přírody.
 
 <!-- S50 -->
 Žádný materiál slabou interakci nezmění.
-Žádný chladnější senzor nedonutí neutrino
+Ani sebechladnější senzor nedonutí neutrino
 reagovat na povel.
 Každý detektor, který dokážeme postavit,
 čeká na tutéž vzácnou událost.
@@ -364,14 +364,14 @@ jakými jsme začali.
 Jiní uvažovali,
 jestli se takhle nedorozumívají mimozemšťané.
 Jeden návrh počítal s jednou přesnou energií,
-zhruba dvoumilionkrát vyšší,
+zhruba dva milionykrát vyšší,
 než mají neutrina ze svazku Fermilabu.
 
 <!-- S54b -->
 Při té energii se děje něco zvláštního.
 Když jeden druh, elektronové antineutrino,
 narazí do elektronu,
-mají ti dva právě dost energie
+mají ty dvě částice právě dost energie
 na vytvoření bosonu W,
 částice, která přenáší slabou interakci.
 
@@ -394,7 +394,7 @@ V roce 2016 IceCube, detektor
 zabudovaný do krychlového kilometru
 antarktického ledu,
 jedno zachytil
-téměř přesně s touhle energií.
+s téměř přesně touhle energií.
 
 <!-- S56 -->
 Podle všeho, co víme,

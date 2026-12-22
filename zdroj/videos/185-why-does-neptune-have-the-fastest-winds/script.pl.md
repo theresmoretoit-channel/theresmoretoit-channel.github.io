@@ -6,7 +6,7 @@ niż światło słoneczne na Ziemi.
 
 <!-- S02 -->
 Na szczycie jego chmur
-temperatura spada poniżej
+temperatura jest poniżej
 minus dwustu stopni Celsjusza.
 Zimny, ciemny, odległy świat.
 
@@ -17,7 +17,7 @@ z prędkością do dwóch tysięcy kilometrów na godzinę.
 
 <!-- S04 -->
 To najszybszy wiatr, jaki kiedykolwiek zmierzono
-na jakiejkolwiek planecie Układu Słonecznego.
+na planetach Układu Słonecznego.
 Ponad cztery razy szybszy
 niż prąd strumieniowy na Ziemi.
 
@@ -101,7 +101,7 @@ naukowcy odkryli coś dziwnego.
 <!-- S19 -->
 Wzdłuż równika chmury
 nie poruszają się zgodnie z obrotem planety.
-Dryfują do tyłu,
+Pędzą w przeciwną stronę,
 z prędkością setek metrów na sekundę.
 
 <!-- S20 -->
@@ -112,7 +112,7 @@ po Wielkiej Ciemnej Plamie nie było śladu.
 
 <!-- S21 -->
 Atmosfera Neptuna porusza się więc bardzo szybko
-i zmienia się w ciągu kilku lat.
+i w ciągu kilku lat wszystko się tam zmienia.
 A teraz wróćmy do energii.
 
 <!-- S22 -->
@@ -147,7 +147,7 @@ z prędkością do mniej więcej sześciuset pięćdziesięciu
 kilometrów na godzinę.
 
 <!-- S28 -->
-Uran, najbliższy bliźniak Neptuna,
+Uran, prawie bliźniak Neptuna,
 jest inny.
 Przez dziesięciolecia pomiary sugerowały,
 że nie ma prawie żadnego wewnętrznego ciepła.
@@ -183,7 +183,7 @@ a powietrze się przemieszcza, żeby to wyrównać.
 Ale to niezbyt wydajny silnik.
 Światło słoneczne najpierw tworzy
 różnice temperatur
-i tylko około jednego procenta
+i tylko około jednego procentu
 jego energii zamienia się w ruch powietrza.
 
 <!-- S36 -->
@@ -206,8 +206,8 @@ Neptun nie ma stałej powierzchni.
 Żadnych gór, żadnego wybrzeża, żadnych lasów.
 
 <!-- S40 -->
-Pod chmurami po prostu im głębiej,
-tym gaz jest gorętszy i gęstszy,
+Pod chmurami gaz po prostu
+z głębokością robi się gorętszy i gęstszy,
 aż przechodzi w głęboką warstwę gęstego płynu.
 
 <!-- S41 -->
@@ -221,8 +221,8 @@ pola grawitacyjnego Neptuna.
 
 <!-- S43 -->
 Gdyby wiatry sięgały głęboko w planetę,
-przenosiłyby dość masy,
-żeby zmienić jej grawitację w sposób, który byśmy zauważyli.
+przemieszczałyby dość masy,
+żeby zauważalnie zmienić jej grawitację.
 
 <!-- S44 -->
 Takiej zmiany nie widać.
@@ -275,19 +275,19 @@ I są też inne pomysły.
 
 <!-- S53 -->
 W niektórych modelach komputerowych
-ciepło z głębi wnętrza sprawia, że gaz się unosi,
+ciepło z głębi planety sprawia, że gaz się unosi,
 a obrót planety zamienia ten ruch
 w szerokie pasy wiatru.
 Ale żeby te modele działały, potrzebują
 o wiele więcej ciepła, niż oddaje Neptun.
 
 <!-- S54 -->
-Inni naukowcy wskazują na wodę
-i inne gazy, które skraplają się w chmury
+Inni naukowcy wskazują na parę wodną
+i inne gazy, które skraplając się, tworzą chmury
 i uwalniają ciepło wysoko w atmosferze.
 
 <!-- S55 -->
-Nawet wskazówka z Uranem się zmieniła.
+Nawet wskazówka dotycząca Urana się zmieniła.
 W 2025 roku dwa zespoły badaczy odkryły,
 że on jednak oddaje trochę własnego ciepła.
 W sumie oddaje mniej więcej

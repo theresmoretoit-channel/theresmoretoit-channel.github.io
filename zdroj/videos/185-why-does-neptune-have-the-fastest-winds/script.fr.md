@@ -6,8 +6,8 @@ que celle qui arrive sur Terre.
 
 <!-- S02 -->
 Au sommet de ses nuages,
-la température descend
-sous les moins deux cents degrés Celsius.
+la température est
+inférieure à moins deux cents degrés Celsius.
 Un monde froid, sombre et lointain.
 
 <!-- S03 -->
@@ -74,7 +74,7 @@ Les scientifiques l'ont appelée
 la Grande Tache sombre.
 
 <!-- S15 -->
-En la suivant, elle et des nuages plus petits,
+En suivant cette tempête et des nuages plus petits,
 d'une image à l'autre,
 ils ont pu calculer la vitesse du vent.
 
@@ -95,7 +95,7 @@ Selon cette horloge, un jour sur Neptune dure
 un peu plus de seize heures.
 Tous les scientifiques ne se fient pas à cette horloge,
 et un jour plus long voudrait dire des vents plus lents.
-Mais en prenant ce jour de seize heures,
+Mais en partant d'un jour de seize heures,
 les scientifiques ont trouvé quelque chose d'étrange.
 
 <!-- S19 -->
@@ -107,12 +107,12 @@ Ils dérivent en sens inverse,
 <!-- S20 -->
 Et la météo ne tient pas en place.
 Quand le télescope spatial Hubble
-a regardé de nouveau en 1994,
-la Grande Tache sombre avait disparu.
+a de nouveau observé Neptune en 1994,
+la Grande Tache sombre était introuvable.
 
 <!-- S21 -->
 L'atmosphère de Neptune bouge donc très vite,
-et elle change en quelques années.
+et tout y change en quelques années.
 Revenons maintenant à l'énergie.
 
 <!-- S22 -->
@@ -216,19 +216,19 @@ ne semblent pas descendre très profond.
 
 <!-- S42 -->
 En 2013, une équipe de scientifiques
-a étudié de minuscules détails
-de la gravité de Neptune.
+a étudié de fins détails
+du champ de gravité de Neptune.
 
 <!-- S43 -->
-Si les vents plongeaient loin dans la planète,
+Si les vents descendaient profondément dans la planète,
 ils entraîneraient assez de masse
-pour modifier sa gravité de façon visible.
+pour modifier sa gravité de façon mesurable.
 
 <!-- S44 -->
 Or on ne voit aucun changement de ce genre.
 Les vents semblent limités
 à une fine couche extérieure,
-pas plus d'environ mille kilomètres d'épaisseur.
+pas plus d'un millier de kilomètres d'épaisseur.
 
 <!-- S45 -->
 C'est moins de cinq pour cent
@@ -239,14 +239,14 @@ autour d'une planète énorme.
 <!-- S46 -->
 Il y a peut-être un autre facteur.
 Sur Terre, le Soleil brasse l'air
-en rafales et en tourbillons,
+et crée des rafales et des tourbillons,
 et cette turbulence peut aider à dissiper
 l'énergie de l'air en mouvement.
 
 <!-- S47 -->
 Si loin, sur Neptune, il y a bien moins de lumière
 pour brasser l'air ainsi.
-Certains scientifiques pensent
+Certains scientifiques soupçonnent
 que ça affaiblit aussi les freins.
 
 <!-- S48 -->
@@ -282,7 +282,7 @@ Mais pour fonctionner, ces modèles ont besoin
 de bien plus de chaleur que Neptune n'en dégage.
 
 <!-- S54 -->
-D'autres scientifiques évoquent le rôle de l'eau
+D'autres scientifiques évoquent la vapeur d'eau
 et d'autres gaz qui se condensent en nuages,
 en libérant de la chaleur haut dans l'atmosphère.
 
@@ -297,7 +297,7 @@ qu'elle n'en absorbe du Soleil.
 <!-- S56 -->
 Cet excédent reste bien plus petit
 que celui de Neptune.
-Le mystère se réduit donc un peu.
+Le mystère s'amenuise donc un peu.
 Il ne disparaît pas pour autant.
 
 <!-- S57 -->

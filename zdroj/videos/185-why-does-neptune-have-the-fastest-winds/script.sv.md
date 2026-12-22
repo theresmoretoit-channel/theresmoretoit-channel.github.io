@@ -23,7 +23,7 @@ Mer än fyra gånger snabbare
 
 <!-- S05 -->
 Väder behöver energi.
-På jorden kommer nästan all energi
+På jorden kommer nästan all den energin
 från solen.
 Så var får Neptunus sin ifrån?
 
@@ -95,13 +95,13 @@ Enligt den klockan är ett dygn på Neptunus
 lite drygt sexton timmar långt.
 Alla forskare litar inte på den klockan,
 och ett längre dygn skulle betyda långsammare vindar.
-Men med sextontimmarsdygnet
-hittade forskarna något märkligt.
+Men när forskarna räknade med sextontimmarsdygnet
+hittade de något märkligt.
 
 <!-- S19 -->
 Längs ekvatorn följer molnen
 inte med i planetens rotation.
-De driver baklänges,
+De rör sig åt motsatt håll,
 med hundratals meter i sekunden.
 
 <!-- S20 -->
@@ -112,7 +112,7 @@ syntes Stora mörka fläcken inte längre till.
 
 <!-- S21 -->
 Det går alltså fort i Neptunus atmosfär,
-och den förändras inom några få år.
+och där förändras allt inom några få år.
 Nu går vi tillbaka till energin.
 
 <!-- S22 -->
@@ -137,7 +137,7 @@ mer än fyra gånger snabbare
 
 <!-- S26 -->
 De andra jätteplaneterna
-passar inte heller in i värmeförklaringen.
+går inte heller att förklara med värmen.
 
 <!-- S27 -->
 Jupiter avger ungefär tjugo gånger
@@ -184,11 +184,11 @@ Men det är ingen särskilt effektiv maskin.
 Solljuset skapar först
 skillnader i temperatur,
 och bara ungefär en procent
-av dess energi blir till slut luft i rörelse.
+av dess energi blir till slut rörelse i luften.
 
 <!-- S36 -->
 Och vinden förlorar hela tiden den energin.
-Den gnids mot berg,
+Den skaver mot berg,
 skogar, städer och vågor.
 
 <!-- S37 -->
@@ -217,12 +217,12 @@ verkar inte nå särskilt djupt.
 <!-- S42 -->
 År 2013 undersökte ett forskarlag
 små detaljer
-i Neptunus gravitation.
+i Neptunus gravitationsfält.
 
 <!-- S43 -->
 Om vindarna gick djupt ner i planeten
 skulle de flytta så mycket massa
-att gravitationen ändrades på ett sätt vi kunde se.
+att gravitationen skulle ändras märkbart.
 
 <!-- S44 -->
 Men någon sådan förändring syns inte.
@@ -275,14 +275,14 @@ Och det finns andra idéer.
 
 <!-- S53 -->
 I vissa datormodeller
-får värme från djupt därinne gasen att stiga,
+får värme från planetens inre gasen att stiga,
 och planetens rotation gör om den rörelsen
 till breda vindband.
 Men för att fungera behöver de modellerna
 mycket mer värme än Neptunus avger.
 
 <!-- S54 -->
-Andra forskare pekar på vatten
+Andra forskare pekar på vattenånga
 och andra gaser som kondenserar till moln
 och frigör värme högt uppe i atmosfären.
 

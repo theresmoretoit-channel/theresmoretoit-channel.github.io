@@ -6,7 +6,7 @@ so với ánh nắng trên Trái Đất.
 
 <!-- S02 -->
 Ở trên đỉnh các tầng mây của nó,
-nhiệt độ xuống dưới
+nhiệt độ ở mức dưới
 âm hai trăm độ C.
 Một thế giới lạnh lẽo, mờ tối và xa xôi.
 
@@ -95,20 +95,20 @@ Theo chiếc đồng hồ đó, một ngày trên Sao Hải Vương
 dài hơn mười sáu giờ một chút.
 Không phải nhà khoa học nào cũng tin chiếc đồng hồ đó,
 và một ngày dài hơn sẽ đồng nghĩa với gió chậm hơn.
-Nhưng khi dùng ngày dài mười sáu giờ,
+Nhưng khi tính một ngày là mười sáu giờ,
 các nhà khoa học phát hiện ra một điều lạ.
 
 <!-- S19 -->
 Dọc theo xích đạo, mây
 không di chuyển theo chiều tự quay của hành tinh.
-Chúng trôi ngược lại,
+Chúng lại chuyển động ngược chiều,
 với tốc độ hàng trăm mét mỗi giây.
 
 <!-- S20 -->
 Và thời tiết ở đó cũng luôn thay đổi.
 Khi Kính viễn vọng Không gian Hubble
 quan sát lại vào năm 1994,
-Vết Tối Lớn đã biến mất không dấu vết.
+thì không còn thấy Vết Tối Lớn đâu nữa.
 
 <!-- S21 -->
 Vậy khí quyển Sao Hải Vương chuyển động nhanh,
@@ -137,7 +137,7 @@ những dòng khí xiết nhanh nhất trên Trái Đất.
 
 <!-- S26 -->
 Các hành tinh khổng lồ khác
-cũng không khớp với lời giải thích về nhiệt.
+cũng không khớp với cách giải thích bằng nhiệt.
 
 <!-- S27 -->
 Sao Mộc tỏa ra năng lượng gấp khoảng hai mươi lần
@@ -149,7 +149,7 @@ kilômét mỗi giờ.
 <!-- S28 -->
 Sao Thiên Vương, hành tinh giống Sao Hải Vương nhất,
 thì lại khác.
-Suốt nhiều thập kỷ, các phép đo cho thấy
+Suốt nhiều thập kỷ, các phép đo gợi ý rằng
 nó gần như không có chút nhiệt nội tại nào.
 
 <!-- S29 -->
@@ -161,7 +161,7 @@ Và một hành tinh không cần có nhiều nhiệt bên trong
 để có những luồng gió rất mạnh.
 
 <!-- S31 -->
-Vậy nhiệt bên trong không thể là toàn bộ câu trả lời.
+Vậy riêng nhiệt bên trong không thể giải thích hết.
 Có lẽ ta đã đặt sai câu hỏi.
 
 <!-- S32 -->
@@ -192,13 +192,13 @@ Nó cọ xát với núi non,
 rừng cây, thành phố và sóng biển.
 
 <!-- S37 -->
-Phần lớn năng lượng đó bị mất
+Một phần lớn năng lượng đó bị mất
 ở gần mặt đất,
 nơi không khí chuyển động gặp bề mặt.
 
 <!-- S38 -->
-Gió trên Trái Đất được đẩy mạnh,
-và bị phanh mạnh.
+Trên Trái Đất, gió vừa được thúc rất mạnh,
+vừa bị phanh rất mạnh.
 Liên tục.
 
 <!-- S39 -->
@@ -225,7 +225,7 @@ chúng sẽ mang theo đủ khối lượng
 để làm thay đổi lực hấp dẫn của nó tới mức ta nhận ra.
 
 <!-- S44 -->
-Không có thay đổi nào như vậy.
+Không thấy thay đổi nào như vậy.
 Gió có vẻ chỉ giới hạn
 trong một lớp ngoài mỏng,
 sâu không quá khoảng một nghìn kilômét.
@@ -239,20 +239,20 @@ bao quanh một hành tinh khổng lồ.
 <!-- S46 -->
 Có thể còn một yếu tố nữa.
 Trên Trái Đất, ánh nắng khuấy động không khí
-thành những cơn gió giật và xoáy,
+tạo thành những cơn gió giật và những xoáy khí,
 và sự nhiễu loạn đó có thể giúp tiêu tán
 năng lượng của không khí chuyển động.
 
 <!-- S47 -->
 Ở tận Sao Hải Vương, ánh nắng yếu hơn nhiều,
 nên cũng ít khuấy động không khí hơn.
-Một số nhà khoa học cho rằng
+Một số nhà khoa học ngờ rằng
 điều đó cũng khiến phanh yếu hơn.
 
 <!-- S48 -->
 Gộp tất cả lại, đây là manh mối tốt nhất của ta.
 Sao Hải Vương có thể không có động cơ mạnh hơn.
-Mà có thể nó có phanh yếu hơn.
+Mà có thể phanh của nó yếu hơn.
 
 <!-- S49 -->
 Gió không cần một động cơ mạnh
@@ -266,7 +266,7 @@ với năng lượng mà nó có.
 
 <!-- S51 -->
 Nhưng đó mới là một manh mối,
-chưa phải vụ án đã được phá.
+chứ ta chưa phá xong vụ án.
 
 <!-- S52 -->
 Chưa ai đo trực tiếp
@@ -296,8 +296,8 @@ so với lượng nó hấp thụ từ Mặt Trời.
 
 <!-- S56 -->
 Phần dư đó vẫn nhỏ hơn rất nhiều
-so với của Sao Hải Vương.
-Vậy là bí ẩn đã vơi đi một chút.
+so với phần dư của Sao Hải Vương.
+Vậy là bí ẩn đã được giải đáp phần nào.
 Nhưng nó không biến mất.
 
 <!-- S57 -->
@@ -316,7 +316,7 @@ mà là bộ phanh yếu hơn.
 <!-- S59 -->
 Vậy đây là một câu hỏi dành cho bạn.
 Nếu khí quyển Trái Đất
-có ít cách hơn hẳn để mất năng lượng thì sao?
+có ít cách tiêu hao năng lượng hơn hẳn thì sao?
 Bạn nghĩ thời tiết của chúng ta
 sẽ khác đi đến mức nào?
 Hãy chia sẻ ý kiến của bạn ở phần bình luận nhé.

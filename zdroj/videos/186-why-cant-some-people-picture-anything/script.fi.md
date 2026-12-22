@@ -23,8 +23,8 @@ Muut todella näkivät ne lampaat.
 
 <!-- S05 -->
 Ilmiöllä on nyt nimi: afantasia.
-Jossain 1 ihmisen sadasta
-ja 1 ihmisen 25:stä välillä
+Arviolta 1 ihmisellä sadasta
+tai jopa 1:llä 25:stä
 on päässään vain heikko kuva tai ei kuvaa lainkaan.
 
 <!-- S06 -->
@@ -64,24 +64,24 @@ niin ne laajenevat.
 Se on automaattinen reaktio.
 Niinpä vuonna 2022 tutkijaryhmä Sydneyssä
 käytti sitä testinä,
-jota ei voi huijata puhumalla.
+josta ei pääse läpi pelkällä puheella.
 
 <!-- S12 -->
 Osallistujat katsoivat tyhjää näyttöä
 ja kuvittelivat kirkkaita tai tummia muotoja.
 Useimmilla heistä
-pupillit seurasivat kuvaa.
+pupillien koko muuttui kuvan mukaan.
 
 <!-- S13 -->
 Ja mitä eloisammalta kuva tuntui,
-sitä enemmän pupillit liikkuivat.
+sitä enemmän pupillien koko muuttui.
 Kyse ei ole kahdesta ryhmästä.
 Kyse on asteikosta.
 
 <!-- S14 -->
 Ääripäässä ovat ihmiset,
 joiden mielikuvat ovat lähes yhtä eloisia
-kuin todellinen näkeminen.
+kuin se, mitä he oikeasti näkevät.
 Sitä kutsutaan hyperfantasiaksi,
 ja se voi olla yleisempää
 kuin se, ettei kuvia ole lainkaan.
@@ -89,20 +89,20 @@ kuin se, ettei kuvia ole lainkaan.
 <!-- S15 -->
 Toisessa päässä,
 ihmisillä, joilla on afantasia,
-kirkkaalla tai tummalla ei ollut juuri eroa.
+ei ollut juuri väliä, oliko kuva kirkas vai tumma.
 Heidän pupillinsa tuskin muuttuivat.
 
 <!-- S16 -->
 Heidän silmänsä toimivat hyvin.
-Näytä heille oikeaa valoa,
-niin pupillit pienenivät kuten kenellä tahansa.
-Anna heille vaikeampi tehtävä,
-niin pupillit laajenivat ponnistelusta.
+Kun heille näytettiin oikeaa valoa,
+pupillit pienenivät kuten kenellä tahansa.
+Kun heille annettiin vaikeampi tehtävä,
+pupillit laajenivat ponnistelusta.
 
 <!-- S17 -->
 He siis yrittivät.
-Reaktio kuviteltuun valoon
-jäi lähes tulematta.
+Valoon, jota he kuvittelivat,
+pupillit tuskin reagoivat.
 Nyt ”en näe mitään”
 oli jättänyt mitattavan jäljen
 muualle kuin sanoihin.
@@ -117,13 +117,13 @@ temppua molemmilla silmillä.
 Näytä yhdelle silmälle vihreitä raitoja
 ja toiselle punaisia,
 eivätkä aivot pysty yhdistämään niitä.
-Ne vaihtelevat kahden välillä.
+Näkymä vaihtelee kahden kuvan välillä.
 
 <!-- S20 -->
 Jos kuvittelet ensin vihreät raidat,
 näet todennäköisemmin vihreää,
 kun vaihtelu alkaa.
-Kuviteltu kuva
+Kuva, jonka kuvittelet,
 antaa todelliselle etumatkaa.
 
 <!-- S21 -->
@@ -136,11 +136,11 @@ että jotain puuttui.
 Mutta aivot eivät olleet hiljaa.
 
 <!-- S23 -->
-Vuonna 2025 tutkijat kuvasivat aivoja
-afantasiaa kokevilta, kun nämä yrittivät
+Vuonna 2025 tutkijat kuvasivat
+afantasiaa kokevien aivoja, kun nämä yrittivät
 kuvitella yksinkertaisia kuvioita.
-He tutkivat aivojen ensimmäistä aluetta,
-joka käsittelee sitä, mitä näemme.
+He tutkivat aivoaluetta, joka ensimmäisenä
+käsittelee sitä, mitä näemme.
 
 <!-- S24 -->
 Siellä tapahtui jotain.
@@ -156,9 +156,9 @@ Afantasiaa kokevilla
 jäljet olivat erilaiset.
 
 <!-- S26 -->
-Aivot käsittelivät jotenkin
-ajatusta tuosta kuviosta.
-Mutta eivät tavalla, josta syntyy kuva.
+Aivot tekivät jotain
+tuon kuvion ajatuksen kanssa.
+Mutta eivät sitä, mistä syntyy kuva.
 Mitä se jokin on,
 sitä ei vielä tiedä kukaan.
 
@@ -185,15 +185,15 @@ pystyvät silti asioihin,
 joiden luulisi vaativan sitä.
 
 <!-- S30 -->
-Mies, josta nykyaikainen tutkimus alkoi,
-tutkimuksissa nimeltään MX,
-menetti mielikuvansa yhtäkkiä yli 60-vuotiaana,
+Mies, josta nykyaikainen tutkimus alkoi
+ja joka tunnetaan tutkimuksissa nimellä MX,
+menetti yli 60-vuotiaana äkkiä kyvyn nähdä mielikuvia,
 sydämeen tehdyn toimenpiteen jälkeen.
 
 <!-- S31 -->
 Hän pystyi silti ratkaisemaan tehtäviä,
 joiden piti vaatia mielikuvia,
-kuten päättämään, olivatko kaksi kuutiokappaletta
+kuten päättämään, olivatko kaksi kuutiorakennelmaa
 sama esine, vain käännettynä.
 
 <!-- S31b -->
@@ -238,26 +238,26 @@ Mutta muistaminen tuntuu enemmän
 faktojen tietämiseltä kuin uudelleen elämiseltä.
 
 <!-- S37 -->
-Kyselyjen mukaan heidän muistoissaan
-on vähemmän yksityiskohtia
-ja heikompi tunne siitä, että on paikalla.
+Kyselyt viittaavat siihen, että he muistavat
+vähemmän yksityiskohtia
+ja tuntevat heikommin olevansa paikalla.
 Sama koskee tulevaisuuden kuvittelua.
 
 <!-- S38 -->
-Sama aukko näkyy pelossa.
+Sama ero näkyy pelossa.
 Eräässä kokeessa ihmiset istuivat pimeässä huoneessa
 lukemassa pelottavia tarinoita,
 ja ihoon kiinnitetyt anturit
 seurasivat kehon reaktiota.
 
 <!-- S39 -->
-Useimmilla lukijoilla reaktio kasvoi
+Useimmilla lukijoilla reaktio voimistui
 heidän lukiessaan.
 Afantasiaa kokevilla
 se tuskin muuttui.
 
 <!-- S40 -->
-Mutta kun heille näytettiin pelottavia kuvia,
+Mutta kun heille näytettiin pelottavia valokuvia,
 heidän kehonsa reagoivat
 kuten kaikkien muidenkin.
 Puuttumaan näytti jäävän se kuva,
@@ -266,13 +266,13 @@ voivat luoda mieleen.
 
 <!-- S41 -->
 Mitä kuvittelu siis oikeastaan on?
-Ajattelemme sen usein valkokankaana
-pään sisällä,
+Ajattelemme sitä usein
+pään sisäisenä valkokankaana,
 jolle heijastetaan kuva.
 
 <!-- S42 -->
 Afantasia viittaa siihen, että se on jotain muuta.
-Aivot voivat pitää mielessä omenan:
+Aivot voivat pitää omenan muistissa:
 sen värin, sen muodon,
 missä se on pöydällä,
 ja käyttää kaikkea sitä ajatteluun,

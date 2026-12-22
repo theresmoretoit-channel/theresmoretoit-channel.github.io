@@ -46,9 +46,9 @@ Algo en su interior sigue caliente.
 
 <!-- S10 -->
 Probablemente, la mayor parte de ese calor
-es un resto del nacimiento del planeta,
+procede del nacimiento del planeta,
 hace cuatro mil quinientos millones de años,
-que desde entonces se escapa poco a poco.
+y desde entonces se escapa poco a poco.
 
 <!-- S11 -->
 Así que ahí está la respuesta.
@@ -74,7 +74,7 @@ Los científicos la llamaron
 la Gran Mancha Oscura.
 
 <!-- S15 -->
-Siguiéndola a ella y a nubes más pequeñas
+Siguiendo la mancha y otras nubes más pequeñas
 de una imagen a la siguiente,
 pudieron calcular la velocidad del viento.
 
@@ -95,20 +95,20 @@ Según ese reloj, un día en Neptuno dura
 poco más de dieciséis horas.
 No todos los científicos se fían de ese reloj,
 y un día más largo implicaría vientos más lentos.
-Pero, con el día de dieciséis horas,
+Pero, al calcular con el día de dieciséis horas,
 los científicos encontraron algo extraño.
 
 <!-- S19 -->
 A lo largo del ecuador, las nubes
 no se mueven con la rotación del planeta.
-Se desplazan hacia atrás,
+Se desplazan en sentido contrario,
 a cientos de metros por segundo.
 
 <!-- S20 -->
 Y el tiempo allí no se está quieto.
 Cuando el telescopio espacial Hubble
 volvió a mirar en 1994,
-la Gran Mancha Oscura había desaparecido.
+la Gran Mancha Oscura no se veía por ninguna parte.
 
 <!-- S21 -->
 Así que la atmósfera de Neptuno se mueve deprisa,
@@ -161,7 +161,7 @@ Y un planeta no necesita mucho calor
 propio para tener vientos muy fuertes.
 
 <!-- S31 -->
-Así que el calor interno no puede ser toda la respuesta.
+Así que el calor interno, por sí solo, no lo explica.
 Quizá nos estábamos haciendo la pregunta equivocada.
 
 <!-- S32 -->
@@ -184,7 +184,7 @@ Pero no es un motor muy eficiente.
 La luz solar primero crea
 diferencias de temperatura,
 y solo alrededor del uno por ciento
-de su energía acaba convertida en aire en movimiento.
+de su energía acaba convertida en movimiento del aire.
 
 <!-- S36 -->
 Y el viento no para de perder esa energía.
@@ -282,7 +282,7 @@ Pero, para funcionar, esos modelos necesitan
 mucho más calor del que desprende Neptuno.
 
 <!-- S54 -->
-Otros científicos señalan al agua
+Otros científicos señalan al vapor de agua
 y a otros gases que se condensan en nubes
 y liberan calor en lo alto de la atmósfera.
 

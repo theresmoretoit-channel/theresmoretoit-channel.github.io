@@ -48,7 +48,7 @@ Qualcosa al suo interno è ancora caldo.
 Gran parte di quel calore è probabilmente
 un residuo della nascita del pianeta,
 quattro miliardi e mezzo di anni fa,
-che da allora fuoriesce lentamente.
+e da allora fuoriesce lentamente.
 
 <!-- S11 -->
 Ecco quindi la risposta.
@@ -74,7 +74,7 @@ Gli scienziati l'hanno chiamata
 la Grande Macchia Scura.
 
 <!-- S15 -->
-Seguendo lei e altre nubi più piccole
+Seguendo la macchia e altre nubi più piccole
 da un'immagine all'altra,
 sono riusciti a ricavare la velocità del vento.
 
@@ -95,13 +95,13 @@ Secondo quell'orologio, un giorno su Nettuno dura
 poco più di sedici ore.
 Non tutti gli scienziati si fidano di quell'orologio,
 e un giorno più lungo vorrebbe dire venti più lenti.
-Ma usando il giorno di sedici ore,
+Ma facendo i calcoli con il giorno di sedici ore,
 gli scienziati hanno trovato qualcosa di strano.
 
 <!-- S19 -->
 Lungo l'equatore, le nubi
-non si muovono insieme alla rotazione del pianeta.
-Vanno all'indietro,
+non seguono la rotazione del pianeta.
+Vanno in senso contrario,
 a centinaia di metri al secondo.
 
 <!-- S20 -->
@@ -111,8 +111,8 @@ Quando il telescopio spaziale Hubble
 della Grande Macchia Scura non c'era più traccia.
 
 <!-- S21 -->
-Quindi l'atmosfera di Nettuno è veloce,
-e cambia nel giro di pochi anni.
+Quindi l'atmosfera di Nettuno si muove veloce,
+e tutto cambia nel giro di pochi anni.
 Ora torniamo all'energia.
 
 <!-- S22 -->
@@ -137,7 +137,7 @@ delle correnti a getto più veloci della Terra.
 
 <!-- S26 -->
 Anche gli altri pianeti giganti
-non quadrano con la spiegazione del calore.
+non quadrano con la spiegazione basata sul calore.
 
 <!-- S27 -->
 Giove emette circa venti volte
@@ -158,10 +158,10 @@ Eppure i suoi venti sono più veloci di quelli di Giove.
 <!-- S30 -->
 Quindi più energia non vuol dire vento più veloce.
 E a un pianeta non serve molto calore
-proprio per avere venti molto forti.
+interno per avere venti molto forti.
 
 <!-- S31 -->
-Quindi il calore interno non può essere tutta la risposta.
+Quindi il calore interno, da solo, non basta a spiegarlo.
 Forse ci stavamo facendo la domanda sbagliata.
 
 <!-- S32 -->
@@ -184,7 +184,7 @@ Ma non è una macchina molto efficiente.
 La luce solare prima crea
 differenze di temperatura,
 e solo circa l'uno per cento
-della sua energia diventa aria in movimento.
+della sua energia serve a mettere in movimento l'aria.
 
 <!-- S36 -->
 E il vento continua a perdere quell'energia.
@@ -216,13 +216,13 @@ non sembrano scendere molto in profondità.
 
 <!-- S42 -->
 Nel 2013, un gruppo di scienziati
-ha esaminato dettagli minuscoli
-della gravità di Nettuno.
+ha esaminato piccoli dettagli
+del campo gravitazionale di Nettuno.
 
 <!-- S43 -->
 Se i venti scendessero in profondità nel pianeta,
 trasporterebbero abbastanza massa
-da cambiarne la gravità in un modo che vedremmo.
+da cambiarne la gravità in modo misurabile.
 
 <!-- S44 -->
 Ma un cambiamento del genere non si vede.
@@ -256,7 +256,7 @@ Forse ha freni più deboli.
 
 <!-- S49 -->
 A un vento non serve un motore potente
-se perde pochissima della sua energia.
+se perde solo una minima parte della sua energia.
 
 <!-- S50 -->
 Pochissima energia non vuol dire
@@ -282,7 +282,7 @@ Ma per funzionare, quei modelli hanno bisogno
 di molto più calore di quanto ne emetta Nettuno.
 
 <!-- S54 -->
-Altri scienziati puntano sull'acqua
+Altri scienziati puntano sul vapore acqueo
 e su altri gas che si condensano in nubi,
 liberando calore in alto nell'atmosfera.
 
@@ -291,7 +291,7 @@ Anche l'indizio su Urano è cambiato.
 Nel 2025, due gruppi di ricerca hanno scoperto
 che un po' di calore proprio lo emette eccome.
 In totale, emette circa
-dal dodici al quindici per cento di energia in più
+il dodici-quindici per cento di energia in più
 di quanta ne assorba dal Sole.
 
 <!-- S56 -->

@@ -10,7 +10,7 @@ và màu sắc.
 
 <!-- S03 -->
 Có những người hoàn toàn không thấy gì.
-Không phải một quả táo mờ. Không phải một quả táo tối.
+Không phải một quả táo mờ. Không phải một quả táo tối màu.
 Không gì cả.
 
 <!-- S04 -->
@@ -24,24 +24,24 @@ Người khác thật sự nhìn thấy những con cừu.
 <!-- S05 -->
 Giờ hiện tượng này đã có tên: aphantasia.
 Khoảng từ 1 trên 100 người
-đến 1 trên 25
-có rất ít hoặc không có hình ảnh nào trong đầu.
+đến 1 trên 25 người
+có hình ảnh rất mờ hoặc không có gì trong đầu.
 
 <!-- S06 -->
 Năm 1880, Francis Galton yêu cầu
 100 người đàn ông hình dung
 chiếc bàn nơi họ đã ăn sáng vào sáng hôm đó.
-Một số người nói hình ảnh sáng rõ
-như thật.
+Một số người nói hình ảnh sáng
+y như thật.
 
 <!-- S07 -->
 Những người khác nói họ không thấy gì cả...
 vậy mà, như Galton nhận thấy,
 họ vẫn mô tả được những gì mình đã thấy
-với chi tiết sống động.
+sống động đến từng chi tiết.
 
 <!-- S08 -->
-Vậy ai mới đúng về chính tâm trí của mình?
+Vậy ai mới mô tả đúng tâm trí của chính mình?
 Suốt một thời gian dài, bằng chứng duy nhất
 là những gì người ta nói.
 Rồi các nhà nghiên cứu tìm ra cách
@@ -64,24 +64,24 @@ và chúng giãn ra.
 Đó là một phản ứng tự động.
 Vì vậy năm 2022, một nhóm ở Sydney
 đã dùng nó làm một bài kiểm tra
-mà lời nói không thể qua mặt.
+mà bạn không thể vượt qua chỉ bằng lời nói.
 
 <!-- S12 -->
 Người tham gia nhìn vào một màn hình trơn
 và hình dung những hình sáng hoặc tối.
-Ở hầu hết họ,
-đồng tử đi theo hình ảnh.
+Ở phần lớn trong số họ,
+đồng tử co giãn theo hình ảnh.
 
 <!-- S13 -->
-Và hình ảnh càng có cảm giác sống động,
+Và họ càng thấy hình ảnh sống động,
 đồng tử càng thay đổi nhiều.
-Đây không phải hai nhóm.
-Đây là một thang đo.
+Không phải hai nhóm riêng biệt.
+Mà là một dải liên tục.
 
 <!-- S14 -->
-Ở tận cùng một đầu là những người
+Ở một đầu của dải này là những người
 có hình ảnh trong đầu sống động gần như
-việc nhìn thật.
+tận mắt nhìn thấy.
 Đó gọi là hyperphantasia,
 và có thể nó còn phổ biến hơn
 việc hoàn toàn không có hình ảnh.
@@ -94,23 +94,23 @@ sáng hay tối gần như không tạo ra khác biệt.
 
 <!-- S16 -->
 Mắt họ vẫn hoạt động bình thường.
-Cho họ thấy ánh sáng thật,
-đồng tử co lại như mọi người khác.
-Giao cho họ một nhiệm vụ khó hơn,
+Khi được cho xem ánh sáng thật,
+đồng tử họ co lại như mọi người khác.
+Khi được giao nhiệm vụ khó hơn,
 đồng tử giãn ra vì phải cố gắng.
 
 <!-- S17 -->
 Vậy là họ có cố gắng.
-Phản ứng với ánh sáng tưởng tượng
-gần như không xuất hiện.
+Còn với ánh sáng họ tưởng tượng,
+đồng tử gần như không phản ứng.
 Giờ đây câu "tôi không thấy gì"
 đã để lại một dấu vết đo được
-ở một nơi khác ngoài lời nói.
+ở đâu đó bên ngoài lời nói.
 
 <!-- S18 -->
 Đó không phải là bài kiểm tra duy nhất.
 Vài năm trước đó,
-một thí nghiệm khác đã thử
+trong một thí nghiệm khác, các nhà nghiên cứu đã thử
 một mẹo với cả hai mắt.
 
 <!-- S19 -->
@@ -123,21 +123,21 @@ Nó chuyển qua lại giữa hai hình.
 Nếu bạn hình dung sọc xanh lá trước,
 bạn sẽ dễ thấy màu xanh lá hơn
 khi sự chuyển đổi bắt đầu.
-Hình ảnh tưởng tượng
-giúp hình ảnh thật xuất phát trước.
+Hình ảnh bạn hình dung
+giúp hình ảnh thật có lợi thế ngay từ đầu.
 
 <!-- S21 -->
 Với những người mắc aphantasia,
 lợi thế đó gần như bằng không.
 
 <!-- S22 -->
-Các bài kiểm tra mắt cho thấy
+Các bài kiểm tra mắt gợi ý rằng
 có điều gì đó còn thiếu.
 Nhưng bộ não không im lặng.
 
 <!-- S23 -->
 Năm 2025, các nhà nghiên cứu chụp não những người
-mắc aphantasia trong khi họ cố gắng
+mắc aphantasia đang cố gắng
 hình dung những hoa văn đơn giản.
 Họ quan sát vùng đầu tiên của não
 xử lý những gì ta nhìn thấy.
@@ -148,17 +148,17 @@ Có điều gì đó đang diễn ra ở đó.
 họ đang cố hình dung hoa văn nào.
 
 <!-- S25 -->
-Nhưng nó không giống như đang nhìn.
+Nhưng hoạt động ấy không giống như khi nhìn thật.
 Ở những người khác,
 việc hình dung một hoa văn và việc nhìn nó
-để lại những dấu vết giống nhau ở vùng đó.
+để lại những dấu vết tương tự nhau ở vùng đó.
 Ở những người mắc aphantasia,
 các dấu vết lại khác nhau.
 
 <!-- S26 -->
 Bộ não đang làm gì đó
 với ý niệm về hoa văn ấy.
-Chỉ không phải điều tạo thành hình ảnh.
+Chỉ có điều, nó không tạo thành hình ảnh.
 "Điều gì đó" ấy là gì,
 đến nay vẫn chưa ai biết.
 
@@ -167,14 +167,14 @@ Một nghiên cứu khác xem xét
 các kết nối trong não.
 Các vùng thị giác vẫn sáng lên
 gần giống như ở bất kỳ ai khác.
-Điều yếu hơn là sự liên kết của chúng
+Nhưng các vùng này lại liên kết yếu hơn
 với những phần của não
 điều khiển sự chú ý.
 
 <!-- S28 -->
 Vậy là não có thể hoạt động
 ở những vùng xử lý hình ảnh,
-mà vẫn không tạo ra hình ảnh có ý thức nào.
+mà vẫn không tạo ra hình ảnh nào ta ý thức được.
 Hoạt động không giống
 một hình ảnh mà bạn có thể nhìn thấy.
 
@@ -193,7 +193,7 @@ sau một thủ thuật tim.
 <!-- S31 -->
 Ông vẫn giải được những câu đố
 được cho là cần đến khả năng đó,
-như xác định hai hình ghép từ khối
+chẳng hạn như xác định xem hai hình ghép từ các khối
 có phải là cùng một vật đã xoay hay không.
 
 <!-- S31b -->
@@ -205,7 +205,7 @@ nhưng vẫn trả lời đúng.
 
 <!-- S32 -->
 Ed Catmull, đồng sáng lập Pixar,
-đã điều hành hàng chục năm một hãng phim
+đã dành hàng chục năm điều hành một hãng phim
 được xây dựng trên trí tưởng tượng.
 Năm 2019, ông kể rằng
 khi cố hình dung một quả cầu,
@@ -234,17 +234,17 @@ Với hầu hết mọi người, hai điều đó đi cùng nhau.
 Với nhiều người mắc aphantasia,
 chúng dường như tách rời.
 Họ biết điều gì đã xảy ra trong đời mình.
-Nhưng nhớ lại với họ giống
-biết các sự kiện hơn là sống lại những gì đã trải qua.
+Nhưng với họ, việc nhớ lại giống
+biết các dữ kiện hơn là sống lại những gì đã trải qua.
 
 <!-- S37 -->
-Các khảo sát cho thấy ký ức của họ
+Các khảo sát gợi ý rằng ký ức của họ
 có ít chi tiết hơn
-và ít cảm giác đang ở đó hơn.
+và họ ít có cảm giác như đang ở đó hơn.
 Điều tương tự cũng đúng khi hình dung tương lai.
 
 <!-- S38 -->
-Khoảng trống ấy cũng xuất hiện với nỗi sợ.
+Sự khác biệt ấy cũng xuất hiện với nỗi sợ.
 Trong một thí nghiệm, mọi người ngồi trong phòng tối
 đọc những câu chuyện đáng sợ,
 trong khi cảm biến trên da
@@ -266,12 +266,12 @@ có thể tạo ra trong đầu bạn.
 
 <!-- S41 -->
 Vậy rốt cuộc tưởng tượng là gì?
-Ta thường nghĩ nó như một màn chiếu
+Ta thường coi nó như một màn chiếu
 bên trong đầu bạn,
 với một hình ảnh được chiếu lên đó.
 
 <!-- S42 -->
-Aphantasia cho thấy đó là một thứ khác.
+Aphantasia gợi ý rằng đó là một thứ khác.
 Bộ não có thể lưu giữ một quả táo:
 màu sắc, hình dạng của nó,
 vị trí của nó trên bàn,
@@ -284,7 +284,7 @@ Với những ai nhìn thấy được,
 hình ảnh ấy là thật.
 Nhưng có lẽ hình ảnh chỉ là màn hình hiển thị,
 không phải cỗ máy
-giúp suy nghĩ trở nên khả thi.
+giúp ta có thể suy nghĩ.
 
 <!-- S44 -->
 Và có lẽ đó là phần kỳ lạ nhất.
@@ -300,6 +300,6 @@ nghe ra sự khác biệt.
 Nếu một điều lớn như vậy có thể ẩn mình
 trong những cuộc trò chuyện bình thường,
 mình có một câu hỏi cho bạn.
-Còn điều gì khác mà ta có thể trải nghiệm khác nhau
-mà không bao giờ nhận ra?
+Còn điều gì khác ta có thể trải nghiệm khác nhau
+mà không hề nhận ra?
 Hãy cho mình biết trong phần bình luận.

@@ -46,8 +46,8 @@ iki katından fazlasını yayıyor.
 
 <!-- S10 -->
 Bu ısının çoğu muhtemelen
-gezegenin doğumundan kalma,
-dört buçuk milyar yıl öncesinden,
+gezegenin doğumundan, yani
+dört buçuk milyar yıl öncesinden kalma
 ve o zamandan beri yavaş yavaş dışarı sızıyor.
 
 <!-- S11 -->
@@ -101,7 +101,7 @@ bilim insanları tuhaf bir şey keşfetti.
 <!-- S19 -->
 Ekvator boyunca bulutlar
 gezegenin dönüşüyle birlikte hareket etmiyor.
-Geriye doğru sürükleniyorlar,
+Dönüşün tersine akıyorlar,
 hem de saniyede yüzlerce metre hızla.
 
 <!-- S20 -->
@@ -121,13 +121,13 @@ Emdiği zayıf güneş ışığı,
 artı içeriden gelen tüm ısı.
 
 <!-- S23 -->
-Gezegenin metrekaresi başına
-bu, bir vattan bile az ediyor.
+Gezegenin her metrekaresine
+bir vattan bile az düşüyor.
 
 <!-- S24 -->
 Dünya ise her metrekarede
 yaklaşık iki yüz kırk vat
-enerji emer.
+güç emer.
 Yüzlerce kat daha fazla.
 
 <!-- S25 -->
@@ -150,7 +150,7 @@ kilometreye kadar ulaşır.
 Neptün'ün neredeyse ikizi olan Uranüs'te
 durum farklı.
 On yıllar boyunca ölçümler,
-gezegenin neredeyse hiç iç ısısı olmadığını gösteriyordu.
+gezegenin neredeyse hiç iç ısısı olmadığını düşündürüyordu.
 
 <!-- S29 -->
 Yine de rüzgârları Jüpiter'inkilerden daha hızlı.
@@ -161,7 +161,7 @@ Bir gezegenin çok güçlü rüzgârları olması için
 kendi içinde çok fazla ısıya ihtiyacı yok.
 
 <!-- S31 -->
-Yani iç ısı, cevabın tamamı olamaz.
+Yani tek başına iç ısı bunu açıklayamaz.
 Belki de yanlış soruyu soruyorduk.
 
 <!-- S32 -->
@@ -192,9 +192,9 @@ Dağlara, ormanlara,
 şehirlere ve dalgalara sürtünür.
 
 <!-- S37 -->
-Bu enerjinin büyük kısmı
-yerin yakınında kaybolur,
-hareket eden havanın yüzeye değdiği yerde.
+Bu enerjinin büyük bir kısmı
+yere yakın kesimlerde,
+hareket eden havanın yüzeye değdiği yerde kaybolur.
 
 <!-- S38 -->
 Dünya'da rüzgâr güçlü biçimde hızlandırılır
@@ -244,7 +244,7 @@ bu türbülans da hareket eden havanın
 enerjisini sönümlemeye yardımcı olabilir.
 
 <!-- S47 -->
-Uzaktaki Neptün'de bu karıştırmayı yapacak
+Uzaktaki Neptün'de havayı böyle karıştıracak
 çok daha az güneş ışığı var.
 Bazı bilim insanları
 bunun frenleri de zayıflattığından şüpheleniyor.
@@ -282,14 +282,14 @@ Ama bu modellerin işe yaraması için
 Neptün'ün yaydığından çok daha fazla ısı gerekir.
 
 <!-- S54 -->
-Başka bilim insanları ise suya
-ve bulut hâlinde yoğuşan diğer gazlara işaret ediyor;
-bunlar atmosferin yükseklerinde ısı açığa çıkarır.
+Başka bilim insanları ise su buharının
+ve diğer gazların bulut hâlinde yoğuşmasına işaret ediyor;
+bu da atmosferin yükseklerinde ısı açığa çıkarır.
 
 <!-- S55 -->
 Uranüs'le ilgili ipucu bile değişti.
 2025'te iki araştırma ekibi,
-onun da kendine ait biraz ısı yaydığını buldu.
+onun da aslında bir miktar iç ısı yaydığını buldu.
 Toplamda, Güneş'ten emdiği enerjiden
 yaklaşık yüzde on iki ila on beş
 daha fazla enerji yayıyor.
@@ -297,7 +297,7 @@ daha fazla enerji yayıyor.
 <!-- S56 -->
 Bu fazlalık yine de
 Neptün'ünkinden çok daha küçük.
-Yani bilmece biraz küçülüyor.
+Yani gizem biraz azalıyor.
 Ama ortadan kalkmıyor.
 
 <!-- S57 -->
@@ -315,8 +315,8 @@ daha zayıf frenler olabilir.
 
 <!-- S59 -->
 O zaman sana bir sorum var.
-Dünya'nın atmosferinin enerjisini kaybetmek için
-çok daha az yolu olsaydı ne olurdu?
+Dünya atmosferinin enerji kaybedebileceği
+yollar çok daha az olsaydı ne olurdu?
 Sence hava durumu bizde
 ne kadar farklı olurdu?
 Yorumlarda bana yaz.

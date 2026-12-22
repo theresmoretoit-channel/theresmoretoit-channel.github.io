@@ -29,9 +29,9 @@ ja tähän ote loppuu, kesken sanan.
 
 <!-- S06 -->
 Myönnettäköön, ettei ensimmäinenkään malli
-ei ollut kummoinen.
+ollut kummoinen.
 Se on pikkuruinen,
-ja se meni kirkkojen kanssa pieleen
+ja se kirjoitti kirkoista väärin
 heti alusta asti.
 
 <!-- S07 -->
@@ -56,7 +56,7 @@ harvinaiset asiat.
 Tilastotieteilijät kutsuvat harvinaisia arvoja
 jakauman reunoilla
 ”hänniksi”.
-Kaikkien noiden jänisten kanssa
+Kaikkien noiden jänisten jälkeen
 se on sattumaa.
 Mutta osuvaa sattumaa.
 
@@ -64,8 +64,8 @@ Mutta osuvaa sattumaa.
 Jotta näkisimme, miten nopeasti se tapahtuu,
 teimme yksinkertaisen simulaation
 samasta mekanismista.
-Emme artikkelin koetta.
-Vain sen taustalla olevan idean.
+Kyse ei ole artikkelin kokeesta.
+Vain sen taustalla olevasta ideasta.
 
 <!-- S12 -->
 Ota 10 000 sanaa.
@@ -88,7 +88,7 @@ Jokainen kadonnut sana
 oli harvinainen.
 
 <!-- S15 -->
-Ja siksi tätä ei huomaisi kukaan.
+Ja miksi tätä ei huomaisi kukaan?
 Tavallisessa tekstissä kadonneet sanat
 ovat yhteensä vain noin 2 prosenttia
 kaikista käytetyistä sanoista.
@@ -114,9 +114,9 @@ Useimmat arvot ovat keskellä,
 ja reunoja kohti niitä on yhä vähemmän.
 
 <!-- S19 -->
-Poimi siitä 100 pistettä.
+Poimi siitä satunnaisesti 100 pistettä.
 Laske, millainen käyrä pisteisiin sopii.
-Poimi 100 uutta pistettä
+Poimi satunnaisesti 100 uutta pistettä
 siitä käyrästä.
 Ja uudestaan.
 
@@ -168,16 +168,16 @@ Toinen tuonne.
 
 <!-- S27 -->
 Keskiarvo pysyy vakaana,
-koska kourallinen ajoja
-levenee valtavasti,
+koska muutamassa ajossa
+käyrät levenevät valtavasti,
 ja ne tasapainottavat
 kaikki ne, jotka kutistuvat.
 
 <!-- S28 -->
 Kun 1 000 sukupolvea oli kulunut,
-96 ajoa 100:sta
-oli kutistunut alle kymmenesosaan
-alkuperäisestä varianssistaan.
+96 ajossa 100:sta
+varianssi oli kutistunut alle kymmenesosaan
+alkuperäisestä.
 
 <!-- S29 -->
 Tälle yksinkertaiselle mallille
@@ -185,7 +185,7 @@ tutkijat ovat todistaneet,
 mihin se päättyy.
 Todennäköisyydellä yksi
 varianssi menee nollaan.
-Jokaisesta ajosta tulee yksi kapea piikki.
+Jokaisessa ajossa käyrästä tulee yksi kapea piikki.
 Vain joka kerta eri piikki.
 
 <!-- S30 -->
@@ -217,7 +217,7 @@ Ja verkko täyttyy
 tekoälyn kirjoittamasta tekstistä.
 
 <!-- S35 -->
-Eräs analyysi otti 55 000
+Eräässä analyysissa tutkittiin 55 000
 englanninkielistä artikkelia
 yhdestä noista julkisista verkkoarkistoista.
 Vuonna 2025 noin puolet kaikista uusista artikkeleista
@@ -233,13 +233,13 @@ joten suhtaudu tarkkaan lukuun varauksella.
 
 <!-- S37 -->
 Olet ehkä kuullut suuremman luvun.
-Jopa 90 prosenttia kaikesta verkossa
+Jopa 90 prosenttia kaikesta verkon sisällöstä
 voisi olla tekoälyn tuottamaa vuoteen 2026 mennessä.
 
 <!-- S38 -->
 Se oli peräisin vuoden 2022 raportista,
 jonka julkaisi Europol, EU:n poliisivirasto.
-Sen lähteenä oli alaviite,
+Luvun lähteenä oli alaviite,
 joka viittasi kirjaan.
 
 <!-- S39 -->
@@ -264,8 +264,8 @@ Täydellinen romahdus yhdeksi piikiksi
 osoitettiin yksinkertaisemmilla matemaattisilla malleilla.
 
 <!-- S42 -->
-Mallin romahdus on siis todellinen
-mekanismina.
+Mallin romahduksen mekanismi
+on siis todellinen.
 Tapahtuuko se
 tekoälylle, jota käytät tänään,
 on yhä avoin kysymys.
@@ -286,7 +286,7 @@ oli muiden tekoälymallien kirjoittamaa.
 <!-- S45 -->
 Tarkoituksella.
 Ja se toimi.
-Heidän testeissään ylimääräiset koulutuskierrokset
+Microsoftin testeissä ylimääräiset koulutuskierrokset
 tekoälyn kirjoittamalla tekstillä
 toimivat paremmin kuin tuoreen tekstin lisääminen
 verkosta.
@@ -307,7 +307,7 @@ kuin se, jota koulutettiin.
 Se suodatettiin ja tarkistettiin.
 Se pohjautui ihmisten tuottamaan aineistoon.
 Ja ihmisten data
-ei koskaan poistunut seoksesta.
+pysyi koko ajan mukana.
 
 <!-- S49 -->
 Vertaa sitä Nature-artikkelin
@@ -328,7 +328,7 @@ toisti silmukan yhdellä muutoksella.
 Sen sijaan, että he olisivat korvanneet vanhan datan
 uudella,
 he säilyttivät kaiken
-ja lisäsivät aina vain.
+ja lisäsivät aina vain uutta.
 
 <!-- S52 -->
 Kun data korvattiin,
@@ -341,15 +341,15 @@ virhe ei voinut edes kaksinkertaistua.
 
 <!-- S53 -->
 Pieni simulaatiomme päätyy samaan.
-Säilytä vain 10 tuoretta arvoa
-jokaisessa sadassa,
-eikä käyrä ole vieläkään romahtanut
+Kun vain 10 arvoa
+jokaisesta sadasta on tuoreita,
+käyrä ei ole vieläkään romahtanut
 1 000 sukupolven jälkeen.
 
 <!-- S54 -->
-Siitä, kuinka paljon tekoälyn kirjoittamaa dataa on turvallista,
+Siitä, kuinka paljon tekoälydataa voi turvallisesti käyttää,
 kiistellään yhä.
-Jotkut tutkijat sanovat, että suurin osa voi olla,
+Joidenkin tutkijoiden mukaan se voi olla jopa suurin osa,
 jos se suodatetaan.
 Eräs teoreettinen artikkeli väittää,
 että joissain tilanteissa
@@ -369,9 +369,9 @@ joilla on merkitystä marginalisoiduille ryhmille.
 <!-- S57 -->
 Tekoälyn kirjoittama teksti ei katoa
 itsestään.
-Jos ihmisten osuuden on määrä säilyä,
-jonkun täytyy säilyttää se
-ja pitää kirjaa siitä, mistä se on peräisin.
+Jos ihmisten tekstien on määrä säilyä,
+jonkun täytyy säilyttää ne
+ja pitää kirjaa siitä, mistä ne ovat peräisin.
 
 <!-- S58 -->
 Jos siis tekoäly voi oppia

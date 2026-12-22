@@ -5,7 +5,7 @@ un câble internet vient de se rompre.
 
 <!-- S02 -->
 À terre, des ingénieurs envoient une impulsion de lumière
-dans le verre et chronomètrent son écho.
+dans le verre et mesurent le temps de retour de son écho.
 Très vite, ils peuvent dire à quelle distance
 le long du câble se trouve la rupture,
 avec une précision remarquable.
@@ -50,7 +50,7 @@ Dans les grands fonds, les ruptures sont plus rares.
 Quand elles arrivent,
 c'est plus souvent la nature :
 séismes et glissements de terrain sous-marins.
-Et ce sont les plus difficiles à réparer.
+Et ce sont les ruptures les plus difficiles à réparer.
 
 <!-- S09 -->
 Alors suivons une réparation en grande profondeur,
@@ -62,7 +62,7 @@ Une infime partie est renvoyée
 par chaque point le long du verre.
 Là où le verre est cassé,
 l'écho change.
-Chronomètre-le, et tu obtiens une distance.
+Mesure son temps de retour, et tu obtiens une distance.
 
 <!-- S11 -->
 Mais c'est une distance le long du câble.
@@ -136,13 +136,13 @@ Juste assez pour épouser
 les collines et les vallées.
 
 <!-- S23 -->
-Pour soulever un seul de ses points
+Pour remonter le câble en un seul point
 de cinq kilomètres,
 le câble des deux côtés
 devrait remonter aussi,
 décollé du fond
 sur des kilomètres dans chaque direction.
-Cette longueur en trop n'existe tout simplement pas.
+Il n'y a tout simplement pas assez de câble en réserve.
 
 <!-- S24 -->
 Tire quand même,
@@ -216,8 +216,8 @@ un nouveau morceau de câble.
 
 <!-- S35 -->
 Et ici, une jonction, ce n'est pas une prise.
-Chaque fibre du câble
-est soudée à la fibre correspondante,
+Les fibres du câble
+sont soudées chacune à sa correspondante,
 une par une.
 
 <!-- S36 -->
@@ -235,14 +235,14 @@ avec un arc électrique.
 
 <!-- S38 -->
 Chaque soudure est vérifiée,
-puis enroulée dans une boîte de jonction métallique.
+puis la fibre est enroulée dans une boîte de jonction en métal.
 Ensuite, le reste du câble
 est reconstruit autour :
 le cuivre qui transporte le courant,
 l'acier, l'isolant.
 
 <!-- S39 -->
-Une jonction peut prendre
+Réaliser une jonction peut prendre
 de douze à vingt-quatre heures.
 Pendant tout ce temps,
 le navire doit garder sa position,
@@ -257,7 +257,7 @@ en retournant vers la bouée,
 où attend la première extrémité.
 
 <!-- S41 -->
-Il remonte cette extrémité à bord
+Le navire remonte cette extrémité à bord
 et fait la dernière jonction,
 avec cette fois deux câbles
 qui pendent en même temps par-dessus la proue.
@@ -278,8 +278,8 @@ puis redescendre.
 Par cinq kilomètres de fond,
 une réparation peut ajouter
 plus de douze kilomètres de câble.
-Pour réparer une rupture
-qui fait peut-être quelques mètres.
+Pour réparer une zone endommagée
+qui ne fait peut-être que quelques mètres.
 
 <!-- S45 -->
 Ce câble en trop ne peut pas être jeté
@@ -297,7 +297,7 @@ est plus long que le jour où il a été posé.
 <!-- S47 -->
 Enfin, tout le système est testé
 d'une côte à l'autre,
-et le trafic revient.
+et le trafic reprend.
 
 <!-- S48 -->
 Appareiller, chercher, couper,
@@ -340,11 +340,11 @@ et ont achevé la pose jusqu'à Terre-Neuve.
 
 <!-- S54 -->
 Traîne un crochet sur le fond de la mer.
-Sens la tension dans la corde.
+Sens quand la corde se tend.
 Remonte l'extrémité.
 Raccorde du câble neuf.
 Repose le tout au fond.
-C'est toujours la recette.
+C'est toujours la même recette.
 
 <!-- S55 -->
 Ce qui a changé, c'est la jonction :
@@ -354,7 +354,7 @@ grâce aux satellites et aux propulseurs.
 
 <!-- S56 -->
 Le reste n'a pas changé,
-parce que le problème non plus.
+parce que le problème est toujours le même.
 Un câble de deux centimètres de large,
 à des kilomètres de profondeur,
 sur un fond que personne ne peut voir.

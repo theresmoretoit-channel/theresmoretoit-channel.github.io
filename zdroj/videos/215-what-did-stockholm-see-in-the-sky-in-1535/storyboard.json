@@ -1,0 +1,707 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S01.png",
+      "note": "První obrazovka = myšlenka: víc sluncí na jednom nebi. Jen nebe z obrazu přes celý rám, bez popisku: že je to malba, řekne až S03. Volné dílo. Tentýž soubor je zdroj výřezu art/nebe.jpg pro všechny scény „obraz“.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Vädersolstavlan 1535.jpg",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0,
+            0,
+            1,
+            0.383
+          ],
+          "vignette": false
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S02.png",
+      "note": "Kruhy se kreslí přesně po malbě, ne vedle. Žádné číslo u sluncí: prameny se v počtu rozcházejí (5, 6, „šest nebo osm“).",
+      "diagram_generator": "obraz",
+      "diagram": "Týž výřez nebe jako S01 přes celý rám. Přes malované kruhy se postupně přetáhnou světlé čáry, na „extra suns“ zazáří dvě vedlejší slunce.",
+      "anim": "animace"
+    },
+    {
+      "id": "S03",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S03.png",
+      "note": "Odhalení: to, na co jsme se dívali, je malba. Škrtat text čarou, ne křížkem.",
+      "diagram_generator": "obraz",
+      "diagram": "Vpravo celý obraz na výšku (nebe i město). Vlevo pod sebou CAMERA a INSTRUMENT, oba škrtnuté, pak A PAINTING rozsvícené.",
+      "anim": "animace"
+    },
+    {
+      "id": "S04",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S04.png",
+      "note": "Otázka videa. Osa bez dalších letopočtů, 1636 se nesmí prozradit před S42.",
+      "diagram_generator": "obraz",
+      "diagram": "Časová osa: vlevo schéma nebe (UDÁLOST, ne dochovaný obraz, ten je z roku 1636) a 1535, vpravo TODAY, mezi nimi ALMOST 500 YEARS a otazník.",
+      "pause": 1.4
+    },
+    {
+      "id": "S05",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S05.png",
+      "note": "Kruh 22° má od téhle scény do konce AZUROVOU, parhelický kruh KORÁLOVOU, vedlejší slunce ambrovou, oblouk v zenitu ZELENOU.",
+      "diagram_generator": "obloha",
+      "diagram": "Slunce a kolem něj kruh (azurový), od středu ke kruhu čárkovaný poloměr s otazníkem.",
+      "pause": 0.6
+    },
+    {
+      "id": "S06",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S06.png",
+      "note": "Palec je NA Slunci, malíček směrem ke kruhu, který je ještě těsně za ním (průsvitně). Pomůcka, ne měření: ABOUT.",
+      "diagram_generator": "obloha",
+      "diagram": "Natažená ruka s roztaženými prsty (silueta kreslená kódem), palec na Slunci; mezi palcem a malíčkem oblouk ABOUT 20°.",
+      "anim": "animace"
+    },
+    {
+      "id": "S07",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S07.png",
+      "note": "Čtyři kruhy musí mít bitově stejný poloměr (assert), to je celé tvrzení scény.",
+      "diagram_generator": "obloha",
+      "diagram": "Tatáž ruka, za malíčkem se rozsvítí kruh a popisek ABOUT 22°. Pak čtyři malá nebe se stejně velkým kruhem: STOCKHOLM, SYDNEY, 1535, TODAY.",
+      "anim": "animace",
+      "vycet": 0.3,
+      "pause": 1.2
+    },
+    {
+      "id": "S08",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S08.png",
+      "note": "Krystaly jsou šestiboké hranoly, ne sněhové vločky s rameny.",
+      "diagram_generator": "krystal",
+      "diagram": "Nahoře pás tenké vysoké oblačnosti, z něj lupa: šestiboké krystaly ledu různě natočené."
+    },
+    {
+      "id": "S09",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S09.png",
+      "note": "Paprsek SPOČÍTANÝ podle Snellova zákona (n = 1,31), ne od oka. Vstup a výstup svírají 60°, stěna mezi nimi se vynechá.",
+      "diagram_generator": "krystal",
+      "diagram": "Šestiúhelník shora. Paprsek vejde jednou stěnou, lomí se, vyjde ob jednu stěnu; čárkovaně původní směr, mezi nimi úhel BEND.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S10",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S10.png",
+      "note": "Slunce (přicházející paprsek) stojí, točí se KRYSTAL. Zarážka = minimum funkce, assert 21,8 az 21,9.",
+      "diagram_generator": "krystal",
+      "diagram": "Tentýž krystal se otáčí, vycházející paprsek se kýve a číslo úhlu se mění, ale nikdy neklesne pod 22°. Pod ním stupnice se zarážkou NEVER LESS THAN ABOUT 22°.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S11",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S11.png",
+      "note": "Paprsky jsou rovnoměrné v OTOČENÍ, zhuštění vyjde samo z výpočtu.",
+      "diagram_generator": "krystal",
+      "diagram": "Vějíř vycházejících paprsků pro rovnoměrně natočené krystaly: u 22° se zhustí do světlého pruhu, dál řídnou. Popisek LIGHT PILES UP HERE.",
+      "anim": "animace",
+      "pause": 0.7
+    },
+    {
+      "id": "S12",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S12.png",
+      "note": "Svítí jen ty, které mají správnou vzdálenost; vnitřek kruhu zůstává tmavší, tak to doopravdy je.",
+      "diagram_generator": "krystal",
+      "diagram": "Mnoho drobných krystalů po obloze; ty ve vzdálenosti kolem 22° od Slunce svítí a skládají azurový kruh.",
+      "anim": "animace",
+      "pause": 1.8
+    },
+    {
+      "id": "S13",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S13.png",
+      "note": "Zoom na to, čím se liší: tvar. Destička plochá jako talířek.",
+      "diagram_generator": "krystal",
+      "diagram": "Vlevo ztlumený sloupkový krystal, vpravo rozsvícená šestiboká destička. Popisky COLUMN a PLATE.",
+      "pause": 0.6
+    },
+    {
+      "id": "S14",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S14.png",
+      "note": "Mírné kývání zůstává („tend to lie flat“). Světlo k nám jde OD destiček, které leží stranou od Slunce; žádné šipky od Slunce do stran.",
+      "diagram_generator": "krystal",
+      "diagram": "Destičky padají a srovnají se do vodorovné polohy; v místech vlevo a vpravo od Slunce, kde takové destičky leží, se rozsvítí vedlejší slunce.",
+      "anim": "animace"
+    },
+    {
+      "id": "S15",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S15.png",
+      "note": "SKUTEČNÁ vedlejší slunce i s kruhem 22° (Deer Valley, Utah), vybráno z kontaktního listu 2026-12-21. CC0. Výřez odstraní zaoblené rohy snímku. Přesně to, co hlas popisuje: jasná skvrna vlevo a vpravo.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:02 Sundogs and Halo Complex Over Deer Valley Resort.jpg",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0.03,
+            0.05,
+            0.92,
+            0.92
+          ],
+          "vignette": false,
+          "popisek": "TWO SUNDOGS, UTAH"
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S16.png",
+      "note": "Bezpečnost: Slunce je zakryté BUDOVOU, člověk se do něj nedívá. Paprsek z oka vede k vedlejšímu slunci, ne ke Slunci.",
+      "diagram_generator": "obloha",
+      "diagram": "Člověk stojí ve stínu za rohem domu, Slunce je za střechou; vlevo a vpravo od domu svítí dvě vedlejší slunce.",
+      "pause": 0.9
+    },
+    {
+      "id": "S17",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S17.png",
+      "note": "ZA scénou výzva k odběru č. 1 (cca 1:54): levý dolní roh prázdný.",
+      "diagram_generator": "obloha",
+      "diagram": "Dvě nebe vedle sebe: USUALLY (Slunce, dvě vedlejší slunce, kousek kruhu) a STOCKHOLM, 1535 (celé schéma z obrazu).",
+      "anim": "animace",
+      "pause": 1.6,
+      "vyzva": true
+    },
+    {
+      "id": "S18",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S18.png",
+      "note": "Zavádí KONTROLNÍ LIST, vrací se v S29 a S40. Políčka prázdná, nic neprozrazovat.",
+      "diagram_generator": "svedek",
+      "diagram": "Vlevo výpis svědka se třemi prázdnými políčky: THE EXTRA SUNS, THE TIME, THE SHAPE OVERHEAD. Vpravo celý obraz.",
+      "pause": 1.0
+    },
+    {
+      "id": "S19",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S19.png",
+      "note": "PÁTEŘ videa: panel má ve všech scénách tytéž souřadnice, jedna funkce v _kit.py.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: nebe z obrazu vpravo na pevných souřadnicích, vlevo sloupec na popisky. Celé nebe jako rybí oko; označí se THE REAL SUN.",
+      "anim": "animace"
+    },
+    {
+      "id": "S20",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S20.png",
+      "note": "ODRAZ, ne lom, od SVISLÉ stěny; krystal shora, popisek to říká. Termín PARHELIC CIRCLE jen v popisku.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: korálová čára objede velký bledý kruh přes Slunce dokola. Vlevo malý krystal, světlo se odráží od svislé stěny. Popisek PARHELIC CIRCLE.",
+      "anim": "animace",
+      "pause": 0.7
+    },
+    {
+      "id": "S21",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S21.png",
+      "note": "Jen ta dvě u Slunce. Tři slabší skvrny na kruhu nepopisovat, hlas o nich nemluví.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: na korálovém kruhu se rozsvítí dvě vedlejší slunce u pravého. Popisek SUNDOGS.",
+      "anim": "animace",
+      "pause": 0.5
+    },
+    {
+      "id": "S22",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S22.png",
+      "note": "Kruh se obtahuje PO MALBĚ (v obraze není vystředěný na Slunce). Naměřeno na malbě: poloměr 160, slunce 209 a 207 od středu kruhu.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: azurově se obtáhne kruh kolem Slunce; mezi ním a oběma vedlejšími slunci se vyznačí mezera OUTSIDE THE RING, spodní zvětšená v lupě.",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S23",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S23.png",
+      "note": "SPOČÍTANÉ: odstup vedlejšího slunce 21,8° u obzoru, 26,3° při výšce 36°. Assert na obě krajní hodnoty.",
+      "diagram_generator": "obloha",
+      "diagram": "Slunce stoupá od obzoru do 36°; kruh jde s ním a vedlejší slunce se od něj postupně vzdalují směrem ven.",
+      "anim": "animace",
+      "pause": 0.7
+    },
+    {
+      "id": "S24",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S24.png",
+      "note": "Tatáž funkce jako S23, stupnice výšky NENÍ rovnoměrná. Ručička končí na 36° (jinak si odporuje s S25).",
+      "diagram_generator": "obloha",
+      "diagram": "Dvě spřažené stupnice: THE GAP a HEIGHT OF THE SUN; ručička mezery táhne ručičku výšky.",
+      "anim": "animace"
+    },
+    {
+      "id": "S25",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S25.png",
+      "note": "Pravá půlka je NÁŠ výpočet pro 36°, ne snímek simulace z atoptics (cizí obrázek). Proto CALCULATED, zdroj čísla je atoptics.",
+      "diagram_generator": "obraz",
+      "diagram": "Vlevo nebe z obrazu, vpravo spočítané nebe se Sluncem ve výšce 36°: kruh, vedlejší slunce, velký kruh. Popisky THE PAINTING a CALCULATED, SUN AT 36°. Dole zdroj: atoptics.co.uk.",
+      "pause": 0.9
+    },
+    {
+      "id": "S26",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S26.png",
+      "note": "Křivka SPOČÍTANÁ (59,3° s. š., deklinace 14,7°). Tatáž osa v S28 a S38. Assert 9:12 a 14:48 ± 3 min.",
+      "diagram_generator": "cas",
+      "diagram": "KŘIVKA DNE: výška Slunce nad Stockholmem 20. dubna 1535 (starý kalendář), Slunce po ní jede a dvakrát protne čáru 36°: JUST AFTER 9 a JUST BEFORE 3.",
+      "anim": "animace"
+    },
+    {
+      "id": "S27",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S27.png",
+      "note": "PRIMÁRNÍ DOKLAD: deska pod obrazem, německy „von siben bis … uhr vohr mittagh“, dole „Renoverat anno 1636“. Výřez jen na text. BugWarp, CC BY-SA 4.0 (ATRIBUCE!). Rok 1636 je v záběru dole, hlas ho řekne až v S42; je drobný, nechat.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Catedral de Estocolmo - BugWarp (46).jpg",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0.69,
+            0,
+            0.31,
+            0.2616
+          ],
+          "levels": "2%,55%",
+          "vignette": false,
+          "popisek": "“VON SIBEN BIS …”: FROM SEVEN UNTIL …"
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S28.png",
+      "note": "Bod padá KOUSEK ZA pruh, ne do něj: hlas říká „nearly meet“. Pruh není ambrový, ta barva patří vedlejším sluncím. Nepřikreslovat shodu.",
+      "diagram_generator": "cas",
+      "diagram": "KŘIVKA DNE: světlý neutrální pruh 7 az 9 (INSCRIPTION) a těsně za ním bod 36° (SUNDOGS).",
+      "anim": "animace",
+      "pause": 1.4
+    },
+    {
+      "id": "S29",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29.png",
+      "note": "Beat. Jeden obraz se S18, mění se jen políčka. Rozdělené od S29b, protože mezi „then?“ a „Not quite.“ nešla vložit pauza (0,00 s).",
+      "diagram_generator": "svedek",
+      "diagram": "Kontrolní list ze S18: první dvě políčka se odškrtnou.",
+      "anim": "animace",
+      "pause": 0.7
+    },
+    {
+      "id": "S29b",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S29b.png",
+      "note": "Mění se jen třetí položka. Návětí se neozve, jen prodlouží promluvu.",
+      "diagram_generator": "svedek",
+      "diagram": "Tentýž list: třetí políčko THE SHAPE OVERHEAD svítí s otazníkem.",
+      "pause": 1.2,
+      "naveti": "That is what most people assume."
+    },
+    {
+      "id": "S30",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S30.png",
+      "note": "Otazník v popisku je nutný, obraz nesmí tvrdit Měsíc.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: korálový kruh ztlumený, zeleně se obtáhne srpek uprostřed. Popisek LOOKS LIKE A MOON?",
+      "anim": "animace"
+    },
+    {
+      "id": "S31",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S31.png",
+      "note": "Osvětlených 92 % (výpočet), ubývající, tmavý úzký okraj VPRAVO (po úplňku, severní polokoule).",
+      "diagram_generator": "obloha",
+      "diagram": "Vlevo srpek z obrazu, vpravo Měsíc toho rána: skoro plný. Popisky IN THE PAINTING a THAT MORNING.",
+      "pause": 0.4,
+      "vycet": 0.3
+    },
+    {
+      "id": "S32",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S32.png",
+      "note": "Nejvyšší výška 59°, zenit 90° (výpočet). Úhly kreslit v měřítku.",
+      "diagram_generator": "obloha",
+      "diagram": "Řez oblohou nad Stockholmem: oblouk od obzoru do zenitu, THE TOP OF THE SKY nahoře, nejvyšší možná poloha Měsíce zřetelně pod ním.",
+      "anim": "animace",
+      "pause": 1.2
+    },
+    {
+      "id": "S33",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S33.png",
+      "note": "Míra jistoty: „could be“. Otazník zůstává.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: srpek zeleně, popisek ANOTHER TRICK OF THE ICE?",
+      "pause": 0.7
+    },
+    {
+      "id": "S34",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S34.png",
+      "note": "SKUTEČNÝ cirkumzenitální oblouk na řasách. Volné dílo (Miguel Andrade). Vybráno z kontaktního listu 2026-12-21.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Circumzenithal Arc.jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "popisek": "CIRCUMZENITHAL ARC"
+        }
+      },
+      "pause": 0.6
+    },
+    {
+      "id": "S35",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S35.png",
+      "note": "SPOČÍTANÉ: podmínka cos²h ≥ n² − 1. Nad mezí se paprsek odrazí UVNITŘ, nesmí vyjít ven.",
+      "diagram_generator": "krystal",
+      "diagram": "Destička z boku: světlo vejde horní plochou a vyjde boční stěnou strmě DOLŮ k pozorovateli (ten ho proto vidí skoro nad hlavou). Slunce stoupá; nad 32° paprsek boční stěnou neprojde a oblouk zmizí. Stupnice se značkou 32°.",
+      "anim": "animace",
+      "pause": 0.7
+    },
+    {
+      "id": "S36",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S36.png",
+      "note": "Beat na jedné větě. Tentýž obraz jako konec S35, přibude jen značka.",
+      "diagram_generator": "krystal",
+      "diagram": "Tatáž stupnice výšky Slunce: zelený pruh ARC do 32°, ambrová značka SUNDOGS na 36°, tedy nad ním.",
+      "pause": 1.2
+    },
+    {
+      "id": "S37",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S37.png",
+      "note": "Podmínka „if“ musí být i v obraze.",
+      "diagram_generator": "obraz",
+      "diagram": "PANEL NEBE: vedlejší slunce ambrově (SUN AT 36°), srpek zeleně (SUN BELOW 32°), mezi nimi NOT AT THE SAME MOMENT a nahoře IF IT IS THE ARC.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S38",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S38.png",
+      "note": "Assert 8:38 ± 3 min. Místní sluneční čas.",
+      "diagram_generator": "cas",
+      "diagram": "KŘIVKA DNE: zelený úsek od východu do 8:38 (LOW ENOUGH FOR THE ARC), v něm pruh nápisu 7 az 9, za ním bod 36°.",
+      "anim": "animace",
+      "pause": 0.7
+    },
+    {
+      "id": "S39",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S39.png",
+      "note": "ČÁRKOVANĚ = možnost („may be holding“). Žádné časy u malých nebí. Malá nebe v jednom měřítku obzor–zenit, oblouk SPOČÍTANÝ (~46° nad Sluncem), při 36° není.",
+      "diagram_generator": "cas",
+      "diagram": "Nad pruhem 7 az 9 tři malá nebe s různě vysokým Sluncem, z nich čárkované čáry do jednoho obrazu.",
+      "anim": "animace"
+    },
+    {
+      "id": "S40",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S40.png",
+      "note": "Hlavní pointa první půlky. ZA scénou výzva č. 2: levý dolní roh prázdný.",
+      "diagram_generator": "svedek",
+      "diagram": "Vlevo fotografie s jedním Sluncem, AN INSTANT. Vpravo obraz, ve kterém se Slunce posouvá po oblouku, A MORNING.",
+      "anim": "animace",
+      "pause": 2.4,
+      "vyzva": true
+    },
+    {
+      "id": "S41",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S41.png",
+      "note": "Svědek sám pod otazníkem.",
+      "diagram_generator": "svedek",
+      "diagram": "Celý obraz s čárkovaným rámem a otazníkem; popisek NOT THE ORIGINAL.",
+      "pause": 0.8
+    },
+    {
+      "id": "S42",
+      "source": "archive",
+      "effect": "slow_zoom_in",
+      "visual": "images/S42.png",
+      "note": "Skutečná kopie, jak visí ve Storkyrkan. BugWarp, CC BY-SA 4.0 (ATRIBUCE!). Rok v popisku.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Catedral de Estocolmo - BugWarp (44).jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "levels": "0%,85%",
+          "popisek": "THE COPY, 1636. STORKYRKAN, STOCKHOLM"
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S43.png",
+      "note": "Oba otazníky STEJNĚ velké a stejné barvy: nevíme, u koho chyba vznikla.",
+      "diagram_generator": "svedek",
+      "diagram": "Řetěz: 1535 prázdný čárkovaný rám THE ORIGINAL (bez roku), LOST → 1636 THE COPY → my. U obou malířů tentýž otazník.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S44",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S44.png",
+      "note": "Žádný čitelný vymyšlený text ani obrázek: akta obraz jen zmiňují.",
+      "diagram_generator": "soud",
+      "diagram": "List soudního zápisu s řádky písma, dva řádky zvýrazněné. Popisek COURT RECORD, 1539–1540.",
+      "pause": 0.7
+    },
+    {
+      "id": "S45",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S45.png",
+      "note": "Socha Olause Petriho u téhož kostela, kde obraz visí. Tony Webster, CC BY 2.0 (ATRIBUCE!). Dobový portrét nemáme, proto popisek STATUE. Bez zoomu (je to postava).",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Friderici (15740199900).jpg",
+        "pick": 0,
+        "grade": {
+          "vignette": false,
+          "saturation": 80,
+          "popisek": "OLAUS PETRI, STATUE OUTSIDE THE CHURCH"
+        }
+      }
+    },
+    {
+      "id": "S46",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S46.png",
+      "note": "Obraz tady je ORIGINÁL z roku 1535 (dnes ztracený), proto jen obrys s kruhy, ne fotka kopie.",
+      "diagram_generator": "soud",
+      "diagram": "Kostel uvnitř: obraz na stěně, pod ním lidé. Nahoře dvě postavy OLAUS PETRI a ANDERS HANSSON, MINT MASTER, od nich čára k obrazu.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S47",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S47.png",
+      "note": "Šipka míří na někoho: obě stejně silné, otázka zůstává otevřená.",
+      "diagram_generator": "soud",
+      "diagram": "Nebe se znamením, z něj dvě ČÁRKOVANÉ šipky: k lidem a ke koruně. U obou otazník.",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S48",
+      "source": "archive",
+      "effect": "static",
+      "visual": "images/S48.png",
+      "note": "Gustav Vasa, rytina, Rijksmuseum, CC0. Celá hlava s odstupem, bez zoomu.",
+      "archive": {
+        "provider": "wikimedia",
+        "query": "File:Portret van Gustaaf I, koning van Zweden, RP-P-1906-1318.jpg",
+        "pick": 0,
+        "grade": {
+          "zoom": [
+            0.12,
+            0.17,
+            0.76,
+            0.56
+          ],
+          "fit": 0.94,
+          "vignette": false,
+          "popisek": "GUSTAV VASA, KING OF SWEDEN",
+          "fit_bg": "#15121d"
+        }
+      }
+    },
+    {
+      "id": "S49",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S49.png",
+      "note": "Hlavní bod obžaloby je SPIKNUTÍ, ne obraz. Slovo CHARGE nechat, některými historiky je spiknutí zpochybněné.",
+      "diagram_generator": "soud",
+      "diagram": "Obžaloba: MAIN CHARGE: KNEW OF A PLOT TO KILL THE KING, KEPT QUIET.",
+      "pause": 0.5
+    },
+    {
+      "id": "S50",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S50.png",
+      "note": "Podpis pod bublinou je povinný: je to tvrzení obžaloby.",
+      "diagram_generator": "soud",
+      "diagram": "Tatáž obžaloba, přibude druhý řádek ALSO: THE PAINTING. Vpravo kazatel před lidmi a nad ním bublina se dvěma kroky THE RULERS DID WRONG → PUNISHMENT WILL FOLLOW, podepsaná ACCORDING TO THE PROSECUTORS.",
+      "anim": "animace"
+    },
+    {
+      "id": "S51",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S51.png",
+      "note": "Čárkovaně = není v aktech. Netvrdit, že se kázání nezachovalo, to doložené není.",
+      "diagram_generator": "soud",
+      "diagram": "Bublina ze S50 zůstane pod popiskem THE PROSECUTORS, vedle prázdný čárkovaný list THE SERMON ITSELF, NOT IN THE RECORD.",
+      "pause": 0.8
+    },
+    {
+      "id": "S52",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S52.png",
+      "note": "Počet nesmí být pevný: 6 plných + 2 čárkovaná. Kruh podle zápisu, ne podle obrazu.",
+      "diagram_generator": "soud",
+      "diagram": "Pravé Slunce uprostřed, kolem něj v kruhu naskakují falešná: šest plných, dvě čárkovaná (SIX OR EIGHT).",
+      "anim": "animace",
+      "pause": 0.8
+    },
+    {
+      "id": "S53",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S53.png",
+      "note": "Tentýž obraz jako S52, jen ubývá.",
+      "diagram_generator": "soud",
+      "diagram": "Falešná slunce jedno po druhém zhasnou, zůstane jen pravé.",
+      "anim": "animace",
+      "pause": 1.0
+    },
+    {
+      "id": "S54",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S54.png",
+      "note": "Náznak, ne rovnítko: výklad historika. Bez textu.",
+      "diagram_generator": "soud",
+      "diagram": "Pravé Slunce ze S53 a nad ním se slabě objeví obrys koruny.",
+      "anim": "animace",
+      "pause": 2.2
+    },
+    {
+      "id": "S55",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S55.png",
+      "note": "Škrt čarou, slovo musí zůstat čitelné. DEATH se škrtne až na „In the end“.",
+      "diagram_generator": "soud",
+      "diagram": "Rozsudek: DEATH vodorovně škrtnuté, pod ním A HEAVY FINE.",
+      "anim": "animace",
+      "pause": 2.0
+    },
+    {
+      "id": "S56",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S56.png",
+      "note": "Obě strany stejně velké a stejně jasné: video nerozhoduje, kdo měl pravdu.",
+      "diagram_generator": "zaver",
+      "diagram": "Uprostřed jedno nebe (schéma obrazu). Vlevo A WARNING TO THE KING, vpravo THE KING, STILL SHINING.",
+      "anim": "animace",
+      "vycet": 0.3,
+      "pause": 2.4
+    },
+    {
+      "id": "S57",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S57.png",
+      "note": "Posledních 20 s: místo pro závěrečnou obrazovku vlevo nahoře.",
+      "diagram_generator": "zaver",
+      "diagram": "Schéma nebe vpravo dole s popsaným kruhem 22° RING; vlevo dole postupně CRYSTALS, ANGLES, ROUGHLY THE TIME. Horní levá polovina volná.",
+      "anim": "animace",
+      "pause": 0.6
+    },
+    {
+      "id": "S58",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S58.png",
+      "note": "Horní polovina prázdná (závěrečná obrazovka).",
+      "diagram_generator": "zaver",
+      "diagram": "Nahoře čisté nebe bez popisků, dole řada malých postav; každá si nese vlastní otazník.",
+      "anim": "animace",
+      "pause": 1.8
+    },
+    {
+      "id": "S59",
+      "source": "svg",
+      "effect": "static",
+      "visual": "images/S59.png",
+      "note": "Otázka k halovým jevům místo otázky k dnešku (uživatel 2026-12-21). Horní polovina prázdná (závěrečná obrazovka), tipuje se 178. Bez animace.",
+      "diagram_generator": "zaver",
+      "diagram": "Klidná deska: dole lidé, mezi nimi nízké Slunce s kruhem 22° a dvěma vedlejšími slunci (spočítané pro výšku 12°). Text dole: WHAT DID YOU THINK IT WAS?",
+      "pause": 2.0
+    }
+  ]
+}

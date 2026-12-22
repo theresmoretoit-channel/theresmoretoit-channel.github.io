@@ -16,8 +16,8 @@ pilvet kiitävät planeetan ympäri
 jopa kaksituhatta kilometriä tunnissa.
 
 <!-- S04 -->
-Se on nopein koskaan mitattu tuuli
-millään aurinkokuntamme planeetalla.
+Se on nopein tuuli, joka on koskaan
+mitattu aurinkokuntamme planeetoilla.
 Yli neljä kertaa nopeampi
 kuin Maan suihkuvirtaus.
 
@@ -95,13 +95,13 @@ Sen kellon mukaan Neptunuksen vuorokausi kestää
 vähän yli kuusitoista tuntia.
 Kaikki tutkijat eivät luota siihen kelloon,
 ja pidempi vuorokausi tarkoittaisi hitaampia tuulia.
-Mutta kuudentoista tunnin vuorokautta käyttäen
-tutkijat löysivät jotain kummallista.
+Mutta kun tutkijat laskivat kuudentoista tunnin
+vuorokauden mukaan, he löysivät jotain kummallista.
 
 <!-- S19 -->
 Päiväntasaajalla pilvet
 eivät liiku planeetan pyörimisen mukana.
-Ne ajelehtivat taaksepäin,
+Ne kulkevat vastakkaiseen suuntaan,
 satoja metrejä sekunnissa.
 
 <!-- S20 -->
@@ -161,7 +161,7 @@ Eikä planeetta tarvitse paljon omaa lämpöä
 saadakseen hyvin voimakkaat tuulet.
 
 <!-- S31 -->
-Sisäinen lämpö ei siis voi olla koko vastaus.
+Pelkkä sisäinen lämpö ei siis selitä sitä.
 Ehkä esitimme väärän kysymyksen.
 
 <!-- S32 -->
@@ -184,7 +184,7 @@ Mutta se ei ole kovin tehokas kone.
 Auringonvalo luo ensin
 lämpötilaeroja,
 ja vain noin yksi prosentti
-sen energiasta päätyy lopulta liikkuvaksi ilmaksi.
+sen energiasta muuttuu lopulta ilman liikkeeksi.
 
 <!-- S36 -->
 Ja tuuli menettää sitä energiaa jatkuvasti.
@@ -238,14 +238,14 @@ valtavan planeetan ympärillä.
 
 <!-- S46 -->
 Mukana voi olla vielä yksi tekijä.
-Maassa auringonvalo myllertää ilmaa
-puuskiksi ja pyörteiksi,
+Maassa auringonvalo sekoittaa ilmaa niin,
+että syntyy puuskia ja pyörteitä,
 ja se turbulenssi voi auttaa kuluttamaan
 liikkuvan ilman energiaa.
 
 <!-- S47 -->
-Neptunuksen luona auringonvaloa on paljon vähemmän
-sellaiseen myllertämiseen.
+Neptunuksella auringonvaloa on paljon vähemmän,
+joten se myös sekoittaa ilmaa vähemmän.
 Jotkut tutkijat epäilevät,
 että siksi myös jarrut ovat heikommat.
 
@@ -282,7 +282,7 @@ Mutta toimiakseen nämä mallit tarvitsevat
 paljon enemmän lämpöä kuin Neptunus säteilee.
 
 <!-- S54 -->
-Toiset tutkijat viittaavat veteen
+Toiset tutkijat viittaavat vesihöyryyn
 ja muihin kaasuihin, jotka tiivistyvät pilviksi
 ja vapauttavat lämpöä korkealla ilmakehässä.
 
