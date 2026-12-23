@@ -1,4 +1,4 @@
-# Lokalizace — 213 „How Normal Is Democracy?“
+# Lokalizace — 213 „How Many People Actually Live in a Democracy?“
 
 Třináct překladů titulu a popisu; anglický originál je v `youtube.md`. Nahrává `tools/lokalizace.py`.
 
@@ -19,7 +19,7 @@ Oslovení podle scénářů: vykání a zdvořilé formy (vy, Sie, vous, voi, Pa
 ## Suomi (`fi`)
 
 ```
-Kuinka normaali asia demokratia on?
+Kuinka moni ihminen oikeasti elää demokratiassa?
 ```
 
 ```
@@ -70,7 +70,7 @@ Kaikki muut arkistokuvat ovat tekijänoikeusvapaita (public domain) tai niillä 
 ## Français (`fr`)
 
 ```
-À quel point la démocratie est-elle normale ?
+Combien de personnes vivent réellement en démocratie ?
 ```
 
 ```
@@ -121,7 +121,7 @@ Toutes les autres images d'archives sont dans le domaine public ou libres de res
 ## Bahasa Indonesia (`id`)
 
 ```
-Seberapa normal demokrasi itu?
+Berapa banyak orang yang benar-benar tinggal di negara demokrasi?
 ```
 
 ```
@@ -172,7 +172,7 @@ Semua gambar arsip lainnya berada dalam domain publik atau bebas dari batasan ya
 ## Italiano (`it`)
 
 ```
-Quanto è normale la democrazia?
+Quante persone vivono davvero in una democrazia?
 ```
 
 ```
@@ -223,7 +223,7 @@ Tutte le altre immagini d'archivio sono di pubblico dominio o prive di restrizio
 ## Deutsch (`de`)
 
 ```
-Wie normal ist Demokratie?
+Wie viele Menschen leben eigentlich in einer Demokratie?
 ```
 
 ```
@@ -274,7 +274,7 @@ Alle übrigen Archivbilder sind gemeinfrei oder frei von bekannten Einschränkun
 ## Polski (`pl`)
 
 ```
-Jak normalna jest demokracja?
+Ilu ludzi naprawdę żyje w demokracji?
 ```
 
 ```
@@ -325,7 +325,7 @@ Wszystkie pozostałe zdjęcia archiwalne są w domenie publicznej lub nie mają 
 ## Português (Brasil) (`pt-BR`)
 
 ```
-Quão normal é a democracia?
+Quantas pessoas vivem de fato numa democracia?
 ```
 
 ```
@@ -376,7 +376,7 @@ Todas as demais imagens de arquivo estão em domínio público ou livres de rest
 ## Türkçe (`tr`)
 
 ```
-Demokrasi ne kadar normal?
+Gerçekte kaç kişi bir demokraside yaşıyor?
 ```
 
 ```
@@ -427,7 +427,7 @@ Diğer tüm arşiv görselleri kamu malıdır veya bilinen bir kısıtlamaya tab
 ## Українська (`uk`)
 
 ```
-Наскільки нормальна демократія?
+Скільки людей насправді живе в демократії?
 ```
 
 ```
@@ -478,7 +478,7 @@ creativecommons.org/licenses/by/2.0, creativecommons.org/licenses/by-sa/4.0
 ## Tiếng Việt (`vi`)
 
 ```
-Dân chủ bình thường đến mức nào?
+Thực ra có bao nhiêu người sống trong một nền dân chủ?
 ```
 
 ```
@@ -529,7 +529,7 @@ Tất cả các hình ảnh lưu trữ khác thuộc phạm vi công cộng ho�
 ## Čeština (`cs`)
 
 ```
-Jak normální je demokracie?
+Kolik lidí doopravdy žije v demokracii?
 ```
 
 ```
@@ -580,7 +580,7 @@ Všechny ostatní archivní snímky jsou volná díla (public domain) nebo bez z
 ## Español (`es`)
 
 ```
-¿Hasta qué punto es normal la democracia?
+¿Cuántas personas viven realmente en una democracia?
 ```
 
 ```
@@ -631,7 +631,7 @@ Todas las demás imágenes de archivo son de dominio público o no tienen restri
 ## Svenska (`sv`)
 
 ```
-Hur normal är demokrati?
+Hur många människor lever egentligen i en demokrati?
 ```
 
 ```

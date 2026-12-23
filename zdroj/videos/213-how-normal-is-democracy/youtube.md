@@ -1,4 +1,4 @@
-# YouTube — 213 „How Normal Is Democracy?“
+# YouTube — 213 „How Many People Actually Live in a Democracy?“
 
 Stav: **nahráno 2026-12-21** jako `rj5Q8B893DM` (popis, 13 lokalizací, 15 titulkových stop, playlist); vychází 2026-12-26 ve 21:00. `script.md` 0.6, 56 scén, 462 s (7:42).
 
@@ -24,10 +24,10 @@ Stav: **nahráno 2026-12-21** jako `rj5Q8B893DM` (popis, 13 lokalizací, 15 titu
 ## 1. Titul
 
 ```
-How Normal Is Democracy?
+How Many People Actually Live in a Democracy?
 ```
 
-> Wh-otázka, 24 znaků. Uživatel zvažoval *You Think Democracy Is Normal. It Isn't.*; to je tvrzení a prozradí pointu (`notes.md`).
+> Wh-otázka, 45 znaků. Od 2026-12-23, dřív *How Normal Is Democracy?* (`notes.md`, „Nový titul a náhled před vydáním“). Uživatel zvažoval *You Think Democracy Is Normal. It Isn't.*; to je tvrzení a prozradí pointu (`notes.md`).
 
 ---
 
