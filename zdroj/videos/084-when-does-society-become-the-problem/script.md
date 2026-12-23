@@ -1,4 +1,4 @@
-# When Does Society Become the Problem?
+# When Does Society Become the Problem for Trans People?
 
 Scenes are separated by `<!-- Sxx -->`.
 The text below each marker is exactly what is sent to TTS.

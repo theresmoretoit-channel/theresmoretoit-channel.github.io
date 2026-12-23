@@ -1,4 +1,4 @@
-# Milloin yhteiskunnasta tulee ongelma?
+# Milloin yhteiskunnasta tulee ongelma transihmisille?
 
 Kohtaukset erotetaan merkinnällä `<!-- Sxx -->`.
 Rivit vastaavat tiedoston `script.md` rivejä.

@@ -1,4 +1,4 @@
-# Kapan Masyarakat Menjadi Masalahnya?
+# Kapan Masyarakat Menjadi Masalah bagi Orang Transgender?
 
 Adegan dipisahkan oleh `<!-- Sxx -->`.
 Baris-barisnya sesuai dengan baris di `script.md`.

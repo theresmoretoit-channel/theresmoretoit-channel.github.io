@@ -1,4 +1,4 @@
-# YouTube — 084 „When Does Society Become the Problem?"
+# YouTube — 084 „When Does Society Become the Problem for Trans People?"
 
 Stav: **nahráno 2026-10-25** (`render/final-en-084.mp4`, 794,1 s, render .207, kopie na .207 i lokální draft smazány)
 
@@ -35,12 +35,14 @@ python tools/playlisty.py                                 #  50
 ## 1. Titul
 
 ```
-When Does Society Become the Problem?
+When Does Society Become the Problem for Trans People?
 ```
 
-> wh-otázka („When…"), 37 znaků. Neprozrazuje odpověď — video ji skládá
+> wh-otázka („When…"), 54 znaků. Neprozrazuje odpověď — video ji skládá
 > (dysforie vs. stres menšiny, čísla a jejich meze, přijetí, odpovědnost),
-> titul se jen ptá. Je to otázka, kterou ohlásil konec 083 (S91).
+> titul se jen ptá. Konec 083 (S91) ohlašuje kratší znění *When Does Society
+> Become the Problem?*; „for Trans People" doplnil uživatel 2026-12-23, aby
+> téma bylo poznat i bez náhledu.
 
 ---
 

@@ -1,4 +1,4 @@
-# Quando è la società a diventare il problema?
+# Quando è la società a diventare il problema per le persone trans?
 
 Le scene sono separate da `<!-- Sxx -->`.
 Le righe corrispondono alle righe di `script.md`.

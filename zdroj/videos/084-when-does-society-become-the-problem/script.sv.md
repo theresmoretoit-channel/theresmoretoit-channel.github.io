@@ -1,4 +1,4 @@
-# När blir samhället problemet?
+# När blir samhället problemet för transpersoner?
 
 Scenerna avgränsas av `<!-- Sxx -->`.
 Raderna motsvarar raderna i `script.md`.

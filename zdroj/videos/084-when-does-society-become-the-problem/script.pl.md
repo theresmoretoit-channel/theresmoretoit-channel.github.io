@@ -1,4 +1,4 @@
-# Kiedy to społeczeństwo staje się problemem?
+# Kiedy problemem dla osób trans staje się społeczeństwo?
 
 Sceny oddziela `<!-- Sxx -->`.
 Wiersze odpowiadają wierszom w `script.md`.

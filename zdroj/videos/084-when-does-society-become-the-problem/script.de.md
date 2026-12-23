@@ -1,4 +1,4 @@
-# Wann wird die Gesellschaft zum Problem?
+# Wann wird für trans Menschen die Gesellschaft zum Problem?
 
 Szenen werden durch `<!-- Sxx -->` getrennt.
 Die Zeilen entsprechen den Zeilen in `script.md`.

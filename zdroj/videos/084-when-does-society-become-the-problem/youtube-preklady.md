@@ -1,4 +1,4 @@
-# YouTube — lokalizace 084 „When Does Society Become the Problem?"
+# YouTube — lokalizace 084 „When Does Society Become the Problem for Trans People?"
 
 Třináct překladů titulu a bloku „Popis" z `youtube.md` (anglický snippet se
 posílá beze změny). Čte `tools/lokalizace.py`; formát a pořadí sekcí podle
@@ -58,7 +58,7 @@ it „in solitudine", fr „en solitaire", pt-BR „sem apoio".
 ## suomi (`fi`)
 
 ```
-Milloin yhteiskunnasta tulee ongelma?
+Milloin yhteiskunnasta tulee ongelma transihmisille?
 ```
 
 ```
@@ -94,7 +94,7 @@ LUVUT
 ## français (`fr`)
 
 ```
-Quand la société devient-elle le problème ?
+Quand la société devient-elle le problème pour les personnes trans ?
 ```
 
 ```
@@ -130,7 +130,7 @@ CHAPITRES
 ## Bahasa Indonesia (`id`)
 
 ```
-Kapan Masyarakat Menjadi Masalahnya?
+Kapan Masyarakat Menjadi Masalah bagi Orang Transgender?
 ```
 
 ```
@@ -166,7 +166,7 @@ BAB
 ## italiano (`it`)
 
 ```
-Quando è la società a diventare il problema?
+Quando è la società a diventare il problema per le persone trans?
 ```
 
 ```
@@ -202,7 +202,7 @@ CAPITOLI
 ## Deutsch (`de`)
 
 ```
-Wann wird die Gesellschaft zum Problem?
+Wann wird für trans Menschen die Gesellschaft zum Problem?
 ```
 
 ```
@@ -238,7 +238,7 @@ KAPITEL
 ## polski (`pl`)
 
 ```
-Kiedy to społeczeństwo staje się problemem?
+Kiedy problemem dla osób trans staje się społeczeństwo?
 ```
 
 ```
@@ -274,7 +274,7 @@ ROZDZIAŁY
 ## português (Brasil) (`pt-BR`)
 
 ```
-Quando a sociedade passa a ser o problema?
+Quando a sociedade passa a ser o problema para as pessoas trans?
 ```
 
 ```
@@ -310,7 +310,7 @@ CAPÍTULOS
 ## Türkçe (`tr`)
 
 ```
-Toplum Ne Zaman Sorunun Kendisi Hâline Gelir?
+Toplum Ne Zaman Trans İnsanlar İçin Sorunun Kendisi Hâline Gelir?
 ```
 
 ```
@@ -346,7 +346,7 @@ BÖLÜMLER
 ## українська (`uk`)
 
 ```
-Коли проблемою стає суспільство?
+Коли проблемою для трансгендерних людей стає суспільство?
 ```
 
 ```
@@ -382,7 +382,7 @@ Trans Lifeline, взаємопідтримка, яку надають транс
 ## Tiếng Việt (`vi`)
 
 ```
-Khi nào xã hội trở thành vấn đề?
+Khi nào xã hội trở thành vấn đề đối với người chuyển giới?
 ```
 
 ```
@@ -418,7 +418,7 @@ CHƯƠNG
 ## čeština (`cs`)
 
 ```
-Kdy se problémem stává společnost?
+Kdy se pro trans lidi stává problémem společnost?
 ```
 
 ```
@@ -454,7 +454,7 @@ KAPITOLY
 ## español (`es`)
 
 ```
-¿Cuándo pasa la sociedad a ser el problema?
+¿Cuándo pasa la sociedad a ser el problema para las personas trans?
 ```
 
 ```
@@ -490,7 +490,7 @@ CAPÍTULOS
 ## svenska (`sv`)
 
 ```
-När blir samhället problemet?
+När blir samhället problemet för transpersoner?
 ```
 
 ```

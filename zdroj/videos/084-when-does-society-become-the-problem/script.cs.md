@@ -1,4 +1,4 @@
-# Kdy se problémem stává společnost?
+# Kdy se pro trans lidi stává problémem společnost?
 
 Scény odděluje `<!-- Sxx -->`.
 Řádky odpovídají řádkům v script.md (titulky).

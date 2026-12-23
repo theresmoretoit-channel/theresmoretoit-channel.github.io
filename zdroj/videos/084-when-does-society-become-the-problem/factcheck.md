@@ -1,4 +1,4 @@
-# Fact check — 084 When Does Society Become the Problem?
+# Fact check — 084 When Does Society Become the Problem for Trans People?
 
 Rozpracováno 2026-10-19 nad **v0.2**, dokončeno nad **v0.3** (čísla scén v tabulkách výš jsou v0.3 — Dánsko a Trevor se škrty nepohnuly). Hotové jsou dva zdroje, na kterých
 stojí čísla: dánská registrová studie a Trevor 2024. Zbytek (ICD-11,

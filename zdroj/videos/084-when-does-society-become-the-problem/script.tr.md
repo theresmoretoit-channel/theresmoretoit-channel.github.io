@@ -1,4 +1,4 @@
-# Toplum Ne Zaman Sorunun Kendisi Hâline Gelir?
+# Toplum Ne Zaman Trans İnsanlar İçin Sorunun Kendisi Hâline Gelir?
 
 Sahneler `<!-- Sxx -->` ile ayrılır.
 Satırlar `script.md` dosyasındaki satırlarla eşleşir.

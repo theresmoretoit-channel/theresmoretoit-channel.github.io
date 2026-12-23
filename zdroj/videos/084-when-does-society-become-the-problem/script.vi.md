@@ -1,4 +1,4 @@
-# Khi nào xã hội trở thành vấn đề?
+# Khi nào xã hội trở thành vấn đề đối với người chuyển giới?
 
 Các cảnh được ngăn cách bằng `<!-- Sxx -->`.
 Các dòng tương ứng với các dòng trong `script.md`.
