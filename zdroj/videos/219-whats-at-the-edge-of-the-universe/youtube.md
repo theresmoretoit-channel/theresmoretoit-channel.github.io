@@ -1,6 +1,6 @@
 # YouTube — 219 „What's at the Edge of the Universe?“
 
-Stav: podklady hotové 2026-12-23, **nahráno** (`oX8GAsZ2i20`), zatím bez termínu. `script.md` 0.5, 487,2 s (8:07).
+Stav: podklady hotové 2026-12-23, **nahráno** (`oX8GAsZ2i20`), vychází 2027-01-01 21:00. `script.md` 0.5, 487,2 s (8:07).
 
 | | |
 |---|---|

@@ -1,0 +1,735 @@
+1
+00:00:00,000 --> 00:00:03,400
+Suppose a quantum computer
+turns up at your house tomorrow.
+
+2
+00:00:04,120 --> 00:00:06,440
+The best one anybody knows how to build.
+
+3
+00:00:06,895 --> 00:00:09,055
+Your email won't open any faster.
+
+4
+00:00:09,775 --> 00:00:11,475
+Your games will run worse.
+
+5
+00:00:12,255 --> 00:00:14,975
+In theory, it can do everything
+your laptop can.
+
+6
+00:00:15,055 --> 00:00:17,995
+In practice, an old phone would beat it.
+
+7
+00:00:18,260 --> 00:00:20,300
+Which is odd,
+because you've probably heard
+
+8
+00:00:20,530 --> 00:00:24,240
+that it's a super-fast computer
+that tries every answer at once.
+
+9
+00:00:24,827 --> 00:00:26,727
+Both halves of that are misleading.
+
+10
+00:00:26,807 --> 00:00:29,787
+And what really happens is a lot stranger.
+
+11
+00:00:30,342 --> 00:00:33,382
+So what is a quantum computer
+actually good for?
+
+12
+00:00:34,042 --> 00:00:36,362
+And why is that so hard to pin down?
+
+13
+00:00:37,568 --> 00:00:39,808
+Let's start with "every answer at once".
+
+14
+00:00:40,468 --> 00:00:41,968
+Here are four boxes.
+
+15
+00:00:42,388 --> 00:00:44,248
+One of them has a prize in it.
+
+16
+00:00:44,529 --> 00:00:47,589
+An ordinary computer
+opens them one at a time.
+
+17
+00:00:48,169 --> 00:00:50,929
+With bad luck, it needs three looks
+to be sure.
+
+18
+00:00:51,318 --> 00:00:54,618
+A quantum computer really can
+work with all four at once.
+
+19
+00:00:55,318 --> 00:00:57,158
+So surely it's done in one?
+
+20
+00:00:57,431 --> 00:01:02,851
+No. Because when you look at the result,
+you don't see four answers. You see one.
+
+21
+00:01:02,971 --> 00:01:04,171
+Picked at random.
+
+22
+00:01:04,727 --> 00:01:07,567
+So far, you've built
+a very expensive dice.
+
+23
+00:01:08,322 --> 00:01:11,182
+The clever part
+is what happens before you look.
+
+24
+00:01:11,631 --> 00:01:13,491
+Every box has a number attached.
+
+25
+00:01:14,271 --> 00:01:15,851
+Let's draw it as a bar.
+
+26
+00:01:16,291 --> 00:01:19,351
+The longer the bar,
+the likelier you are to see that box.
+
+27
+00:01:20,131 --> 00:01:22,071
+Right now, all four are equal.
+
+28
+00:01:22,391 --> 00:01:24,291
+But these aren't ordinary chances.
+
+29
+00:01:25,151 --> 00:01:28,811
+A chance can't go below zero.
+These numbers can.
+
+30
+00:01:29,211 --> 00:01:30,731
+A bar can point down.
+
+31
+00:01:31,268 --> 00:01:32,088
+Step one.
+
+32
+00:01:32,168 --> 00:01:36,508
+The computer asks all four boxes at once:
+is the prize in here?
+
+33
+00:01:37,088 --> 00:01:39,948
+And the bar for the right box
+flips upside down.
+
+34
+00:01:40,441 --> 00:01:42,381
+If you looked now, it wouldn't help.
+
+35
+00:01:42,961 --> 00:01:46,421
+That bar points the other way,
+but it's exactly as long as before.
+
+36
+00:01:47,001 --> 00:01:49,181
+You'd still have one chance in four.
+
+37
+00:01:49,742 --> 00:01:50,942
+Step two.
+
+38
+00:01:51,062 --> 00:01:54,982
+Take the average of all four bars,
+and mirror each bar across that line.
+
+39
+00:01:55,343 --> 00:01:59,663
+Three of them land exactly on zero.
+The fourth one doubles.
+
+40
+00:02:00,154 --> 00:02:01,354
+Now look.
+
+41
+00:02:01,575 --> 00:02:03,835
+It's the prize. Every time.
+
+42
+00:02:04,295 --> 00:02:06,415
+One question, instead of up to three.
+
+43
+00:02:08,315 --> 00:02:09,255
+That's a real method.
+
+44
+00:02:09,485 --> 00:02:15,775
+Lov Grover published it in 1996, and
+with four boxes, it works out perfectly.
+
+45
+00:02:16,212 --> 00:02:18,072
+And notice what it didn't do.
+
+46
+00:02:18,672 --> 00:02:21,532
+It didn't check four answers
+and pick the best one.
+
+47
+00:02:22,132 --> 00:02:26,432
+It made the wrong answers cancel out,
+like waves meeting, crest to trough.
+
+48
+00:02:26,907 --> 00:02:28,367
+That's the whole game.
+
+49
+00:02:28,947 --> 00:02:32,407
+You need a recipe that does this
+without knowing the answer first.
+
+50
+00:02:32,735 --> 00:02:37,235
+And for most problems, nobody knows
+a recipe that gives you a really big win.
+
+51
+00:02:39,955 --> 00:02:43,055
+Take the boxes again,
+but this time, a million of them.
+
+52
+00:02:43,715 --> 00:02:47,935
+An ordinary computer needs, on average,
+about half a million looks.
+
+53
+00:02:48,515 --> 00:02:51,375
+Grover's method needs
+fewer than eight hundred steps.
+
+54
+00:02:51,808 --> 00:02:53,508
+That sounds like a knockout.
+
+55
+00:02:53,628 --> 00:02:57,228
+Except that every one of those steps
+is painfully slow.
+
+56
+00:02:57,743 --> 00:02:59,963
+In 2021, researchers at Google
+
+57
+00:03:00,193 --> 00:03:03,513
+worked through one problem
+with this kind of speed-up.
+
+58
+00:03:03,823 --> 00:03:08,843
+The quantum computer would have to run
+for 320 days before it pulled ahead.
+
+59
+00:03:09,118 --> 00:03:11,878
+Ahead of a single ordinary processor core.
+
+60
+00:03:12,458 --> 00:03:16,778
+Give the other side a thousand cores,
+and it's 880 years.
+
+61
+00:03:17,251 --> 00:03:19,831
+So even for searching,
+the thing it's famous for,
+
+62
+00:03:19,911 --> 00:03:21,571
+it may not be worth the trouble.
+
+63
+00:03:24,041 --> 00:03:26,741
+For a really big win,
+the problem needs a hidden pattern
+
+64
+00:03:26,971 --> 00:03:29,384
+that the waves can lock on to.
+
+65
+00:03:29,483 --> 00:03:33,523
+The famous example
+comes from Peter Shor, in 1994.
+
+66
+00:03:34,403 --> 00:03:38,203
+Inside the problem of splitting a big
+number, there's a hidden rhythm.
+
+67
+00:03:38,923 --> 00:03:40,803
+And waves are very good at rhythm.
+
+68
+00:03:41,202 --> 00:03:43,862
+On a big enough machine,
+that would break much of the encryption
+
+69
+00:03:44,092 --> 00:03:46,102
+we've relied on for decades.
+
+70
+00:03:47,042 --> 00:03:49,682
+But that's mostly a reason
+to change the locks.
+
+71
+00:03:50,422 --> 00:03:52,782
+It's not much of a reason
+to want the machine.
+
+72
+00:03:55,192 --> 00:03:58,832
+The other big idea is older,
+and it's about nature itself.
+
+73
+00:03:59,461 --> 00:04:02,601
+In 1981, the physicist Richard Feynman
+
+74
+00:04:02,831 --> 00:04:05,761
+gave a talk about simulating the world
+on a computer.
+
+75
+00:04:06,276 --> 00:04:10,136
+"Nature isn't classical, dammit," he said,
+"and if you want to make
+
+76
+00:04:10,366 --> 00:04:13,736
+a simulation of nature,
+you'd better make it quantum mechanical."
+
+77
+00:04:15,143 --> 00:04:16,443
+Here's his problem.
+
+78
+00:04:17,123 --> 00:04:20,143
+The electrons in a molecule
+behave like our boxes.
+
+79
+00:04:20,883 --> 00:04:23,663
+Every possible arrangement
+gets its own bar.
+
+80
+00:04:24,109 --> 00:04:27,789
+With just seventy particles,
+each of them either up or down,
+
+81
+00:04:27,889 --> 00:04:30,089
+that's more than a billion trillion bars.
+
+82
+00:04:30,769 --> 00:04:33,649
+No computer on Earth
+can store the full list.
+
+83
+00:04:34,019 --> 00:04:36,579
+A quantum computer doesn't need the list.
+
+84
+00:04:36,979 --> 00:04:39,799
+Seventy qubits already behave that way.
+
+85
+00:04:40,132 --> 00:04:44,492
+So that's the great hope.
+Better catalysts. New materials.
+
+86
+00:04:44,732 --> 00:04:47,012
+Molecules we can't work out today.
+
+87
+00:04:47,192 --> 00:04:50,372
+And for years,
+that hope had a favourite example.
+
+88
+00:04:52,072 --> 00:04:55,252
+Some bacteria in the soil
+take nitrogen straight from the air
+
+89
+00:04:55,482 --> 00:04:58,952
+and turn it into ammonia,
+which plants can use to grow.
+
+90
+00:04:59,512 --> 00:05:01,972
+They do it at the temperature
+of the ground.
+
+91
+00:05:02,409 --> 00:05:05,309
+We do it in factories,
+at hundreds of degrees.
+
+92
+00:05:06,031 --> 00:05:10,711
+The bacteria use an enzyme, and at the
+heart of it sits a tiny cluster of atoms.
+
+93
+00:05:11,551 --> 00:05:13,531
+Mostly iron and sulphur.
+
+94
+00:05:13,791 --> 00:05:16,271
+Nobody fully understands how it works.
+
+95
+00:05:17,047 --> 00:05:22,087
+In 2017, researchers proposed it
+as a job for a quantum computer.
+
+96
+00:05:22,907 --> 00:05:24,707
+And it became the standard test.
+
+97
+00:05:25,387 --> 00:05:28,627
+How big a machine would you need
+to work out this one cluster?
+
+98
+00:05:29,235 --> 00:05:30,775
+There was just one hitch.
+
+99
+00:05:31,475 --> 00:05:33,795
+The first version of the test
+could be solved on a laptop.
+
+100
+00:05:34,025 --> 00:05:36,035
+In a few hours.
+
+101
+00:05:36,538 --> 00:05:39,858
+The chemist Garnet Chan
+and his colleagues pointed that out,
+
+102
+00:05:39,938 --> 00:05:43,338
+and came up with a harder version,
+closer to the real thing.
+
+103
+00:05:43,978 --> 00:05:45,818
+That became the new test.
+
+104
+00:05:46,435 --> 00:05:49,755
+Late in 2025, Google's quantum team wrote
+
+105
+00:05:49,985 --> 00:05:54,055
+that despite intense effort,
+no ordinary method had solved the cluster
+
+106
+00:05:54,285 --> 00:05:56,815
+accurately enough
+to explain its chemistry.
+
+107
+00:05:58,245 --> 00:06:02,685
+In early January 2026,
+Chan's group said they'd solved the test.
+
+108
+00:06:02,765 --> 00:06:05,045
+With ordinary computers.
+
+109
+00:06:05,745 --> 00:06:07,245
+A great many of them.
+
+110
+00:06:08,175 --> 00:06:12,075
+The cluster was complicated,
+just not in the way people had feared.
+
+111
+00:06:12,655 --> 00:06:14,995
+There were a lot of possible arrangements.
+
+112
+00:06:15,235 --> 00:06:19,015
+But most of them were fairly simple,
+and you could rank them.
+
+113
+00:06:19,439 --> 00:06:22,119
+To be fair,
+that's a simplified model, at rest.
+
+114
+00:06:22,759 --> 00:06:24,379
+It's not the whole reaction.
+
+115
+00:06:25,139 --> 00:06:26,959
+And it took specialists years.
+
+116
+00:06:27,719 --> 00:06:31,219
+A quantum computer might one day
+do that sort of thing as routine.
+
+117
+00:06:31,785 --> 00:06:34,405
+But it shows you who the real opponent is.
+
+118
+00:06:35,025 --> 00:06:37,585
+A quantum computer
+isn't racing your laptop.
+
+119
+00:06:38,365 --> 00:06:42,905
+It's racing every clever idea people
+haven't had yet about ordinary computers.
+
+120
+00:06:45,305 --> 00:06:47,085
+And that race keeps going.
+
+121
+00:06:47,625 --> 00:06:51,785
+In July 2026,
+IBM and the University of Chicago
+
+122
+00:06:52,015 --> 00:06:55,065
+announced a calculation
+that ordinary computers,
+
+123
+00:06:55,185 --> 00:06:57,625
+they said, couldn't practically match.
+
+124
+00:06:58,131 --> 00:07:03,191
+Two weeks later, another team
+simulated it on 256 graphics chips.
+
+125
+00:07:04,031 --> 00:07:06,711
+IBM's side posted a harder version.
+
+126
+00:07:07,151 --> 00:07:10,651
+In November, a different team said
+they could match that too.
+
+127
+00:07:11,371 --> 00:07:12,571
+With eight chips.
+
+128
+00:07:12,702 --> 00:07:16,542
+Within days, IBM's side had posted
+a harder one again.
+
+129
+00:07:16,950 --> 00:07:19,270
+Other experiments have held up better,
+
+130
+00:07:19,370 --> 00:07:22,150
+and experts still argue
+about who's really ahead.
+
+131
+00:07:22,456 --> 00:07:25,556
+But most of those problems
+were picked because they're hard.
+
+132
+00:07:26,156 --> 00:07:28,536
+Not because anybody needed the answer.
+
+133
+00:07:31,026 --> 00:07:34,746
+So why not just build a bigger one?
+Because of mistakes.
+
+134
+00:07:35,446 --> 00:07:39,506
+Even on a good machine,
+roughly one step in a thousand goes wrong.
+
+135
+00:07:39,907 --> 00:07:42,147
+At that rate, after a thousand steps,
+
+136
+00:07:42,247 --> 00:07:45,487
+the chance that nothing has gone wrong
+is about one in three.
+
+137
+00:07:45,827 --> 00:07:48,807
+And a serious calculation
+can need billions.
+
+138
+00:07:49,512 --> 00:07:50,712
+There is a fix.
+
+139
+00:07:51,392 --> 00:07:54,372
+You spread one reliable qubit
+across many unreliable ones,
+
+140
+00:07:54,602 --> 00:07:56,232
+and keep checking them for errors.
+
+141
+00:07:57,012 --> 00:08:00,272
+It works. On a small scale, so far.
+
+142
+00:08:00,578 --> 00:08:02,918
+But it eats qubits, and it eats time.
+
+143
+00:08:03,578 --> 00:08:06,438
+And that's a big part of why
+each step is so slow.
+
+144
+00:08:07,297 --> 00:08:10,257
+For serious chemistry,
+many estimates come out at around
+
+145
+00:08:10,487 --> 00:08:12,717
+a hundred thousand qubits, or more.
+
+146
+00:08:13,217 --> 00:08:16,297
+Most of today's processors
+have hundreds at best.
+
+147
+00:08:18,707 --> 00:08:20,327
+So, what is it good for?
+
+148
+00:08:20,807 --> 00:08:22,307
+The honest list is short.
+
+149
+00:08:22,867 --> 00:08:25,287
+Simulating things
+that are quantum themselves.
+
+150
+00:08:25,627 --> 00:08:27,147
+Breaking certain codes.
+
+151
+00:08:27,377 --> 00:08:30,967
+And a few other problems
+with the right hidden pattern.
+
+152
+00:08:31,754 --> 00:08:34,174
+Not your email. Not your games.
+
+153
+00:08:34,734 --> 00:08:36,574
+It's not just a faster computer.
+
+154
+00:08:38,254 --> 00:08:42,074
+Think of a microscope.
+It isn't a better pair of glasses.
+
+155
+00:08:42,594 --> 00:08:44,354
+It's useless for reading a menu.
+
+156
+00:08:44,751 --> 00:08:47,751
+And still, there are things
+you'd never see without one.
+
+157
+00:08:49,361 --> 00:08:52,201
+Building the microscope
+is only half of the job.
+
+158
+00:08:52,741 --> 00:08:55,981
+The other half is finding something
+worth putting under it.
+
+159
+00:08:58,351 --> 00:09:00,251
+So here's a question for you.
+
+160
+00:09:00,891 --> 00:09:03,911
+If you had one hour
+on a quantum computer that really worked,
+
+161
+00:09:03,991 --> 00:09:05,731
+what would you want it to work out?
+
+162
+00:09:06,111 --> 00:09:07,541
+Let me know in the comments.
