@@ -1,0 +1,843 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat ze 217). PALETA: BG #0f1317, INK #e6e4dc, MUTED #66707a, DIM #1b2229. Tři barvy = tři věci, které musí přežít: 1) PREDMET #9aa7b3 (ocel) = nosič, předmět. 2) CTECKA #7fb9a6 = přístroj nebo program, který čte. 3) OBSAH #e0a34e (jantar) = to, co je uvnitř; nic jiného jantarové není. CHYBA #cf5f4a = VÝHRADNĚ zánik (mrtvý disk, chyba, oheň). Čárkovaně = není, nebo jen odhad. PÁTEŘ osa50(): vodorovná osa 0–50 let, vždy na týchž souřadnicích v DOLNÍ polovině (y = 900, kresba nad ní jen do y = 610): S09, S12, S15, S27, S58, S67, S68, S69. VÝPLATA v S68: tatáž osa rozdělená na deset pětiletých úseků, snímek po nich skáče. RÝM snimek(): jedna malá fotka (dům a slunce) = tvoje data; pořád týž tvar. RÝM trojice(): PŘEDMĚT – ČTEČKA – VÝZNAM na pevných místech: S10, S11, S12, S28, S32, S41. RÝM dvojradek(): tabulka 2 × 2, řádky THE OBJECT / WHAT'S IN IT: S07, S08, S45, S46, tatáž poloha; hlavní myšlenka videa, uchovat předmět není totéž co uchovat obsah. VÝZVA za S17 a S58: S17, S18, S58, S59 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S68–S70 mají horní polovinu volnou. | První obrazovka = milion lidí plní jednu schránku. Tečky jsou vzorek, ne počet: žádné tvrzení o jejich množství.",
+   "diagram_generator": "uvod",
+   "diagram": "Tisíce drobných lístků se slétají do jedné schránky. 1986, MORE THAN 1,000,000 PEOPLE.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "note": "Tady se poprvé ukáže snimek(). Obsah lístků obecný, necitovat vymyšlený text.",
+   "diagram_generator": "uvod",
+   "diagram": "Tři lístky zblízka: mapa ulice, dům, talíř s obědem; uprostřed snimek().",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "note": "2986 = 1986 + 1000, assert. Není to osa50(), jiné měřítko: kreslit jinam a tenčeji.",
+   "diagram_generator": "uvod",
+   "diagram": "Lístek letí po ose z 1986 k 2986, konec osy se ztrácí v dálce.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "note": "30 cm = 12 palců, týž poloměr (assert).",
+   "diagram_generator": "uvod",
+   "diagram": "Dva laserové disky, vedle nich obrys LP desky stejného průměru. Lístky se do nich vsypou.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S05",
+   "source": "archive",
+   "effect": "slow_zoom_in",
+   "visual": "images/S05.png",
+   "note": "Rytina Great a Little Domesday z knihy z roku 1900, volné dílo. Pomalý nájezd, kresba to snese.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:Domesday-book-1804x972.jpg",
+    "pick": 0,
+    "grade": {
+     "vignette": false,
+     "fit": 0.9,
+     "saturation": 70,
+     "popisek": "DOMESDAY BOOK, IN AN ENGRAVING FROM 1900",
+     "fit_bg": "#0f1317",
+     "levels": "0%,122%"
+    }
+   },
+   "pause": 0.8
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "note": "Disky vyšly v 11/1986, noviny 3. 3. 2002 = 15 let. Název novin nevypisovat, stačí NEWSPAPER, 2002.",
+   "diagram_generator": "dvojice",
+   "diagram": "Vlevo disk, vpravo kniha, pod nimi letopočty 1986 a 1086; nad nimi se otevřou noviny 2002.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "note": "Zavádí dvojradek(). Slova z novin v uvozovkách nemusí být, scénář je připisuje novinám.",
+   "diagram_generator": "dvojice",
+   "diagram": "dvojradek(): DISCS a BOOK. U disků obsah zhasne: UNREADABLE. U knihy svítí: FINE.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "note": "OBRAT: disk je v pořádku, čárkovaná je čtečka. Nesmí vypadat poškozeně.",
+   "diagram_generator": "dvojice",
+   "diagram": "Tatáž tabulka: u disků se řádek THE OBJECT rozsvítí celý, chybí jen čtečka (čárkovaný přehrávač).",
+   "pause": 1.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "note": "Zavádí páteř.",
+   "diagram_generator": "osa",
+   "diagram": "osa50(): vlevo snimek(), vpravo u 50 let otazník. Pod snímkem prázdné místo na nosič.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S10",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "note": "Zavádí trojice(). Škrtat otázku NE, platí pro první způsob.",
+   "diagram_generator": "trojice",
+   "diagram": "Otázka WHAT SHOULD YOU SAVE IT ON? se přesune k první ze tří prázdných přihrádek; další dvě zůstanou bez odpovědi.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "note": "Tři způsoby, tři barvy.",
+   "diagram_generator": "trojice",
+   "diagram": "trojice(): disk se rozpadá, přehrávač mizí, list s bajty ztrácí význam. Rozsvěcují se s hlasem.",
+   "pause": 1.8,
+   "anim": "animace",
+   "vycet": 0.3
+  },
+  {
+   "id": "S12",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "note": "Kapitola 1.",
+   "diagram_generator": "trojice",
+   "diagram": "Z trojice zůstane svítit první přihrádka, zvětší se v ní pevný disk.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "note": "Police je vzorek. Bez loga Backblaze.",
+   "diagram_generator": "disky",
+   "diagram": "Police plná disků, počítadlo MORE THAN 200,000 DRIVES.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "note": "assert 35 a 50. Padesátka čárkovaně nebo s nápisem ESTIMATE: je to extrapolace.",
+   "diagram_generator": "disky",
+   "diagram": "100 disků v mřížce 10 × 10: po šesti letech 35 zhasne, ke konci jich je zhaslých 50. BACKBLAZE’S ESTIMATE, 2021.",
+   "pause": 0.45,
+   "anim": "animace"
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "note": "ILUSTRACE, ne předpověď: novější disky vydrží déle (Backblaze 2025), proto bez počtu.",
+   "diagram_generator": "osa",
+   "diagram": "osa50() vyplněná disky za sebou, snímek přechází z jednoho na druhý. SEVERAL DRIVES, ONE AFTER ANOTHER (ILLUSTRATION).",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "note": "Hodnoty z tabulky NIST IR 8387. Nadpis tabulky: COPY IT WITHIN.",
+   "diagram_generator": "disky",
+   "diagram": "Zásuvka s diskem a s SSD. Vedle tabulka se dvěma řádky: HARD DISK < 2 YEARS, SSD < 1 YEAR.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "note": "Čárkovaná část bez konce a bez čísla: nevíme, kdy selže. Levý dolní roh prázdný kvůli výzvě.",
+   "diagram_generator": "disky",
+   "diagram": "Tatáž tabulka; za značkou 2 roky pokračuje život disku čárkovaně dál.",
+   "pause": 2.2,
+   "anim": "animace",
+   "vyzva": true
+  },
+  {
+   "id": "S18",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "note": "Skutečné M-Disky. Levý dolní roh nechat klidný (výzva dobíhá).",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:M-DISC 01.jpg",
+    "pick": 0,
+    "grade": {
+     "vignette": false,
+     "fit": 0.86,
+     "saturation": 85,
+     "popisek": "M-DISC",
+     "fit_bg": "#0f1317"
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "id": "S19",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "note": "Popisky DYE a NO DYE. Nekreslit sklo ani kámen, řez je zjednodušený: NOT TO SCALE.",
+   "diagram_generator": "mdisc",
+   "diagram": "Řez dvěma disky: v prvním vrstva barviva, která bledne, ve druhém vrstva bez barviva s vypálenými jamkami.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S20",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "note": "U čísla MUSÍ být, kdo to říká.",
+   "diagram_generator": "mdisc",
+   "diagram": "1,332 YEARS, SAYS THE MAKER, 2013. Pruh v poctivém měřítku přeteče obraz, pod ním 50 YEARS.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "note": "85 % je ve zprávě LNE.",
+   "diagram_generator": "mdisc",
+   "diagram": "Disk se zasune do komory: 90 °C, 85 % HUMIDITY. Štítek FRENCH NATIONAL TEST LABORATORY, 2012.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "note": "250 h a 500 h. Běžné disky hasnou taky, ani jeden sloupec nevypadá jako vítěz.",
+   "diagram_generator": "mdisc",
+   "diagram": "V komoře disk a vedle něj běžné disky. Počítadlo 10 DAYS: TOO MANY ERRORS, 21 DAYS: UNREADABLE.",
+   "pause": 1.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "note": "Deset dní v komoře není životnost: pod číslem AT 90 °C, jinak by kresba srovnávala nesrovnatelné.",
+   "diagram_generator": "mdisc",
+   "diagram": "Vlevo 1,332 YEARS, vpravo 10 DAYS, mezi nimi otazník.",
+   "pause": 0.45,
+   "anim": "animace"
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "note": "Osy popsané, bez čísel u výsledků: ILLUSTRATION.",
+   "diagram_generator": "mdisc",
+   "diagram": "Graf: teplota proti životnosti, body jen u vysokých teplot, od nich dvě čárkované přímky k pokojové teplotě do dvou různých míst.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "note": "Tatáž tabulka jako v S16, stejné souřadnice.",
+   "diagram_generator": "mdisc",
+   "diagram": "Tabulka z S16 dostane třetí řádek: M-DISC, AT LEAST 100 YEARS. Vedou k ní dva listy zpráv, na jednom je razítko komory z S21.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "note": "FORECAST, ne MEASUREMENT.",
+   "diagram_generator": "mdisc",
+   "diagram": "Krabice s nápisem 100 YEARS; vedle krátký plný kousek MEASURED a za ním dlouhý čárkovaný pruh FORECAST.",
+   "pause": 1.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "note": "",
+   "diagram_generator": "osa",
+   "diagram": "osa50(): jediný disk přes celou osu a daleko za ni, snímek na něm sedí v klidu.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "note": "Kapitola 2.",
+   "diagram_generator": "trojice",
+   "diagram": "trojice(): první přihrádka má fajfku, rozsvítí se druhá.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S29",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S29.png",
+   "note": "Kompletní systém i s diskem: přehrávač, počítač, monitor, trackball. Přesně ta sestava, o které je řeč.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:BBC Master AIV (Domesday System) (1).jpg",
+    "pick": 0,
+    "grade": {
+     "vignette": false,
+     "saturation": 90,
+     "popisek": "THE DOMESDAY SYSTEM: PLAYER, COMPUTER, DISC"
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "note": "Hrstka = pět obrysů, bez čísla. Disk nesmí pohasnout.",
+   "diagram_generator": "cteni",
+   "diagram": "Řada přehrávačů, které jeden po druhém mizí, zbude několik. Disk pod nimi září beze změny.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "note": "",
+   "diagram_generator": "cteni",
+   "diagram": "Krabice domácích DVD a notebook bez mechaniky. Disk hledá podél boku štěrbinu a nenajde ji.",
+   "pause": 1.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "note": "Kapitola 3.",
+   "diagram_generator": "trojice",
+   "diagram": "trojice(): dvě fajfky, třetí přihrádka je list s bajty a otazník.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "note": "",
+   "diagram_generator": "format",
+   "diagram": "Z 1992 vyjdou dvě cesty, na obou týž snimek().",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S34",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S34.png",
+   "note": "Skutečný přehrávač Photo CD kolem 1995.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:Kodak photocd hg.jpg",
+    "pick": 0,
+    "grade": {
+     "vignette": false,
+     "saturation": 85,
+     "fit": 0.92,
+     "popisek": "KODAK PHOTO CD PLAYER, ABOUT 1995",
+     "fit_bg": "#0f1317"
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "note": "Kroky obecně 1–4, nepředstírat text normy.",
+   "diagram_generator": "format",
+   "diagram": "Dokument s očíslovanými kroky, snímek jím projde a vyjde menší. JPEG.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "note": "Citát doslova z Encyclopedia of Graphics File Formats, uvést zdroj malým písmem.",
+   "diagram_generator": "format",
+   "diagram": "Vlevo otevřený recept, kolem něj přibývají programy. Vpravo zavřený recept KODAK; pod ním citát z příručky „KODAK WILL NOT DIVULGE THE DETAILS OF THE FORMAT“.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "note": "Soubory šly otevřít čím dál hůř: police ztlumená, ne červená.",
+   "diagram_generator": "format",
+   "diagram": "Zavřený recept zhasne, pod ním zůstane police se 7,000+ snímky.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "note": "Portrét jen silueta, žádná skutečná osoba.",
+   "diagram_generator": "format",
+   "diagram": "Daguerrotypie v oválném rámečku svítí, vedle ní její sken na Photo CD zhasíná.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S39",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S39.png",
+   "note": "Totéž rozvržení otevřeného receptu jako S36.",
+   "diagram_generator": "format",
+   "diagram": "Snímek JPEG se otevře na telefonu. Od otevřeného receptu vede cesta k mnoha přístrojům.",
+   "pause": 1.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "note": "Bez loga služeb.",
+   "diagram_generator": "trojice",
+   "diagram": "Dobrý soubor pod zámkem, klíč drží jediná silueta; ta poodejde.",
+   "pause": 0.45,
+   "anim": "animace"
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "note": "",
+   "diagram_generator": "trojice",
+   "diagram": "trojice(): tři fajfky a přes ně zámek. Pak vše zhasne a zůstane otázka WHAT DOES WORK?",
+   "pause": 2.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "note": "Čísla z Filangieriho zprávy (more than / about). Bez vojáků a bez symbolů.",
+   "diagram_generator": "neapol",
+   "diagram": "Vila v noci, u ní hoří okna. 30,000 VOLUMES, 50,000 PARCHMENTS. NEAR NAPLES, SEPTEMBER 1943.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "note": "Bez čitelného textu stránky.",
+   "diagram_generator": "neapol",
+   "diagram": "Z polic vystoupí jediný svazek, obsah v něm jantarově. THE ONLY MANUSCRIPT. Okraje začnou hořet.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S44",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "note": "Obsah se přesunul DŘÍV než oheň: na ose 1653 vlevo od 1943, šipka vede z rukopisu do tisku, ne z popela.",
+   "diagram_generator": "neapol",
+   "diagram": "Dva pruhy na poctivé časové ose: rukopis končí v ohni 1943, v roce 1653 z něj vede jantarová šipka do tištěné knihy a ta trvá dodnes.",
+   "pause": 0.3,
+   "anim": "animace"
+  },
+  {
+   "id": "S44b",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S44b.png",
+   "note": "JINÝ rukopis z TÉHOŽ požáru (registr Fridricha II., shořel 30. 9. 1943, doloženo Carbonetti Vendittelli); snímek vyšel tiskem 1910. Popisek to MUSÍ říct, Catalogus to není. Na výšku: fit, okolí v barvě pozadí.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:Naples, Regio Archivio di Stato, Regestum Friderici II. imperatoris, 1240, fol. 71v.jpg",
+    "pick": 0,
+    "grade": {
+     "vignette": false,
+     "fit": 0.78,
+     "saturation": 60,
+     "popisek": "ANOTHER BOOK LOST IN THE SAME FIRE, PHOTOGRAPHED BY 1910",
+     "fit_bg": "#0f1317",
+     "levels": "0%,122%"
+    }
+   },
+   "pause": 1.0
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "note": "VÝPLATA S07, tatáž poloha (registr invariantů). „Almost nobody“: obsah disků ztlumený, ne přeškrtnutý.",
+   "diagram_generator": "dvojice",
+   "diagram": "dvojradek(): DISCS a NAPLES. U disků předmět svítí a obsah ne, u Neapole předmět shořel a obsah svítí. Přesné zrcadlo.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "note": "Hlavní myšlenka videa.",
+   "diagram_generator": "dvojice",
+   "diagram": "Tabulka se rozestoupí na dva řádky: KEEP THE OBJECT a KEEP WHAT'S IN IT.",
+   "pause": 2.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "note": "",
+   "diagram_generator": "zachrana",
+   "diagram": "Disky z S30 a k nim se natáhne ruka.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "note": "Okno ve stylu Windows. Bez portrétu.",
+   "diagram_generator": "zachrana",
+   "diagram": "Nahoře nový počítač, v jeho okně obrys starého. Dole police v domácí pracovně, jedna páska svítí.",
+   "pause": 0.45,
+   "anim": "animace"
+  },
+  {
+   "id": "S49",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "note": "Adresu nevymýšlet.",
+   "diagram_generator": "zachrana",
+   "diagram": "Obsah se přesune do okna prohlížeče: DOMESDAY ON THE WEB, 2004. Kolem přibývají diváci.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "note": "Beat, beze změny kompozice.",
+   "diagram_generator": "zachrana",
+   "diagram": "Totéž okno svítí v klidu.",
+   "pause": 0.5,
+   "dovetek": "Now listen to it closely."
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "note": "Beat.",
+   "diagram_generator": "zachrana",
+   "diagram": "Totéž okno, světlo o kousek poklesne.",
+   "pause": 0.4,
+   "naveti": "You might think the case is closed."
+  },
+  {
+   "id": "S51b",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51b.png",
+   "note": "Beat, obraz beze změny.",
+   "diagram_generator": "zachrana",
+   "diagram": "Totéž co S51.",
+   "pause": 0.8,
+   "naveti": "You might think the case is closed."
+  },
+  {
+   "id": "S52",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S52.png",
+   "note": "Smrt skutečného člověka: žádná ikona, žádný kříž, žádná červená.",
+   "diagram_generator": "zachrana",
+   "diagram": "Totéž okno potichu zhasne. Zůstane prázdný rám a letopočet 2008.",
+   "pause": 1.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "note": "assert pořadí let. Mezera 2008–2011 prázdná.",
+   "diagram_generator": "zachrana",
+   "diagram": "Osa 2004 – 2008 – 2011 – 2018 – TODAY: obsah skáče z okna do okna, poslední stojí v archivu.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "note": "Předobraz S69: táž kresba předání.",
+   "diagram_generator": "zachrana",
+   "diagram": "Řetěz siluet, každá předává obsah další. AGAIN AND AGAIN.",
+   "pause": 2.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "note": "",
+   "diagram_generator": "kniha",
+   "diagram": "Zpátky kniha, sama uprostřed.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "note": "Bez bomb a letadel. Vězení se nezmiňuje.",
+   "diagram_generator": "kniha",
+   "diagram": "Kniha dostane nové desky (1819) a dvakrát odjede z obrysu Londýna a vrátí se: 1914–18, 1939–45.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S57",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S57.png",
+   "note": "Dvě snahy o uchování naráz, stejně velké.",
+   "diagram_generator": "kniha",
+   "diagram": "Nahoře lis na disky, dole rozebraná kniha, listy se jeden po druhém opraví. Obojí 1984–86.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "note": "Úseky jsou ilustrace, ne doložené opravy: bez letopočtů. Levý dolní roh prázdný kvůli výzvě.",
+   "diagram_generator": "osa",
+   "diagram": "Dlouhá osa 900 let složená z mnoha krátkých úseků, každý drží jiná silueta.",
+   "pause": 2.4,
+   "anim": "animace",
+   "vyzva": true
+  },
+  {
+   "id": "S59",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S59.png",
+   "note": "assert 35, tatáž mřížka jako S14. Předpoklad zůstane v obraze až do S63. Levý dolní roh prázdný.",
+   "diagram_generator": "sance",
+   "diagram": "Mřížka 100 disků z S14, 35 zhaslých. Nápis EACH ONE FAILS ON ITS OWN.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "note": "assert 1/0,35² ≈ 8,2.",
+   "diagram_generator": "sance",
+   "diagram": "Dva disky a pod nimi 8 teček, jedna zhasne. 1 IN 8, AFTER 6 YEARS.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S62",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "note": "assert 300 teček. ABOUT musí být v obraze (240–390 podle odhadu).",
+   "diagram_generator": "sance",
+   "diagram": "Dva disky, nad nimi kalendář s měsíčními fajfkami; mrtvý se hned vymění za nový. 300 teček, jedna zhasne: ABOUT 1 IN 300.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "note": "Porovnání 2 : 2, čtyři disky vypuštěné po druhém fact checku. Rozdíl dělá silueta.",
+   "diagram_generator": "sance",
+   "diagram": "Vedle sebe dva zapomenuté disky a dva hlídané, u těch druhých silueta. MORE THAN 30× SAFER.",
+   "pause": 1.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S64",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S64.png",
+   "note": "Pořadí: nejdřív oba ohrožené, pak přesun.",
+   "diagram_generator": "sance",
+   "diagram": "Dům se dvěma disky, přes celý dům jeden stín; jeden disk se předtím přesune do druhého domu.",
+   "pause": 1.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "note": "",
+   "diagram_generator": "doma",
+   "diagram": "Seznam: MORE THAN ONE COPY, ONE SOMEWHERE ELSE, BORING FORMATS.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S66",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S66.png",
+   "note": "Heslo na lístku nekreslit.",
+   "diagram_generator": "doma",
+   "diagram": "Nový počítač, snímky do něj přejdou a pár se jich otevře. Pak lístek WHERE IT IS / HOW TO GET IN pro druhou siluetu.",
+   "pause": 2.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "note": "Návrat otázky, tatáž poloha.",
+   "diagram_generator": "osa",
+   "diagram": "osa50() přesně jako v S09: snímek vlevo, otazník vpravo, otázka HOW DO YOU KEEP IT?",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S68",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S68.png",
+   "note": "Beat: scéna oddělená kvůli pauze, obraz se nemění, jen čeká. Horní polovina volná.",
+   "diagram_generator": "osa",
+   "diagram": "Holá osa se snímkem na začátku, bez otazníku a bez nosičů.",
+   "pause": 0.7,
+   "naveti": "So what is the answer?"
+  },
+  {
+   "id": "S68b",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S68b.png",
+   "note": "assert 10 × 5 = 50. Horní polovina volná. Skoky začnou až se slovy Ten times.",
+   "diagram_generator": "osa",
+   "diagram": "VÝPLATA: tatáž osa se rozdělí na deset pětiletých úseků, v každém jiný nosič, snímek po nich doskáče až na konec.",
+   "pause": 1.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S69",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S69.png",
+   "note": "Předání jako v S54, uprostřed osy, ne na konci: hlas říká „somewhere along the way“. Horní polovina volná.",
+   "diagram_generator": "osa",
+   "diagram": "Uprostřed osy přebírá snímek druhá silueta, osa za padesátkou pokračuje čárkovaně.",
+   "pause": 2.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S70",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S70.png",
+   "note": "Klidná deska pro závěrečnou obrazovku. Horní polovina volná.",
+   "diagram_generator": "osa",
+   "diagram": "Jen dole: snimek() a vedle něj prázdná silueta s otazníkem.",
+   "pause": 2.5
+  }
+ ]
+}

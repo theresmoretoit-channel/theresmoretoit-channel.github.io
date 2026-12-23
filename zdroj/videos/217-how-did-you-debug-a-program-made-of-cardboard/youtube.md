@@ -1,6 +1,6 @@
 # YouTube — 217 „How Did You Debug a Program Made of Cardboard?“
 
-Stav: podklady hotové 2026-12-23, **nahráno** (`Iq4w2xD3scA`, soukromé). `script.md` 0.5, 571,7 s (9:32).
+Stav: podklady hotové 2026-12-23, **nahráno** (`Iq4w2xD3scA`), vychází 2026-12-29 21:00. `script.md` 0.5, 571,7 s (9:32).
 
 | | |
 |---|---|
