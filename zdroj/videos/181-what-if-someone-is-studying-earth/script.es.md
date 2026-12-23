@@ -127,8 +127,8 @@ Pero aquí tenemos que ir con cuidado.
 <!-- S26 -->
 Que un lugar pudiera interesar
 a un observador hipotético
-no significa que cualquier cosa
-vista cerca de él lo esté observando.
+no significa que algo
+visto cerca de ese lugar lo esté observando.
 
 <!-- S27 -->
 Aun así, nos da una forma útil
@@ -162,8 +162,8 @@ Eso no los convierte en naves espaciales.
 <!-- S32 -->
 Y cuando algo en el cielo
 cerca de un lugar sensible queda sin explicar,
-puede ser un dron de aficionado, vigilancia
-o un avión visto desde un ángulo extraño.
+puede ser un dron de aficionado, un vuelo de vigilancia
+o una aeronave vista desde un ángulo extraño.
 O puede que los datos simplemente no sean
 lo bastante buenos para saberlo.
 
@@ -185,16 +185,16 @@ mejor documentados cerca de una base militar.
 
 <!-- S36 -->
 En diciembre de 1980,
-aviadores estadounidenses de la RAF Woodbridge,
+militares de la USAF en la base RAF Woodbridge,
 en el este de Inglaterra,
 vieron luces extrañas
 en el bosque de Rendlesham,
 justo a las afueras de la base.
 
 <!-- S37 -->
-De Woodbridge y su base gemela,
-Bentwaters, se dijo a menudo
-que almacenaban armas nucleares.
+Muchos medios contaron que Woodbridge
+y su base gemela, Bentwaters,
+almacenaban armas nucleares.
 El Reino Unido nunca
 lo ha confirmado ni desmentido.
 
@@ -221,7 +221,7 @@ con una luz roja pulsante.
 
 <!-- S41 -->
 El memorando de Halt también recogía
-tres hendiduras en el suelo,
+tres depresiones en el suelo,
 mediciones de radiación
 y las luces extrañas
 que él mismo vio la segunda noche.
@@ -243,7 +243,7 @@ identificaron una de las luces intermitentes
 como el faro de Orford Ness,
 a unos 8 kilómetros, en la costa.
 En la cinta de Halt, uno de los intervalos
-coincide con su destello cada 5 segundos.
+coincide con su ritmo: un destello cada 5 segundos.
 
 <!-- S45 -->
 Una bola de fuego brillante cruzó el cielo
@@ -253,18 +253,18 @@ Podría explicar las luces
 que algunos testigos vieron descender.
 
 <!-- S46 -->
-Las mediciones de radiación fueron mínimas.
-Más tarde, los expertos las consideraron
+Los valores de radiación fueron mínimos.
+Más tarde, los expertos los consideraron
 de poca o ninguna importancia,
 y el medidor militar no estaba hecho
 para medir con precisión niveles tan bajos.
 
 <!-- S47 -->
-¿Y las hendiduras?
+¿Y las depresiones?
 La policía pensó que podría
 haberlas hecho un animal.
 Un guardabosques de la zona las identificó después
-como escarbaduras de conejo.
+como sitios donde habían escarbado conejos.
 
 <!-- S48 -->
 Algunos testigos siguen sin estar de acuerdo.
@@ -335,12 +335,12 @@ algo de lo que se ha visto en nuestros cielos.
 
 <!-- S59 -->
 La física desconocida no es un cheque en blanco.
-No nos permite suponer
-cualquier tecnología que nos convenga.
+No nos permite dar por hecho
+que exista cualquier tecnología que nos convenga.
 
 <!-- S60 -->
 Y hay otra cosa más
-que una sonda así no necesitaría: prisa.
+que una sonda así no tendría: prisa.
 
 <!-- S61 -->
 En 1960, el astrónomo Ronald Bracewell
@@ -352,10 +352,10 @@ Podrían orbitar estrellas prometedoras
 y escuchar señales de origen tecnológico.
 Y si detectaban una civilización,
 podrían devolverle sus propias señales
-y anunciar así su presencia.
+y hacerle saber así que están ahí.
 
 <!-- S63 -->
-No tendría que volver a casa.
+Una sonda así no tendría que volver a casa.
 No necesitaría tripulación.
 Podría simplemente esperar.
 
@@ -449,7 +449,7 @@ no tienen ni idea de que los están estudiando.
 <!-- S80 -->
 No porque la sonda sea invisible.
 Sino porque no tienen ningún motivo
-para reconocerla como lo que es.
+para darse cuenta de lo que es en realidad.
 
 <!-- S81 -->
 Solemos imaginar el primer contacto
@@ -481,7 +481,7 @@ y preguntarse quién más hay ahí fuera.
 
 <!-- S86 -->
 Puede que simplemente seamos
-la siguiente a la que están observando.
+la siguiente a la que están mirando.
 
 <!-- S87 -->
 Así que aquí va una pregunta para ti.

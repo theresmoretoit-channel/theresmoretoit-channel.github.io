@@ -52,7 +52,7 @@ artık yıldızlararası uzayda.
 
 <!-- S10 -->
 Kasım 2026'da
-Dünya'dan bir ışık günü uzaklığı geçti.
+Dünya'ya uzaklığı bir ışık gününü aştı.
 Alfa Centauri ise
 yaklaşık 1.600 kat daha uzakta.
 
@@ -81,7 +81,7 @@ neredeyse saçma bir hal alıyor.
 Yiyecek, su, oksijen, radyasyon,
 tıbbi bakım, ruh sağlığı.
 Binlerce yıl süren bir yolculuk
-kuşaklar boyu yolcu gerektirirdi,
+art arda birkaç kuşak yolcu gerektirirdi,
 ya da elimizde olmayan bir teknoloji.
 
 <!-- S16 -->
@@ -91,14 +91,14 @@ Neden insan gönderelim ki?
 
 <!-- S17 -->
 Robotik uzay araçlarının havaya,
-yiyeceğe ya da uygun bir sıcaklığa ihtiyacı yok.
+yiyeceğe ya da konforlu bir sıcaklığa ihtiyacı yok.
 Bir insanı neredeyse anında
 öldürecek yerlerde hayatta kalırlar.
 
 <!-- S18 -->
 Çok daha küçük de olabilirler:
-tek bir amaç için yapılmış bir makine,
-bilimsel veri toplamak.
+tek bir amaç için tasarlanmış bir makine,
+o amaç da bilimsel veri toplamak.
 
 <!-- S19 -->
 Ne kadar küçük?
@@ -108,8 +108,8 @@ ağırlığında sondalar önerdi.
 
 <!-- S20 -->
 Dünya'daki dev lazerler
-onları ince yelkenlerle
-ışık hızının beşte birine kadar iterdi.
+ince yelkenleri sayesinde onları
+ışık hızının beşte birine kadar hızlandırırdı.
 Alfa Centauri'ye
 20 yıldan biraz fazla sürede varabilirlerdi.
 
@@ -140,7 +140,7 @@ hiç gitmemize gerek yok.
 <!-- S25 -->
 Başka yıldızların etrafındaki
 gezegenler hakkında bildiklerimizin çoğu
-onların ışığını izlemekten geliyor.
+o yıldızların ışığını gözlemlemekten geliyor.
 
 <!-- S26 -->
 Bir gezegen yıldızının önünden geçtiğinde
@@ -197,7 +197,7 @@ Anteni Dünya'ya çevir.
 
 <!-- S35 -->
 Ama dört ışık yılı uzaklıktaki
-bir yıldıza giden sinyal
+bir yıldıza sinyalin ulaşması
 dört yıldan uzun sürer.
 Tek yön.
 
@@ -218,14 +218,14 @@ Sırada ne ölçülecek.
 Nelerden kaçınılacak.
 
 <!-- S39 -->
-Bunun küçük bir versiyonunu zaten yapıyoruz.
+Bunu küçük ölçekte zaten yapıyoruz.
 Mars bizden
 22 ışık dakikasına kadar uzak olabilir,
-bu yüzden kimse bir gezgin robotu canlı olarak süremez.
+bu yüzden kimse bir gezgin robotu gerçek zamanlı süremez.
 
 <!-- S40 -->
-Perseverance sürüşlerinin
-bir kısmını kendisi planlıyor,
+Perseverance sürüşlerinin bazı
+bölümlerini kendisi planlıyor,
 kendi gördüğü kayaların arasından
 bir yol seçerek.
 
@@ -307,8 +307,8 @@ ve bir şey arızalandığında
 yedek sistemlere geçiyor.
 
 <!-- S53 -->
-Ama gerçek bir mekanik
-ya da elektronik hasarı tek başına onarmak
+Ama bir sondanın gerçek bir mekanik
+ya da elektronik hasarı tek başına onarması
 çok daha büyük bir adım olurdu.
 
 <!-- S54 -->
@@ -343,7 +343,7 @@ ve her türlü teknoloji belirtisini inceliyor.
 Orada on yıllarca kalabilir.
 
 <!-- S60 -->
-Bulgularını eve bildiriyor,
+Bulgularını eve gönderiyor,
 ya da yol üzerindeki bir aktarma istasyonuna.
 Ama uygarlık
 onunla birlikte yolculuk etmiyor.
@@ -384,6 +384,6 @@ aynı sonuca bizden çok önce varmıştır.
 O zaman sana bir soru.
 Bir sonda kendi kararlarını vermek zorunda olsaydı,
 onu düzeltebilecek herkesten
-yıllarca uzaktayken,
+ışık yılları uzaktayken,
 neye tek başına karar vermesine izin verirdin?
 Yorumlarda bana yaz.

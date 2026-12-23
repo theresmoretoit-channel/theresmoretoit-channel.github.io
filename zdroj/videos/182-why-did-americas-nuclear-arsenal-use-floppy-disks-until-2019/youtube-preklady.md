@@ -38,7 +38,7 @@ Miksi Yhdysvaltain ydinasearsenaali käytti levykkeitä vuoteen 2019 asti?
 ```
 Tämä on kahdeksantuumainen levyke. Ensimmäisiin, joita IBM alkoi myydä vuonna 1971, mahtui noin kahdeksankymmentä kilotavua, vähemmän kuin yksi pieni valokuva puhelimessasi. Kesäkuuhun 2019 asti tällaiset levykkeet olivat osa yhtä niistä järjestelmistä, jotka välittävät presidentin käskyn Yhdysvaltain ydinasejoukoille. Kun toimittajat kysyivät syytä vuonna 2016, Pentagonin vastaus oli lyhyt: se toimii edelleen.
 
-Se kuulostaa tekosyyltä, mutta siinä on suurin osa vastauksesta. Video näyttää, mitä levykkeet oikeasti tekivät (ne eivät laukaisseet mitään: järjestelmä välitti hätätoimintaviestejä), ja miksi ydinaseiden johtamisjärjestelmän täytyy toimia yhtä aikaa aina ja ei koskaan. Se käy läpi kaksi välikohtausta, joissa pieni osa ratkaisi: vuonna 2010 piirikortti, joka jäi kahdeksasosatuuman verran vajaaksi paikastaan, esti laukaisumiehistöjä valvomasta viittäkymmentä Minuteman-ohjusta lähes tunnin ajan, ja vuonna 1980 viallinen siru sai varoitusnäytön näyttämään sukellusveneistä kohti Yhdysvaltoja laukaistuja ohjuksia. Sen jälkeen video kertoo, miksi jokainen muutos täytyy sertifioida ennen kuin se pääsee lähellekään ydinaseita, mitä vanhan laitteiston pitäminen käynnissä maksaa, levykkeiden vaihdosta, joka toteutui noin puolitoista vuotta myöhässä, ja siitä, mitä kaikki tämä tarkoittaa Sentinelille, itse ohjusten seuraajalle.
+Se kuulostaa tekosyyltä, mutta siinä on suurin osa vastauksesta. Video näyttää, mitä levykkeet oikeasti tekivät (ne eivät laukaisseet mitään: järjestelmä välitti hätätoimintaviestejä) ja miksi ydinaseiden johtamisjärjestelmän täytyy toimia yhtä aikaa aina ja ei koskaan. Se käy läpi kaksi välikohtausta, joissa pieni osa ratkaisi: vuonna 2010 piirikortti, jota olisi pitänyt työntää vielä tuuman kahdeksasosan verran syvemmälle, esti laukaisumiehistöjä valvomasta viittäkymmentä Minuteman-ohjusta lähes tunnin ajan, ja vuonna 1980 viallinen siru sai varoitusnäytön näyttämään sukellusveneistä kohti Yhdysvaltoja laukaistuja ohjuksia. Sen jälkeen video kertoo, miksi jokainen muutos täytyy sertifioida ennen kuin se pääsee lähellekään ydinaseita, mitä vanhan laitteiston pitäminen käynnissä maksaa, levykkeiden vaihdosta, joka toteutui noin puolitoista vuotta myöhässä, ja siitä, mitä kaikki tämä tarkoittaa Sentinelille, itse ohjusten seuraajalle.
 
 Lähteet: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -55,7 +55,7 @@ LUVUT
 05:07 Viallinen siru, 1980
 05:37 Miksei vain vaihdeta?
 06:25 Ei IP-osoitetta
-06:47 Mitä vanhan ylläpito maksaa
+06:47 Mitä vanhan laitteiston ylläpito maksaa
 07:40 Puolitoista vuotta myöhässä
 08:29 Itse ohjusten vaihtaminen
 09:16 Miksi siis levykkeet?
@@ -92,9 +92,9 @@ CHAPITRES
 03:01 Toujours et jamais
 04:24 Cinquante missiles hors contact
 05:07 Une puce défectueuse, 1980
-05:37 Pourquoi ne pas simplement remplacer ?
+05:37 Pourquoi ne pas simplement le remplacer ?
 06:25 Pas d'adresse IP
-06:47 Ce que coûte le vieux matériel
+06:47 Ce que coûte le maintien du vieux matériel
 07:40 Un an et demi de retard
 08:29 Remplacer les missiles
 09:16 Alors, pourquoi des disquettes ?
@@ -116,7 +116,7 @@ Kenapa Persenjataan Nuklir Amerika Memakai Disket sampai Tahun 2019?
 ```
 Ini adalah disket delapan inci. Disket pertama, yang mulai dijual IBM pada tahun 1971, bisa menampung sekitar delapan puluh kilobyte, lebih kecil daripada satu foto kecil di ponsel Anda. Sampai Juni 2019, disket seperti ini menjadi bagian dari salah satu sistem yang menyampaikan perintah dari Presiden kepada pasukan nuklir Amerika. Saat wartawan menanyakan alasannya pada tahun 2016, jawaban Pentagon singkat: sistem ini masih berfungsi.
 
-Kedengarannya seperti dalih, tapi itu sebagian besar jawabannya. Video ini menunjukkan apa yang sebenarnya dilakukan disket-disket itu (tidak meluncurkan apa pun: tugas sistemnya adalah pesan tindakan darurat) dan kenapa sistem komando nuklir harus berfungsi selalu dan tidak pernah sekaligus. Video ini membahas dua insiden ketika satu komponen kecil sangat menentukan: pada tahun 2010, sebuah kartu sirkuit yang kurang masuk seperdelapan inci membuat kru peluncuran hampir satu jam tidak bisa memantau lima puluh rudal Minuteman, dan pada tahun 1980, sebuah cip rusak membuat layar peringatan menunjukkan rudal kapal selam yang diluncurkan ke arah Amerika Serikat. Lalu video ini menjelaskan kenapa setiap perubahan harus disertifikasi sebelum mendekati senjata nuklir, berapa biaya menjaga perangkat keras lama tetap berjalan, penggantian disket yang terlambat sekitar satu setengah tahun, dan apa arti semua ini bagi Sentinel, pengganti rudal-rudal itu sendiri.
+Kedengarannya seperti dalih, tapi itu sebagian besar jawabannya. Video ini menunjukkan apa yang sebenarnya dilakukan disket-disket itu (tidak meluncurkan apa pun: tugas sistem itu adalah menyampaikan pesan tindakan darurat) dan kenapa sistem komando nuklir harus sekaligus selalu berfungsi dan tidak pernah berfungsi. Video ini membahas dua insiden ketika satu komponen kecil sangat menentukan: pada tahun 2010, sebuah kartu sirkuit yang kurang masuk seperdelapan inci membuat kru peluncuran hampir satu jam tidak bisa memantau lima puluh rudal Minuteman, dan pada tahun 1980, sebuah cip rusak membuat layar peringatan menunjukkan rudal kapal selam yang diluncurkan ke arah Amerika Serikat. Lalu video ini menjelaskan kenapa setiap perubahan harus disertifikasi sebelum mendekati senjata nuklir, berapa biaya menjaga perangkat keras lama tetap berjalan, penggantian disket yang terlambat sekitar satu setengah tahun, dan apa arti semua ini bagi Sentinel, pengganti rudal-rudal itu sendiri.
 
 Sumber: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -133,7 +133,7 @@ BAB
 05:07 Cip rusak, 1980
 05:37 Kenapa tidak diganti saja?
 06:25 Tanpa alamat IP
-06:47 Biaya merawat yang lama
+06:47 Biaya merawat perangkat lama
 07:40 Terlambat satu setengah tahun
 08:29 Mengganti rudalnya sendiri
 09:16 Jadi, kenapa disket?
@@ -155,7 +155,7 @@ Perché l'arsenale nucleare americano ha usato i floppy disk fino al 2019?
 ```
 Questo è un floppy disk da otto pollici. I primi, che IBM iniziò a vendere nel 1971, contenevano circa ottanta kilobyte, meno di una sola foto piccola sul tuo telefono. Fino a giugno 2019, dischi come questo facevano parte di uno dei sistemi che portano un ordine del presidente alle forze nucleari americane. Quando nel 2016 i giornalisti chiesero perché, la risposta del Pentagono fu breve: funziona ancora.
 
-Sembra una scusa, ma è quasi tutta la risposta. Il video spiega che cosa facevano davvero quei dischi (non lanciavano niente: il sistema serviva a trasmettere messaggi di azione d'emergenza) e perché un sistema di comando nucleare deve funzionare sempre e mai allo stesso tempo. Ripercorre due incidenti in cui un piccolo componente è stato decisivo: nel 2010 una scheda elettronica a cui mancava un ottavo di pollice per essere inserita fino in fondo lasciò gli equipaggi di lancio per quasi un'ora senza poter monitorare cinquanta missili Minuteman, e nel 1980 un chip difettoso fece comparire su uno schermo di allerta missili lanciati da sottomarini in direzione degli Stati Uniti. Poi racconta perché ogni modifica deve essere certificata prima di avvicinarsi alle armi nucleari, quanto costa tenere in funzione un hardware vecchio, la sostituzione dei floppy arrivata con circa un anno e mezzo di ritardo e che cosa significa tutto questo per Sentinel, il sostituto dei missili stessi.
+Sembra una scusa, ma è gran parte della risposta. Il video spiega che cosa facevano davvero quei dischi (non lanciavano niente: il sistema serviva a trasmettere messaggi di azione d'emergenza) e perché un sistema di comando nucleare deve funzionare sempre e mai allo stesso tempo. Ripercorre due incidenti in cui un piccolo componente è stato decisivo: nel 2010 una scheda elettronica a cui mancava un ottavo di pollice per essere inserita fino in fondo lasciò gli equipaggi di lancio per quasi un'ora senza poter monitorare cinquanta missili Minuteman, e nel 1980 un chip difettoso fece comparire su uno schermo di allerta missili lanciati da sottomarini in direzione degli Stati Uniti. Poi racconta perché ogni modifica deve essere certificata prima di avvicinarsi alle armi nucleari, quanto costa tenere in funzione un hardware vecchio, la sostituzione dei floppy arrivata con circa un anno e mezzo di ritardo e che cosa significa tutto questo per Sentinel, il sostituto dei missili stessi.
 
 Fonti: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -172,7 +172,7 @@ CAPITOLI
 05:07 Un chip difettoso, 1980
 05:37 Perché non sostituirlo e basta?
 06:25 Nessun indirizzo IP
-06:47 Quanto costa tenere il vecchio
+06:47 Quanto costa tenere l'hardware vecchio
 07:40 Un anno e mezzo di ritardo
 08:29 Sostituire i missili
 09:16 Allora, perché i floppy?
@@ -194,7 +194,7 @@ Warum nutzte Amerikas Atomarsenal bis 2019 Disketten?
 ```
 Das ist eine Acht-Zoll-Diskette. Die ersten, die IBM ab 1971 verkaufte, fassten etwa achtzig Kilobyte, weniger als ein einziges kleines Foto auf Ihrem Handy. Bis Juni 2019 waren solche Disketten Teil eines der Systeme, die einen Befehl des Präsidenten an Amerikas Atomstreitkräfte übermitteln. Als Reporter 2016 nach dem Grund fragten, antwortete das Pentagon knapp: Es funktioniert immer noch.
 
-Das klingt nach einer Ausrede, ist aber der Großteil der Antwort. Das Video zeigt, was die Disketten wirklich taten (sie starteten nichts: das System übermittelte sogenannte Emergency Action Messages), und warum ein nukleares Befehlssystem zugleich immer und nie funktionieren muss. Es geht durch zwei Vorfälle, bei denen ein kleines Teil entscheidend war: 2010 eine Ersatzplatine, die ein Achtel Zoll zu wenig eingeschoben war, sodass Startbesatzungen fast eine Stunde lang fünfzig Minuteman-Raketen nicht überwachen konnten, und 1980 ein defekter Chip, durch den ein Warnbildschirm U-Boot-Raketen anzeigte, abgefeuert auf die Vereinigten Staaten. Danach geht es darum, warum jede Änderung zertifiziert werden muss, bevor sie in die Nähe von Atomwaffen kommt, was es kostet, alte Hardware am Laufen zu halten, um den Diskettentausch, der etwa anderthalb Jahre zu spät kam, und darum, was das alles für Sentinel bedeutet, den Nachfolger der Raketen selbst.
+Das klingt nach einer Ausrede, ist aber der Großteil der Antwort. Das Video zeigt, was die Disketten wirklich taten (sie starteten nichts: Das System übermittelte sogenannte Emergency Action Messages) und warum ein nukleares Befehlssystem zugleich immer und nie funktionieren muss. Es geht zwei Vorfälle durch, bei denen ein kleines Teil entscheidend war: 2010 eine Platine, die ein Achtel Zoll zu wenig eingeschoben war, sodass Startbesatzungen fast eine Stunde lang fünfzig Minuteman-Raketen nicht überwachen konnten, und 1980 ein defekter Chip, durch den ein Warnbildschirm U-Boot-Raketen anzeigte, die in Richtung der Vereinigten Staaten abgefeuert worden waren. Danach geht es darum, warum jede Änderung zertifiziert werden muss, bevor sie in die Nähe von Atomwaffen kommt, was es kostet, alte Hardware am Laufen zu halten, um den Diskettentausch, der etwa anderthalb Jahre zu spät kam, und darum, was das alles für Sentinel bedeutet, den Nachfolger der Raketen selbst.
 
 Quellen: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -211,7 +211,7 @@ KAPITEL
 05:07 Ein defekter Chip, 1980
 05:37 Warum nicht einfach austauschen?
 06:25 Keine IP-Adresse
-06:47 Was das Alte kostet
+06:47 Was es kostet, alte Technik am Laufen zu halten
 07:40 Anderthalb Jahre zu spät
 08:29 Die Raketen selbst ersetzen
 09:16 Also warum Disketten?
@@ -250,7 +250,7 @@ ROZDZIAŁY
 05:07 Wadliwy chip, 1980
 05:37 Dlaczego po prostu nie wymienić?
 06:25 Bez adresu IP
-06:47 Ile kosztuje utrzymanie starego
+06:47 Ile kosztuje utrzymanie starego sprzętu
 07:40 Półtora roku za późno
 08:29 Wymiana samych rakiet
 09:16 Więc dlaczego dyskietki?
@@ -272,7 +272,7 @@ Por que o arsenal nuclear dos Estados Unidos usou disquetes até 2019?
 ```
 Este é um disquete de oito polegadas. Os primeiros, que a IBM começou a vender em 1971, guardavam cerca de oitenta kilobytes, menos do que uma única foto pequena no seu celular. Até junho de 2019, disquetes como este faziam parte de um dos sistemas que levam uma ordem do presidente às forças nucleares dos Estados Unidos. Quando jornalistas perguntaram o porquê, em 2016, a resposta do Pentágono foi curta: ele ainda funciona.
 
-Parece desculpa, mas é quase toda a resposta. O vídeo mostra o que os disquetes faziam de verdade (não lançavam nada: o trabalho do sistema eram as mensagens de ação de emergência) e por que um sistema de comando nuclear precisa funcionar sempre e nunca ao mesmo tempo. Ele passa por dois incidentes em que uma peça pequena foi decisiva: em 2010, uma placa de circuito que ficou um oitavo de polegada fora do encaixe deixou as equipes de lançamento quase uma hora sem conseguir monitorar cinquenta mísseis Minuteman, e em 1980 um chip com defeito fez uma tela de alerta mostrar mísseis de submarino lançados contra os Estados Unidos. Depois explica por que cada mudança precisa ser certificada antes de chegar perto de armas nucleares, quanto custa manter um hardware antigo funcionando, a troca dos disquetes, que veio com cerca de um ano e meio de atraso, e o que tudo isso significa para o Sentinel, o substituto dos próprios mísseis.
+Parece desculpa, mas é a maior parte da resposta. O vídeo mostra o que os disquetes faziam de verdade (não lançavam nada: a função do sistema era transmitir mensagens de ação de emergência) e por que um sistema de comando nuclear precisa funcionar sempre e nunca ao mesmo tempo. Ele passa por dois incidentes em que uma peça pequena foi decisiva: em 2010, uma placa de circuito que ficou um oitavo de polegada fora do encaixe deixou as equipes de lançamento quase uma hora sem conseguir monitorar cinquenta mísseis Minuteman, e em 1980 um chip com defeito fez uma tela de alerta mostrar mísseis de submarino lançados em direção aos Estados Unidos. Depois explica por que cada mudança precisa ser certificada antes de chegar perto de armas nucleares, quanto custa manter um hardware antigo funcionando, a troca dos disquetes, que veio com cerca de um ano e meio de atraso, e o que tudo isso significa para o Sentinel, o substituto dos próprios mísseis.
 
 Fontes: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -289,7 +289,7 @@ CAPÍTULOS
 05:07 Um chip com defeito, 1980
 05:37 Por que não trocar de uma vez?
 06:25 Sem endereço IP
-06:47 Quanto custa manter o antigo
+06:47 Quanto custa manter o equipamento antigo
 07:40 Um ano e meio de atraso
 08:29 Substituir os mísseis
 09:16 Então, por que disquetes?
@@ -311,7 +311,7 @@ Amerika'nın Nükleer Cephaneliği Neden 2019'a Kadar Disket Kullandı?
 ```
 Bu, sekiz inçlik bir disket. IBM'in 1971'de satmaya başladığı ilk disketler yaklaşık seksen kilobayt alıyordu; bu, telefonunuzdaki tek bir küçük fotoğraftan bile az. Haziran 2019'a kadar bunun gibi disketler, Başkan'ın verdiği bir emri Amerika'nın nükleer kuvvetlerine ileten sistemlerden birinin parçasıydı. 2016'da gazeteciler nedenini sorduğunda Pentagon'un yanıtı kısaydı: hâlâ çalışıyor.
 
-Bahane gibi geliyor, ama cevabın büyük kısmı bu. Video, disketlerin aslında ne yaptığını (hiçbir şey fırlatmıyorlardı: sistemin işi acil eylem mesajlarıydı) ve bir nükleer komuta sisteminin neden aynı anda hem her zaman hem de asla çalışması gerektiğini anlatıyor. Küçük bir parçanın belirleyici olduğu iki olayı ele alıyor: 2010'da yuvasına bir inçin sekizde biri kadar eksik takılmış bir devre kartı, fırlatma ekiplerinin elli Minuteman füzesini neredeyse bir saat boyunca izleyememesine yol açtı; 1980'de ise arızalı bir çip, bir uyarı ekranının denizaltılardan ABD'ye doğru fırlatılmış füzeler göstermesine neden oldu. Ardından her değişikliğin nükleer silahlara yaklaşmadan önce neden sertifikalandırılması gerektiğini, eski donanımı çalışır durumda tutmanın neye mal olduğunu, yaklaşık bir buçuk yıl gecikmeyle gelen disket değişikliğini ve tüm bunların, füzelerin kendisinin yerini alacak Sentinel için ne anlama geldiğini inceliyor.
+Bahane gibi geliyor, ama cevabın büyük kısmı bu. Video, disketlerin aslında ne yaptığını (hiçbir şey fırlatmıyorlardı: sistemin işi acil eylem mesajlarını iletmekti) ve bir nükleer komuta sisteminin neden aynı anda hem her zaman çalışması hem de asla çalışmaması gerektiğini anlatıyor. Küçük bir parçanın belirleyici olduğu iki olayı ele alıyor: 2010'da yuvasına bir inçin sekizde biri kadar eksik takılmış bir devre kartı, fırlatma ekiplerinin elli Minuteman füzesini neredeyse bir saat boyunca izleyememesine yol açtı; 1980'de ise arızalı bir çip, bir uyarı ekranının denizaltılardan ABD'ye doğru fırlatılmış füzeler göstermesine neden oldu. Ardından her değişikliğin nükleer silahlara yaklaşmadan önce neden sertifikalandırılması gerektiğini, eski donanımı çalışır durumda tutmanın neye mal olduğunu, yaklaşık bir buçuk yıl gecikmeyle gelen disket değişikliğini ve tüm bunların, füzelerin kendisinin yerini alacak Sentinel için ne anlama geldiğini inceliyor.
 
 Kaynaklar: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -350,7 +350,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ```
 Це восьмидюймова дискета. Перші, які IBM почала продавати в 1971 році, вміщували близько вісімдесяти кілобайтів, менше, ніж одне маленьке фото у вашому телефоні. Аж до червня 2019 року такі дискети були частиною однієї із систем, що передають наказ президента ядерним силам США. Коли у 2016 році журналісти запитали чому, Пентагон відповів коротко: вона досі працює.
 
-Це звучить як відмовка, але це більша частина відповіді. У відео йдеться про те, що дискети робили насправді (нічого не запускали: завдання системи — повідомлення про екстрені дії), і чому система ядерного управління мусить водночас працювати завжди й ніколи. Розібрано два інциденти, у яких вирішальною виявилася одна дрібна деталь: у 2010 році плата, яку не досунули в роз'єм на одну восьму дюйма, майже на годину позбавила пускові екіпажі змоги стежити за п'ятдесятьма ракетами Minuteman, а в 1980 році несправна мікросхема змусила екран попередження показати ракети з підводних човнів, запущені в бік Сполучених Штатів. Далі йдеться про те, чому кожну зміну треба сертифікувати, перш ніж вона наблизиться до ядерної зброї, скільки коштує підтримувати старе обладнання в робочому стані, про заміну дискет, що відбулася із запізненням приблизно на півтора року, і про те, що все це означає для Sentinel, наступника самих ракет.
+Це звучить як відмовка, але це більша частина відповіді. У відео йдеться про те, що дискети робили насправді (нічого не запускали: завдання системи — передавати повідомлення про екстрені дії) і чому система ядерного управління мусить водночас працювати завжди й ніколи. Розібрано два інциденти, у яких вирішальною виявилася одна дрібна деталь: у 2010 році плата, яку не досунули в роз'єм на одну восьму дюйма, майже на годину позбавила пускові екіпажі змоги стежити за п'ятдесятьма ракетами Minuteman, а в 1980 році несправна мікросхема змусила екран попередження показати ракети з підводних човнів, запущені в бік Сполучених Штатів. Далі йдеться про те, чому кожну зміну треба сертифікувати, перш ніж вона наблизиться до ядерної зброї, скільки коштує підтримувати старе обладнання в робочому стані, про заміну дискет, що відбулася із запізненням приблизно на півтора року, і про те, що все це означає для Sentinel, наступника самих ракет.
 
 Джерела: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -367,8 +367,8 @@ Diğer tüm arşiv görselleri kamu malıdır.
 05:07 Несправна мікросхема, 1980
 05:37 Чому б просто не замінити?
 06:25 Без IP-адреси
-06:47 Скільки коштує старе
-07:40 На півтора року пізніше
+06:47 Скільки коштує тримати старе обладнання
+07:40 Із запізненням на півтора року
 08:29 Заміна самих ракет
 09:16 То чому дискети?
 
@@ -389,7 +389,7 @@ Tại sao kho vũ khí hạt nhân của Mỹ dùng đĩa mềm đến tận nă
 ```
 Đây là một chiếc đĩa mềm tám inch. Những chiếc đầu tiên, được IBM bắt đầu bán từ năm 1971, chứa được khoảng tám mươi kilobyte, còn ít hơn một bức ảnh nhỏ trong điện thoại của bạn. Cho đến tháng 6 năm 2019, những chiếc đĩa như thế này là một phần của một trong những hệ thống chuyển mệnh lệnh của Tổng thống tới các lực lượng hạt nhân Mỹ. Khi các phóng viên hỏi lý do vào năm 2016, Lầu Năm Góc trả lời ngắn gọn: nó vẫn hoạt động.
 
-Nghe thì giống một cái cớ, nhưng đó là phần lớn câu trả lời. Video cho thấy những chiếc đĩa này thực sự làm gì (chúng không phóng thứ gì cả: việc của hệ thống là chuyển các thông điệp hành động khẩn cấp) và vì sao một hệ thống chỉ huy hạt nhân phải cùng lúc đáp ứng cả "luôn luôn" lẫn "không bao giờ". Video điểm lại hai sự cố mà một linh kiện nhỏ đóng vai trò quyết định: năm 2010, một bo mạch cắm thiếu một phần tám inch khiến các kíp phóng gần một giờ không thể giám sát năm mươi tên lửa Minuteman, và năm 1980, một con chip lỗi khiến màn hình cảnh báo hiển thị tên lửa từ tàu ngầm được phóng về phía Hoa Kỳ. Sau đó, video giải thích vì sao mọi thay đổi đều phải được chứng nhận trước khi đến gần vũ khí hạt nhân, cái giá của việc giữ phần cứng cũ tiếp tục hoạt động, việc thay đĩa mềm trễ khoảng một năm rưỡi, và tất cả những điều đó có ý nghĩa gì với Sentinel, loại tên lửa sẽ thay thế chính những tên lửa ấy.
+Nghe thì giống một cái cớ, nhưng đó là phần lớn câu trả lời. Video cho thấy những chiếc đĩa này thực sự làm gì (chúng không phóng thứ gì cả: việc của hệ thống là chuyển các thông điệp hành động khẩn cấp) và vì sao một hệ thống chỉ huy hạt nhân phải cùng lúc vừa luôn hoạt động vừa không bao giờ hoạt động. Video điểm lại hai sự cố mà một linh kiện nhỏ đóng vai trò quyết định: năm 2010, một bo mạch cắm thiếu một phần tám inch khiến các kíp phóng gần một giờ không thể giám sát năm mươi tên lửa Minuteman, và năm 1980, một con chip lỗi khiến màn hình cảnh báo hiển thị tên lửa từ tàu ngầm được phóng về phía Hoa Kỳ. Sau đó, video giải thích vì sao mọi thay đổi đều phải được chứng nhận trước khi đến gần vũ khí hạt nhân, cái giá của việc giữ phần cứng cũ tiếp tục hoạt động, việc thay đĩa mềm trễ khoảng một năm rưỡi, và tất cả những điều đó có ý nghĩa gì với Sentinel, loại tên lửa sẽ thay thế chính những tên lửa ấy.
 
 Nguồn: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -428,7 +428,7 @@ Proč americký jaderný arzenál používal diskety až do roku 2019?
 ```
 Tohle je osmipalcová disketa. Ty první, které IBM začala prodávat v roce 1971, pojaly asi osmdesát kilobajtů, méně než jedna malá fotka ve vašem telefonu. Až do června 2019 byly takové diskety součástí jednoho ze systémů, které doručují rozkaz prezidenta americkým jaderným silám. Když se novináři v roce 2016 zeptali proč, odpověď Pentagonu byla krátká: pořád to funguje.
 
-Zní to jako výmluva, ale je v tom většina odpovědi. Video ukazuje, co diskety doopravdy dělaly (nic neodpalovaly: systém měl na starosti nouzové akční zprávy), a proč systém jaderného velení musí fungovat vždy a nikdy zároveň. Projde dva incidenty, v nichž rozhodla jedna malá součástka: v roce 2010 obvodová karta, které do úplného zasunutí chyběla osmina palce a kvůli které odpalové posádky skoro hodinu nemohly sledovat padesát raket Minuteman, a v roce 1980 vadný čip, kvůli kterému varovný displej ukázal rakety z ponorek odpálené na Spojené státy. Pak se podívá, proč musí každá změna projít certifikací, než se dostane k jaderným zbraním, kolik stojí udržet starý hardware v chodu, na výměnu disket, která přišla zhruba o rok a půl později, a na to, co z toho všeho plyne pro Sentinel, náhradu za samotné rakety.
+Zní to jako výmluva, ale je v tom většina odpovědi. Video ukazuje, co diskety doopravdy dělaly (nic neodpalovaly: systém měl na starosti nouzové akční zprávy) a proč systém jaderného velení musí fungovat vždy a nikdy zároveň. Projde dva incidenty, v nichž rozhodla jedna malá součástka: v roce 2010 obvodová karta, které do úplného zasunutí chyběla osmina palce a kvůli které odpalové posádky skoro hodinu nemohly sledovat padesát raket Minuteman, a v roce 1980 vadný čip, kvůli kterému varovný displej ukázal rakety odpálené z ponorek směrem ke Spojeným státům. Pak se podívá, proč musí každá změna projít certifikací, než se dostane k jaderným zbraním, kolik stojí udržet starý hardware v chodu, na výměnu disket, která přišla se zpožděním zhruba rok a půl, a na to, co z toho všeho plyne pro Sentinel, náhradu za samotné rakety.
 
 Zdroje: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -445,8 +445,8 @@ KAPITOLY
 05:07 Vadný čip, 1980
 05:37 Proč to prostě nevyměnit?
 06:25 Bez IP adresy
-06:47 Co stojí udržet staré
-07:40 O rok a půl později
+06:47 Kolik stojí udržet starou techniku
+07:40 Rok a půl zpoždění
 08:29 Výměna samotných raket
 09:16 Tak proč diskety?
 
@@ -467,7 +467,7 @@ Všechny ostatní archivní snímky jsou volná díla.
 ```
 Esto es un disquete de ocho pulgadas. Los primeros, que IBM empezó a vender en 1971, guardaban unos ochenta kilobytes, menos que una sola foto pequeña de tu móvil. Hasta junio de 2019, disquetes como este formaban parte de uno de los sistemas que llevan una orden del presidente a las fuerzas nucleares de Estados Unidos. Cuando los periodistas preguntaron por qué, en 2016, la respuesta del Pentágono fue breve: todavía funciona.
 
-Suena a excusa, pero es casi toda la respuesta. El vídeo explica qué hacían de verdad los disquetes (no lanzaban nada: el sistema se encargaba de los mensajes de acción de emergencia) y por qué un sistema de mando nuclear tiene que funcionar siempre y nunca a la vez. Repasa dos incidentes en los que una pieza pequeña fue decisiva: en 2010, una tarjeta de circuito a la que le faltaba un octavo de pulgada para entrar del todo dejó a los equipos de lanzamiento casi una hora sin poder vigilar cincuenta misiles Minuteman, y en 1980 un chip defectuoso hizo que una pantalla de alerta mostrara misiles de submarino lanzados contra Estados Unidos. Después cuenta por qué cada cambio tiene que certificarse antes de acercarse a las armas nucleares, cuánto cuesta mantener en marcha un hardware antiguo, el cambio de disquetes que llegó aproximadamente un año y medio tarde y lo que todo esto significa para Sentinel, el sustituto de los propios misiles.
+Suena a excusa, pero es la mayor parte de la respuesta. El vídeo explica qué hacían de verdad los disquetes (no lanzaban nada: el sistema se encargaba de los mensajes de acción de emergencia) y por qué un sistema de mando nuclear tiene que funcionar siempre y nunca a la vez. Repasa dos incidentes en los que una pieza pequeña fue decisiva: en 2010, una tarjeta de circuito a la que le faltaba un octavo de pulgada para entrar del todo dejó a los equipos de lanzamiento casi una hora sin poder vigilar cincuenta misiles Minuteman, y en 1980 un chip defectuoso hizo que una pantalla de alerta mostrara misiles de submarino lanzados hacia Estados Unidos. Después cuenta por qué cada cambio tiene que certificarse antes de acercarse a las armas nucleares, cuánto cuesta mantener en marcha un hardware antiguo, el cambio de disquetes que llegó aproximadamente un año y medio tarde y lo que todo esto significa para Sentinel, el sustituto de los propios misiles.
 
 Fuentes: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -506,7 +506,7 @@ Varför använde USA:s kärnvapenarsenal disketter ända till 2019?
 ```
 Det här är en åttatumsdiskett. De första, som IBM började sälja 1971, rymde ungefär åttio kilobyte, mindre än en enda liten bild i din mobil. Ända fram till juni 2019 var sådana här disketter en del av ett av de system som för fram en order från presidenten till USA:s kärnvapenstyrkor. När journalister frågade varför 2016 var Pentagons svar kort: det fungerar fortfarande.
 
-Det låter som en ursäkt, men det förklarar det mesta. Videon visar vad disketterna egentligen gjorde (de avfyrade ingenting: systemet var till för akuta ordermeddelanden) och varför ett ledningssystem för kärnvapen måste fungera alltid och aldrig på samma gång. Den går igenom två incidenter där en liten del avgjorde: 2010 ett kretskort som saknade en åttondels tum för att sitta i ordentligt och som gjorde att avfyrningsbesättningar i nästan en timme inte kunde övervaka femtio Minuteman-robotar, och 1980 ett trasigt chip som fick en varningsskärm att visa robotar från ubåtar avfyrade mot USA. Sedan tar den upp varför varje ändring måste certifieras innan den kommer i närheten av kärnvapen, vad det kostar att hålla gammal hårdvara i gång, diskettbytet som kom ungefär ett och ett halvt år för sent, och vad allt detta betyder för Sentinel, ersättaren för själva robotarna.
+Det låter som en ursäkt, men det förklarar det mesta. Videon visar vad disketterna egentligen gjorde (de avfyrade ingenting: systemet var till för akuta ordermeddelanden) och varför ett ledningssystem för kärnvapen måste fungera alltid och aldrig på samma gång. Den går igenom två incidenter där en liten del avgjorde: 2010 ett kretskort som hade behövt skjutas in ytterligare en åttondels tum och som gjorde att avfyrningsbesättningar i nästan en timme inte kunde övervaka femtio Minuteman-robotar, och 1980 ett trasigt chip som fick en varningsskärm att visa robotar från ubåtar avfyrade mot USA. Sedan tar den upp varför varje ändring måste certifieras innan den kommer i närheten av kärnvapen, vad det kostar att hålla gammal hårdvara i gång, diskettbytet som kom ungefär ett och ett halvt år för sent, och vad allt detta betyder för Sentinel, ersättaren för själva robotarna.
 
 Källor: GAO-16-468, Federal Agencies Need to Address Aging Legacy Systems (May 2016); GAO-16-696T (May 2016); CBS 60 Minutes, America's Missile Fields (April 2014); Valerie Insinna, C4ISRNet (17 October 2019); NPR (26 May 2016); Senate Armed Services Committee, Recent False Alerts from the Nation's Missile Attack Warning System (1980); T.O. 21M-LGM30F-1-22 (1995); DoD, Nuclear Matters Handbook 2020 [Revised]; Peter Feaver, Guarding the Guardians (1992); DoD (October 2010) and Associated Press (2013) on the F.E. Warren incident; National Security Archive, Electronic Briefing Book No. 371; DoDI 3150.02, DoD Nuclear Weapon Systems Surety Program (2024); AFMAN 91-119; Congressional Research Service, IF11681 (2026); DoD, Sentinel Nunn-McCurdy review (July 2024); Computer History Museum; IBM.
 
@@ -523,7 +523,7 @@ KAPITEL
 05:07 Ett trasigt chip, 1980
 05:37 Varför inte bara byta?
 06:25 Ingen IP-adress
-06:47 Vad det gamla kostar
+06:47 Vad det kostar att hålla gammal teknik i gång
 07:40 Ett och ett halvt år för sent
 08:29 Att ersätta själva robotarna
 09:16 Så varför disketter?

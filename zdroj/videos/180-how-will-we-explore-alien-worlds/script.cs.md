@@ -28,7 +28,7 @@ nejspíš nebudou lidé.
 <!-- S06 -->
 Budou to stroje.
 A budou muset dokázat něco,
-co zatím nezvládla žádná sonda:
+co zatím nezvládlo žádné kosmické plavidlo:
 provést celou vědeckou misi,
 aniž by se měly koho zeptat.
 
@@ -52,7 +52,7 @@ letí mezihvězdným prostorem.
 
 <!-- S10 -->
 V listopadu 2026
-se vzdálil na jeden světelný den od Země.
+překročil vzdálenost jednoho světelného dne od Země.
 Alfa Centauri je
 zhruba šestnáctsetkrát dál.
 
@@ -80,9 +80,9 @@ skoro absurdní.
 <!-- S15 -->
 Jídlo, voda, kyslík, záření,
 lékařská péče, psychické zdraví.
-Cesta trvající tisíce let
-by potřebovala generace cestujících,
-nebo technologii, kterou nemáme.
+Na cestu trvající tisíce let
+by byly potřeba generace cestujících,
+nebo technologie, kterou nemáme.
 
 <!-- S16 -->
 A i kdybychom ji měli,
@@ -97,7 +97,7 @@ zemřel téměř okamžitě.
 
 <!-- S18 -->
 A můžou být mnohem menší:
-stroj postavený pro jediný účel:
+stroj postavený pro jediný účel,
 sbírat vědecká data.
 
 <!-- S19 -->
@@ -108,13 +108,13 @@ o hmotnosti zhruba jednoho gramu.
 
 <!-- S20 -->
 Obří lasery na Zemi
-by je na tenkých plachtách rozpohybovaly
+by je pomocí tenkých plachet urychlily
 na pětinu rychlosti světla.
 K Alfě Centauri by doletěly
 za něco přes dvacet let.
 
 <!-- S21 -->
-Jenže taková sonda by nezastavila.
+Jenže taková sonda by nedokázala zastavit.
 Prolétla by soustavou
 a na měření by měla
 jen krátký okamžik.
@@ -129,8 +129,8 @@ způsob, jak zpomalit.
 Blíž k domovu
 už průzkum za nás dělají stroje.
 Po Marsu jezdí vozítka.
-Kolem vzdálených planet krouží sondy.
-Navštívili jsme planetky i komety.
+Kolem vzdálených planet krouží družice.
+Sondy navštívily planetky i komety.
 
 <!-- S24 -->
 A naučili jsme se něco důležitého.
@@ -140,13 +140,13 @@ nemusíme letět.
 <!-- S25 -->
 Většinu toho, co víme o planetách
 u jiných hvězd,
-jsme zjistili z jejich světla.
+jsme zjistili ze světla jejich hvězd.
 
 <!-- S26 -->
 Když planeta přejde před svou hvězdou,
 zakryje nepatrný zlomek jejího světla.
-Z toho poklesu poznáme
-velikost planety
+Z toho poklesu poznáme,
+jak je planeta velká
 a jak dlouho trvá její rok.
 
 <!-- S27 -->
@@ -183,7 +183,7 @@ Představ si tedy sondu,
 která doletí ke vzdálené hvězdě.
 Najde několik planet.
 Jedna má atmosféru,
-která by mohla udržet život.
+která by mohla umožnit život.
 
 <!-- S33 -->
 Na co by se měla podívat nejdřív?
@@ -191,7 +191,7 @@ Na co by se měla podívat nejdřív?
 <!-- S34 -->
 Většina sond dodnes závisí
 na příkazech připravených na Zemi.
-Vyfoť snímek.
+Pořiď snímek.
 Změř teplotu.
 Natoč anténu k Zemi.
 
@@ -218,13 +218,13 @@ Co změřit dál.
 Čemu se vyhnout.
 
 <!-- S39 -->
-Malou verzi tohohle už děláme.
+V malém už tohle děláme.
 Mars může být až
 dvaadvacet světelných minut daleko,
-takže vozítko nikdo neřídí naživo.
+takže vozítko nikdo nemůže řídit naživo.
 
 <!-- S40 -->
-Perseverance si část jízd
+Perseverance si některé úseky jízd
 plánuje sám
 a cestu mezi kameny volí podle toho,
 co sám vidí.
@@ -233,7 +233,7 @@ co sám vidí.
 A Curiosity si umí vybrat
 některé cíle sám.
 Jeho software zvolí kámen
-a vystřelí na něj laser,
+a vyšle na něj laserový paprsek,
 aniž by čekal na Zemi.
 
 <!-- S42 -->
@@ -274,7 +274,7 @@ Nikdo ji nepřiletí opravit.
 <!-- S47 -->
 Potřebuje zálohy:
 několik nezávislých systémů,
-které umějí tutéž práci.
+které zvládnou tutéž práci.
 
 <!-- S48 -->
 Ochranu před zářením
@@ -284,10 +284,10 @@ který vydrží nesmírně dlouho.
 
 <!-- S49 -->
 Voyager ukazuje, jak je to těžké.
-Běží na teplo
+Elektřinu mu dává teplo
 z rozpadajícího se plutonia
-a každý rok má
-o něco méně energie.
+a jeho výkon
+každý rok o něco klesá.
 
 <!-- S50 -->
 Aby fungoval dál,
@@ -307,9 +307,9 @@ a když něco selže,
 přepnou na zálohu.
 
 <!-- S53 -->
-Sama opravit skutečnou mechanickou
-nebo elektronickou poruchu
-by ale byl mnohem větší krok.
+Kdyby ale sonda sama opravila skutečné
+mechanické nebo elektronické poškození,
+byl by to mnohem větší krok.
 
 <!-- S54 -->
 A je tu ještě radikálnější nápad.
@@ -327,7 +327,7 @@ by ho nakonec mohla potřebovat.
 Dejme to všechno dohromady.
 
 <!-- S57 -->
-Nějaká civilizace postaví samostatné sondy
+Nějaká civilizace postaví autonomní sondy
 a pošle je k blízkým hvězdám.
 
 <!-- S58 -->
@@ -343,7 +343,7 @@ a jakékoli známky technologie.
 Může tam zůstat desítky let.
 
 <!-- S60 -->
-Hlásí výsledky domů,
+Výsledky posílá domů
 nebo přenosové stanici někde po cestě.
 Ale civilizace
 s ní necestuje.
@@ -362,14 +362,14 @@ na který můžou přijít jen lidé?
 
 <!-- S64 -->
 V roce 1960 astronom Ronald Bracewell
-navrhl, že vyspělé civilizace
-možná nebudou volat ze svých domovských světů.
+přišel s myšlenkou, že vyspělé civilizace
+se možná nebudou ozývat ze svých domovských světů.
 Mohly by místo toho
 posílat sondy k jiným hvězdám.
 
 <!-- S65 -->
-Říká se jim Bracewellovy sondy.
-Žádná potvrzená zatím nebyla nalezena.
+Často se jim říká Bracewellovy sondy.
+Dosud se žádná prokazatelně nenašla.
 Je to myšlenka, ne pozorování.
 
 <!-- S66 -->
@@ -385,5 +385,5 @@ Tak tady je otázka pro tebe.
 Kdyby se sonda musela rozhodovat sama,
 roky daleko od kohokoli,
 kdo by ji mohl usměrnit,
-co bys jí nechal rozhodnout samotné?
+o čem bys ji nechal rozhodovat samotnou?
 Napiš mi to do komentářů.

@@ -1,0 +1,897 @@
+{
+ "scenes": [
+  {
+   "id": "S01",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S01.png",
+   "note": "KONVENCE VIDEA (do hlavičky _kit.py; _kit.py kopírovat z 216 nebo 215: plna(), _skupinove, tlacitka_okna, registr invariantů). PALETA: BG #0e1216, INK #e6e4dc, AMBER #e0a34e, MUTED #66707a, DIM #1b2229. 1) KARTA #d9c9a0 = karton a papír, nic jiného. 2) CHYBA #cf5f4a = VÝHRADNĚ chyba (chybějící čárka, tečka, špatné místo). 3) JANTAR = o tomhle je teď řeč. 4) OBRAZOVKA #7fb9a6 = dnešek a obrazovky; do S59 smí být jen v S28. 5) Postavy jen siluety postava(), Fisk bez poznávacích znaků pohlaví. PÁTEŘ stitek_karta(): děrný štítek ve skutečném poměru 7 3/8 : 3 1/4, zkosený levý horní roh, 80 sloupců × 12 řad, vždy na TÝCHŽ souřadnicích; otvory se POČÍTAJÍ z textu podle kódu IBM 029 (tabulka v _kit.py, assert u každého znaku), text vytištěný nahoře. S02, S05, S10, S11, S15, S16, S21, S22, S29–S31, S51, S63, S69–S71. VÝPLATA v S71: obrys okna terminálu z S70 se přesně kryje s obrysem štítku. RÝM okenko(): pult s přihrádkami IN a OUT: S05, S37–S39, S42, S64, S65. RÝM balik(): balíček shora s čarou fixem: S06, S47–S50, S55–S58, S72. VÝZVA za S16 a S58: S16, S17, S58, S59 mají levý dolní roh (x < 22 %, y > 75 %) prázdný. ZÁVĚREČNÁ OBRAZOVKA: S72 a S73 kreslí jen pod ZAVER_Y, v S71 zůstává volný aspoň pruh nahoře. | První obrazovka = program je kus kartonu. Bez postavy a bez loga IBM.",
+   "diagram_generator": "uvod",
+   "diagram": "Velký prázdný štítek a na něm se postupně vyrazí otvory jednoho řádku; nad ním ABOUT 1973, IBM.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S02",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S02.png",
+   "note": "Jazyk Fiskova programu paměti neuvádějí, proto řádek platný v PL/I i FORTRANu a ILLUSTRATION. Nepsat FORTRAN.",
+   "diagram_generator": "uvod",
+   "diagram": "stitek_karta() s řádkem CALL PLOT (X Y); mezi X a Y prázdné místo v CHYBA. Štítek ILLUSTRATION.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S03",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S03.png",
+   "note": "Čárka se objeví se slovem comma.",
+   "diagram_generator": "uvod",
+   "diagram": "Formulář s jedním ručně psaným řádkem CALL PLOT (X, Y), čárka jantarově. Silueta ho nese chodbou k dalším dveřím.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S04",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S04.png",
+   "note": "Tvar podle IBM 029 (fotka na Commons). Maria jen silueta.",
+   "diagram_generator": "uvod",
+   "diagram": "Děrovačka zboku (klávesnice, podavač), vyjíždí z ní nový štítek. Popisek KEYPUNCH.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S05",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S05.png",
+   "note": "Mezera v balíčku musí být na jednom místě: vyjme se a vrátí tamtéž.",
+   "diagram_generator": "uvod",
+   "diagram": "Starý štítek padá do koše, nový se zasune do balíčku na totéž místo, balíček přejede na pult do přihrádky IN.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S06",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S06.png",
+   "note": "Beat. Nic dalšího.",
+   "diagram_generator": "uvod",
+   "diagram": "Celý obraz tmavý, uprostřed jen velká jantarová čárka.",
+   "pause": 0.9
+  },
+  {
+   "id": "S07",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S07.png",
+   "note": "Znění hlášky nevymýšlet, jen ERROR.",
+   "diagram_generator": "uvod",
+   "diagram": "Čárka zmizí, na jejím místě vyskočí hlášení ERROR na útržku tiskového papíru.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S08",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S08.png",
+   "note": "Třetí fajfka čárkovaně (two or three).",
+   "diagram_generator": "uvod",
+   "diagram": "Jeden den jako pruh, na něm dvě až tři fajfky: A DAY'S WORK.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S09",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S09.png",
+   "note": "Obrys v rozměrech štítku: nápověda výplaty v S71. Konec úvodu.",
+   "diagram_generator": "uvod",
+   "diagram": "Vlevo balíček štítků, vpravo prázdný obrys okna stejných rozměrů s otazníkem.",
+   "pause": 1.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S10",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S10.png",
+   "note": "assert 80 a 12.",
+   "diagram_generator": "stitek",
+   "diagram": "Páteř naplno: stitek_karta() s kótami 80 COLUMNS a 12 ROWS.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S11",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11.png",
+   "note": "Kód 029: A = 12-1, 7 = 7, čárka = 0-8-3. assert z tabulky. Rozsvěcují se s hlasem.",
+   "diagram_generator": "stitek",
+   "diagram": "Tři sloupce zvětšené: A (dva otvory), 7 (jeden), čárka (tři).",
+   "pause": 0.5,
+   "anim": "animace",
+   "vycet": 0.3
+  },
+  {
+   "id": "S11b",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11b.png",
+   "note": "Dotaz uživatele k draftu: proč jsou tam čísla 0 až 9.",
+   "diagram_generator": "stitek",
+   "diagram": "Týž obraz: svítí sedmička, její natištěná čísla a otvor v řadě 7.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S11c",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11c.png",
+   "note": "Kód 029: 12 = A–I, 11 = J–R, 0 = S–Z, assert z tabulky.",
+   "diagram_generator": "stitek",
+   "diagram": "Týž obraz: svítí A, vlevo skupiny A–I, J–R, S–Z u tří horních řad, vpravo 1ST.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S11d",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S11d.png",
+   "note": "Důvod kombinace nevysvětlujeme, je to konvence.",
+   "diagram_generator": "stitek",
+   "diagram": "Týž obraz: svítí čárka, otvory 0, 3, 8.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S12",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S12.png",
+   "note": "Skutečná krabice programů z počátku 70. let. Je na výšku: fit, okolí rozostřené.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:PunchCardDecks.agr.jpg",
+    "pick": 0,
+    "grade": {
+     "fit": 0.9,
+     "saturation": 85,
+     "vignette": false,
+     "popisek": "A REAL BOX OF PROGRAMS, EARLY 1970s"
+    }
+   },
+   "pause": 0.8
+  },
+  {
+   "id": "S13",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S13.png",
+   "note": "Fotka z CHM má copyright MITRE, NEPOUŽÍT a nenapodobovat její kompozici. assert ceil(62500/2000) = 32 a 62500·80 = 5 000 000. SAGE malým písmem.",
+   "diagram_generator": "stitek",
+   "diagram": "Silueta člověka vedle stěny z krabic, 32 krabic po 2 000. Popisky 62,500 CARDS a 5 MB.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S14",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S14.png",
+   "note": "Hranice polí 5 / 6 / 7–72 / 73–80, přesně na sloupcích.",
+   "diagram_generator": "stitek",
+   "diagram": "stitek_karta() prázdný, nad ním FORTRAN; sloupce se rozdělí do čtyř různě velkých polí.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S15",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S15.png",
+   "note": "S hlasem. Souřadnice z indexu sloupce.",
+   "diagram_generator": "stitek",
+   "diagram": "Totéž: postupně svítí 1–5 LINE NUMBER, 6 CONTINUED, 7 CODE STARTS HERE.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S16",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S16.png",
+   "note": "Osmička se vrací v S51, tatáž poloha. Levý dolní roh prázdný kvůli výzvě.",
+   "diagram_generator": "stitek",
+   "diagram": "Svítí pole 7–72, za sloupcem 72 závora. Posledních osm sloupců šrafovaných: IGNORED.",
+   "pause": 2.2,
+   "anim": "animace",
+   "vyzva": true
+  },
+  {
+   "id": "S17",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S17.png",
+   "note": "Levý dolní roh prázdný, výzva sem přebíhá. Krátká scéna, klid.",
+   "diagram_generator": "papir",
+   "diagram": "Tužka na prázdném papíře.",
+   "pause": 0.5
+  },
+  {
+   "id": "S18",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S18.png",
+   "note": "Formulář kreslit podle Commons FortranCodingForm (hlavička bez loga).",
+   "diagram_generator": "papir",
+   "diagram": "Formulář s políčky, tužka píše řádek znak po znaku; pak list odjede k siluetě vpravo.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S19",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S19.png",
+   "note": "Šest žen u děroven IBM 026. Žádný zoom, jsou to lidé.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:IBM Keypunch Machines in use.jpg",
+    "pick": 0,
+    "grade": {
+     "fit": 0.9,
+     "vignette": false,
+     "popisek": "IBM 026 KEYPUNCHES"
+    }
+   },
+   "pause": 0.8
+  },
+  {
+   "id": "S20",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S20.png",
+   "note": "Vpravo děrovačka 026, vlevo verifikátor 056: přesně ta dvojice, o které je řeč.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:Keypunching at Texas A&M2.jpg",
+    "pick": 0,
+    "grade": {
+     "fit": 0.9,
+     "vignette": false,
+     "popisek": "VERIFIER (LEFT) AND KEYPUNCH, TEXAS A&M, 1950s"
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "id": "S21",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S21.png",
+   "note": "Zářez na PRAVÉ hraně (056). Jantarový jen zářez.",
+   "diagram_generator": "papir",
+   "diagram": "stitek_karta() a na pravé hraně se vyřízne malý zářez. Vedle fajfka.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S22",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S22.png",
+   "note": "Obraz říká: shoda ano, správnost ne.",
+   "diagram_generator": "papir",
+   "diagram": "Papír a štítek vedle sebe, na obou táž chyba v CHYBA, mezi nimi rovná se s fajfkou.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S23",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S23.png",
+   "note": "Fotka je Draper, práva nejasná: NEPOUŽÍT, nekreslit podobu.",
+   "diagram_generator": "papir",
+   "diagram": "Tmavá deska, jméno ELAINE DENNISTON.",
+   "pause": 0.8
+  },
+  {
+   "id": "S24",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S24.png",
+   "note": "Raketu nepojmenovávat. Dráha schematicky.",
+   "diagram_generator": "denniston",
+   "diagram": "Silueta u děrovačky, nad ní dráha k Měsíci; štítek MIT INSTRUMENTATION LAB, 1966–68.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S25",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S25.png",
+   "note": "Vymyšlený řádek, ILLUSTRATION.",
+   "diagram_generator": "denniston",
+   "diagram": "Řádek kódu na štítku s jedinou levou závorkou, místo pravé prázdné CHYBA místo, pak se doplní jantarová závorka.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S26",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S26.png",
+   "note": "Směr: od děrovačky K inženýrovi.",
+   "diagram_generator": "denniston",
+   "diagram": "Silueta s listem dojde ke stolu s jinou siluetou a ukáže na závorku.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S27",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S27.png",
+   "note": "Výška balíčku podle Astronomy (six inches).",
+   "diagram_generator": "denniston",
+   "diagram": "Noční obloha v okně, šest palců vysoký balíček jede do stroje; jeden štítek v něm svítí CHYBA a zhasne celý běh.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S28",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S28.png",
+   "note": "Jediná scéna před S59 s barvou OBRAZOVKA. Okno: tlačítka vpravo, žádné puntíky.",
+   "diagram_generator": "denniston",
+   "diagram": "Dvě půlky: vlevo dnešní editor (záhlaví Windows) s červeně podtrženou závorkou, vpravo silueta kráčející ke stolu, táž červená čára jako její dráha.",
+   "pause": 1.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S29",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S29.png",
+   "note": "Řádek ze zdroje uživatele. Pozice: 10 patří do příkazu, ne do sloupců 1–5. Začíná sloupcem 7.",
+   "diagram_generator": "tecka",
+   "diagram": "stitek_karta() s řádkem DO 10 I = 1, 100.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S30",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S30.png",
+   "note": "Otvory se změní PODLE KÓDU: čárka 0-8-3, tečka 12-8-3. assert, že se liší jediným otvorem.",
+   "diagram_generator": "tecka",
+   "diagram": "Týž štítek, čárka jantarově, vedle smyčka 100×. Pak se z čárky stane tečka v CHYBA.",
+   "pause": 1.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S31",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S31.png",
+   "note": "Srážejí se jen mezery, pořadí znaků stejné. Je to celý trik, proto pomalu.",
+   "diagram_generator": "tecka",
+   "diagram": "Mezery z řádku zmizí, písmena se srazí: DO10I = 1.100. Smyčka zhasne, zůstane krabička DO10I s hodnotou 1.1.",
+   "pause": 1.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S32",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S32.png",
+   "note": "Nepředstírat konkrétní výpis.",
+   "diagram_generator": "tecka",
+   "diagram": "Tři prázdné řádky hlášení: ERRORS 0, WARNINGS 0, RESULT s křížkem v CHYBA.",
+   "pause": 1.0,
+   "anim": "animace",
+   "vycet": 0.3
+  },
+  {
+   "id": "S33",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S33.png",
+   "note": "Legenda: raketa ČÁRKOVANĚ.",
+   "diagram_generator": "tecka",
+   "diagram": "Raketa stoupá, vedle citace DO 10 I = 1.100 v uvozovkách s otazníkem.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S34",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S34.png",
+   "note": "Značka R s pruhem podle NASA. Celou rovnici nekreslit. Druhou příčinu (anténa) uvést malým písmem AMONG THE CAUSES.",
+   "diagram_generator": "tecka",
+   "diagram": "Rovnice jako tvar: R a nad ním chybějící pruh; pruh se objeví a zase zmizí. MARINER 1, 1962.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S34b",
+   "source": "svg",
+   "effect": "static",
+   "diagram_generator": "tecka",
+   "anim": "animace",
+   "visual": "images/S34b.png",
+   "note": "Vzpomínka jednoho člověka (RISKS 9.54), proto FRED WEBB’S MEMORY, 1989.",
+   "diagram": "Země s dráhou, vedle příkaz DO 10 I = 1.100.",
+   "pause": 0.4
+  },
+  {
+   "id": "S34c",
+   "source": "svg",
+   "effect": "static",
+   "diagram_generator": "tecka",
+   "anim": "animace",
+   "visual": "images/S34c.png",
+   "note": "Chyba nic nezničila, výhrada je v obraze. Program se při letech Mercury používal PŘED nálezem chyby.",
+   "diagram": "Vedle správné dráhy čárkovaná dráha programu, kroužek kolem tečky, USED DURING THE MERCURY FLIGHTS.",
+   "pause": 2.2
+  },
+  {
+   "id": "S35",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S35.png",
+   "note": "RUN dnešní, čárkovaně: takové tlačítko neexistovalo.",
+   "diagram_generator": "fronta",
+   "diagram": "Balíček s fajfkou, před ním zelené tlačítko RUN.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S36",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S36.png",
+   "note": "Beat na „no“.",
+   "diagram_generator": "fronta",
+   "diagram": "Tlačítko RUN zmizí, balíček dosedne na pult.",
+   "pause": 0.9,
+   "anim": "animace",
+   "naveti": "Now you can run your program."
+  },
+  {
+   "id": "S37",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S37.png",
+   "note": "Zavádí rým, pevné souřadnice.",
+   "diagram_generator": "fronta",
+   "diagram": "okenko(): stěna, okénko, pult s přihrádkami IN a OUT, za ním tušený počítač.",
+   "pause": 0.5,
+   "anim": "animace"
+  },
+  {
+   "id": "S38",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S38.png",
+   "note": "Pořadí: IN → čtečka → tiskárna → OUT.",
+   "diagram_generator": "fronta",
+   "diagram": "Balíčky v IN se po jednom odebírají do stroje, z tiskárny přibývá papír v OUT.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S39",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S39.png",
+   "note": "Stmívá se jen v okně. Čárka = rým S06.",
+   "diagram_generator": "fronta",
+   "diagram": "okenko(): balíček čeká, světlo za oknem zhasne a rozsvítí se ráno; v OUT leží papír s jantarovou čárkou.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S40",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S40.png",
+   "note": "Vlastní sazba, obálku nenapodobovat. Je to manuál systému, který to měl změnit.",
+   "diagram_generator": "fronta",
+   "diagram": "Obálka příručky CTSS: A PROGRAMMER'S GUIDE, M.I.T., 1963.",
+   "pause": 0.4
+  },
+  {
+   "id": "S41",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S41.png",
+   "note": "Doslova podle C63.",
+   "diagram_generator": "fronta",
+   "diagram": "Citát: EACH PROGRAM BUG USUALLY REQUIRES SEVERAL HOURS TO ELIMINATE, IF NOT A COMPLETE DAY.",
+   "pause": 0.9
+  },
+  {
+   "id": "S42",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S42.png",
+   "note": "NOT TO SCALE. Poměr nikdo nezměřil.",
+   "diagram_generator": "fronta",
+   "diagram": "Jeden dlouhý pruh dne, v něm tenký jantarový proužek COMPUTER, zbytek WAITING.",
+   "pause": 2.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S43",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S43.png",
+   "note": "Záplata ČÁRKOVANĚ: rozšířená představa.",
+   "diagram_generator": "zaplata",
+   "diagram": "Štítek a nad ním papírová záplata, vedle ikona dnešního balíčku PATCH s otazníkem.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S44",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S44.png",
+   "note": "OVĚŘENO POHLEDEM: na pásce jsou dvě skutečné tmavé záplaty, dolní znovu proděrovaná. Ořez musí obě ukázat (v originálu zhruba x 1400–1600, y 430–1100).",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:Harvard Mark I program tape.agr.jpg",
+    "pick": 0,
+    "grade": {
+     "vignette": false,
+     "popisek": "HARVARD MARK I PROGRAM TAPE, WITH PATCHES",
+     "crop_y": 0.06
+    }
+   },
+   "pause": 0.8
+  },
+  {
+   "id": "S45",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S45.png",
+   "note": "1965–1984. Nula patří jednomu pamětníkovi: ONE USER'S MEMORY malým písmem.",
+   "diagram_generator": "zaplata",
+   "diagram": "Vadný štítek vjede do děrovačky, vedle se kopíruje nový až po chybu a zbytek se dopíše. Pak 19 YEARS, 0 PATCHES.",
+   "pause": 2.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S46",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S46.png",
+   "note": "balik() zepředu a shora.",
+   "diagram_generator": "balik",
+   "diagram": "Balíček stojící na hraně, jeden štítek se vytáhne a vymění, ostatní se nehnou.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S47",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S47.png",
+   "note": "Beat.",
+   "diagram_generator": "balik",
+   "diagram": "Gumička kolem balíčku praskne nebo zmizí, štítky se mírně rozestoupí.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S48",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S48.png",
+   "note": "assert: počet kusů je stejný jako předtím, jen jiné pořadí.",
+   "diagram_generator": "balik",
+   "diagram": "Štítky v letu a na zemi, každý má číslo řádku, pořadí náhodné.",
+   "pause": 1.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S49",
+   "source": "archive",
+   "effect": "static",
+   "visual": "images/S49.png",
+   "note": "Skutečný balíček kolem 1969 s červenou čarou fixem. Autor fotky ho používal k disertaci.",
+   "archive": {
+    "provider": "wikimedia",
+    "query": "File:Punched card program deck.agr.jpg",
+    "pick": 0,
+    "grade": {
+     "fit": 0.9,
+     "saturation": 90,
+     "vignette": false,
+     "popisek": "A REAL DECK, ABOUT 1969"
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "id": "S50",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S50.png",
+   "note": "Přerušení v CHYBA. Vychýlení se počítá z posunu štítku.",
+   "diagram_generator": "balik",
+   "diagram": "balik() shora, fixem se nakreslí úhlopříčka; pak se jeden štítek přesune a čára se přeruší.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S51",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S51.png",
+   "note": "Tatáž poloha jako S16. Čísla po desítkách, aby šlo vkládat.",
+   "diagram_generator": "balik",
+   "diagram": "stitek_karta(): šrafovaných osm sloupců z S16 se vyplní číslem 00000420.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S52",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S52.png",
+   "note": "Skutečné řazení radix v kódu, assert výsledek seřazený. Kreslí se VŠECHNY mezistavy. Popisek 1,000 CARDS A MINUTE.",
+   "diagram_generator": "balik",
+   "diagram": "Třídění po číslicích na osmi štítcích: tři průchody podle jednotek, desítek, stovek.",
+   "pause": 1.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S53",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S53.png",
+   "note": "Bublina prázdná.",
+   "diagram_generator": "kopanec",
+   "diagram": "Silueta u stolu mávne rukou nad krabicí, vedle ní druhá silueta s bublinou bez textu.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S54",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S54.png",
+   "note": "Skutečné jméno nepsat.",
+   "diagram_generator": "kopanec",
+   "diagram": "Čtečka s cizím balíčkem a před ní tři siluety s vlastními balíčky.",
+   "pause": 0.4,
+   "anim": "animace"
+  },
+  {
+   "id": "S55",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S55.png",
+   "note": "Rozdíl musí být jasný: jen pravý má čáru fixem. Stojí na něm celý vtip.",
+   "diagram_generator": "kopanec",
+   "diagram": "Skutečný balíček (KARTA) se položí na zem, na čtečku se postaví stejně velký prázdný (BLANK).",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S56",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S56.png",
+   "note": "BLANK čitelné i v letu.",
+   "diagram_generator": "kopanec",
+   "diagram": "Siluetě u čtečky vyletí ruka, prázdné štítky letí po místnosti; pravý balíček stojí na zemi.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S57",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S57.png",
+   "note": "Rozhodující snímek: balíček s čarou se rozletí až se slovem kick. Bez slov v obraze.",
+   "diagram_generator": "kopanec",
+   "diagram": "Noha se napřáhne a kopne do balíčku na zemi. Právě do toho s čárou.",
+   "pause": 1.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S58",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S58.png",
+   "note": "Konec bloku. Levý dolní roh prázdný kvůli výzvě.",
+   "diagram_generator": "kopanec",
+   "diagram": "Na balíčku naskakují čísla řádků.",
+   "pause": 2.4,
+   "anim": "animace",
+   "vyzva": true
+  },
+  {
+   "id": "S59",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S59.png",
+   "note": "Levý dolní roh prázdný, výzva sem přebíhá.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Karton pomalu bledne, před ním psací stroj.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S60",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S60.png",
+   "note": "Typewriter = Selectric, bez obrazovky. První výskyt barvy OBRAZOVKA jen na drátech.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Dva počítače: u jednoho okenko() s frontou, u druhého dráty ke čtyřem psacím strojům.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S61",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S61.png",
+   "note": "Příklad přímo z Fiska: MERRY HAD A LITTLE LAMB → MARY.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Nahoře dokument, Merry se opraví na Mary; dole štítek letí do koše.",
+   "pause": 1.0,
+   "anim": "animace"
+  },
+  {
+   "id": "S62",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S62.png",
+   "note": "Obraz musí nést lest: tvar čtečky je jen obrys.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Program DOCUMENTS a prázdné místo ve tvaru čtečky štítků; program do něj zapadne.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S63",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S63.png",
+   "note": "Štítky ČÁRKOVANĚ = nejsou.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Vlevo počítač přijímá řadu štítků; kamera ustoupí a štítky jsou jen čárkované obrysy.",
+   "pause": 1.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S64",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S64.png",
+   "note": "Příkaz nevymýšlet, jen kurzor.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Psací stroj, řádek se změní, příkaz, výsledek. okenko() vedle zhasíná: IN i OUT prázdné.",
+   "pause": 0.9,
+   "anim": "animace"
+  },
+  {
+   "id": "S65",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S65.png",
+   "note": "Nejtišší scéna videa, bez textu.",
+   "diagram_generator": "konec_karet",
+   "diagram": "Děrovačka bez obsluhy, prázdná židle.",
+   "pause": 2.6
+  },
+  {
+   "id": "S66",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S66.png",
+   "note": "Rým S06.",
+   "diagram_generator": "cena",
+   "diagram": "Velká čárka z S06, tatáž poloha, nyní v okně dnešního editoru jako chybějící.",
+   "pause": 0.8,
+   "anim": "animace"
+  },
+  {
+   "id": "S67",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S67.png",
+   "note": "Hlavní věta videa: THE PRICE OF ONE. Obě půlky stejně velké, nesoudit, co je lepší.",
+   "diagram_generator": "cena",
+   "diagram": "Váhy ceny: nahoře jedna chyba a půl dne, pod ní dlouhý seznam kontrol; pak jedna vteřina a řada rychlých pokusů.",
+   "pause": 1.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S68",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S68.png",
+   "note": "stitek_karta() prázdný.",
+   "diagram_generator": "cena",
+   "diagram": "Štítek se znovu rozsvítí ve tmě.",
+   "pause": 0.6,
+   "anim": "animace"
+  },
+  {
+   "id": "S69",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S69.png",
+   "note": "80 znaků = 80 sloupců, assert. Tvar podle IBM 3277.",
+   "diagram_generator": "cena",
+   "diagram": "stitek_karta() a nad ním obrazovka terminálu stejné šířky: řádek kódu přejede ze štítku do řádku obrazovky.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S70",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S70.png",
+   "note": "OVĚŘIT na skutečném snímku výchozí šířku. Rozměr okna už na souřadnicích štítku.",
+   "diagram_generator": "cena",
+   "diagram": "Dnešní okno terminálu (záhlaví Windows) s výchozí šířkou, kóta 80.",
+   "pause": 0.7,
+   "anim": "animace"
+  },
+  {
+   "id": "S71",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S71.png",
+   "note": "VÝPLATA. assert: obrys okna = obrys stitek_karta(). Nahoře nechat volný pruh.",
+   "diagram_generator": "cena",
+   "diagram": "Okno zprůhlední a pod ním je přesně týž obrys štítku i se zkoseným rohem. 1928.",
+   "pause": 2.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S72",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S72.png",
+   "note": "Horní polovina volná. Koš = RECYCLING. Bez rakve a kříže, metaforu nese hlas.",
+   "diagram_generator": "zaver",
+   "diagram": "Jen pod ZAVER_Y: krabice s balíčkem a rozmazanou čarou se pomalu sune ke koši na papír.",
+   "pause": 2.2,
+   "anim": "animace"
+  },
+  {
+   "id": "S73",
+   "source": "svg",
+   "effect": "static",
+   "visual": "images/S73.png",
+   "note": "Bez animace, ani jedna nesvítí víc.",
+   "diagram_generator": "zaver",
+   "diagram": "Jen pod ZAVER_Y: dvě stejně velké karty BETTER CODE? a LESS CODE?",
+   "pause": 2.5
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 <!-- S01 -->
-Öppna nästan vilken Windows-dator som helst
-och titta på dess enheter.
+På nästan vilken Windows-dator som helst,
+titta på enheterna.
 Det finns ingen enhet A.
 Det finns ingen enhet B.
 Listan börjar helt enkelt på C.
@@ -36,7 +36,7 @@ Grundmodellen av XT hade bara en diskettstation.
 Men DOS låtsades att det fanns två.
 A och B pekade på exakt samma station,
 och för att kopiera mellan två disketter
-bad DOS dig helt enkelt att byta dem.
+bad DOS dig helt enkelt att byta diskett.
 
 <!-- S05b -->
 Så hårddisken fick nästa bokstav.
@@ -89,8 +89,8 @@ på den första enheten.
 I slutet av 1970-talet
 var CP/M standardsystemet
 för mikrodatorer i företag,
-och ett stort bibliotek av program
-växte fram runt det.
+och en stor mängd program
+skrevs för det.
 
 <!-- S14 -->
 1980 behövde Tim Paterson
@@ -100,7 +100,7 @@ CP/M för det chippet var försenat.
 
 <!-- S15 -->
 Så han skrev ett eget
-och gjorde det medvetet likt CP/M,
+och såg medvetet till att det fungerade som CP/M,
 så att CP/M-program
 kunde flyttas över utan större besvär.
 
@@ -113,16 +113,16 @@ Microsoft köpte det
 och gjorde om det till MS-DOS.
 IBM erbjöd det med sin nya PC 1981
 som PC DOS.
-Enhetsbokstäverna följde med
-tillsammans med allt annat.
+Enhetsbokstäverna följde med,
+precis som allt annat.
 
 <!-- S18 -->
 Så det första man ska veta om DOS
 är att det byggdes för att vara kompatibelt
 med något äldre.
 Kompatibiliteten var ingen börda
-som det skaffade sig senare i livet.
-Den fanns där från första dagen.
+som tillkom först senare.
+Den fanns med från första dagen.
 
 <!-- S19 -->
 Samtidigt hade en helt annan idé
@@ -132,7 +132,7 @@ Unix, fött på Bell Labs
 hade inga enhetsbokstäver alls.
 
 <!-- S20 -->
-Allt hängde i ett enda träd
+Allt fanns i ett enda träd
 med en enda rot.
 En andra disk fick inget nytt namn.
 Den monterades helt enkelt
@@ -199,7 +199,7 @@ Leta efter den här filen
 i Windows-mappen på C.
 
 <!-- S29 -->
-Windows har faktiskt ett sätt
+Windows erbjuder faktiskt ett sätt
 att fråga var systemet ligger.
 I Windows NT har en inställning
 som heter SystemDrive
@@ -215,10 +215,10 @@ Och för nästan alla var det så.
 Så blir en vana ett beroende.
 Varje program som utgick från C
 gjorde det lite dyrare
-för systemenheten att vara något annat än C.
+att ge systemenheten en annan bokstav än C.
 
 <!-- S32 -->
-Och när det inte var C gick saker sönder.
+Och när det inte var C slutade saker fungera.
 Under Windows XP-åren
 fick folk som installerade Windows
 på en andra partition
@@ -234,7 +234,7 @@ eller hittade inte sina egna filer.
 <!-- S34 -->
 Sedan Windows Vista,
 när du installerar från en skiva eller ett USB-minne,
-undviker installationsprogrammet tyst allt det där.
+undviker installationsprogrammet allt det där i det tysta.
 Vilken partition Windows än hamnar på,
 kommer Windows att se den partitionen som C.
 
@@ -252,7 +252,7 @@ Vissa använder i all tysthet B:
 för sin backupdisk.
 
 <!-- S37 -->
-Men av sig självt reserverar Windows
+Men som standard reserverar Windows
 dem fortfarande för diskettstationer,
 ifall en sådan ändå skulle dyka upp,
 och ger varje annan disk
@@ -311,7 +311,7 @@ för vissa datorer.
 
 <!-- S45 -->
 Det fungerar.
-Men det passar aldrig riktigt in.
+Men det passar aldrig riktigt in i resten av systemet.
 Viss programvara utgår fortfarande från
 att varje disk har en bokstav.
 
@@ -356,7 +356,7 @@ för en generation sedan.
 
 <!-- S51 -->
 Så här kommer en fråga till dig.
-Använder någon av dina diskar A: eller B:?
+Använder någon av dina enheter A: eller B:?
 Och har du någonsin haft Windows installerat
-på en annan disk än C:?
+på en annan enhet än C:?
 Berätta i kommentarerna.

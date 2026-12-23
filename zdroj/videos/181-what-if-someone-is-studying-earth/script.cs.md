@@ -1,10 +1,10 @@
 <!-- S01 -->
 Představ si, že jednoho dne
-pošleme samostatnou sondu
+pošleme autonomní sondu
 k jiné hvězdě.
 
 <!-- S02 -->
-Doletí tam, najde obydlenou planetu
+Doletí tam, najde planetu se životem
 a začne ji potichu zkoumat.
 Nepřistane.
 Nepozdraví.
@@ -24,11 +24,11 @@ Poznali bychom ho vůbec?
 <!-- S06 -->
 Tohle není video o létajících talířích.
 Je to myšlenkový experiment.
-A budeme držet odděleně tři věci:
+A budeme rozlišovat tři věci:
 
 <!-- S07 -->
 co se opravdu pozorovalo,
-co zůstává nevysvětlené,
+co zůstává nevysvětlené
 a co je jen naše hypotéza.
 
 <!-- S08 -->
@@ -85,7 +85,7 @@ na něco, co nepoznává?
 
 <!-- S18 -->
 Dost dobrá sonda
-by to všechno zjistila,
+by to všechno mohla zjistit,
 aniž by s kýmkoli navázala kontakt.
 
 <!-- S19 -->
@@ -128,7 +128,7 @@ Tady ale musíme být opatrní.
 To, že by nějaké místo zajímalo
 hypotetického pozorovatele,
 neznamená, že cokoli,
-co je u něj vidět, ho pozoruje.
+co je v jeho okolí vidět, to místo pozoruje.
 
 <!-- S27 -->
 Přesto nám to dává užitečný pohled
@@ -157,13 +157,13 @@ nebyl nahlášen jako UAP.
 <!-- S31 -->
 U důležitých míst se tedy
 incidenty s drony opravdu dějí.
-Kosmické lodě z nich to nedělá.
+To z nich ale nedělá kosmické lodě.
 
 <!-- S32 -->
 A když něco na obloze
 u citlivého místa zůstane nevysvětlené,
-může to být amatérský dron, sledování,
-nebo letadlo viděné z podivného úhlu.
+může jít o amatérský dron, o sledování
+nebo o letadlo viděné z nezvyklého úhlu.
 Anebo data prostě nemusí být
 dost dobrá, aby se to dalo říct.
 
@@ -185,7 +185,7 @@ pozorování u vojenské základny.
 
 <!-- S36 -->
 V prosinci 1980
-viděli američtí letci na RAF Woodbridge
+viděli američtí letci na základně RAF Woodbridge
 na východě Anglie
 podivná světla
 v lese Rendlesham,
@@ -196,11 +196,11 @@ O Woodbridge a sesterské základně
 Bentwaters se často psalo,
 že tam byly uložené jaderné zbraně.
 Británie to nikdy
-nepotvrdila ani nevyvrátila.
+nepotvrdila ani nepopřela.
 
 <!-- S38 -->
 O dvě noci později
-šel do lesa sám
+se do lesa vydal osobně
 zástupce velitele základny,
 podplukovník Charles Halt,
 s měřičem radiace
@@ -239,11 +239,11 @@ obyčejné vysvětlení.
 <!-- S44 -->
 Místní lesník a později
 astronomický publicista Ian Ridpath
-určili jedno blikající světlo
-jako maják Orford Ness,
+poznali v jednom blikajícím světle
+maják Orford Ness,
 asi osm kilometrů daleko na pobřeží.
 Na Haltově nahrávce jeden interval
-sedí na jeho pětisekundové záblesky.
+odpovídá jeho záblesku každých pět sekund.
 
 <!-- S45 -->
 Té první noci přeletěl oblohu
@@ -263,8 +263,8 @@ na přesné měření tak nízkých hodnot.
 A ty prohlubně?
 Policie usoudila, že je mohlo
 udělat zvíře.
-Místní lesník je později určil
-jako místa, kde hrabali králíci.
+Místní lesník v nich později poznal
+místa, kde hrabali králíci.
 
 <!-- S48 -->
 Někteří svědci s tím dodnes nesouhlasí.
@@ -273,22 +273,22 @@ se během desetiletí hodně rozrostly.
 
 <!-- S49 -->
 Ukazuje to ale ten problém.
-I případ s úředními dokumenty,
+I u případu s úředními dokumenty,
 vojenskými svědky a nahrávkou
-může mít obyčejné vysvětlení
-pro některé ze svých nejpodivnějších detailů,
+se dají obyčejně vysvětlit
+některé z nejpodivnějších detailů,
 zatímco jiné zůstávají nejisté.
 
 <!-- S50 -->
 Kdyby nás nějaká sonda opravdu zkoumala,
 taková základna by byla
-samozřejmým místem, kam se dívat.
+samozřejmým cílem pozorování.
 
 <!-- S51 -->
 Jenže právě to je ta past.
-Zajímavé místo dokáže
-mimořádné vysvětlení
-udělat pravděpodobnějším, než je.
+Zajímavé místo může vyvolat dojem,
+že mimořádné vysvětlení
+je pravděpodobnější, než ve skutečnosti je.
 
 <!-- S52 -->
 Předpokládejme teď, čistě hypoteticky,
@@ -316,14 +316,14 @@ kdyby zůstal neviděn.
 
 <!-- S56 -->
 Možná by pozoroval z velké dálky,
-přístroji, které nedokážeme zachytit.
+pomocí senzorů, které nedokážeme odhalit.
 Možná by byl velmi malý.
 Možná by se prostě
 těžko odlišoval
 od věcí, které už známe.
 
 <!-- S57 -->
-Láká to jít ještě dál,
+Je lákavé jít ještě dál,
 k antigravitaci
 nebo ke skrytým dalším rozměrům.
 
@@ -340,7 +340,7 @@ jakoukoli technologii, která se nám hodí.
 
 <!-- S60 -->
 A je tu ještě jedna věc,
-kterou by taková sonda nepotřebovala: spěchat.
+kterou by taková sonda nemusela: spěchat.
 
 <!-- S61 -->
 V roce 1960 astronom Ronald Bracewell
@@ -349,7 +349,7 @@ k jiným hvězdným soustavám.
 
 <!-- S62 -->
 Mohly by obíhat slibné hvězdy
-a naslouchat signálům technologie.
+a pátrat po signálech technického původu.
 A kdyby nějakou civilizaci zachytily,
 mohly by jí její signály poslat zpátky
 a dát tak o sobě vědět.
@@ -383,10 +383,10 @@ jsou neúplné, nespolehlivé
 nebo nestačí na to, aby se poznalo, co to bylo.
 
 <!-- S69 -->
-V roce 2024 prošel AARO desítky let
-amerických vládních šetření.
+V roce 2024 přezkoumal úřad AARO
+americká vládní šetření za desítky let.
 Žádné z nich nikdy nepotvrdilo,
-že by pozorování bylo mimozemskou technologií.
+že by někdo pozoroval mimozemskou technologii.
 
 <!-- S70 -->
 A ani jeho vlastní případy
@@ -402,8 +402,8 @@ jaké mimořádné tvrzení potřebuje.
 
 <!-- S72 -->
 Co by tedy bylo potřeba,
-abychom ukázali, že něco opravdu bylo
-mimozemská sonda?
+abychom ukázali, že opravdu šlo
+o mimozemskou sondu?
 
 <!-- S73 -->
 Spolehlivá měření toho, jak se pohybovala.
@@ -412,9 +412,9 @@ které zachytí totéž.
 
 <!-- S74 -->
 Fyzický materiál
-s jasně doloženou cestou z ruky do ruky.
+u kterého je doložené, kdo ho kdy měl v rukou.
 Něco, co by nezávislé laboratoře
-mohly prozkoumat a otestovat,
+mohly prozkoumat a otestovat
 a pro co by neexistovalo věrohodné
 pozemské vysvětlení.
 
@@ -449,7 +449,7 @@ nemají tušení, že je někdo zkoumá.
 <!-- S80 -->
 Ne proto, že by sonda byla neviditelná.
 Ale proto, že nemají důvod
-poznat ji jako to, čím je.
+poznat, co to doopravdy je.
 
 <!-- S81 -->
 První kontakt si obvykle představujeme
@@ -465,7 +465,7 @@ napsané před tisíci lety.
 <!-- S83 -->
 Nepotřebuje s námi mluvit,
 nepotřebuje nás dobýt
-a nepotřebuje si ho ani nikdo všimnout.
+a nepotřebuje ani, aby si ho někdo všiml.
 
 <!-- S84 -->
 Možná jsme sami.

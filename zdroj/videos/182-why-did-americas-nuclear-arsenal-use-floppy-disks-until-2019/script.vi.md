@@ -43,7 +43,7 @@ vì giờ chúng đã lỗi thời.
 
 <!-- S07 -->
 Đĩa mềm lẽ ra phải bị loại bỏ
-trước cuối năm 2017.
+chậm nhất là cuối năm 2017.
 
 <!-- S08 -->
 Thực tế chúng bị loại bỏ vào tháng 6 năm 2019.
@@ -87,14 +87,14 @@ Báo cáo của chính phủ
 mô tả chức năng chính của nó
 là gửi và nhận
 các thông điệp hành động khẩn cấp
-tới các lực lượng hạt nhân.
+dành cho các lực lượng hạt nhân.
 
 <!-- S16 -->
 Thông điệp hành động khẩn cấp
 là cách một mệnh lệnh từ cấp cao nhất
 đến được với các kíp trực ngoài thực địa.
-Kể cả, trong trường hợp xấu nhất,
-lệnh phóng.
+Trong trường hợp xấu nhất,
+đó là cả lệnh phóng.
 
 <!-- S17 -->
 Và hệ thống đó chưa bao giờ là con đường duy nhất
@@ -155,10 +155,10 @@ gọi đây là
 thế lưỡng nan "luôn luôn – không bao giờ".
 
 <!-- S26 -->
-Mỗi ổ khóa ngăn điều đó
+Mỗi cơ chế an toàn ngăn điều đó
 xảy ra một cách vô tình
 lại là thêm một thứ có thể hỏng
-vào đúng ngày nó buộc phải xảy ra.
+vào đúng ngày điều đó buộc phải xảy ra.
 
 <!-- S27 -->
 Hầu hết các hệ thống được đánh giá
@@ -174,16 +174,16 @@ Bạn có thể kiểm tra từng linh kiện.
 Bạn có thể tổ chức diễn tập.
 Bạn có thể mô phỏng sự cố.
 Nhưng bạn không bao giờ kiểm tra trọn vẹn được
-chính khoảnh khắc mà cả hệ thống tồn tại để phục vụ.
+chính tình huống mà cả hệ thống được tạo ra để xử lý.
 
 <!-- S29 -->
 Vậy làm sao bạn biết
 hệ thống đó có tốt hay không?
 Chủ yếu là nhờ lịch sử của nó.
-Hàng chục năm thông điệp được chuyển đi,
+Hàng chục năm thông điệp đều đến nơi,
 các cuộc diễn tập đều đạt yêu cầu,
-và không một vụ phóng nào
-mà lẽ ra không được xảy ra.
+và chưa một lần nào tên lửa
+bị phóng khi lẽ ra không được phóng.
 
 <!-- S30 -->
 Một hệ thống đã làm được điều đó
@@ -249,8 +249,8 @@ Nguyên nhân là một con chip bị lỗi
 trong một thiết bị liên lạc.
 Ở chỗ thông điệp lẽ ra phải báo
 không có tên lửa nào,
-nó lại điền số hai
-vào một vài chữ số không.
+nó lại thay một vài chữ số không
+bằng số hai.
 
 <!-- S41 -->
 Một linh kiện được cho là có giá
@@ -298,7 +298,7 @@ một ổ đĩa cũ vẫn chạy tốt
 trông như một lựa chọn khá hời.
 
 <!-- S48 -->
-Còn một tầng nữa.
+Còn một khía cạnh nữa.
 Năm 2019,
 chỉ huy của đơn vị
 vận hành hệ thống này
@@ -311,8 +311,8 @@ không có địa chỉ IP."
 
 <!-- S50 -->
 Một hệ thống bị cắt khỏi internet
-có ít đường xâm nhập hơn nhiều
-từ bên ngoài.
+có ít đường xâm nhập từ bên ngoài
+hơn nhiều.
 
 <!-- S51 -->
 Vậy tại sao phải thay đổi bất cứ thứ gì?
@@ -343,9 +343,9 @@ viên chỉ huy nói.
 và kính hiển vi để sửa linh kiện siêu nhỏ."
 
 <!-- S56 -->
-Và những người làm được việc đó
-cần rất nhiều thời gian đào tạo.
-Các lính không quân trẻ đến đây
+Và để đào tạo được người làm việc đó
+phải mất rất nhiều thời gian.
+Những người lính không quân trẻ đến đây
 mà chưa từng thấy
 thứ gì giống như vậy.
 
@@ -362,10 +362,10 @@ là một thay đổi bạn không hề chọn.
 kế hoạch khá khiêm tốn.
 Thay đĩa mềm
 bằng thẻ nhớ SD
-trước cuối năm 2017.
+chậm nhất là cuối năm 2017.
 
 <!-- S59 -->
-Và thay toàn bộ hệ thống trước năm 2020,
+Và thay toàn bộ hệ thống chậm nhất là năm 2020,
 với giá sáu mươi triệu đô la.
 
 <!-- S60 -->
@@ -435,9 +435,9 @@ dùng đĩa mềm đến tận năm 2019?
 <!-- S71 -->
 Bởi vì trong một hệ thống
 luôn phải hoạt động,
-và không bao giờ được hoạt động do vô tình,
-cũ mà đã được kiểm chứng
-chính là một tính năng an toàn.
+và không bao giờ được hoạt động ngoài ý muốn,
+việc vừa cũ vừa đã qua kiểm chứng
+tự nó đã là một tính năng an toàn.
 
 <!-- S72 -->
 Cho đến đúng cái ngày
@@ -448,7 +448,7 @@ lại trở thành thay đổi lớn hơn.
 Vậy đây là câu hỏi dành cho bạn.
 Nếu một hệ thống phải hoạt động
 đúng khi có lệnh,
-và không bao giờ do nhầm lẫn,
+và không bao giờ hoạt động nhầm,
 bạn sẽ tin một hệ thống
 đã năm mươi năm tuổi,
 hay một hệ thống mới tinh?

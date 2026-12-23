@@ -21,16 +21,16 @@ a oltre venti metri sottoterra, in Wyoming,
 in un centro di controllo di lancio missilistico.
 
 <!-- S04 -->
-Una delle ufficiali di turno
+Una degli ufficiali di turno
 aveva ventitré anni.
 "Non ne avevo mai visto uno",
 disse,
-"finché non sono scesa quaggiù, ai missili."
+"finché non sono passata ai missili."
 
 <!-- S05 -->
 Due anni dopo,
 un rapporto del governo
-stimava l'età del sistema
+indicava l'età del sistema
 in cinquantatré anni.
 Girava su un computer IBM
 degli anni '70,
@@ -51,7 +51,7 @@ Sono spariti a giugno 2019.
 <!-- S09 -->
 Allora perché le forze armate più potenti
 del mondo
-tenevano i suoi messaggi più critici
+tenevano i propri messaggi più critici
 su un tipo di disco del 1971?
 
 <!-- S10 -->
@@ -65,7 +65,7 @@ in breve, funziona ancora."
 Sembra una scusa.
 
 <!-- S12 -->
-Ma è quasi tutta la risposta.
+Ma è gran parte della risposta.
 Perché per questo sistema
 "funziona" significa due cose opposte
 allo stesso tempo.
@@ -85,16 +85,16 @@ Non era così.
 Il sistema serviva a trasmettere messaggi.
 Il rapporto del governo
 descriveva la sua funzione principale
-come inviare e ricevere
-messaggi di azione d'emergenza
-verso le forze nucleari.
+come l'invio e la ricezione
+di messaggi di azione d'emergenza
+per le forze nucleari.
 
 <!-- S16 -->
 Un messaggio di azione d'emergenza
 è il modo in cui un ordine dall'alto
 raggiunge gli equipaggi sul campo.
-Compreso, nel caso peggiore,
-l'ordine di lancio.
+E, nel caso peggiore,
+perfino l'ordine di lancio.
 
 <!-- S17 -->
 E quel sistema non è mai stato l'unico modo
@@ -109,7 +109,7 @@ Una linea vocale con altoparlanti.
 Una linea fissa digitale.
 Radio a bassa frequenza.
 Due sistemi satellitari.
-E una normale radio vocale.
+E la normale radio in fonia.
 
 <!-- S19 -->
 E un messaggio da solo
@@ -142,7 +142,7 @@ riassume l'obiettivo in una riga.
 <!-- S24 -->
 "Un'arma nucleare deve sempre esplodere
 sul bersaglio previsto
-quando autorizzata dal presidente,
+quando il presidente lo autorizza,
 e non esplodere mai
 in nessun'altra circostanza
 né per nessun altro motivo."
@@ -155,13 +155,13 @@ l'ha chiamato
 il dilemma sempre-mai.
 
 <!-- S26 -->
-Ogni serratura che impedisce
+Ogni sicura che impedisce
 che succeda per sbaglio
 è una cosa in più che potrebbe guastarsi
 il giorno in cui deve succedere.
 
 <!-- S27 -->
-Quasi tutti i sistemi si giudicano
+La maggior parte dei sistemi si giudica
 su un solo tipo di guasto:
 non funzionare.
 Questo si giudica su due.
@@ -209,7 +209,7 @@ con cinquanta missili nucleari.
 Per quasi un'ora
 non riuscirono a monitorarli.
 Era un nono
-dell'intera flotta Minuteman.
+di tutti i missili Minuteman.
 
 <!-- S34 -->
 La causa,
@@ -229,7 +229,7 @@ si era presentato nel 1998.
 
 <!-- S37 -->
 Nota che cosa l'ha causato.
-Non un computer che si consuma.
+Non l'usura di un computer.
 Un errore di manutenzione.
 
 <!-- S38 -->
@@ -339,7 +339,7 @@ fino ai singoli componenti.
 <!-- S55 -->
 "Non è un lavoro sexy",
 disse il comandante.
-"Sono saldatori
+"Si lavora con saldatori
 e microscopi per la microelettronica."
 
 <!-- S56 -->
@@ -387,7 +387,7 @@ un cambiamento del genere.
 E il cambiamento principale fu l'archiviazione.
 Una "soluzione di archiviazione digitale
 a stato solido altamente sicura".
-L'hardware intorno
+Il resto dell'hardware
 rimase vecchio di decenni.
 
 <!-- S64 -->
@@ -436,8 +436,8 @@ ha usato i floppy disk fino al 2019?
 Perché in un sistema
 che deve funzionare sempre,
 e non deve mai funzionare per sbaglio,
-vecchio e collaudato
-è una garanzia di sicurezza.
+ciò che è vecchio e collaudato
+è di per sé un elemento di sicurezza.
 
 <!-- S72 -->
 Fino al giorno in cui

@@ -15,7 +15,7 @@ Sekarang balik situasinya.
 
 <!-- S04 -->
 Bagaimana kalau ada pihak lain yang membuat
-mesin seperti itu sejak lama,
+mesin seperti itu dahulu kala,
 dan mesin itu menemukan Bumi?
 
 <!-- S05 -->
@@ -128,7 +128,7 @@ Tapi di sini kita harus berhati-hati.
 Fakta bahwa suatu tempat akan menarik
 bagi pengamat hipotetis
 tidak berarti bahwa apa pun
-yang terlihat di dekatnya sedang mengamatinya.
+yang terlihat di dekat tempat itu sedang mengamatinya.
 
 <!-- S27 -->
 Meski begitu, ini memberi kita cara yang berguna
@@ -161,10 +161,10 @@ Itu tidak menjadikannya pesawat antariksa.
 
 <!-- S32 -->
 Dan ketika sesuatu di langit
-di dekat situs sensitif tak bisa dijelaskan,
-itu bisa saja drone hobi, pengintaian,
+di dekat situs sensitif belum terjelaskan,
+itu bisa saja drone hobi, kegiatan pengintaian,
 atau pesawat yang terlihat dari sudut aneh.
-Atau datanya memang tidak
+Atau mungkin datanya saja yang tidak
 cukup bagus untuk memastikannya.
 
 <!-- S33 -->
@@ -185,7 +185,7 @@ di dekat sebuah pangkalan militer.
 
 <!-- S36 -->
 Pada Desember 1980,
-personel Angkatan Udara Amerika di RAF Woodbridge,
+personel Angkatan Udara Amerika di pangkalan RAF Woodbridge,
 di Inggris bagian timur,
 melihat cahaya-cahaya aneh
 di Hutan Rendlesham,
@@ -261,8 +261,8 @@ untuk mengukur kadar serendah itu dengan tepat.
 
 <!-- S47 -->
 Lalu cekungan-cekungan itu?
-Polisi menduga seekor hewan
-mungkin yang membuatnya.
+Polisi menduga mungkin seekor hewan
+yang membuatnya.
 Seorang penjaga hutan setempat kemudian menyebutnya
 sebagai lubang galian kelinci.
 
@@ -273,16 +273,16 @@ makin membesar selama puluhan tahun.
 
 <!-- S49 -->
 Tapi ini menunjukkan masalahnya.
-Bahkan kasus dengan dokumen resmi,
-saksi militer, dan rekaman
-bisa mengandung penjelasan biasa
-untuk sebagian detailnya yang paling aneh,
+Bahkan pada kasus dengan dokumen resmi,
+saksi militer, dan rekaman,
+sebagian detail yang paling aneh
+bisa punya penjelasan biasa,
 sementara detail lain tetap tidak pasti.
 
 <!-- S50 -->
 Kalau sebuah wahana memang sedang mempelajari kita,
 pangkalan seperti itu akan menjadi
-tempat yang jelas untuk diamati.
+sasaran pengamatan yang jelas.
 
 <!-- S51 -->
 Tapi justru di situlah jebakannya.
@@ -311,8 +311,8 @@ agar tidak ketahuan.
 Yang terakhir itu menarik.
 Mesin yang dibuat untuk mengamati
 sebuah peradaban teknologi
-mungkin akan lebih berhasil
-jika tetap tak terlihat.
+kemungkinan besar akan lebih berhasil
+jika tetap luput dari pandangan.
 
 <!-- S56 -->
 Mungkin ia akan mengamati dari jauh,
@@ -329,18 +329,18 @@ atau dimensi tambahan yang tersembunyi.
 
 <!-- S58 -->
 Tapi kita tidak punya bukti
-bahwa semua itu mungkin,
+bahwa satu pun dari hal itu mungkin,
 apalagi bahwa itu menjelaskan
 apa pun yang terlihat di langit kita.
 
 <!-- S59 -->
 Fisika yang belum diketahui bukanlah cek kosong.
 Ia tidak membolehkan kita mengandaikan
-teknologi apa pun yang kita mau.
+adanya teknologi apa pun yang kita mau.
 
 <!-- S60 -->
 Dan ada satu hal lagi
-yang tidak dibutuhkan wahana seperti itu: terburu-buru.
+yang tak perlu dilakukan wahana seperti itu: terburu-buru.
 
 <!-- S61 -->
 Pada tahun 1960, astronom Ronald Bracewell
@@ -349,10 +349,10 @@ ke sistem bintang lain.
 
 <!-- S62 -->
 Wahana itu bisa mengorbit bintang-bintang yang menjanjikan,
-sambil mendengarkan sinyal dari teknologi.
+sambil mendengarkan sinyal buatan teknologi.
 Dan jika mendeteksi suatu peradaban,
 wahana itu bisa mengirim balik sinyal peradaban itu
-dan mengumumkan keberadaannya.
+dan mengumumkan kehadirannya sendiri.
 
 <!-- S63 -->
 Tak perlu pulang.
@@ -389,8 +389,8 @@ Tak satu pun pernah memastikan
 bahwa ada penampakan teknologi alien.
 
 <!-- S70 -->
-Dan kasus-kasus yang ditangani AARO sendiri
-juga tidak menemukan bukti
+Dan dalam kasus-kasus yang ditanganinya sendiri,
+AARO juga tidak menemukan bukti
 adanya teknologi alien.
 
 <!-- S71 -->
@@ -412,11 +412,11 @@ yang menangkap hal yang sama.
 
 <!-- S74 -->
 Material fisik
-dengan riwayat penanganan yang jelas dan terdokumentasi.
+dengan catatan jelas siapa saja yang pernah memegangnya.
 Sesuatu yang bisa diperiksa dan diuji
 oleh laboratorium-laboratorium independen,
 tanpa penjelasan masuk akal
-yang berasal dari Bumi.
+bahwa benda itu berasal dari Bumi.
 
 <!-- S75 -->
 Cerita yang memikat tidak cukup.
@@ -447,7 +447,7 @@ Dan penduduk planet itu
 sama sekali tidak tahu bahwa mereka sedang dipelajari.
 
 <!-- S80 -->
-Bukan karena wahana itu tak terlihat.
+Bukan karena wahana itu tak kasatmata.
 Tapi karena mereka tidak punya alasan
 untuk menyadari apa sebenarnya benda itu.
 

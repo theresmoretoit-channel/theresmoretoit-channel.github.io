@@ -52,7 +52,7 @@ ya está en el espacio interestelar.
 
 <!-- S10 -->
 En noviembre de 2026
-llegó a un día luz de la Tierra.
+superó la distancia de un día luz desde la Tierra.
 Alfa Centauri está
 unas 1600 veces más lejos.
 
@@ -138,9 +138,9 @@ A veces ni siquiera hace falta
 ir hasta allí.
 
 <!-- S25 -->
-Casi todo lo que sabemos de los planetas
+La mayor parte de lo que sabemos de los planetas
 que giran alrededor de otras estrellas
-viene de observar su luz.
+viene de observar la luz de sus estrellas.
 
 <!-- S26 -->
 Cuando un planeta pasa por delante de su estrella,
@@ -183,7 +183,7 @@ Así que imagina una sonda
 que llega a una estrella lejana.
 Encuentra varios planetas.
 Uno tiene una atmósfera
-que podría albergar vida.
+que podría hacer posible la vida.
 
 <!-- S33 -->
 ¿Qué debería mirar primero?
@@ -218,10 +218,10 @@ Qué medir a continuación.
 Qué evitar.
 
 <!-- S39 -->
-Ya hacemos una versión pequeña de esto.
+Ya hacemos esto a pequeña escala.
 Marte puede estar hasta a
 22 minutos luz de distancia,
-así que nadie puede conducir un rover en directo.
+así que nadie puede conducir un rover en tiempo real.
 
 <!-- S40 -->
 Perseverance planifica parte
@@ -287,7 +287,7 @@ La Voyager muestra lo difícil que es.
 Funciona con el calor
 del plutonio que se desintegra,
 y cada año tiene
-un poco menos de energía.
+un poco menos de potencia.
 
 <!-- S50 -->
 Para que siga funcionando,
@@ -307,8 +307,8 @@ y pasan a sistemas de respaldo
 cuando algo falla.
 
 <!-- S53 -->
-Pero reparar daños mecánicos
-o electrónicos reales, sin ayuda,
+Pero que una sonda reparara daños mecánicos
+o electrónicos reales sin ayuda
 sería un paso mucho mayor.
 
 <!-- S54 -->
@@ -369,7 +369,7 @@ a otras estrellas.
 
 <!-- S65 -->
 Se las suele llamar sondas de Bracewell.
-Nunca se ha encontrado un ejemplo confirmado.
+Hasta ahora no se ha confirmado ninguna.
 Es una idea, no una observación.
 
 <!-- S66 -->

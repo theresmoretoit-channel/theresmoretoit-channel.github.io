@@ -127,8 +127,8 @@ Men här måste vi vara försiktiga.
 <!-- S26 -->
 Att en plats skulle intressera
 en hypotetisk iakttagare
-betyder inte att allt
-som syns i närheten iakttar den.
+betyder inte att något
+som syns i närheten iakttar platsen.
 
 <!-- S27 -->
 Ändå ger det oss ett användbart sätt
@@ -162,10 +162,10 @@ Det gör dem inte till rymdfarkoster.
 <!-- S32 -->
 Och när något på himlen
 nära en känslig plats förblir oförklarat,
-kan det vara en hobbydrönare, övervakning
-eller ett flygplan sett från en konstig vinkel.
-Eller så är underlaget helt enkelt inte
-tillräckligt bra för att avgöra det.
+kan det röra sig om en hobbydrönare, övervakning
+eller en flygfarkost sedd från en konstig vinkel.
+Eller så kan underlaget helt enkelt vara
+otillräckligt för att avgöra det.
 
 <!-- S33 -->
 Så den intressanta frågan är inte
@@ -193,7 +193,7 @@ strax utanför basen.
 
 <!-- S37 -->
 Om Woodbridge och tvillingbasen
-Bentwaters rapporterades det ofta
+Bentwaters rapporterades det på många håll
 att de förvarade kärnvapen.
 Storbritannien har aldrig
 bekräftat eller förnekat det.
@@ -202,7 +202,7 @@ bekräftat eller förnekat det.
 Två nätter senare
 gick den biträdande baschefen,
 överstelöjtnant Charles Halt,
-själv ut i skogen
+personligen ut i skogen
 med en strålningsmätare
 och en bandspelare.
 
@@ -243,19 +243,19 @@ identifierade ett blinkande ljus
 som fyren på Orford Ness,
 ungefär 8 kilometer bort vid kusten.
 På Halts band stämmer ett intervall
-med fyrens blink var femte sekund.
+med fyrens blinkningar var femte sekund.
 
 <!-- S45 -->
-Ett starkt eldklot hade korsat himlen
+Ett ljusstarkt eldklot hade korsat himlen
 den första natten, ungefär vid tiden
 för den första observationen.
 Det kan förklara de ljus
 som några vittnen såg sjunka.
 
 <!-- S46 -->
-Strålningsvärdena var mycket små.
-Experter beskrev dem senare
-som av liten eller ingen betydelse,
+Strålningsvärdena var mycket låga.
+Experter bedömde senare
+att de hade liten eller ingen betydelse,
 och militärens mätare var inte gjord
 för att mäta så låga nivåer exakt.
 
@@ -264,7 +264,7 @@ Och fördjupningarna?
 Polisen trodde att ett djur
 kunde ha gjort dem.
 En lokal skogvaktare identifierade dem senare
-som kaningrävningar.
+som ställen där kaniner hade grävt.
 
 <!-- S48 -->
 Vissa vittnen håller fortfarande inte med.
@@ -335,12 +335,12 @@ något som har setts på vår himmel.
 
 <!-- S59 -->
 Okänd fysik är ingen blankocheck.
-Den låter oss inte anta
-vilken teknik som helst.
+Den låter oss inte anta att det finns
+vilken teknik som helst som passar oss.
 
 <!-- S60 -->
 Och det finns en sak till
-som en sådan sond inte skulle behöva: brådska.
+som en sådan sond inte skulle behöva göra: skynda sig.
 
 <!-- S61 -->
 1960 föreslog astronomen Ronald Bracewell
@@ -349,13 +349,13 @@ till andra stjärnsystem.
 
 <!-- S62 -->
 De skulle kunna kretsa kring lovande stjärnor
-och lyssna efter signaler från teknik.
+och lyssna efter signaler av tekniskt ursprung.
 Och om de upptäckte en civilisation
 kunde de skicka tillbaka dess signaler
 och på så sätt tillkännage sin närvaro.
 
 <!-- S63 -->
-Den skulle inte behöva resa hem.
+En sådan sond skulle inte behöva resa hem.
 Den skulle inte behöva någon besättning.
 Den kunde helt enkelt vänta.
 
@@ -389,7 +389,7 @@ Ingen av dem hade någonsin bekräftat
 en observation av utomjordisk teknik.
 
 <!-- S70 -->
-Och dess egna fall
+Och de fall som AARO själv utrett
 har inte heller gett några belägg
 för utomjordisk teknik.
 
@@ -412,7 +412,7 @@ som ser samma sak.
 
 <!-- S74 -->
 Fysiskt material
-med en tydlig beviskedja.
+där det är dokumenterat vem som haft det och när.
 Något som oberoende laboratorier
 kunde undersöka och testa,
 utan någon rimlig
@@ -449,7 +449,7 @@ har ingen aning om att de studeras.
 <!-- S80 -->
 Inte för att sonden är osynlig.
 Utan för att de inte har någon anledning
-att känna igen den för vad den är.
+att inse vad den egentligen är.
 
 <!-- S81 -->
 Vi föreställer oss oftast den första kontakten
@@ -481,7 +481,7 @@ och undrar vem mer som finns där ute.
 
 <!-- S86 -->
 Vi kanske bara är
-nästa som blir iakttagen.
+nästa som någon tittar på.
 
 <!-- S87 -->
 Så här kommer en fråga till dig.

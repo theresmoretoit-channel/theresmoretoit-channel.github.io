@@ -1,6 +1,6 @@
 <!-- S01 -->
-Avaa melkein mikä tahansa Windows-tietokone
-ja katso sen asemia.
+Katso melkein mistä tahansa Windows-tietokoneesta
+sen asemat.
 Asemaa A ei ole.
 Asemaa B ei ole.
 Lista alkaa suoraan C:stä.
@@ -44,14 +44,14 @@ C.
 
 <!-- S06 -->
 Tämän tarinan useimmat tuntevat.
-Ja se selittää vuoden 1983 täydellisesti.
+Ja vuoden 1983 tilanteen se selittää täydellisesti.
 
 <!-- S07 -->
-Mitä se ei selitä,
-on se, miksi tänä vuonna ostettu kannettava,
+Se ei kuitenkaan selitä,
+miksi tänä vuonna ostettu kannettava,
 joka ei ole koskaan nähnyt levykettä
 eikä tule näkemään,
-alkaa yhä C:stä.
+aloittaa asemat yhä C:stä.
 
 <!-- S08 -->
 Levykeasemat alkoivat kadota
@@ -89,8 +89,8 @@ ensimmäisellä asemalla.
 1970-luvun loppuun mennessä
 CP/M oli vakiojärjestelmä
 yritysten mikrotietokoneissa,
-ja sen ympärille kasvoi
-laaja ohjelmakirjasto.
+ja sille syntyi
+laaja valikoima ohjelmia.
 
 <!-- S14 -->
 Vuonna 1980 Tim Paterson
@@ -100,7 +100,7 @@ Tuolle piirille tarkoitettu CP/M oli myöhässä.
 
 <!-- S15 -->
 Niinpä hän kirjoitti oman
-ja teki siitä tarkoituksella CP/M:n kaltaisen,
+ja teki siitä tarkoituksella CP/M:n tavoin toimivan,
 jotta CP/M-ohjelmat
 saisi siirrettyä vähällä vaivalla.
 
@@ -132,8 +132,8 @@ vuonna 1969,
 ei ollut asemakirjaimia lainkaan.
 
 <!-- S20 -->
-Kaikki riippui yhdestä puusta,
-joka lähti yhdestä juuresta.
+Kaikki oli yhdessä hakemistopuussa,
+jolla oli yksi ainoa juuri.
 Toinen levy ei saanut uutta nimeä.
 Se vain liitettiin
 johonkin kohtaan puun sisälle,
@@ -148,7 +148,7 @@ ja molemmat ovat yhä käytössä.
 <!-- S22 -->
 Vuonna 1983 kiintolevy oli siis C.
 Mutta se oli vain käytäntö.
-Mikään laitteistossa ei sanonut,
+Mikään laitteistossa ei määrännyt,
 että kiintolevyn piti olla C.
 
 <!-- S23 -->
@@ -168,7 +168,7 @@ ja kiintolevy oli A.
 Levykkeet tulivat sen jälkeen.
 
 <!-- S25 -->
-Lopulta Japanikin vaihtoi.
+Lopulta Japanikin seurasi perässä.
 Kun PC-98 väistyi
 IBM-yhteensopivien PC-koneiden tieltä
 1990-luvun lopulla,
@@ -190,7 +190,7 @@ lukemattomia ohjelmia, asennusohjelmia
 ja skriptejä kirjoittivat
 ihmiset, jotka tiesivät,
 että kiintolevy oli C.
-Niinpä he kirjoittivat C:n suoraan koodiin.
+Niinpä he kirjoittivat merkinnän C: suoraan koodiin.
 
 <!-- S28 -->
 Asenna itsesi tänne.
@@ -219,10 +219,10 @@ että järjestelmäasema olisi jotain muuta kuin C.
 
 <!-- S32 -->
 Ja kun se ei ollut C, syntyi ongelmia.
-Windows XP:n aikoihin
-ihmiset, jotka asensivat Windowsin
+Windows XP:n aikoihin,
+kun Windowsin asensi
 toiselle osiolle,
-saivat sen usein asemaan D tai E.
+se päätyi usein asemaan D tai E.
 
 <!-- S33 -->
 Windows itse selvisi.
@@ -233,8 +233,8 @@ tai eivät löytäneet omia tiedostojaan.
 
 <!-- S34 -->
 Windows Vistasta lähtien,
-kun asennat levyltä tai USB-tikulta,
-asennusohjelma kiertää kaiken tuon hiljaa.
+kun asennat DVD-levyltä tai USB-tikulta,
+asennusohjelma välttää kaiken tuon huomaamatta.
 Mille osiolle Windows meneekin,
 Windows näkee sen osion C:nä.
 
@@ -252,7 +252,7 @@ Jotkut käyttävät vähin äänin B:tä
 varmuuskopiolevynään.
 
 <!-- S37 -->
-Mutta omin päin Windows
+Mutta oletusarvoisesti Windows
 pitää ne yhä varattuina levykeasemille,
 siltä varalta, että sellainen sittenkin ilmaantuu,
 ja antaa jokaiselle muulle levylle
@@ -288,7 +288,7 @@ ja osoittaa siihen laitteeseen.
 
 <!-- S42 -->
 Se on olemassa, jotta ohjelmat,
-jotka odottavat DOS-tyylisiä polkuja,
+jotka olettavat polkujen olevan DOS-tyylisiä,
 löytävät yhä etsimänsä.
 Kirjain ei ole levy.
 Se on ulkopuolelle liimattu tarra.
@@ -311,7 +311,7 @@ joillekin koneille.
 
 <!-- S45 -->
 Se toimii.
-Mutta se ei koskaan sovi aivan joukkoon.
+Mutta se ei koskaan istu järjestelmään täysin.
 Jotkin ohjelmat olettavat yhä,
 että jokaisella levyllä on kirjain.
 
@@ -320,8 +320,8 @@ Kysy sellaiselta ohjelmalta, paljonko tilaa on jäljellä
 siinä kansiossa,
 niin se katsoo polun alkua.
 Se näkee C:n.
-Joten se ilmoittaa vapaan tilan C:llä,
-eikä sillä levyllä, jolle se oikeasti kirjoittaa.
+Niinpä se ilmoittaa C-aseman vapaan tilan,
+eikä sen levyn, jolle se oikeasti kirjoittaa.
 
 <!-- S47 -->
 Miksi kiintolevysi sitten on yhä C?
@@ -330,15 +330,15 @@ Ne selittävät vain,
 mistä kirjain tuli.
 
 <!-- S48 -->
-Se on yhä C, koska neljäkymmentä vuotta
+Se on yhä C, koska neljänkymmenen vuoden ajan
 ohjelmistoja kirjoittivat ihmiset,
-jotka olettivat niin.
+jotka olettivat sen olevan C.
 Lupauksen pitäminen
 ei maksa Microsoftille juuri mitään.
 Sen rikkominen maksaisi jotain kaikille.
 
 <!-- S49 -->
-Näin vanhat asiat selviävät
+Näin vanhat asiat säilyvät
 tietotekniikassa.
 Ei siksi, ettei kukaan olisi osannut rakentaa
 jotain parempaa,

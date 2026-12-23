@@ -108,7 +108,7 @@ de cerca de um grama.
 
 <!-- S20 -->
 Lasers enormes na Terra
-as empurrariam com velas finíssimas
+as acelerariam por meio de velas finíssimas
 até um quinto da velocidade da luz.
 Elas poderiam chegar a Alfa Centauri
 em pouco mais de vinte anos.
@@ -138,9 +138,9 @@ E aprendemos uma coisa importante.
 ir até lá.
 
 <!-- S25 -->
-Quase tudo o que sabemos sobre planetas
+A maior parte do que sabemos sobre planetas
 que orbitam outras estrelas
-vem de observar a luz deles.
+vem de observar a luz dessas estrelas.
 
 <!-- S26 -->
 Quando um planeta passa na frente da sua estrela,
@@ -218,10 +218,10 @@ O que medir em seguida.
 O que evitar.
 
 <!-- S39 -->
-A gente já faz uma versão pequena disso.
+A gente já faz isso em pequena escala.
 Marte pode estar a até
 22 minutos-luz,
-então ninguém consegue pilotar um rover ao vivo.
+então ninguém consegue pilotar um rover em tempo real.
 
 <!-- S40 -->
 O Perseverance planeja partes
@@ -287,7 +287,7 @@ A Voyager mostra como isso é difícil.
 Ela funciona com o calor
 do decaimento do plutônio,
 e a cada ano tem
-um pouco menos de energia.
+um pouco menos de potência.
 
 <!-- S50 -->
 Para mantê-la funcionando,
@@ -307,8 +307,8 @@ e passam para sistemas reserva
 quando algo falha.
 
 <!-- S53 -->
-Mas consertar danos mecânicos
-ou eletrônicos reais, sozinha,
+Mas, para uma sonda, consertar sozinha
+danos mecânicos ou eletrônicos reais
 seria um passo muito maior.
 
 <!-- S54 -->
@@ -332,7 +332,7 @@ e as envia a estrelas próximas.
 
 <!-- S58 -->
 Cada uma viaja sozinha,
-examina o seu destino
+examina o sistema de destino
 e procura planetas
 que possam abrigar vida.
 

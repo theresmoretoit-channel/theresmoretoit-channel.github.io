@@ -54,7 +54,7 @@ ve olağanüstü bir yaşam çeşitliliği.
 
 <!-- S12 -->
 Ama bir şey daha var.
-Bir tür radyo,
+Türlerden biri radyo,
 sanayi, havacılık,
 nükleer teknoloji ve uzay araçları geliştirmiş.
 
@@ -127,7 +127,7 @@ Ama burada dikkatli olmalıyız.
 <!-- S26 -->
 Bir yerin, varsayımsal bir gözlemcinin
 ilgisini çekecek olması,
-yakınında görülen her şeyin
+yakınında görülen herhangi bir şeyin
 orayı gözlemlediği anlamına gelmez.
 
 <!-- S27 -->
@@ -185,7 +185,7 @@ en iyi belgelenmiş gözlemlerden birine bakalım.
 
 <!-- S36 -->
 Aralık 1980'de,
-RAF Woodbridge üssündeki Amerikan hava askerleri,
+RAF Woodbridge üssündeki Amerikan Hava Kuvvetleri personeli,
 İngiltere'nin doğusunda,
 tuhaf ışıklar gördü;
 ışıklar Rendlesham Ormanı'ndaydı,
@@ -194,7 +194,7 @@ tuhaf ışıklar gördü;
 <!-- S37 -->
 Woodbridge'in ve ikiz üssü
 Bentwaters'ın nükleer silah barındırdığı
-sıkça yazılıp çizildi.
+geniş çapta yazılıp çizildi.
 İngiltere bunu hiçbir zaman
 ne doğruladı ne de yalanladı.
 
@@ -208,19 +208,19 @@ ve bir teyp vardı.
 
 <!-- S39 -->
 Birkaç hafta sonra
-resmi bir muhtıra yazıp
+resmi bir bilgi notu yazıp
 olayları anlattı.
-Bu muhtıra
+Bu not
 İngiltere Savunma Bakanlığı'na iletildi.
 
 <!-- S40 -->
-Muhtıraya göre
+Bilgi notuna göre
 ilk devriye
 metalik, üçgen biçimli,
 kırmızı ışığı nabız gibi atan bir nesne tarif etmişti.
 
 <!-- S41 -->
-Halt'ın muhtırasında ayrıca
+Halt'ın bilgi notunda ayrıca
 yerdeki üç çukur,
 radyasyon ölçümleri
 ve ikinci gece kendi gözüyle gördüğü
@@ -229,7 +229,7 @@ tuhaf ışıklar da yer alıyordu.
 <!-- S42 -->
 Bu, onlarca yıl sonra anlatılmış bir hikâye değil.
 Birkaç hafta içinde
-bir muhtırayla kayda geçirildi.
+bir bilgi notuyla kayda geçirildi.
 Ve Halt'ın ses kaydı hâlâ duruyor.
 
 <!-- S43 -->
@@ -253,7 +253,7 @@ Bazı tanıkların alçaldığını gördüğü
 ışıkları bu açıklayabilir.
 
 <!-- S46 -->
-Radyasyon ölçümleri çok düşüktü.
+Ölçülen radyasyon değerleri çok düşüktü.
 Uzmanlar daha sonra bunları
 önemsiz ya da neredeyse önemsiz buldu;
 üstelik askeri ölçer, bu kadar düşük seviyeleri
@@ -263,8 +263,8 @@ hassas biçimde ölçmek için yapılmamıştı.
 Peki ya çukurlar?
 Polis, onları bir hayvanın
 açmış olabileceğini düşündü.
-Yerel bir ormancı da daha sonra onları
-tavşanların kazdığı çukurlar olarak belirledi.
+Yerel bir ormancı da daha sonra bunların
+tavşanların kazdığı yerler olduğunu belirledi.
 
 <!-- S48 -->
 Bazı tanıklar buna hâlâ katılmıyor.
@@ -311,7 +311,7 @@ fark edilmekten kaçınmaları gerekirdi.
 Sonuncusu ilginç.
 Teknolojik bir uygarlığı
 izlemek için yapılmış bir makine
-görünmeden kalırsa
+fark edilmeden kalırsa
 muhtemelen daha başarılı olurdu.
 
 <!-- S56 -->
@@ -349,7 +349,7 @@ sondalar gönderilmesini önerdi.
 
 <!-- S62 -->
 Bu sondalar umut vadeden yıldızların yörüngesinde dolaşıp
-teknolojiden gelen sinyalleri dinleyebilirdi.
+teknolojik kaynaklı sinyalleri dinleyebilirdi.
 Ve bir uygarlık tespit ederlerse
 onun sinyallerini kendisine geri gönderip
 varlıklarını duyurabilirlerdi.
@@ -357,7 +357,7 @@ varlıklarını duyurabilirlerdi.
 <!-- S63 -->
 Eve dönmeye gerek yok.
 Mürettebata gerek yok.
-Sadece bekleyebilirdi.
+Sonda sadece bekleyebilirdi.
 
 <!-- S64 -->
 Şimdi gerçeğe dönelim.
@@ -367,9 +367,9 @@ Dünyanın her yerinde insanlar
 gökyüzünde tanımlanamayan nesneler gördüklerini bildiriyor.
 
 <!-- S66 -->
-Bazılarının yanında fotoğraflar,
+Bazı bildirimlerde fotoğraflar,
 radar verileri ya da askeri sensör kayıtları var.
-Çoğu ise tamamen birinin gördüklerine dayanıyor.
+Birçoğu ise tamamen birinin gördüklerine dayanıyor.
 
 <!-- S67 -->
 Ve "tanımlanamayan" kelimesi önemli.
@@ -385,13 +385,13 @@ tanımlanamamış olarak kalabilir.
 <!-- S69 -->
 2024'te AARO, ABD hükümetinin
 onlarca yıllık soruşturmalarını inceledi.
-Bunların hiçbiri bir gözlemin
-uzaylı teknolojisi olduğunu doğrulamamıştı.
+Bunların hiçbirinde uzaylı teknolojisinin
+gözlemlendiği doğrulanmamıştı.
 
 <!-- S70 -->
-AARO'nun kendi vakaları da
+AARO'nun kendi incelediği vakalarda da
 uzaylı teknolojisine dair
-herhangi bir kanıt ortaya çıkarmadı.
+herhangi bir kanıt çıkmadı.
 
 <!-- S71 -->
 Bu, her gözlemin
@@ -411,8 +411,8 @@ Aynı şeyi gören
 birkaç bağımsız sensör.
 
 <!-- S74 -->
-Fiziksel malzeme;
-hem de delil zinciri açıkça belgelenmiş.
+Kimin elinde ne zaman bulunduğu
+açıkça belgelenmiş fiziksel malzeme.
 Bağımsız laboratuvarların
 inceleyip test edebileceği bir şey,
 üstelik akla yatkın
@@ -425,8 +425,8 @@ yetmez.
 
 <!-- S76 -->
 Ama kanıtın olmaması
-bu düşünce deneyini
-hiç de daha az ilginç kılmıyor.
+bu düşünce deneyinin
+ilginçliğini hiç azaltmıyor.
 
 <!-- S77 -->
 Diyelim ki bir gün
@@ -443,13 +443,13 @@ enerji santrallerini
 ve uzaya attıkları ilk adımları izliyor.
 
 <!-- S79 -->
-Ve o gezegenin halkının
+Ve o gezegende yaşayanların
 incelendiklerinden hiç haberi yok.
 
 <!-- S80 -->
 Sonda görünmez olduğu için değil.
-Ama onun gerçekte ne olduğunu anlamaları için
-hiçbir sebep olmadığı için.
+Onun gerçekte ne olduğunu anlamaları için
+hiçbir nedenleri olmadığından.
 
 <!-- S81 -->
 İlk teması genellikle

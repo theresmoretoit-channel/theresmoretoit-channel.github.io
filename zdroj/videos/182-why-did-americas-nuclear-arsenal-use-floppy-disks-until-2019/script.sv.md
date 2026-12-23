@@ -25,7 +25,7 @@ En av officerarna i tjänst
 var tjugotre år.
 ”Jag hade aldrig sett en sån här”,
 sa hon,
-”förrän jag hamnade nere bland robotarna.”
+”förrän jag började jobba här nere med robotarna.”
 
 <!-- S05 -->
 Två år senare
@@ -87,19 +87,19 @@ Den statliga rapporten
 beskrev dess huvuduppgift
 som att skicka och ta emot
 akuta ordermeddelanden
-till kärnvapenstyrkorna.
+avsedda för kärnvapenstyrkorna.
 
 <!-- S16 -->
-Ett akut ordermeddelande
-är så en order uppifrån
-når besättningarna ute på fältet.
-Inklusive, i värsta fall,
-ordern att avfyra.
+Med ett akut ordermeddelande
+når en order uppifrån
+besättningarna ute på fältet.
+I värsta fall
+även ordern att avfyra.
 
 <!-- S17 -->
 Och det systemet var aldrig det enda sättet
 för en order att nå en avfyrningscentral.
-En handbok från flygvapnet från 1995
+En flygvapenhandbok från 1995
 för de här avfyrningscentralerna
 listar sex olika sätt
 för sådana order att komma fram.
@@ -109,7 +109,7 @@ En talförbindelse med högtalare.
 En digital fast linje.
 Långvågsradio.
 Två satellitsystem.
-Och vanlig talradio.
+Och vanlig radiotelefoni.
 
 <!-- S19 -->
 Och ett meddelande ensamt
@@ -155,7 +155,7 @@ kallade det här
 för alltid–aldrig-dilemmat.
 
 <!-- S26 -->
-Varje lås som hindrar det
+Varje spärr som hindrar det
 från att hända av misstag
 är en sak till som kan fallera
 den dag det måste hända.
@@ -197,7 +197,7 @@ Och det är det verkliga skälet
 till att gammal utrustning överlever här.
 Faran är inte bara
 att saker blir gamla.
-Den är att saker förändras.
+Faran är att saker förändras.
 
 <!-- S32 -->
 I oktober 2010,
@@ -214,7 +214,7 @@ av hela Minuteman-styrkan.
 <!-- S34 -->
 Orsaken
 var enligt utredningen
-ett enda utbytt kretskort.
+ett enda kretskort som bytts in.
 Det hade skjutits in i sin kortplats,
 men inte hela vägen.
 Det saknades en åttondels tum.
@@ -236,8 +236,8 @@ Ett misstag vid underhållet.
 I juni 1980
 visade en varningsskärm
 vid Strategic Air Command
-två robotar från ubåtar
-avfyrade mot USA.
+att två robotar från ubåtar
+hade avfyrats mot USA.
 Sedan fler.
 
 <!-- S39 -->
@@ -247,7 +247,7 @@ och startade motorerna.
 <!-- S40 -->
 Orsaken var ett enda trasigt chip
 i en kommunikationsapparat.
-Där meddelandet skulle ha sagt
+Där det i meddelandet borde ha stått
 noll robotar,
 bytte chipet ut några av nollorna
 mot siffran två.
@@ -332,7 +332,7 @@ om den nya fungerade.
 
 <!-- S54 -->
 I systemets verkstad
-slängs trasiga kretskort inte.
+slängs inte trasiga kretskort.
 De repareras för hand,
 ner till enskilda komponenter.
 
@@ -388,24 +388,24 @@ Och den stora förändringen var lagringen.
 En ”mycket säker
 digital halvledarlagringslösning”.
 Hårdvaran runt omkring
-förblev årtionden gammal.
+var fortfarande flera årtionden gammal.
 
 <!-- S64 -->
-Märkligt nog gjorde inte mjukvaran det.
+Mjukvaran var det märkligt nog inte.
 Unga programmerare i flygvapnet
 uppdaterar den fortlöpande,
 bland annat skärmbilderna
 som avfyrningsbesättningarna ser.
 
 <!-- S65 -->
-Och disketterna var den lilla delen.
+Och disketterna var den mindre delen.
 Om bytet av en diskettstation
 tog så här lång tid,
 tänk dig att ersätta robotarna.
 
 <!-- S66 -->
 Minuteman III-robotarna
-i de där silona
+i de där silorna
 togs i tjänst 1970.
 De kan bli kvar till 2050.
 
@@ -420,7 +420,7 @@ miljarder dollar, i 2020 års priser.
 Och det mesta av fördyringen
 gällde inte roboten.
 Det gällde markdelen.
-Silona, avfyrningscentralerna
+Silorna, avfyrningscentralerna
 och allt som förbinder dem.
 
 <!-- S69 -->
@@ -436,12 +436,12 @@ disketter ända till 2019?
 För i ett system
 som alltid måste fungera
 och aldrig får fungera av misstag
-är gammalt och beprövat
-en säkerhetsfunktion.
+är det gamla och beprövade
+i sig en säkerhetsfunktion.
 
 <!-- S72 -->
 Ända fram till den dag
-då det blir den större förändringen
+då det blir en större förändring
 att hålla det i gång.
 
 <!-- S73 -->

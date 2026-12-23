@@ -43,8 +43,8 @@ listete das Pentagon 50 auf.
 <!-- S10 -->
 Fangen wir also mit der Sonde an.
 Stell dir vor, du entwirfst eine,
-gebaut für die Suche nach
-technologischen Zivilisationen.
+die nach technologischen
+Zivilisationen suchen soll.
 
 <!-- S11 -->
 Sie erreicht ein Planetensystem
@@ -127,8 +127,8 @@ Aber hier müssen wir vorsichtig sein.
 <!-- S26 -->
 Dass ein Ort für einen
 hypothetischen Beobachter interessant wäre,
-heißt nicht, dass alles,
-was man in seiner Nähe sieht, ihn beobachtet.
+heißt nicht, dass irgendetwas,
+was man in seiner Nähe sieht, diesen Ort beobachtet.
 
 <!-- S27 -->
 Trotzdem hilft uns das,
@@ -162,9 +162,9 @@ Zu Raumschiffen macht sie das nicht.
 <!-- S32 -->
 Und wenn etwas am Himmel
 nahe einer sensiblen Anlage ungeklärt bleibt,
-kann es eine Hobbydrohne sein, Überwachung
-oder ein Flugzeug aus einem seltsamen Winkel.
-Oder die Daten sind einfach nicht
+kann eine Hobbydrohne dahinterstecken, Überwachung
+oder ein Flugzeug, aus ungewohntem Winkel gesehen.
+Oder die Daten sind vielleicht einfach nicht
 gut genug, um das zu klären.
 
 <!-- S33 -->
@@ -173,7 +173,7 @@ ob jedes solche Objekt außerirdisch ist.
 Ist es nicht.
 
 <!-- S34 -->
-Sondern, ob eine kleine Zahl
+Sondern ob eine kleine Zahl
 wirklich ungeklärter Fälle
 uns trotzdem etwas verraten könnte,
 das wir noch nicht verstehen.
@@ -193,7 +193,7 @@ direkt außerhalb des Stützpunkts.
 
 <!-- S37 -->
 Über Woodbridge und den Zwillingsstützpunkt
-Bentwaters wurde oft berichtet,
+Bentwaters wurde weithin berichtet,
 dass dort Atomwaffen lagerten.
 Großbritannien hat das nie
 bestätigt oder dementiert.
@@ -243,7 +243,7 @@ identifizierten ein blinkendes Licht
 als den Leuchtturm von Orford Ness,
 etwa 8 Kilometer entfernt an der Küste.
 Auf Halts Tonband passt ein Intervall
-zu seinem Blinken alle fünf Sekunden.
+zum Fünf-Sekunden-Takt des Leuchtturms.
 
 <!-- S45 -->
 In der ersten Nacht war eine helle Feuerkugel
@@ -263,8 +263,8 @@ so niedrige Werte genau zu messen.
 Und die Vertiefungen?
 Die Polizei hielt es für möglich,
 dass ein Tier sie gemacht hatte.
-Ein örtlicher Förster bestimmte sie später
-als Stellen, an denen Kaninchen gegraben hatten.
+Ein örtlicher Förster erkannte darin später
+Stellen, an denen Kaninchen gegraben hatten.
 
 <!-- S48 -->
 Manche Zeugen widersprechen bis heute.
@@ -275,14 +275,14 @@ nahmen über die Jahrzehnte immer größere Ausmaße an.
 Aber es zeigt das Problem.
 Selbst bei einem Fall mit offiziellen Dokumenten,
 militärischen Zeugen und einer Aufnahme
-gibt es gewöhnliche Erklärungen
-für einige der seltsamsten Details,
+kann es gewöhnliche Erklärungen
+für einige der seltsamsten Details geben,
 während andere offen bleiben.
 
 <!-- S50 -->
 Wenn uns eine Sonde wirklich erforschen würde,
 wäre so ein Stützpunkt
-ein naheliegender Ort zum Hinschauen.
+ein naheliegendes Beobachtungsziel.
 
 <!-- S51 -->
 Aber genau das ist die Falle.
@@ -336,7 +336,7 @@ was an unserem Himmel gesehen wurde.
 <!-- S59 -->
 Unbekannte Physik ist kein Blankoscheck.
 Sie erlaubt uns nicht, einfach
-jede beliebige Technologie anzunehmen.
+jede gewünschte Technologie vorauszusetzen.
 
 <!-- S60 -->
 Und es gibt noch etwas,
@@ -351,13 +351,13 @@ zu anderen Sternsystemen.
 Sie könnten vielversprechende Sterne umkreisen
 und auf technische Signale lauschen.
 Und wenn sie eine Zivilisation entdeckten,
-könnten sie ihre Signale zurücksenden
-und so ihre Anwesenheit ankündigen.
+könnten sie deren Signale zurücksenden
+und so auf sich aufmerksam machen.
 
 <!-- S63 -->
 Keine Rückreise nötig.
 Keine Besatzung nötig.
-Sie könnte einfach warten.
+Eine solche Sonde könnte einfach warten.
 
 <!-- S64 -->
 Kommen wir jetzt zurück zur Realität.
@@ -383,10 +383,10 @@ unvollständig oder unzuverlässig sind
 oder nicht reichen, um zu sagen, was es war.
 
 <!-- S69 -->
-2024 hat AARO Jahrzehnte
-amerikanischer Regierungsuntersuchungen ausgewertet.
+2024 hat AARO die Untersuchungen
+der US-Regierung aus Jahrzehnten ausgewertet.
 Keine davon hatte je bestätigt,
-dass eine Sichtung außerirdische Technologie war.
+dass außerirdische Technologie gesichtet worden war.
 
 <!-- S70 -->
 Und auch in den eigenen Fällen
@@ -481,7 +481,7 @@ und sich fragt, wer sonst noch da draußen ist.
 
 <!-- S86 -->
 Vielleicht sind wir einfach
-die nächste, die beobachtet wird.
+die nächste, auf die jemand blickt.
 
 <!-- S87 -->
 Also, hier eine Frage an dich.

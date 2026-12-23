@@ -1,5 +1,5 @@
 <!-- S01 -->
-Abre casi cualquier ordenador con Windows
+Fíjate en casi cualquier ordenador con Windows
 y mira sus unidades.
 No hay unidad A.
 No hay unidad B.
@@ -31,7 +31,7 @@ Luego, en 1983, llegó el IBM PC XT,
 con un disco duro de diez megabytes integrado.
 
 <!-- S05a -->
-Y aquí hay un detalle que casi todo el mundo pasa por alto.
+Y aquí hay un detalle que la mayoría de la gente pasa por alto.
 El XT básico tenía una sola disquetera.
 Pero DOS fingía que había dos.
 La A y la B apuntaban a la misma unidad,
@@ -43,8 +43,8 @@ Así que el disco duro recibió la siguiente letra.
 La C.
 
 <!-- S06 -->
-Esa es la historia que casi todo el mundo conoce.
-Y explica 1983 a la perfección.
+Esa es la historia que conoce la mayoría de la gente.
+Y explica a la perfección la situación de 1983.
 
 <!-- S07 -->
 Lo que no explica
@@ -68,7 +68,7 @@ en realidad no cree en ellas.
 <!-- S10 -->
 Para ver de dónde salieron las letras,
 tenemos que retroceder
-a antes del IBM PC, a 1974.
+hasta 1974, antes del IBM PC.
 
 <!-- S11 -->
 Ese año, un programador
@@ -89,8 +89,8 @@ en la primera unidad.
 A finales de los años setenta,
 CP/M era el sistema estándar
 de los microordenadores de empresa,
-y una gran biblioteca de programas
-creció a su alrededor.
+y para él se escribió
+una enorme cantidad de programas.
 
 <!-- S14 -->
 En 1980, Tim Paterson,
@@ -121,7 +121,7 @@ Así que lo primero que hay que saber de DOS
 es que se creó para ser compatible
 con algo más antiguo.
 La compatibilidad no fue una carga
-que adquirió más tarde.
+que asumió más tarde.
 Estuvo ahí desde el primer día.
 
 <!-- S19 -->
@@ -168,7 +168,7 @@ el disco duro era la A.
 Los disquetes venían después.
 
 <!-- S25 -->
-Al final, Japón también cambió.
+Al final, Japón también se sumó.
 Cuando el PC-98 dejó paso
 a los PC compatibles con IBM,
 a finales de los noventa,
@@ -199,8 +199,8 @@ Busca este archivo
 en la carpeta Windows de la C.
 
 <!-- S29 -->
-En realidad, Windows tiene una forma
-de preguntar dónde está el sistema.
+En realidad, Windows ofrece una forma
+de consultar dónde está el sistema.
 En Windows NT, un ajuste
 llamado SystemDrive
 existe desde principios de los noventa.
@@ -233,7 +233,7 @@ o no encontraban sus propios archivos.
 
 <!-- S34 -->
 Desde Windows Vista,
-cuando instalas desde un disco o un USB,
+cuando instalas desde un DVD o un USB,
 el instalador evita todo eso sin hacer ruido.
 Sea cual sea la partición donde se instale Windows,
 Windows verá esa partición como C.
@@ -326,7 +326,7 @@ no el del disco en el que realmente está escribiendo.
 <!-- S47 -->
 Entonces, ¿por qué tu disco duro sigue llamándose C?
 No por los disquetes.
-Ellos solo explican
+Solo explican
 de dónde salió la letra.
 
 <!-- S48 -->

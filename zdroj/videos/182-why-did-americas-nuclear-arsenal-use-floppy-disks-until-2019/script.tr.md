@@ -25,7 +25,7 @@ Görevdeki subaylardan biri
 yirmi üç yaşındaydı.
 "Böyle bir şeyi hiç görmemiştim,"
 dedi,
-"ta ki aşağıya, füzelerin başına inene kadar."
+"ta ki aşağıya, füze görevine inene kadar."
 
 <!-- S05 -->
 İki yıl sonra
@@ -72,8 +72,8 @@ hem de aynı anda.
 
 <!-- S13 -->
 Nedenini anlamak için
-önce şunu netleştirmemiz gerekiyor:
-o disketler neyi yapmıyordu.
+önce o disketlerin
+ne yapmadığını netleştirmemiz gerekiyor.
 
 <!-- S14 -->
 Manşetlere bakılırsa
@@ -156,7 +156,7 @@ bunu şöyle adlandırdı:
 
 <!-- S26 -->
 Bunun kazara olmasını engelleyen
-her kilit,
+her güvenlik önlemi,
 olması gereken gün
 arıza çıkarabilecek bir şey daha demek.
 
@@ -181,7 +181,7 @@ Peki sistemin
 işe yarayıp yaramadığını nasıl bilirsiniz?
 Çoğunlukla geçmişinden.
 Onlarca yıl boyunca iletilmiş mesajlar,
-başarıyla geçilmiş tatbikatlar
+başarıyla tamamlanmış tatbikatlar
 ve olmaması gerekirken yaşanan
 tek bir fırlatma bile yok.
 
@@ -190,7 +190,7 @@ Bunu elli yıl boyunca
 başarmış bir sistemin,
 yepyeni bir sistemin
 satın alamayacağı bir şeyi vardır.
-Kanıtlanmış bir geçmiş.
+Kanıtlanmış bir başarı geçmişi.
 
 <!-- S31 -->
 Ve eski ekipmanın burada
@@ -208,7 +208,7 @@ elli nükleer füzeyle bağlantıyı kaybetti.
 <!-- S33 -->
 Neredeyse bir saat boyunca
 onları izleyemediler.
-Bu, tüm Minuteman filosunun
+Bu, tüm Minuteman füzelerinin
 dokuzda biriydi.
 
 <!-- S34 -->
@@ -236,7 +236,7 @@ Bir bakım hatası.
 Haziran 1980'de
 Stratejik Hava Komutanlığı'ndaki
 bir uyarı ekranı,
-denizaltılardan iki füzenin
+iki denizaltı füzesinin
 ABD'ye doğru fırlatıldığını gösterdi.
 Ardından daha fazlasını.
 
@@ -280,7 +280,7 @@ gerçekte ne anlama geldiğini düşünün.
 <!-- S45 -->
 Yazılım
 assembly diliyle yazılmıştı;
-yani alt seviye,
+yani düşük seviyeli,
 tek bir bilgisayar türüne bağlı bir dil.
 
 <!-- S46 -->
@@ -310,8 +310,8 @@ IP adresi olmayan bir şeyi
 hackleyemezsiniz."
 
 <!-- S50 -->
-İnternetten kopuk bir sistemin
-dışarıdan içeri girilebilecek
+İnternetten kopuk bir sisteme
+dışarıdan girmenin
 çok daha az yolu vardır.
 
 <!-- S51 -->
@@ -345,7 +345,7 @@ ve mikro onarım mikroskopları."
 <!-- S56 -->
 Ve bunu yapabilen insanları
 yetiştirmek uzun sürüyor.
-Genç havacılar geldiklerinde
+Hava Kuvvetleri'nin genç askerleri geldiklerinde
 daha önce hiç
 böyle bir şey görmemiş oluyorlar.
 
@@ -426,7 +426,7 @@ ve hepsini birbirine bağlayan her şey.
 <!-- S69 -->
 Değiştirilmesi en zor şey
 görebildiğiniz parça değil.
-Çalışacağına dair o kesinlik.
+Çalışacağından emin olabilmek.
 
 <!-- S70 -->
 Peki Amerika'nın nükleer cephaneliği
@@ -436,7 +436,7 @@ neden 2019'a kadar disket kullandı?
 Çünkü bir sistem
 her zaman çalışmak
 ve asla kazara çalışmamak zorundaysa,
-eski ve kanıtlanmış olmak
+eski ve kendini kanıtlamış olmak
 bir güvenlik özelliğidir.
 
 <!-- S72 -->

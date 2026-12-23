@@ -34,7 +34,7 @@ s vestavěným pevným diskem o deseti megabajtech.
 A tady je detail, který většina lidí přehlédne.
 Základní XT mělo jen jednu disketovou mechaniku.
 Jenže DOS předstíral, že jsou dvě.
-A i B ukazovaly na tutéž mechaniku,
+Písmena A i B ukazovala na tutéž mechaniku,
 a když jsi chtěl kopírovat mezi dvěma disketami,
 DOS tě prostě požádal, ať je vyměníš.
 
@@ -89,7 +89,7 @@ na první mechanice.
 Koncem sedmdesátých let
 byl CP/M standardním systémem
 pro firemní mikropočítače
-a kolem něj vyrostla
+a vznikla pro něj
 spousta programů.
 
 <!-- S14 -->
@@ -100,7 +100,7 @@ CP/M pro tenhle čip se zpožďoval.
 
 <!-- S15 -->
 Napsal si tedy vlastní
-a schválně ho udělal podobný CP/M,
+a schválně ho udělal tak, aby fungoval jako CP/M,
 aby se programy pro CP/M
 daly převést bez velké námahy.
 
@@ -120,13 +120,13 @@ spolu se vším ostatním.
 První, co je tedy o DOSu potřeba vědět:
 byl postavený tak, aby byl kompatibilní
 s něčím starším.
-Kompatibilita nebyla břemeno,
-které si přibral až později.
-Byla tam od prvního dne.
+Kompatibilita nebyla zátěž,
+kterou na sebe vzal až časem.
+Počítal s ní od prvního dne.
 
 <!-- S19 -->
 Mezitím už ale léta existoval
-úplně jiný nápad.
+úplně jiný přístup.
 Unix, zrozený v Bell Labs
 v roce 1969,
 žádná písmena disků neměl.
@@ -168,11 +168,11 @@ a A byl pevný disk.
 Diskety přišly až po něm.
 
 <!-- S25 -->
-Nakonec přešlo i Japonsko.
+Nakonec se přidalo i Japonsko.
 Když PC-98 ustoupily
 počítačům kompatibilním s IBM PC
 koncem devadesátých let,
-stal se pevný disk i tam C.
+dostal i tam pevný disk písmeno C.
 
 <!-- S25b -->
 C tedy nikdy nebylo přírodní zákon.
@@ -209,13 +209,13 @@ už od začátku devadesátých let.
 Jenže program, který se nikdy nezeptá,
 funguje taky bezvadně,
 dokud je odpověď C.
-A skoro u všech byla.
+A skoro u všech to tak bylo.
 
 <!-- S31 -->
 Tak se ze zvyku stane závislost.
 Každý program, který počítal s C,
-zase o kousek prodražil
-jakékoli jiné písmeno systémového disku než C.
+zase o kousek prodražil to,
+aby systémový disk měl jiné písmeno než C.
 
 <!-- S32 -->
 A když to C nebylo, začaly potíže.
@@ -232,9 +232,9 @@ na špatné místo
 nebo nenacházely vlastní soubory.
 
 <!-- S34 -->
-Od Windows Vista,
-když instaluješ z DVD nebo z USB flashky,
-se tomu instalátor potichu vyhne.
+Od Windows Vista se tomu instalátor
+při instalaci z DVD nebo z USB flashky
+potichu vyhne.
 Ať Windows nainstaluješ na kterýkoli oddíl,
 systém ten oddíl uvidí jako C.
 
@@ -252,8 +252,8 @@ Někteří lidé nenápadně používají B:
 pro záložní disk.
 
 <!-- S37 -->
-Ale sám od sebe systém Windows
-je pořád nechává pro disketové mechaniky,
+Sám od sebe si je ale systém Windows
+pořád nechává pro disketové mechaniky,
 kdyby se nakonec přece jen nějaká objevila,
 a každému dalšímu disku dá
 písmeno od C dál.
@@ -288,7 +288,7 @@ který ukazuje na to zařízení.
 
 <!-- S42 -->
 Je tam proto, aby programy,
-které čekají cesty ve stylu DOSu,
+které počítají s cestami ve stylu DOSu,
 pořád našly, co hledají.
 Písmeno není disk.
 Je to štítek nalepený zvenku.
@@ -311,7 +311,7 @@ prostě nestačilo.
 
 <!-- S45 -->
 Funguje to.
-Ale nikdy to úplně nezapadne.
+Jenže do zbytku systému to nikdy úplně nezapadne.
 Některý software pořád počítá s tím,
 že každý disk má písmeno.
 
@@ -343,8 +343,8 @@ ve světě počítačů.
 Ne proto, že by nikdo nedokázal postavit
 něco lepšího,
 ale protože se na nich postavilo tolik,
-že se ta stará věc potichu stala
-součástí základů.
+že se z nich potichu stala
+součást základů.
 
 <!-- S50 -->
 Disketové mechaniky jsou dávno pryč.

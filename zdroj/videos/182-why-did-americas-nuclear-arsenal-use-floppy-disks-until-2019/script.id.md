@@ -52,7 +52,7 @@ Kenyataannya baru disingkirkan pada Juni 2019.
 Jadi, kenapa militer paling kuat
 di dunia
 menyimpan pesan-pesannya yang paling genting
-di jenis disk dari tahun 1971?
+di disket model tahun 1971?
 
 <!-- S10 -->
 Saat wartawan bertanya pada tahun 2016,
@@ -76,7 +76,7 @@ kita perlu meluruskan dulu
 apa yang tidak dilakukan disket-disket itu.
 
 <!-- S14 -->
-Berita utama membuatnya terdengar
+Judul-judul berita memberi kesan
 seolah-olah rudal nuklir
 diluncurkan dari sebuah disket.
 
@@ -90,11 +90,11 @@ pesan tindakan darurat
 untuk pasukan nuklir.
 
 <!-- S16 -->
-Pesan tindakan darurat
-adalah cara perintah dari pucuk pimpinan
+Lewat pesan tindakan darurat,
+perintah dari pucuk pimpinan
 sampai ke kru di lapangan.
-Termasuk, dalam skenario terburuk,
-perintah untuk meluncurkan.
+Dalam skenario terburuk, bahkan
+perintah untuk meluncurkan rudal.
 
 <!-- S17 -->
 Dan sistem itu tidak pernah jadi satu-satunya jalan
@@ -155,10 +155,10 @@ menyebut ini
 dilema "selalu-tidak pernah".
 
 <!-- S26 -->
-Setiap pengaman yang mencegahnya
+Setiap pengaman yang mencegah ledakan
 terjadi secara tidak sengaja
 adalah satu hal lagi yang bisa gagal
-pada hari ketika hal itu harus terjadi.
+pada hari ketika ledakan itu harus terjadi.
 
 <!-- S27 -->
 Kebanyakan sistem dinilai
@@ -180,9 +180,9 @@ satu momen yang menjadi alasan semua ini ada.
 Jadi, bagaimana Anda tahu
 sistem itu memang bagus?
 Sebagian besar, dari riwayatnya.
-Puluhan tahun pesan yang terkirim,
-latihan yang berhasil dijalankan,
-dan tidak satu pun peluncuran
+Selama puluhan tahun, pesan terkirim,
+latihan berhasil dijalankan,
+dan tidak ada satu pun peluncuran
 yang seharusnya tidak terjadi.
 
 <!-- S30 -->
@@ -209,7 +209,7 @@ dengan lima puluh rudal nuklir.
 Selama hampir satu jam,
 mereka tidak bisa memantaunya.
 Itu sepersembilan
-dari seluruh armada Minuteman.
+dari seluruh rudal Minuteman.
 
 <!-- S34 -->
 Penyebabnya,
@@ -224,7 +224,7 @@ Sekitar tiga milimeter.
 
 <!-- S36 -->
 Dan itu pernah terjadi sebelumnya.
-Gangguan yang sama
+Gangguan sejenis
 sudah muncul pada tahun 1998.
 
 <!-- S37 -->
@@ -242,14 +242,14 @@ Lalu lebih banyak lagi.
 
 <!-- S39 -->
 Kru pesawat pengebom dikirim ke pesawat mereka
-dan mulai menyalakan mesin.
+dan menyalakan mesin.
 
 <!-- S40 -->
 Penyebabnya satu cip yang rusak
 di sebuah perangkat komunikasi.
-Di tempat pesan seharusnya menyebut
+Pesan itu seharusnya menyebut
 nol rudal,
-cip itu mengganti sebagian angka nol
+tapi cip itu mengganti sebagian angka nol
 dengan angka dua.
 
 <!-- S41 -->
@@ -326,7 +326,7 @@ sudah tidak diproduksi lagi.
 
 <!-- S53 -->
 Jadi, kalau ada yang rusak,
-mereka harus memesan pembuatan yang baru,
+mereka harus minta dibuatkan yang baru,
 lalu mencari tahu
 apakah yang baru itu berfungsi.
 
@@ -334,7 +334,7 @@ apakah yang baru itu berfungsi.
 Di bengkel sistem itu,
 papan sirkuit yang rusak tidak dibuang.
 Papan itu diperbaiki dengan tangan,
-sampai ke komponen satu per satu.
+sampai ke tiap komponennya.
 
 <!-- S55 -->
 "Ini bukan pekerjaan yang keren,"
@@ -371,7 +371,7 @@ dengan biaya enam puluh juta dolar.
 <!-- S60 -->
 Mengganti drive disket.
 Di kebanyakan kantor,
-itu pekerjaan satu sore.
+itu bisa beres dalam satu sore.
 
 <!-- S61 -->
 Di sini, butuh waktu sampai Juni 2019.
@@ -387,7 +387,7 @@ perubahan seperti itu.
 Dan perubahan utamanya ada pada penyimpanan.
 "Solusi penyimpanan digital
 solid state yang sangat aman".
-Perangkat keras di sekitarnya
+Perangkat keras lainnya
 tetap berusia puluhan tahun.
 
 <!-- S64 -->
@@ -436,12 +436,12 @@ memakai disket sampai tahun 2019?
 Karena dalam sistem
 yang harus selalu berfungsi,
 dan tidak boleh berfungsi secara tidak sengaja,
-yang tua dan sudah teruji
-adalah fitur keselamatan.
+sesuatu yang lama dan sudah teruji
+justru merupakan fitur keselamatan.
 
 <!-- S72 -->
-Sampai tiba harinya
-menjaganya tetap beroperasi
+Sampai tiba harinya ketika
+menjaga sistem itu tetap beroperasi
 justru menjadi perubahan yang lebih besar.
 
 <!-- S73 -->

@@ -127,8 +127,8 @@ Mais ici, il faut être prudent.
 <!-- S26 -->
 Le fait qu'un endroit puisse intéresser
 un observateur hypothétique
-ne veut pas dire que ce qu'on voit
-près de lui est en train de l'observer.
+ne veut pas dire que quoi que ce soit
+aperçu près de cet endroit l'observe.
 
 <!-- S27 -->
 Ça nous donne quand même une façon utile
@@ -164,8 +164,8 @@ Et quand quelque chose dans le ciel
 près d'un site sensible reste inexpliqué,
 ce peut être un drone de loisir, un appareil de surveillance,
 ou un avion vu sous un angle inhabituel.
-Ou bien les données ne sont tout simplement pas
-assez bonnes pour trancher.
+Ou bien les données ne sont peut-être
+tout simplement pas assez bonnes pour trancher.
 
 <!-- S33 -->
 La question intéressante n'est donc pas
@@ -238,7 +238,7 @@ ont des explications ordinaires.
 
 <!-- S44 -->
 Un forestier du coin, puis
-l'auteur d'astronomie Ian Ridpath,
+le vulgarisateur en astronomie Ian Ridpath,
 ont identifié une lumière clignotante
 comme le phare d'Orford Ness,
 à environ 8 km de là, sur la côte.
@@ -253,7 +253,7 @@ Il pourrait expliquer les lumières
 que certains témoins ont vues descendre.
 
 <!-- S46 -->
-Les relevés de radioactivité étaient infimes.
+Les niveaux de radioactivité relevés étaient infimes.
 Des experts les ont ensuite jugés
 peu ou pas significatifs,
 et le compteur militaire n'était pas conçu
@@ -275,9 +275,9 @@ ont beaucoup enflé au fil des décennies.
 Mais ça montre bien le problème.
 Même un cas avec des documents officiels,
 des témoins militaires et un enregistrement
-peut contenir des explications ordinaires
+peut avoir des explications ordinaires
 pour certains de ses détails les plus étranges,
-tout en laissant d'autres incertains.
+tandis que d'autres restent incertains.
 
 <!-- S50 -->
 Si une sonde nous étudiait vraiment,
@@ -335,8 +335,8 @@ quoi que ce soit de ce qu'on a vu dans le ciel.
 
 <!-- S59 -->
 Une physique inconnue n'est pas un chèque en blanc.
-Elle ne nous autorise pas à supposer
-n'importe quelle technologie qui nous arrange.
+Elle ne nous permet pas de supposer
+l'existence de toute technologie qui nous arrange.
 
 <!-- S60 -->
 Et il y a encore une chose
@@ -357,7 +357,7 @@ et annoncer ainsi leur présence.
 <!-- S63 -->
 Pas besoin de rentrer.
 Pas besoin d'équipage.
-Elle pourrait simplement attendre.
+Une telle sonde pourrait simplement attendre.
 
 <!-- S64 -->
 Maintenant, revenons à la réalité.
@@ -444,7 +444,7 @@ et ses premiers pas dans l'espace.
 
 <!-- S79 -->
 Et les habitants de cette planète
-n'ont aucune idée qu'on les étudie.
+ne se doutent pas qu'on les étudie.
 
 <!-- S80 -->
 Pas parce que la sonde est invisible.
@@ -476,7 +476,7 @@ qu'on a vu a une explication ordinaire.
 Mais si quelqu'un a envoyé des sondes
 bien avant nous,
 on n'est peut-être pas la première civilisation
-à regarder les étoiles
+à observer les étoiles
 en se demandant qui d'autre est là-haut.
 
 <!-- S86 -->

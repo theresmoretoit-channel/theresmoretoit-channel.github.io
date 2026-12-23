@@ -110,9 +110,9 @@ a partir de uma reação em cadeia controlada
 e mantém essa energia sob controle.
 
 <!-- S23 -->
-Um local de armas nucleares
+Uma instalação de armas nucleares
 seria interessante por outro motivo.
-Ele mostra que essa espécie
+Ela mostra que essa espécie
 aprendeu a usar a mesma energia
 para destruir.
 
@@ -128,7 +128,7 @@ Mas aqui é preciso ter cuidado.
 O fato de um lugar interessar
 a um observador hipotético
 não significa que qualquer coisa
-vista perto dele esteja observando o lugar.
+vista ali perto esteja observando o lugar.
 
 <!-- S27 -->
 Mesmo assim, isso nos dá um jeito útil
@@ -162,10 +162,10 @@ Isso não faz deles naves espaciais.
 <!-- S32 -->
 E quando algo no céu
 perto de um local sensível fica sem explicação,
-pode ser um drone amador, vigilância
-ou um avião visto de um ângulo estranho.
+pode ser um drone amador, uma ação de vigilância
+ou uma aeronave vista de um ângulo estranho.
 Ou os dados podem simplesmente não ser
-bons o bastante para dizer.
+bons o bastante para saber.
 
 <!-- S33 -->
 Então a pergunta interessante não é
@@ -185,7 +185,7 @@ mais bem documentados perto de uma base militar.
 
 <!-- S36 -->
 Em dezembro de 1980,
-aviadores americanos da RAF Woodbridge,
+militares americanos da base RAF Woodbridge,
 no leste da Inglaterra,
 viram luzes estranhas
 na Floresta de Rendlesham,
@@ -238,12 +238,12 @@ têm explicações comuns.
 
 <!-- S44 -->
 Um guarda-florestal local e, mais tarde,
-o escritor de astronomia Ian Ridpath
+o divulgador de astronomia Ian Ridpath
 identificaram uma das luzes que piscavam
 como o farol de Orford Ness,
 a cerca de 8 quilômetros, no litoral.
 Na fita de Halt, um dos intervalos
-coincide com o lampejo dele a cada 5 segundos.
+coincide com os lampejos do farol a cada 5 segundos.
 
 <!-- S45 -->
 Uma bola de fogo brilhante cruzou o céu
@@ -253,7 +253,7 @@ Ela pode explicar as luzes
 que algumas testemunhas viram descendo.
 
 <!-- S46 -->
-As leituras de radiação foram minúsculas.
+As leituras de radiação foram baixíssimas.
 Mais tarde, especialistas as consideraram
 de pouca ou nenhuma importância,
 e o medidor militar não tinha sido feito
@@ -335,7 +335,7 @@ qualquer coisa vista nos nossos céus.
 
 <!-- S59 -->
 Física desconhecida não é um cheque em branco.
-Ela não nos deixa supor
+Ela não nos deixa supor que exista
 qualquer tecnologia que a gente queira.
 
 <!-- S60 -->
@@ -349,15 +349,15 @@ para outros sistemas estelares.
 
 <!-- S62 -->
 Elas poderiam orbitar estrelas promissoras,
-escutando sinais de tecnologia.
+escutando sinais de origem tecnológica.
 E, se detectassem uma civilização,
 poderiam retransmitir os sinais dela de volta
-e anunciar assim a sua presença.
+e anunciar assim a própria presença.
 
 <!-- S63 -->
 Sem precisar voltar para casa.
 Sem precisar de tripulação.
-Ela poderia simplesmente esperar.
+A sonda poderia simplesmente esperar.
 
 <!-- S64 -->
 Agora vamos voltar à realidade.
@@ -389,8 +389,8 @@ Nenhuma delas jamais tinha confirmado
 um avistamento de tecnologia alienígena.
 
 <!-- S70 -->
-E os próprios casos do AARO
-também não revelaram nenhuma evidência
+E nos casos investigados pelo próprio AARO
+também não apareceu nenhuma evidência
 de tecnologia alienígena.
 
 <!-- S71 -->
@@ -416,7 +416,7 @@ com uma cadeia de custódia clara.
 Algo que laboratórios independentes
 pudessem examinar e testar,
 sem nenhuma explicação
-plausível vinda da Terra.
+terrestre plausível.
 
 <!-- S75 -->
 Uma história convincente não basta.
@@ -449,7 +449,7 @@ não fazem ideia de que estão sendo estudados.
 <!-- S80 -->
 Não porque a sonda seja invisível.
 Mas porque eles não têm nenhum motivo
-para reconhecê-la pelo que ela é.
+para perceber o que ela realmente é.
 
 <!-- S81 -->
 A gente costuma imaginar o primeiro contato
@@ -476,7 +476,7 @@ que já vimos tenha uma explicação comum.
 Mas, se alguém enviou sondas
 muito antes de nós,
 talvez a gente não seja a primeira civilização
-a olhar para as estrelas
+a observar as estrelas
 e se perguntar quem mais está lá fora.
 
 <!-- S86 -->

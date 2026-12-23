@@ -52,7 +52,7 @@ se on tähtienvälisessä avaruudessa.
 
 <!-- S10 -->
 Marraskuussa 2026
-se oli yhden valovuorokauden päässä Maasta.
+sen etäisyys Maasta ylitti valovuorokauden.
 Alfa Centauri on
 noin 1 600 kertaa kauempana.
 
@@ -97,7 +97,7 @@ ihmisen lähes saman tien.
 
 <!-- S18 -->
 Ne voivat myös olla paljon pienempiä:
-kone, joka on rakennettu yhtä tarkoitusta varten,
+kone, joka on rakennettu yhteen tehtävään,
 tieteellisen datan keräämiseen.
 
 <!-- S19 -->
@@ -108,7 +108,7 @@ jotka painaisivat noin gramman.
 
 <!-- S20 -->
 Valtavat laserit Maassa
-työntäisivät niitä ohuiden purjeiden avulla
+kiihdyttäisivät ne ohuiden purjeiden avulla
 viidesosaan valon nopeudesta.
 Ne voisivat päästä Alfa Centauriin
 vähän yli 20 vuodessa.
@@ -129,7 +129,7 @@ keinon hidastaa.
 Lähempänä kotia
 koneet hoitavat tutkimisen jo nyt.
 Mönkijät ajelevat Marsissa.
-Kiertolaiset kiertävät kaukaisia planeettoja.
+Kiertorataluotaimet kiertävät kaukaisia planeettoja.
 Luotaimet ovat käyneet asteroideilla ja komeetoilla.
 
 <!-- S24 -->
@@ -140,7 +140,7 @@ mennä sinne ollenkaan.
 <!-- S25 -->
 Suurin osa siitä, mitä tiedämme
 muiden tähtien planeetoista,
-perustuu niiden valon tarkkailuun.
+perustuu tähtien valon tarkkailuun.
 
 <!-- S26 -->
 Kun planeetta kulkee tähtensä editse,
@@ -183,7 +183,7 @@ Kuvittele siis luotain,
 joka saapuu kaukaisen tähden luo.
 Se löytää useita planeettoja.
 Yhdellä on kaasukehä,
-joka voisi ylläpitää elämää.
+joka voisi mahdollistaa elämän.
 
 <!-- S33 -->
 Mitä sen pitäisi katsoa ensin?
@@ -224,8 +224,8 @@ Mars voi olla jopa
 joten kukaan ei voi ohjata mönkijää reaaliajassa.
 
 <!-- S40 -->
-Perseverance suunnittelee osan
-ajoistaan itse
+Perseverance suunnittelee osia
+ajoreiteistään itse
 ja valitsee reitin kivien välistä
 sen perusteella, mitä se itse näkee.
 
@@ -234,18 +234,18 @@ Ja Curiosity osaa valita
 osan kohteistaan itse.
 Sen ohjelmisto valitsee kiven
 ja ampuu siihen laserilla
-odottamatta Maata.
+odottamatta ohjeita Maasta.
 
 <!-- S42 -->
 Tähtienvälinen luotain
 tarvitsisi paljon enemmän.
 
 <!-- S42b -->
-Sen ohjaimena pitäisi olla
-tekoäly,
-luultavasti paljon kehittyneempi
+Sen ohjaamiseen tarvittaisiin
+tekoälyä,
+luultavasti paljon kehittyneempää
 kuin mikään, mitä meillä on nyt,
-ja kykenevä tekemään omat päätöksensä.
+ja kykenevää tekemään omat päätöksensä.
 Ilman sitä luotain niin kaukana kotoa
 tuskin voisi toimia omin päin.
 
@@ -284,10 +284,10 @@ joka kestää äärimmäisen pitkään.
 
 <!-- S49 -->
 Voyager näyttää, kuinka vaikeaa se on.
-Se toimii lämmöllä,
-joka syntyy hajoavasta plutoniumista,
+Sen sähkö syntyy lämmöstä,
+jota hajoava plutonium tuottaa,
 ja joka vuosi sillä on
-vähän vähemmän virtaa.
+vähän vähemmän tehoa.
 
 <!-- S50 -->
 Jotta se pysyisi käynnissä,
@@ -307,9 +307,9 @@ ja siirtyvät varajärjestelmiin,
 kun jokin pettää.
 
 <!-- S53 -->
-Mutta todellisen mekaanisen
-tai elektronisen vian korjaaminen yksin
-olisi paljon suurempi askel.
+Mutta jos luotain korjaisi yksin todellisen
+mekaanisen tai elektronisen vaurion,
+se olisi paljon suurempi askel.
 
 <!-- S54 -->
 Ja on vielä radikaalimpi ajatus.
@@ -339,7 +339,7 @@ joilla voisi olla elämää.
 <!-- S59 -->
 Kun se löytää sellaisen,
 se tutkii kaasukehää, pintaa
-ja kaikkia teknologian merkkejä.
+ja mahdollisia teknologian merkkejä.
 Se voisi jäädä sinne vuosikymmeniksi.
 
 <!-- S60 -->
@@ -363,13 +363,13 @@ joka voisi tulla mieleen vain ihmisille?
 <!-- S64 -->
 Vuonna 1960 tähtitieteilijä Ronald Bracewell
 esitti, että kehittyneet sivilisaatiot
-eivät ehkä huutelisi kotimaailmoistaan.
+eivät ehkä lähettäisi signaaleja kotimaailmoistaan.
 Ne voisivat sen sijaan lähettää luotaimia
 muihin tähtiin.
 
 <!-- S65 -->
 Niitä kutsutaan usein Bracewellin luotaimiksi.
-Yhtään vahvistettua esimerkkiä ei ole koskaan löydetty.
+Yhtäkään ei ole koskaan varmuudella löydetty.
 Se on idea, ei havainto.
 
 <!-- S66 -->
@@ -383,7 +383,7 @@ samaan johtopäätökseen kauan ennen meitä.
 <!-- S67 -->
 Joten tässä on kysymys sinulle.
 Jos luotaimen pitäisi tehdä omat päätöksensä,
-vuosien päässä kenestäkään,
-joka voisi korjata sitä,
+vuosien päässä kaikista,
+jotka voisivat korjata sen virheitä,
 mistä sinä antaisit sen päättää yksin?
 Kerro siitä kommenteissa.

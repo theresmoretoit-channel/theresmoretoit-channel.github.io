@@ -21,7 +21,7 @@ gut zwanzig Meter unter der Erde in Wyoming,
 in einer Raketenstartzentrale.
 
 <!-- S04 -->
-Eine der diensthabenden Offizierinnen
+Eine Offizierin, die Dienst hatte,
 war dreiundzwanzig.
 „So etwas hatte ich noch nie gesehen“,
 sagte sie,
@@ -87,14 +87,14 @@ Der Regierungsbericht
 beschrieb seine Hauptfunktion
 als das Senden und Empfangen
 sogenannter Emergency Action Messages
-an die Atomstreitkräfte.
+für die Atomstreitkräfte.
 
 <!-- S16 -->
 Eine Emergency Action Message
 ist der Weg, auf dem ein Befehl von oben
 die Besatzungen vor Ort erreicht.
-Einschließlich, im schlimmsten Fall,
-des Startbefehls.
+Im schlimmsten Fall
+auch der Startbefehl.
 
 <!-- S17 -->
 Und dieses System war nie der einzige Weg,
@@ -143,9 +143,9 @@ fasst das Ziel in einem Satz zusammen.
 „Eine Atomwaffe muss immer
 am vorgesehenen Ziel detonieren,
 wenn der Präsident es autorisiert,
-und darf niemals detonieren,
-in keiner anderen Umgebung
-und aus keinem anderen Grund.“
+und darf nie
+in einer anderen Umgebung
+oder aus einem anderen Grund detonieren.“
 
 <!-- S25 -->
 Immer.
@@ -155,10 +155,10 @@ nannte das
 das Immer-nie-Dilemma.
 
 <!-- S26 -->
-Jedes Schloss, das verhindert,
+Jede Sicherung, die verhindert,
 dass es versehentlich passiert,
-ist eine Sache mehr, die versagen könnte
-an dem Tag, an dem es passieren muss.
+ist eine weitere Sache, die genau an dem Tag
+versagen könnte, an dem es passieren muss.
 
 <!-- S27 -->
 Die meisten Systeme werden
@@ -181,8 +181,8 @@ Woher wissen Sie also,
 ob das System etwas taugt?
 Vor allem aus seiner Geschichte.
 Jahrzehntelang kamen Nachrichten an,
-wurden Übungen bestanden,
-und kein einziger Start,
+liefen Übungen erfolgreich,
+und es gab keinen einzigen Start,
 der nicht hätte passieren dürfen.
 
 <!-- S30 -->
@@ -209,7 +209,7 @@ zu fünfzig Atomraketen.
 Fast eine Stunde lang
 konnten sie sie nicht überwachen.
 Das war ein Neuntel
-der gesamten Minuteman-Flotte.
+aller Minuteman-Raketen.
 
 <!-- S34 -->
 Die Ursache war
@@ -224,7 +224,7 @@ Etwa drei Millimeter.
 
 <!-- S36 -->
 Und es war schon einmal passiert.
-Derselbe Fehler
+Ein Fehler dieser Art
 war 1998 aufgetreten.
 
 <!-- S37 -->
@@ -253,7 +253,7 @@ ersetzte er einige der Nullen
 durch Zweien.
 
 <!-- S41 -->
-Ein Bauteil, das angeblich
+Ein Bauteil, das Berichten zufolge
 sechsundvierzig Cent kostete.
 
 <!-- S42 -->
@@ -278,10 +278,10 @@ was es niemals tun wird.
 das Diskettenlaufwerk zu ersetzen.
 
 <!-- S45 -->
-Die Software war geschrieben
-in Assembler,
+Die Software war
+in Assembler geschrieben,
 einer maschinennahen Sprache,
-gebunden an eine bestimmte Art von Computer.
+die an einen bestimmten Computertyp gebunden ist.
 
 <!-- S46 -->
 Ändert man die Hardware,
@@ -318,7 +318,7 @@ von außen.
 Warum also überhaupt etwas ändern?
 
 <!-- S52 -->
-Weil auch alte Technik irgendwann ihren Preis hat.
+Weil es Geld kostet, alte Technik am Laufen zu halten.
 Schon 2014
 sagte ein Offizier in Wyoming,
 viele Teile in der Kapsel
@@ -343,8 +343,8 @@ sagte der Kommandeur.
 und Mikroskope für Mikroreparaturen.“
 
 <!-- S56 -->
-Und die Leute, die das können,
-brauchen eine lange Ausbildung.
+Und bis jemand das kann,
+dauert die Ausbildung lange.
 Junge Luftwaffensoldaten kommen an
 und haben noch nie
 so etwas gesehen.
@@ -371,7 +371,7 @@ für sechzig Millionen Dollar.
 <!-- S60 -->
 Ein Laufwerk austauschen.
 In den meisten Büros
-ist das ein Nachmittag.
+ist das an einem Nachmittag erledigt.
 
 <!-- S61 -->
 Hier dauerte es bis Juni 2019.
@@ -388,17 +388,17 @@ Und die wichtigste Neuerung war der Speicher.
 Eine „hochsichere
 Solid-State-Digitalspeicherlösung“.
 Die Hardware drumherum
-blieb jahrzehntealt.
+war weiter Jahrzehnte alt.
 
 <!-- S64 -->
-Seltsamerweise die Software nicht.
+Die Software seltsamerweise nicht.
 Junge Programmierer der Air Force
 aktualisieren sie laufend,
 einschließlich der Bildschirmanzeigen,
 die die Startbesatzungen sehen.
 
 <!-- S65 -->
-Und die Disketten waren der kleine Teil.
+Und die Disketten waren noch der kleinere Teil.
 Wenn der Tausch eines Laufwerks
 so lange gedauert hat,
 stellen Sie sich vor, die Raketen zu ersetzen.
@@ -424,9 +424,9 @@ Die Silos, die Startzentralen
 und alles, was sie verbindet.
 
 <!-- S69 -->
-Das Schwerste am Ersetzen
-ist nicht der Teil, den man sieht.
-Es ist die Gewissheit, dass er zuverlässig funktioniert.
+Am schwersten zu ersetzen
+ist nicht das, was man sieht.
+Sondern die Gewissheit, dass es funktioniert.
 
 <!-- S70 -->
 Warum also nutzte Amerikas Atomarsenal
@@ -436,18 +436,18 @@ bis 2019 Disketten?
 Weil in einem System,
 das immer funktionieren muss
 und nie versehentlich funktionieren darf,
-alt und bewährt
+„alt und bewährt“ selbst
 ein Sicherheitsmerkmal ist.
 
 <!-- S72 -->
 Bis zu dem Tag,
-an dem es am Laufen zu halten
-die größere Änderung wird.
+an dem der Weiterbetrieb
+selbst zur größeren Änderung wird.
 
 <!-- S73 -->
 Deshalb eine Frage an Sie.
 Wenn ein System
-genau auf Befehl funktionieren müsste
+genau dann funktionieren müsste, wenn es befohlen wird,
 und nie aus Versehen,
 würden Sie lieber einem vertrauen,
 das fünfzig Jahre alt ist,

@@ -1,6 +1,6 @@
 <!-- S01 -->
 Kuvittele, että jonain päivänä
-lähetämme itsenäisen luotaimen
+lähetämme autonomisen luotaimen
 toisen tähden luo.
 
 <!-- S02 -->
@@ -127,8 +127,8 @@ Tässä on kuitenkin oltava varovainen.
 <!-- S26 -->
 Se, että jokin paikka kiinnostaisi
 hypoteettista tarkkailijaa,
-ei tarkoita, että mikä tahansa
-sen lähellä nähty tarkkailisi sitä.
+ei tarkoita, että mikään
+paikan lähellä nähty tarkkailisi sitä.
 
 <!-- S27 -->
 Silti se antaa meille hyödyllisen tavan
@@ -145,7 +145,7 @@ poikkeavia ilmiöitä, lyhyesti UAP.
 Sen vuoden 2024 raportissa mainittiin myös
 18 droonivälikohtausta
 amerikkalaisen ydininfrastruktuurin,
-ase- ja laukaisupaikkojen lähellä.
+aseiden sijoitus- ja laukaisupaikkojen lähellä.
 Seuraavassa niitä oli 50.
 
 <!-- S30 -->
@@ -162,9 +162,9 @@ Se ei tee niistä avaruusaluksia.
 <!-- S32 -->
 Ja kun jokin taivaalla
 arkaluonteisen kohteen lähellä jää selittämättä,
-se voi olla harrastajan drooni, tiedustelua
-tai lentokone oudosta kulmasta nähtynä.
-Tai tiedot eivät yksinkertaisesti ole
+kyse voi olla harrastajan droonista, tiedustelusta
+tai oudosta kulmasta nähdystä ilma-aluksesta.
+Tai tiedot eivät ehkä yksinkertaisesti ole
 tarpeeksi hyviä asian ratkaisemiseen.
 
 <!-- S33 -->
@@ -185,8 +185,8 @@ havainnoista sotilastukikohdan lähellä.
 
 <!-- S36 -->
 Joulukuussa 1980
-yhdysvaltalaiset ilmavoimien sotilaat RAF Woodbridgessa
-Itä-Englannissa
+Yhdysvaltain ilmavoimien sotilaat RAF Woodbridgen
+tukikohdassa Itä-Englannissa
 näkivät outoja valoja
 Rendleshamin metsässä
 aivan tukikohdan ulkopuolella.
@@ -215,8 +215,8 @@ Britannian puolustusministeriölle.
 
 <!-- S40 -->
 Muistion mukaan
-ensimmäinen partio oli kuvannut
-metallisen, kolmionmuotoisen esineen,
+ensimmäinen partio oli kuvaillut
+metallista, kolmionmuotoista esinettä,
 jossa oli sykkivä punainen valo.
 
 <!-- S41 -->
@@ -242,7 +242,7 @@ tähtitiedekirjoittaja Ian Ridpath
 tunnistivat yhden vilkkuvan valon
 Orford Nessin majakaksi
 noin 8 kilometrin päässä rannikolla.
-Haltin nauhalla yksi väli
+Haltin nauhalla yksi aikaväli
 vastaa majakan viiden sekunnin välähdysrytmiä.
 
 <!-- S45 -->
@@ -250,7 +250,7 @@ Kirkas tulipallo oli ylittänyt taivaan
 sinä ensimmäisenä yönä suunnilleen
 ensimmäisen havainnon aikaan.
 Se voi selittää valot,
-jotka jotkut todistajat näkivät laskeutuvan.
+joiden jotkut todistajat näkivät laskeutuvan.
 
 <!-- S46 -->
 Säteilylukemat olivat pienen pienet.
@@ -312,7 +312,7 @@ Tuo viimeinen on kiinnostava.
 Kone, joka on rakennettu tarkkailemaan
 teknologista sivilisaatiota,
 pärjäisi luultavasti paremmin,
-jos se pysyisi näkymättömissä.
+jos kukaan ei näkisi sitä.
 
 <!-- S56 -->
 Ehkä se tarkkailisi kaukaa
@@ -335,8 +335,8 @@ mitään taivaallamme nähtyä.
 
 <!-- S59 -->
 Tuntematon fysiikka ei ole avoin valtakirja.
-Se ei anna meille lupaa olettaa
-mitä tahansa haluamaamme teknologiaa.
+Se ei anna meille lupaa olettaa,
+että mikä tahansa sopiva teknologia olisi olemassa.
 
 <!-- S60 -->
 Ja on vielä yksi asia,
@@ -351,13 +351,13 @@ muihin tähtijärjestelmiin.
 Ne voisivat kiertää lupaavia tähtiä
 ja kuunnella teknologian lähettämiä signaaleja.
 Ja jos ne havaitsisivat sivilisaation,
-ne voisivat toistaa sen signaalit takaisin
+ne voisivat lähettää sen signaalit takaisin
 ja ilmoittaa näin olemassaolostaan.
 
 <!-- S63 -->
 Ei tarvetta palata kotiin.
 Ei tarvetta miehistölle.
-Se voisi yksinkertaisesti odottaa.
+Luotain voisi yksinkertaisesti odottaa.
 
 <!-- S64 -->
 Palataan nyt todellisuuteen.
@@ -383,8 +383,8 @@ on puutteellista, epäluotettavaa
 tai ei riitä kertomaan, mikä se oli.
 
 <!-- S69 -->
-Vuonna 2024 AARO kävi läpi vuosikymmenten
-amerikkalaiset viranomaistutkimukset.
+Vuonna 2024 AARO kävi läpi Yhdysvaltain
+viranomaisten tutkimukset vuosikymmenten ajalta.
 Mikään niistä ei ollut koskaan vahvistanut
 havaintoa maan ulkopuolisesta teknologiasta.
 
@@ -481,7 +481,7 @@ ja miettii, kuka muu siellä on.
 
 <!-- S86 -->
 Ehkä olemme vain
-seuraava, jota tarkkaillaan.
+seuraava, jota joku katsoo.
 
 <!-- S87 -->
 Tässäpä kysymys sinulle.

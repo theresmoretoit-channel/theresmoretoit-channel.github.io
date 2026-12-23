@@ -89,8 +89,8 @@ na pierwszym napędzie.
 Pod koniec lat 70.
 CP/M był standardowym systemem
 dla mikrokomputerów w firmach,
-a wokół niego wyrosła
-duża biblioteka programów.
+a powstało dla niego
+mnóstwo programów.
 
 <!-- S14 -->
 W 1980 roku Tim Paterson
@@ -121,8 +121,8 @@ Więc pierwsze, co trzeba wiedzieć o DOS-ie,
 to że zbudowano go tak, żeby był zgodny
 z czymś starszym.
 Zgodność nie była ciężarem,
-którego nabawił się z czasem.
-Była tam od pierwszego dnia.
+który wziął na siebie dopiero z czasem.
+Była w nim od pierwszego dnia.
 
 <!-- S19 -->
 Tymczasem zupełnie inny pomysł
@@ -132,7 +132,7 @@ w 1969 roku,
 w ogóle nie miał liter dysków.
 
 <!-- S20 -->
-Wszystko wisiało na jednym drzewie,
+Wszystko mieściło się w jednym drzewie,
 wyrastającym z jednego korzenia.
 Drugi dysk nie dostawał nowej nazwy.
 Był po prostu montowany
@@ -152,7 +152,7 @@ Nic w sprzęcie nie mówiło,
 że dysk twardy musi być C.
 
 <!-- S23 -->
-W Japonii widać na to dowód.
+Dowód na to znajdziesz w Japonii.
 Komputery PC-98 firmy NEC
 dominowały na rynku japońskim
 od lat 80. do połowy lat 90.
@@ -172,7 +172,7 @@ W końcu Japonia też się przestawiła.
 Kiedy PC-98 ustąpiły miejsca
 komputerom zgodnym z IBM PC
 pod koniec lat 90.,
-dysk twardy także tam stał się C.
+także tam dysk twardy dostał literę C.
 
 <!-- S25b -->
 Więc C nigdy nie było prawem natury.
@@ -199,7 +199,7 @@ Szukaj tego pliku
 w folderze Windows na C.
 
 <!-- S29 -->
-Windows ma zresztą sposób,
+Windows daje zresztą możliwość,
 żeby zapytać, gdzie znajduje się system.
 W Windows NT ustawienie
 o nazwie SystemDrive
@@ -209,7 +209,7 @@ istnieje od początku lat 90.
 Ale program, który nigdy nie pyta,
 i tak działa bez zarzutu,
 dopóki odpowiedzią jest C.
-A prawie u wszystkich było.
+A prawie u wszystkich tak było.
 
 <!-- S31 -->
 Tak nawyk staje się zależnością.
@@ -241,15 +241,15 @@ Windows zobaczy tę partycję jako C.
 <!-- S35 -->
 Innymi słowy, Microsoft przestał
 walczyć z konwencją
-i zaczął jej pilnować.
+i zaczął ją narzucać.
 
 <!-- S36 -->
 A litery A i B?
 Nie są zakazane.
 Windows pozwoli ci je przypisać
 prawie dowolnemu dyskowi.
-Niektórzy po cichu używają B:
-dla dysku z kopiami zapasowymi.
+Niektórzy po cichu przypisują B:
+dyskowi z kopiami zapasowymi.
 
 <!-- S37 -->
 Ale sam z siebie Windows
@@ -283,7 +283,7 @@ w rodzaju
 A C:?
 C: to tylko skrót.
 Dowiązanie symboliczne,
-przechowywane w wewnętrznej liście nazw,
+przechowywane na wewnętrznej liście nazw,
 które wskazuje na to urządzenie.
 
 <!-- S42 -->
@@ -311,7 +311,7 @@ niektórym maszynom.
 
 <!-- S45 -->
 To działa.
-Ale nigdy do końca nie pasuje.
+Ale nigdy do końca nie pasuje do reszty systemu.
 Niektóre programy wciąż zakładają,
 że każdy dysk ma literę.
 
@@ -320,7 +320,7 @@ Zapytaj taki program, ile zostało miejsca
 w tym folderze,
 a on spojrzy na początek ścieżki.
 Zobaczy C.
-Więc poda wolne miejsce na C,
+Więc poda ilość wolnego miejsca na C,
 a nie na dysku, na który faktycznie zapisuje.
 
 <!-- S47 -->
@@ -338,12 +338,12 @@ nie kosztuje Microsoftu prawie nic.
 Jej złamanie kosztowałoby każdego choć trochę.
 
 <!-- S49 -->
-Tak właśnie przetrwają stare rzeczy
-w informatyce.
+Tak właśnie stare rzeczy
+utrzymują się w informatyce.
 Nie dlatego, że nikt nie potrafił zbudować
 czegoś lepszego,
 ale dlatego, że zbudowano na nich tak wiele,
-że stara rzecz po cichu stała się
+że po cichu stały się
 częścią fundamentów.
 
 <!-- S50 -->

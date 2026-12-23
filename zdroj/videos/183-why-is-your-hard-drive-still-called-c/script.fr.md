@@ -1,6 +1,6 @@
 <!-- S01 -->
-Ouvre presque n'importe quel ordinateur sous Windows
-et regarde ses lecteurs.
+Sur presque n'importe quel ordinateur sous Windows,
+regarde la liste des lecteurs.
 Il n'y a pas de lecteur A.
 Il n'y a pas de lecteur B.
 La liste commence tout simplement à C.
@@ -31,7 +31,7 @@ Puis, en 1983, est arrivé l'IBM PC XT,
 avec un disque dur intégré de dix mégaoctets.
 
 <!-- S05a -->
-Et voici un détail que presque tout le monde rate.
+Et voici un détail qui échappe à la plupart des gens.
 Le XT de base n'avait qu'un seul lecteur de disquettes.
 Mais DOS faisait comme s'il y en avait deux.
 A et B désignaient le même lecteur,
@@ -43,8 +43,8 @@ Le disque dur a donc reçu la lettre suivante.
 C.
 
 <!-- S06 -->
-Ça, c'est l'histoire que presque tout le monde connaît.
-Et elle explique parfaitement 1983.
+Ça, c'est l'histoire que la plupart des gens connaissent.
+Et elle explique parfaitement la situation de 1983.
 
 <!-- S07 -->
 Ce qu'elle n'explique pas,
@@ -89,8 +89,8 @@ sur le premier lecteur.
 À la fin des années 1970,
 CP/M était le système standard
 des micro-ordinateurs professionnels,
-et toute une bibliothèque de programmes
-s'était développée autour de lui.
+et une foule de programmes
+avaient été écrits pour lui.
 
 <!-- S14 -->
 En 1980, Tim Paterson,
@@ -100,7 +100,7 @@ CP/M pour cette puce prenait du retard.
 
 <!-- S15 -->
 Alors il a écrit le sien,
-et l'a fait fonctionner comme CP/M exprès,
+et a fait exprès de le faire fonctionner comme CP/M,
 pour que les programmes CP/M
 puissent être portés sans trop d'effort.
 
@@ -168,7 +168,7 @@ le disque dur était A.
 Les disquettes venaient après.
 
 <!-- S25 -->
-Finalement, le Japon a changé lui aussi.
+Finalement, le Japon a suivi lui aussi.
 Quand le PC-98 a cédé la place
 aux PC compatibles IBM,
 à la fin des années 1990,
@@ -199,7 +199,7 @@ Cherche ce fichier
 dans le dossier Windows sur C.
 
 <!-- S29 -->
-En fait, Windows a un moyen
+En fait, Windows offre aux programmes un moyen
 de demander où se trouve le système.
 Dans Windows NT, un paramètre
 appelé SystemDrive
@@ -213,9 +213,9 @@ Et pour presque tout le monde, c'était le cas.
 
 <!-- S31 -->
 C'est comme ça qu'une habitude devient une dépendance.
-Chaque programme qui supposait que c'était C
+Chaque programme qui comptait sur C
 rendait un peu plus coûteux
-d'avoir un lecteur système autre que C.
+le fait d'avoir un lecteur système autre que C.
 
 <!-- S32 -->
 Et quand ce n'était pas C, ça cassait.
@@ -233,7 +233,7 @@ ou ne trouvaient plus leurs propres fichiers.
 
 <!-- S34 -->
 Depuis Windows Vista,
-quand tu installes depuis un disque ou une clé USB,
+quand tu installes depuis un DVD ou une clé USB,
 l'installeur évite discrètement tout ça.
 Quelle que soit la partition où Windows atterrit,
 Windows verra cette partition comme C.
@@ -254,7 +254,7 @@ pour leur disque de sauvegarde.
 <!-- S37 -->
 Mais de lui-même, Windows
 les réserve encore aux lecteurs de disquettes,
-au cas où il en surgirait un quand même,
+au cas où il en apparaîtrait un quand même,
 et donne à tous les autres disques
 une lettre à partir de C.
 
@@ -291,7 +291,7 @@ Il est là pour que les programmes
 qui attendent des chemins à la DOS
 trouvent toujours ce qu'ils cherchent.
 La lettre n'est pas le disque.
-C'est une étiquette collée sur l'extérieur.
+C'est une étiquette collée à l'extérieur.
 
 <!-- S43 -->
 D'une certaine façon, C: est un déguisement.
@@ -343,7 +343,7 @@ en informatique.
 Pas parce que personne ne savait construire
 quelque chose de mieux,
 mais parce qu'on a tellement construit par-dessus
-que la vieille chose est discrètement devenue
+qu'elles sont discrètement devenues
 une partie des fondations.
 
 <!-- S50 -->

@@ -1,6 +1,6 @@
 <!-- S01 -->
-Apri quasi qualsiasi computer con Windows
-e guarda le sue unità.
+Su quasi qualsiasi computer con Windows,
+dai un'occhiata alle unità.
 Non c'è l'unità A.
 Non c'è l'unità B.
 L'elenco parte direttamente dalla C.
@@ -31,7 +31,7 @@ Poi, nel 1983, arrivò l'IBM PC XT,
 con un disco rigido integrato da dieci megabyte.
 
 <!-- S05a -->
-Ed ecco un dettaglio che quasi tutti si perdono.
+Ed ecco un dettaglio che sfugge ai più.
 L'XT di base aveva un solo lettore di floppy.
 Ma il DOS faceva finta che ce ne fossero due.
 La A e la B puntavano allo stesso identico lettore,
@@ -43,8 +43,8 @@ Così il disco rigido ebbe la lettera successiva.
 La C.
 
 <!-- S06 -->
-Questa è la storia che conoscono quasi tutti.
-E spiega il 1983 alla perfezione.
+Questa è la storia che conosce la maggior parte della gente.
+E spiega alla perfezione la situazione del 1983.
 
 <!-- S07 -->
 Quello che non spiega
@@ -89,8 +89,8 @@ sulla prima unità.
 Alla fine degli anni Settanta,
 CP/M era il sistema standard
 dei microcomputer per le aziende,
-e intorno a lui era cresciuta
-una vasta raccolta di programmi.
+e per quel sistema erano nati
+tantissimi programmi.
 
 <!-- S14 -->
 Nel 1980, Tim Paterson
@@ -121,7 +121,7 @@ Quindi la prima cosa da sapere sul DOS
 è che fu creato per essere compatibile
 con qualcosa di più vecchio.
 La compatibilità non era un peso
-che si è ritrovato addosso col tempo.
+che si era ritrovato addosso col tempo.
 C'era fin dal primo giorno.
 
 <!-- S19 -->
@@ -132,7 +132,7 @@ nel 1969,
 non aveva lettere di unità.
 
 <!-- S20 -->
-Tutto pendeva da un unico albero,
+Tutto stava in un unico albero,
 che partiva da una sola radice.
 Un secondo disco non riceveva un nome nuovo.
 Veniva semplicemente agganciato
@@ -168,7 +168,7 @@ il disco rigido era la A.
 I floppy venivano dopo.
 
 <!-- S25 -->
-Alla fine anche il Giappone cambiò.
+Alla fine anche il Giappone si adeguò.
 Quando il PC-98 lasciò il posto
 ai PC IBM compatibili,
 alla fine degli anni Novanta,
@@ -199,7 +199,7 @@ Cerca questo file
 nella cartella Windows sulla C.
 
 <!-- S29 -->
-In realtà Windows ha un modo
+In realtà Windows offre ai programmi un modo
 per chiedere dove si trova il sistema.
 In Windows NT, un'impostazione
 chiamata SystemDrive
@@ -218,7 +218,7 @@ rendeva un po' più costoso
 avere come unità di sistema qualcosa di diverso da C.
 
 <!-- S32 -->
-E quando non era la C, le cose si rompevano.
+E quando non era la C, qualcosa smetteva di funzionare.
 Negli anni di Windows XP,
 chi installava Windows
 su una seconda partizione
@@ -233,7 +233,7 @@ oppure non trovavano più i propri file.
 
 <!-- S34 -->
 Da Windows Vista,
-quando installi da un disco o da una chiavetta USB,
+quando installi da un DVD o da una chiavetta USB,
 l'installer evita tutto questo in silenzio.
 Su qualunque partizione finisca Windows,
 Windows vedrà quella partizione come C.
@@ -268,7 +268,7 @@ Windows NT.
 <!-- S39 -->
 Tutte le versioni di Windows da XP in poi,
 compresa quella che usi oggi,
-si basano su di lui.
+si basano su questo sistema.
 E nel profondo di NT,
 i dischi non hanno nessuna lettera.
 
@@ -342,8 +342,8 @@ Infrangerla costerebbe qualcosa a tutti.
 nell'informatica.
 Non perché nessuno sapesse costruire
 qualcosa di meglio,
-ma perché sopra ci è stato costruito così tanto
-che la cosa vecchia è diventata, senza far rumore,
+ma perché ci hanno costruito sopra così tanto
+che sono diventate, senza far rumore,
 parte delle fondamenta.
 
 <!-- S50 -->

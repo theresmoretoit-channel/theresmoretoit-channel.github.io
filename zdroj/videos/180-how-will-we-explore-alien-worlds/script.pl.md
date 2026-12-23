@@ -28,7 +28,7 @@ najpewniej nie będą ludzie.
 <!-- S06 -->
 Będą nimi maszyny.
 I będą musiały zrobić coś,
-czego nie zrobiła jeszcze żadna sonda:
+czego nie zrobił jeszcze żaden statek kosmiczny:
 przeprowadzić całą misję naukową,
 nie mając kogo zapytać.
 
@@ -52,7 +52,7 @@ jest już w przestrzeni międzygwiezdnej.
 
 <!-- S10 -->
 W listopadzie 2026 roku
-znalazł się w odległości dnia świetlnego od Ziemi.
+przekroczył odległość jednego dnia świetlnego od Ziemi.
 Alfa Centauri jest
 mniej więcej 1600 razy dalej.
 
@@ -75,13 +75,13 @@ i wysłać wyniki do domu.
 <!-- S14 -->
 Dla ludzkiej załogi
 lista problemów
-robi się wręcz absurdalna.
+robi się niemal absurdalna.
 
 <!-- S15 -->
 Jedzenie, woda, tlen, promieniowanie,
 opieka medyczna, zdrowie psychiczne.
 Podróż trwająca tysiące lat
-wymagałaby pokoleń pasażerów
+wymagałaby kolejnych pokoleń pasażerów
 albo technologii, której nie mamy.
 
 <!-- S16 -->
@@ -108,7 +108,7 @@ ważące około grama.
 
 <!-- S20 -->
 Ogromne lasery na Ziemi
-pchałyby je na cienkich żaglach
+rozpędzałyby je za pomocą cienkich żagli
 do jednej piątej prędkości światła.
 Mogłyby dotrzeć do Alfy Centauri
 w nieco ponad 20 lat.
@@ -127,7 +127,7 @@ sposobu, żeby wyhamować.
 
 <!-- S23 -->
 Bliżej domu
-eksplorację już wykonują maszyny.
+badania prowadzą już maszyny.
 Łaziki jeżdżą po Marsie.
 Orbitery krążą wokół odległych planet.
 Sondy odwiedziły planetoidy i komety.
@@ -140,7 +140,7 @@ tam lecieć.
 <!-- S25 -->
 Większość tego, co wiemy o planetach
 krążących wokół innych gwiazd,
-pochodzi z obserwowania ich światła.
+pochodzi z obserwowania światła tych gwiazd.
 
 <!-- S26 -->
 Gdy planeta przechodzi przed swoją gwiazdą,
@@ -183,7 +183,7 @@ Wyobraź sobie więc sondę,
 która dociera do odległej gwiazdy.
 Znajduje kilka planet.
 Jedna ma atmosferę,
-która mogłaby podtrzymać życie.
+która mogłaby umożliwić życie.
 
 <!-- S33 -->
 Na co powinna spojrzeć najpierw?
@@ -218,13 +218,13 @@ Co zmierzyć w następnej kolejności.
 Czego unikać.
 
 <!-- S39 -->
-Małą wersję tego już robimy.
+Już teraz robimy to na małą skalę.
 Mars może być nawet
 22 minuty świetlne stąd,
-więc nikt nie może sterować łazikiem na żywo.
+więc łazikiem nie da się sterować na bieżąco.
 
 <!-- S40 -->
-Perseverance sam planuje część
+Perseverance sam planuje niektóre odcinki
 swoich przejazdów,
 wybierając drogę między skałami,
 które sam widzi.
@@ -284,10 +284,10 @@ które wystarczy na niezwykle długo.
 
 <!-- S49 -->
 Voyager pokazuje, jakie to trudne.
-Działa na ciepło
+Zasila go ciepło
 z rozpadającego się plutonu,
-a co roku ma
-trochę mniej energii.
+a co roku zostaje mu
+trochę mniej mocy.
 
 <!-- S50 -->
 Żeby dalej działał,
@@ -307,9 +307,9 @@ i przełączają się na zapasowe systemy,
 kiedy coś zawiedzie.
 
 <!-- S53 -->
-Ale naprawa prawdziwej usterki mechanicznej
-czy elektronicznej, w pojedynkę,
-byłaby dużo większym krokiem.
+Ale gdyby sonda miała sama naprawić
+prawdziwe uszkodzenia mechaniczne lub elektroniczne,
+byłby to dużo większy krok.
 
 <!-- S54 -->
 A jest jeszcze bardziej radykalny pomysł.
@@ -369,7 +369,7 @@ do innych gwiazd.
 
 <!-- S65 -->
 Często nazywa się je sondami Bracewella.
-Nigdy nie znaleziono żadnego potwierdzonego przykładu.
+Do dziś nie potwierdzono istnienia żadnej z nich.
 To pomysł, nie obserwacja.
 
 <!-- S66 -->
@@ -384,6 +384,6 @@ do tego samego wniosku dawno przed nami.
 Mam więc dla ciebie pytanie.
 Gdyby sonda musiała sama podejmować decyzje,
 lata drogi od kogokolwiek,
-kto mógłby ją poprawić,
+kto mógłby skorygować jej decyzje,
 o czym pozwoliłbyś jej decydować samodzielnie?
 Napisz w komentarzach.

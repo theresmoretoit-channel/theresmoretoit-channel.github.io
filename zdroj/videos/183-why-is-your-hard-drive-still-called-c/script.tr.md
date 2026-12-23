@@ -1,6 +1,6 @@
 <!-- S01 -->
-Neredeyse herhangi bir Windows bilgisayarı aç
-ve sürücülerine bak.
+Hemen hemen her Windows bilgisayarında
+sürücülere bir bak.
 A sürücüsü yok.
 B sürücüsü yok.
 Liste doğrudan C'den başlıyor.
@@ -44,7 +44,7 @@ C.
 
 <!-- S06 -->
 Çoğu kişinin bildiği hikâye bu.
-Ve 1983'ü kusursuz açıklıyor.
+Ve 1983'teki durumu kusursuz açıklıyor.
 
 <!-- S07 -->
 Ama açıklamadığı şey şu:
@@ -89,8 +89,8 @@ ilk sürücüde çalışıyordun.
 1970'lerin sonunda
 CP/M, iş dünyasındaki mikrobilgisayarlar için
 standart sistem olmuştu
-ve etrafında geniş bir
-program kütüphanesi oluşmuştu.
+ve onun için çok sayıda
+program yazılmıştı.
 
 <!-- S14 -->
 1980'de Seattle Computer Products'ta
@@ -100,7 +100,7 @@ O çip için CP/M gecikiyordu.
 
 <!-- S15 -->
 Bu yüzden kendi sistemini yazdı
-ve onu bilerek CP/M gibi çalışacak şekilde yaptı,
+ve bilerek CP/M gibi çalışmasını sağladı,
 böylece CP/M programları
 az bir emekle aktarılabilecekti.
 
@@ -122,7 +122,7 @@ daha eski bir sistemle uyumlu olacak şekilde
 tasarlanmış olması.
 Uyumluluk, sonradan
 sırtına aldığı bir yük değildi.
-İlk günden beri oradaydı.
+İlk günden beri vardı.
 
 <!-- S19 -->
 Bu arada bambaşka bir fikir
@@ -132,8 +132,8 @@ Bell Labs'te
 hiç sürücü harfi yoktu.
 
 <!-- S20 -->
-Her şey tek bir ağaca bağlıydı,
-tek bir kökten başlayarak.
+Her şey tek bir ağaçta duruyordu
+ve bu ağacın tek bir kökü vardı.
 İkinci bir disk yeni bir ad almazdı.
 Sadece ağacın içinde
 bir yere bağlanırdı,
@@ -168,7 +168,7 @@ sabit disk A olurdu.
 Disketler ondan sonra gelirdi.
 
 <!-- S25 -->
-Sonunda Japonya da geçiş yaptı.
+Sonunda Japonya da bu düzene geçti.
 PC-98 yerini
 IBM uyumlu PC'lere bırakırken,
 1990'ların sonunda,
@@ -213,8 +213,8 @@ Ve neredeyse herkes için cevap C'ydi.
 
 <!-- S31 -->
 Bir alışkanlık işte böyle bağımlılığa dönüşür.
-C'yi varsayan her program,
-sistem sürücüsünün C'den başka bir harf olmasını
+Diskin C olduğunu varsayan her program,
+sistem sürücüsüne C'den başka bir harf vermeyi
 biraz daha pahalı hâle getirdi.
 
 <!-- S32 -->
@@ -226,7 +226,7 @@ kuran kişiler
 
 <!-- S33 -->
 Windows'un kendisi idare etti.
-Başka pek çok yazılım edemedi.
+Başka pek çok yazılım ise idare edemedi.
 Programlar kendilerini
 yanlış yere kurdu
 ya da kendi dosyalarını bulamadı.
@@ -288,7 +288,7 @@ ve o aygıtı gösterir.
 
 <!-- S42 -->
 Orada olmasının sebebi,
-DOS tarzı yollar bekleyen programların
+DOS tarzı yolları varsayan programların
 aradıklarını hâlâ bulabilmesi.
 Harf, diskin kendisi değil.
 Dışına yapıştırılmış bir etiket.
@@ -311,7 +311,7 @@ düpedüz yetmiyordu.
 
 <!-- S45 -->
 İşe yarıyor.
-Ama hiçbir zaman tam oturmuyor.
+Ama sisteme hiçbir zaman tam oturmuyor.
 Bazı yazılımlar hâlâ
 her diskin bir harfi olduğunu varsayıyor.
 
@@ -331,7 +331,7 @@ harfin nereden geldiğini açıklıyor.
 
 <!-- S48 -->
 Hâlâ C, çünkü kırk yıl boyunca
-yazılımları, öyle olacağını
+yazılımları, diskin C olacağını
 varsayan insanlar yazdı.
 Bu sözü tutmak
 Microsoft'a neredeyse hiçbir şeye mal olmuyor.
@@ -342,8 +342,8 @@ Bilgisayar dünyasında eski şeyler
 işte böyle hayatta kalır.
 Kimse daha iyisini
 yapamadığı için değil.
-Üstüne o kadar çok şey kuruldu ki
-eski şey sessizce
+Üstlerine o kadar çok şey kuruldu ki
+eski şeyler sessizce
 temelin bir parçası hâline geldi.
 
 <!-- S50 -->
@@ -357,6 +357,6 @@ bir kuşak oldu.
 <!-- S51 -->
 O zaman sana bir soru.
 Sürücülerinden biri A: ya da B: kullanıyor mu?
-Ve hiç Windows'u
-C: dışında bir sürücüye kurdun mu?
+Peki hiç Windows'un
+C: dışında bir sürücüde kurulu olduğu oldu mu?
 Yorumlarda anlat.

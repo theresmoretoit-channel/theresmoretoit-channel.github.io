@@ -1,6 +1,6 @@
 <!-- S01 -->
 Voici une disquette de huit pouces.
-IBM a commencé à les vendre en 1971.
+IBM a commencé à en vendre en 1971.
 Les premières contenaient
 environ quatre-vingts kilo-octets.
 C'est moins
@@ -21,7 +21,7 @@ a filmé l'un de ces ordinateurs
 dans un centre de contrôle de tir de missiles.
 
 <!-- S04 -->
-L'une des officières de service
+Une officière de service
 avait vingt-trois ans.
 « Je n'en avais jamais vu »,
 a-t-elle dit,
@@ -30,7 +30,7 @@ a-t-elle dit,
 <!-- S05 -->
 Deux ans plus tard,
 un rapport du gouvernement
-estimait l'âge du système
+chiffrait l'âge du système
 à cinquante-trois ans.
 Il tournait sur un ordinateur IBM
 des années 1970,
@@ -87,14 +87,14 @@ Le rapport du gouvernement
 décrivait sa fonction principale
 comme l'envoi et la réception
 de messages d'action d'urgence
-aux forces nucléaires.
+pour les forces nucléaires.
 
 <!-- S16 -->
 Un message d'action d'urgence,
 c'est ainsi qu'un ordre venu d'en haut
 parvient aux équipages sur le terrain.
-Y compris, dans le pire des cas,
-l'ordre de tir.
+Et, dans le pire des cas,
+même l'ordre de tir.
 
 <!-- S17 -->
 Et ce système n'a jamais été le seul moyen
@@ -109,7 +109,7 @@ Une ligne vocale avec haut-parleurs.
 Une ligne filaire numérique.
 La radio basse fréquence.
 Deux systèmes satellitaires.
-Et la radio vocale ordinaire.
+Et la simple radio en phonie.
 
 <!-- S19 -->
 Et un message seul
@@ -155,7 +155,7 @@ a appelé ça
 le dilemme « toujours-jamais ».
 
 <!-- S26 -->
-Chaque verrou qui empêche
+Chaque garde-fou qui empêche
 que ça arrive par accident
 est une chose de plus qui pourrait lâcher
 le jour où ça doit arriver.
@@ -174,7 +174,7 @@ On peut tester chaque composant.
 On peut faire des exercices.
 On peut simuler des pannes.
 Mais on ne peut jamais tester complètement
-le seul moment pour lequel tout ça existe.
+le système au seul moment pour lequel il existe.
 
 <!-- S29 -->
 Alors comment savoir
@@ -209,7 +209,7 @@ avec cinquante missiles nucléaires.
 Pendant près d'une heure,
 elles n'ont pas pu les surveiller.
 C'était un neuvième
-de toute la flotte Minuteman.
+de l'ensemble des missiles Minuteman.
 
 <!-- S34 -->
 La cause,
@@ -320,7 +320,7 @@ Alors pourquoi changer quoi que ce soit ?
 <!-- S52 -->
 Parce que faire tourner du vieux matériel, ce n'est pas gratuit.
 Dès 2014,
-un officier du Wyoming disait
+un officier en poste dans le Wyoming disait
 que beaucoup de pièces de la capsule
 n'étaient plus fabriquées.
 
@@ -340,19 +340,19 @@ composant par composant.
 « Ce n'est pas un boulot sexy »,
 a dit le commandant.
 « Ce sont des fers à souder
-et des microscopes pour la micro-miniature. »
+et des microscopes pour les micro-réparations. »
 
 <!-- S56 -->
 Et former les gens capables de le faire
 prend beaucoup de temps.
-De jeunes aviateurs arrivent
+De jeunes militaires de l'Air Force arrivent
 sans avoir jamais vu
 quoi que ce soit de semblable.
 
 <!-- S57 -->
 À un moment donné,
 le vieux système
-cesse d'être le choix sûr.
+cesse d'être un choix sûr.
 Chaque réparation est un petit changement.
 Et chaque pièce manquante
 est un changement que vous n'avez pas choisi.
@@ -387,15 +387,15 @@ doit passer.
 Et le principal changement, c'était le stockage.
 Une « solution de stockage numérique
 à semi-conducteurs hautement sécurisée ».
-Le matériel autour
-est resté vieux de plusieurs décennies.
+Le reste du matériel
+datait toujours de plusieurs décennies.
 
 <!-- S64 -->
 Curieusement, le logiciel, lui, non.
 De jeunes programmeurs de l'US Air Force
 continuent de le mettre à jour,
 y compris les écrans
-que voient les équipages de tir.
+que voient les équipes de tir.
 
 <!-- S65 -->
 Et les disquettes n'étaient qu'une petite partie.

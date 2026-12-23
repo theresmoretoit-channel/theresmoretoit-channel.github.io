@@ -52,7 +52,7 @@ kini ia berada di ruang antarbintang.
 
 <!-- S10 -->
 Pada November 2026,
-ia melewati jarak satu hari cahaya dari Bumi.
+jaraknya dari Bumi melampaui satu hari cahaya.
 Alpha Centauri
 sekitar 1.600 kali lebih jauh.
 
@@ -70,7 +70,7 @@ daripada seluruh sejarah tertulis.
 Dan tiba di sana barulah permulaan.
 Wahana itu masih harus melambat,
 meneliti sistem bintang itu,
-dan mengirim hasilnya pulang.
+dan mengirim hasilnya ke Bumi.
 
 <!-- S14 -->
 Bagi awak manusia,
@@ -126,7 +126,7 @@ yang tidak disediakan Starshot:
 cara untuk melambat.
 
 <!-- S23 -->
-Lebih dekat ke rumah,
+Di Tata Surya kita sendiri,
 mesin sudah melakukan penjelajahan.
 Rover melaju di permukaan Mars.
 Pengorbit mengelilingi planet-planet yang jauh.
@@ -138,9 +138,9 @@ Kadang kita sama sekali
 tidak perlu pergi ke sana.
 
 <!-- S25 -->
-Sebagian besar yang kita ketahui tentang planet
+Sebagian besar pengetahuan kita tentang planet
 di sekitar bintang lain
-berasal dari mengamati cahayanya.
+berasal dari pengamatan cahaya bintangnya.
 
 <!-- S26 -->
 Saat planet melintas di depan bintangnya,
@@ -166,8 +166,8 @@ Observatorium usulan NASA,
 Habitable Worlds Observatory,
 ingin melangkah lebih jauh:
 mengamati planet mirip Bumi secara langsung
-dan mencari di udaranya
-kemungkinan tanda-tanda kehidupan.
+dan memeriksa atmosfernya
+untuk mencari kemungkinan tanda kehidupan.
 
 <!-- S30 -->
 Tapi teleskop terbaik pun punya batas.
@@ -218,14 +218,14 @@ Apa yang diukur berikutnya.
 Apa yang harus dihindari.
 
 <!-- S39 -->
-Kita sudah melakukan versi kecilnya.
+Kita sudah melakukannya dalam skala kecil.
 Mars bisa berjarak hingga
 22 menit cahaya,
-jadi tidak ada yang bisa menyetir rover secara langsung.
+jadi tak ada yang bisa menyetir rover secara real time.
 
 <!-- S40 -->
-Perseverance merencanakan sebagian
-perjalanannya sendiri,
+Perseverance merencanakan sendiri
+beberapa ruas perjalanannya,
 memilih jalur di antara bebatuan
 yang dilihatnya sendiri.
 
@@ -243,7 +243,7 @@ akan butuh jauh lebih dari itu.
 <!-- S42b -->
 Ia harus dijalankan
 oleh kecerdasan buatan,
-mungkin jauh lebih maju
+kemungkinan besar jauh lebih maju
 daripada apa pun yang kita punya sekarang,
 dan mampu mengambil keputusan sendiri.
 Tanpa itu, wahana yang begitu jauh dari rumah
@@ -279,7 +279,7 @@ yang bisa melakukan tugas yang sama.
 <!-- S48 -->
 Perlindungan dari radiasi
 dan partikel debu yang sangat kecil.
-Dan sumber daya
+Dan sumber energi
 yang bertahan luar biasa lama.
 
 <!-- S49 -->
@@ -304,12 +304,12 @@ tanpa para insinyur.
 Sebagian dari ini sudah ada.
 Wahana antariksa memeriksa kondisinya sendiri
 dan beralih ke sistem cadangan
-saat ada yang rusak.
+saat ada yang tidak berfungsi.
 
 <!-- S53 -->
-Tapi memperbaiki kerusakan mekanis
-atau elektronik yang nyata, sendirian,
-akan menjadi langkah yang jauh lebih besar.
+Tapi jika wahana memperbaiki sendiri
+kerusakan mekanis atau elektronik yang nyata,
+itu akan menjadi langkah yang jauh lebih besar.
 
 <!-- S54 -->
 Dan ada ide yang lebih radikal.
@@ -318,8 +318,8 @@ suku cadangnya sendiri
 dari bahan yang ditemukannya?
 
 <!-- S55 -->
-Kita masih sangat jauh dari mampu membangun
-mesin seperti itu.
+Masih panjang jalan kita
+sebelum bisa membuat mesin seperti itu.
 Tapi misi yang berlangsung berabad-abad
 pada akhirnya mungkin membutuhkannya.
 
@@ -343,7 +343,7 @@ dan tanda-tanda teknologi apa pun.
 Ia mungkin tinggal di sana selama puluhan tahun.
 
 <!-- S60 -->
-Ia melapor ke rumah,
+Ia mengirim laporan ke planet asalnya,
 atau ke stasiun relai di suatu tempat di tengah jalan.
 Tapi peradaban itu
 tidak ikut bepergian bersamanya.
@@ -363,7 +363,7 @@ yang hanya bisa terpikir oleh manusia?
 <!-- S64 -->
 Pada 1960, astronom Ronald Bracewell
 mengemukakan bahwa peradaban maju
-mungkin tidak mengirim panggilan dari dunia asal mereka.
+mungkin tidak memancarkan sinyal dari dunia asal mereka.
 Mereka mungkin justru mengirim wahana
 ke bintang-bintang lain.
 
@@ -385,5 +385,5 @@ Jadi, ini pertanyaan untukmu.
 Kalau sebuah wahana harus mengambil keputusan sendiri,
 bertahun-tahun jauhnya dari siapa pun
 yang bisa mengoreksinya,
-apa yang akan kamu biarkan ia putuskan sendiri?
+keputusan apa saja yang akan kamu serahkan padanya?
 Tulis di kolom komentar, ya.

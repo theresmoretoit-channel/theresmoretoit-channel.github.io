@@ -52,7 +52,7 @@ elle se trouve dans l'espace interstellaire.
 
 <!-- S10 -->
 En novembre 2026,
-elle a franchi la barre d'un jour-lumière de la Terre.
+elle est passée à plus d'un jour-lumière de la Terre.
 Alpha du Centaure est
 environ 1600 fois plus loin.
 
@@ -97,7 +97,7 @@ une personne presque instantanément.
 
 <!-- S18 -->
 Ils peuvent aussi être bien plus petits :
-une machine conçue pour un seul but,
+une machine conçue dans un seul but,
 collecter des données scientifiques.
 
 <!-- S19 -->
@@ -140,7 +140,7 @@ d'y aller.
 <!-- S25 -->
 L'essentiel de ce qu'on sait des planètes
 qui tournent autour d'autres étoiles
-vient de l'observation de leur lumière.
+vient de l'observation de leurs étoiles.
 
 <!-- S26 -->
 Quand une planète passe devant son étoile,
@@ -183,7 +183,7 @@ Alors imagine une sonde
 qui arrive près d'une étoile lointaine.
 Elle trouve plusieurs planètes.
 L'une d'elles a une atmosphère
-qui pourrait abriter la vie.
+qui pourrait permettre la vie.
 
 <!-- S33 -->
 Que devrait-elle observer en premier ?
@@ -221,10 +221,10 @@ Quoi éviter.
 On le fait déjà, en petit.
 Mars peut se trouver jusqu'à
 22 minutes-lumière de nous,
-alors personne ne peut piloter un rover en direct.
+alors personne ne peut piloter un rover en temps réel.
 
 <!-- S40 -->
-Perseverance planifie une partie
+Perseverance planifie certains tronçons
 de ses propres trajets,
 en choisissant un chemin entre les rochers
 qu'il voit lui-même.
@@ -287,7 +287,7 @@ Voyager montre à quel point c'est difficile.
 Elle fonctionne grâce à la chaleur
 du plutonium qui se désintègre,
 et chaque année, elle a
-un peu moins d'énergie.
+un peu moins de puissance.
 
 <!-- S50 -->
 Pour la maintenir en vie,
@@ -307,9 +307,9 @@ et basculent sur des systèmes de secours
 quand quelque chose tombe en panne.
 
 <!-- S53 -->
-Mais réparer de vrais dégâts mécaniques
-ou électroniques, toute seule,
-serait un pas bien plus grand.
+Mais qu'une sonde répare toute seule
+de vrais dégâts mécaniques ou électroniques,
+ce serait un pas bien plus grand.
 
 <!-- S54 -->
 Et il y a une idée plus radicale.
@@ -343,7 +343,7 @@ et tout signe de technologie.
 Elle pourrait y rester des décennies.
 
 <!-- S60 -->
-Elle transmet ses résultats chez elle,
+Elle envoie ses résultats à son monde d'origine,
 ou à un relais quelque part en chemin.
 Mais la civilisation
 ne voyage pas avec elle.
@@ -383,7 +383,7 @@ peut-être que quelqu'un d'autre est arrivé
 <!-- S67 -->
 Alors voici une question pour toi.
 Si une sonde devait prendre ses propres décisions,
-à des années de toute personne
-capable de la corriger,
+à des années de tous ceux
+qui pourraient la corriger,
 qu'est-ce que tu la laisserais décider seule ?
 Dis-le-moi dans les commentaires.

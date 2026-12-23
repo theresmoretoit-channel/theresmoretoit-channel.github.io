@@ -21,17 +21,17 @@ ponad dwadzieścia metrów pod ziemią w Wyoming,
 w centrum kontroli startu rakiet.
 
 <!-- S04 -->
-Jedna z oficerek na służbie
-miała dwadzieścia trzy lata.
+Na służbie była też oficerka,
+która miała dwadzieścia trzy lata.
 „Nigdy wcześniej czegoś takiego nie widziałam”,
 powiedziała,
-„dopóki nie zjechałam na dół do rakiet”.
+„dopóki nie trafiłam do służby przy rakietach”.
 
 <!-- S05 -->
 Dwa lata później
 raport rządowy
-ocenił wiek systemu
-na pięćdziesiąt trzy lata.
+podał, że system ma
+pięćdziesiąt trzy lata.
 Działał na komputerze IBM
 z lat 70.
 i był zaprogramowany w asemblerze.
@@ -87,14 +87,14 @@ Raport rządowy
 opisywał jego główną funkcję
 jako wysyłanie i odbieranie
 alarmowych komunikatów bojowych
-do sił jądrowych.
+przeznaczonych dla sił jądrowych.
 
 <!-- S16 -->
 Alarmowy komunikat bojowy
 to sposób, w jaki rozkaz z samej góry
 dociera do załóg w terenie.
-Łącznie, w najgorszym przypadku,
-z rozkazem odpalenia.
+W najgorszym przypadku
+także rozkaz odpalenia.
 
 <!-- S17 -->
 A ten system nigdy nie był jedyną drogą,
@@ -109,7 +109,7 @@ Linia głosowa z głośnikami.
 Cyfrowa linia przewodowa.
 Radio niskiej częstotliwości.
 Dwa systemy satelitarne.
-I zwykła łączność radiowa głosowa.
+I zwykła łączność głosowa przez radio.
 
 <!-- S19 -->
 A sam komunikat
@@ -155,7 +155,7 @@ nazwał to
 dylematem „zawsze–nigdy”.
 
 <!-- S26 -->
-Każdy zamek, który nie pozwala,
+Każde zabezpieczenie, które nie pozwala,
 żeby stało się to przypadkiem,
 to kolejna rzecz, która może zawieść
 w dniu, w którym to musi się stać.
@@ -180,9 +180,9 @@ tej jednej chwili, dla której to wszystko istnieje.
 Skąd więc wiadomo,
 że system jest coś wart?
 Głównie z jego historii.
-Dziesięciolecia dostarczonych komunikatów,
-zaliczonych ćwiczeń
-i ani jednego odpalenia,
+Przez dziesiątki lat komunikaty docierały,
+ćwiczenia kończyły się sukcesem
+i nie było ani jednego odpalenia,
 do którego nie powinno było dojść.
 
 <!-- S30 -->
@@ -209,7 +209,7 @@ z pięćdziesięcioma rakietami jądrowymi.
 Przez prawie godzinę
 nie mogły ich monitorować.
 To była jedna dziewiąta
-całej floty Minuteman.
+wszystkich rakiet Minuteman.
 
 <!-- S34 -->
 Przyczyną,
@@ -241,8 +241,8 @@ odpalone w stronę Stanów Zjednoczonych.
 Potem kolejne.
 
 <!-- S39 -->
-Załogi bombowców wysłano do samolotów,
-a one uruchomiły silniki.
+Załogi bombowców ruszyły na rozkaz do samolotów
+i uruchomiły silniki.
 
 <!-- S40 -->
 Przyczyną był jeden wadliwy chip
@@ -267,7 +267,7 @@ Według przepisów Pentagonu sprzęt
 musi zostać certyfikowany,
 zanim zostanie użyty
 z bronią jądrową.
-To znaczy pokazać,
+To znaczy, że trzeba pokazać,
 co robi nowa część.
 I, co jeszcze trudniejsze,
 pokazać wszystko,
@@ -331,10 +331,10 @@ a potem sprawdzić,
 czy ta nowa działa.
 
 <!-- S54 -->
-W warsztacie systemu
+W warsztacie, który serwisuje system,
 zepsutych płytek się nie wyrzuca.
 Naprawia się je ręcznie,
-aż do pojedynczych elementów.
+aż do poziomu pojedynczych elementów.
 
 <!-- S55 -->
 „To nie jest seksowna robota”,
@@ -343,9 +343,9 @@ powiedział dowódca.
 i mikroskopy do mikrominiaturowych napraw”.
 
 <!-- S56 -->
-A ludzi, którzy to potrafią,
-długo się szkoli.
-Młodzi lotnicy przychodzą,
+A wyszkolenie ludzi, którzy to potrafią,
+trwa długo.
+Młodzi żołnierze lotnictwa przychodzą,
 choć nigdy wcześniej nie widzieli
 niczego podobnego.
 
@@ -441,13 +441,13 @@ jest elementem bezpieczeństwa.
 
 <!-- S72 -->
 Aż do dnia,
-w którym utrzymanie go w działaniu
+w którym utrzymanie go na chodzie
 staje się większą zmianą.
 
 <!-- S73 -->
 Mam więc dla was pytanie.
 Gdyby system musiał działać
-dokładnie na rozkaz
+dokładnie wtedy, gdy padnie rozkaz,
 i nigdy przez pomyłkę,
 któremu wolelibyście zaufać:
 temu, który ma pięćdziesiąt lat,

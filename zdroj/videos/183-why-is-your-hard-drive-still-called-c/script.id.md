@@ -1,6 +1,6 @@
 <!-- S01 -->
-Buka hampir semua komputer Windows
-dan lihat daftar drive-nya.
+Di hampir semua komputer Windows,
+coba lihat daftar drive-nya.
 Tidak ada drive A.
 Tidak ada drive B.
 Daftarnya langsung mulai dari C.
@@ -31,11 +31,11 @@ Lalu, pada 1983, muncullah IBM PC XT,
 dengan hard disk sepuluh megabyte di dalamnya.
 
 <!-- S05a -->
-Dan ada satu detail yang sering terlewat.
+Dan ada satu detail yang terlewat oleh kebanyakan orang.
 XT versi dasar hanya punya satu drive disket.
 Tapi DOS berpura-pura ada dua.
 A dan B menunjuk ke drive yang sama persis,
-dan untuk menyalin antara dua disket,
+dan untuk menyalin dari satu disket ke disket lain,
 DOS cukup memintamu menukar disketnya.
 
 <!-- S05b -->
@@ -49,8 +49,8 @@ Dan untuk tahun 1983, penjelasannya sempurna.
 <!-- S07 -->
 Yang tidak dijelaskannya
 adalah kenapa laptop yang dibeli tahun ini,
-yang tidak pernah melihat disket
-dan tidak akan pernah,
+yang belum pernah melihat disket
+dan tidak akan pernah melihatnya,
 masih mulai dari C.
 
 <!-- S08 -->
@@ -68,7 +68,7 @@ sebenarnya tidak terlalu percaya pada huruf itu.
 <!-- S10 -->
 Untuk tahu dari mana huruf-huruf itu berasal,
 kita harus mundur
-ke sebelum IBM PC, ke tahun 1974.
+ke tahun 1974, sebelum ada IBM PC.
 
 <!-- S11 -->
 Tahun itu, seorang programmer
@@ -82,7 +82,7 @@ Ia menamainya CP/M.
 CP/M menamai drive disknya dengan huruf.
 Drive pertama A, yang kedua B,
 dan seterusnya.
-Ketik A:, dan kamu sedang bekerja
+Begitu mengetik A:, kamu bekerja
 di drive pertama.
 
 <!-- S13 -->
@@ -132,7 +132,7 @@ pada 1969,
 sama sekali tidak punya huruf drive.
 
 <!-- S20 -->
-Semuanya bergantung pada satu pohon,
+Semuanya tersusun dalam satu pohon,
 yang berawal dari satu akar.
 Disk kedua tidak diberi nama baru.
 Disk itu cukup dipasang
@@ -186,8 +186,8 @@ yang ditulis sesudahnya.
 
 <!-- S27 -->
 Sepanjang 1980-an dan 1990-an,
-tak terhitung program, installer,
-dan skrip ditulis
+tak terhitung banyaknya program, installer,
+dan skrip yang ditulis
 oleh orang-orang yang tahu
 bahwa hard disk adalah C.
 Jadi mereka menulis C: langsung ke dalam kode.
@@ -199,8 +199,8 @@ Cari file ini
 di folder Windows di C.
 
 <!-- S29 -->
-Windows sebenarnya punya cara
-untuk menanyakan di mana sistem berada.
+Windows sebenarnya menyediakan cara
+bagi program untuk menanyakan letak sistem.
 Di Windows NT, pengaturan
 bernama SystemDrive
 sudah ada sejak awal 1990-an.
@@ -213,9 +213,9 @@ Dan bagi hampir semua orang, memang C.
 
 <!-- S31 -->
 Begitulah kebiasaan menjadi ketergantungan.
-Setiap program yang menganggap pasti C
+Setiap program yang mengandalkan C
 menambah sedikit ongkos
-kalau drive sistem ternyata bukan C.
+untuk drive sistem selain C.
 
 <!-- S32 -->
 Dan kalau bukan C, banyak hal jadi kacau.
@@ -288,7 +288,7 @@ dan menunjuk ke perangkat itu.
 
 <!-- S42 -->
 Gunanya supaya program
-yang mengharapkan path gaya DOS
+yang mengandalkan path gaya DOS
 tetap menemukan apa yang dicarinya.
 Hurufnya bukan disk itu sendiri.
 Itu cuma label yang ditempel di luar.
@@ -321,7 +321,7 @@ di folder tersebut,
 dan ia melihat awal path-nya.
 Ia melihat C.
 Jadi ia melaporkan ruang kosong di C,
-bukan di disk yang sebenarnya ia tulisi.
+bukan di disk tempat ia sebenarnya menulis.
 
 <!-- S47 -->
 Jadi kenapa hard disk-mu masih bernama C?
@@ -335,15 +335,15 @@ software ditulis oleh orang-orang
 yang menganggapnya akan tetap begitu.
 Menepati janji itu
 nyaris tidak memakan biaya bagi Microsoft.
-Kalau dilanggar, semua orang ikut kena getahnya.
+Kalau dilanggar, semua orang ikut menanggung biayanya.
 
 <!-- S49 -->
-Begitulah barang lama bertahan
+Begitulah hal-hal lama bertahan
 di dunia komputer.
 Bukan karena tak ada yang bisa membuat
 sesuatu yang lebih baik,
 tapi karena begitu banyak yang dibangun di atasnya
-sampai barang lama itu diam-diam menjadi
+sampai hal-hal lama itu diam-diam menjadi
 bagian dari fondasinya.
 
 <!-- S50 -->

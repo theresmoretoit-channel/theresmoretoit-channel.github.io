@@ -28,7 +28,7 @@ probabilmente non saranno persone.
 <!-- S06 -->
 Saranno macchine.
 E dovranno fare una cosa
-che nessuna sonda ha mai fatto:
+che nessun veicolo spaziale ha mai fatto:
 portare avanti un'intera missione scientifica
 senza nessuno a cui chiedere.
 
@@ -52,7 +52,7 @@ si trova nello spazio interstellare.
 
 <!-- S10 -->
 A novembre 2026
-ha superato un giorno luce di distanza dalla Terra.
+ha superato la distanza di un giorno luce dalla Terra.
 Alfa Centauri è
 circa 1600 volte più lontana.
 
@@ -138,9 +138,9 @@ A volte non c'è nemmeno bisogno
 di andarci.
 
 <!-- S25 -->
-Quasi tutto quello che sappiamo sui pianeti
+La maggior parte di quello che sappiamo sui pianeti
 attorno ad altre stelle
-viene dall'osservare la loro luce.
+viene dall'osservare la luce delle loro stelle.
 
 <!-- S26 -->
 Quando un pianeta passa davanti alla sua stella,
@@ -183,10 +183,10 @@ Quindi immagina una sonda
 che arriva a una stella lontana.
 Trova diversi pianeti.
 Uno ha un'atmosfera
-che potrebbe ospitare la vita.
+che potrebbe permettere la vita.
 
 <!-- S33 -->
-Cosa dovrebbe guardare per primo?
+Cosa dovrebbe osservare prima di tutto?
 
 <!-- S34 -->
 La maggior parte delle sonde dipende ancora
@@ -218,10 +218,10 @@ Cosa misurare dopo.
 Cosa evitare.
 
 <!-- S39 -->
-Una versione in piccolo la facciamo già.
+In piccolo, lo facciamo già.
 Marte può trovarsi fino a
 22 minuti luce di distanza,
-quindi nessuno può guidare un rover in diretta.
+quindi nessuno può guidare un rover in tempo reale.
 
 <!-- S40 -->
 Perseverance pianifica da solo
@@ -234,7 +234,7 @@ E Curiosity può scegliere
 alcuni dei propri obiettivi.
 Il suo software sceglie una roccia
 e la colpisce con un laser,
-senza aspettare la Terra.
+senza aspettare ordini dalla Terra.
 
 <!-- S42 -->
 Una sonda interstellare
@@ -287,7 +287,7 @@ La Voyager mostra quanto sia difficile.
 Funziona con il calore
 del plutonio che decade,
 e ogni anno ha
-un po' meno energia.
+un po' meno potenza.
 
 <!-- S50 -->
 Per tenerla in funzione,
@@ -307,8 +307,8 @@ e passano ai sistemi di riserva
 quando qualcosa si guasta.
 
 <!-- S53 -->
-Ma riparare danni meccanici
-o elettronici veri, da sola,
+Ma se una sonda riparasse da sola
+veri danni meccanici o elettronici,
 sarebbe un passo molto più grande.
 
 <!-- S54 -->
@@ -364,12 +364,12 @@ che solo gli esseri umani possono avere?
 Nel 1960 l'astronomo Ronald Bracewell
 ipotizzò che le civiltà avanzate
 forse non avrebbero trasmesso segnali dai loro mondi d'origine.
-Avrebbero potuto invece mandare sonde
+Potrebbero invece mandare sonde
 verso altre stelle.
 
 <!-- S65 -->
 Vengono spesso chiamate sonde di Bracewell.
-Non ne è mai stato trovato un esempio confermato.
+Finora non ne è mai stata confermata nessuna.
 È un'idea, non un'osservazione.
 
 <!-- S66 -->

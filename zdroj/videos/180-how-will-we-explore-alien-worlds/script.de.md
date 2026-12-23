@@ -28,13 +28,13 @@ wahrscheinlich keine Menschen sein werden.
 <!-- S06 -->
 Es werden Maschinen sein.
 Und sie werden etwas schaffen müssen,
-was noch keine Raumsonde geschafft hat:
+was noch kein Raumfahrzeug geschafft hat:
 eine komplette wissenschaftliche Mission durchführen,
 ohne jemanden fragen zu können.
 
 <!-- S07 -->
 Fangen wir mit der Entfernung an.
-Das nächste Sternsystem zur Sonne
+Das der Sonne nächstgelegene Sternsystem
 ist Alpha Centauri,
 etwas mehr als vier Lichtjahre entfernt.
 
@@ -52,7 +52,7 @@ ist sie im interstellaren Raum.
 
 <!-- S10 -->
 Im November 2026
-war sie einen Lichttag von der Erde entfernt.
+war sie erstmals über einen Lichttag von der Erde entfernt.
 Alpha Centauri ist
 etwa 1600-mal weiter weg.
 
@@ -92,13 +92,13 @@ Warum überhaupt Menschen schicken?
 <!-- S17 -->
 Roboter-Raumsonden brauchen keine Luft,
 keine Nahrung und keine angenehmen Temperaturen.
-Sie überstehen Orte, die einen Menschen
+Sie überleben an Orten, die einen Menschen
 fast sofort töten würden.
 
 <!-- S18 -->
 Sie können auch viel kleiner sein:
 eine Maschine, gebaut für einen einzigen Zweck,
-wissenschaftliche Daten zu sammeln.
+das Sammeln wissenschaftlicher Daten.
 
 <!-- S19 -->
 Wie klein?
@@ -108,7 +108,7 @@ die etwa ein Gramm wiegen.
 
 <!-- S20 -->
 Riesige Laser auf der Erde
-würden sie auf dünnen Segeln
+würden sie mithilfe dünner Segel
 auf ein Fünftel der Lichtgeschwindigkeit beschleunigen.
 Sie könnten Alpha Centauri
 in etwas mehr als 20 Jahren erreichen.
@@ -126,7 +126,7 @@ das Starshot nicht bietet:
 eine Möglichkeit abzubremsen.
 
 <!-- S23 -->
-Näher an der Heimat
+In unserer kosmischen Nachbarschaft
 übernehmen Maschinen schon das Erkunden.
 Rover fahren über den Mars.
 Orbiter umkreisen ferne Planeten.
@@ -140,7 +140,7 @@ gar nicht hinfliegen.
 <!-- S25 -->
 Das meiste, was wir über Planeten
 bei anderen Sternen wissen,
-stammt aus der Beobachtung ihres Lichts.
+stammt aus der Beobachtung des Lichts ihrer Sterne.
 
 <!-- S26 -->
 Wenn ein Planet vor seinem Stern vorbeizieht,
@@ -172,7 +172,7 @@ nach möglichen Anzeichen von Leben absuchen.
 <!-- S30 -->
 Aber selbst das beste Teleskop hat Grenzen.
 Es kann uns viel über einen Planeten verraten.
-Seine Oberfläche aus der Nähe zeigt es uns nicht.
+Seine Oberfläche kann es uns nicht aus der Nähe zeigen.
 
 <!-- S31 -->
 Dafür
@@ -218,10 +218,10 @@ Was sie als Nächstes misst.
 Was sie meiden sollte.
 
 <!-- S39 -->
-Eine kleine Version davon machen wir schon.
+Im Kleinen machen wir das schon.
 Der Mars kann bis zu
 22 Lichtminuten entfernt sein,
-deshalb kann niemand einen Rover live steuern.
+deshalb kann niemand einen Rover in Echtzeit steuern.
 
 <!-- S40 -->
 Perseverance plant Teile
@@ -233,7 +233,7 @@ die er mit eigenen Augen sieht.
 Und Curiosity kann sich
 einige seiner Ziele selbst aussuchen.
 Seine Software wählt einen Stein aus
-und feuert einen Laser darauf ab,
+und feuert einen Laserpuls darauf ab,
 ohne auf die Erde zu warten.
 
 <!-- S42 -->
@@ -241,8 +241,8 @@ Eine interstellare Sonde
 bräuchte viel mehr als das.
 
 <!-- S42b -->
-Steuern müsste sie
-eine künstliche Intelligenz,
+Gesteuert werden müsste sie
+von einer künstlichen Intelligenz,
 wahrscheinlich weit fortschrittlicher
 als alles, was wir heute haben,
 und fähig, eigene Entscheidungen zu treffen.
@@ -284,10 +284,10 @@ die extrem lange hält.
 
 <!-- S49 -->
 Voyager zeigt, wie schwer das ist.
-Sie läuft mit Wärme
+Ihren Strom liefert die Wärme
 aus zerfallendem Plutonium,
 und jedes Jahr hat sie
-ein bisschen weniger Energie.
+ein bisschen weniger Leistung.
 
 <!-- S50 -->
 Damit sie weiterläuft,
@@ -307,8 +307,8 @@ und schalten auf Reservesysteme um,
 wenn etwas ausfällt.
 
 <!-- S53 -->
-Aber echte mechanische
-oder elektronische Schäden allein zu reparieren,
+Aber dass eine Sonde echte mechanische
+oder elektronische Schäden selbst repariert,
 wäre ein viel größerer Schritt.
 
 <!-- S54 -->
@@ -361,15 +361,15 @@ Warum sollte das eine Idee sein,
 auf die nur Menschen kommen können?
 
 <!-- S64 -->
-1960 schlug der Astronom Ronald Bracewell vor,
-dass fortgeschrittene Zivilisationen
-vielleicht nicht von ihren Heimatwelten aus rufen.
+1960 äußerte der Astronom Ronald Bracewell
+die Vermutung, dass fortgeschrittene Zivilisationen
+vielleicht keine Signale von ihren Heimatwelten senden.
 Sie könnten stattdessen Sonden
 zu anderen Sternen schicken.
 
 <!-- S65 -->
 Man nennt sie oft Bracewell-Sonden.
-Ein bestätigtes Exemplar wurde nie gefunden.
+Bisher wurde keine einzige sicher nachgewiesen.
 Es ist eine Idee, keine Beobachtung.
 
 <!-- S66 -->

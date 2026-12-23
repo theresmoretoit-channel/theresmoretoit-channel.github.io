@@ -22,14 +22,14 @@ rồi bay đến đó xem.
 <!-- S05 -->
 Ngay cả ngôi sao gần nhất cũng xa đến mức
 những nhà thám hiểm đầu tiên
-của một thế giới như thế
+đến một thế giới như thế
 có lẽ sẽ không phải là con người.
 
 <!-- S06 -->
 Mà sẽ là máy móc.
 Và chúng sẽ phải làm một điều
 chưa tàu vũ trụ nào từng làm:
-vận hành trọn vẹn một sứ mệnh khoa học
+thực hiện trọn vẹn một sứ mệnh khoa học
 mà không có ai để hỏi.
 
 <!-- S07 -->
@@ -73,7 +73,7 @@ nghiên cứu hệ sao đó,
 rồi gửi kết quả về nhà.
 
 <!-- S14 -->
-Với một phi hành đoàn là con người,
+Còn với tàu có người lái,
 danh sách vấn đề
 trở nên gần như phi lý.
 
@@ -93,12 +93,12 @@ Tại sao lại phải gửi con người đi?
 Tàu vũ trụ robot không cần không khí,
 thức ăn hay nhiệt độ dễ chịu.
 Chúng sống sót ở những nơi
-có thể giết chết con người gần như ngay lập tức.
+mà con người sẽ chết gần như ngay lập tức.
 
 <!-- S18 -->
 Chúng cũng có thể nhỏ hơn nhiều:
-một cỗ máy được chế tạo cho một mục đích duy nhất,
-là thu thập dữ liệu khoa học.
+những cỗ máy được chế tạo chỉ để
+thu thập dữ liệu khoa học.
 
 <!-- S19 -->
 Nhỏ đến mức nào?
@@ -107,9 +107,9 @@ Breakthrough Starshot đã đề xuất những tàu thăm dò
 nặng khoảng một gam.
 
 <!-- S20 -->
-Những tia laser khổng lồ trên Trái Đất
-sẽ đẩy chúng bằng những cánh buồm mỏng
-tới một phần năm tốc độ ánh sáng.
+Những hệ thống laser khổng lồ trên Trái Đất
+sẽ chiếu vào những cánh buồm mỏng của chúng,
+đẩy chúng tới một phần năm tốc độ ánh sáng.
 Chúng có thể tới Alpha Centauri
 chỉ sau hơn 20 năm một chút.
 
@@ -140,7 +140,7 @@ không cần phải đến đó.
 <!-- S25 -->
 Phần lớn những gì ta biết về các hành tinh
 quanh những ngôi sao khác
-đến từ việc quan sát ánh sáng của chúng.
+đến từ việc quan sát ánh sáng của các ngôi sao ấy.
 
 <!-- S26 -->
 Khi một hành tinh đi ngang trước ngôi sao của nó,
@@ -218,14 +218,14 @@ Tiếp theo nên đo gì.
 Cần tránh điều gì.
 
 <!-- S39 -->
-Ta đã làm một phiên bản nhỏ của việc này.
+Ta đã làm điều này ở quy mô nhỏ rồi.
 Sao Hỏa có thể cách ta tới
 22 phút ánh sáng,
-nên không ai lái xe tự hành trực tiếp được.
+nên không ai lái xe tự hành theo thời gian thực được.
 
 <!-- S40 -->
-Perseverance tự lên kế hoạch cho một phần
-những chặng di chuyển của mình,
+Perseverance tự lên kế hoạch
+cho một số chặng đường của mình,
 chọn đường đi giữa những tảng đá
 mà nó tự nhìn thấy.
 
@@ -241,8 +241,8 @@ Một tàu thăm dò liên sao
 sẽ cần nhiều hơn thế rất nhiều.
 
 <!-- S42b -->
-Nó sẽ phải hoạt động
-nhờ trí tuệ nhân tạo,
+Nó sẽ phải được điều khiển
+bởi trí tuệ nhân tạo,
 có lẽ tiên tiến hơn rất nhiều
 so với bất cứ thứ gì ta có hiện nay,
 và có khả năng tự đưa ra quyết định.
@@ -286,8 +286,8 @@ bền bỉ trong thời gian cực kỳ dài.
 Voyager cho thấy điều đó khó đến mức nào.
 Nó chạy bằng nhiệt
 từ plutonium đang phân rã,
-và mỗi năm nó lại có
-ít năng lượng hơn một chút.
+và mỗi năm công suất của nó
+lại giảm đi một chút.
 
 <!-- S50 -->
 Để giữ cho nó tiếp tục hoạt động,
@@ -307,9 +307,9 @@ và chuyển sang hệ thống dự phòng
 khi có gì đó hỏng.
 
 <!-- S53 -->
-Nhưng tự mình sửa những hư hỏng thực sự
-về cơ khí hay điện tử,
-sẽ là một bước tiến lớn hơn nhiều.
+Nhưng để tàu thăm dò tự sửa những hư hỏng thực sự
+về cơ khí hay điện tử
+thì sẽ là một bước tiến lớn hơn nhiều.
 
 <!-- S54 -->
 Và còn một ý tưởng táo bạo hơn.
@@ -343,14 +343,14 @@ và mọi dấu hiệu của công nghệ.
 Nó có thể ở lại đó hàng chục năm.
 
 <!-- S60 -->
-Nó báo cáo về nhà,
-hoặc về một trạm chuyển tiếp nào đó dọc đường.
+Nó gửi kết quả về nhà,
+hoặc tới một trạm chuyển tiếp nào đó dọc đường.
 Nhưng nền văn minh ấy
 không đi cùng nó.
 
 <!-- S61 -->
-Thậm chí nền văn minh đó không cần còn tồn tại
-khi sứ mệnh kết thúc.
+Thậm chí nền văn minh đó không nhất thiết
+phải còn tồn tại khi sứ mệnh kết thúc.
 
 <!-- S62 -->
 Chính cỗ máy là nhà thám hiểm.
@@ -362,15 +362,15 @@ mà chỉ con người mới nghĩ ra?
 
 <!-- S64 -->
 Năm 1960, nhà thiên văn học Ronald Bracewell
-cho rằng các nền văn minh tiên tiến
-có thể sẽ không lên tiếng gọi từ thế giới quê nhà của họ.
+đưa ra giả thuyết rằng các nền văn minh tiên tiến
+có thể sẽ không phát tín hiệu từ hành tinh quê nhà của họ.
 Thay vào đó, họ có thể gửi tàu thăm dò
 đến những ngôi sao khác.
 
 <!-- S65 -->
 Chúng thường được gọi là tàu thăm dò Bracewell.
-Chưa từng tìm thấy ví dụ nào được xác nhận.
-Đây là một ý tưởng, không phải một quan sát.
+Chưa từng có trường hợp nào được xác nhận.
+Đây là một ý tưởng, chứ không phải điều đã quan sát được.
 
 <!-- S66 -->
 Và điều đó dẫn tới một suy nghĩ đơn giản.
@@ -383,7 +383,7 @@ cùng một kết luận từ rất lâu trước chúng ta.
 <!-- S67 -->
 Vậy đây là một câu hỏi cho bạn.
 Nếu một tàu thăm dò phải tự đưa ra quyết định,
-cách xa nhiều năm với bất kỳ ai
-có thể sửa sai cho nó,
+ở xa đến mức tín hiệu phải đi nhiều năm
+mới tới được người có thể sửa sai cho nó,
 bạn sẽ để nó tự quyết định điều gì?
 Hãy cho mình biết trong phần bình luận nhé.

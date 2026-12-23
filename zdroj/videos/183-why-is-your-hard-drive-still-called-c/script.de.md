@@ -44,7 +44,7 @@ C.
 
 <!-- S06 -->
 Das ist die Geschichte, die die meisten kennen.
-Und sie erklärt 1983 perfekt.
+Und die Lage von 1983 erklärt sie perfekt.
 
 <!-- S07 -->
 Was sie nicht erklärt,
@@ -90,7 +90,7 @@ Ende der 1970er-Jahre
 war CP/M das Standardsystem
 für Mikrocomputer in Firmen,
 und dafür entstand
-eine große Programmbibliothek.
+eine Fülle von Programmen.
 
 <!-- S14 -->
 1980 brauchte Tim Paterson
@@ -100,7 +100,7 @@ CP/M für diesen Chip verspätete sich.
 
 <!-- S15 -->
 Also schrieb er sein eigenes
-und machte es absichtlich CP/M-ähnlich,
+und sorgte bewusst dafür, dass es wie CP/M funktionierte,
 damit sich CP/M-Programme
 mit wenig Aufwand portieren ließen.
 
@@ -132,7 +132,7 @@ im Jahr 1969,
 hatte überhaupt keine Laufwerksbuchstaben.
 
 <!-- S20 -->
-Alles hing an einem einzigen Baum
+Alles lag in einem einzigen Baum
 mit einer einzigen Wurzel.
 Eine zweite Platte bekam keinen neuen Namen.
 Sie wurde einfach
@@ -199,8 +199,8 @@ Such diese Datei
 im Windows-Ordner auf C.
 
 <!-- S29 -->
-Windows hat tatsächlich eine Möglichkeit,
-zu fragen, wo das System liegt.
+Windows bietet tatsächlich eine Möglichkeit,
+abzufragen, wo das System liegt.
 In Windows NT gibt es eine Einstellung
 namens SystemDrive,
 und zwar seit Anfang der 1990er.
@@ -220,9 +220,9 @@ dem Systemlaufwerk einen anderen Buchstaben als C zu geben.
 <!-- S32 -->
 Und wenn es nicht C war, ging etwas kaputt.
 Zu Zeiten von Windows XP
-landeten Leute, die Windows
+landete Windows bei Leuten, die es
 auf einer zweiten Partition installierten,
-oft bei D oder E.
+oft auf D oder E.
 
 <!-- S33 -->
 Windows selbst kam damit klar.
@@ -311,7 +311,7 @@ einfach nicht reichten.
 
 <!-- S45 -->
 Es funktioniert.
-Aber so richtig passt es nie dazu.
+Aber so richtig ins System passt es nie.
 Manche Software geht immer noch davon aus,
 dass jedes Laufwerk einen Buchstaben hat.
 
@@ -350,9 +350,9 @@ Teil des Fundaments wurde.
 Diskettenlaufwerke sind längst verschwunden.
 Aber ihre Plätze, A und B,
 werden immer noch freigehalten,
-wie Stühle, reserviert für Gäste,
-die schon vor einer Generation
-aufgehört haben zu kommen.
+wie reservierte Stühle für Gäste,
+die schon seit einer Generation
+nicht mehr kommen.
 
 <!-- S51 -->
 Also, hier ist eine Frage an dich.

@@ -21,17 +21,17 @@ přes dvacet metrů pod zemí ve Wyomingu,
 v řídicím středisku odpalu raket.
 
 <!-- S04 -->
-Jedné z důstojnic ve službě
-bylo dvacet tři let.
+Ve službě byla i důstojnice,
+které bylo dvacet tři let.
 „Nikdy jsem nic takového neviděla,“
 řekla,
-„dokud jsem nesjela dolů k raketám.“
+„dokud jsem se nedostala dolů k raketám.“
 
 <!-- S05 -->
 O dva roky později
 vládní zpráva
-odhadla stáří systému
-na padesát tři let.
+uvedla, že systému je
+padesát tři let.
 Běžel na počítači IBM
 ze sedmdesátých let
 a byl naprogramovaný v assembleru.
@@ -52,20 +52,20 @@ Zmizely v červnu 2019.
 Proč tedy nejmocnější armáda
 na světě
 uchovávala své nejzávažnější zprávy
-na druhu disku z roku 1971?
+na typu disket z roku 1971?
 
 <!-- S10 -->
 Když se novináři v roce 2016 zeptali,
 mluvčí Pentagonu
 odpověděla krátce.
-„Systém se dál používá, protože,
-zkrátka, pořád funguje.“
+„Systém se dál používá, protože
+zkrátka pořád funguje.“
 
 <!-- S11 -->
 Zní to jako výmluva.
 
 <!-- S12 -->
-Ale je v tom většina odpovědi.
+Ale z velké části to odpověď je.
 Protože u tohohle systému
 „funguje“ znamená dvě opačné věci
 zároveň.
@@ -87,14 +87,14 @@ Vládní zpráva
 popsala jeho hlavní funkci
 jako odesílání a příjem
 nouzových akčních zpráv
-jaderným silám.
+pro jaderné síly.
 
 <!-- S16 -->
 Nouzová akční zpráva
 je způsob, jak se rozkaz shora
 dostane k posádkám v terénu.
-Včetně, v nejhorším případě,
-rozkazu k odpalu.
+V nejhorším případě
+i rozkaz k odpalu.
 
 <!-- S17 -->
 A ten systém nikdy nebyl jedinou cestou,
@@ -144,8 +144,8 @@ shrnuje cíl jedinou větou.
 na určeném cíli,
 když to schválí prezident,
 a nikdy nevybuchnout
-v jakémkoli jiném prostředí
-ani z jakéhokoli jiného důvodu.“
+v žádném jiném prostředí
+ani z žádného jiného důvodu.“
 
 <!-- S25 -->
 Vždy.
@@ -155,7 +155,7 @@ tomu říkal
 dilema „vždy a nikdy“.
 
 <!-- S26 -->
-Každý zámek, který brání tomu,
+Každá pojistka, která brání tomu,
 aby se to stalo omylem,
 je další věc, která může selhat
 v den, kdy se to stát musí.
@@ -165,8 +165,8 @@ Většina systémů se posuzuje
 podle jednoho druhu selhání:
 že nefungují.
 Tenhle podle dvou.
-Nefunguje na rozkaz
-a funguje bez rozkazu.
+Nezafunguje na rozkaz
+a zafunguje bez rozkazu.
 
 <!-- S28 -->
 A teď ta zvláštní část.
@@ -183,14 +183,14 @@ Hlavně podle jeho historie.
 Desítky let doručených zpráv,
 úspěšně zvládnutých cvičení,
 a ani jeden odpal,
-který se stát neměl.
+ke kterému nemělo dojít.
 
 <!-- S30 -->
 Systém, který to zvládá
 padesát let,
 má něco, co si zbrusu nový systém
 nekoupí.
-Prověřenou minulost.
+Prověřenou spolehlivost.
 
 <!-- S31 -->
 A to je ten skutečný důvod,
@@ -209,7 +209,7 @@ s padesáti jadernými raketami.
 Skoro hodinu
 je nemohly sledovat.
 Byla to devítina
-celé flotily Minuteman.
+celého arzenálu raket Minuteman.
 
 <!-- S34 -->
 Příčinou
@@ -217,14 +217,14 @@ byla podle vyšetřování
 jediná náhradní obvodová karta.
 Byla zasunutá do slotu,
 ale ne úplně.
-Chyběla jí osmina palce.
+Do konce chyběla osmina palce.
 
 <!-- S35 -->
 Asi tři milimetry.
 
 <!-- S36 -->
 A už se to jednou stalo.
-Stejná porucha
+Porucha stejného druhu
 se objevila v roce 1998.
 
 <!-- S37 -->
@@ -241,13 +241,13 @@ odpálené na Spojené státy.
 Pak další.
 
 <!-- S39 -->
-Posádky bombardérů dostaly rozkaz jít k letadlům
-a nastartovat motory.
+Posádky bombardérů byly vyslány k letadlům
+a nastartovaly motory.
 
 <!-- S40 -->
 Příčinou byl jeden vadný čip
 v komunikačním zařízení.
-Tam, kde měla zpráva říkat
+Tam, kde mělo ve zprávě stát
 nula raket,
 nahradil některé nuly
 dvojkami.
@@ -310,8 +310,8 @@ Nemůžete hacknout něco,
 co nemá IP adresu.“
 
 <!-- S50 -->
-Systém odříznutý od internetu
-má mnohem méně cest dovnitř
+Do systému odříznutého od internetu
+vede mnohem méně cest
 zvenčí.
 
 <!-- S51 -->
@@ -343,9 +343,9 @@ až na úroveň jednotlivých součástek.
 a mikroskopy na drobné opravy součástek.“
 
 <!-- S56 -->
-A lidi, kteří to umějí,
-se dlouho zaučují.
-Mladí letci přicházejí,
+A vyškolit lidi, kteří to umějí,
+trvá dlouho.
+Mladí vojáci letectva přicházejí,
 aniž by kdy viděli
 něco podobného.
 
@@ -375,7 +375,7 @@ je to práce na jedno odpoledne.
 
 <!-- S61 -->
 Tady to trvalo do června 2019.
-Zhruba o rok a půl déle.
+Zhruba rok a půl po plánovaném termínu.
 
 <!-- S62 -->
 Nikdo veřejně nevysvětlil proč.
@@ -388,7 +388,7 @@ A hlavní změnou bylo úložiště.
 „Vysoce zabezpečené
 polovodičové digitální úložiště“.
 Hardware kolem něj
-zůstal desítky let starý.
+zůstal stejný, desítky let starý.
 
 <!-- S64 -->
 Software kupodivu ne.
@@ -424,7 +424,7 @@ Sila, odpalová střediska
 a všechno, co je propojuje.
 
 <!-- S69 -->
-Nejtěžší na výměnu
+To nejtěžší, co je potřeba nahradit,
 není ta část, kterou vidíte.
 Je to jistota, že bude fungovat.
 
@@ -436,8 +436,8 @@ používal diskety až do roku 2019?
 Protože v systému,
 který musí vždycky fungovat
 a nikdy nesmí fungovat omylem,
-je staré a prověřené
-bezpečnostní prvek.
+je „staré a prověřené“
+samo o sobě bezpečnostní prvek.
 
 <!-- S72 -->
 Až do dne,
@@ -447,7 +447,7 @@ udržet ho v chodu.
 <!-- S73 -->
 Takže mám pro vás otázku.
 Kdyby systém musel fungovat
-přesně na rozkaz
+přesně ve chvíli, kdy dostane rozkaz,
 a nikdy omylem,
 věřili byste spíš takovému,
 kterému je padesát let,

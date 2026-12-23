@@ -30,7 +30,7 @@ hän sanoi,
 <!-- S05 -->
 Kaksi vuotta myöhemmin
 hallituksen raportti
-arvioi järjestelmän iäksi
+ilmoitti järjestelmän iäksi
 viisikymmentäkolme vuotta.
 Se toimi IBM:n tietokoneella
 1970-luvulta,
@@ -51,8 +51,8 @@ Niistä luovuttiin kesäkuussa 2019.
 <!-- S09 -->
 Miksi siis voimakkain armeija
 koko maapallolla
-säilytti kriittisimmät viestinsä
-levytyypillä vuodelta 1971?
+säilytti tärkeimmät viestinsä
+levykkeillä, joiden malli on vuodelta 1971?
 
 <!-- S10 -->
 Kun toimittajat kysyivät vuonna 2016,
@@ -71,7 +71,7 @@ Sillä tässä järjestelmässä
 samaan aikaan.
 
 <!-- S13 -->
-Ymmärtääksemme miksi
+Jotta ymmärtäisimme syyn,
 meidän pitää ensin selvittää,
 mitä ne levykkeet eivät tehneet.
 
@@ -81,26 +81,26 @@ että ydinohjuksia
 laukaistiin levykkeeltä.
 
 <!-- S15 -->
-Niitä ei laukaistu.
-Järjestelmä hoiti viestejä.
+Levykkeeltä niitä ei laukaistu.
+Järjestelmän tehtävä oli välittää viestejä.
 Hallituksen raportti
 kuvasi sen päätehtäväksi
 lähettää ja vastaanottaa
-hätätoimintaviestejä
-ydinasejoukoille.
+ydinasejoukoille tarkoitettuja
+hätätoimintaviestejä.
 
 <!-- S16 -->
 Hätätoimintaviesti
 on tapa, jolla ylimmän johdon käsky
 tavoittaa miehistöt kentällä.
-Myös, pahimmassa tapauksessa,
-laukaisukäsky.
+Pahimmassa tapauksessa
+myös laukaisukäsky.
 
 <!-- S17 -->
 Eikä se järjestelmä ollut koskaan ainoa reitti,
 jota pitkin käsky saattoi tulla laukaisukeskukseen.
-Ilmavoimien käsikirja vuodelta 1995
-näille laukaisukeskuksille
+Näille laukaisukeskuksille laadittu
+ilmavoimien käsikirja vuodelta 1995
 luettelee kuusi eri tapaa,
 joilla tällaiset käskyt voivat tulla perille.
 
@@ -142,7 +142,7 @@ tiivistää tavoitteen yhteen lauseeseen.
 <!-- S24 -->
 ”Ydinaseen on aina räjähdettävä
 aiotussa kohteessa,
-kun presidentti on sen valtuuttanut,
+kun presidentti on antanut siihen luvan,
 eikä se saa koskaan räjähtää
 missään muussa ympäristössä
 eikä mistään muusta syystä.”
@@ -155,7 +155,7 @@ kutsui tätä
 aina–ei koskaan -dilemmaksi.
 
 <!-- S26 -->
-Jokainen lukko, joka estää sitä
+Jokainen varmistus, joka estää sitä
 tapahtumasta vahingossa,
 on taas yksi asia, joka voi pettää
 sinä päivänä, kun sen on tapahduttava.
@@ -165,11 +165,11 @@ Useimpia järjestelmiä arvioidaan
 yhdenlaisen vian perusteella:
 ne eivät toimi.
 Tätä arvioidaan kahden perusteella.
-Se ei toimi käskystä,
-ja se toimii ilman käskyä.
+Se voi jäädä toimimatta käskystä
+tai toimia ilman käskyä.
 
 <!-- S28 -->
-Ja tässä se outo osa.
+Ja nyt se outo juttu.
 Voit testata jokaisen osan.
 Voit järjestää harjoituksia.
 Voit simuloida vikoja.
@@ -214,7 +214,7 @@ koko Minuteman-ohjuskannasta.
 <!-- S34 -->
 Syy oli
 tutkinnan mukaan
-yksi ainoa vaihdettu piirikortti.
+yksi ainoa varaosana asennettu piirikortti.
 Se oli työnnetty paikkaansa,
 mutta ei kokonaan.
 Vajaaksi jäi kahdeksasosa tuumaa.
@@ -236,8 +236,8 @@ Vaan huoltovirhe.
 Kesäkuussa 1980
 varoitusnäyttö
 Strategic Air Commandissa
-näytti kaksi sukellusveneohjusta
-laukaistuina kohti Yhdysvaltoja.
+näytti, että kaksi sukellusveneohjusta
+oli laukaistu kohti Yhdysvaltoja.
 Sitten lisää.
 
 <!-- S39 -->
@@ -310,8 +310,8 @@ Ei voi hakkeroida sellaista,
 millä ei ole IP-osoitetta.”
 
 <!-- S50 -->
-Internetistä irrotetulla järjestelmällä
-on paljon vähemmän reittejä sisään
+Internetistä eristettyyn järjestelmään
+pääsee paljon harvempaa reittiä
 ulkopuolelta.
 
 <!-- S51 -->
@@ -386,22 +386,22 @@ on mentävä.
 <!-- S63 -->
 Ja suurin muutos koski tallennusta.
 ”Erittäin turvallinen
-puolijohteinen digitaalinen tallennusratkaisu”.
-Sitä ympäröivä laitteisto
-pysyi vuosikymmeniä vanhana.
+puolijohdepohjainen digitaalinen tallennusratkaisu”.
+Muu laitteisto sen ympärillä
+oli yhä vuosikymmeniä vanhaa.
 
 <!-- S64 -->
 Ohjelmisto taas ei, kummallista kyllä.
 Nuoret ilmavoimien ohjelmoijat
 päivittävät sitä jatkuvasti,
-myös näyttöjä,
-joita laukaisumiehistöt katsovat.
+myös näkymiä,
+joita laukaisumiehistöt näkevät.
 
 <!-- S65 -->
-Ja levykkeet olivat se pieni osa.
+Ja levykkeet olivat se pienempi osa.
 Jos levykeaseman vaihtaminen
 kesti näin kauan,
-kuvittele ohjusten korvaamista.
+kuvittele, millaista on vaihtaa ohjukset.
 
 <!-- S66 -->
 Minuteman III -ohjukset
@@ -419,14 +419,14 @@ miljardiin dollariin vuoden 2020 hinnoin.
 <!-- S68 -->
 Ja suurin osa lisäkustannuksista
 ei johtunut ohjuksesta.
-Vaan maassa olevasta osasta.
+Vaan maassa olevasta infrastruktuurista.
 Siiloista, laukaisukeskuksista
 ja kaikesta, mikä yhdistää ne.
 
 <!-- S69 -->
 Vaikeinta korvata
 ei ole se osa, jonka näet.
-Se on varmuus siitä, että se toimii.
+Se on varmuus siitä, että järjestelmä toimii.
 
 <!-- S70 -->
 Miksi siis Yhdysvaltain ydinasearsenaali
@@ -436,13 +436,13 @@ käytti levykkeitä vuoteen 2019 asti?
 Koska järjestelmässä,
 jonka on aina toimittava
 ja joka ei koskaan saa toimia vahingossa,
-vanha ja koeteltu
-on turvallisuusominaisuus.
+vanha ja koeteltu ratkaisu
+on itsessään turvallisuusominaisuus.
 
 <!-- S72 -->
 Aina siihen päivään asti,
 kun sen pitäminen käynnissä
-muuttuu suuremmaksi muutokseksi.
+onkin se suurempi muutos.
 
 <!-- S73 -->
 Joten tässä sinulle kysymys.

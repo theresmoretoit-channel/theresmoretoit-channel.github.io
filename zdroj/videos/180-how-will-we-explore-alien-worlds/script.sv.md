@@ -34,7 +34,7 @@ utan någon att fråga.
 
 <!-- S07 -->
 Vi börjar med avståndet.
-Det närmaste stjärnsystemet till solen
+Det stjärnsystem som ligger närmast solen
 är Alfa Centauri,
 drygt fyra ljusår bort.
 
@@ -52,7 +52,7 @@ befinner den sig i interstellär rymd.
 
 <!-- S10 -->
 I november 2026
-nådde den ett ljusdygns avstånd från jorden.
+passerade den ett ljusdygns avstånd från jorden.
 Alfa Centauri ligger
 ungefär 1 600 gånger längre bort.
 
@@ -108,7 +108,7 @@ som väger ungefär ett gram.
 
 <!-- S20 -->
 Enorma lasrar på jorden
-skulle driva dem på tunna segel
+skulle via tunna segel accelerera dem
 till en femtedel av ljusets hastighet.
 De skulle kunna nå Alfa Centauri
 på drygt 20 år.
@@ -116,7 +116,7 @@ på drygt 20 år.
 <!-- S21 -->
 Men en sådan sond skulle inte kunna stanna.
 Den skulle rusa genom systemet
-och bara ha ett kort ögonblick
+och bara ha ett kort ögonblick på sig
 att göra sina mätningar.
 
 <!-- S22 -->
@@ -140,7 +140,7 @@ inte åka dit alls.
 <!-- S25 -->
 Det mesta vi vet om planeter
 kring andra stjärnor
-kommer från att vi studerar deras ljus.
+kommer från att vi studerar stjärnornas ljus.
 
 <!-- S26 -->
 När en planet passerar framför sin stjärna
@@ -153,7 +153,7 @@ och hur långt dess år är.
 Och när stjärnljuset passerar
 genom planetens atmosfär
 absorberar olika molekyler
-olika färger av ljus.
+ljus av olika färger.
 
 <!-- S28 -->
 Vattenånga. Koldioxid. Metan.
@@ -183,7 +183,7 @@ Så tänk dig en sond
 som anländer till en avlägsen stjärna.
 Den hittar flera planeter.
 En har en atmosfär
-som skulle kunna bära liv.
+som skulle kunna göra liv möjligt.
 
 <!-- S33 -->
 Vad ska den titta på först?
@@ -218,7 +218,7 @@ Vad den ska mäta härnäst.
 Vad den ska undvika.
 
 <!-- S39 -->
-Vi gör redan en liten version av det här.
+Det här gör vi redan i mindre skala.
 Mars kan ligga upp till
 22 ljusminuter bort,
 så ingen kan styra en rover i realtid.
@@ -233,7 +233,7 @@ som den själv ser.
 Och Curiosity kan välja
 en del av sina mål själv.
 Dess mjukvara väljer ut en sten
-och skjuter en laser mot den,
+och skjuter på den med laser,
 utan att vänta på jorden.
 
 <!-- S42 -->
@@ -287,7 +287,7 @@ Voyager visar hur svårt det är.
 Den drivs av värme
 från sönderfallande plutonium,
 och varje år har den
-lite mindre energi.
+lite mindre effekt.
 
 <!-- S50 -->
 För att hålla den igång
@@ -307,9 +307,9 @@ och växlar till reservsystem
 när något går sönder.
 
 <!-- S53 -->
-Men att reparera verklig mekanisk
-eller elektronisk skada, helt ensam,
-vore ett mycket större steg.
+Men om sonden på egen hand skulle laga
+verkliga mekaniska eller elektroniska skador,
+vore det ett mycket större steg.
 
 <!-- S54 -->
 Och det finns en ännu mer radikal idé.
@@ -339,7 +339,7 @@ som kan hysa liv.
 <!-- S59 -->
 När den hittar en
 studerar den luften, ytan
-och alla tecken på teknik.
+och eventuella tecken på teknik.
 Den kanske stannar i decennier.
 
 <!-- S60 -->
@@ -363,7 +363,7 @@ som bara människor kunde komma på?
 <!-- S64 -->
 1960 föreslog astronomen Ronald Bracewell
 att avancerade civilisationer
-kanske inte ropar ut från sina hemvärldar.
+kanske inte sänder signaler från sina hemvärldar.
 De kanske skickar sonder
 till andra stjärnor i stället.
 
@@ -383,7 +383,7 @@ samma slutsats långt före oss.
 <!-- S67 -->
 Så här kommer en fråga till dig.
 Om en sond måste fatta egna beslut,
-flera år bort från någon
-som kunde rätta den,
+så långt bort att det skulle ta år innan någon
+kunde rätta till dess misstag,
 vad skulle du låta den bestämma själv?
 Skriv det i kommentarerna.

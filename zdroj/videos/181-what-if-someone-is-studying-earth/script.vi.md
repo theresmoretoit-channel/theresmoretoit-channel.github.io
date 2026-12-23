@@ -54,7 +54,7 @@ và sự sống đa dạng đến phi thường.
 
 <!-- S12 -->
 Nhưng còn có điều khác nữa.
-Một loài đã phát triển radio,
+Một loài đã phát triển kỹ thuật vô tuyến,
 công nghiệp, hàng không,
 công nghệ hạt nhân và tàu vũ trụ.
 
@@ -127,8 +127,8 @@ Nhưng ở đây chúng ta phải cẩn thận.
 <!-- S26 -->
 Việc một nơi có thể khiến
 một người quan sát giả định chú ý
-không có nghĩa là bất cứ thứ gì
-nhìn thấy gần đó cũng đang quan sát nó.
+không có nghĩa là thứ được nhìn thấy
+gần đó đang quan sát nơi ấy.
 
 <!-- S27 -->
 Dù vậy, điều này cho ta một cách hữu ích
@@ -145,7 +145,7 @@ không xác định, viết tắt là UAP.
 Báo cáo năm 2024 của văn phòng này cũng liệt kê
 18 vụ việc liên quan đến drone
 gần cơ sở hạ tầng hạt nhân của Mỹ,
-các địa điểm vũ khí và bãi phóng.
+các cơ sở vũ khí và bãi phóng.
 Báo cáo tiếp theo liệt kê 50 vụ.
 
 <!-- S30 -->
@@ -155,7 +155,7 @@ Và không vụ nào trong 50 vụ đó
 được báo cáo là UAP.
 
 <!-- S31 -->
-Vậy là thực sự có những vụ drone
+Vậy là thực sự có những vụ drone xuất hiện
 gần các địa điểm quan trọng.
 Nhưng điều đó không biến chúng thành tàu vũ trụ.
 
@@ -164,7 +164,7 @@ Và khi một thứ gì đó trên bầu trời
 gần một địa điểm nhạy cảm không được giải thích,
 đó có thể là drone của người chơi nghiệp dư, hoạt động do thám,
 hoặc một chiếc máy bay nhìn từ một góc lạ.
-Hoặc dữ liệu đơn giản là không
+Hoặc có thể dữ liệu đơn giản là không
 đủ tốt để biết được đó là gì.
 
 <!-- S33 -->
@@ -180,12 +180,12 @@ mà ta chưa hiểu hay không.
 
 <!-- S35 -->
 Để thấy những trường hợp này khó đến mức nào,
-hãy xem một trong những vụ chứng kiến được ghi chép kỹ nhất
+hãy xem một trong những vụ việc được ghi chép kỹ nhất
 gần một căn cứ quân sự.
 
 <!-- S36 -->
 Vào tháng 12 năm 1980,
-các quân nhân không quân Mỹ tại RAF Woodbridge,
+các quân nhân Không quân Mỹ tại căn cứ RAF Woodbridge,
 ở miền đông nước Anh,
 đã nhìn thấy những ánh sáng lạ
 trong rừng Rendlesham,
@@ -240,15 +240,15 @@ lại có những lời giải thích bình thường.
 Một người kiểm lâm địa phương, và sau đó là
 cây bút thiên văn Ian Ridpath,
 đã xác định một ánh sáng nhấp nháy
-là ngọn hải đăng Orford Ness,
+là đèn hải đăng Orford Ness,
 cách đó khoảng 8 km trên bờ biển.
-Trên cuộn băng của Halt, có một khoảng
+Trên cuộn băng của Halt, một khoảng thời gian
 khớp với chu kỳ chớp 5 giây của hải đăng.
 
 <!-- S45 -->
 Một sao băng cực sáng đã băng qua bầu trời
 vào đêm đầu tiên đó, vào khoảng thời gian
-của lần nhìn thấy đầu tiên.
+khi người ta lần đầu nhìn thấy ánh sáng lạ.
 Nó có thể giải thích những ánh sáng
 mà một số nhân chứng thấy đang hạ xuống.
 
@@ -269,7 +269,7 @@ là những vết thỏ đào.
 <!-- S48 -->
 Một số nhân chứng vẫn không đồng ý.
 Và một số câu chuyện của họ
-đã bị thổi phồng lên nhiều qua các thập kỷ.
+đã có thêm nhiều tình tiết qua các thập kỷ.
 
 <!-- S49 -->
 Nhưng điều này cho thấy vấn đề.
@@ -282,7 +282,7 @@ trong khi những chi tiết khác vẫn chưa chắc chắn.
 <!-- S50 -->
 Nếu một tàu thăm dò thực sự đang nghiên cứu chúng ta,
 một căn cứ như thế sẽ là
-nơi hiển nhiên để quan sát.
+một mục tiêu quan sát hiển nhiên.
 
 <!-- S51 -->
 Nhưng đó chính là cái bẫy.
@@ -291,7 +291,7 @@ một lời giải thích phi thường
 có vẻ khả dĩ hơn so với thực tế.
 
 <!-- S52 -->
-Giờ hãy giả sử, hoàn toàn mang tính giả thuyết,
+Giờ hãy giả sử, thuần túy là giả thuyết,
 rằng một số vật thể không xác định
 thực sự là tàu thăm dò của người ngoài hành tinh.
 Chúng sẽ cần phải làm được những gì?
@@ -323,8 +323,8 @@ khó phân biệt
 với những thứ ta đã biết.
 
 <!-- S57 -->
-Thật dễ bị cuốn đi xa hơn nữa,
-đến phản trọng lực
+Thật dễ bị cuốn vào những suy đoán xa hơn,
+như phản trọng lực
 hay những chiều không gian phụ ẩn giấu.
 
 <!-- S58 -->
@@ -335,7 +335,7 @@ bất cứ thứ gì nhìn thấy trên bầu trời của ta.
 
 <!-- S59 -->
 Vật lý chưa biết không phải là tấm séc khống.
-Nó không cho phép ta giả định
+Nó không cho phép ta giả định có
 bất kỳ công nghệ nào ta muốn.
 
 <!-- S60 -->
@@ -349,7 +349,7 @@ Năm 1960, nhà thiên văn học Ronald Bracewell
 
 <!-- S62 -->
 Chúng có thể quay quanh những ngôi sao đầy hứa hẹn,
-lắng nghe tín hiệu từ công nghệ.
+lắng nghe các tín hiệu có nguồn gốc công nghệ.
 Và nếu phát hiện một nền văn minh,
 chúng có thể gửi lại chính tín hiệu của nền văn minh ấy
 và thông báo sự hiện diện của mình.
@@ -357,7 +357,7 @@ và thông báo sự hiện diện của mình.
 <!-- S63 -->
 Không cần quay về nhà.
 Không cần phi hành đoàn.
-Nó chỉ cần chờ đợi.
+Tàu thăm dò chỉ cần chờ đợi.
 
 <!-- S64 -->
 Giờ hãy quay về với thực tế.
@@ -367,7 +367,7 @@ Trên khắp thế giới, mọi người báo cáo
 những vật thể không xác định trên bầu trời.
 
 <!-- S66 -->
-Một số có kèm ảnh chụp,
+Một số báo cáo có kèm ảnh chụp,
 dữ liệu radar hoặc bản ghi từ cảm biến quân sự.
 Nhiều báo cáo hoàn toàn dựa vào những gì một người đã thấy.
 
@@ -383,18 +383,18 @@ không đầy đủ, không đáng tin cậy,
 hoặc không đủ để biết đó là gì.
 
 <!-- S69 -->
-Năm 2024, AARO đã xem xét hàng chục năm
-điều tra của chính phủ Mỹ.
-Chưa cuộc điều tra nào từng xác nhận
-một lần nhìn thấy công nghệ ngoài hành tinh.
+Năm 2024, AARO đã rà soát các cuộc điều tra
+của chính phủ Mỹ trong hàng chục năm.
+Chưa cuộc điều tra nào xác nhận
+có người đã nhìn thấy công nghệ ngoài hành tinh.
 
 <!-- S70 -->
-Và chính các vụ việc của AARO
-cũng chưa tìm ra bằng chứng nào
+Và các vụ việc do chính AARO điều tra
+cũng chưa cho thấy bằng chứng nào
 về công nghệ ngoài hành tinh.
 
 <!-- S71 -->
-Điều đó không có nghĩa là mọi lần nhìn thấy
+Điều đó không có nghĩa là mọi trường hợp
 đều đã được giải thích.
 Nó có nghĩa là những vụ chưa giải thích được
 chưa đưa ra được bằng chứng
@@ -415,8 +415,8 @@ Vật chứng hữu hình
 có quá trình lưu giữ và bàn giao được ghi chép rõ ràng.
 Thứ mà các phòng thí nghiệm độc lập
 có thể kiểm tra và thử nghiệm,
-mà không có
-lời giải thích hợp lý nào từ Trái Đất.
+mà không thể giải thích hợp lý
+bằng bất cứ thứ gì trên Trái Đất.
 
 <!-- S75 -->
 Một câu chuyện hấp dẫn là không đủ.
@@ -476,7 +476,7 @@ mà ta từng thấy đều có lời giải thích bình thường.
 Nhưng nếu ai đó đã gửi tàu thăm dò
 từ rất lâu trước chúng ta,
 có lẽ chúng ta không phải nền văn minh đầu tiên
-ngước nhìn các vì sao
+quan sát các vì sao
 và tự hỏi còn ai khác ngoài kia.
 
 <!-- S86 -->

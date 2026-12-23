@@ -1,6 +1,6 @@
 <!-- S01 -->
-Abra quase qualquer computador com Windows
-e olhe as unidades dele.
+Em quase qualquer computador com Windows,
+olhe as unidades.
 Não existe unidade A.
 Não existe unidade B.
 A lista simplesmente começa no C.
@@ -31,7 +31,7 @@ Aí, em 1983, veio o IBM PC XT,
 com um disco rígido embutido de dez megabytes.
 
 <!-- S05a -->
-E tem um detalhe que quase ninguém percebe.
+E tem um detalhe que a maioria não percebe.
 O XT básico tinha um drive de disquete só.
 Mas o DOS fingia que eram dois.
 O A e o B apontavam para o mesmo drive,
@@ -43,7 +43,7 @@ Então o disco rígido ficou com a letra seguinte.
 O C.
 
 <!-- S06 -->
-Essa é a história que quase todo mundo conhece.
+Essa é a história que a maioria das pessoas conhece.
 E ela explica 1983 perfeitamente.
 
 <!-- S07 -->
@@ -89,8 +89,8 @@ na primeira unidade.
 No fim dos anos 1970,
 o CP/M era o sistema padrão
 dos microcomputadores de empresas,
-e uma grande biblioteca de programas
-cresceu em volta dele.
+e foi surgindo para ele
+uma grande quantidade de programas.
 
 <!-- S14 -->
 Em 1980, Tim Paterson,
@@ -106,7 +106,7 @@ pudessem ser adaptados com pouco esforço.
 
 <!-- S16 -->
 Ele o chamou de QDOS:
-"Quick and Dirty Operating System", ou seja, rápido e malfeito.
+"Quick and Dirty Operating System", ou seja, feito às pressas.
 
 <!-- S17 -->
 A Microsoft o comprou
@@ -132,7 +132,7 @@ em 1969,
 não tinha letras de unidade.
 
 <!-- S20 -->
-Tudo ficava pendurado numa única árvore,
+Tudo ficava numa única árvore,
 a partir de uma só raiz.
 Um segundo disco não ganhava um nome novo.
 Ele era simplesmente encaixado
@@ -168,7 +168,7 @@ o disco rígido era o A.
 Os disquetes vinham depois.
 
 <!-- S25 -->
-No fim, o Japão também mudou.
+No fim, o Japão também aderiu.
 Quando o PC-98 deu lugar
 aos PCs compatíveis com IBM,
 no fim dos anos 1990,
@@ -199,7 +199,7 @@ Procure este arquivo
 na pasta Windows do C.
 
 <!-- S29 -->
-Na verdade, o Windows tem um jeito
+Na verdade, o Windows oferece um jeito
 de perguntar onde o sistema está.
 No Windows NT, uma configuração
 chamada SystemDrive
@@ -213,12 +213,12 @@ E para quase todo mundo, era.
 
 <!-- S31 -->
 É assim que um hábito vira dependência.
-Cada programa que partia do princípio de que era C
-tornava um pouco mais caro
-a unidade do sistema ter outra letra que não fosse C.
+Cada programa que contava com o C
+deixava um pouco mais caro
+usar outra letra na unidade do sistema.
 
 <!-- S32 -->
-E quando não era C, as coisas quebravam.
+E quando não era C, dava problema.
 Na época do Windows XP,
 quem instalava o Windows
 numa segunda partição
@@ -233,7 +233,7 @@ ou não achavam os próprios arquivos.
 
 <!-- S34 -->
 Desde o Windows Vista,
-quando você instala a partir de um disco ou pen drive,
+quando você instala a partir de um DVD ou pen drive,
 o instalador evita tudo isso sem alarde.
 Seja qual for a partição em que o Windows for parar,
 o Windows vai ver essa partição como C.
@@ -311,7 +311,7 @@ para algumas máquinas.
 
 <!-- S45 -->
 Funciona.
-Mas nunca se encaixa direito.
+Mas nunca se encaixa direito no resto do sistema.
 Alguns programas ainda partem do princípio
 de que todo disco tem uma letra.
 

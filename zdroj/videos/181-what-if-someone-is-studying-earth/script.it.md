@@ -19,7 +19,7 @@ una macchina del genere tanto tempo fa
 e questa avesse trovato la Terra?
 
 <!-- S05 -->
-Riusciremmo almeno a riconoscerla?
+Riusciremmo anche solo a riconoscerla?
 
 <!-- S06 -->
 Questo non è un video sui dischi volanti.
@@ -33,7 +33,7 @@ e ciò che è solo una nostra ipotesi.
 
 <!-- S08 -->
 Perché non è solo teoria.
-Sono stati segnalati incidenti con droni
+Sono stati segnalati episodi con droni
 vicino a siti nucleari americani.
 
 <!-- S09 -->
@@ -128,7 +128,7 @@ Ma qui dobbiamo stare attenti.
 Il fatto che un luogo possa interessare
 a un ipotetico osservatore
 non significa che qualunque cosa
-vista lì vicino lo stia osservando.
+vista lì vicino stia osservando quel luogo.
 
 <!-- S27 -->
 Però ci offre un modo utile
@@ -143,7 +143,7 @@ non identificati, o UAP.
 
 <!-- S29 -->
 Il suo rapporto del 2024 elencava anche
-18 incidenti con droni
+18 episodi con droni
 vicino a infrastrutture nucleari,
 armi e siti di lancio americani.
 Il successivo ne elencava 50.
@@ -155,14 +155,14 @@ E nessuno dei 50
 è stato segnalato come UAP.
 
 <!-- S31 -->
-Quindi gli incidenti con droni
+Quindi gli episodi con droni
 vicino a siti importanti ci sono davvero.
 Questo non li rende astronavi.
 
 <!-- S32 -->
 E quando qualcosa nel cielo
 vicino a un sito sensibile resta inspiegato,
-può essere un drone amatoriale, sorveglianza
+può essere un drone amatoriale, un'attività di sorveglianza
 o un aereo visto da un'angolazione strana.
 Oppure i dati potrebbero semplicemente non essere
 abbastanza buoni per capirlo.
@@ -185,7 +185,7 @@ meglio documentati vicino a una base militare.
 
 <!-- S36 -->
 Nel dicembre 1980,
-militari dell'aviazione americana della RAF Woodbridge,
+militari dell'aviazione USA alla base RAF Woodbridge,
 nell'Inghilterra orientale,
 videro strane luci
 nella foresta di Rendlesham,
@@ -243,7 +243,7 @@ identificarono una delle luci lampeggianti
 come il faro di Orford Ness,
 a circa 8 chilometri, sulla costa.
 Sul nastro di Halt, un intervallo
-corrisponde al suo lampo ogni 5 secondi.
+corrisponde al ritmo del faro: un lampo ogni 5 secondi.
 
 <!-- S45 -->
 Un bolide luminoso aveva attraversato il cielo
@@ -253,8 +253,8 @@ Potrebbe spiegare le luci
 che alcuni testimoni videro scendere.
 
 <!-- S46 -->
-Le misurazioni di radiazioni erano minime.
-In seguito gli esperti le giudicarono
+I livelli di radiazione rilevati erano minimi.
+In seguito gli esperti li giudicarono
 di scarsa o nessuna importanza,
 e il misuratore militare non era fatto
 per misurare con precisione livelli così bassi.
@@ -282,7 +282,7 @@ mentre altri restano incerti.
 <!-- S50 -->
 Se una sonda ci stesse davvero studiando,
 una base del genere sarebbe
-un posto ovvio dove guardare.
+un luogo ovvio da tenere d'occhio.
 
 <!-- S51 -->
 Ma è proprio questa la trappola.
@@ -329,14 +329,14 @@ o a dimensioni extra nascoste.
 
 <!-- S58 -->
 Ma non abbiamo alcuna prova
-che niente di tutto questo sia possibile,
+che una sola di queste cose sia possibile,
 figuriamoci che spieghi
 qualcosa di ciò che si è visto nei nostri cieli.
 
 <!-- S59 -->
 La fisica sconosciuta non è un assegno in bianco.
-Non ci permette di supporre
-qualsiasi tecnologia ci faccia comodo.
+Non ci permette di dare per scontata
+l'esistenza di qualsiasi tecnologia ci faccia comodo.
 
 <!-- S60 -->
 E c'è ancora una cosa
@@ -357,7 +357,7 @@ e annunciare così la propria presenza.
 <!-- S63 -->
 Nessun bisogno di tornare a casa.
 Nessun bisogno di un equipaggio.
-Potrebbe semplicemente aspettare.
+Una sonda potrebbe semplicemente aspettare.
 
 <!-- S64 -->
 Ora torniamo alla realtà.
@@ -367,7 +367,7 @@ In tutto il mondo, le persone segnalano
 oggetti non identificati nel cielo.
 
 <!-- S66 -->
-Alcune segnalazioni hanno fotografie,
+Alcune segnalazioni includono fotografie,
 dati radar o registrazioni di sensori militari.
 Molte si basano soltanto su ciò che qualcuno ha visto.
 
@@ -389,8 +389,8 @@ Nessuna aveva mai confermato
 l'avvistamento di una tecnologia aliena.
 
 <!-- S70 -->
-E nemmeno i suoi stessi casi
-hanno fatto emergere alcuna prova
+E nemmeno dai casi esaminati dall'AARO
+sono emerse prove
 di tecnologia aliena.
 
 <!-- S71 -->
@@ -476,7 +476,7 @@ che abbiamo visto ha una spiegazione banale.
 Ma se qualcuno ha mandato sonde
 molto prima di noi,
 forse non siamo la prima civiltà
-a guardare le stelle
+a osservare le stelle
 e a chiedersi chi altro ci sia là fuori.
 
 <!-- S86 -->
@@ -488,5 +488,5 @@ Allora, ecco una domanda per te.
 Se una macchina del genere
 ci stesse davvero osservando,
 che cosa pensi che troverebbe
-più interessante di noi?
+di più interessante in noi?
 Scrivimelo nei commenti.

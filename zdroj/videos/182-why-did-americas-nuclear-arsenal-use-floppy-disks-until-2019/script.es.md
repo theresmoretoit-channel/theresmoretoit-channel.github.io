@@ -21,7 +21,7 @@ a más de veinte metros bajo tierra en Wyoming,
 en un centro de control de lanzamiento de misiles.
 
 <!-- S04 -->
-Una de las oficiales de servicio
+Una oficial que estaba de servicio
 tenía veintitrés años.
 «Nunca había visto uno de estos»,
 dijo,
@@ -30,7 +30,7 @@ dijo,
 <!-- S05 -->
 Dos años después,
 un informe del Gobierno
-calculó la edad del sistema
+cifró la edad del sistema
 en cincuenta y tres años.
 Funcionaba en un ordenador IBM
 de los años setenta,
@@ -43,7 +43,7 @@ porque ya estaban obsoletas.
 
 <!-- S07 -->
 Los disquetes debían desaparecer
-a finales de 2017.
+para finales de 2017.
 
 <!-- S08 -->
 Desaparecieron en junio de 2019.
@@ -65,7 +65,7 @@ en pocas palabras, todavía funciona».
 Suena a excusa.
 
 <!-- S12 -->
-Pero es casi toda la respuesta.
+Pero es la mayor parte de la respuesta.
 Porque, en este sistema,
 «funciona» significa dos cosas opuestas
 a la vez.
@@ -87,14 +87,14 @@ El informe del Gobierno
 describía su función principal
 como enviar y recibir
 mensajes de acción de emergencia
-a las fuerzas nucleares.
+destinados a las fuerzas nucleares.
 
 <!-- S16 -->
 Un mensaje de acción de emergencia
 es la forma en que una orden de arriba
 llega a los equipos sobre el terreno.
-Incluida, en el peor de los casos,
-la orden de lanzamiento.
+En el peor de los casos,
+también la orden de lanzamiento.
 
 <!-- S17 -->
 Y ese sistema nunca fue la única vía
@@ -109,7 +109,7 @@ Una línea de voz con altavoces.
 Una línea fija digital.
 Radio de baja frecuencia.
 Dos sistemas por satélite.
-Y radio de voz corriente.
+Y radio de voz convencional.
 
 <!-- S19 -->
 Y un mensaje por sí solo
@@ -155,7 +155,7 @@ lo llamó
 el dilema siempre-nunca.
 
 <!-- S26 -->
-Cada cerrojo que impide
+Cada seguro que impide
 que ocurra por accidente
 es una cosa más que podría fallar
 el día en que tiene que ocurrir.
@@ -173,8 +173,8 @@ Y aquí viene lo extraño.
 Puedes probar cada componente.
 Puedes hacer ejercicios.
 Puedes simular fallos.
-Pero nunca puedes probar del todo
-el único momento para el que existe todo esto.
+Pero nunca puedes probarlo del todo
+en el único momento para el que existe.
 
 <!-- S29 -->
 Entonces, ¿cómo sabes
@@ -190,7 +190,7 @@ Un sistema que ha hecho eso
 durante cincuenta años
 tiene algo que un sistema nuevo
 no puede comprar.
-Un historial.
+Un historial que lo avala.
 
 <!-- S31 -->
 Y esa es la verdadera razón
@@ -209,7 +209,7 @@ con cincuenta misiles nucleares.
 Durante casi una hora
 no pudieron vigilarlos.
 Era una novena parte
-de toda la flota Minuteman.
+de todos los misiles Minuteman.
 
 <!-- S34 -->
 La causa,
@@ -241,8 +241,8 @@ lanzados contra Estados Unidos.
 Luego más.
 
 <!-- S39 -->
-Enviaron a las tripulaciones de los bombarderos a sus aviones
-y arrancaron los motores.
+Las tripulaciones de bombarderos, enviadas a sus aviones,
+arrancaron los motores.
 
 <!-- S40 -->
 La causa fue un solo chip defectuoso
@@ -320,12 +320,12 @@ Entonces, ¿por qué cambiar nada?
 <!-- S52 -->
 Porque mantener en marcha lo viejo no sale gratis.
 Ya en 2014,
-un oficial de Wyoming dijo
+un oficial destinado en Wyoming dijo
 que muchas piezas de la cápsula
 ya no se fabricaban.
 
 <!-- S53 -->
-Así que, cuando algo se rompía,
+Así que, cuando se rompía una pieza,
 tenían que mandar hacer una nueva
 y luego averiguar
 si la nueva funcionaba.
@@ -343,9 +343,9 @@ dijo el comandante.
 y microscopios para microrreparaciones».
 
 <!-- S56 -->
-Y la gente que sabe hacerlo
-tarda mucho en formarse.
-Los jóvenes aviadores llegan
+Y formar a la gente que sabe hacerlo
+lleva mucho tiempo.
+Los jóvenes soldados de la Fuerza Aérea llegan
 sin haber visto nunca
 nada parecido.
 
@@ -388,7 +388,7 @@ Y el cambio principal fue el almacenamiento.
 Una «solución de almacenamiento digital
 de estado sólido altamente segura».
 El resto del hardware
-seguía siendo de hacía décadas.
+seguía teniendo décadas de antigüedad.
 
 <!-- S64 -->
 Curiosamente, el software no.
@@ -398,7 +398,7 @@ incluidas las pantallas
 que ven los equipos de lanzamiento.
 
 <!-- S65 -->
-Y los disquetes eran la parte pequeña.
+Y los disquetes eran lo de menos.
 Si cambiar una disquetera
 llevó tanto tiempo,
 imagina sustituir los misiles.
@@ -418,8 +418,8 @@ mil millones de dólares, a precios de 2020.
 
 <!-- S68 -->
 Y la mayor parte del sobrecoste
-no fue el misil.
-Fue la parte en tierra.
+no fue para el misil.
+Fue para la parte en tierra.
 Los silos, los centros de lanzamiento
 y todo lo que los conecta.
 
@@ -447,7 +447,7 @@ se convierte en el cambio más grande.
 <!-- S73 -->
 Así que te dejo una pregunta.
 Si un sistema tuviera que funcionar
-exactamente cuando se ordena,
+exactamente cuando se le ordenara,
 y nunca por error,
 ¿en cuál confiarías más:
 en uno que tiene cincuenta años

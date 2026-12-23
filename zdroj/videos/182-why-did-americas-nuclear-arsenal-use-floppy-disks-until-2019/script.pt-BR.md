@@ -21,7 +21,7 @@ a mais de vinte metros de profundidade, no Wyoming,
 num centro de controle de lançamento de mísseis.
 
 <!-- S04 -->
-Uma das oficiais de serviço
+Uma oficial que estava de serviço
 tinha vinte e três anos.
 "Eu nunca tinha visto um desses",
 ela disse,
@@ -30,8 +30,8 @@ ela disse,
 <!-- S05 -->
 Dois anos depois,
 um relatório do governo
-calculou a idade do sistema
-em cinquenta e três anos.
+informou que o sistema tinha
+cinquenta e três anos.
 Ele rodava num computador IBM
 dos anos 1970,
 programado em linguagem assembly.
@@ -65,7 +65,7 @@ resumindo, ele ainda funciona."
 Parece desculpa.
 
 <!-- S12 -->
-Mas é quase toda a resposta.
+Mas é a maior parte da resposta.
 Porque, para este sistema,
 "funcionar" significa duas coisas opostas
 ao mesmo tempo.
@@ -87,14 +87,14 @@ O relatório do governo
 descrevia sua função principal
 como enviar e receber
 mensagens de ação de emergência
-para as forças nucleares.
+destinadas às forças nucleares.
 
 <!-- S16 -->
 Uma mensagem de ação de emergência
 é o jeito como uma ordem lá de cima
 chega às equipes em campo.
-Inclusive, no pior dos casos,
-a ordem de lançamento.
+No pior dos casos,
+até a ordem de lançamento.
 
 <!-- S17 -->
 E esse sistema nunca foi o único caminho
@@ -156,7 +156,7 @@ de dilema sempre-nunca.
 
 <!-- S26 -->
 Cada trava que impede
-que aconteça por acidente
+que isso aconteça por acidente
 é mais uma coisa que pode falhar
 no dia em que tiver que acontecer.
 
@@ -209,7 +209,7 @@ com cinquenta mísseis nucleares.
 Por quase uma hora,
 não conseguiram monitorá-los.
 Era um nono
-de toda a frota Minuteman.
+de todos os mísseis Minuteman.
 
 <!-- S34 -->
 A causa,
@@ -340,7 +340,7 @@ componente por componente.
 "Não é um trabalho sexy",
 disse o comandante.
 "São ferros de solda
-e microscópios para microminiaturas."
+e microscópios para microrreparos."
 
 <!-- S56 -->
 E as pessoas que sabem fazer isso
@@ -388,7 +388,7 @@ E a principal mudança foi o armazenamento.
 Uma "solução de armazenamento digital
 de estado sólido altamente segura".
 O hardware em volta
-continuou com décadas de idade.
+continuou sendo de décadas atrás.
 
 <!-- S64 -->
 Curiosamente, o software não.
@@ -418,10 +418,10 @@ bilhões de dólares, a preços de 2020.
 
 <!-- S68 -->
 E a maior parte do custo extra
-não foi o míssil.
-Foi a parte em terra.
+não foi para o míssil.
+Foi para a parte em terra.
 Os silos, os centros de lançamento
-e tudo o que conecta uns aos outros.
+e tudo o que os interliga.
 
 <!-- S69 -->
 O mais difícil de substituir

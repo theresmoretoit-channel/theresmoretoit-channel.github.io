@@ -1,6 +1,6 @@
 <!-- S01 -->
-Mở gần như bất kỳ máy tính Windows nào
-và xem các ổ đĩa của nó.
+Trên gần như bất kỳ máy tính Windows nào,
+hãy xem các ổ đĩa.
 Không có ổ A.
 Không có ổ B.
 Danh sách cứ thế bắt đầu từ C.
@@ -31,7 +31,7 @@ Rồi đến năm 1983, IBM PC XT ra đời,
 với ổ cứng mười megabyte gắn sẵn bên trong.
 
 <!-- S05a -->
-Và đây là một chi tiết ít ai để ý.
+Và đây là một chi tiết mà phần lớn mọi người bỏ qua.
 Bản XT cơ bản chỉ có một ổ đĩa mềm.
 Nhưng DOS giả vờ như có hai.
 A và B cùng trỏ vào đúng một ổ,
@@ -44,7 +44,7 @@ C.
 
 <!-- S06 -->
 Đó là câu chuyện mà hầu hết mọi người đều biết.
-Và nó giải thích năm 1983 một cách hoàn hảo.
+Và nó giải thích hoàn hảo chuyện của năm 1983.
 
 <!-- S07 -->
 Điều nó không giải thích được
@@ -57,7 +57,7 @@ vẫn bắt đầu từ C.
 Ổ đĩa mềm bắt đầu biến mất
 khỏi những chiếc PC mới
 từ tận năm 2003.
-Vậy sao các chữ cái không dồn lên?
+Vậy sao các chữ cái không dồn về A?
 Mà rốt cuộc sao lại phải có chữ cái?
 
 <!-- S09 -->
@@ -90,7 +90,7 @@ trên ổ thứ nhất.
 CP/M đã là hệ thống tiêu chuẩn
 cho máy vi tính dùng trong doanh nghiệp,
 và cả một kho phần mềm đồ sộ
-đã hình thành xoay quanh nó.
+đã được viết cho nó.
 
 <!-- S14 -->
 Năm 1980, Tim Paterson
@@ -122,7 +122,7 @@ là nó được tạo ra để tương thích
 với một thứ cũ hơn.
 Tính tương thích không phải gánh nặng
 mà nó vướng phải về sau.
-Nó đã có ở đó ngay từ ngày đầu.
+Nó đã có ngay từ ngày đầu.
 
 <!-- S19 -->
 Trong khi đó, một ý tưởng khác
@@ -132,7 +132,7 @@ vào năm 1969,
 hoàn toàn không có ký tự ổ đĩa.
 
 <!-- S20 -->
-Mọi thứ treo trên một cây duy nhất,
+Mọi thứ nằm trong một cây thư mục duy nhất,
 bắt đầu từ một gốc.
 Ổ đĩa thứ hai không có tên mới.
 Nó chỉ được gắn vào
@@ -168,7 +168,7 @@ thì ổ cứng là A.
 Các ổ đĩa mềm xếp sau nó.
 
 <!-- S25 -->
-Cuối cùng, Nhật Bản cũng chuyển đổi.
+Cuối cùng, Nhật Bản cũng chuyển theo.
 Khi PC-98 dần nhường chỗ
 cho các máy PC tương thích IBM
 vào cuối thập niên 1990,
@@ -200,7 +200,7 @@ trong thư mục Windows trên ổ C.
 
 <!-- S29 -->
 Thật ra Windows có cách
-để hỏi xem hệ thống nằm ở đâu.
+để chương trình hỏi xem hệ thống nằm ở đâu.
 Trong Windows NT, một thiết lập
 tên là SystemDrive
 đã có từ đầu thập niên 1990.
@@ -213,9 +213,9 @@ Và với gần như tất cả mọi người, đúng là vậy.
 
 <!-- S31 -->
 Đó là cách một thói quen trở thành sự phụ thuộc.
-Mỗi chương trình mặc định là C
+Mỗi chương trình mặc định ổ hệ thống là C
 lại khiến cái giá cao thêm một chút
-nếu ổ hệ thống là bất cứ chữ nào khác C.
+nếu ổ hệ thống mang một chữ cái khác C.
 
 <!-- S32 -->
 Và khi nó không phải C, mọi thứ trục trặc.
@@ -254,7 +254,7 @@ cho ổ sao lưu của mình.
 <!-- S37 -->
 Nhưng theo mặc định, Windows
 vẫn giữ chúng cho ổ đĩa mềm,
-phòng khi rốt cuộc lại có một ổ xuất hiện,
+phòng khi lại có một ổ như thế xuất hiện,
 và cấp cho mọi ổ đĩa khác
 một chữ cái từ C trở đi.
 
@@ -288,7 +288,7 @@ trỏ tới thiết bị đó.
 
 <!-- S42 -->
 Nó có mặt để những chương trình
-vốn mặc định đường dẫn kiểu DOS
+vốn được viết cho đường dẫn kiểu DOS
 vẫn tìm thấy thứ chúng cần.
 Chữ cái không phải là ổ đĩa.
 Nó chỉ là một cái nhãn dán bên ngoài.
@@ -310,15 +310,15 @@ Một phần là vì hai mươi sáu chữ cái
 cho một số máy.
 
 <!-- S45 -->
-Cách đó vẫn chạy.
-Nhưng nó chưa bao giờ thật sự ăn khớp.
+Cách đó vẫn dùng được.
+Nhưng nó chưa bao giờ thật sự ăn khớp với hệ thống.
 Một số phần mềm vẫn mặc định
 rằng ổ đĩa nào cũng có chữ cái.
 
 <!-- S46 -->
-Hỏi một chương trình như vậy còn bao nhiêu dung lượng trống
+Nếu hỏi chương trình như vậy xem còn trống bao nhiêu
 trong thư mục đó,
-và nó nhìn vào phần đầu của đường dẫn.
+nó sẽ nhìn vào phần đầu của đường dẫn.
 Nó thấy C.
 Thế là nó báo dung lượng trống của ổ C,
 chứ không phải của ổ đĩa mà nó thực sự đang ghi vào.
@@ -335,15 +335,15 @@ phần mềm được viết bởi những người
 mặc định rằng nó sẽ là C.
 Giữ lời hứa đó
 gần như chẳng tốn gì của Microsoft.
-Phá bỏ nó thì ai cũng phải trả giá ít nhiều.
+Còn thất hứa thì ai cũng phải trả giá ít nhiều.
 
 <!-- S49 -->
 Đó là cách những thứ cũ tồn tại
 trong ngành máy tính.
 Không phải vì không ai làm được
 thứ gì tốt hơn,
-mà vì có quá nhiều thứ được xây lên trên nó
-đến mức thứ cũ ấy lặng lẽ trở thành
+mà vì có quá nhiều thứ được xây lên trên chúng
+đến mức những thứ cũ ấy lặng lẽ trở thành
 một phần của nền móng.
 
 <!-- S50 -->
@@ -357,6 +357,6 @@ từ một thế hệ trước.
 <!-- S51 -->
 Vậy đây là câu hỏi dành cho bạn.
 Có ổ đĩa nào của bạn dùng A: hoặc B: không?
-Và bạn đã bao giờ cài Windows
-lên một ổ khác ngoài C: chưa?
+Và đã bao giờ máy bạn cài Windows
+trên một ổ khác ngoài C: chưa?
 Hãy cho mình biết trong phần bình luận.

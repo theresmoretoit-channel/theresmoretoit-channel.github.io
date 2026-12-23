@@ -24,7 +24,7 @@ Czy w ogóle byśmy ją rozpoznali?
 <!-- S06 -->
 To nie jest film o latających spodkach.
 To eksperyment myślowy.
-I będziemy trzymać osobno trzy rzeczy:
+I będziemy rozróżniać trzy rzeczy:
 
 <!-- S07 -->
 to, co naprawdę zaobserwowano,
@@ -54,7 +54,7 @@ i niezwykłą różnorodność życia.
 
 <!-- S12 -->
 Ale jest coś jeszcze.
-Jeden gatunek rozwinął radio,
+Jeden gatunek stworzył radio,
 przemysł, lotnictwo,
 technikę jądrową i statki kosmiczne.
 
@@ -128,11 +128,11 @@ Ale tu musimy być ostrożni.
 To, że jakieś miejsce zainteresowałoby
 hipotetycznego obserwatora,
 nie znaczy, że cokolwiek,
-co widać w jego pobliżu, je obserwuje.
+co widać w pobliżu tego miejsca, je obserwuje.
 
 <!-- S27 -->
-Mimo to daje nam to przydatny sposób,
-żeby spojrzeć na niektóre prawdziwe zgłoszenia.
+Daje nam to jednak przydatną perspektywę,
+z której spojrzymy na kilka prawdziwych zgłoszeń.
 
 <!-- S28 -->
 Pentagońskie
@@ -162,7 +162,7 @@ Nie czyni ich to statkami kosmicznymi.
 <!-- S32 -->
 A kiedy coś na niebie
 w pobliżu wrażliwego obiektu pozostaje niewyjaśnione,
-może to być amatorski dron, inwigilacja
+może to być amatorski dron, czyjś zwiad
 albo samolot widziany pod dziwnym kątem.
 Albo dane mogą po prostu nie być
 na tyle dobre, żeby to rozstrzygnąć.
@@ -176,7 +176,7 @@ Nie jest.
 Brzmi ono: czy niewielka liczba
 naprawdę niewyjaśnionych przypadków
 mogłaby jednak powiedzieć nam coś,
-czego jeszcze nie rozumiemy.
+czego jeszcze nie rozumiemy?
 
 <!-- S35 -->
 Żeby zobaczyć, jak trudne są takie przypadki,
@@ -185,7 +185,7 @@ obserwacji w pobliżu bazy wojskowej.
 
 <!-- S36 -->
 W grudniu 1980 roku
-amerykańscy lotnicy z bazy RAF Woodbridge
+żołnierze US Air Force z bazy RAF Woodbridge
 we wschodniej Anglii
 zobaczyli dziwne światła
 w lesie Rendlesham,
@@ -193,7 +193,7 @@ tuż za bazą.
 
 <!-- S37 -->
 O Woodbridge i bliźniaczej bazie
-Bentwaters często pisano,
+Bentwaters powszechnie pisano,
 że przechowywano tam broń jądrową.
 Wielka Brytania nigdy
 tego nie potwierdziła ani nie zdementowała.
@@ -202,7 +202,7 @@ tego nie potwierdziła ani nie zdementowała.
 Dwie noce później
 zastępca dowódcy bazy,
 podpułkownik Charles Halt,
-sam poszedł do lasu
+osobiście poszedł do lasu
 z miernikiem promieniowania
 i dyktafonem.
 
@@ -220,7 +220,7 @@ metaliczny, trójkątny obiekt
 z pulsującym czerwonym światłem.
 
 <!-- S41 -->
-Memorandum Halta odnotowało też
+W memorandum Halt odnotował też
 trzy zagłębienia w ziemi,
 odczyty promieniowania
 i dziwne światła,
@@ -243,7 +243,7 @@ uznali jedno migające światło
 za latarnię morską Orford Ness,
 około 8 km dalej, na wybrzeżu.
 Na nagraniu Halta jeden odstęp
-pasuje do jej błysku co 5 sekund.
+odpowiada błyskom latarni co 5 sekund.
 
 <!-- S45 -->
 Tej pierwszej nocy niebo przeciął
@@ -264,7 +264,7 @@ A zagłębienia?
 Policja uznała, że mogło
 je zrobić zwierzę.
 Miejscowy leśnik rozpoznał w nich później
-ślady kopania królików.
+miejsca, gdzie kopały króliki.
 
 <!-- S48 -->
 Niektórzy świadkowie wciąż się z tym nie zgadzają.
@@ -273,16 +273,16 @@ przez dziesięciolecia mocno się rozrosły.
 
 <!-- S49 -->
 Ale to dobrze pokazuje problem.
-Nawet sprawa z oficjalnymi dokumentami,
+Nawet w sprawie z oficjalnymi dokumentami,
 świadkami z wojska i nagraniem
-może mieć zwyczajne wyjaśnienia
-niektórych swoich najdziwniejszych szczegółów,
-a inne pozostawiać niepewnymi.
+niektóre najdziwniejsze szczegóły
+mogą mieć zwyczajne wyjaśnienia,
+a inne pozostają niepewne.
 
 <!-- S50 -->
 Gdyby jakaś sonda naprawdę nas badała,
 taka baza byłaby
-oczywistym miejscem do obserwacji.
+oczywistym celem obserwacji.
 
 <!-- S51 -->
 Ale właśnie to jest pułapka.
@@ -312,7 +312,7 @@ To ostatnie jest ciekawe.
 Maszyna zbudowana do obserwowania
 cywilizacji technologicznej
 prawdopodobnie lepiej by na tym wyszła,
-gdyby pozostała niewidoczna.
+gdyby pozostała niedostrzeżona.
 
 <!-- S56 -->
 Może obserwowałaby z daleka,
@@ -335,8 +335,8 @@ cokolwiek z tego, co widziano na naszym niebie.
 
 <!-- S59 -->
 Nieznana fizyka to nie czek in blanco.
-Nie pozwala nam zakładać
-dowolnej technologii, jaka nam pasuje.
+Nie pozwala nam zakładać, że istnieje
+dowolna technologia, jaka nam pasuje.
 
 <!-- S60 -->
 I jest jeszcze jedna rzecz,
@@ -351,11 +351,11 @@ do innych układów gwiezdnych.
 Mogłyby krążyć wokół obiecujących gwiazd
 i nasłuchiwać sygnałów zdradzających technologię.
 A gdyby wykryły jakąś cywilizację,
-mogłyby odesłać jej z powrotem jej własne sygnały
+mogłyby odesłać jej własne sygnały
 i w ten sposób ogłosić swoją obecność.
 
 <!-- S63 -->
-Nie musiałaby wracać do domu.
+Sonda nie musiałaby wracać do domu.
 Nie potrzebowałaby załogi.
 Mogłaby po prostu czekać.
 
@@ -383,15 +383,15 @@ są niepełne, niewiarygodne
 albo nie wystarczają, żeby stwierdzić, co to było.
 
 <!-- S69 -->
-W 2024 roku AARO przejrzało dziesięciolecia
-dochodzeń rządu USA.
+W 2024 roku AARO przeanalizowało
+dochodzenia rządu USA z kilkudziesięciu lat.
 Żadne z nich nigdy nie potwierdziło
 obserwacji obcej technologii.
 
 <!-- S70 -->
-A jego własne sprawy
+A sprawy, które AARO samo badało,
 też nie przyniosły żadnych dowodów
-obcej technologii.
+na obcą technologię.
 
 <!-- S71 -->
 To nie znaczy, że każdą obserwację
@@ -481,7 +481,7 @@ i zastanawia się, kto jeszcze tam jest.
 
 <!-- S86 -->
 Może jesteśmy po prostu
-kolejną, której ktoś się przygląda.
+kolejną, na którą ktoś patrzy.
 
 <!-- S87 -->
 Mam więc dla ciebie pytanie.
