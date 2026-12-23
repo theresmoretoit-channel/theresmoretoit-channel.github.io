@@ -1,11 +1,11 @@
 # YouTube — 214 „What Does an MMO Healer Do When Nobody Gets Hurt?“
 
-Stav: **nahráno 2026-12-21**, https://youtu.be/D30MWE9hJ4E (metadata, lokalizace, 15 titulků, playlist `lide`), náhled T1.
+Stav: **nahráno 2026-12-21**, https://youtu.be/D30MWE9hJ4E (metadata, lokalizace, 15 titulků, playlist `lide`), náhled T4 (2026-12-23).
 
 | | |
 |---|---|
 | master | `render/final-en-214.mp4` |
-| náhled | `render/thumbnail.jpg`, T1, původ v `thumbnail/PUVOD.md` |
+| náhled | `render/thumbnail.jpg`, T4, původ v `thumbnail/PUVOD.md` |
 | lokalizace | `youtube-preklady.md`, 13 jazyků |
 | titulky | `subtitles/<kód>.srt`, 14 jazyků + `en-US` |
 | americká stopa | `render/audio-en-US.m4a` (`af_heart`), ručně ve Studiu |
@@ -86,7 +86,7 @@ All archive images are in the public domain.
 
 ## 3. Náhled
 
-Varianta **T, mimo pokus**, koncept T1 (`HEALER` / `NOTHING TO HEAL?`, healer v klidu se svítící holí), dodal uživatel 2026-12-21. Původ v `thumbnail/PUVOD.md`.
+Varianta **T, mimo pokus**, koncept T4 (`HEALERS` / `ON STRIKE?`, stejný healer se svítící holí), dodal uživatel 2026-12-23. Předchozí náhled a původ v `thumbnail/PUVOD.md`.
 
 ---
 

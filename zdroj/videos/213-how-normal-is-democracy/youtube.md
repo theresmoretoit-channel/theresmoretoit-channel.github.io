@@ -6,7 +6,7 @@ Stav: **nahráno 2026-12-21** jako `rj5Q8B893DM` (popis, 13 lokalizací, 15 titu
 |---|---|
 | ID videa | `rj5Q8B893DM` |
 | master | `render/final-en-213.mp4` |
-| náhled | `render/thumbnail.jpg`, T1, původ v `thumbnail/PUVOD.md` |
+| náhled | `render/thumbnail.jpg`, T4, původ v `thumbnail/PUVOD.md` |
 | lokalizace | `youtube-preklady.md`, 13 jazyků |
 | titulky | `subtitles/<kód>.srt`, 14 jazyků + `en-US` |
 | americká stopa | `render/audio-en-US.m4a` (`af_heart`), ručně ve Studiu |
@@ -85,7 +85,7 @@ All other archive images are in the public domain or free of known restrictions.
 
 ## 3. Náhled
 
-Varianta **T, mimo pokus**, koncept T1 (`DEMOCRACY` / `HOW NORMAL IS IT?`, prázdný list v rukou), dodal uživatel 2026-12-20.
+Varianta **T, mimo pokus**, koncept T4 (`BLANK PAPER` / `DETAINED FOR THIS?`, stejný prázdný list v rukou), dodal uživatel 2026-12-23. Předchozí náhled a původ v `thumbnail/PUVOD.md`.
 
 ---
 

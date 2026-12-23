@@ -5,7 +5,7 @@ Stav: **nahráno** 2026-12-23 (`zvl8JhQa94Y`), **vychází 2027-01-02 21:00**; p
 | | |
 |---|---|
 | master | `render/final-en-220.mp4` (549,2 s) |
-| náhled | `render/thumbnail.jpg` (T1) |
+| náhled | `render/thumbnail.jpg` (T3), původ v `thumbnail/PUVOD.md` |
 | lokalizace | `youtube-preklady.md`, 13 jazyků |
 | titulky | `subtitles/<kód>.srt`, 14 jazyků + `en-US` |
 | americká stopa | `render/audio-en-US.m4a` (`af_heart`), ručně ve Studiu |
@@ -86,7 +86,7 @@ Licences: creativecommons.org/licenses/by-sa/3.0
 
 ## 3. Náhled
 
-Varianta **T, mimo pokus**. `render/thumbnail.jpg` (T1), původ v `thumbnail/PUVOD.md`.
+Varianta **T, mimo pokus**, koncept T3 (`QUANTUM` / `SLOWER THAN THIS?`, kvantový počítač a starý telefon), dodal uživatel 2026-12-23. Předchozí náhled a původ v `thumbnail/PUVOD.md`.
 
 ---
 

@@ -120,7 +120,7 @@ Apa yang Dilakukan Healer MMO Saat Tidak Ada yang Terluka?
 ```
 
 ```
-Pada Juni 2024, para healer di Final Fantasy XIV mengumumkan mogok. Seorang streamer baru saja menamatkan dungeon yang benar-benar baru dengan empat pemain dan tanpa healer, dan mereka merasa game itu tidak lagi membutuhkan mereka. Jadi apa sebenarnya yang dilakukan healer saat tidak ada yang terluka?
+Pada Juni 2024, sejumlah healer di Final Fantasy XIV mengumumkan mogok. Seorang streamer baru saja menamatkan dungeon yang benar-benar baru dengan empat pemain dan tanpa healer, dan mereka merasa game itu tidak lagi membutuhkan mereka. Jadi apa sebenarnya yang dilakukan healer saat tidak ada yang terluka?
 
 Kita mengikuti peran ini di empat game: kenapa heal lebih mirip main dart daripada lari sprint, bagaimana cleric di EverQuest menyembuhkan luka yang belum terjadi, apa yang salah di World of Warcraft ketika healer jarang kehabisan mana, dan kenapa satu skill di The Elder Scrolls Online bisa lebih berarti karena damage yang ditambahkannya daripada karena heal-nya. Lalu sebuah tim menamatkan salah satu pertarungan tersulit di Final Fantasy XIV tanpa healer sama sekali, dan kita melihat siapa yang mereka bawa sebagai gantinya.
 
@@ -456,7 +456,7 @@ Healer trong MMO làm gì khi không ai bị thương?
 ```
 
 ```
-Tháng 6 năm 2024, các healer trong Final Fantasy XIV tuyên bố đình công. Một streamer vừa vượt qua một dungeon hoàn toàn mới với bốn người chơi và không có healer, và họ cảm thấy game không còn cần đến mình nữa. Vậy healer thực ra làm gì khi không ai bị thương?
+Tháng 6 năm 2024, một số healer trong Final Fantasy XIV tuyên bố đình công. Một streamer vừa vượt qua một dungeon hoàn toàn mới với bốn người chơi và không có healer, và họ cảm thấy game không còn cần đến mình nữa. Vậy healer thực ra làm gì khi không ai bị thương?
 
 Chúng ta theo chân vai trò này qua bốn game: vì sao hồi máu giống ném phi tiêu hơn là chạy nước rút, các cleric trong EverQuest đã chữa những vết thương còn chưa xảy ra như thế nào, điều gì đã hỏng trong World of Warcraft khi healer hiếm khi cạn mana, và vì sao một phép trong The Elder Scrolls Online có thể đáng giá nhờ sát thương nó cộng thêm hơn là nhờ lượng hồi máu. Sau đó, một đội vượt qua một trong những trận khó nhất của Final Fantasy XIV mà không có healer nào, và chúng ta xem họ đã mang ai theo thay thế.
 
@@ -552,7 +552,7 @@ Všechny archivní snímky jsou volné dílo (public domain).
 ```
 
 ```
-En junio de 2024, healers de Final Fantasy XIV anunciaron una huelga. Un streamer acababa de pasarse una mazmorra recién estrenada con cuatro jugadores y ningún healer, y sintieron que el juego ya no los necesitaba. Entonces, ¿qué hace de verdad un healer cuando nadie sale herido?
+En junio de 2024, algunos healers de Final Fantasy XIV anunciaron una huelga. Un streamer acababa de pasarse una mazmorra recién estrenada con cuatro jugadores y ningún healer, y sintieron que el juego ya no los necesitaba. Entonces, ¿qué hace de verdad un healer cuando nadie sale herido?
 
 Seguimos este papel a través de cuatro juegos: por qué curar se parece más a los dardos que a un esprint, cómo los clérigos de EverQuest curaban heridas que todavía no se habían producido, qué salió mal en World of Warcraft cuando los healers rara vez se quedaban sin maná, y por qué un hechizo de The Elder Scrolls Online puede valer más por el daño que añade que por la curación. Después, un equipo supera uno de los combates más difíciles de Final Fantasy XIV sin ningún healer, y vemos a quién llevaron en su lugar.
 
