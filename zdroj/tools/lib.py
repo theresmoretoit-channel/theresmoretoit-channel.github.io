@@ -276,6 +276,33 @@ def video_dir(argv):
     return vids[0]
 
 
+def karta_s(kde) -> float:
+    """Kolik vteřin přidá na začátek hotového videa karta autora (`karta_autora` v project.json), jinak 0.
+
+    Osa hlasu (timing.json, words.json, voice.flac, animace) začíná nulou i s kartou; o tohle číslo se liší
+    od osy hotového MP4, SRT a americké stopy. Bere adresář videa nebo načtený project.json."""
+    if not isinstance(kde, dict):
+        p = Path(kde) / "project.json"
+        kde = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    return float((kde.get("karta_autora") or {}).get("s", 0.0))
+
+
+def posun_timing(tim: dict, o: float):
+    """Kopie timing.json posunutá o `o` vteřin, tedy na osu hotového videa s kartou autora."""
+    return {**tim, "total": round(tim["total"] + o, 3),
+            "scenes": [{**s, **{x: round(s[x] + o, 3) for x in ("start", "speech_end", "end") if x in s}}
+                       for s in tim["scenes"]]}
+
+
+def karta_otisk(vd: Path):
+    """Z čeho je karta nakreslená. render.py podle toho pozná, že ji po změně textu nikdo nepřekreslil."""
+    import hashlib
+    k = json.loads((vd / "project.json").read_text(encoding="utf-8"))["karta_autora"]
+    p = vd / "karta_pozadi.py"
+    return {"karta": {x: v for x, v in k.items() if x != "titulky"},
+            "pozadi": hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None}
+
+
 def timing_path(vd: Path, pripona: str = ""):
     """Kde leží rozpis „od kdy do kdy který vizuál".
 

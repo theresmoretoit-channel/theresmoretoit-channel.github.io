@@ -443,6 +443,8 @@ def nacti_videa(ted):
         proj = json.loads((vd / "project.json").read_text(encoding="utf-8"))
         tp = vd / "work" / "timing.json"
         timing = json.loads(tp.read_text(encoding="utf-8")) if tp.exists() else None
+        if timing and lib.karta_s(proj):         # časy na webu jsou časy hotového videa
+            timing = lib.posun_timing(timing, lib.karta_s(proj))
         sources = json.loads((vd / "sources.json").read_text(encoding="utf-8")) \
             if (vd / "sources.json").exists() else {}
         cislo = vd.name.split("-", 1)[0]
