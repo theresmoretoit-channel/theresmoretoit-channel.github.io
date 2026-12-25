@@ -1,6 +1,6 @@
 # YouTube — 211 „How Many People Have Mosquitoes Killed?“
 
-Stav: **předělané s kartou autora, znovu nahráno 2026-12-25** (popis, náhled, 13 lokalizací, 15 titulkových stop, playlist), termín určí uživatel; staré `VlOrmAfxW7c` smazané. `script.md` 0.7, 67 scén + karta 8 s, 518 s (8:38).
+Stav: **předělané s kartou autora, znovu nahráno a ZVEŘEJNĚNO 2026-12-25** (popis, náhled, 13 lokalizací, 15 titulkových stop, playlist, komentář, web); staré `VlOrmAfxW7c` smazané. `script.md` 0.7, 67 scén + karta 8 s, 518 s (8:38).
 
 | | |
 |---|---|
