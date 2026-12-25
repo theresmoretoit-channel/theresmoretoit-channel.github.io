@@ -1,6 +1,6 @@
 # YouTube — 213 „How Many People Actually Live in a Democracy?“
 
-Stav: **nahráno 2026-12-21** jako `rj5Q8B893DM` (popis, 13 lokalizací, 15 titulkových stop, playlist); vychází 2026-12-26 ve 21:00. `script.md` 0.6, 56 scén, 462 s (7:42).
+Stav: **nahráno 2026-12-21** jako `rj5Q8B893DM` (popis, 13 lokalizací, 15 titulkových stop, playlist); vychází 2027-01-03 ve 21:00. `script.md` 0.6, 56 scén, 462 s (7:42).
 
 | | |
 |---|---|

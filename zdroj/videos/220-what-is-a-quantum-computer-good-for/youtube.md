@@ -1,6 +1,6 @@
 # YouTube — 220 „What Is a Quantum Computer Actually Good For?“
 
-Stav: **nahráno** 2026-12-23 (`zvl8JhQa94Y`), **vychází 2027-01-02 21:00**; popis, náhled, 13 lokalizací a 15 titulkových stop na YouTube ověřené. `script.md` 0.4, 549,2 s (9:09).
+Stav: **nahráno** 2026-12-23 (`zvl8JhQa94Y`), **vychází 2027-01-08 21:00**; popis, náhled, 13 lokalizací a 15 titulkových stop na YouTube ověřené. `script.md` 0.4, 549,2 s (9:09).
 
 | | |
 |---|---|
