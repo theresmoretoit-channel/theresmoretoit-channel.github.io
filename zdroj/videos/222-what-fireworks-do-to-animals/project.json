@@ -1,0 +1,170 @@
+{
+  "title": "What Fireworks Do to Animals",
+  "slug": "222-what-fireworks-do-to-animals",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "karta_autora": {
+    "s": 7.0,
+    "veta": [
+      "“Cancel fireworks",
+      "because of some",
+      "animals?”"
+    ],
+    "dovetek": [
+      "That was my first thought.",
+      "Then I looked into it."
+    ],
+    "titulky": {
+      "cs": [
+        "Rušit ohňostroje\nkvůli nějakým zvířatům?",
+        "To mě napadlo jako první.\nPak jsem začal zjišťovat víc."
+      ],
+      "sv": [
+        "Ställa in fyrverkerier\nför några djurs skull?",
+        "Det var min första tanke.\nSedan började jag läsa på."
+      ],
+      "es": [
+        "¿Cancelar los fuegos artificiales\npor unos animales?",
+        "Eso fue lo primero que pensé.\nLuego me puse a investigar."
+      ],
+      "pt-BR": [
+        "Cancelar os fogos de artifício\npor causa de uns animais?",
+        "Foi a primeira coisa que pensei.\nDepois fui pesquisar."
+      ],
+      "de": [
+        "Feuerwerk absagen,\nnur wegen ein paar Tieren?",
+        "Das war mein erster Gedanke.\nDann habe ich nachgeforscht."
+      ],
+      "fr": [
+        "Annuler les feux d'artifice\nà cause de quelques animaux ?",
+        "Ça a été ma première réaction.\nPuis je me suis renseigné."
+      ],
+      "it": [
+        "Rinunciare ai fuochi d'artificio\nper qualche animale?",
+        "È stato il mio primo pensiero.\nPoi ho cominciato a informarmi."
+      ],
+      "pl": [
+        "Odwoływać fajerwerki\nprzez jakieś zwierzęta?",
+        "Tak najpierw pomyślałem.\nPotem zacząłem to sprawdzać."
+      ],
+      "id": [
+        "Kembang api ditiadakan\nhanya gara-gara beberapa hewan?",
+        "Itu yang pertama terlintas di benak saya.\nLalu saya mencari tahu."
+      ],
+      "tr": [
+        "Birkaç hayvan yüzünden\nhavai fişekler iptal mi edilsin?",
+        "İlk düşüncem buydu.\nSonra konuyu araştırdım."
+      ],
+      "uk": [
+        "Скасовувати феєрверки\nчерез якихось тварин?",
+        "Це була моя перша думка.\nПотім я почав розбиратися."
+      ],
+      "vi": [
+        "Bỏ pháo hoa\nchỉ vì vài con vật thôi sao?",
+        "Đó là ý nghĩ đầu tiên của tôi.\nRồi tôi bắt đầu tìm hiểu."
+      ],
+      "fi": [
+        "Ilotulitukset pois\njoidenkin eläinten takia?",
+        "Se oli ensimmäinen ajatukseni.\nSitten aloin ottaa selvää."
+      ]
+    }
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly illustration, cold winter night, deep blue and slate palette, no text (video zatím nemá žádnou SDXL scénu)",
+    "negative": "text, letters, words, numbers, watermark, logo, human faces, blurry, low quality, deformed"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 222,
+    "music_sections": [
+      [
+        "S01",
+        "S04"
+      ],
+      [
+        "S15",
+        "S19"
+      ],
+      [
+        "S33",
+        "S37"
+      ],
+      [
+        "S50",
+        "S53b"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "2010": "twenty ten",
+    "2018": "twenty eighteen",
+    "2024": "twenty twenty-four",
+    "2026": "twenty twenty-six",
+    "Beebe": "Beebee"
+  }
+}
