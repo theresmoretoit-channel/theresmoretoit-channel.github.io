@@ -1,0 +1,146 @@
+{
+  "title": "How Many People Have Mosquitoes Killed?",
+  "slug": "211-how-many-people-have-mosquitoes-killed",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly historical illustration, still marsh water and reeds under a flat grey overcast sky, low wooden houses at the edge of a wetland, old paper maps and ledgers, muted olive, slate and parchment palette, a single dark red accent, quiet investigative mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, brand, human faces, close-up face, corpse, skull, gore, blood splatter, hospital scene, giant insect, oversaturated, neon, blurry, low quality, deformed, extra limbs, sunrise, sunset, dawn, dusk, lens flare"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 211,
+    "music_sections": [
+      [
+        "S01",
+        "S04"
+      ],
+      [
+        "S09b",
+        "S10"
+      ],
+      [
+        "S16",
+        "S19c"
+      ],
+      [
+        "S31",
+        "S33"
+      ],
+      [
+        "S38",
+        "S41"
+      ],
+      [
+        "S47h",
+        "S48"
+      ],
+      [
+        "S52",
+        "S54"
+      ]
+    ]
+  },
+  "karta_autora": {
+    "s": 8.0,
+    "veta": [
+      "“Malaria killed",
+      "about 50% of everyone",
+      "who ever lived.”"
+    ],
+    "dovetek": [
+      "My English teacher had heard that.",
+      "How did anyone get that number?"
+    ],
+    "titulky": {
+      "cs": ["„Malárie zabila asi 50 % všech lidí,\nkteří kdy žili.“", "Slyšel to můj učitel angličtiny.\nJak k tomu číslu někdo došel?"],
+      "sv": ["”Malaria har dödat omkring 50 % av alla\nsom någonsin levt.”", "Det hade min engelsklärare hört.\nHur kom man fram till den siffran?"],
+      "es": ["«La malaria ha matado a cerca del 50 %\nde todas las personas que han existido».", "Lo había oído mi profesor de inglés.\n¿Cómo llegó alguien a esa cifra?"],
+      "pt-BR": ["“A malária matou cerca de 50%\nde todas as pessoas que já viveram.”", "Meu professor de inglês tinha ouvido isso.\nComo alguém chegou a esse número?"],
+      "de": ["„Malaria hat etwa 50 % aller Menschen\ngetötet, die je gelebt haben.“", "Das hatte mein Englischlehrer gehört.\nWie kam man auf diese Zahl?"],
+      "fr": ["« Le paludisme a tué environ 50 %\ndes humains ayant vécu sur Terre. »", "Mon professeur d'anglais l'avait entendu.\nComment est-on arrivé à ce chiffre ?"],
+      "it": ["«La malaria ha ucciso circa il 50%\ndi tutte le persone mai vissute.»", "L'aveva sentito il mio prof d'inglese.\nCome si è arrivati a quel numero?"],
+      "pl": ["„Malaria zabiła około 50% wszystkich,\nktórzy kiedykolwiek żyli”.", "Tak słyszał mój nauczyciel angielskiego.\nSkąd w ogóle wzięła się ta liczba?"],
+      "id": ["“Malaria telah membunuh sekitar 50%\ndari semua orang yang pernah hidup.”", "Itu yang didengar guru Inggris saya.\nDari mana angka itu didapat?"],
+      "tr": ["“Sıtma, bugüne dek yaşamış tüm insanların\nyaklaşık %50'sini öldürdü.”", "İngilizce öğretmenim bunu duymuş.\nPeki bu sayıya nasıl ulaşılmış?"],
+      "uk": ["«Малярія вбила близько 50% усіх людей,\nякі будь-коли жили».", "Таке чув мій учитель англійської.\nЗвідки взагалі взялося це число?"],
+      "vi": ["“Sốt rét đã giết chết khoảng 50%\nsố người từng sống trên đời.”", "Thầy dạy tiếng Anh của tôi nghe nói vậy.\nLàm sao người ta ra được con số đó?"],
+      "fi": ["”Malaria on tappanut noin 50 % kaikista\nkoskaan eläneistä ihmisistä.”", "Englannin opettajani oli kuullut niin.\nMiten siihen lukuun on päädytty?"]
+    }
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "2002": "two thousand and two",
+    "2013": "twenty thirteen",
+    "2019": "twenty nineteen",
+    "2025": "twenty twenty-five",
+    "1930": "nineteen thirty",
+    "1946": "nineteen forty-six",
+    "1949": "nineteen forty-nine",
+    "1954": "nineteen fifty-four"
+  }
+}
