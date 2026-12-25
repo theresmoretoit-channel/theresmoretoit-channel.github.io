@@ -48,9 +48,9 @@ Suivons un seul verre de bière.
 <!-- S10 -->
 Il contient environ 18 grammes
 d'alcool pur, l'éthanol.
-Une petite molécule toute simple,
+C'est une petite molécule toute simple
 qui se mélange à l'eau
-et se glisse à travers les membranes grasses.
+et se glisse à travers les membranes lipidiques.
 
 <!-- S11 -->
 C'est pour ça qu'il circule si facilement.
@@ -69,10 +69,10 @@ Il atteint même l'enfant à naître.
 Le placenta ne l'arrête pas.
 
 <!-- S14 -->
-Dans le cerveau, l'alcool amplifie le GABA,
+Dans le cerveau, l'alcool renforce l'action du GABA,
 le principal signal qui dit aux neurones
 de se calmer,
-et atténue le glutamate,
+et freine celle du glutamate,
 le signal qui leur dit de s'activer.
 
 <!-- S15 -->
@@ -80,7 +80,7 @@ Cette sensation de détente,
 ce n'est donc pas le cerveau qui marche mieux.
 C'est le cerveau qui ralentit.
 D'abord le jugement,
-puis le temps de réaction, puis l'équilibre.
+puis la vitesse de réaction, puis l'équilibre.
 
 <!-- S16 -->
 Plus de 90 % de l'alcool
@@ -107,7 +107,7 @@ Elle retire deux atomes d'hydrogène à l'éthanol,
 et ce qui reste, c'est l'acétaldéhyde.
 
 <!-- S20 -->
-C'est la substance des visages rouges.
+C'est la substance qui fait rougir le visage.
 Et elle est bien plus réactive
 et nocive pour les cellules
 que l'éthanol lui-même.
@@ -141,7 +141,7 @@ c'est celle du milieu.
 <!-- S25 -->
 Normalement, la deuxième enzyme
 travaille assez vite
-pour que l'acétaldéhyde reste bas.
+pour que le taux d'acétaldéhyde reste bas.
 
 <!-- S26 -->
 Chez les personnes qui rougissent,
@@ -162,8 +162,8 @@ encore une particularité.
 On ne peut pas l'accélérer.
 
 <!-- S29 -->
-Une règle approximative courante
-est d'environ une unité d'alcool britannique par heure,
+En règle générale, on compte
+environ une unité d'alcool britannique par heure,
 soit 8 grammes d'alcool.
 Mais le rythme réel varie
 d'une personne à l'autre.
@@ -172,7 +172,7 @@ d'une personne à l'autre.
 Le café ne l'accélère pas.
 Une douche froide non plus,
 ni un grand verre d'eau.
-Ils peuvent vous faire sentir plus éveillé.
+Ils peuvent vous donner l'impression d'être plus éveillé.
 Ils ne vous rendent pas moins ivre.
 
 <!-- S31 -->
@@ -238,20 +238,20 @@ de la gueule de bois.
 Vous êtes simplement déshydraté.
 
 <!-- S41 -->
-Mais ça ne colle pas avec le moment.
+Mais la chronologie ne colle pas.
 
 <!-- S42 -->
 La gueule de bois culmine
 quand l'alcool dans le sang
 approche de zéro.
-La boisson est déjà partie,
+L'alcool est déjà éliminé,
 et c'est justement là que ça fait le plus mal.
 
 <!-- S43 -->
-Et quand des chercheurs ont mesuré
-des personnes ayant la gueule de bois,
+Et quand des chercheurs ont fait des mesures
+chez des personnes ayant la gueule de bois,
 les marqueurs de déshydratation
-ne suivaient pas de façon fiable leur malaise.
+ne reflétaient pas fidèlement à quel point ils allaient mal.
 La déshydratation y contribue.
 Mais ce n'est pas l'essentiel.
 
@@ -265,15 +265,15 @@ L'une est le système immunitaire.
 Après une forte consommation,
 les signaux qui alimentent l'inflammation
 augmentent dans le sang,
-du même genre que ceux qui vous rendent malade
+du même genre que ceux qui vous rendent patraque
 quand vous avez de la fièvre.
 
 <!-- S46 -->
 Une autre est le sommeil.
-Une dose plus forte peut vous faire
+Avec une dose plus forte, vous pouvez
 vous endormir plus vite.
-Mais elle morcelle la seconde moitié
-de la nuit.
+Mais dans la seconde moitié de la nuit,
+le sommeil devient haché.
 Vous vous réveillez tôt,
 et vous vous réveillez fatigué.
 
@@ -297,9 +297,9 @@ classe les boissons alcoolisées dans le groupe 1.
 Cancérogène pour l'homme.
 
 <!-- S50 -->
-C'est le même groupe que le tabagisme.
+Le tabagisme est dans ce même groupe.
 Ce qui paraît alarmant,
-jusqu'à ce que vous voyiez ce qu'il contient d'autre.
+jusqu'à ce que vous voyiez ce qu'on y trouve d'autre.
 La viande transformée. Le rayonnement solaire.
 
 <!-- S51 -->
@@ -360,7 +360,7 @@ sans la variante.
 C'est l'un des signes les plus clairs
 que le lien avec l'acétaldéhyde
 n'est pas qu'une théorie.
-Un gène qui augmente l'acétaldéhyde
+Un gène qui augmente le taux d'acétaldéhyde
 augmente aussi le risque.
 
 <!-- S60 -->
@@ -391,7 +391,7 @@ ou avaient eu des problèmes avec l'alcool.
 Mettez-les dans le groupe des non-buveurs,
 et les buveurs modérés ont l'air en bonne santé
 par comparaison.
-Les chercheurs parlent de « sick quitters » : ils ont arrêté parce que malades.
+Les chercheurs parlent de « sick quitters » : arrêt pour cause de maladie.
 
 <!-- S66 -->
 Alors comment savoir
@@ -431,7 +431,7 @@ puisse changer la quantité que vous buvez.
 <!-- S72 -->
 Si un peu d'alcool protégeait
 contre l'AVC,
-les hommes que leurs gènes faisaient moins boire
+les hommes qui buvaient moins à cause de leurs gènes
 auraient dû avoir plus d'AVC.
 
 <!-- S73 -->
@@ -439,17 +439,17 @@ Ce n'était pas le cas.
 Le risque d'AVC augmentait régulièrement
 avec la consommation
 que leurs gènes laissaient prévoir.
-Le creux protecteur
+La baisse protectrice du risque
 n'existait tout simplement pas.
 
 <!-- S74 -->
 Pour l'infarctus,
-le résultat n'était net dans aucun sens.
+le résultat n'a pas permis de trancher.
 Mais pour l'AVC, le verre bienfaisant
 n'a pas résisté au test.
 
 <!-- S75 -->
-Les visages rouges
+Les rougeurs
 qu'une seule bière peut provoquer
 ont aidé à trancher une question
 à laquelle les études ordinaires peinaient à répondre.
@@ -466,15 +466,15 @@ le risque supplémentaire est faible.
 Mais il n'est pas nul.
 
 <!-- S78 -->
-Mettons-y un chiffre.
+Passons aux chiffres.
 D'après des données australiennes,
-recalculées pour les portions américaines,
+recalculées selon le verre standard américain,
 environ 17 femmes sur 100
-qui boivent moins d'un verre par semaine
+qui boivent moins d'un verre standard par semaine
 développeront un cancer lié à l'alcool.
 
 <!-- S79 -->
-À un verre par jour,
+À un verre standard par jour,
 l'estimation est d'environ 19.
 C'est une moyenne pour une population,
 pas une prévision pour une femme en particulier.
@@ -496,7 +496,7 @@ presque tout votre corps,
 et ralentit l'organe avec lequel vous pensez.
 
 <!-- S83 -->
-Et en chemin, pour le décomposer,
+Et en le décomposant,
 votre corps fabrique quelque chose
 de plus nocif que ce que vous avez bu.
 
@@ -508,7 +508,7 @@ après la première gorgée.
 
 <!-- S85 -->
 Votre corps ne peut pas stocker l'alcool.
-Il doit le traiter au fur et à mesure.
+Il doit le traiter au fur et à mesure qu'il arrive.
 Pour lui, c'est une tâche.
 
 <!-- S86 -->

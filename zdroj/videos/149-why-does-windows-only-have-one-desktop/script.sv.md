@@ -1,6 +1,6 @@
 <!-- S01 -->
 Tänk dig att du startar en Windows-dator
-och inte hittar något aktivitetsfält, ingen Start-knapp
+och det finns inget aktivitetsfält, ingen Start-knapp
 och inte en enda ikon på skrivbordet.
 
 <!-- S02 -->
@@ -56,13 +56,13 @@ allt det är ett enda program, explorer.exe.
 
 <!-- S11 -->
 Ja, samma explorer.exe
-som du öppnar som Utforskaren för att titta på dina filer.
+som du öppnar när du vill titta på dina filer.
 Det gör två jobb,
 och de flesta lägger bara märke till det ena.
 
 <!-- S12 -->
 Det andra jobbet har ett namn: skalet.
-Det är lagret du rör vid.
+Det är lagret du arbetar med direkt.
 Under det finns kärnan, drivrutinerna
 och tjänsterna som håller Windows igång.
 
@@ -89,10 +89,10 @@ en enkel knapp för det.
 
 <!-- S15 -->
 Tre ord blandas ihop här.
-Skalet är det du startar saker från:
+Skalet är det du startar program från:
 aktivitetsfältet, menyerna, skrivbordet.
-En fönsterhanterare styr hur fönster
-placeras, staplas och får fokus.
+En fönsterhanterare styr var fönstren ligger,
+hur de överlappar och vilket som är aktivt.
 En skrivbordsmiljö
 får hela upplevelsen att hänga ihop.
 
@@ -110,12 +110,12 @@ och köpa en ersättare för Programhanteraren.
 
 <!-- S18 -->
 Norton Desktop for Windows
-gav dig ett eget skrivbord,
-egna filverktyg och en egen programstartare,
-ovanpå samma Windows som förut.
+gav dig sitt eget skrivbord,
+sina egna filverktyg och sin egen programstartare,
+och under ytan kördes samma Windows som förut.
 
 <!-- S19 -->
-Vissa datortillverkare bytte ut den
+Vissa datortillverkare bytte ut Programhanteraren
 innan kunden ens hade startat datorn.
 Packard Bells Navigator tog emot köparna
 med ett hus man kunde gå igenom, rum för rum.
@@ -143,7 +143,7 @@ en docka här, en klocka där,
 en meny som öppnades var du än högerklickade.
 
 <!-- S24 -->
-Teman delades som bakgrundsbilder.
+Teman delades precis som bakgrundsbilder.
 Vissa såg futuristiska ut.
 Vissa såg ut som en Unix-arbetsstation.
 Vissa lämnade nästan ingenting kvar på skärmen.
@@ -171,13 +171,13 @@ Teman ändrade färgerna och knapparna.
 Layouten var densamma.
 
 <!-- S29 -->
-Delvis minnet.
+Delvis på grund av minnet.
 På en dator med 128 megabyte
 lovade ett lättare skal mer utrymme
 för allt annat.
 
 <!-- S30 -->
-Och delvis Linux.
+Och delvis på grund av Linux.
 Där var det normalt att välja skrivbord,
 och vissa Windows-användare ville ha
 samma val.
@@ -229,7 +229,7 @@ Seelen UI gör det på ett annat sätt.
 Det ersätter inte explorer.exe.
 Det döljer aktivitetsfältet och har egna delar:
 en docka, en list, widgetar
-och en fönsterhanterare som lägger dina fönster sida vid sida.
+och en fönsterhanterare som ordnar dina fönster i ett rutnät.
 
 <!-- S39 -->
 Resultatet kan se ut som allt annat än Windows.
@@ -272,7 +272,7 @@ Inte för att det inte kan ha ett annat.
 Utan för att skrivbordet är produkten.
 
 <!-- S46 -->
-På Linux är skrivbordet ett val.
+På Linux väljer du skrivbord själv.
 Vissa distributioner ber dig välja ett
 medan du fortfarande installerar.
 KDE Plasma, GNOME, Xfce, Cinnamon...

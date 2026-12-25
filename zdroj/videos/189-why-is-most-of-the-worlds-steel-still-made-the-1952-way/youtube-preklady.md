@@ -27,7 +27,7 @@ stejně jako anglický: jen „jedna země“ a „stará auta a měděné kabel
 ## Suomi (`fi`)
 
 ```
-Miksi suurin osa maailman teräksestä tehdään yhä samoin kuin vuonna 1952?
+Miksi suurin osa maailman teräksestä tehdään yhä vuoden 1952 menetelmällä?
 ```
 
 ```
@@ -75,7 +75,7 @@ Kaikki muut arkistokuvat ovat tekijänoikeusvapaita (public domain).
 ## Français (`fr`)
 
 ```
-Pourquoi la majeure partie de l'acier mondial est-elle toujours fabriquée comme en 1952 ?
+Pourquoi l'essentiel de l'acier mondial est-il toujours fabriqué selon la méthode de 1952 ?
 ```
 
 ```
@@ -171,7 +171,7 @@ Semua gambar arsip lainnya berada dalam domain publik.
 ## Italiano (`it`)
 
 ```
-Perché la maggior parte dell'acciaio del mondo si fa ancora come nel 1952?
+Perché la maggior parte dell'acciaio del mondo si fa ancora con il metodo del 1952?
 ```
 
 ```
@@ -219,7 +219,7 @@ Tutte le altre immagini d’archivio sono di pubblico dominio.
 ## Deutsch (`de`)
 
 ```
-Warum wird der meiste Stahl der Welt immer noch wie 1952 hergestellt?
+Warum wird der meiste Stahl der Welt immer noch nach dem Verfahren von 1952 hergestellt?
 ```
 
 ```
@@ -267,7 +267,7 @@ Alle übrigen Archivbilder sind gemeinfrei.
 ## Polski (`pl`)
 
 ```
-Dlaczego większość stali na świecie wciąż powstaje tak jak w 1952 roku?
+Dlaczego większość stali na świecie wciąż powstaje metodą z 1952 roku?
 ```
 
 ```
@@ -411,7 +411,7 @@ Diğer tüm arşiv görselleri kamu malıdır.
 ## Українська (`uk`)
 
 ```
-Чому більшість світової сталі досі виробляють так, як у 1952 році?
+Чому більшість світової сталі досі виробляють способом 1952 року?
 ```
 
 ```
@@ -507,7 +507,7 @@ Tất cả các hình ảnh lưu trữ khác thuộc phạm vi công cộng.
 ## Čeština (`cs`)
 
 ```
-Proč se většina světové oceli pořád vyrábí jako v roce 1952?
+Proč se většina světové oceli pořád vyrábí způsobem z roku 1952?
 ```
 
 ```
@@ -555,7 +555,7 @@ Všechny ostatní archivní snímky jsou volná díla.
 ## Español (`es`)
 
 ```
-¿Por qué la mayor parte del acero del mundo se sigue fabricando como en 1952?
+¿Por qué la mayor parte del acero del mundo se sigue fabricando con el método de 1952?
 ```
 
 ```
@@ -603,7 +603,7 @@ Todas las demás imágenes de archivo son de dominio público.
 ## Svenska (`sv`)
 
 ```
-Varför tillverkas det mesta av världens stål fortfarande som 1952?
+Varför tillverkas det mesta av världens stål fortfarande med 1952 års metod?
 ```
 
 ```

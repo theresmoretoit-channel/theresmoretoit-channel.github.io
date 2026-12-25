@@ -31,13 +31,13 @@ Rồi chuyến bay tiếp tục.
 
 <!-- S07 -->
 Nghĩ kỹ thì điều đó thật lạ.
-Một tia sét mạnh có thể mang
-200.000 ampe.
+Một tia sét mạnh có thể mang theo
+dòng điện 200.000 ampe.
 
 <!-- S08 -->
 Và chiếc máy bay mà nó đi qua
-đang chở hàng tấn nhiên liệu,
-phần lớn nằm trong cánh.
+đang mang theo hàng tấn nhiên liệu,
+trong đó một phần đáng kể nằm trong cánh.
 
 <!-- S09 -->
 Vậy tại sao không có gì xảy ra?
@@ -66,7 +66,7 @@ trong một tia sáng xanh lục.
 <!-- S13 -->
 Tại sao cách đó lại hiệu quả?
 Dưới một đám mây dông,
-không khí chịu một điện trường khổng lồ.
+không khí chịu tác động của một điện trường cực mạnh.
 Nhưng không khí là chất cách điện rất tốt.
 Tia sét cần một chỗ để bắt đầu.
 
@@ -74,7 +74,7 @@ Tia sét cần một chỗ để bắt đầu.
 Một vật dẫn dài và mảnh
 chính là chỗ như thế.
 Ở hai đầu của nó,
-điện trường dồn lại,
+điện trường tập trung lại,
 cho đến khi đủ mạnh
 để xé toạc không khí.
 
@@ -84,14 +84,14 @@ Mũi, đầu cánh, đuôi.
 Chỉ là không có sợi dây.
 
 <!-- S16 -->
-Bay vào đúng phần của một đám mây,
-và tia lửa bắt đầu mọc ra
+Khi máy bay bay vào đúng vùng trong đám mây,
+các tia lửa điện bắt đầu phát triển
 từ cả hai đầu cùng lúc.
 Chúng vươn ra theo hai hướng ngược nhau,
 về phía những vùng mang điện tích trái dấu.
 
 <!-- S17 -->
-Khi chúng nối lại với nhau,
+Khi kênh sét được nối thông,
 máy bay không phải là mục tiêu.
 Nó là một đoạn của tia sét,
 nằm đâu đó ở giữa.
@@ -106,7 +106,7 @@ Chuyện này chủ yếu xảy ra trong mây,
 khi máy bay đang lên cao
 hoặc đang hạ độ cao để hạ cánh,
 ở độ cao vài kilômét,
-nơi không khí gần điểm đóng băng.
+nơi nhiệt độ không khí gần mức đóng băng.
 
 <!-- S20 -->
 Thường là khi không có cơn dông nào
@@ -116,7 +116,7 @@ ngay gần đó.
 Bằng chứng nổi tiếng nhất cho điều này
 thậm chí không phải là máy bay.
 Vào tháng 11 năm 1969,
-Apollo 12 phóng vào những đám mây xám đang mưa,
+Apollo 12 phóng lên giữa trời mưa, bay vào mây xám,
 khi trong vùng không hề có sét.
 
 <!-- S22 -->
@@ -131,7 +131,7 @@ Các số liệu của tàu vũ trụ loạn hết cả lên.
 Một kiểm soát viên dưới mặt đất
 nhớ ra một công tắc ít người biết đến.
 Phi hành đoàn gạt công tắc,
-số liệu trở lại,
+các số liệu trở lại bình thường,
 và Apollo 12 tiếp tục bay lên Mặt Trăng.
 
 <!-- S23 -->
@@ -142,7 +142,7 @@ Dòng điện làm gì?
 <!-- S24 -->
 Thường thì nó đi vào ở một cạnh sắc,
 như mũi hoặc đầu cánh,
-và đi ra ở một chỗ khác,
+và đi ra ở một cạnh sắc khác,
 thường là đuôi.
 
 <!-- S25 -->
@@ -155,7 +155,7 @@ và qua phần khung bên dưới.
 Để làm được điều đó,
 mọi bộ phận phải được nối
 với bộ phận kế tiếp.
-Các tấm vỏ, cửa và bề mặt điều khiển
+Các tấm vỏ, cửa và các bề mặt chuyển động
 được nối với nhau bằng dải kim loại
 hoặc chi tiết kẹp chặt,
 để dòng điện có thể đi qua giữa chúng.
@@ -164,8 +164,8 @@ hoặc chi tiết kẹp chặt,
 Một mối nối kém
 có thể buộc dòng điện
 phóng hồ quang qua một khe hở.
-Và đó là nơi nó đốt cháy,
-tạo vết rỗ, hoặc tóe lửa.
+Chính ở đó có thể xuất hiện vết cháy,
+vết rỗ hoặc tia lửa điện.
 
 <!-- S26 -->
 Một tia chớp có thể kéo dài
@@ -175,7 +175,7 @@ hàng chục mét,
 nhưng kênh sét vẫn ở nguyên chỗ cũ.
 
 <!-- S27 -->
-Vì vậy, điểm tia sét chạm vào
+Vì vậy, điểm tia sét chạm vào máy bay
 nhảy dần về phía sau dọc theo lớp vỏ,
 để lại một hàng vết cháy nhỏ,
 như những mũi khâu.
@@ -187,7 +187,7 @@ thành một kết cấu dẫn điện duy nhất.
 Chính kết cấu đó che chắn cho những người bên trong.
 
 <!-- S28b -->
-Các thiết bị điện tử cần được giúp nhiều hơn.
+Các thiết bị điện tử cần được bảo vệ thêm.
 Trường điện từ của cú sét
 vẫn có thể chạm tới dây dẫn
 và cảm ứng các xung điện trong đó,
@@ -197,9 +197,9 @@ và thử nghiệm để chịu được chúng.
 <!-- S28c -->
 Vì thế, việc bảo vệ có nhiều lớp.
 Các hệ thống quan trọng được nhân đôi,
-và các bản sao được đặt tách xa nhau.
+và các bộ được lắp cách xa nhau.
 Cáp được bọc chống nhiễu
-và đi dây theo quy tắc nghiêm ngặt.
+và được bố trí theo quy tắc nghiêm ngặt.
 Thiết bị có bảo vệ chống xung,
 và phần mềm được xây dựng
 để phát hiện và xử lý dữ liệu bị hỏng.
@@ -223,8 +223,8 @@ Nơi tia sét bị kéo rê dọc theo máy bay.
 Và nơi nó chỉ đi xuyên qua.
 
 <!-- S32 -->
-Mỗi vùng được chế tạo
-cho dòng điện mà nó có thể phải chịu.
+Mỗi vùng được thiết kế
+để chịu được dòng điện dự kiến ở đó.
 Bài thử tiêu chuẩn khắc nghiệt nhất
 dùng dòng điện lên tới
 200.000 ampe.
@@ -249,7 +249,7 @@ Nhưng có một nơi
 mà một tia lửa đặc biệt nguy hiểm.
 
 <!-- S36 -->
-Máy bay chở khách mang phần lớn nhiên liệu
+Máy bay chở khách chứa một phần đáng kể nhiên liệu
 trong các thùng nằm bên trong cánh.
 Và phía trên nhiên liệu
 có một lớp hơi,
@@ -276,7 +276,7 @@ Các nhà điều tra không bao giờ tìm ra
 chính xác tia lửa đã hình thành ở đâu.
 
 <!-- S41 -->
-Vì vậy, câu trả lời phải nằm
+Vì vậy, biện pháp bảo vệ phải có
 ở khắp mọi nơi cùng lúc.
 
 <!-- S41b -->
@@ -329,7 +329,7 @@ vào trong thùng.
 
 <!-- S44 -->
 Năm 1996,
-chuyến bay TWA 800 phát nổ ngoài khơi New York.
+chiếc máy bay chuyến TWA 800 nổ tung ngoài khơi New York.
 Lần này không phải do sét,
 nhưng vẫn là kẻ thù cũ:
 hơi trong thùng nhiên liệu.
@@ -358,7 +358,7 @@ cho máy bay làm bằng nhôm.
 <!-- S48 -->
 Rồi một thế hệ máy bay chở khách mới
 bắt đầu dùng vật liệu composite
-cho phần lớn kết cấu.
+cho một phần đáng kể kết cấu.
 
 <!-- S49 -->
 Khoảng một nửa chiếc Boeing 787,
@@ -377,7 +377,7 @@ thì không.
 
 <!-- S51 -->
 Nếu sét đánh vào composite không được bảo vệ,
-dòng điện không có đường đi dễ dàng.
+dòng điện khó tìm được đường đi.
 Nó có thể làm vật liệu quá nóng,
 làm hỏng các lớp của nó
 và tạo hồ quang ở những mép hở
@@ -386,19 +386,19 @@ hoặc quanh các chi tiết kẹp chặt.
 <!-- S51b -->
 Bên trong thùng nhiên liệu,
 một hồ quang như vậy chính là tia lửa điện
-mà cả thiết kế muốn ngăn chặn.
+mà toàn bộ thiết kế nhằm ngăn chặn.
 
 <!-- S52 -->
 Vì thế, chiếc lồng kim loại
 mà nhôm từng cho không
-đã phải được xây lại bên trong.
+phải được tích hợp lại vào kết cấu.
 
 <!-- S53 -->
 Trên khắp đôi cánh composite của 787,
 một lưới kim loại mịn
 giúp phân tán dòng điện.
-Những vùng composite khác
-dùng lá kim loại và dải kim loại dẫn điện.
+Ở những vùng composite khác,
+người ta dùng lá kim loại và dải kim loại dẫn điện.
 
 <!-- S54 -->
 Các chi tiết kẹp chặt quan trọng trong thùng
@@ -421,20 +421,20 @@ lại là thứ khởi phát tia sét.
 Vì vậy, các kỹ sư không chỉ hỏi
 liệu máy bay có bị đánh hay không.
 Họ hỏi tia sét sẽ chạm vào đâu,
-sẽ bị kéo rê đến đâu,
+sẽ bị kéo rê qua những chỗ nào,
 sẽ đi ra ở đâu,
 và nơi nào nó tuyệt đối không được chạm tới.
 
 <!-- S58 -->
 Nó đi theo một con đường
 đã được quyết định từ nhiều năm trước,
-bởi những người sẽ không bao giờ thấy nó.
+bởi những người sẽ không bao giờ thấy tia sét đó.
 
 <!-- S59 -->
 Tia chớp bạn thấy từ ghế ngồi
 không có nghĩa là máy bay gặp may.
-Đó là máy bay đang làm
-đúng điều mà nó được chế tạo để làm.
+Đó là máy bay đang hoạt động
+đúng như nó được thiết kế.
 
 <!-- S60 -->
 Vậy mình có một câu hỏi cho bạn.

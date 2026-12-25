@@ -90,7 +90,7 @@ O caso mais famoso
 envolve um cientista.
 Em 1753, em São Petersburgo,
 Georg Richmann estava medindo
-a eletricidade de uma tempestade
+a eletricidade atmosférica numa tempestade
 com uma barra de ferro.
 
 <!-- S15 -->
@@ -122,7 +122,7 @@ na casa dele, ali perto, no mesmo momento.
 Ele sobreviveu.
 
 <!-- S18 -->
-Lido com atenção,
+Lendo o relato com atenção,
 parece um acidente comum
 causado por um raio.
 Os casos mais famosos
@@ -152,7 +152,7 @@ você precisa primeiro ter uma ideia
 do que ele é.
 
 <!-- S23 -->
-Em 2000, dois pesquisadores da Nova Zelândia,
+Em 2000, dois pesquisadores na Nova Zelândia,
 John Abrahamson e James Dinniss,
 propuseram que, quando um raio atinge o solo,
 ele pode vaporizar o silício que há nele.
@@ -167,7 +167,7 @@ Essa ideia pode ser testada.
 Em 2006, na Universidade de Tel Aviv,
 engenheiros concentraram micro-ondas
 sobre um pedaço de silício.
-Eles derreteram um ponto minúsculo,
+Eles derreteram o silício num ponto minúsculo,
 e dele subiu
 uma bola de fogo brilhante.
 
@@ -175,7 +175,7 @@ uma bola de fogo brilhante.
 Ela tinha uns 3 centímetros de diâmetro.
 Brilhava enquanto
 as micro-ondas estavam ligadas.
-Quando elas paravam, sumia
+Assim que as desligaram, ela sumiu
 em poucos centésimos de segundo.
 
 <!-- S27 -->
@@ -183,7 +183,7 @@ Um ano depois, no Brasil,
 pesquisadores criaram um arco elétrico
 sobre uma fina lâmina de silício.
 Bolas brilhantes, no máximo do tamanho
-bolinhas de pingue-pongue, saíram voando dela,
+de bolinhas de pingue-pongue, saíram voando dela,
 e algumas duraram até 8 segundos.
 
 <!-- S28 -->
@@ -219,9 +219,9 @@ Ela brilhou por cerca de um segundo e meio.
 Nesse tempo, se deslocou
 uns 10 metros para o lado
 e subiu um pouco.
-A cor dela passou de branca
-para um brilho avermelhado,
-e depois ela se apagou.
+O brilho dela passou de branco
+para avermelhado,
+e depois foi se apagando.
 
 <!-- S33 -->
 Eles não estavam procurando raios globulares.
@@ -231,8 +231,8 @@ Parece ser o primeiro espectro
 de um raio globular já registrado.
 
 <!-- S34 -->
-A luz dela continha
-silício, ferro e cálcio.
+Na luz dela havia sinais
+de silício, ferro e cálcio.
 Os elementos do solo.
 Isso bate com a ideia do solo.
 
@@ -250,7 +250,7 @@ atrás de janelas e portas fechadas.
 
 <!-- S37 -->
 Esses relatos são difíceis
-de encaixar com poeira queimando.
+de explicar com poeira queimando.
 Pode estar acontecendo outra coisa.
 
 <!-- S38 -->
@@ -263,17 +263,17 @@ Onde as ondas se acumulam,
 o ar começa a brilhar.
 
 <!-- S39 -->
-Ondas de rádio atravessam o vidro,
+Ondas de rádio podem atravessar o vidro,
 então a ideia oferece
 uma explicação possível.
 Mas ela precisa de uma fonte forte de ondas
-que ninguém encontrou de forma convincente
-numa tempestade.
+que ninguém demonstrou de forma convincente
+existir numa tempestade.
 
 <!-- S40 -->
-Então uma ideia bate com o solo,
-outra talvez bata com as janelas,
-e nenhuma bate com tudo.
+Então uma ideia combina com o solo,
+outra talvez combine com as janelas,
+e nenhuma combina com tudo.
 
 <!-- S41 -->
 Então, em 2010, dois físicos
@@ -286,14 +286,14 @@ não houver bola nenhuma?
 Pesquisadores conseguem fazer alguém ver luz
 sem nada na frente dos olhos.
 Um campo magnético forte e variável
-mantido perto da nuca
+gerado perto da parte de trás da cabeça
 faz o cérebro ver clarões e formas.
 É uma técnica comum
 na pesquisa sobre o cérebro.
 
 <!-- S43 -->
 E um raio de longa duração,
-que pisca
+cujas descargas se repetem
 pelo mesmo canal
 por um segundo ou mais,
 gera um campo magnético
@@ -320,7 +320,7 @@ os campos ficaram
 mais de 10 vezes mais fracos.
 Para enganar o cérebro,
 seria preciso estar a poucos metros
-do raio.
+do ponto onde o raio caiu.
 
 <!-- S47 -->
 O próprio olho é mais fácil de enganar.

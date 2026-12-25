@@ -13,7 +13,7 @@ bitmeyen yükleme göstergeleri gösterdiğini bulmuştu.
 
 <!-- S03 -->
 Peki çözüm?
-Ağa ya da diske ihtiyaç duyabilecek
+Ağa ya da diske erişim gerektirebilecek
 işlerin büyük bir kısmı,
 kullanıcı arayüzünü çalıştıran
 iş parçacığından başka yere taşındı.
@@ -26,12 +26,12 @@ iş parçacığında mı çalıştırıyorlardı?
 <!-- S05 -->
 Görünüşe göre, evet.
 Bir dosyanın OneDrive'da
-mevcut olup olmadığını kontrol etmek,
+erişilebilir olup olmadığını kontrol etmek,
 pencereyi çizen ve tıklamalarına yanıt veren
 iş parçacığının ta kendisini bekletebiliyordu.
 
 <!-- S06 -->
-Grafik uygulamalar geliştiren
+Grafik arayüzlü uygulamalar geliştiren
 programcıların çoğu için
 bu, öğrendikleri
 ilk kurallardan biridir.
@@ -46,7 +46,7 @@ Ve çözüm neden
 
 <!-- S08 -->
 Temelden başlayalım.
-Grafik uygulamaların çoğunda
+Grafik arayüzlü uygulamaların çoğunda
 kullanıcı arayüzü için
 tek bir ana iş parçacığı vardır.
 
@@ -108,9 +108,9 @@ hiçbir şey için bekletme.
 <!-- S17 -->
 Yavaş bir disk. Bir ağ sürücüsü.
 Uzak bir sunucu. Büyük bir hesaplama.
-Bu tür işlerin yeri başka bir yerdir:
-bir arka plan iş parçacığı
-ya da eşzamansız bir çağrı.
+Bu tür işler başka yerde yapılmalı:
+bir arka plan iş parçacığında
+ya da eşzamansız bir çağrıyla.
 
 <!-- S18 -->
 İster C++ Builder ile başlamış ol,
@@ -130,14 +130,14 @@ Bir tıklama hiçbir şey yapmıyorsa,
 uygulama bozuk gibi gelir.
 
 <!-- S21 -->
-O zaman neden tüm yavaş işleri
+O zaman neden zaman alan tüm işleri
 basitçe başka bir iş parçacığına taşıyıp
 işi bitirmiyoruz?
 
 <!-- S22 -->
 Çünkü arka plan iş parçacığı
 cevabı bulabilir,
-ama öylece pencereye uzanıp
+ama öylece pencereye erişip
 onu değiştiremez.
 Sonucu arayüz iş parçacığına
 geri iletmesi gerekir.
@@ -158,10 +158,10 @@ Bir yer tutucu. Dönen bir simge.
 
 <!-- S25 -->
 İşi başka bir iş parçacığına taşımak
-kolay kısmıdır.
+işin kolay kısmıdır.
 Zor olan,
-cevabı henüz bilmediğin
-o an için tasarım yapmaktır.
+cevabı henüz bilmediğin anı
+hesaba katarak tasarlamaktır.
 
 <!-- S26 -->
 Bunu aklında tut,
@@ -169,18 +169,18 @@ Bunu aklında tut,
 tam da burada zorlandı.
 
 <!-- S27 -->
-Açıklama, Microsoft'un Windows çekirdeğinden
+Açıklamayı, Microsoft'un Windows çekirdeğinden
 sorumlu kurumsal başkan yardımcısı
-Ian LeGrow'dan geldi;
-Microsoft Ignite'ta soruları yanıtlarken.
+Ian LeGrow, Microsoft Ignite'ta
+soruları yanıtlarken yaptı.
 
 <!-- S28 -->
 Örneklerden biri, Gezgin'in
 durmadan sorduğu bir soruydu.
 LeGrow'un sözleriyle:
 "Ah, o OneDrive dosyası
-mevcut mu, değil mi?
-Bir ağ kontrolü yapayım."
+erişilebilir mi, değil mi?
+Ağ üzerinden kontrol edeyim."
 
 <!-- S29 -->
 Bunun ne demek olduğunu düşün.
@@ -189,7 +189,7 @@ Bir klasör açıyorsun.
 yalnızca bulutta var olabilir.
 
 <!-- S30 -->
-Bunu öğrenmek ağ gerektirebilir.
+Bunu öğrenmek için ağa erişmek gerekebilir.
 Ve bu kontrol arayüz iş parçacığında çalışıyorsa,
 bütün pencere cevabı bekler.
 
@@ -211,7 +211,7 @@ bir şeyler getiriyorlardı.
 <!-- S33 -->
 Teknoloji sitesi Windows Latest'in
 anlattığına göre,
-o öğeler doldukça
+o öğeler yüklendikçe
 menü büyüyor
 ve imlecin altında kayıyordu,
 bu yüzden insanlar yanlış öğeye tıklıyordu.
@@ -219,9 +219,9 @@ bu yüzden insanlar yanlış öğeye tıklıyordu.
 <!-- S34 -->
 Bu, az önceki zor kısım.
 Menü,
-içinde ne olacağını bilmeden önce açıldı,
-sonra da elinin altında
-kendini yeniden düzenledi.
+içinde ne olacağını daha bilmeden açıldı,
+sonra da öğeleri imlecin altında
+yer değiştirdi.
 
 <!-- S35 -->
 Sadece yavaş değil.
@@ -230,12 +230,12 @@ Kullanması da tatsız.
 <!-- S36 -->
 LeGrow düzeltmeyi
 kapsamlı bir temizlik olarak tanımladı.
-Ağa ya da disk kontrolüne
-ihtiyaç duyabilecek pek çok şey
+Ağ erişimi ya da disk kontrolü
+gerektirebilecek pek çok şey
 ayrı iş parçacıklarına taşındı.
 
 <!-- S37 -->
-Microsoft bunun, Gezgin'deki
+Microsoft bununla Gezgin'deki
 donmaya yol açan şeylerin
 yaklaşık %80'inden kurtulduğunu söylüyor.
 
@@ -257,8 +257,8 @@ bunun gerçekte ne kadar işe yaradığını
 Yine de düzeltmenin ne olduğuna bak.
 Yeni bir görüntüleme motoru değil.
 Yeni bir dosya sistemi değil.
-Yalnızca yavaş işi, pencereyi çalışır durumda tutan
-iş parçacığından uzaklaştırmak.
+Yalnızca zaman alan işleri, pencereyi
+çalışır tutan iş parçacığından uzaklaştırmak.
 
 <!-- S41 -->
 Peki o iş
@@ -305,13 +305,13 @@ tek başına muhtemelen zararsız görünüyordu.
 <!-- S47 -->
 Bir kestirmeden gidilir.
 Bir bağımlılık kalıcı hâle gelir.
-Basit başlayan bir bileşen
+Başta basit olan bir bileşen
 sonunda birbiriyle ilgisiz
 on şeyden sorumlu olur.
 
 <!-- S48 -->
 Bir bileşen başka birini çağırır.
-O da başka bir şeye sorar.
+O da başka bir bileşene sorar.
 Ve zincirin bir yerinde
 masum görünen bir çağrı
 ağı bekler.
@@ -331,8 +331,8 @@ açılmasının çok uzun sürdüğünü
 ve bazen donduğunu yazdı.
 
 <!-- S51 -->
-Microsoft, Gezgin'i daha hızlı hissettirmeyi
-gerçekten denedi.
+Microsoft, Gezgin'in daha hızlı görünmesi için
+gerçekten uğraştı.
 2025'te Gezgin'i
 sen daha açmadan
 arka planda yüklemeyi test etmeye başladı.
@@ -348,14 +348,14 @@ bunun faydası olmaz.
 
 <!-- S53 -->
 Bir uygulamayı
-daha hızlı görünür kılmakla,
+daha hızlıymış gibi göstermekle,
 sürekli takılmasının
-nedenini düzeltmek
+nedenini ortadan kaldırmak
 arasında fark var.
 
 <!-- S54 -->
-Ve işin iş parçacıklarından
-daha ilginç hâle geldiği yer burası.
+Ve işte burada konu
+iş parçacıklarından daha ilginç hâle geliyor.
 Dosya Gezgini'nin OneDrive'dan
 haberdar olmasında yanlış bir şey yok.
 
@@ -405,7 +405,7 @@ insanların Windows uygulamaları
 geliştirmek için kullandığı araçları
 ve onlara
 arayüz iş parçacığını bloklamamalarını
-söyleyen belgeleri yapıyor.
+söyleyen belgeleri üretiyor.
 
 <!-- S62 -->
 Sorun şuydu:
@@ -442,9 +442,9 @@ Herkese ulaştığında
 nasıl hissettireceğini göreceğiz.
 
 <!-- S67 -->
-Ama ders,
-tek bir dosya yöneticisinden daha büyük.
-Yazılım, her özellik çalıştığı için
+Ama buradan çıkarılacak ders
+tek bir dosya yöneticisiyle sınırlı değil.
+Yazılım, sırf her özellik çalıştığı için
 kaliteli kalmaz.
 Kurallar yüzüncü özelliğe de
 ilk özelliğe olduğu kadar
@@ -453,7 +453,7 @@ uygulandığında kaliteli kalır.
 <!-- S68 -->
 O zaman sana bir sorum var.
 Bilgisayarındaki hangi program
-olmaması gerekirken hâlâ donuyor,
+donmaması gerekirken hâlâ donuyor,
 ve sence
 neyi bekliyor?
 Yorumlarda bana yaz.

@@ -13,9 +13,9 @@ indicadores de carga interminables.
 
 <!-- S03 -->
 ¿Y la solución?
-Gran parte del trabajo que podía necesitar
+Muchas tareas para las que podía hacer falta
 la red o el disco
-se sacó del hilo
+se sacaron del hilo
 que ejecuta la interfaz de usuario.
 
 <!-- S04 -->
@@ -53,7 +53,7 @@ para la interfaz de usuario.
 <!-- S09 -->
 Se encarga de los clics del ratón,
 del teclado y de los eventos de la ventana,
-y mantiene al día
+y mantiene actualizado
 lo que ves en la pantalla.
 
 <!-- S10 -->
@@ -103,17 +103,17 @@ está ocupado esperando.
 Por eso una de las primeras reglas
 al construir una interfaz gráfica es:
 nunca hagas que el hilo de la interfaz espere
-por nada que pueda ser lento.
+a algo que pueda ser lento.
 
 <!-- S17 -->
 Un disco lento. Una unidad de red.
 Un servidor remoto. Un cálculo grande.
 Ese trabajo va en otro sitio,
 en un hilo en segundo plano,
-o detrás de una llamada asíncrona.
+o en una llamada asíncrona.
 
 <!-- S18 -->
-Tanto si empezaste con C++ Builder,
+Da igual si empezaste con C++ Builder,
 con Qt o con una app de Android,
 te topaste con esta regla muy pronto.
 
@@ -131,7 +131,7 @@ la aplicación parece rota.
 
 <!-- S21 -->
 Entonces, ¿por qué no mover sin más
-todo el trabajo lento a otro hilo
+todas las operaciones lentas a otro hilo
 y olvidarse del asunto?
 
 <!-- S22 -->
@@ -159,8 +159,8 @@ Una opción de menú que dice «cargando».
 <!-- S25 -->
 Mover trabajo a otro hilo
 es la parte fácil.
-Lo difícil es pensar
-qué hacer en el momento
+Lo difícil es diseñar pensando
+en el momento
 en que todavía no sabes la respuesta.
 
 <!-- S26 -->
@@ -172,7 +172,7 @@ es donde el Explorador de archivos tropezó.
 La explicación vino de Ian LeGrow,
 vicepresidente corporativo de Microsoft
 responsable del núcleo de Windows,
-respondiendo preguntas en Microsoft Ignite.
+cuando respondía preguntas en Microsoft Ignite.
 
 <!-- S28 -->
 Un ejemplo era una pregunta
@@ -180,7 +180,7 @@ que el Explorador se hacía una y otra vez.
 En palabras de LeGrow:
 «Oh, ¿ese archivo de OneDrive
 está disponible o no?
-Haré una comprobación de red».
+Lo comprobaré por la red».
 
 <!-- S29 -->
 Piensa en lo que eso significa.
@@ -213,7 +213,7 @@ Según lo describió
 el sitio tecnológico Windows Latest,
 el menú crecía
 y se desplazaba bajo el cursor
-a medida que esas opciones iban apareciendo,
+a medida que esas opciones se iban completando,
 así que la gente hacía clic en la opción equivocada.
 
 <!-- S34 -->
@@ -221,7 +221,7 @@ Esa es la parte difícil de antes.
 El menú apareció
 antes de saber qué contenía,
 y luego se reorganizó
-bajo tu mano.
+justo bajo tu cursor.
 
 <!-- S35 -->
 No es solo lento.
@@ -230,7 +230,7 @@ Es desagradable de usar.
 <!-- S36 -->
 LeGrow describió la solución
 como una limpieza a fondo.
-Muchas de las cosas que podían necesitar
+Muchas de las cosas para las que podía hacer falta
 la red o una comprobación de disco
 se trasladaron a hilos separados.
 
@@ -257,12 +257,12 @@ cuánto ayuda de verdad.
 Aun así, fíjate en qué consiste la solución.
 No es un nuevo motor de renderizado.
 No es un nuevo sistema de archivos.
-Es sacar el trabajo lento del hilo
+Es sacar las operaciones lentas del hilo
 que mantiene viva la ventana.
 
 <!-- S41 -->
 Entonces, ¿cómo acabó ese trabajo
-ahí en primer lugar?
+ahí, para empezar?
 No hace falta adivinarlo.
 LeGrow lo dijo directamente:
 
@@ -318,7 +318,7 @@ espera a la red.
 
 <!-- S49 -->
 Todo sigue funcionando
-casi siempre,
+la mayor parte del tiempo,
 así que nadie quiere arriesgarse
 a tocarlo.
 
@@ -334,8 +334,8 @@ y a veces se congelaban.
 Microsoft sí intentó
 que el Explorador pareciera más rápido.
 En 2025 empezó a probar
-cargar el Explorador en segundo plano,
-antes incluso de que lo abras.
+a cargar el Explorador en segundo plano,
+antes incluso de que lo abrieras.
 Y en junio de 2026,
 una actualización aceleró su arranque.
 
@@ -350,12 +350,12 @@ algo en la red.
 Hay una diferencia
 entre hacer que una aplicación
 parezca más rápida,
-y arreglar la razón
-por la que se atasca una y otra vez.
+y eliminar la causa
+de que se atasque una y otra vez.
 
 <!-- S54 -->
-Y aquí es donde la cosa se vuelve
-más interesante que los hilos.
+Y aquí la cosa se pone
+más interesante que lo de los hilos.
 No tiene nada de malo
 que el Explorador de archivos conozca OneDrive.
 
@@ -367,9 +367,9 @@ de un gestor de archivos moderno.
 
 <!-- S56 -->
 El problema empieza
-cuando la respuesta de OneDrive
-decide si el Explorador
-puede responderte a ti.
+cuando de que OneDrive responda
+depende que el Explorador
+pueda responderte a ti.
 Eso ya no es integración.
 Eso es dependencia.
 
@@ -401,7 +401,7 @@ que el Explorador de archivos fuera rápido.
 
 <!-- S61 -->
 Microsoft hace Windows,
-las herramientas que la gente usa
+las herramientas que usan los desarrolladores
 para crear aplicaciones de Windows,
 y la documentación
 que les dice
@@ -414,7 +414,7 @@ no se hizo cumplir de forma constante
 a medida que el software evolucionaba.
 
 <!-- S63 -->
-Una interfaz que responde al instante
+Una interfaz que responde con agilidad
 no debería ser algo que se anuncia
 como una mejora de rendimiento.
 Debería ser un requisito
@@ -438,7 +438,7 @@ esperando a la red.
 Microsoft dice
 que ya ha hecho buena parte de eso en el Explorador.
 Si se confirma, es una buena noticia.
-Ya veremos qué tal se siente
+Ya veremos cómo se nota
 cuando llegue a todo el mundo.
 
 <!-- S67 -->

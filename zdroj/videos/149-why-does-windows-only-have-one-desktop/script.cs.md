@@ -56,7 +56,7 @@ to všechno je jeden program, explorer.exe.
 
 <!-- S11 -->
 Ano, tentýž explorer.exe,
-ve kterém si v Průzkumníku procházíš soubory.
+který otevíráš, když si procházíš soubory.
 Dělá dvě práce
 a většina lidí si všimne jen jedné.
 
@@ -75,8 +75,8 @@ a všechna ostatní okna fungují dál.
 
 <!-- S14 -->
 Spusť ho znovu a plocha je zpátky.
-Jasnější důkaz snad ani neexistuje,
-že plocha je prostě další program.
+Jasnější důkaz toho, že plocha
+je prostě další program, snad ani neexistuje.
 
 <!-- S14b -->
 Jestli sis někdy změnil spouštěč
@@ -92,12 +92,12 @@ Tři pojmy se tu pletou.
 Shell je to, odkud věci spouštíš:
 hlavní panel, nabídky, plocha.
 Správce oken řídí, kde okna leží,
-co je nahoře a které má fokus.
+jak se překrývají a které je aktivní.
 Desktopové prostředí
 to všechno spojí do jednoho celku.
 
 <!-- S16 -->
-Na Linuxu jdou ty kusy
+Na Linuxu se dají tyhle části
 kombinovat mnoha různými způsoby.
 Ve Windows výměna shellu
 nenahradí systémovou správu oken
@@ -110,12 +110,12 @@ a koupit náhradu za Správce programů.
 
 <!-- S18 -->
 Norton Desktop for Windows
-ti dal vlastní plochu,
+ti dal svou vlastní plochu,
 vlastní nástroje pro práci se soubory a vlastní spouštěč,
 a pod tím pořád tentýž Windows.
 
 <!-- S19 -->
-Někteří výrobci počítačů ho vyměnili
+Někteří výrobci Správce programů vyměnili
 dřív, než zákazník počítač vůbec zapnul.
 Navigator od Packard Bell vítal kupující
 domem, kterým se dalo projít místnost po místnosti.
@@ -137,13 +137,13 @@ unixového správce oken podle vzoru NeXTSTEPu
 od firmy, kterou Steve Jobs založil po odchodu z Applu.
 
 <!-- S23 -->
-LiteStep neměl nabídku Start, dokud sis ji nepostavil.
+LiteStep neměl nabídku Start, pokud sis ji nesestavil.
 Všechno byl modul:
 tady dok, tam hodiny,
 nabídka, která se otevřela, kdekoli jsi klikl pravým.
 
 <!-- S24 -->
-Motivy se sdílely jako tapety.
+Motivy se sdílely stejně jako tapety.
 Některé vypadaly futuristicky.
 Některé jako unixová pracovní stanice.
 Některé na obrazovce nenechaly skoro nic.
@@ -189,7 +189,7 @@ z roku 2014, pořád označená jako alfa.
 Emerge Desktop a SharpEnviro taky skončily.
 
 <!-- S32 -->
-Zčásti za to mohly malé dobrovolnické týmy.
+Zčásti to bylo malými dobrovolnickými týmy.
 Jenže změnil se i Windows.
 Postupně se z jeho plochy stalo mnohem víc
 než jeden spustitelný soubor.
@@ -204,8 +204,8 @@ I nabídka Start běží jako samostatný program.
 Nahradit explorer.exe neznamená nahradit
 všechno, z čeho se skládá dnešní rozhraní Windows.
 A to je jeden z důvodů, proč je dnes
-úplnou alternativní plochu
-postavit těžší než dřív.
+těžší než dřív postavit
+úplnou alternativní plochu.
 
 <!-- S35 -->
 A přesto to pořád jde.
@@ -229,7 +229,7 @@ Seelen UI na to jde jinak.
 Nenahrazuje explorer.exe.
 Skryje hlavní panel a přidá vlastní prvky:
 dok, lištu, widgety
-a správce oken, který ti okna rovná vedle sebe.
+a správce oken, který ti okna skládá jako dlaždice.
 
 <!-- S39 -->
 Výsledek nemusí Windows vůbec připomínat.
@@ -255,7 +255,7 @@ Správce určí program
 a po přihlášení je ten program celá plocha.
 
 <!-- S43 -->
-Je ale k dispozici jen
+Shell Launcher je ale k dispozici jen
 v edicích Enterprise, Education
 a IoT Enterprise.
 
@@ -272,8 +272,8 @@ Ne proto, že by jinou mít nemohl.
 Protože plocha je produkt.
 
 <!-- S46 -->
-Na Linuxu je plocha volba.
-Některé distribuce tě nechají vybrat
+Na Linuxu si plochu vybíráš.
+Některé distribuce chtějí, ať si vybereš,
 ještě během instalace.
 KDE Plasma, GNOME, Xfce, Cinnamon...
 
@@ -309,7 +309,7 @@ A software se dá vyměnit.
 
 <!-- S52 -->
 Takže otázka pro tebe:
-kdyby ti Windows nechal vybrat plochu
+kdyby ti Windows nabídl výběr plochy
 při instalaci, jako některé linuxové distribuce,
 přešel bys, nebo si nechal tu, kterou znáš?
 Napiš mi to do komentářů.

@@ -17,7 +17,7 @@ C'est toujours Windows.
 <!-- S04 -->
 Seul le bureau a changé.
 Et l'interrupteur qui le change
-est un simple réglage.
+n'est qu'un seul réglage.
 
 <!-- S05 -->
 Windows le garde dans le registre,
@@ -62,7 +62,7 @@ et la plupart des gens n'en remarquent qu'un.
 
 <!-- S12 -->
 Ce deuxième boulot a un nom : le shell.
-C'est la couche que tu touches.
+C'est la couche avec laquelle tu interagis.
 En dessous, il y a le noyau, les pilotes
 et les services qui font tourner Windows.
 
@@ -81,23 +81,23 @@ que le bureau n'est qu'un programme comme un autre.
 <!-- S14b -->
 Si tu as déjà changé de launcher
 sur un téléphone Android,
-tu connais déjà le principe.
+tu connais déjà un principe similaire.
 Android en fait un réglage normal.
 Windows a aussi le mécanisme,
 mais n'a jamais donné aux utilisateurs ordinaires
 un simple bouton pour ça.
 
 <!-- S15 -->
-Trois termes se mélangent ici.
-Le shell, c'est ce d'où tu lances les choses :
+Trois termes se confondent ici.
+Le shell, c'est là d'où tu lances tes programmes :
 la barre des tâches, les menus, le bureau.
-Un gestionnaire de fenêtres contrôle comment les fenêtres
-sont placées, empilées et reçoivent le focus.
+Un gestionnaire de fenêtres décide où sont les fenêtres,
+dans quel ordre elles se superposent et laquelle est active.
 Un environnement de bureau
 rassemble le tout en un ensemble cohérent.
 
 <!-- S16 -->
-Sous Linux, ces pièces peuvent se combiner
+Sous Linux, ces éléments peuvent se combiner
 de bien des manières.
 Sous Windows, remplacer le shell
 ne remplace pas la gestion des fenêtres du système,
@@ -115,7 +115,7 @@ ses propres outils de gestion de fichiers et son propre lanceur,
 par-dessus le même Windows.
 
 <!-- S19 -->
-Certains fabricants d'ordinateurs le remplaçaient
+Certains fabricants remplaçaient ce gestionnaire
 avant même que le client allume sa machine.
 Le Navigator de Packard Bell accueillait les acheteurs
 avec une maison qu'on pouvait visiter pièce par pièce.
@@ -178,7 +178,7 @@ pour tout le reste.
 
 <!-- S30 -->
 Et en partie à cause de Linux.
-Là-bas, choisir son bureau était normal,
+Sous Linux, choisir son bureau était normal,
 et certains utilisateurs de Windows voulaient
 le même choix.
 
@@ -255,7 +255,7 @@ Un administrateur désigne le programme,
 et après la connexion, ce programme est tout le bureau.
 
 <!-- S43 -->
-Mais elle n'est disponible
+Mais cette fonctionnalité n'est disponible
 que dans les éditions Enterprise, Education
 et IoT Enterprise.
 
@@ -286,8 +286,8 @@ pour plus d'un milliard de machines.
 
 <!-- S48 -->
 C'est un vrai avantage.
-Quand quelque chose casse,
-l'écran de l'article d'aide ressemble au tien.
+Quand quelque chose ne marche plus,
+la capture de l'article d'aide ressemble à ton écran.
 Le prix, c'est que la plupart des gens n'apprennent jamais
 qu'ils avaient le choix.
 

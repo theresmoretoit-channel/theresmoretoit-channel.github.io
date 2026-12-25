@@ -18,14 +18,14 @@ em milionésimos de segundo.
 <!-- S04 -->
 E, mesmo assim, os campos elétricos
 dentro de uma tempestade
-parecem fracos demais
+parecem fracos até demais
 para iniciar uma faísca comum.
 
 <!-- S05 -->
 Então, como o raio funciona de verdade?
 De onde uma nuvem tira sua carga?
 Por que o raio faz zigue-zague?
-E como ele sequer começa?
+E como é que ele começa, afinal?
 
 <!-- S06 -->
 Vamos acompanhar um raio
@@ -40,7 +40,7 @@ o ar lá dentro pode subir
 a mais de 100 quilômetros por hora.
 
 <!-- S08 -->
-Quase toda essa torre
+A maior parte dessa torre
 está muito abaixo de zero.
 Mas nem toda a sua água congelou.
 Gotículas minúsculas continuam líquidas
@@ -79,7 +79,7 @@ e uma camada no meio,
 a alguns quilômetros de altura,
 de carga negativa.
 Balões lançados dentro de tempestades
-já mediram esse resultado muitas vezes.
+já mediram essa distribuição muitas vezes.
 
 <!-- S14 -->
 Duas regiões enormes de cargas opostas,
@@ -90,7 +90,7 @@ não para de crescer.
 <!-- S15 -->
 Mas aqui está o problema.
 O ar é um isolante muito bom.
-Para forçar uma faísca através dele,
+Para uma faísca conseguir atravessá-lo,
 você precisa de uns 3 milhões de volts
 para cada metro.
 
@@ -102,11 +102,11 @@ A alguns quilômetros de altura, mais ou menos a metade.
 <!-- S17 -->
 Cientistas já mandaram balões
 e aviões para dentro de nuvens de tempestade
-para medir na prática.
+para medir os campos reais.
 Os campos mais fortes que eles encontram
-são várias vezes fracos demais
-para uma faísca comum.
-Muitas vezes, umas dez vezes.
+são várias vezes mais fracos
+do que uma faísca comum precisa.
+Com frequência, umas dez vezes.
 
 <!-- S18 -->
 E mesmo assim a nuvem produz raios.
@@ -121,10 +121,10 @@ o que acontece em seguida
 <!-- S20 -->
 Ele não salta até o chão
 de uma vez só.
-Ele vai tateando o caminho para baixo, em degraus.
+Ele vai descendo, tateando o caminho, passo a passo.
 
 <!-- S21 -->
-Um canal fraco de ar brilhante,
+Um canal de ar com um brilho fraco,
 chamado líder,
 avança uns 50 metros.
 Aí ele para,
@@ -132,7 +132,7 @@ por uma fração minúscula de milissegundo,
 e avança de novo.
 
 <!-- S22 -->
-Cada passo vai para onde
+A cada passo, ele avança para onde
 o ar à frente
 ceder primeiro.
 Ninguém escolhe o caminho.
@@ -155,7 +155,7 @@ o chão começa a responder.
 
 <!-- S26 -->
 O campo perto do chão fica tão forte
-que faíscas sobem para encontrá-lo.
+que faíscas sobem ao encontro do líder.
 De árvores, telhados e mastros.
 Às vezes, de pessoas.
 
@@ -186,7 +186,7 @@ a cerca de um terço da velocidade da luz.
 <!-- S31 -->
 A parte mais brilhante do clarão
 está subindo, não descendo.
-Só que é rápido demais
+Só que é rápido até demais
 para os seus olhos perceberem.
 
 <!-- S32 -->
@@ -211,7 +211,7 @@ que não tem tempo de sair do caminho.
 <!-- S35 -->
 A pressão dele dispara
 para muitas vezes o normal.
-E então ele explode para fora.
+E então o ar se expande de forma explosiva.
 
 <!-- S36 -->
 Essa explosão é o trovão.
@@ -228,8 +228,8 @@ O da ponta mais distante chega segundos depois.
 <!-- S39 -->
 E como o canal se torce e se dobra,
 o som chega em rajadas irregulares
-que se acumulam
-num rugido longo e contínuo.
+que se fundem
+num ribombo longo e retumbante.
 
 <!-- S40 -->
 De perto,
@@ -281,7 +281,7 @@ O problema é que
 um cristal só reforça o campo
 numa distância minúscula.
 Se isso basta
-para fazer crescer um raio inteiro
+para formar um raio inteiro
 ainda é motivo de debate.
 
 <!-- S48 -->
@@ -313,7 +313,7 @@ do que uma faísca comum.
 Parecia uma teoria elegante.
 Então, em 1994,
 cientistas que trabalhavam com um satélite da NASA,
-feito para vigiar explosões de raios gama
+feito para detectar explosões de raios gama
 vindas do espaço profundo,
 relataram algo estranho.
 
@@ -322,16 +322,16 @@ Algumas dessas explosões
 vinham de baixo.
 De tempestades na Terra.
 As tempestades estavam produzindo raios gama
-a partir de elétrons fugitivos.
+por meio de elétrons fugitivos.
 
 <!-- S54 -->
-O que ninguém resolveu
+O que ninguém esclareceu ainda
 é se é isso que dá início ao raio,
 ou só algo que o raio faz.
 
 <!-- S54b -->
-Em 2025, uma equipe propôs
-que raios X de elétrons fugitivos
+Em 2025, uma equipe levantou a hipótese
+de que raios X de elétrons fugitivos
 poderiam disparar a primeira descarga.
 Outros apontam para os streamers,
 faíscas fracas que crescem a partir do gelo.
@@ -365,7 +365,7 @@ Ele descreveu o caso em 1969,
 na revista Nature.
 Isso se chama raio globular.
 As pessoas o descrevem há séculos.
-Esferas brilhantes que flutuam ou pairam
+Esferas brilhantes que vagueiam ou pairam paradas
 e somem depois de alguns segundos.
 
 <!-- S60 -->
@@ -389,8 +389,8 @@ Ela brilhou por cerca de um segundo e meio,
 movendo-se pelo chão.
 
 <!-- S63 -->
-A luz dela continha
-silício, ferro e cálcio.
+Na luz dela havia sinais
+de silício, ferro e cálcio.
 Os elementos do solo.
 
 <!-- S64 -->
@@ -398,7 +398,7 @@ Isso bate com uma ideia mais antiga.
 O raio vaporiza o solo,
 e o vapor quente forma partículas
 que queimam devagar no ar,
-como uma bola brilhante.
+formando uma bola brilhante.
 
 <!-- S65 -->
 Mas não bate com o caso de Jennison.

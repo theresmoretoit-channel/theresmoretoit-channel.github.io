@@ -1,12 +1,12 @@
 <!-- S01 -->
-Pesawat penumpang biasa
+Pesawat jet penumpang biasa
 tersambar petir
 kira-kira sekali setahun, rata-rata.
 
 <!-- S02 -->
 Di suatu tempat di dunia hari ini,
 hal itu akan terjadi lagi.
-Mungkin beberapa kali.
+Kemungkinan besar beberapa kali.
 
 <!-- S03 -->
 Dan ini bagian anehnya.
@@ -37,7 +37,7 @@ Petir yang kuat bisa membawa
 <!-- S08 -->
 Dan pesawat yang dilewatinya
 membawa berton-ton bahan bakar,
-sebagian besar di dalam sayap.
+dan banyak tersimpan di dalam sayap.
 
 <!-- S09 -->
 Jadi kenapa tidak terjadi apa-apa?
@@ -53,8 +53,8 @@ dengan sengaja.
 <!-- S11 -->
 Saat badai lewat di atas mereka,
 mereka menembakkan roket kecil ke dalamnya,
-yang menarik kawat tembaga tipis
-sampai ke tanah.
+dengan kawat tembaga tipis di belakangnya
+yang terjulur sampai ke tanah.
 
 <!-- S12 -->
 Dalam sekejap,
@@ -85,15 +85,15 @@ Hanya saja tanpa kawat.
 
 <!-- S16 -->
 Terbangkan pesawat ke bagian awan yang tepat,
-dan percikan mulai tumbuh
+dan percikan listrik mulai menjalar
 dari kedua ujungnya sekaligus.
 Percikan itu menjulur ke arah berlawanan,
 menuju daerah bermuatan berlawanan.
 
 <!-- S17 -->
-Saat keduanya tersambung,
+Saat sambungannya terbentuk,
 pesawat bukanlah sasaran.
-Pesawat adalah sepotong petir itu,
+Pesawat menjadi bagian dari petir itu,
 di suatu tempat di tengahnya.
 
 <!-- S18 -->
@@ -106,7 +106,7 @@ Kebanyakan terjadi di dalam awan,
 saat pesawat sedang naik
 atau turun untuk mendarat,
 beberapa kilometer di atas tanah,
-di tempat udaranya mendekati titik beku.
+di mana suhu udaranya mendekati titik beku.
 
 <!-- S20 -->
 Sering kali tanpa badai petir
@@ -116,7 +116,7 @@ di sekitarnya.
 Bukti paling terkenal untuk ini
 justru bukan pesawat.
 Pada November 1969,
-Apollo 12 meluncur ke awan kelabu yang sedang hujan,
+Apollo 12 meluncur masuk ke awan hujan yang kelabu,
 tanpa petir di daerah itu.
 
 <!-- S22 -->
@@ -129,8 +129,8 @@ Petir kedua menyusul
 <!-- S22b -->
 Data wahana itu jadi kacau.
 Seorang pengendali di darat
-ingat sebuah sakelar yang jarang dikenal.
-Para kru memindahkannya,
+teringat pada sakelar yang tidak banyak dikenal.
+Para kru mengubah posisinya,
 datanya kembali normal,
 dan Apollo 12 melanjutkan perjalanan ke Bulan.
 
@@ -158,14 +158,14 @@ ke bagian berikutnya.
 Panel, pintu, dan permukaan yang bergerak
 disambungkan dengan pita logam
 atau pengencang,
-supaya arus bisa menyeberang di antaranya.
+supaya arus bisa berpindah dari satu bagian ke bagian lain.
 
 <!-- S25c -->
 Sambungan yang buruk
 bisa memaksa arus
 melompati celah sebagai busur listrik.
-Dan di situlah arus itu membakar,
-membuat lubang kecil, atau memercikkan api.
+Di situlah muncul bekas terbakar,
+cekungan kecil, atau percikan api.
 
 <!-- S26 -->
 Satu kilatan petir bisa berlangsung
@@ -197,16 +197,16 @@ dan diuji agar tahan terhadapnya.
 <!-- S28c -->
 Jadi perlindungannya berlapis.
 Sistem penting dibuat rangkap,
-dan salinannya dipisahkan satu sama lain.
+dan masing-masing dipasang terpisah.
 Kabel-kabel diberi pelindung
-dan dipasang menurut aturan ketat.
+dan jalurnya diatur menurut aturan ketat.
 Peralatan diberi pelindung lonjakan,
 dan perangkat lunaknya dibuat
 untuk mendeteksi dan menangani data yang rusak.
 
 <!-- S29 -->
-Alasannya sama
-dengan kenapa mobil melindungimu saat badai.
+Ini juga sebabnya
+mobil melindungimu saat badai.
 Bukan karena ban karetnya.
 
 <!-- S30 -->
@@ -216,15 +216,15 @@ tidak akan dihentikan oleh beberapa sentimeter
 karet.
 
 <!-- S31 -->
-Para insinyur tidak menyerahkan ini pada kebetulan.
+Para insinyur tidak mau untung-untungan.
 Mereka membagi pesawat menjadi beberapa zona.
 Tempat petir kemungkinan menyambar pertama kali.
 Tempat petir akan terseret di sepanjang pesawat.
 Dan tempat petir hanya akan lewat.
 
 <!-- S32 -->
-Setiap zona dibangun
-untuk arus yang bisa diperkirakan di sana.
+Setiap zona dirancang
+untuk arus yang diperkirakan akan melewatinya.
 Uji standar yang paling berat
 menggunakan arus hingga
 200.000 ampere.
@@ -240,8 +240,8 @@ tempat petir keluar.
 
 <!-- S34 -->
 Bagaimanapun, pilot tetap memutari badai petir.
-Bukan terutama karena petirnya,
-tapi karena turbulensi yang hebat
+Alasan utamanya bukan petir,
+melainkan turbulensi yang hebat
 dan hujan es.
 
 <!-- S35 -->
@@ -249,8 +249,8 @@ Tapi ada satu tempat
 di mana percikan api sangat berbahaya.
 
 <!-- S36 -->
-Pesawat penumpang membawa banyak bahan bakarnya
-di tangki-tangki di dalam sayap.
+Banyak bahan bakar pesawat penumpang
+disimpan di tangki-tangki di dalam sayap.
 Dan di atas bahan bakar itu
 ada lapisan uap,
 yang bercampur dengan udara.
@@ -259,7 +259,7 @@ yang bercampur dengan udara.
 Pada 8 Desember 1963,
 sebuah Boeing 707 milik Pan Am
 sedang berputar-putar di dekat Elkton, Maryland,
-menunggu badai berlalu.
+menunggu badai petir berlalu.
 
 <!-- S38 -->
 Petir menyambar sayap kiri.
@@ -276,7 +276,7 @@ Para penyelidik tidak pernah menemukan
 di mana tepatnya percikan itu terbentuk.
 
 <!-- S41 -->
-Jadi jawabannya harus ada
+Jadi solusinya harus ada
 di mana-mana sekaligus.
 
 <!-- S41b -->
@@ -297,12 +297,12 @@ tiga jalur berbeda menuju bahan bakar.
 
 <!-- S42 -->
 Yang pertama langsung menembus dinding.
-Di tempat petir menempel,
+Di titik sambaran petir,
 petir bisa melelehkan logam
 bahkan membakar hingga berlubang.
 Jadi di area yang terpapar,
 dinding tangki dibuat cukup tebal
-agar tidak meleleh tembus.
+agar tidak meleleh sampai berlubang.
 
 <!-- S42b -->
 Yang kedua adalah percikan di dalam tangki.
@@ -316,7 +316,7 @@ yang bisa memicu percikan itu berkurang.
 Pipa dan kabel yang masuk ke tangki
 juga dilindungi,
 agar arus petir
-atau lonjakan induksi
+atau lonjakan arus induksi
 tidak menimbulkan busur listrik di dalamnya.
 
 <!-- S43 -->
@@ -329,7 +329,7 @@ ke dalam tangki.
 
 <!-- S44 -->
 Pada 1996,
-penerbangan TWA 800 meledak di lepas pantai New York.
+pesawat TWA 800 meledak di lepas pantai New York.
 Kali ini bukan petir,
 tapi musuh yang sama:
 uap di dalam tangki bahan bakar.
@@ -339,9 +339,9 @@ Kecelakaan itu melahirkan aturan baru,
 secara bertahap.
 Pertama, aturan untuk menghilangkan
 sumber penyulutan di dalam tangki.
-Kemudian, aturan untuk mengurangi seberapa sering
+Kemudian, aturan agar lebih jarang
 uap di dalam tangki
-bisa menjadi mudah terbakar sama sekali.
+bisa menjadi mudah terbakar.
 
 <!-- S46 -->
 Sebagian pesawat penumpang melakukannya dengan nitrogen.
@@ -358,7 +358,7 @@ untuk pesawat dari aluminium.
 <!-- S48 -->
 Lalu generasi baru pesawat penumpang
 mulai memakai material komposit
-untuk sebagian besar strukturnya.
+untuk banyak bagian strukturnya.
 
 <!-- S49 -->
 Sekitar separuh Boeing 787,
@@ -366,7 +366,7 @@ menurut beratnya,
 adalah komposit serat karbon.
 Airbus A350 juga serupa.
 Material ini ringan, kuat,
-dan tidak berkarat.
+dan tidak mengalami korosi.
 
 <!-- S50 -->
 Tapi material ini juga menghantarkan listrik
@@ -386,19 +386,19 @@ atau di sekitar pengencang.
 <!-- S51b -->
 Di dalam tangki bahan bakar,
 busur seperti itu adalah percikan
-yang justru ingin dicegah oleh seluruh rancangan.
+yang memang ingin dicegah lewat seluruh rancangan ini.
 
 <!-- S52 -->
 Jadi sangkar logam
 yang dulu didapat gratis dari aluminium
-harus dibangun kembali.
+harus disertakan lagi ke dalam struktur.
 
 <!-- S53 -->
 Di seluruh sayap komposit 787,
 jaring logam yang halus
 membantu menyebarkan arus.
-Area komposit lainnya
-memakai lembaran dan pita logam konduktif.
+Di area komposit lainnya
+dipakai lembaran dan pita logam konduktif.
 
 <!-- S54 -->
 Pengencang penting di dalam tangki
@@ -420,21 +420,21 @@ yang memicu petir.
 <!-- S57 -->
 Jadi para insinyur tidak hanya bertanya
 apakah pesawat akan tersambar.
-Mereka bertanya di mana petir akan menyentuh,
-ke mana petir akan terseret,
+Mereka bertanya di mana petir akan menyentuh pesawat,
+di mana petir akan terseret,
 dari mana petir akan keluar,
-dan ke mana petir tidak boleh sampai.
+dan apa yang tidak boleh dijangkaunya.
 
 <!-- S58 -->
 Petir itu mengikuti jalur
 yang sudah ditentukan bertahun-tahun sebelumnya,
-oleh orang-orang yang tidak akan pernah melihatnya.
+oleh orang-orang yang tak akan pernah melihat petir itu.
 
 <!-- S59 -->
 Kilatan yang kamu lihat dari kursimu
 bukan berarti pesawatnya beruntung.
-Pesawat itu sedang melakukan
-persis apa yang menjadi tujuan pembuatannya.
+Pesawat itu sedang bekerja
+persis seperti yang dirancang.
 
 <!-- S60 -->
 Jadi, ini pertanyaan untukmu.

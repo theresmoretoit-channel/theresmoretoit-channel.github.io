@@ -49,25 +49,25 @@ Dari dulu bisa.
 Pertanyaannya, kenapa hampir tidak ada yang pernah melihatnya.
 
 <!-- S10 -->
-Mulai dari apa yang sebenarnya ditunjuk baris itu.
+Mulai dari apa yang sebenarnya dirujuk baris itu.
 Taskbar, ikon desktop,
 area notifikasi kecil di dekat jam:
 semuanya satu program, explorer.exe.
 
 <!-- S11 -->
 Ya, explorer.exe yang sama
-yang kamu buka sebagai File Explorer untuk melihat file.
+yang kamu buka saat melihat-lihat file.
 Ia mengerjakan dua tugas,
 dan kebanyakan orang hanya menyadari satu.
 
 <!-- S12 -->
 Tugas kedua itu punya nama: shell.
-Itulah lapisan yang kamu sentuh.
+Itulah lapisan yang langsung kamu pakai.
 Di bawahnya ada kernel, driver,
 dan layanan yang membuat Windows tetap berjalan.
 
 <!-- S13 -->
-Tidak satu pun dari mereka butuh taskbar.
+Tidak satu pun dari ketiganya butuh taskbar.
 Hentikan explorer.exe di Manajer Tugas,
 maka taskbar dan ikon menghilang...
 tapi Notepad, browser kamu,
@@ -75,7 +75,7 @@ dan semua jendela lain tetap berjalan.
 
 <!-- S14 -->
 Jalankan lagi, dan desktopnya kembali.
-Itu kira-kira bukti paling jelas yang ada
+Rasanya sulit mencari bukti yang lebih jelas
 bahwa desktop hanyalah program biasa.
 
 <!-- S14b -->
@@ -89,18 +89,18 @@ tombol yang sederhana untuk itu.
 
 <!-- S15 -->
 Tiga istilah sering tertukar di sini.
-Shell adalah tempat kamu membuka berbagai hal:
+Shell adalah tempat kamu menjalankan program:
 taskbar, menu, desktop.
-Window manager mengatur bagaimana jendela
-diletakkan, ditumpuk, dan diberi fokus.
+Window manager mengatur di mana jendela berada,
+bagaimana jendela saling menumpuk, dan mana yang aktif.
 Lingkungan desktop
-menyatukan seluruh pengalaman itu.
+menyatukan semuanya menjadi satu kesatuan.
 
 <!-- S16 -->
 Di Linux, bagian-bagian ini bisa digabungkan
 dengan banyak cara.
 Di Windows, mengganti shell
-tidak mengganti pengelolaan jendela sistem,
+tidak mengubah cara sistem mengelola jendela,
 atau cara aplikasi menggambar bingkai jendelanya.
 
 <!-- S17 -->
@@ -110,12 +110,12 @@ dan membeli pengganti Program Manager.
 
 <!-- S18 -->
 Norton Desktop for Windows
-memberimu desktop sendiri,
-alat pengelola file sendiri, dan peluncur sendiri,
+memberimu desktopnya sendiri,
+alat pengelola file-nya sendiri, dan peluncurnya sendiri,
 di atas Windows yang sama.
 
 <!-- S19 -->
-Beberapa produsen komputer menggantinya
+Beberapa produsen komputer mengganti Program Manager
 sebelum pembeli sempat menyalakan komputernya.
 Navigator dari Packard Bell menyambut pembeli
 dengan rumah yang bisa dijelajahi ruang demi ruang.
@@ -128,13 +128,13 @@ Sakelarnya tetap di tempat yang sama.
 
 <!-- S21 -->
 Di akhir tahun 90-an,
-satu komunitas utuh tumbuh di sekitar sakelar itu.
+tumbuh sebuah komunitas tersendiri di sekitar sakelar itu.
 Proyek yang paling terkenal adalah LiteStep.
 
 <!-- S22 -->
 Tampilannya terinspirasi dari AfterStep,
 window manager Unix yang meniru NeXTSTEP,
-dari perusahaan yang didirikan Steve Jobs setelah keluar dari Apple.
+buatan perusahaan yang didirikan Steve Jobs setelah keluar dari Apple.
 
 <!-- S23 -->
 LiteStep tidak punya menu Mulai kecuali kamu membuatnya sendiri.
@@ -151,7 +151,7 @@ Ada yang hampir tidak menyisakan apa pun di layar.
 <!-- S25 -->
 Blackbox for Windows mengambil arah sebaliknya.
 Ia meniru Blackbox, window manager Unix yang minimalis,
-sampai tinggal satu menu sederhana
+sampai detail terkecil: satu menu sederhana
 dan satu toolbar tipis.
 
 <!-- S26 -->
@@ -208,7 +208,7 @@ desktop alternatif yang lengkap
 lebih sulit daripada dulu.
 
 <!-- S35 -->
-Meski begitu, ini masih bisa.
+Meski begitu, cara ini masih berfungsi.
 Cairo Desktop, proyek open source,
 berjalan di Windows 11 saat ini.
 
@@ -227,9 +227,9 @@ termasuk Pengaturan dan Keamanan Windows.
 <!-- S38 -->
 Seelen UI melakukannya dengan cara berbeda.
 Ia tidak mengganti explorer.exe.
-Ia menyembunyikan taskbar dan membawa bagiannya sendiri:
+Ia menyembunyikan taskbar dan menyediakan komponennya sendiri:
 dock, bilah, widget,
-dan window manager yang menyusun jendelamu berdampingan.
+dan window manager yang menata jendelamu seperti ubin.
 
 <!-- S39 -->
 Hasilnya bisa sama sekali tidak mirip Windows.
@@ -243,7 +243,7 @@ Namanya Shell Launcher,
 dan dirancang untuk perangkat seperti kios.
 
 <!-- S41 -->
-Kamu mungkin pernah memakai yang seperti itu
+Kemungkinan besar kamu pernah memakai yang seperti itu
 tanpa sadar.
 Mesin tiket di stasiun.
 Mesin kasir mandiri. Mesin ATM.
@@ -287,7 +287,7 @@ untuk lebih dari satu miliar mesin.
 <!-- S48 -->
 Itu keuntungan yang nyata.
 Kalau ada yang rusak,
-layar di artikel bantuan terlihat sama dengan punyamu.
+layar di artikel bantuan terlihat seperti punyamu.
 Tapi akibatnya, kebanyakan orang tidak pernah tahu
 bahwa sebenarnya ada pilihan.
 
@@ -304,7 +304,7 @@ Di bawah setiap taskbar yang pernah kamu klik,
 masih ada satu pengaturan itu, menunggu nama yang lain.
 
 <!-- S51 -->
-Desktop hanyalah satu lagi perangkat lunak.
+Desktop hanyalah perangkat lunak biasa.
 Dan perangkat lunak bisa diganti.
 
 <!-- S52 -->

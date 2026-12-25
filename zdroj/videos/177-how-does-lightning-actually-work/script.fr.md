@@ -79,7 +79,7 @@ et une couche au milieu,
 à quelques kilomètres d'altitude,
 de charge négative.
 Des ballons envoyés dans des orages
-ont mesuré ce résultat de nombreuses fois.
+ont mesuré cette répartition de nombreuses fois.
 
 <!-- S14 -->
 Deux immenses régions de charges opposées,
@@ -90,7 +90,7 @@ ne cesse de monter.
 <!-- S15 -->
 Mais voilà le problème.
 L'air est un très bon isolant.
-Pour y faire passer une étincelle de force,
+Pour qu'une étincelle le traverse,
 il te faut environ 3 millions de volts
 par mètre.
 
@@ -102,7 +102,7 @@ il en faut moins.
 <!-- S17 -->
 Des scientifiques ont envoyé des ballons
 et des avions dans des nuages d'orage
-pour mesurer ce qu'il en est vraiment.
+pour mesurer les champs réels.
 Les champs les plus forts qu'ils trouvent
 sont plusieurs fois trop faibles
 pour une simple étincelle.
@@ -116,7 +116,7 @@ Encore et encore.
 On y reviendra.
 Parce qu'une fois qu'un éclair a démarré,
 ce qui se passe ensuite
-est compris dans les moindres détails.
+est compris avec une précision remarquable.
 
 <!-- S20 -->
 Il ne saute pas jusqu'au sol
@@ -124,7 +124,7 @@ d'un seul coup.
 Il descend à tâtons, par bonds.
 
 <!-- S21 -->
-Un faible canal d'air lumineux,
+Un canal d'air faiblement lumineux,
 appelé traceur,
 avance d'environ 50 mètres.
 Puis il marque une pause,
@@ -136,13 +136,13 @@ Chaque bond part là où
 l'air devant lui
 cède en premier.
 Personne ne choisit le chemin.
-Il se trouve, un bond après l'autre.
+Il se dessine, un bond après l'autre.
 
 <!-- S23 -->
 C'est pour ça que la foudre zigzague.
 Et pour ça qu'elle se ramifie.
-Plusieurs bonds peuvent réussir en même temps,
-et chacun continue sa route.
+Plusieurs bonds peuvent aboutir en même temps,
+et chacun poursuit sa route.
 
 <!-- S24 -->
 Depuis un nuage à quelques kilomètres d'altitude,
@@ -155,7 +155,7 @@ le sol commence à répondre.
 
 <!-- S26 -->
 Le champ près du sol devient si fort
-que des étincelles montent à sa rencontre.
+que des étincelles montent à la rencontre du traceur.
 Depuis les arbres, les toits et les mâts.
 Parfois depuis des personnes.
 
@@ -187,7 +187,7 @@ Du sol jusqu'au nuage,
 La partie la plus brillante de l'éclair
 monte, elle ne descend pas.
 C'est juste bien trop rapide
-pour que tes yeux s'en rendent compte.
+pour que tes yeux fassent la différence.
 
 <!-- S32 -->
 Ensuite, ça recommence souvent.
@@ -211,7 +211,7 @@ qu'il n'a pas le temps de s'écarter.
 <!-- S35 -->
 Sa pression grimpe
 à plusieurs fois la normale.
-Puis il explose vers l'extérieur.
+Puis l'air explose vers l'extérieur.
 
 <!-- S36 -->
 Cette explosion, c'est le tonnerre.
@@ -223,13 +223,13 @@ au lieu de simplement claquer ?
 <!-- S38 -->
 Parce que le canal fait des kilomètres de long.
 Le son de la partie la plus proche t'arrive en premier.
-Celui de l'autre bout arrive des secondes plus tard.
+Celui de l'autre bout arrive quelques secondes plus tard.
 
 <!-- S39 -->
 Et comme le canal se tord et zigzague,
 le son arrive par salves irrégulières
-qui s'empilent
-en un long roulement grondant.
+qui se fondent
+en un long grondement roulant.
 
 <!-- S40 -->
 De près,
@@ -248,14 +248,14 @@ et tu sauras à quelle distance il était.
 Le tonnerre porte rarement
 beaucoup plus loin que 15 kilomètres.
 L'air plus chaud près du sol
-courbe le son vers le haut,
+dévie le son vers le haut,
 au-dessus de ta tête.
 
 <!-- S43 -->
 Mais tout ça vient
 après le tout premier bond.
-Celui que le champ du nuage
-est trop faible pour faire.
+Celui que le champ du nuage,
+trop faible, ne peut pas déclencher.
 
 <!-- S44 -->
 Depuis des décennies,
@@ -281,7 +281,7 @@ Le problème,
 c'est qu'un cristal ne renforce le champ
 que sur une toute petite distance.
 Savoir si ça suffit
-pour faire grandir tout un éclair
+pour faire naître un éclair entier
 fait toujours débat.
 
 <!-- S48 -->
@@ -322,12 +322,12 @@ Certains de ces sursauts
 venaient d'en bas.
 D'orages sur Terre.
 Les orages produisaient des rayons gamma
-à partir d'électrons emballés.
+émis par des électrons emballés.
 
 <!-- S54 -->
-Ce que personne n'a tranché,
-c'est si c'est ça qui déclenche la foudre,
-ou juste quelque chose que fait la foudre.
+Personne ne sait encore avec certitude
+si c'est ça qui déclenche la foudre,
+ou juste quelque chose que produit la foudre.
 
 <!-- S54b -->
 En 2025, une équipe a proposé
@@ -361,7 +361,7 @@ et a descendu l'allée,
 à un demi-mètre de son siège.
 
 <!-- S59 -->
-Il l'a décrit en 1969,
+Il a décrit l'incident en 1969,
 dans la revue Nature.
 On appelle ça la foudre en boule.
 Des gens la décrivent depuis des siècles.
@@ -389,8 +389,8 @@ Elle a brillé environ une seconde et demie,
 en dérivant au-dessus du sol.
 
 <!-- S63 -->
-Sa lumière contenait
-du silicium, du fer et du calcium.
+Sa lumière contenait des traces
+de silicium, de fer et de calcium.
 Les éléments du sol.
 
 <!-- S64 -->
@@ -398,10 +398,10 @@ Les éléments du sol.
 L'éclair vaporise le sol,
 et la vapeur chaude forme des particules
 qui brûlent lentement dans l'air,
-comme une boule lumineuse.
+en formant une boule lumineuse.
 
 <!-- S65 -->
-Mais ça ne colle pas avec Jennison.
+Mais ça ne colle pas avec le récit de Jennison.
 Il n'y avait pas de terre
 dans l'allée de cet avion.
 
@@ -413,6 +413,6 @@ qui se ressemblent par hasard.
 <!-- S67 -->
 Alors, j'ai une question pour toi.
 D'après toi, qu'est-ce qu'on expliquera en premier ?
-Comment la foudre démarre,
+Comment la foudre se déclenche,
 ou ce qu'est vraiment la foudre en boule ?
 Dis-le-moi dans les commentaires.

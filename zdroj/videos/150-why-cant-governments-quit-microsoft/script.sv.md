@@ -20,7 +20,7 @@ Microsoft säger att det aldrig slutade
 leverera tjänster till själva domstolen.
 Men företaget hade kontakt med domstolen
 under hela den process
-som ledde till att han kopplades bort.
+som ledde till att han förlorade åtkomsten.
 
 <!-- S05 -->
 Exakt vem som beslutade vad är omstritt.
@@ -30,7 +30,7 @@ nådde en inkorg i Haag.
 
 <!-- S06 -->
 Tänk dig nu samma sak i större skala.
-Ditt skatteverk, dina sjukhus, din polis
+Ditt lands skatteverk, sjukhus och polis
 är alla beroende av programvara och tjänster
 från en handfull företag utomlands.
 
@@ -38,7 +38,7 @@ från en handfull företag utomlands.
 Skulle ditt land fortfarande fungera
 om den programvaran blev dubbelt så dyr över en natt?
 Eller om tillverkaren
-inte längre fick sälja den till er?
+inte längre fick sälja den till ditt land?
 
 <!-- S08 -->
 Regeringar vet allt det här.
@@ -142,7 +142,7 @@ utan att skattekontoret stänger
 en enda dag.
 
 <!-- S26 -->
-Det kallas inlåsning hos leverantören, vendor lock-in.
+Det kallas leverantörsinlåsning, vendor lock-in.
 Att lämna en leverantör blir så svårt,
 eller så dyrt,
 att det slutar vara ett verkligt alternativ.
@@ -194,7 +194,7 @@ ofta väga tyngre än nackdelarna.
 Så frågan är inte
 hur man undviker alla beroenden.
 Det är omöjligt.
-Frågan är om du vet vilka du har,
+Frågan är om du vet vad du är beroende av,
 och om det finns en verklig väg ut.
 
 <!-- S35 -->
@@ -205,7 +205,7 @@ i Haag.
 <!-- S36 -->
 Ett mjukvaruföretag står inte
 över lagen.
-Det lyder under landet det hör hemma i,
+Det lyder under lagarna i landet det hör hemma i,
 inklusive dess sanktioner och exportregler.
 
 <!-- S37 -->
@@ -223,7 +223,7 @@ och en massa pengar i vägen.
 Men domstolen i Haag
 visar hur risken verkligen ser ut.
 Inte ett helt land som släcks ner.
-En enda person, utpekad av en annan regering.
+En enda person, måltavla för en annan regering.
 
 <!-- S40 -->
 Tänk på skillnaden
@@ -249,7 +249,7 @@ för företaget som driver den.
 
 <!-- S44 -->
 USA:s CLOUD Act från 2018
-låter amerikanska myndigheter, genom rättslig process,
+låter USA:s myndigheter, genom ett rättsligt förfarande,
 kräva att amerikanska leverantörer lämnar ut data
 som de har i sin besittning, förvarar eller kontrollerar,
 även när den lagras utomlands.
@@ -272,8 +272,8 @@ utan Frankrikes uttryckliga samtycke?
 Nej, sa han, det kunde han inte.
 Men han tillade att det aldrig hade hänt.
 Ingen sådan begäran, sa han,
-hade någonsin gällt ett europeiskt företag
-eller en offentlig myndighet.
+hade någonsin berört ett europeiskt företag
+eller en europeisk myndighet.
 
 <!-- S48 -->
 Båda svaren kan vara sanna samtidigt.
@@ -301,8 +301,8 @@ för att gå tillbaka till Windows.
 <!-- S52 -->
 Varför München vände
 diskuteras fortfarande.
-Men själva bytet av datorernas programvara var bara en del.
-Det svåra var allt runt omkring:
+Men att flytta datorerna till Linux var bara en del.
+Det svårare var allt runt omkring:
 gamla program, support, användare
 och politisk vilja.
 
@@ -310,12 +310,12 @@ och politisk vilja.
 Andra försöker nu.
 Den tyska delstaten Schleswig-Holstein
 har flyttat nästan 80 procent
-av sina arbetsplatser utanför skatteförvaltningen
+av sina arbetsstationer utanför skattekontoren
 till LibreOffice.
 
 <!-- S53b -->
 Den har flyttat nästan 44 000
-e-postlådor till e-post med öppen källkod.
+e-postlådor till ett e-postsystem med öppen källkod.
 Och den säger att den redan sparar
 mer än 15 miljoner euro
 i licensavgifter.
@@ -325,7 +325,7 @@ I delstatens statskansli
 arbetar nu mer än tvåhundra personer
 i Linux.
 Ett tjugotal arbetsplatser väntar fortfarande,
-bundna till specialiserade program.
+eftersom de är beroende av specialiserade program.
 
 <!-- S54 -->
 Och Internationella brottmålsdomstolen,
@@ -350,7 +350,7 @@ och laga den klockan tre på natten.
 <!-- S57 -->
 Så det verkliga målet
 är inte att bli av med Microsoft.
-Det är att se till att Microsoft
+Det handlar om att se till att Microsoft
 inte är det enda realistiska alternativet.
 
 <!-- S58 -->
@@ -362,16 +362,16 @@ men tanken är praktisk.
 <!-- S59 -->
 Inget land kan tillverka varje chip
 och skriva varje program självt.
-Men det kan veta var
-dess kritiska beroenden finns,
+Men det kan veta vad det
+är kritiskt beroende av,
 behålla kontrollen över sin data
 och kräva öppna standarder.
 
 <!-- S60 -->
 Målet är inte att bli
-tekniskt isolerad.
+tekniskt isolerat.
 Det är att undvika att bli
-tekniskt hjälplös.
+tekniskt hjälplöst.
 
 <!-- S61 -->
 Här är ett enkelt test.
@@ -422,6 +422,6 @@ sin förmåga att fungera.
 <!-- S69 -->
 Så här är en fråga till dig.
 Om ditt lands största programvaruleverantör
-försvann i morgon,
+drog sig ur i morgon,
 vad skulle gå sönder först?
 Skriv det i kommentarerna.

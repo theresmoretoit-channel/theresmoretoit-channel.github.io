@@ -9,7 +9,7 @@ se tapahtuu taas.
 Luultavasti useamman kerran.
 
 <!-- S03 -->
-Ja tässä tulee se outo osa.
+Ja nyt tulee se outo juttu.
 Useimmat niistä salamoista
 eivät olleet edes matkalla koneeseen.
 
@@ -74,7 +74,7 @@ Salama tarvitsee paikan, josta alkaa.
 Pitkä, ohut johde
 on juuri sellainen paikka.
 Sen päissä
-sähkökenttä tiivistyy,
+sähkökenttä keskittyy,
 kunnes se on tarpeeksi vahva
 repimään ilman rikki.
 
@@ -91,22 +91,22 @@ Ne kurottavat vastakkaisiin suuntiin,
 kohti alueita, joilla on vastakkainen varaus.
 
 <!-- S17 -->
-Kun ne yhdistyvät,
+Kun yhteys syntyy,
 kone ei ole maali.
 Se on pala salamaa,
 jossain keskellä.
 
 <!-- S18 -->
 Tutkijat arvioivat,
-että noin yhdeksän iskua kymmenestä
-lentokoneisiin alkaa juuri näin.
+että noin yhdeksän kymmenestä
+lentokoneisiin osuvasta iskusta alkaa näin.
 
 <!-- S19 -->
 Se tapahtuu enimmäkseen pilven sisällä,
 kun kone nousee
 tai laskeutuu,
 muutaman kilometrin korkeudessa,
-jossa ilma on lähellä jäätymispistettä.
+jossa lämpötila on lähellä nollaa.
 
 <!-- S20 -->
 Usein ilman ukkosmyrskyä
@@ -127,16 +127,16 @@ Toinen seurasi
 16 sekuntia myöhemmin.
 
 <!-- S22b -->
-Aluksen lukemat sekosivat.
+Aluksen mittarit alkoivat näyttää mitä sattuu.
 Yksi maassa olleista lennonjohtajista
 muisti erään vähän tunnetun kytkimen.
 Miehistö käänsi sen,
-lukemat palasivat
+lukemat palasivat normaaleiksi
 ja Apollo 12 jatkoi matkaa Kuuhun.
 
 <!-- S23 -->
 Takaisin lentokoneeseen.
-Salama on yhdistynyt.
+Salamakanava on nyt yhtenäinen.
 Mitä virta tekee?
 
 <!-- S24 -->
@@ -158,31 +158,31 @@ seuraavaan.
 Paneelit, ovet ja liikkuvat pinnat
 on yhdistetty metallisilla liitosnauhoilla
 tai kiinnittimillä,
-jotta virta pääsee niiden välillä.
+jotta virta pääsee kulkemaan osasta toiseen.
 
 <!-- S25c -->
 Huono liitos
 voi pakottaa virran
 hyppäämään raon yli valokaarena.
-Ja juuri siinä se polttaa,
-tekee kuoppia tai kipinöi.
+Ja juuri siinä syntyy palojälkiä,
+kuoppia tai kipinöitä.
 
 <!-- S26 -->
-Salaman välähdys voi kestää
+Salamanisku voi kestää
 puoli sekuntia tai kauemmin.
 Sinä aikana kone etenee
 kymmeniä metrejä,
 mutta salamakanava pysyy paikallaan.
 
 <!-- S27 -->
-Niinpä kohta, jossa salama koskettaa,
+Niinpä salaman osumakohta
 hyppii pintalevyä pitkin taaksepäin
 ja jättää jälkeensä rivin pieniä palojälkiä,
 kuin tikkejä.
 
 <!-- S28 -->
 Alumiini johtaa virtaa helposti,
-ja pintalevy ja runko on liitetty
+ja pintalevy ja runkorakenne on liitetty
 yhdeksi johtavaksi rakenteeksi.
 Se suojaa sisällä olevia ihmisiä.
 
@@ -210,8 +210,8 @@ auto suojaa sinua ukkosella.
 Ei kumirenkaiden ansiosta.
 
 <!-- S30 -->
-Salamaa, joka on juuri ylittänyt
-kilometrejä ilmaa,
+Salamaa, joka on juuri kulkenut
+kilometrikaupalla ilman halki,
 ei pysäytä muutama sentti
 kumia.
 
@@ -219,12 +219,12 @@ kumia.
 Insinöörit eivät jätä tätä sattuman varaan.
 He jakavat koneen vyöhykkeisiin.
 Mihin salama todennäköisesti iskee ensin.
-Missä se raahautuu pintaa pitkin.
+Missä sen osumakohta siirtyy pintaa pitkin.
 Ja mistä se vain kulkee läpi.
 
 <!-- S32 -->
-Jokainen vyöhyke rakennetaan
-sille virralle, jota se voi odottaa.
+Jokainen vyöhyke mitoitetaan
+kestämään siellä odotettavissa olevaa virtaa.
 Ankarin standarditesti
 käyttää jopa
 200 000 ampeerin virtaa.
@@ -235,7 +235,7 @@ salaman iskemä kone tarkastetaan,
 ennen kuin se palaa normaaliin liikenteeseen.
 Mekaanikot etsivät kuoppia,
 kärventynyttä maalia
-ja joskus pientä reikää
+ja satunnaisia pieniä reikiä
 kohdasta, josta salama lähti.
 
 <!-- S34 -->
@@ -276,14 +276,14 @@ Tutkijat eivät koskaan selvittäneet,
 missä tarkalleen kipinä oli syntynyt.
 
 <!-- S41 -->
-Joten vastauksen piti olla
+Siksi ratkaisun piti olla
 kaikkialla yhtä aikaa.
 
 <!-- S41b -->
 Kuukauden kuluessa onnettomuudesta
 FAA oli perustanut
 teknisen komitean
-polttoainejärjestelmien salamasuojauksesta.
+polttoainejärjestelmien salamasuojausta varten.
 
 <!-- S41c -->
 Vuonna 1967 se oli kirjattu sääntöihin.
@@ -320,8 +320,8 @@ tai indusoidut jännitepiikit
 eivät synnytä sisälle valokaarta.
 
 <!-- S43 -->
-Kolmas ovat tuuletusaukot.
-Niiden ulostulot on sijoitettu
+Kolmas reitti kulkee tuuletuskanavia pitkin.
+Kanavien suuaukot on sijoitettu
 kauas todennäköisistä iskukohdista.
 Tarvittaessa liekinestimet
 auttavat estämään tulen pääsyn
@@ -337,10 +337,10 @@ höyry polttoainesäiliössä.
 <!-- S45 -->
 Onnettomuus johti uusiin sääntöihin,
 vaiheittain.
-Ensin sääntöihin, joilla poistettiin
+Ensin sääntöihin, joilla piti poistaa
 syttymislähteet säiliöiden sisältä.
-Myöhemmin sääntöihin, joilla vähennettiin sitä, kuinka usein
-säiliön höyry
+Myöhemmin sääntöihin, joilla piti vähentää sitä,
+kuinka usein säiliön höyry
 ylipäätään voi muuttua syttyväksi.
 
 <!-- S46 -->
@@ -366,7 +366,7 @@ painon mukaan laskettuna,
 on hiilikuitukomposiittia.
 Airbus A350 on samanlainen.
 Materiaali on kevyttä, lujaa
-eikä se ruostu.
+eikä se syövy.
 
 <!-- S50 -->
 Se myös johtaa sähköä
@@ -386,15 +386,15 @@ tai kiinnittimien ympärille.
 <!-- S51b -->
 Polttoainesäiliön sisällä
 sellainen valokaari on juuri se kipinä,
-jonka koko rakenteella pyritään estämään.
+joka koko rakenteella pyritään estämään.
 
 <!-- S52 -->
 Niinpä metallihäkki,
 jonka alumiini antoi ilmaiseksi,
-piti rakentaa takaisin sisään.
+piti lisätä rakenteeseen uudelleen.
 
 <!-- S53 -->
-787:n komposiittisiipien poikki
+787:n komposiittisiipien pinnalla
 hieno metalliverkko
 auttaa levittämään virtaa.
 Muilla komposiittialueilla
@@ -420,15 +420,15 @@ käynnistää salaman.
 <!-- S57 -->
 Joten insinöörit eivät kysy vain,
 osuuko siihen salama.
-He kysyvät, mihin salama koskettaa,
-missä se raahautuu pintaa pitkin,
+He kysyvät, mihin kohtaan salama osuu,
+missä osumakohta siirtyy pintaa pitkin,
 mistä se lähtee
 ja mihin se ei saa koskaan päästä.
 
 <!-- S58 -->
 Se kulkee reittiä,
 jonka päättivät jo vuosia aiemmin
-ihmiset, jotka eivät koskaan näe sitä.
+ihmiset, jotka eivät koskaan näe salamaa.
 
 <!-- S59 -->
 Välähdys, jonka näet istuimeltasi,
@@ -440,5 +440,5 @@ juuri sitä, mihin se on rakennettu.
 Joten tässä sinulle kysymys.
 Jos salama iskisi koneeseesi,
 haluaisitko, että lentäjä kertoo sen sinulle,
-vai jättäisitkö mieluummin tietämättä?
+vai olisitko mieluummin tietämättä?
 Kerro minulle kommenteissa.

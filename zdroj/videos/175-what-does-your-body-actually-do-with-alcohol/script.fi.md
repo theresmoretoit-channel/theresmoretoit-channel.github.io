@@ -30,7 +30,7 @@ ainetta ei poisteta tarpeeksi nopeasti.
 
 <!-- S06 -->
 Sen nimi on asetaldehydi.
-Ja jokainen juova tuottaa sitä.
+Ja jokainen, joka juo, tuottaa sitä.
 Punastui tai ei.
 
 <!-- S07 -->
@@ -60,8 +60,8 @@ loput ohutsuolessa.
 
 <!-- S12 -->
 Sieltä se pääsee vereen
-ja levittäytyy veteen
-lähes jokaisessa kehon kudoksessa.
+ja leviää lähes kaikkien kehon
+kudosten sisältämään veteen.
 Lihaksiin, elimiin, aivoihin.
 
 <!-- S13 -->
@@ -69,23 +69,23 @@ Se pääsee jopa syntymättömään lapseen.
 Istukka ei pysäytä sitä.
 
 <!-- S14 -->
-Aivoissa alkoholi voimistaa GABA:n vaikutusta,
-tärkeintä signaalia, joka käskee hermosoluja
-rauhoittumaan,
-ja vaimentaa glutamaatin vaikutusta,
-signaalia, joka käskee niitä laukeamaan.
+Aivoissa alkoholi voimistaa GABA:n vaikutusta.
+GABA on tärkein signaali, joka käskee hermosoluja
+rauhoittumaan.
+Glutamaatin vaikutusta alkoholi vaimentaa,
+ja glutamaatti käskee hermosoluja laukeamaan.
 
 <!-- S15 -->
 Rentoutunut olo ei siis tarkoita,
 että aivot toimisivat paremmin.
 Se tarkoittaa, että niitä hidastetaan.
 Ensin arvostelukyky,
-sitten reaktioaika, sitten tasapaino.
+sitten reaktiokyky, sitten tasapaino.
 
 <!-- S16 -->
 Yli 90 % siitä
 täytyy hajottaa.
-Ja lähes kaikki siitä
+Ja lähes koko hajotus
 tapahtuu yhdessä elimessä.
 
 <!-- S17 -->
@@ -107,7 +107,7 @@ Se irrottaa etanolista kaksi vetyatomia,
 ja jäljelle jää asetaldehydi.
 
 <!-- S20 -->
-Se on punaisten kasvojen aine.
+Juuri se aine saa kasvot punoittamaan.
 Ja se on paljon reaktiivisempi
 ja haitallisempi soluille
 kuin etanoli itse.
@@ -140,8 +140,8 @@ on se keskimmäinen.
 
 <!-- S25 -->
 Normaalisti toinen entsyymi
-toimii tarpeeksi nopeasti,
-jotta asetaldehydiä pysyy vähän.
+toimii niin nopeasti,
+että asetaldehydipitoisuus pysyy pienenä.
 
 <!-- S26 -->
 Punastuvilla ihmisillä
@@ -159,7 +159,7 @@ ja kasvot punastuvat.
 <!-- S28 -->
 Ja tästä reitistä
 on vielä yksi asia.
-Sitä ei voi kiirehtiä.
+Sitä ei voi nopeuttaa.
 
 <!-- S29 -->
 Yleinen nyrkkisääntö
@@ -189,7 +189,7 @@ Glukoosin valmistamiseen,
 kun verensokerisi laskee.
 
 <!-- S33 -->
-Juominen tulvii maksan täyteen NADH:ta,
+Juominen täyttää maksan NADH:lla,
 ja ne muut tehtävät hidastuvat.
 Rasvanpoltto hidastuu,
 ja rasvaa alkaa kertyä.
@@ -229,7 +229,7 @@ Usein.
 Normaalisti hormoni nimeltä vasopressiini
 käskee munuaisia pidättämään vettä.
 Alkoholi vähentää sen eritystä,
-joten munuaiset päästävät enemmän vettä.
+joten munuaiset poistavat enemmän vettä.
 
 <!-- S40 -->
 Pitkään
@@ -238,20 +238,20 @@ krapulalle.
 Kyse on vain nestehukasta.
 
 <!-- S41 -->
-Mutta se ei sovi ajoitukseen.
+Mutta ajoitus ei täsmää.
 
 <!-- S42 -->
 Krapula on pahimmillaan,
-kun veren alkoholi
+kun veren alkoholipitoisuus
 lähestyy nollaa.
-Juoma on jo poissa,
+Alkoholi on jo poistunut,
 ja juuri silloin sattuu eniten.
 
 <!-- S43 -->
-Ja kun tutkijat mittasivat
+Ja kun tutkijat tutkivat
 krapulasta kärsiviä ihmisiä,
 kuivumisen merkkiaineet
-eivät luotettavasti seuranneet sitä, kuinka huonosti he voivat.
+eivät kertoneet luotettavasti, kuinka huono olo heillä oli.
 Kuivuminen on osa sitä.
 Se ei vain ole pääasia.
 
@@ -263,30 +263,30 @@ Mutta mukana on useita asioita.
 <!-- S45 -->
 Yksi on immuunijärjestelmä.
 Runsaan juomisen jälkeen
-tulehdusta edistävät signaalit
-nousevat veressä,
-samanlaiset, jotka saavat olosi sairaaksi,
+veressä lisääntyvät tulehdusta edistävät
+viestiaineet,
+samaa lajia kuin ne, jotka saavat olosi kurjaksi,
 kun sinulla on kuumetta.
 
 <!-- S46 -->
 Toinen on uni.
 Suurempi annos voi saada sinut
 nukahtamaan nopeammin.
-Mutta se rikkoo yön
-jälkimmäisen puoliskon.
+Mutta yön jälkimmäisellä
+puoliskolla uni on katkonaista.
 Heräät aikaisin,
 ja heräät väsyneenä.
 
 <!-- S47 -->
 Ja mitä tulee parannuskeinoihin,
-tutkimusten katsaukset
+tutkimuskatsaukset
 eivät ole löytäneet yhtään keinoa,
-jonka takana olisi vakuuttavaa näyttöä.
+jonka tehosta olisi vakuuttavaa näyttöä.
 Ainoa varma keino on aika.
 
 <!-- S48 -->
-Palataan nyt siihen molekyyliin
-keskellä
+Palataan nyt siihen keskimmäiseen
+molekyyliin
 ja siihen osaan, jota useimmat eivät koskaan yhdistä
 lasilliseen viiniä.
 
@@ -294,10 +294,10 @@ lasilliseen viiniä.
 Kansainvälinen
 syöväntutkimuskeskus IARC
 luokittelee alkoholijuomat ryhmään 1.
-Syöpää aiheuttava ihmisille.
+Ihmiselle syöpää aiheuttava.
 
 <!-- S50 -->
-Se on sama ryhmä kuin tupakointi.
+Samaan ryhmään kuuluu myös tupakointi.
 Mikä kuulostaa hälyttävältä,
 kunnes näet, mitä muuta siinä on.
 Prosessoitu liha. Auringon säteily.
@@ -317,7 +317,7 @@ maksa, suolisto
 ja naisilla rinta.
 
 <!-- S53 -->
-Asetaldehydi on iso osa selitystä.
+Asetaldehydi selittää siitä suuren osan.
 Se vaurioittaa DNA:ta,
 ja korjaamattomat vauriot
 voivat muuttua mutaatioiksi.
@@ -326,7 +326,7 @@ voivat muuttua mutaatioiksi.
 Mutta se ei ole ainoa reitti.
 Alkoholi myös nostaa estrogeenitasoja,
 millä on merkitystä rintasyövässä.
-Ja se tuottaa reaktiivisia happimolekyylejä,
+Ja se tuottaa reaktiivisia happiyhdisteitä,
 jotka vahingoittavat soluja omalla tavallaan.
 
 <!-- S55 -->
@@ -354,13 +354,13 @@ varsinkin runsaasti,
 on moninkertainen riski
 sairastua ruokatorven syöpään
 verrattuna ihmisiin, jotka juovat yhtä paljon
-ilman muunnosta.
+mutta joilla ei ole muunnosta.
 
 <!-- S59 -->
 Se on yksi selvimmistä merkeistä
 siitä, että yhteys asetaldehydiin
 ei ole pelkkä teoria.
-Geeni, joka nostaa asetaldehydiä,
+Geeni, joka nostaa asetaldehydipitoisuutta,
 nostaa myös riskiä.
 
 <!-- S60 -->
@@ -390,7 +390,7 @@ tai heillä oli ollut ongelmia alkoholin kanssa.
 <!-- S65 -->
 Laita heidät raittiiden ryhmään,
 niin kohtuukäyttäjät näyttävät terveiltä
-verrattuna.
+heihin verrattuna.
 Tutkijat puhuvat ”sick quitters” -ilmiöstä: he lopettivat sairauden takia.
 
 <!-- S66 -->
@@ -424,7 +424,7 @@ vaan koska juominen tuntuu heistä pahemmalta.
 <!-- S71 -->
 Se ei ole satunnaistettu koe.
 Mutta se on eräänlainen luonnollinen koe.
-Geenisi on määrätty syntymästä asti,
+Geenisi määräytyivät jo syntyessäsi,
 kauan ennen kuin mikään sairaus
 voisi muuttaa sitä, kuinka paljon juot.
 
@@ -439,7 +439,7 @@ Ei ollut.
 Aivohalvausriski nousi tasaisesti
 sen mukaan, kuinka paljon geenien perusteella
 ihmisten ennustettiin juovan.
-Suojaavaa notkahdusta
+Riskin suojaavaa notkahdusta
 ei yksinkertaisesti ollut.
 
 <!-- S74 -->
@@ -449,9 +449,9 @@ Mutta aivohalvauksen kohdalla terveellinen lasi
 ei läpäissyt testiä.
 
 <!-- S75 -->
-Punaiset kasvot,
-jotka yksikin olut voi aiheuttaa,
-auttoivat ratkaisemaan kysymyksen,
+Punastuminen,
+jonka yksikin olut voi aiheuttaa,
+auttoi ratkaisemaan kysymyksen,
 johon tavalliset tutkimukset eivät kunnolla saaneet vastausta.
 
 <!-- S76 -->
@@ -459,29 +459,29 @@ Tarkoittaako se siis,
 että yksi olut on vaarallinen?
 
 <!-- S77 -->
-Ei, ei missään dramaattisessa mielessä.
+Ei, ainakaan dramaattisesti.
 Riski kasvaa annoksen mukana.
 Kun juot silloin tällöin yhden,
 lisäriski on pieni.
 Mutta se ei ole nolla.
 
 <!-- S78 -->
-Laitetaan siihen luku.
+Katsotaan lukuja.
 Australialaisen aineiston mukaan,
-muunnettuna amerikkalaisiin annoskokoihin,
+muunnettuna amerikkalaisiin vakioannoksiin,
 noin 17 naista sadasta,
-jotka juovat alle 1 annoksen viikossa,
+jotka juovat alle 1 vakioannoksen viikossa,
 sairastuu alkoholiin liittyvään syöpään.
 
 <!-- S79 -->
-Kun annoksia on 1 päivässä,
+Kun vakioannoksia on 1 päivässä,
 arvio on noin 19.
 Se on väestön keskiarvo,
 ei ennuste kenellekään yksittäiselle naiselle.
 
 <!-- S80 -->
 Ja syövän kohdalla
-minkään juomisen määrän
+minkään alkoholimäärän
 ei ole osoitettu olevan riskitön.
 
 <!-- S81 -->
@@ -491,7 +491,7 @@ Ei sitä, että lasi viiniä vahingoittaisi sinua,
 vaan sitä, ettei kukaan voi luvata, ettei se vahingoita.
 
 <!-- S82 -->
-Muutamassa minuutissa alkoholi tavoittaa
+Muutamassa minuutissa alkoholi leviää
 lähes kaikkialle kehoosi
 ja hidastaa elintä, jolla ajattelet.
 
@@ -509,7 +509,7 @@ ensimmäisen kulauksen jälkeen.
 <!-- S85 -->
 Kehosi ei pysty varastoimaan alkoholia.
 Sen on käsiteltävä sitä sitä mukaa kuin sitä tulee.
-Se kohtelee sitä työnä.
+Alkoholin käsittely on sille työtä.
 
 <!-- S86 -->
 Joten tässä sinulle kysymys.

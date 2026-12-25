@@ -69,10 +69,10 @@ Den når till och med ett ofött barn.
 Moderkakan stoppar den inte.
 
 <!-- S14 -->
-I hjärnan förstärker alkohol GABA,
+I hjärnan förstärker alkohol effekten av GABA,
 den viktigaste signalen som säger åt nervceller
 att lugna ner sig,
-och dämpar glutamat,
+och dämpar effekten av glutamat,
 signalen som säger åt dem att skicka impulser.
 
 <!-- S15 -->
@@ -80,10 +80,10 @@ Så den avslappnade känslan
 är inte hjärnan som fungerar bättre.
 Det är hjärnan som saktas ner.
 Först omdömet,
-sedan reaktionstiden, sedan balansen.
+sedan reaktionsförmågan, sedan balansen.
 
 <!-- S16 -->
-Mer än 90 % av den
+Mer än 90 % av alkoholen
 måste brytas ner.
 Och nästan allt det
 sker i ett enda organ.
@@ -107,22 +107,22 @@ Det tar bort två väteatomer från etanolen,
 och kvar blir acetaldehyd.
 
 <!-- S20 -->
-Det är ämnet från de röda ansiktena.
+Det är ämnet som gör ansiktet rött.
 Och det är betydligt mer reaktivt
 och skadligt för celler
 än etanolen själv.
 
 <!-- S21 -->
-Acetaldehyd är mycket reaktivt.
-Det fäster vid proteiner.
-Det fäster vid DNA
+Acetaldehyd är mycket reaktiv.
+Den fäster vid proteiner.
+Den fäster vid DNA
 och lämnar skador som cellen måste reparera.
 
 <!-- S22 -->
-Så kroppen försöker bli av med det snabbt.
+Så kroppen försöker bli av med den snabbt.
 Ett andra enzym,
 aldehyddehydrogenas,
-gör om det till acetat,
+gör om den till acetat,
 en nära släkting till ättiksyra,
 syran som ger ättika dess lukt.
 
@@ -134,14 +134,14 @@ till koldioxid och vatten.
 
 <!-- S24 -->
 Etanol. Acetaldehyd. Acetat.
-Det är hela vägen.
+Det är hela nedbrytningsvägen.
 Och den farliga delen
 är den i mitten.
 
 <!-- S25 -->
 Normalt arbetar det andra enzymet
 tillräckligt snabbt
-för att acetaldehyden ska hållas låg.
+för att halten acetaldehyd ska hållas låg.
 
 <!-- S26 -->
 Hos människor som rodnar
@@ -158,7 +158,7 @@ och ansiktet blir rött.
 
 <!-- S28 -->
 Och det finns en sak till
-med den här vägen.
+med den här nedbrytningen.
 Den går inte att skynda på.
 
 <!-- S29 -->
@@ -190,7 +190,7 @@ när ditt blodsocker sjunker.
 
 <!-- S33 -->
 Att dricka dränker levern i NADH,
-och de andra uppgifterna saktar in.
+och de andra uppgifterna går långsammare.
 Fettförbränningen saktar in,
 och fett börjar samlas.
 
@@ -209,8 +209,8 @@ kan en fettlever återhämta sig
 inom några veckor.
 
 <!-- S36 -->
-Men år av tungt drickande
-kan orsaka inflammation
+Men dricker man mycket i många år
+kan det orsaka inflammation
 och sedan ärrbildning.
 När ärrbildningen blir omfattande
 kallas den cirros.
@@ -228,7 +228,7 @@ Ofta.
 <!-- S39 -->
 Normalt säger ett hormon som heter vasopressin
 åt njurarna att hålla kvar vatten.
-Alkohol trycker undan det,
+Alkohol hämmar det,
 så njurarna släpper ut mer vatten.
 
 <!-- S40 -->
@@ -244,14 +244,14 @@ Men det stämmer inte med tidpunkten.
 Bakfyllan är som värst
 när alkoholen i blodet
 närmar sig noll.
-Drycken är redan borta,
+Alkoholen är redan borta ur blodet,
 och det är just då det gör mest ont.
 
 <!-- S43 -->
 Och när forskare undersökte
 människor med bakfylla
-följde markörerna för uttorkning
-inte på ett pålitligt sätt hur dåligt de mådde.
+gick det inte att utifrån uttorkningsmarkörerna
+säkert avgöra hur dåligt de mådde.
 Uttorkning är en del av det.
 Den är bara inte huvudsaken.
 
@@ -262,18 +262,18 @@ Men flera saker är inblandade.
 
 <!-- S45 -->
 En är immunförsvaret.
-Efter tungt drickande
-stiger signalerna som driver inflammation
-i blodet,
-samma slags signaler som får dig att må dåligt
+När du har druckit mycket
+stiger halten i blodet
+av signalämnen som driver inflammation,
+samma slags ämnen som får dig att må dåligt
 när du har feber.
 
 <!-- S46 -->
 En annan är sömnen.
 En större dos kan få dig
 att somna snabbare.
-Men den splittrar andra halvan
-av natten.
+Men den gör sömnen orolig
+under andra halvan av natten.
 Du vaknar tidigt,
 och du vaknar trött.
 
@@ -281,7 +281,7 @@ och du vaknar trött.
 Och när det gäller botemedel
 har genomgångar av forskningen
 inte hittat något medel
-med övertygande belägg bakom sig.
+med övertygande belagd effekt.
 Det enda pålitliga botemedlet är tid.
 
 <!-- S48 -->
@@ -297,7 +297,7 @@ placerar alkoholhaltiga drycker i grupp 1.
 Cancerframkallande för människor.
 
 <!-- S50 -->
-Det är samma grupp som tobaksrökning.
+I samma grupp finns tobaksrökning.
 Vilket låter alarmerande,
 tills du ser vad mer som finns där.
 Processat kött. Solstrålning.
@@ -318,7 +318,7 @@ och, hos kvinnor, bröstet.
 
 <!-- S53 -->
 Acetaldehyd är en stor del av förklaringen.
-Det skadar DNA,
+Den skadar DNA,
 och skador som inte repareras
 kan bli mutationer.
 
@@ -349,8 +349,8 @@ kommer tillbaka.
 <!-- S58 -->
 De bildar mer acetaldehyd
 av varje drink.
-Och de av dem som dricker ändå,
-särskilt mycket,
+Och de som dricker ändå,
+särskilt de som dricker mycket,
 har flera gånger högre risk
 för cancer i matstrupen
 än människor som dricker lika mycket
@@ -360,7 +360,7 @@ utan varianten.
 Det är ett av de tydligaste tecknen
 på att kopplingen till acetaldehyd
 inte bara är en teori.
-En gen som höjer acetaldehyden
+En gen som höjer halten av acetaldehyd
 höjer också risken.
 
 <!-- S60 -->
@@ -389,7 +389,7 @@ eller hade haft problem med alkohol.
 
 <!-- S65 -->
 Lägg dem i gruppen som inte dricker,
-så ser måttliga drickare friska ut
+så ser de som dricker måttligt friska ut
 i jämförelse.
 Forskarna kallar dem ”sick quitters”: de slutade för att de var sjuka.
 
@@ -444,12 +444,12 @@ fanns helt enkelt inte där.
 
 <!-- S74 -->
 För hjärtinfarkt
-var resultatet inte tydligt åt något håll.
+var resultatet inte entydigt.
 Men för stroke klarade det nyttiga glaset
 inte testet.
 
 <!-- S75 -->
-De röda ansiktena
+Rodnaden
 som en enda öl kan ge
 hjälpte till att avgöra en fråga
 som vanliga studier hade svårt att besvara.
@@ -459,7 +459,7 @@ Betyder det då
 att en öl är farlig?
 
 <!-- S77 -->
-Nej, inte i någon dramatisk mening.
+Nej, inte på något dramatiskt sätt.
 Risken växer med dosen.
 Vid en drink då och då
 är den extra risken liten.
@@ -468,20 +468,20 @@ Men den är inte noll.
 <!-- S78 -->
 Låt oss sätta en siffra på det.
 Med australiska data,
-omräknade till amerikanska dryckesstorlekar,
+omräknade till amerikanska standardglas,
 får ungefär 17 av 100 kvinnor
-som dricker mindre än 1 drink i veckan
+som dricker mindre än 1 standardglas i veckan
 en alkoholrelaterad cancer.
 
 <!-- S79 -->
-Vid 1 drink om dagen
+Vid 1 standardglas om dagen
 är uppskattningen ungefär 19.
 Det är ett genomsnitt för en befolkning,
 inte en prognos för en enskild kvinna.
 
 <!-- S80 -->
 Och när det gäller cancer
-har ingen nivå av drickande
+har ingen nivå av alkoholkonsumtion
 visat sig vara riskfri.
 
 <!-- S81 -->
@@ -492,11 +492,11 @@ utan att ingen kan lova att det inte gör det.
 
 <!-- S82 -->
 Inom några minuter når alkoholen
-nästan varje del av dig
+nästan varje del av kroppen
 och saktar ner organet du tänker med.
 
 <!-- S83 -->
-Och på vägen när den bryts ner
+Och under nedbrytningen
 bildar din kropp något
 som är skadligare än det du drack.
 
@@ -508,12 +508,12 @@ efter första klunken.
 
 <!-- S85 -->
 Din kropp kan inte lagra alkohol.
-Den måste ta hand om den när den kommer.
-Den behandlar den som ett jobb.
+Den måste ta hand om alkoholen i takt med att den kommer.
+För kroppen är det ett jobb.
 
 <!-- S86 -->
 Så här är en fråga till dig.
 Visste du
 att det inte finns någon hälsosam mängd alkohol,
-och att den är cancerframkallande i grupp 1?
+och att alkohol är cancerframkallande i grupp 1?
 Skriv gärna i kommentarerna.

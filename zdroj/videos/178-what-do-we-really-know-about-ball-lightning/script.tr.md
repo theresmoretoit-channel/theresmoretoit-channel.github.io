@@ -58,7 +58,7 @@ Diğerleri keskin bir patlamayla kayboluyor.
 
 <!-- S10 -->
 Bazı insanlar bir kokudan söz ediyor,
-ozon ya da yanan kükürt gibi.
+ozonu ya da yanan kükürdü andıran.
 1638'de Dartmoor'da
 kilisenin iğrenç bir kükürt kokusuyla
 dolduğu anlatılıyor.
@@ -90,14 +90,14 @@ En ünlü vaka
 bir bilim insanıyla ilgili.
 1753'te Sankt-Peterburg'da
 Georg Richmann,
-bir fırtınanın elektriğini
+fırtınadaki elektriği
 demir bir çubukla ölçüyordu.
 
 <!-- S15 -->
 Ölümünden sonra yayımlanan
 anlatıma göre,
-mavi ateşten bir küre,
-yumruk büyüklüğünde,
+yumruk büyüklüğünde
+mavi bir ateş küresi
 çubuktan başına sıçradı.
 Anında öldü.
 
@@ -106,10 +106,10 @@ Sık sık yıldırım topunun
 en ünlü kurbanı olarak anılır.
 Ama çubuğu topraktan
 yalıtılmıştı,
-yani toprağa giden bir yolu yoktu.
+yani akımın toprağa gidecek bir yolu yoktu.
 
 <!-- S17 -->
-Çubuğa yaklaşık
+Çubuktan yaklaşık
 30 santimetre uzakta duruyordu.
 Yıldırım çatıdaki çubuğa düştüğünde,
 elektrik boşalması
@@ -135,9 +135,9 @@ Ve işin zor kısmı da bu.
 
 <!-- S20 -->
 Yıldırım topu birkaç saniye sürer.
-Habersizce ortaya çıkar,
-fırtınanın bir yerinde,
-ve kimse tam olarak nerede olduğunu bilmez.
+Ansızın ortaya çıkar,
+fırtına sırasında bir yerde,
+ve kimse tam olarak nerede belireceğini bilmez.
 Daha ortada yokken
 ona bir ölçüm aleti doğrultamazsın.
 
@@ -160,7 +160,7 @@ içindeki silisyumu buharlaştırabileceğini öne sürdü.
 <!-- S24 -->
 Buhar soğuyarak minik parçacıklara dönüşür
 ve parçacıklar havada yavaşça yanar.
-Gevşek, parıldayan bir toz topu.
+Parıldayan, seyrek bir toz topu.
 
 <!-- S25 -->
 Bu fikir test edilebilir.
@@ -173,7 +173,7 @@ parlayan bir ateş topu yükseldi.
 
 <!-- S26 -->
 Çapı yaklaşık 3 santimetreydi.
-Mikrodalgalar açık olduğu
+Mikrodalga kaynağı açık olduğu
 sürece parladı.
 Mikrodalgalar kesilince
 saniyenin birkaç yüzde birinde kayboldu.
@@ -182,13 +182,13 @@ saniyenin birkaç yüzde birinde kayboldu.
 Bir yıl sonra Brezilya'da
 araştırmacılar ince bir silisyum plakası üzerinde
 elektrik arkı oluşturdu.
-Ondan masa tenisi topu
-büyüklüğüne kadar parlayan toplar fırladı
+Plakadan parlayan toplar fırladı;
+en büyükleri masa tenisi topu kadardı
 ve bazıları 8 saniyeye kadar sürdü.
 
 <!-- S28 -->
-Her biri gerçek olayın
-bir parçasını kopyalıyor.
+Her deney gerçek olayın
+bir yönünü taklit ediyor.
 Süresini ya da parıltısını.
 Ama toplar küçük
 ve bir laboratuvar tezgâhında üretiliyorlar,
@@ -204,9 +204,9 @@ Temmuz 2012'de
 Çin'in kuzeybatısında
 bir platodaki araştırmacılar
 sıradan yıldırımları inceliyordu.
-Çalışan kameraları vardı,
-bir de ışığı
-renklerine ayıran aletleri.
+Kayıt yapan kameraları
+ve ışığı renklerine ayıran
+aletleri vardı.
 
 <!-- S31 -->
 Yaklaşık 900 metre ötede
@@ -219,9 +219,9 @@ Yaklaşık 1,5 saniye parladı.
 Bu sürede
 yaklaşık 10 metre yana doğru sürüklendi
 ve biraz yükseldi.
-Rengi beyazdan
-kırmızımsı bir parıltıya döndü,
-sonra söndü.
+Beyaz parıltısı
+kırmızımsı bir renge döndü,
+sonra yavaş yavaş söndü.
 
 <!-- S33 -->
 Yıldırım topu aramıyorlardı.
@@ -232,15 +232,15 @@ ilk yıldırım topu spektrumu.
 
 <!-- S34 -->
 Işığında
-silisyum, demir ve kalsiyum vardı.
+silisyum, demir ve kalsiyum izleri vardı.
 Toprağın elementleri.
-Bu, toprak fikriyle uyuşuyor.
+Bu, toprak açıklamasıyla uyuşuyor.
 
 <!-- S35 -->
 Ama bazı toplar
 hiç toprak olmayan yerlerde beliriyor.
 1963'te bir radyo astronomu,
-bir yolcu uçağının koridorunda süzülen bir top gördü,
+bir yolcu uçağının koridoru boyunca süzülen bir top gördü,
 hem de uçuş sırasında.
 
 <!-- S36 -->
@@ -267,11 +267,11 @@ Radyo dalgaları camdan geçebilir,
 bu yüzden bu fikir
 olası bir açıklama sunuyor.
 Ama güçlü bir dalga kaynağı gerekiyor
-ve kimse fırtınada böyle bir kaynağı
-ikna edici biçimde bulamadı.
+ve kimse fırtınada böyle bir kaynağın varlığını
+ikna edici biçimde kanıtlayamadı.
 
 <!-- S40 -->
-Yani bir açıklama topraktaki bulguya uyuyor,
+Yani bir açıklama toprakla ilgili bulguya uyuyor,
 bir diğeri pencere vakalarına uyabilir,
 ama hiçbiri her şeye uymuyor.
 
@@ -283,19 +283,19 @@ Ya bazı durumlarda
 ortada hiç top yoksa?
 
 <!-- S42 -->
-Araştırmacılar bir insana ışık gördürebilir,
+Araştırmacılar bir insanın ışık görmesini sağlayabilir,
 gözlerinin önünde hiçbir şey yokken.
 Güçlü ve değişken bir manyetik alan,
-başın arkasına yakın tutulduğunda,
-beyne ışık çakmaları ve şekiller gördürür.
+başın arkasına yakın oluşturulduğunda,
+beynin ışık çakmaları ve şekiller görmesine yol açar.
 Bu, beyin araştırmalarında
 standart bir tekniktir.
 
 <!-- S43 -->
-Ve uzun bir yıldırım,
-yani titreşerek
-aynı kanaldan
-bir saniye ya da daha uzun süre inen türden,
+Ve uzun süren bir yıldırım,
+yani aynı kanaldan
+bir saniye ya da daha uzun süre
+art arda çakan türden,
 benzer şekilde değişen
 bir manyetik alan oluşturur.
 
@@ -319,7 +319,7 @@ Tipik bir yıldırım için
 alanlar
 10 kattan fazla zayıf çıktı.
 Beyni kandırmak için
-yıldırıma birkaç metre
+yıldırımın düştüğü yere birkaç metre
 mesafede durman gerekirdi.
 
 <!-- S47 -->
@@ -347,7 +347,7 @@ Yıldırım topu adı
 birden fazla şeyi kapsıyor olabilir.
 
 <!-- S50 -->
-Yüzyıllardır süren bildirimlere rağmen
+Yüzyıllardır yapılan onca gözleme rağmen
 kimse laboratuvarda
 tanıkların anlattığı her şeyi
 yapan bir top üretemedi.

@@ -10,7 +10,7 @@ l'aria al suo interno può arrivare
 a circa 30.000 °C.
 
 <!-- S03 -->
-È cinque volte più caldo
+È cinque volte più calda
 della superficie del Sole.
 E ci arriva
 in milionesimi di secondo.
@@ -18,7 +18,7 @@ in milionesimi di secondo.
 <!-- S04 -->
 Eppure i campi elettrici
 dentro un temporale
-sembrano troppo deboli
+sembrano di gran lunga troppo deboli
 per far partire una normale scintilla.
 
 <!-- S05 -->
@@ -40,7 +40,7 @@ l'aria al suo interno può salire
 a oltre 100 chilometri all'ora.
 
 <!-- S08 -->
-Quasi tutta quella torre
+La maggior parte di quella torre
 è molto sotto lo zero.
 Ma non tutta la sua acqua è gelata.
 Minuscole goccioline restano liquide
@@ -54,13 +54,13 @@ e il granello diventa più pesante.
 
 <!-- S10 -->
 Intanto minuscoli cristalli di ghiaccio
-vengono trasportati verso l'alto, accanto a lui.
+vengono trasportati verso l'alto, superandolo.
 Granelli e cristalli si scontrano,
 ancora e ancora,
 in tutta la nuvola.
 
 <!-- S11 -->
-Ogni volta che rimbalzano via,
+Ogni volta che si urtano e si separano,
 si sposta un po' di carica elettrica.
 Nelle parti più fredde della nuvola,
 sotto i meno 15 gradi circa,
@@ -79,7 +79,7 @@ e uno strato nel mezzo,
 a qualche chilometro di quota,
 di carica negativa.
 I palloni lanciati nei temporali
-hanno misurato questo risultato molte volte.
+hanno misurato questa distribuzione molte volte.
 
 <!-- S14 -->
 Due enormi regioni di carica opposta,
@@ -90,7 +90,7 @@ continua a crescere.
 <!-- S15 -->
 Ma ecco il problema.
 L'aria è un ottimo isolante.
-Per farci passare a forza una scintilla,
+Perché una scintilla la attraversi,
 ti servono circa 3 milioni di volt
 per ogni metro.
 
@@ -102,10 +102,10 @@ A qualche chilometro di quota, circa la metà.
 <!-- S17 -->
 Gli scienziati hanno mandato palloni
 e aerei dentro le nubi temporalesche
-per misurare come stanno davvero le cose.
+per misurare i campi reali.
 I campi più forti che trovano
-sono parecchie volte troppo deboli
-per una normale scintilla.
+sono parecchie volte più deboli
+di quanto serva per una normale scintilla.
 Spesso circa dieci volte.
 
 <!-- S18 -->
@@ -124,7 +124,7 @@ in un colpo solo.
 Scende a tentoni, a gradini.
 
 <!-- S21 -->
-Un debole canale d'aria luminosa,
+Un canale d'aria debolmente luminosa,
 chiamato leader,
 avanza di circa 50 metri.
 Poi si ferma,
@@ -136,13 +136,13 @@ Ogni passo va dove
 l'aria davanti
 cede per prima.
 Nessuno sceglie il percorso.
-Lo si trova, un passo alla volta.
+Prende forma, un passo alla volta.
 
 <!-- S23 -->
 Ecco perché il fulmine va a zigzag.
 E perché si ramifica.
-Diversi passi possono riuscire insieme,
-e ognuno prosegue.
+Più passi possono riuscire contemporaneamente,
+e ciascuno prosegue per la sua strada.
 
 <!-- S24 -->
 Da una nuvola a qualche chilometro di quota,
@@ -155,7 +155,7 @@ il suolo comincia a rispondere.
 
 <!-- S26 -->
 Il campo vicino al suolo diventa così forte
-che delle scintille salgono a incontrarlo.
+che delle scintille salgono incontro al leader.
 Da alberi, tetti e antenne.
 A volte da persone.
 
@@ -186,7 +186,7 @@ a circa un terzo della velocità della luce.
 <!-- S31 -->
 La parte più luminosa del lampo
 sale, non scende.
-È solo troppo veloce
+Solo che è decisamente troppo veloce
 perché i tuoi occhi se ne accorgano.
 
 <!-- S32 -->
@@ -211,7 +211,7 @@ che non ha il tempo di spostarsi.
 <!-- S35 -->
 La sua pressione schizza
 a molte volte quella normale.
-E poi esplode verso l'esterno.
+E poi l'aria esplode verso l'esterno.
 
 <!-- S36 -->
 Quell'esplosione è il tuono.
@@ -228,7 +228,7 @@ Quello del tratto più lontano arriva qualche secondo dopo.
 <!-- S39 -->
 E siccome il canale si torce e cambia direzione,
 il suono arriva a raffiche irregolari
-che si accumulano
+che si fondono
 in un lungo rombo che si propaga a ondate.
 
 <!-- S40 -->
@@ -254,8 +254,8 @@ sopra la tua testa.
 <!-- S43 -->
 Ma tutto questo viene
 dopo il primissimo passo.
-Quello che il campo della nuvola
-è troppo debole per fare.
+Quello che il campo della nuvola,
+troppo debole, non riesce a compiere.
 
 <!-- S44 -->
 Da decenni
@@ -281,7 +281,7 @@ Il guaio è che
 un cristallo rafforza il campo
 solo per una distanza minuscola.
 Se basti
-a far crescere un fulmine intero
+a far nascere un fulmine intero
 è ancora oggetto di discussione.
 
 <!-- S48 -->
@@ -307,13 +307,13 @@ e anche questi accelerano.
 Una valanga di elettroni,
 che vanno quasi alla velocità della luce.
 E le basta un campo molto più debole
-di quello di una normale scintilla.
+di quello che serve a una normale scintilla.
 
 <!-- S52 -->
 Sembrava una teoria elegante.
 Poi, nel 1994,
 alcuni scienziati che lavoravano con un satellite della NASA,
-costruito per cercare lampi di raggi gamma
+costruito per rilevare lampi di raggi gamma
 dallo spazio profondo,
 segnalarono qualcosa di strano.
 
@@ -322,10 +322,10 @@ Alcuni di quei lampi
 arrivavano dal basso.
 Dai temporali sulla Terra.
 I temporali producevano raggi gamma
-da elettroni in fuga.
+tramite elettroni in fuga.
 
 <!-- S54 -->
-Quello che nessuno ha stabilito
+Quello che nessuno ha ancora chiarito
 è se sia questo a far partire il fulmine,
 o solo qualcosa che il fulmine fa.
 
@@ -334,7 +334,7 @@ Nel 2025, un gruppo di ricerca ha proposto
 che i raggi X degli elettroni in fuga
 possano innescare la prima scarica.
 Altri puntano sugli streamer,
-deboli scintille che crescono dal ghiaccio.
+deboli scintille che nascono dal ghiaccio.
 
 <!-- S55 -->
 45 volte al secondo,
@@ -353,18 +353,18 @@ da New York a Washington,
 in mezzo a un temporale.
 
 <!-- S58 -->
-Ci fu un lampo accecante e un boato.
+Ci fu un lampo intenso e un boato.
 Pochi secondi dopo, una sfera luminosa,
 di circa 20 centimetri di diametro,
 uscì fluttuando dalla cabina di pilotaggio
-e scese lungo il corridoio,
+e percorse il corridoio,
 a mezzo metro dal suo sedile.
 
 <!-- S59 -->
 Lo descrisse nel 1969,
 sulla rivista Nature.
 Si chiama fulmine globulare.
-Se ne parla da secoli.
+La gente lo descrive da secoli.
 Sfere luminose che vagano, o restano sospese,
 e svaniscono dopo pochi secondi.
 
@@ -389,8 +389,8 @@ Brillò per circa un secondo e mezzo,
 spostandosi sopra il terreno.
 
 <!-- S63 -->
-La sua luce conteneva
-silicio, ferro e calcio.
+Nella sua luce c'erano tracce
+di silicio, ferro e calcio.
 Gli elementi del terreno.
 
 <!-- S64 -->
@@ -401,7 +401,7 @@ che bruciano lentamente nell'aria,
 formando una sfera luminosa.
 
 <!-- S65 -->
-Ma non si accorda con Jennison.
+Ma non si accorda con il caso di Jennison.
 Non c'era terreno
 nel corridoio di quell'aereo.
 

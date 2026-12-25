@@ -28,7 +28,7 @@ jest tam wpisane explorer.exe.
 <!-- S06 -->
 Wpisz tam nazwę innego programu,
 wyloguj się i zaloguj ponownie,
-a Windows uruchomi zamiast niego ten program.
+a Windows uruchomi ten program zamiast explorer.exe.
 Cokolwiek on narysuje, staje się twoim pulpitem.
 
 <!-- S07 -->
@@ -56,13 +56,13 @@ to wszystko jeden program, explorer.exe.
 
 <!-- S11 -->
 Tak, ten sam explorer.exe,
-który otwierasz jako Eksplorator plików, żeby przeglądać pliki.
+który otwierasz, kiedy przeglądasz pliki.
 Pełni dwie funkcje,
 a większość ludzi zauważa tylko jedną.
 
 <!-- S12 -->
 Ta druga funkcja ma nazwę: powłoka.
-To warstwa, której dotykasz.
+To warstwa, przez którą obsługujesz komputer.
 Pod nią są jądro, sterowniki
 i usługi, dzięki którym Windows działa.
 
@@ -75,24 +75,24 @@ i wszystkie inne okna działają dalej.
 
 <!-- S14 -->
 Uruchom go ponownie, a pulpit wróci.
-To chyba najwyraźniejszy dowód, jaki istnieje,
+To chyba najwyraźniejszy dowód na to,
 że pulpit to po prostu kolejny program.
 
 <!-- S14b -->
 Jeśli kiedyś zmieniałeś launcher
 w telefonie z Androidem,
-widziałeś podobny pomysł.
-Android robi z tego zwykłe ustawienie.
+znasz podobne rozwiązanie.
+W Androidzie to zwykłe ustawienie.
 Windows też ma ten mechanizm,
 ale nigdy nie dał zwykłym użytkownikom
 prostego przycisku do tego.
 
 <!-- S15 -->
 Często myli się tu trzy pojęcia.
-Powłoka to miejsce, z którego uruchamiasz rzeczy:
+Powłoka to miejsce, z którego uruchamiasz programy:
 pasek zadań, menu, pulpit.
-Menedżer okien decyduje, gdzie okna leżą,
-które są na wierzchu i które jest aktywne.
+Menedżer okien decyduje, gdzie są okna,
+jak na siebie nachodzą i które jest aktywne.
 Środowisko graficzne
 łączy to wszystko w całość.
 
@@ -110,12 +110,12 @@ i kupić zamiennik Menedżera programów.
 
 <!-- S18 -->
 Norton Desktop for Windows
-dawał ci własny pulpit,
-własne narzędzia do plików i własny launcher,
-na tym samym Windows co zawsze.
+dawał ci swój własny pulpit,
+swoje narzędzia do plików i swój launcher,
+a pod spodem wciąż działał ten sam Windows.
 
 <!-- S19 -->
-Niektórzy producenci komputerów wymieniali go,
+Niektórzy producenci wymieniali Menedżera programów,
 zanim klient w ogóle włączył komputer.
 Navigator firmy Packard Bell witał kupujących
 domem, po którym można było chodzić pokój po pokoju.
@@ -189,7 +189,7 @@ z 2014 roku, wciąż oznaczoną jako alfa.
 Emerge Desktop i SharpEnviro też się skończyły.
 
 <!-- S32 -->
-Po części winne były małe zespoły ochotników.
+Po części powodem były małe zespoły ochotników.
 Ale zmienił się też Windows.
 Z biegiem lat jego pulpit stał się czymś znacznie więcej
 niż jednym plikiem wykonywalnym.
@@ -229,7 +229,7 @@ Seelen UI podchodzi do tego inaczej.
 Nie zastępuje explorer.exe.
 Ukrywa pasek zadań i dokłada własne elementy:
 dok, pasek, widżety
-i menedżer okien, który układa twoje okna obok siebie.
+i menedżer okien, który układa twoje okna jak kafelki.
 
 <!-- S39 -->
 Efekt może w ogóle nie przypominać Windows.
@@ -255,7 +255,7 @@ Administrator wskazuje program
 i po zalogowaniu ten program jest całym pulpitem.
 
 <!-- S43 -->
-Ale jest dostępna tylko
+Ale ta funkcja jest dostępna tylko
 w wersjach Enterprise, Education
 i IoT Enterprise.
 
@@ -272,7 +272,7 @@ Nie dlatego, że nie może mieć innego.
 Dlatego, że pulpit jest produktem.
 
 <!-- S46 -->
-W Linuksie pulpit to wybór.
+W Linuksie pulpit wybierasz sam.
 Niektóre dystrybucje proszą, żebyś go wybrał
 jeszcze w trakcie instalacji.
 KDE Plasma, GNOME, Xfce, Cinnamon...
@@ -287,7 +287,7 @@ dla ponad miliarda komputerów.
 <!-- S48 -->
 To prawdziwa zaleta.
 Kiedy coś się zepsuje,
-ekran w artykule pomocy wygląda jak twój.
+zrzut ekranu w poradniku wygląda jak u ciebie.
 Ceną jest to, że większość ludzi nigdy się nie dowie,
 że był jakiś wybór.
 
@@ -301,7 +301,7 @@ i pulpity niepodobne do niczego innego.
 Większość tych projektów zniknęła.
 Pomysł nie.
 Pod każdym paskiem zadań, w który kiedykolwiek kliknąłeś,
-wciąż czeka to jedno ustawienie na inną nazwę.
+wciąż jest to jedno ustawienie, które czeka na inną nazwę.
 
 <!-- S51 -->
 Pulpit to tylko kolejny kawałek oprogramowania.

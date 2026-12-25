@@ -63,7 +63,7 @@ koko pilven alueella.
 Joka kerta kun ne kimpoavat erilleen,
 vähän sähkövarausta siirtyy.
 Pilven kylmimmissä osissa,
-alle noin 15 asteen pakkasessa,
+alle noin −15 asteen lämpötilassa,
 rae saa yleensä negatiivisen varauksen
 ja kide positiivisen.
 
@@ -79,7 +79,7 @@ ja kerros keskellä,
 muutaman kilometrin korkeudella,
 negatiivisesta.
 Myrskyihin lähetetyt luotainpallot
-ovat mitanneet tämän monta kertaa.
+ovat mitanneet tämän jakauman monta kertaa.
 
 <!-- S14 -->
 Kaksi valtavaa vastakkaisen varauksen aluetta,
@@ -90,7 +90,7 @@ kasvaa kasvamistaan.
 <!-- S15 -->
 Mutta tässä on ongelma.
 Ilma on erittäin hyvä eriste.
-Jotta saisit kipinän pakotettua sen läpi,
+Jotta kipinä löisi sen läpi,
 tarvitset noin 3 miljoonaa volttia
 jokaista metriä kohden.
 
@@ -102,7 +102,7 @@ Muutaman kilometrin korkeudessa suunnilleen puolet.
 <!-- S17 -->
 Tutkijat ovat lennättäneet luotainpalloja
 ja lentokoneita ukkospilviin
-mitatakseen todellisen tilanteen.
+mitatakseen todelliset kentät.
 Voimakkaimmat kentät, joita he löytävät,
 ovat moninkertaisesti liian heikkoja
 tavalliseen kipinään.
@@ -132,7 +132,7 @@ pieneksi murto-osaksi millisekuntia
 ja etenee taas.
 
 <!-- S22 -->
-Jokainen askel menee sinne,
+Joka askeleella se etenee sinne,
 missä edessä oleva ilma
 sattuu antamaan periksi ensimmäisenä.
 Kukaan ei valitse reittiä.
@@ -142,7 +142,7 @@ Se löytyy askel kerrallaan.
 Siksi salama kulkee siksakkia.
 Ja siksi se haarautuu.
 Useampi askel voi onnistua yhtä aikaa,
-ja jokainen jatkaa matkaansa.
+ja jokainen niistä etenee edelleen.
 
 <!-- S24 -->
 Muutaman kilometrin korkeudessa olevasta pilvestä
@@ -155,7 +155,7 @@ maa alkaa vastata.
 
 <!-- S26 -->
 Kenttä maan lähellä voimistuu niin paljon,
-että kipinöitä nousee sitä vastaan.
+että kipinöitä nousee esipurkausta vastaan.
 Puista, katoilta ja mastoista.
 Joskus ihmisistä.
 
@@ -176,7 +176,7 @@ virtapiiri sulkeutuu.
 Valtava virta, tyypillisesti
 noin 30 000 ampeeria,
 syöksyy kanavan läpi.
-Tämä on paluuisku.
+Tämä on pääsalama.
 
 <!-- S30 -->
 Ja se kulkee ylöspäin.
@@ -187,7 +187,7 @@ noin kolmasosalla valon nopeudesta.
 Salaman kirkkain osa
 liikkuu ylös, ei alas.
 Se on vain aivan liian nopea
-silmäsi erotettavaksi.
+silmin havaittavaksi.
 
 <!-- S32 -->
 Sitten sama tapahtuu usein uudestaan.
@@ -211,10 +211,10 @@ ettei se ehdi väistää.
 <!-- S35 -->
 Sen paine hyppää
 moninkertaiseksi normaaliin nähden.
-Ja sitten se purkautuu ulospäin.
+Ja sitten ilma laajenee räjähdysmäisesti.
 
 <!-- S36 -->
-Tuo räjähdys on ukkonen.
+Tuo räjähdys on ukkosen jyrähdys.
 
 <!-- S37 -->
 Miksi se sitten jyrisee
@@ -222,13 +222,13 @@ eikä vain pamahda?
 
 <!-- S38 -->
 Koska kanava on kilometrien pituinen.
-Lähimmän osan ääni ehtii sinulle ensin.
+Lähimmän osan ääni ehtii korviisi ensin.
 Kaukaisen pään ääni saapuu sekunteja myöhemmin.
 
 <!-- S39 -->
 Ja koska kanava mutkittelee,
 ääni saapuu epätasaisina aaltoina,
-jotka kasautuvat
+jotka sulautuvat yhteen
 pitkäksi, vyöryväksi jylinäksi.
 
 <!-- S40 -->
@@ -281,7 +281,7 @@ Ongelma on se,
 että kide vahvistaa kenttää
 vain hyvin lyhyellä matkalla.
 Riittääkö se
-kasvattamaan kokonaisen salaman,
+synnyttämään kokonaisen salaman,
 siitä kiistellään yhä.
 
 <!-- S48 -->
@@ -304,7 +304,7 @@ irrottavat lisää elektroneja,
 ja nekin kiihtyvät.
 
 <!-- S51 -->
-Elektronien lumivyöry,
+Elektronivyöry,
 joka liikkuu lähes valon nopeudella.
 Ja se tarvitsee paljon heikomman kentän
 kuin tavallinen kipinä.
@@ -348,7 +348,7 @@ salaman oudoin temppu.
 <!-- S57 -->
 Vuonna 1963 radioastronomi
 nimeltä Roger Jennison
-oli yölennolla
+lensi yöllä
 New Yorkista Washingtoniin
 ukkosmyrskyn läpi.
 
@@ -386,11 +386,11 @@ Salama iski maahan.
 Ja iskukohdasta
 ilmestyi valopallo.
 Se hehkui noin puolitoista sekuntia
-ja liikkui pitkin maan pintaa.
+ja lipui pitkin maan pintaa.
 
 <!-- S63 -->
-Sen valossa oli
-piitä, rautaa ja kalsiumia.
+Sen valossa oli jälkiä
+piistä, raudasta ja kalsiumista.
 Maaperän alkuaineita.
 
 <!-- S64 -->
@@ -398,7 +398,7 @@ Se sopii yhteen aiemman ajatuksen kanssa.
 Salama höyrystää maaperää,
 ja kuuma höyry muodostaa hiukkasia,
 jotka palavat hitaasti ilmassa
-hehkuvana pallona.
+ja muodostavat hehkuvan pallon.
 
 <!-- S65 -->
 Mutta Jennisonin tapaukseen se ei sovi.

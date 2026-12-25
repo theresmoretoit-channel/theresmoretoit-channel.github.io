@@ -48,7 +48,7 @@ Sledujme jednu sklenici piva.
 <!-- S10 -->
 Obsahuje zhruba 18 gramů
 čistého alkoholu, ethanolu.
-Malou, jednoduchou molekulu,
+Je to malá, jednoduchá molekula,
 která se mísí s vodou
 a proklouzne i tukovými membránami.
 
@@ -61,7 +61,7 @@ zbytek v tenkém střevě.
 <!-- S12 -->
 Odtud se dostane do krve
 a rozptýlí se ve vodě
-skoro každé tkáně v těle.
+skoro ve všech tkáních těla.
 Svaly, orgány, mozek.
 
 <!-- S13 -->
@@ -69,10 +69,10 @@ Dostane se dokonce i k nenarozenému dítěti.
 Placenta ho nezastaví.
 
 <!-- S14 -->
-V mozku alkohol zesiluje GABA,
+V mozku alkohol zesiluje účinek GABA,
 hlavní signál, který neuronům říká,
 ať se utiší,
-a tlumí glutamát,
+a tlumí účinek glutamátu,
 signál, který jim říká, ať vysílají vzruchy.
 
 <!-- S15 -->
@@ -80,7 +80,7 @@ Ten pocit uvolnění tedy
 neznamená, že mozek pracuje líp.
 Znamená, že se zpomaluje.
 Nejdřív úsudek,
-pak reakční doba, pak rovnováha.
+pak reakce, pak rovnováha.
 
 <!-- S16 -->
 Přes 90 % alkoholu
@@ -95,7 +95,7 @@ Alkohol si uložit nemá jak.
 
 <!-- S18 -->
 Játra ho proto musí zpracovávat
-tak, jak přichází.
+průběžně, jak přichází.
 A zatímco to dělají,
 mění alkohol chemii
 samotných jater.
@@ -107,7 +107,7 @@ Odtrhne z ethanolu dva atomy vodíku
 a zbude acetaldehyd.
 
 <!-- S20 -->
-To je ta látka z rudých obličejů.
+To je ta látka, kvůli které rudnou obličeje.
 A je mnohem reaktivnější
 a pro buňky škodlivější
 než samotný ethanol.
@@ -190,13 +190,13 @@ když vám klesne cukr v krvi.
 
 <!-- S33 -->
 Pití zaplaví játra NADH
-a ty ostatní úkoly se zpomalí.
+a ostatní práce jde pomaleji.
 Spalování tuku se zpomalí
 a tuk se začne hromadit.
 
 <!-- S34 -->
-Proto se tuk hromadí v játrech
-víc než 9 lidí z 10,
+Proto se tuk v játrech hromadí
+u víc než 9 lidí z 10,
 kteří pijí přes 60 gramů denně,
 zhruba tři a půl sklenice piva,
 aspoň 2 týdny.
@@ -209,7 +209,7 @@ ztučnělá játra se můžou zotavit
 během několika týdnů.
 
 <!-- S36 -->
-Roky těžkého pití ale
+Když ale člověk léta hodně pije,
 můžou vyvolat zánět
 a po něm jizvení.
 Když je zjizvení rozsáhlé,
@@ -248,32 +248,32 @@ Alkohol už je pryč,
 a právě tehdy to bolí nejvíc.
 
 <!-- S43 -->
-A když vědci měřili
+A když vědci vyšetřovali
 lidi s kocovinou,
-ukazatele dehydratace
-spolehlivě neodpovídaly tomu, jak jim bylo zle.
+podle ukazatelů dehydratace
+se nedalo spolehlivě poznat, jak jim bylo zle.
 Dehydratace k tomu patří.
 Jen to není to hlavní.
 
 <!-- S44 -->
-Co se tedy děje dál?
+Co dalšího se tedy děje?
 Upřímně, přesně to nikdo neví.
 Ale podílí se na tom několik věcí.
 
 <!-- S45 -->
 Jednou z nich je imunitní systém.
-Po těžkém pití
-stoupnou v krvi signály,
-které pohánějí zánět,
-tytéž, kvůli kterým je vám zle,
+Když toho hodně vypijete,
+stoupne v krvi hladina látek,
+které podporují zánět,
+stejného druhu jako ty, kvůli kterým je vám zle,
 když máte horečku.
 
 <!-- S46 -->
 Další je spánek.
-Větší dávka vám pomůže
+Větší dávka vám může pomoct
 rychleji usnout.
-Ale rozbije druhou polovinu
-noci.
+Ale ve druhé polovině
+noci naruší spánek.
 Probudíte se brzy
 a probudíte se unavení.
 
@@ -281,7 +281,7 @@ a probudíte se unavení.
 A pokud jde o léky na kocovinu,
 přehledy výzkumů
 nenašly žádný prostředek
-s přesvědčivými důkazy.
+s přesvědčivě doloženým účinkem.
 Jediný spolehlivý lék je čas.
 
 <!-- S48 -->
@@ -297,8 +297,8 @@ pro výzkum rakoviny
 Karcinogenní pro člověka.
 
 <!-- S50 -->
-To je stejná skupina jako kouření tabáku.
-Což zní alarmujícně,
+Ve stejné skupině je i kouření tabáku.
+Což zní hrozivě,
 dokud nevidíte, co v ní je dál.
 Zpracované maso. Sluneční záření.
 
@@ -317,7 +317,7 @@ játra, tlusté střevo
 a u žen prs.
 
 <!-- S53 -->
-Acetaldehyd je velká část vysvětlení.
+Z velké části za to může acetaldehyd.
 Poškozuje DNA
 a poškození, které se neopraví,
 se může změnit v mutace.
@@ -326,7 +326,7 @@ se může změnit v mutace.
 Není to ale jediná cesta.
 Alkohol taky zvyšuje hladinu estrogenu,
 což hraje roli u rakoviny prsu.
-A vytváří reaktivní molekuly kyslíku,
+A vytváří reaktivní formy kyslíku,
 které poškozují buňky po svém.
 
 <!-- S55 -->
@@ -351,16 +351,16 @@ Vyrábějí víc acetaldehydu
 z každé skleničky.
 A ti z nich, kdo přesto pijí,
 zvlášť hodně,
-mají několikanásobné riziko
+mají několikanásobně vyšší riziko
 rakoviny jícnu
-proti lidem, kteří pijí stejně
+než lidé, kteří pijí stejně
 a tu variantu nemají.
 
 <!-- S59 -->
-Je to jeden z nejjasnějších důkazů,
+Je to jedna z nejjasnějších známek,
 že souvislost s acetaldehydem
 není jen teorie.
-Gen, který zvyšuje acetaldehyd,
+Gen, který zvyšuje hladinu acetaldehydu,
 zvyšuje i riziko.
 
 <!-- S60 -->
@@ -372,7 +372,7 @@ Sklenka červeného vína denně
 prospívá srdci.
 
 <!-- S62 -->
-Celá desetiletí to studie zdánlivě potvrzovaly.
+Celá desetiletí se zdálo, že to studie potvrzují.
 Lidé, kteří pili trochu,
 měli méně infarktů a mrtvic
 než lidé, kteří nepili vůbec.
@@ -423,7 +423,7 @@ ale protože je jim po pití hůř.
 
 <!-- S71 -->
 Není to randomizovaná studie.
-Ale je to svého druhu přírodní experiment.
+Ale je to svého druhu přirozený experiment.
 Geny máte dané od narození,
 dávno předtím, než by nějaká nemoc
 mohla změnit, kolik pijete.
@@ -437,21 +437,21 @@ by měli mít mrtvic víc.
 <!-- S73 -->
 Neměli.
 Riziko mrtvice plynule rostlo
-s tím, kolik podle genů
-měli lidé pít.
+s tím, jakou spotřebu
+lidem předpovídaly geny.
 Ochranný pokles
 tam prostě nebyl.
 
 <!-- S74 -->
 U infarktů
-nevyšel výsledek jasně ani jedním směrem.
+nebyl výsledek jednoznačný ani jedním směrem.
 U mrtvice ale zdravá sklenka
 testem neprošla.
 
 <!-- S75 -->
-Rudé obličeje,
+Zrudnutí,
 které dokáže vyvolat jediné pivo,
-pomohly rozhodnout otázku,
+pomohlo rozhodnout otázku,
 na kterou běžné studie těžko hledaly odpověď.
 
 <!-- S76 -->
@@ -459,22 +459,22 @@ Znamená to tedy,
 že jedno pivo je nebezpečné?
 
 <!-- S77 -->
-Ne, v žádném dramatickém smyslu.
+Ne, nijak dramaticky.
 Riziko roste s dávkou.
 Při jedné skleničce tu a tam
-je riziko navíc malé.
+je přidané riziko malé.
 Ale není nulové.
 
 <!-- S78 -->
-Řekněme to číslem.
+Vyjádřeme to číslem.
 Podle australských dat,
-přepočítaných na americké velikosti nápojů,
+přepočítaných na americké standardní dávky,
 zhruba 17 žen ze 100,
-které vypijí méně než 1 nápoj týdně,
+které vypijí méně než 1 dávku týdně,
 onemocní rakovinou spojenou s alkoholem.
 
 <!-- S79 -->
-Při 1 nápoji denně
+Při 1 dávce denně
 je odhad asi 19.
 Je to průměr za celou populaci,
 ne předpověď pro konkrétní ženu.
@@ -496,7 +496,7 @@ skoro do každé části těla
 a zpomalí orgán, kterým myslíte.
 
 <!-- S83 -->
-A cestou k jeho rozkladu
+A při jeho odbourávání
 vyrobí vaše tělo něco,
 co škodí víc než to, co jste vypili.
 
@@ -508,7 +508,7 @@ po prvním doušku.
 
 <!-- S85 -->
 Vaše tělo si alkohol uložit neumí.
-Musí ho zpracovat tak, jak přichází.
+Musí ho zpracovat průběžně, jak přichází.
 Bere ho jako úkol.
 
 <!-- S86 -->

@@ -122,7 +122,7 @@ i sitt hus i närheten, i samma ögonblick.
 Han överlevde.
 
 <!-- S18 -->
-Läser man noga
+Läser man redogörelsen noga
 ser det ut som en vanlig
 blixtolycka.
 De mest kända fallen
@@ -158,17 +158,17 @@ att när blixten slår ner i jord
 kan den förånga kislet som finns där.
 
 <!-- S24 -->
-Kiselångan kyls till små partiklar,
+När kiselångan svalnar bildas små partiklar,
 och partiklarna brinner långsamt i luften.
 Ett löst klot av glödande stoft.
 
 <!-- S25 -->
 Den idén går att testa.
 År 2006, vid Tel Avivs universitet,
-riktade ingenjörer mikrovågor
-mot en bit kisel.
-De smälte en liten fläck,
-och ur den steg
+fokuserade ingenjörer mikrovågor
+på en bit kisel.
+De smälte kislet på ett litet ställe,
+och därifrån steg
 ett lysande eldklot.
 
 <!-- S26 -->
@@ -182,8 +182,8 @@ på några hundradels sekunder.
 Ett år senare, i Brasilien,
 tände forskare en elektrisk ljusbåge
 på en tunn kiselskiva.
-Lysande klot, upp till storleken
-av pingisbollar, flög ut från den,
+Lysande klot, upp till
+pingisbollsstorlek, flög ut från den,
 och vissa varade i upp till 8 sekunder.
 
 <!-- S28 -->
@@ -219,22 +219,22 @@ Det lyste i ungefär en och en halv sekund.
 Under den tiden drev det
 ungefär 10 meter i sidled
 och steg lite.
-Färgen ändrades från vitt
-till ett rödaktigt sken,
+Skenet gick från vitt
+till rödaktigt,
 och sedan bleknade det bort.
 
 <!-- S33 -->
 De letade inte efter klotblixt.
 Men deras instrument
-registrerade varje ögonblick av den.
+registrerade hela förloppet.
 Det verkar vara det första spektrum
 av en klotblixt som någonsin registrerats.
 
 <!-- S34 -->
-Ljuset innehöll
-kisel, järn och kalcium.
+I ljuset fanns spår
+av kisel, järn och kalcium.
 Grundämnen som finns i jord.
-Det stämmer med idén om brinnande jord.
+Det stämmer med idén om kisel ur marken.
 
 <!-- S35 -->
 Men vissa klot dyker upp
@@ -267,13 +267,13 @@ Radiovågor kan passera genom glas,
 så idén kan vara
 en möjlig förklaring.
 Men den kräver en stark källa till vågor
-som ingen på ett övertygande sätt har hittat
+som ingen övertygande har påvisat
 i ett oväder.
 
 <!-- S40 -->
-Så en idé passar jorden,
-en annan kanske passar fönstren,
-och ingen av dem passar allt.
+Så en idé stämmer med jorden,
+en annan kanske stämmer med fönstren,
+men ingen stämmer med allt.
 
 <!-- S41 -->
 Sedan, år 2010, föreslog två fysiker
@@ -286,15 +286,15 @@ inte finns något klot alls?
 Forskare kan få en människa att se ljus
 utan att något finns framför ögonen.
 Ett starkt, föränderligt magnetfält
-som hålls nära bakhuvudet
+som skapas vid bakhuvudet
 får hjärnan att se ljusglimtar och former.
 Det är en vanlig teknik
 inom hjärnforskningen.
 
 <!-- S43 -->
 Och ett långvarigt blixtnedslag,
-ett som flimrar
-ner genom samma kanal
+där urladdningar gång på gång
+går genom samma kanal
 i en sekund eller mer,
 skapar ett magnetfält
 som förändras på ett liknande sätt.
@@ -307,7 +307,7 @@ Till och med inomhus.
 Till och med på ett flygplan.
 
 <!-- S45 -->
-Det skulle kunna förklara passagerarplanet.
+Det skulle kunna förklara fallet i planet.
 Och ett klot bakom ett stängt fönster
 skulle inte behöva ta sig igenom glaset.
 Där skulle det inte finnas något.
@@ -320,14 +320,14 @@ visade sig fälten vara
 mer än 10 gånger svagare.
 För att lura hjärnan
 skulle du behöva stå bara några meter
-från nedslaget.
+från nedslagsplatsen.
 
 <!-- S47 -->
 Själva ögat är lättare att lura.
 Så idén överlevde,
 men argumenten för den blev svagare.
 Och den är fortfarande oprövad.
-Den kan förklara vissa rapporter.
+Den skulle kunna förklara vissa rapporter.
 Men den kan inte förklara ett klot
 som lämnar brännskador efter sig,
 eller ett som syns på film

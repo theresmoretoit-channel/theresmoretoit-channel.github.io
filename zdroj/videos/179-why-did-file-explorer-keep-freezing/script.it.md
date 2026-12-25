@@ -13,9 +13,9 @@ indicatori di caricamento infiniti.
 
 <!-- S03 -->
 E la soluzione?
-Gran parte del lavoro che può richiedere
+Gran parte delle operazioni che possono richiedere
 la rete o il disco
-è stata spostata fuori dal thread
+sono state spostate fuori dal thread
 che gestisce l'interfaccia utente.
 
 <!-- S04 -->
@@ -52,7 +52,7 @@ per l'interfaccia utente.
 
 <!-- S09 -->
 Gestisce i clic del mouse,
-la tastiera e gli eventi della finestra,
+l'input da tastiera e gli eventi della finestra,
 e tiene aggiornato
 quello che vedi sullo schermo.
 
@@ -110,7 +110,7 @@ Un disco lento. Un'unità di rete.
 Un server remoto. Un calcolo pesante.
 Quel lavoro va fatto altrove,
 in un thread in background,
-o dietro una chiamata asincrona.
+o tramite una chiamata asincrona.
 
 <!-- S18 -->
 Che tu abbia iniziato con C++ Builder,
@@ -118,7 +118,7 @@ con Qt o con un'app Android,
 ti sei scontrato presto con questa regola.
 
 <!-- S19 -->
-Android la sorveglia addirittura.
+Android ne controlla addirittura il rispetto.
 Se il thread principale di un'app non risponde
 all'input per circa cinque secondi,
 il sistema propone di chiudere l'app.
@@ -131,13 +131,13 @@ l'applicazione sembra rotta.
 
 <!-- S21 -->
 E allora perché non spostare semplicemente
-tutto il lavoro lento in un altro thread
+tutte le operazioni lunghe in un altro thread
 e chiuderla lì?
 
 <!-- S22 -->
 Perché il thread in background
 può trovare la risposta,
-ma non può semplicemente mettere le mani nella finestra
+ma non può semplicemente intervenire sulla finestra
 e cambiarla.
 Deve restituire il risultato
 al thread dell'interfaccia.
@@ -160,8 +160,8 @@ Una voce di menu che dice «caricamento».
 Spostare il lavoro in un altro thread
 è la parte facile.
 La parte difficile è progettare
-il momento
-in cui ancora non sai la risposta.
+tenendo conto del momento
+in cui non hai ancora la risposta.
 
 <!-- S26 -->
 Tienilo a mente,
@@ -180,7 +180,7 @@ che Esplora file continuava a porsi.
 Con le parole di LeGrow:
 «Oh, quel file di OneDrive
 è disponibile o no?
-Faccio un controllo di rete».
+Lo verifico in rete».
 
 <!-- S29 -->
 Pensa a cosa significa.
@@ -189,7 +189,7 @@ Alcuni dei file al suo interno
 potrebbero esistere solo nel cloud.
 
 <!-- S30 -->
-Scoprirlo potrebbe richiedere la rete.
+Per scoprirlo potrebbe servire la rete.
 E se quel controllo gira sul thread dell'interfaccia,
 tutta la finestra aspetta la risposta.
 
@@ -209,11 +209,11 @@ perché stavano recuperando cose
 dalla rete.
 
 <!-- S33 -->
-Come l'ha descritto
+Come ha raccontato
 il sito tecnologico Windows Latest,
 il menu si allungava
 e si spostava sotto il cursore
-mentre quelle voci si riempivano,
+man mano che quelle voci si caricavano,
 così la gente cliccava sulla voce sbagliata.
 
 <!-- S34 -->
@@ -221,7 +221,7 @@ così la gente cliccava sulla voce sbagliata.
 Il menu è comparso
 prima di sapere cosa conteneva,
 e poi si è riorganizzato
-sotto la tua mano.
+proprio sotto il tuo cursore.
 
 <!-- S35 -->
 Non è solo lento.
@@ -257,7 +257,7 @@ quanto aiuti davvero.
 Comunque, guarda in cosa consiste la soluzione.
 Non un nuovo motore di rendering.
 Non un nuovo file system.
-Solo spostare il lavoro lento fuori dal thread
+Solo spostare le operazioni lente fuori dal thread
 che tiene in vita la finestra.
 
 <!-- S41 -->
@@ -279,7 +279,7 @@ dovesse aspettare la rete.
 
 <!-- S43b -->
 Un'azienda con così tanti soldi
-ed esperienza
+e così tanta esperienza
 non ha semplicemente dimenticato una regola
 che i principianti imparano presto.
 Se n'è allontanata,
@@ -312,13 +312,13 @@ di dieci cose che non c'entrano tra loro.
 <!-- S48 -->
 Un componente ne chiama un altro.
 Quello interroga qualcos'altro.
-E da qualche parte in fondo alla catena,
+E da qualche parte più avanti nella catena,
 una chiamata apparentemente innocua
 aspetta la rete.
 
 <!-- S49 -->
 Tutto funziona ancora
-quasi sempre,
+il più delle volte,
 quindi nessuno vuole rischiare
 di metterci mano.
 
@@ -350,12 +350,12 @@ qualcosa in rete.
 C'è una differenza
 tra far sembrare un'applicazione
 più veloce
-e sistemare il motivo
+ed eliminare la causa
 per cui continua a bloccarsi.
 
 <!-- S54 -->
-Ed è qui che diventa
-più interessante dei thread.
+Ed è qui che il discorso si fa
+più interessante, e va oltre i thread.
 Non c'è niente di male
 se Esplora file conosce OneDrive.
 
@@ -367,7 +367,7 @@ da un file manager moderno.
 
 <!-- S56 -->
 Il problema comincia
-quando la risposta di OneDrive
+quando il fatto che OneDrive risponda
 decide se Esplora file
 può rispondere a te.
 Quella non è più integrazione.
@@ -401,7 +401,7 @@ veloce Esplora file.
 
 <!-- S61 -->
 Microsoft fa Windows,
-gli strumenti che la gente usa
+gli strumenti che le persone usano
 per creare applicazioni Windows,
 e la documentazione
 che dice loro
@@ -437,13 +437,13 @@ ad aspettare la rete.
 <!-- S66 -->
 Microsoft dice
 di averlo ormai fatto in gran parte per Esplora file.
-Se regge, è una buona notizia.
-Vedremo come va
+Se si conferma, è una buona notizia.
+Vedremo che effetto fa
 quando arriverà a tutti.
 
 <!-- S67 -->
-Ma la lezione è più grande
-di un singolo file manager.
+Ma la lezione va oltre
+un singolo file manager.
 Il software non resta valido
 solo perché ogni funzione funziona.
 Resta valido quando le regole

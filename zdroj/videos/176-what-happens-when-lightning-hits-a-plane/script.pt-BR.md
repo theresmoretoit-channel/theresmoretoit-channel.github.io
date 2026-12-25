@@ -36,7 +36,7 @@ Um raio forte pode carregar
 
 <!-- S08 -->
 E o avião por onde ele passa
-leva toneladas de combustível,
+carrega toneladas de combustível,
 boa parte dentro das asas.
 
 <!-- S09 -->
@@ -53,8 +53,8 @@ de propósito.
 <!-- S11 -->
 Quando uma tempestade passa por cima,
 eles disparam um pequeno foguete nela,
-puxando um fio fino de cobre
-até o chão.
+e o foguete puxa um fio fino de cobre
+preso ao chão.
 
 <!-- S12 -->
 Em poucos instantes,
@@ -85,13 +85,13 @@ Só que sem o fio.
 
 <!-- S16 -->
 Voe com ele para a parte certa de uma nuvem,
-e faíscas começam a crescer
+e começam a sair faíscas
 pelas duas pontas ao mesmo tempo.
 Elas se estendem em direções opostas,
 rumo a regiões de carga oposta.
 
 <!-- S17 -->
-Quando elas se ligam,
+Quando a ligação se completa,
 o avião não é o alvo.
 É um pedaço do raio,
 em algum ponto do meio.
@@ -116,31 +116,31 @@ nas imediações.
 A prova mais famosa disso
 nem é um avião.
 Em novembro de 1969,
-a Apollo 12 decolou para dentro de nuvens cinzentas e chuvosas,
+a Apollo 12 decolou e entrou em nuvens cinzentas e chuvosas,
 sem nenhum raio na região.
 
 <!-- S22 -->
 36 segundos depois da decolagem,
 o foguete e sua pluma de gases de escape
-provocaram um raio próprio.
-Um segundo veio
+provocaram o seu próprio raio.
+Um segundo raio veio
 16 segundos depois.
 
 <!-- S22b -->
-As leituras da nave enlouqueceram.
+Os instrumentos da nave mostravam absurdos.
 Um controlador em terra
 lembrou de uma chave pouco conhecida.
 A tripulação acionou a chave,
-as leituras voltaram,
+as leituras voltaram ao normal,
 e a Apollo 12 seguiu rumo à Lua.
 
 <!-- S23 -->
 De volta ao avião.
-O raio se ligou.
+Os ramos do raio se conectaram.
 O que a corrente faz?
 
 <!-- S24 -->
-Normalmente ela entra por uma borda afiada,
+Normalmente ela entra por uma extremidade pontuda,
 como o nariz ou a ponta de uma asa,
 e sai por outra,
 muitas vezes pela cauda.
@@ -163,9 +163,9 @@ para que a corrente possa passar entre eles.
 <!-- S25c -->
 Uma conexão ruim
 pode forçar a corrente
-a saltar a folga num arco elétrico.
+a formar um arco elétrico numa folga.
 E é aí que ela queima,
-deixa marcas ou solta faíscas.
+abre pequenas crateras ou solta faíscas.
 
 <!-- S26 -->
 Um raio pode durar
@@ -218,7 +218,7 @@ de borracha.
 <!-- S31 -->
 Os engenheiros não deixam isso ao acaso.
 Eles dividem o avião em zonas.
-Onde um raio provavelmente vai atingir primeiro.
+Onde um raio provavelmente vai atingir o avião primeiro.
 Por onde ele vai ser arrastado ao longo do avião.
 E por onde ele só vai passar.
 
@@ -235,12 +235,12 @@ um avião atingido é inspecionado
 antes de voltar à operação normal.
 Os mecânicos procuram pequenas crateras,
 tinta queimada
-e, de vez em quando, um pequeno furo
+e um ou outro pequeno furo
 por onde o raio saiu.
 
 <!-- S34 -->
 Os pilotos desviam das tempestades de qualquer jeito.
-Não principalmente por causa dos raios,
+Não tanto por causa dos raios,
 mas por causa da turbulência violenta
 e do granizo.
 
@@ -276,7 +276,7 @@ Os investigadores nunca descobriram
 exatamente onde a faísca tinha se formado.
 
 <!-- S41 -->
-Então a resposta tinha que estar
+Então a solução tinha que estar
 em todo lugar ao mesmo tempo.
 
 <!-- S41b -->
@@ -328,8 +328,8 @@ ajudam a impedir que o fogo chegue
 aos tanques.
 
 <!-- S44 -->
-Em 1996,
-o voo 800 da TWA explodiu perto de Nova York.
+Em 1996, o voo 800 da TWA
+explodiu sobre o mar, perto de Nova York.
 Desta vez não foi um raio,
 mas o mesmo inimigo:
 vapor num tanque de combustível.
@@ -365,11 +365,11 @@ Cerca de metade de um Boeing 787,
 em peso,
 é compósito de fibra de carbono.
 O Airbus A350 é parecido.
-É leve, resistente
+O compósito é leve, resistente
 e não sofre corrosão.
 
 <!-- S50 -->
-Mas o compósito também conduz eletricidade
+Mas também conduz eletricidade
 muito pior do que o metal.
 As fibras de carbono conduzem.
 A resina que as mantém unidas,
@@ -386,19 +386,19 @@ ou em volta dos fixadores.
 <!-- S51b -->
 Dentro de um tanque de combustível,
 um arco assim é exatamente a faísca
-que todo o projeto quer evitar.
+que todo o projeto foi feito para evitar.
 
 <!-- S52 -->
 Então a gaiola de metal
 que o alumínio dava de graça
-teve que ser construída de novo.
+teve que ser incorporada de novo.
 
 <!-- S53 -->
-Nas asas de compósito do 787,
+Ao longo das asas de compósito do 787,
 uma malha metálica fina
 ajuda a espalhar a corrente.
-Outras áreas de compósito
-usam folhas e tiras metálicas condutoras.
+Em outras áreas de compósito
+usam-se folhas e tiras metálicas condutoras.
 
 <!-- S54 -->
 Os fixadores críticos dos tanques
@@ -428,7 +428,7 @@ e aonde nunca pode chegar.
 <!-- S58 -->
 Ele segue um caminho
 que foi decidido anos antes,
-por pessoas que nunca vão vê-lo.
+por pessoas que nunca vão ver esse raio.
 
 <!-- S59 -->
 O clarão que você vê da sua poltrona
@@ -440,5 +440,5 @@ exatamente aquilo para que foi construído.
 Então, tenho uma pergunta para você.
 Se um raio atingisse o seu avião,
 você ia querer que o piloto te contasse,
-ou prefere não saber?
+ou ia preferir não saber?
 Me conta nos comentários.

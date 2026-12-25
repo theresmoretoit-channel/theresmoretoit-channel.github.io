@@ -26,7 +26,7 @@ quand la foudre frappe un avion ?
 Pour les gens à bord,
 en général, pas grand-chose.
 Un éclair derrière le hublot.
-Un grand bruit.
+Un grand boum.
 Et le vol continue.
 
 <!-- S07 -->
@@ -66,7 +66,7 @@ dans un éclat vert.
 <!-- S13 -->
 Pourquoi ça marche ?
 Sous un nuage d'orage,
-l'air subit un énorme champ électrique.
+l'air est soumis à un énorme champ électrique.
 Mais l'air est un très bon isolant.
 Un éclair a besoin d'un endroit où commencer.
 
@@ -85,21 +85,21 @@ Il lui manque juste le fil.
 
 <!-- S16 -->
 Fais-le voler dans la bonne zone d'un nuage,
-et des étincelles commencent à grandir
-aux deux bouts en même temps.
+et des étincelles commencent à jaillir
+des deux bouts en même temps.
 Elles s'étirent dans des directions opposées,
 vers des zones de charge opposée.
 
 <!-- S17 -->
-Quand elles se rejoignent,
+Quand la connexion s'établit,
 l'avion n'est pas la cible.
 C'est un morceau de l'éclair,
 quelque part au milieu.
 
 <!-- S18 -->
 Les chercheurs estiment
-qu'environ neuf impacts sur dix
-sur des avions commencent comme ça.
+qu'environ neuf coups de foudre sur dix
+subis par des avions commencent ainsi.
 
 <!-- S19 -->
 Ça arrive surtout dans les nuages,
@@ -116,7 +116,7 @@ dans les environs immédiats.
 La preuve la plus célèbre
 n'est même pas un avion.
 En novembre 1969,
-Apollo 12 a décollé dans des nuages gris et pluvieux,
+Apollo 12 s'est élancé dans des nuages gris et pluvieux,
 sans aucun éclair dans la zone.
 
 <!-- S22 -->
@@ -127,16 +127,16 @@ Un deuxième a suivi
 16 secondes plus tard.
 
 <!-- S22b -->
-Les données du vaisseau sont devenues folles.
+Les instruments du vaisseau se sont affolés.
 Un contrôleur au sol
-s'est souvenu d'un interrupteur obscur.
+s'est souvenu d'un interrupteur peu connu.
 L'équipage l'a basculé,
-les données sont revenues,
+les données sont redevenues normales,
 et Apollo 12 a continué vers la Lune.
 
 <!-- S23 -->
 Revenons à l'avion.
-Les deux bouts se sont rejoints.
+La connexion est établie.
 Que fait le courant ?
 
 <!-- S24 -->
@@ -155,7 +155,7 @@ et dans la structure en dessous.
 Pour que ça marche,
 chaque pièce doit être reliée
 à la suivante.
-Les panneaux, les portes et les gouvernes
+Les panneaux, les portes et les surfaces mobiles
 sont reliés électriquement par des tresses métalliques
 ou des fixations,
 pour que le courant puisse passer de l'un à l'autre.
@@ -164,8 +164,8 @@ pour que le courant puisse passer de l'un à l'autre.
 Une mauvaise liaison
 peut forcer le courant
 à franchir un espace en formant un arc.
-Et c'est là qu'il brûle,
-qu'il creuse des cratères ou fait des étincelles.
+Et c'est là qu'apparaissent des brûlures,
+de petits cratères ou des étincelles.
 
 <!-- S26 -->
 Un éclair peut durer
@@ -184,7 +184,7 @@ comme des points de couture.
 L'aluminium conduit facilement ce courant,
 et le revêtement est relié à la structure
 pour former un seul ensemble conducteur.
-C'est elle qui protège les gens à l'intérieur.
+C'est cet ensemble qui protège les gens à bord.
 
 <!-- S28b -->
 L'électronique a besoin de plus d'aide.
@@ -195,9 +195,9 @@ alors les systèmes critiques sont conçus
 et testés pour y résister.
 
 <!-- S28c -->
-La protection se fait donc par couches.
+La protection repose donc sur plusieurs couches.
 Les systèmes critiques sont doublés,
-et les copies sont tenues à l'écart l'une de l'autre.
+et les deux exemplaires sont installés à l'écart.
 Les câbles sont blindés
 et posés selon des règles strictes.
 Les équipements ont une protection contre les surtensions,
@@ -224,7 +224,7 @@ Et là où elle ne fera que passer.
 
 <!-- S32 -->
 Chaque zone est conçue
-pour le courant auquel elle peut s'attendre.
+pour le courant qu'elle risque de recevoir.
 L'essai normalisé le plus sévère
 utilise un courant allant jusqu'à
 200 000 ampères.
@@ -240,8 +240,8 @@ par où la foudre est sortie.
 
 <!-- S34 -->
 De toute façon, les pilotes contournent les orages.
-Pas surtout à cause de la foudre,
-mais à cause des turbulences violentes
+Pas tant à cause de la foudre
+que des turbulences violentes
 et de la grêle.
 
 <!-- S35 -->
@@ -258,12 +258,12 @@ mélangées à de l'air.
 <!-- S37 -->
 Le 8 décembre 1963,
 un Boeing 707 de la Pan Am
-tournait en attente près d'Elkton, dans le Maryland,
+tournait près d'Elkton, dans le Maryland,
 en attendant qu'un orage passe.
 
 <!-- S38 -->
 La foudre a frappé l'aile gauche.
-Les vapeurs d'un réservoir se sont enflammées,
+Les vapeurs d'un réservoir de carburant ont pris feu,
 le réservoir a explosé,
 et la partie extérieure de l'aile
 s'est détachée.
@@ -276,7 +276,7 @@ Les enquêteurs n'ont jamais trouvé
 où exactement l'étincelle s'était formée.
 
 <!-- S41 -->
-Alors la réponse devait être
+Alors la protection devait être
 partout à la fois.
 
 <!-- S41b -->
@@ -329,19 +329,19 @@ jusqu'aux réservoirs.
 
 <!-- S44 -->
 En 1996,
-le vol TWA 800 a explosé au large de New York.
+l'avion du vol TWA 800 a explosé au large de New York.
 Pas la foudre, cette fois,
 mais le même ennemi :
 des vapeurs dans un réservoir de carburant.
 
 <!-- S45 -->
-L'accident a mené à de nouvelles règles,
-par étapes.
+L'accident a entraîné de nouvelles règles,
+adoptées par étapes.
 D'abord, des règles pour éliminer
 les sources d'inflammation dans les réservoirs.
 Puis des règles pour réduire la fréquence
 à laquelle les vapeurs d'un réservoir
-peuvent tout simplement devenir inflammables.
+peuvent devenir inflammables.
 
 <!-- S46 -->
 Certains avions de ligne le font avec de l'azote.
@@ -358,18 +358,18 @@ pour des avions en aluminium.
 <!-- S48 -->
 Puis une nouvelle génération d'avions de ligne
 s'est mise à utiliser des composites
-pour une grande partie de sa structure.
+pour une grande partie de leur structure.
 
 <!-- S49 -->
 Environ la moitié d'un Boeing 787,
 en masse,
 est en composite à fibres de carbone.
 L'Airbus A350 est comparable.
-C'est léger, solide,
-et ça ne se corrode pas.
+Ce composite est léger, solide,
+et il ne se corrode pas.
 
 <!-- S50 -->
-Mais ça conduit aussi l'électricité
+Mais il conduit aussi l'électricité
 bien moins bien que le métal.
 Les fibres de carbone conduisent.
 La résine qui les tient ensemble,
@@ -386,19 +386,19 @@ ou autour des fixations.
 <!-- S51b -->
 Dans un réservoir de carburant,
 un arc comme ça, c'est exactement l'étincelle
-que toute la conception doit empêcher.
+que tout le système est conçu pour empêcher.
 
 <!-- S52 -->
 Alors la cage métallique
 que l'aluminium offrait gratuitement
-a dû être reconstruite.
+a dû être réintégrée dans la structure.
 
 <!-- S53 -->
-Sur les ailes en composite du 787,
+Sur toute la surface des ailes composites du 787,
 un fin grillage métallique
 aide à répartir le courant.
-D'autres zones en composite
-utilisent des feuilles et des bandes métalliques conductrices.
+Sur d'autres zones en composite,
+on utilise des feuilles et des bandes métalliques conductrices.
 
 <!-- S54 -->
 Les fixations critiques des réservoirs
@@ -420,15 +420,15 @@ qui déclenche la foudre.
 <!-- S57 -->
 Alors les ingénieurs ne se demandent pas seulement
 s'il sera frappé.
-Ils se demandent où l'éclair va toucher,
+Ils se demandent où l'éclair va toucher l'avion,
 où il sera entraîné,
 par où il va sortir,
 et ce qu'il ne doit jamais atteindre.
 
 <!-- S58 -->
 Il suit un chemin
-décidé des années plus tôt,
-par des gens qui ne le verront jamais.
+tracé des années plus tôt,
+par des gens qui ne verront jamais cet éclair.
 
 <!-- S59 -->
 L'éclair que tu vois depuis ton siège,

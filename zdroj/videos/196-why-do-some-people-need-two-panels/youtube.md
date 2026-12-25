@@ -173,6 +173,16 @@ readable when scaled down to 150 pixels wide.
 > odpověď (zvyk × nástroj). Po dodání: `-strip`, 1280×720, `thumb_check.py`,
 > `thumbnail/PUVOD.md`, pak `thumbnails.set` (50).
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | Why Do Some People Need Two Panels? | `render/thumbnail.jpg` |
+| B | Why Has F5 Copied Files for Forty Years? | `render/thumbnail-b.jpg` (`F5` / `STILL COPYING?`) |
+
+Titul B: opora S01–S03, S20, S84; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 4. Titulky

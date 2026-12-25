@@ -18,8 +18,8 @@ chỉ trong vài phần triệu giây.
 <!-- S04 -->
 Thế nhưng, điện trường
 bên trong một cơn dông
-dường như quá yếu
-để tạo ra dù chỉ một tia lửa điện thông thường.
+dường như yếu đến mức
+không tạo nổi dù chỉ một tia lửa điện thông thường.
 
 <!-- S05 -->
 Vậy rốt cuộc sét hoạt động thế nào?
@@ -41,7 +41,7 @@ với tốc độ hơn 100 kilômét một giờ.
 
 <!-- S08 -->
 Phần lớn tòa tháp đó
-lạnh dưới mức đóng băng rất nhiều.
+có nhiệt độ thấp hơn nhiều so với điểm đóng băng.
 Nhưng không phải toàn bộ nước trong đó đã đóng băng.
 Những giọt nước li ti vẫn ở dạng lỏng
 ngay cả ở âm 20 độ.
@@ -49,7 +49,7 @@ ngay cả ở âm 20 độ.
 <!-- S09 -->
 Khi những giọt ấy va vào
 một hạt mưa đá mềm,
-chúng đóng băng bám lên nó ngay lập tức,
+chúng lập tức đóng băng bám vào nó,
 và hạt đá nặng thêm.
 
 <!-- S10 -->
@@ -60,7 +60,7 @@ hết lần này đến lần khác,
 khắp đám mây.
 
 <!-- S11 -->
-Mỗi lần chúng nảy ra khỏi nhau,
+Mỗi lần chúng va vào nhau rồi bật ra,
 một chút điện tích lại dịch chuyển.
 Ở những phần lạnh nhất của đám mây,
 dưới khoảng âm 15 độ,
@@ -79,18 +79,18 @@ còn một lớp ở giữa,
 cao vài kilômét,
 đầy điện tích âm.
 Bóng thám không thả vào các cơn dông
-đã đo được kết quả này rất nhiều lần.
+đã đo được sự phân bố này rất nhiều lần.
 
 <!-- S14 -->
 Hai vùng điện tích trái dấu khổng lồ,
 cách nhau hàng kilômét.
-Và sức căng giữa chúng
+Và điện áp giữa chúng
 cứ tiếp tục tăng lên.
 
 <!-- S15 -->
 Nhưng vấn đề là thế này.
 Không khí là chất cách điện rất tốt.
-Để ép một tia lửa đi xuyên qua nó,
+Để một tia lửa xuyên qua được nó,
 bạn cần khoảng 3 triệu vôn
 trên mỗi mét.
 
@@ -102,7 +102,7 @@ cần ít hơn.
 <!-- S17 -->
 Các nhà khoa học đã đưa bóng thám không
 và máy bay vào trong mây dông
-để đo thực tế.
+để đo điện trường thực tế.
 Những điện trường mạnh nhất họ tìm thấy
 vẫn yếu hơn vài lần
 so với mức cần cho một tia lửa thông thường.
@@ -116,11 +116,11 @@ Hết lần này đến lần khác.
 Chúng ta sẽ quay lại chuyện đó.
 Vì một khi tia sét đã bắt đầu,
 những gì xảy ra tiếp theo
-được hiểu chi tiết đến đáng kinh ngạc.
+thì ta hiểu chi tiết đến mức đáng kinh ngạc.
 
 <!-- S20 -->
 Nó không nhảy xuống đất
-trong một lần.
+một mạch.
 Nó dò đường đi xuống, từng bước một.
 
 <!-- S21 -->
@@ -132,16 +132,16 @@ trong một phần cực nhỏ của một mili giây,
 và lại vươn ra tiếp.
 
 <!-- S22 -->
-Mỗi bước đi về nơi nào
+Mỗi bước tiến về nơi
 mà không khí phía trước
-tình cờ chịu thua trước tiên.
+tình cờ bị đánh thủng trước tiên.
 Không ai chọn đường cả.
 Con đường được tìm ra, từng bước một.
 
 <!-- S23 -->
 Đó là lý do sét đi ngoằn ngoèo.
 Và lý do nó phân nhánh.
-Nhiều bước có thể thành công cùng lúc,
+Tia tiên đạo có thể cùng lúc tiến theo nhiều hướng,
 và mỗi nhánh lại đi tiếp.
 
 <!-- S24 -->
@@ -155,7 +155,7 @@ mặt đất bắt đầu đáp lại.
 
 <!-- S26 -->
 Điện trường gần mặt đất mạnh đến mức
-các tia lửa vọt lên để đón nó.
+các tia lửa vọt lên đón tia tiên đạo.
 Từ cây cối, mái nhà và cột ăng-ten.
 Đôi khi từ cả con người.
 
@@ -186,20 +186,20 @@ với tốc độ khoảng một phần ba tốc độ ánh sáng.
 <!-- S31 -->
 Phần sáng nhất của tia chớp
 đang đi lên, chứ không phải đi xuống.
-Chỉ là nó quá nhanh
-để mắt bạn phân biệt được.
+Chỉ là nó nhanh đến mức
+mắt bạn không thể phân biệt được.
 
 <!-- S32 -->
 Sau đó, chuyện này thường lặp lại.
 Điện tích mới thường dồn
 vào chính kênh dẫn đó,
-và một cú phóng điện nữa tiếp theo.
+rồi lại thêm một cú phóng điện nữa.
 Trung bình từ ba đến năm lần,
 cách nhau vài phần trăm giây.
 
 <!-- S33 -->
 Đó là lý do sét chập chờn.
-Bạn không thấy một tia chớp.
+Bạn không chỉ thấy một tia chớp.
 Bạn thấy nhiều tia,
 thường ở cùng một chỗ.
 
@@ -211,7 +211,7 @@ không kịp né ra.
 <!-- S35 -->
 Áp suất của nó vọt lên
 gấp nhiều lần bình thường.
-Rồi nó nổ bung ra ngoài.
+Rồi không khí nổ bung ra ngoài.
 
 <!-- S36 -->
 Vụ nổ đó chính là tiếng sấm.
@@ -229,7 +229,7 @@ Vì kênh dẫn dài hàng kilômét.
 Và vì kênh dẫn uốn lượn quanh co,
 âm thanh đến thành từng đợt không đều
 chồng lên nhau
-thành một tràng rền dài cuồn cuộn.
+thành tiếng sấm rền vang kéo dài.
 
 <!-- S40 -->
 Ở gần,
@@ -240,13 +240,13 @@ chỉ còn lại tiếng rền trầm.
 <!-- S41 -->
 Âm thanh đi được khoảng một kilômét
 mỗi ba giây.
-Vậy hãy đếm từ lúc chớp đến lúc sấm,
+Vậy hãy đếm số giây từ lúc thấy chớp đến lúc nghe sấm,
 chia cho ba,
 là bạn biết nó ở xa bao nhiêu.
 
 <!-- S42 -->
 Tiếng sấm hiếm khi truyền
-xa quá 15 kilômét.
+xa hơn nhiều so với 15 kilômét.
 Không khí ấm hơn ở gần mặt đất
 bẻ cong âm thanh lên trên,
 vượt qua đầu bạn.
@@ -255,7 +255,7 @@ vượt qua đầu bạn.
 Nhưng tất cả những điều đó đến
 sau bước đầu tiên.
 Bước mà điện trường của đám mây
-quá yếu để tạo ra.
+không đủ mạnh để tạo ra.
 
 <!-- S44 -->
 Suốt nhiều thập kỷ,
@@ -281,8 +281,8 @@ Rắc rối là,
 một tinh thể chỉ khuếch đại điện trường
 trong một khoảng cách rất nhỏ.
 Liệu như thế có đủ
-để nuôi lớn cả một tia sét hay không
-vẫn còn đang tranh cãi.
+để một tia lửa lớn thành cả một tia sét hay không
+thì vẫn còn gây tranh cãi.
 
 <!-- S48 -->
 Giả thuyết thứ hai bắt đầu
@@ -313,7 +313,7 @@ so với một tia lửa thông thường.
 Nghe có vẻ là một lý thuyết gọn gàng.
 Rồi, vào năm 1994,
 các nhà khoa học làm việc với một vệ tinh của NASA,
-được chế tạo để theo dõi các chớp tia gamma
+được chế tạo để phát hiện các chớp tia gamma
 từ sâu trong vũ trụ,
 đã báo cáo một điều kỳ lạ.
 
@@ -322,19 +322,19 @@ Một số chớp ấy
 đến từ phía dưới.
 Từ những cơn dông trên Trái Đất.
 Các cơn dông đang tạo ra tia gamma
-từ các electron chạy trốn.
+nhờ các electron chạy trốn.
 
 <!-- S54 -->
-Điều chưa ai giải quyết được
+Điều chưa ai xác định chắc chắn
 là liệu đó có phải thứ khởi phát tia sét,
-hay chỉ là một việc mà tia sét làm ra.
+hay chỉ là hệ quả của tia sét.
 
 <!-- S54b -->
 Năm 2025, một nhóm nghiên cứu đề xuất
 rằng tia X từ các electron chạy trốn
 có thể kích hoạt lần phóng điện đầu tiên.
-Những người khác lại chỉ vào các streamer,
-những tia lửa mờ mọc ra từ băng.
+Nhóm khác lại cho rằng đó là các streamer,
+những tia lửa yếu phát triển từ băng.
 
 <!-- S55 -->
 45 lần mỗi giây,
@@ -389,16 +389,16 @@ Nó phát sáng khoảng một giây rưỡi,
 trôi ngang qua mặt đất.
 
 <!-- S63 -->
-Ánh sáng của nó chứa
+Trong ánh sáng của nó có dấu vết của
 silic, sắt và canxi.
 Những nguyên tố của đất.
 
 <!-- S64 -->
 Điều đó khớp với một ý tưởng có từ trước.
 Tia sét làm bốc hơi đất,
-và hơi nóng tạo thành các hạt
+và hơi đất nóng đó ngưng tụ thành các hạt
 cháy chậm trong không khí,
-thành một quả cầu phát sáng.
+tạo nên một quả cầu phát sáng.
 
 <!-- S65 -->
 Nhưng nó không khớp với trường hợp của Jennison.

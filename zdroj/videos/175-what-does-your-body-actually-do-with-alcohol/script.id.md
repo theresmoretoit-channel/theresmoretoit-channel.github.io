@@ -4,7 +4,7 @@ satu gelas bir saja
 sudah cukup membuat wajah mereka merah.
 
 <!-- S02 -->
-Bukan sedikit merah muda.
+Bukan cuma agak merah muda.
 Merah menyala, dalam hitungan menit,
 sering disertai jantung berdebar
 dan gelombang mual.
@@ -48,7 +48,7 @@ Mari kita ikuti satu gelas bir.
 <!-- S10 -->
 Isinya sekitar 18 gram
 alkohol murni, yaitu etanol.
-Molekul kecil dan sederhana
+Ini molekul kecil dan sederhana
 yang bercampur dengan air
 dan menyelinap melewati membran lemak.
 
@@ -60,7 +60,7 @@ sisanya di usus halus.
 
 <!-- S12 -->
 Dari sana ia masuk ke darah
-dan menyebar ke dalam cairan
+dan menyebar ke dalam air
 di hampir setiap jaringan tubuh.
 Otot, organ, otak.
 
@@ -69,10 +69,10 @@ Ia bahkan mencapai bayi yang belum lahir.
 Plasenta tidak menahannya.
 
 <!-- S14 -->
-Di otak, alkohol memperkuat GABA,
+Di otak, alkohol memperkuat efek GABA,
 sinyal utama yang menyuruh neuron
 untuk tenang,
-dan meredam glutamat,
+dan meredam efek glutamat,
 sinyal yang menyuruh neuron aktif.
 
 <!-- S15 -->
@@ -80,7 +80,7 @@ Jadi rasa santai itu
 bukan tanda otak bekerja lebih baik.
 Itu tanda otak sedang diperlambat.
 Pertama penilaian,
-lalu waktu reaksi, lalu keseimbangan.
+lalu kecepatan reaksi, lalu keseimbangan.
 
 <!-- S16 -->
 Lebih dari 90 % alkohol
@@ -95,8 +95,8 @@ Tapi tidak punya cara untuk menyimpan alkohol.
 
 <!-- S18 -->
 Jadi hati harus mengolahnya
-begitu alkohol datang.
-Dan sambil melakukannya,
+seiring alkohol masuk.
+Dan selagi hati bekerja,
 alkohol mengubah kimia
 hati itu sendiri.
 
@@ -107,7 +107,7 @@ Enzim ini melepas dua atom hidrogen dari etanol,
 dan yang tersisa adalah asetaldehida.
 
 <!-- S20 -->
-Itulah zat dari wajah-wajah merah tadi.
+Inilah zat penyebab wajah memerah tadi.
 Dan zat ini jauh lebih reaktif
 dan merusak sel
 dibanding etanol itu sendiri.
@@ -124,7 +124,7 @@ Enzim kedua,
 aldehida dehidrogenase,
 mengubahnya menjadi asetat,
 kerabat dekat asam asetat,
-asam yang memberi cuka baunya.
+asam yang memberi bau khas pada cuka.
 
 <!-- S23 -->
 Asetat jauh kurang berbahaya.
@@ -151,7 +151,7 @@ bekerja jauh lebih lambat.
 
 <!-- S27 -->
 Dengan satu salinan yang rusak,
-enzim itu hanya bekerja dengan sebagian kecil kecepatan normalnya.
+kecepatannya tinggal sebagian kecil dari normal.
 Dengan dua, hampir tidak bekerja sama sekali.
 Asetaldehida menumpuk,
 dan wajah pun memerah.
@@ -203,13 +203,13 @@ selama setidaknya 2 minggu.
 
 <!-- S35 -->
 Kabar baiknya,
-tahap ini masih bisa dibalikkan.
+kondisi ini masih bisa kembali normal.
 Berhenti minum,
 dan hati berlemak bisa pulih
 dalam beberapa minggu.
 
 <!-- S36 -->
-Tapi bertahun-tahun minum berat
+Tapi minum banyak selama bertahun-tahun
 bisa menyebabkan peradangan,
 lalu jaringan parut.
 Ketika jaringan parut itu meluas,
@@ -244,16 +244,16 @@ Tapi itu tidak cocok dengan waktunya.
 Hangover mencapai puncaknya
 saat alkohol dalam darah
 mendekati nol.
-Minumannya sudah habis,
+Alkoholnya sudah hilang dari darah,
 dan justru saat itulah paling menyiksa.
 
 <!-- S43 -->
-Dan ketika para peneliti mengukur
+Dan ketika para peneliti memeriksa
 orang-orang yang sedang hangover,
 penanda dehidrasi
-tidak sejalan secara andal dengan seberapa buruk perasaan mereka.
+tidak selalu mencerminkan seberapa parah keluhan mereka.
 Dehidrasi memang berperan.
-Hanya saja, itu bukan cerita utamanya.
+Hanya saja, itu bukan penyebab utamanya.
 
 <!-- S44 -->
 Jadi, apa lagi yang terjadi?
@@ -262,8 +262,8 @@ Tapi beberapa hal ikut berperan.
 
 <!-- S45 -->
 Salah satunya sistem kekebalan tubuh.
-Setelah minum berat,
-sinyal-sinyal pemicu peradangan
+Setelah minum banyak,
+kadar zat pemicu peradangan
 naik di dalam darah,
 jenis yang sama yang membuat Anda merasa sakit
 saat Anda demam.
@@ -272,8 +272,8 @@ saat Anda demam.
 Yang lain adalah tidur.
 Dosis yang lebih besar bisa membuat Anda
 lebih cepat tertidur.
-Tapi ia memecah paruh kedua
-malam.
+Tapi di paruh kedua malam,
+tidur jadi terputus-putus.
 Anda bangun lebih awal,
 dan Anda bangun dalam keadaan lelah.
 
@@ -287,7 +287,7 @@ Satu-satunya obat yang andal adalah waktu.
 <!-- S48 -->
 Sekarang, kembali ke molekul
 yang di tengah itu,
-dan ke bagian yang hampir tidak pernah dikaitkan orang
+dan ke bagian yang tak pernah dikaitkan kebanyakan orang
 dengan segelas anggur.
 
 <!-- S49 -->
@@ -297,7 +297,7 @@ memasukkan minuman beralkohol ke dalam Golongan 1.
 Karsinogenik bagi manusia.
 
 <!-- S50 -->
-Itu golongan yang sama dengan merokok.
+Merokok tembakau juga masuk golongan yang sama.
 Kedengarannya mengkhawatirkan,
 sampai Anda melihat apa lagi isinya.
 Daging olahan. Radiasi matahari.
@@ -326,7 +326,7 @@ bisa berubah menjadi mutasi.
 Tapi itu bukan satu-satunya jalur.
 Alkohol juga menaikkan kadar estrogen,
 yang berpengaruh pada kanker payudara.
-Dan alkohol menghasilkan molekul oksigen reaktif
+Dan alkohol menghasilkan spesies oksigen reaktif
 yang merusak sel dengan caranya sendiri.
 
 <!-- S55 -->
@@ -338,7 +338,7 @@ dan asetaldehida yang dihasilkannya.
 
 <!-- S56 -->
 Dan tidak penting apa yang Anda minum.
-Bir, anggur, minuman keras.
+Bir, anggur, minuman sulingan.
 Bagi sel-sel Anda,
 semuanya etanol yang sama.
 
@@ -360,11 +360,11 @@ tanpa varian itu.
 Ini salah satu tanda paling jelas
 bahwa kaitan dengan asetaldehida
 bukan sekadar teori.
-Gen yang menaikkan asetaldehida
+Gen yang menaikkan kadar asetaldehida
 juga menaikkan risikonya.
 
 <!-- S60 -->
-Yang membawa kita ke klaim paling terkenal
+Ini membawa kita ke klaim paling terkenal
 tentang alkohol dan kesehatan.
 
 <!-- S61 -->
@@ -410,7 +410,7 @@ Tapi alam sudah melakukan sesuatu yang mirip.
 Di Tiongkok, para peneliti mengikuti
 lebih dari setengah juta orang dewasa,
 dan memeriksa gen
-banyak di antara mereka.
+dari banyak di antara mereka.
 
 <!-- S70 -->
 Mereka memakai dua varian genetik
@@ -437,9 +437,9 @@ seharusnya lebih banyak terkena stroke.
 <!-- S73 -->
 Ternyata tidak.
 Risiko stroke naik terus
-seiring jumlah yang menurut gen
-akan diminum orang.
-Cekungan pelindung itu
+seiring perkiraan jumlah minum
+berdasarkan gen mereka.
+Penurunan risiko yang melindungi itu
 memang tidak ada.
 
 <!-- S74 -->
@@ -449,7 +449,7 @@ Tapi untuk stroke, gelas yang katanya sehat itu
 tidak lolos uji.
 
 <!-- S75 -->
-Wajah-wajah merah
+Kemerahan wajah
 yang bisa dipicu oleh satu bir saja
 membantu menjawab pertanyaan
 yang sulit dijawab oleh penelitian biasa.
@@ -459,22 +459,22 @@ Jadi, apakah itu berarti
 satu bir berbahaya?
 
 <!-- S77 -->
-Tidak, tidak dalam arti yang dramatis.
+Tidak, tidak sampai sedramatis itu.
 Risikonya naik seiring dosis.
 Dengan satu gelas sesekali,
 tambahan risikonya kecil.
 Tapi bukan nol.
 
 <!-- S78 -->
-Mari kita beri angkanya.
+Mari kita lihat angkanya.
 Berdasarkan data Australia,
-yang dihitung ulang untuk ukuran minuman di Amerika,
+yang dihitung ulang dengan takaran standar Amerika,
 sekitar 17 dari 100 perempuan
-yang minum kurang dari 1 gelas per minggu
+yang minum kurang dari 1 takaran standar per minggu
 diperkirakan akan terkena kanker yang terkait alkohol.
 
 <!-- S79 -->
-Dengan 1 gelas sehari,
+Dengan 1 takaran standar sehari,
 perkiraannya sekitar 19 dari 100.
 Itu rata-rata untuk suatu populasi,
 bukan ramalan untuk satu perempuan tertentu.
@@ -503,12 +503,12 @@ yang lebih merusak daripada yang Anda minum.
 <!-- S84 -->
 Itu bukan alasan untuk merasa bersalah
 karena segelas minuman.
-Itu hanyalah yang terjadi
+Memang begitulah yang terjadi
 setelah tegukan pertama.
 
 <!-- S85 -->
 Tubuh Anda tidak bisa menyimpan alkohol.
-Tubuh harus mengolahnya begitu alkohol datang.
+Tubuh harus mengolahnya seiring alkohol masuk.
 Tubuh memperlakukannya sebagai pekerjaan.
 
 <!-- S86 -->

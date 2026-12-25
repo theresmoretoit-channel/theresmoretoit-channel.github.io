@@ -19,7 +19,7 @@ på miljondelar av en sekund.
 Och ändå verkar de elektriska fälten
 inuti ett åskväder
 alldeles för svaga
-för att starta en vanlig gnista.
+för att en vanlig gnista ska uppstå.
 
 <!-- S05 -->
 Så hur fungerar blixten egentligen?
@@ -79,7 +79,7 @@ och ett lager i mitten,
 några kilometer upp,
 med negativ laddning.
 Ballonger som skickats upp i åskväder
-har mätt resultatet många gånger.
+har mätt den fördelningen många gånger.
 
 <!-- S14 -->
 Två enorma områden med motsatt laddning,
@@ -90,7 +90,7 @@ fortsätter att byggas upp.
 <!-- S15 -->
 Men här är problemet.
 Luft är en mycket bra isolator.
-För att tvinga en gnista genom den
+För att en gnista ska slå igenom den
 behöver du ungefär 3 miljoner volt
 per meter.
 
@@ -102,7 +102,7 @@ Några kilometer upp ungefär hälften.
 <!-- S17 -->
 Forskare har flugit ballonger
 och flygplan in i åskmoln
-för att mäta hur det faktiskt är.
+för att mäta hur starka fälten faktiskt är.
 De starkaste fälten de hittar
 är flera gånger för svaga
 för en vanlig gnista.
@@ -115,7 +115,7 @@ Om och om igen.
 <!-- S19 -->
 Vi återkommer till det.
 För när en blixt väl har börjat
-vet vi förvånansvärt mycket
+vet vi förvånansvärt detaljerat
 om vad som händer sedan.
 
 <!-- S20 -->
@@ -132,7 +132,7 @@ under en liten bråkdel av en millisekund,
 och sträcker sig ut igen.
 
 <!-- S22 -->
-Varje steg går dit
+Vid varje steg går den dit
 där luften framför
 råkar ge vika först.
 Ingen väljer vägen.
@@ -142,7 +142,7 @@ Vägen växer fram, ett steg i taget.
 Det är därför blixten går i sicksack.
 Och därför den grenar sig.
 Flera steg kan lyckas samtidigt,
-och vart och ett fortsätter.
+och varje ny gren fortsätter vidare.
 
 <!-- S24 -->
 Från ett moln några kilometer upp
@@ -155,7 +155,7 @@ börjar marken svara.
 
 <!-- S26 -->
 Fältet nära marken blir så starkt
-att gnistor stiger upp för att möta den.
+att gnistor stiger upp för att möta ledaren.
 Från träd, hustak och master.
 Ibland från människor.
 
@@ -164,7 +164,7 @@ Det är ett skäl till att höga byggnader
 träffas om och om igen.
 Empire State Building
 träffas mer än 20 gånger om året.
-Så mycket för att blixten
+Så var det med att blixten
 aldrig slår ner två gånger på samma ställe.
 
 <!-- S28 -->
@@ -191,11 +191,11 @@ för att ögat ska kunna se det.
 
 <!-- S32 -->
 Sedan händer det ofta igen.
-Ny laddning rinner ofta
+Ny laddning strömmar ofta
 in i samma kanal,
 och ännu ett slag följer.
 Tre till fem i genomsnitt,
-några hundradels sekunder isär.
+med några hundradels sekunders mellanrum.
 
 <!-- S33 -->
 Det är därför blixten fladdrar.
@@ -221,14 +221,14 @@ Så varför mullrar den
 i stället för att bara smälla?
 
 <!-- S38 -->
-För att kanalen är kilometerlång.
+För att kanalen är flera kilometer lång.
 Ljudet från den närmaste delen når dig först.
 Från den bortre änden kommer det sekunder senare.
 
 <!-- S39 -->
 Och eftersom kanalen vrider och vänder sig
 kommer ljudet i ojämna stötar
-som läggs på varandra
+som flyter ihop
 till ett långt, rullande dån.
 
 <!-- S40 -->
@@ -301,7 +301,7 @@ Inne i ett åskmoln
 kan fältet accelerera de elektronerna.
 De träffar fler molekyler,
 slår loss fler elektroner,
-och de accelererar också.
+och de nya accelererar också.
 
 <!-- S51 -->
 En lavin av elektroner
@@ -313,24 +313,24 @@ Och den behöver ett mycket svagare fält
 Det lät som en snygg teori.
 Sedan, 1994,
 rapporterade forskare som arbetade med en NASA-satellit,
-byggd för att spana efter gammablixtar
+byggd för att upptäcka gammablixtar
 från rymdens djup,
 något märkligt.
 
 <!-- S53 -->
-Några av blixtarna
+Några av gammablixtarna
 kom underifrån.
 Från åskväder på jorden.
 Ovädren skapade gammastrålning
 från skenande elektroner.
 
 <!-- S54 -->
-Vad ingen har avgjort
-är om det är det som startar blixten,
+Men ingen har ännu lyckats reda ut
+om det är det som utlöser blixten,
 eller bara något blixten gör.
 
 <!-- S54b -->
-2025 föreslog en forskargrupp
+2025 lade en forskargrupp fram hypotesen
 att röntgenstrålning från skenande elektroner
 kan utlösa den första urladdningen.
 Andra pekar på streamers,
@@ -338,7 +338,7 @@ svaga gnistor som växer från is.
 
 <!-- S55 -->
 45 gånger i sekunden
-startar något en blixt på himlen.
+utlöser något en blixt på himlen.
 Och vi kan fortfarande inte säga säkert vad.
 
 <!-- S56 -->
@@ -365,7 +365,7 @@ Han skrev om det 1969
 i tidskriften Nature.
 Det kallas klotblixt.
 Människor har beskrivit det i århundraden.
-Glödande klot som driver eller svävar
+Glödande klot som driver iväg eller svävar stilla
 och försvinner efter några sekunder.
 
 <!-- S60 -->
@@ -389,8 +389,8 @@ Det lyste i ungefär en och en halv sekund
 och drev fram över marken.
 
 <!-- S63 -->
-Dess ljus innehöll
-kisel, järn och kalcium.
+I dess ljus fanns spår
+av kisel, järn och kalcium.
 Grundämnen som finns i jord.
 
 <!-- S64 -->
@@ -398,10 +398,10 @@ Det stämmer med en tidigare idé.
 Blixten förångar jord,
 och den heta ångan bildar partiklar
 som långsamt brinner i luften
-som ett glödande klot.
+och bildar ett glödande klot.
 
 <!-- S65 -->
-Men det stämmer inte med Jennison.
+Men det stämmer inte med Jennisons fall.
 Det fanns ingen jord
 i mittgången på det planet.
 

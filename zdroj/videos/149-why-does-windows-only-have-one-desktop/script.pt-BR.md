@@ -56,13 +56,13 @@ tudo isso é um só programa, o explorer.exe.
 
 <!-- S11 -->
 Sim, o mesmo explorer.exe
-que você abre como Explorador de Arquivos para ver seus arquivos.
+que você abre para ver seus arquivos.
 Ele faz dois trabalhos,
 e a maioria das pessoas só repara em um.
 
 <!-- S12 -->
 Esse segundo trabalho tem nome: o shell.
-É a camada em que você mexe.
+É a camada pela qual você usa o computador.
 Por baixo dela ficam o kernel, os drivers
 e os serviços que mantêm o Windows funcionando.
 
@@ -75,7 +75,7 @@ e todas as outras janelas continuam funcionando.
 
 <!-- S14 -->
 Inicie de novo, e a área de trabalho volta.
-É talvez a prova mais clara que existe
+É praticamente a prova mais clara que existe
 de que a área de trabalho é só mais um programa.
 
 <!-- S14b -->
@@ -89,12 +89,12 @@ um botão simples para isso.
 
 <!-- S15 -->
 Três termos se confundem aqui.
-O shell é de onde você abre as coisas:
+O shell é de onde você abre os programas:
 a barra de tarefas, os menus, a área de trabalho.
-Um gerenciador de janelas controla como as janelas
-são posicionadas, empilhadas e recebem o foco.
+Um gerenciador de janelas controla onde as janelas ficam,
+como se sobrepõem e qual delas está ativa.
 Um ambiente de desktop
-reúne tudo isso num só ambiente.
+junta tudo isso numa experiência só.
 
 <!-- S16 -->
 No Linux, essas peças podem ser combinadas
@@ -110,12 +110,12 @@ e comprar um substituto para o Gerenciador de Programas.
 
 <!-- S18 -->
 O Norton Desktop for Windows
-dava a você uma área de trabalho própria,
-ferramentas de arquivos próprias e um lançador próprio,
-em cima do mesmo Windows de sempre.
+trazia a própria área de trabalho,
+as próprias ferramentas de arquivos e o próprio lançador,
+mas por baixo rodava o mesmo Windows de sempre.
 
 <!-- S19 -->
-Alguns fabricantes de computador o substituíam
+Alguns fabricantes trocavam o Gerenciador de Programas
 antes mesmo de o cliente ligar a máquina.
 O Navigator da Packard Bell recebia os compradores
 com uma casa que dava para percorrer cômodo por cômodo.
@@ -151,7 +151,7 @@ Outros quase não deixavam nada na tela.
 <!-- S25 -->
 O Blackbox for Windows foi pelo caminho oposto.
 Ele copiava o Blackbox, um gerenciador de janelas minimalista do Unix,
-até o menu simples e único
+até o único menu simples
 e a barra de ferramentas fina.
 
 <!-- S26 -->
@@ -179,8 +179,8 @@ para todo o resto.
 <!-- S30 -->
 E em parte por causa do Linux.
 Lá, escolher a área de trabalho era normal,
-e alguns usuários de Windows queriam
-a mesma escolha.
+e alguns usuários do Windows
+também queriam poder escolher.
 
 <!-- S31 -->
 A maioria desses projetos já acabou.
@@ -229,7 +229,7 @@ O Seelen UI faz isso de outro jeito.
 Ele não substitui o explorer.exe.
 Esconde a barra de tarefas e traz peças próprias:
 um dock, uma barra, widgets
-e um gerenciador de janelas que organiza suas janelas lado a lado.
+e um gerenciador de janelas que organiza suas janelas em mosaico.
 
 <!-- S39 -->
 O resultado pode não lembrar o Windows em nada.
@@ -245,7 +245,7 @@ e foi feito para dispositivos como quiosques.
 <!-- S41 -->
 Você provavelmente já usou algo assim
 sem saber.
-A máquina de passagens na estação.
+A máquina que vende passagens na estação.
 Um caixa de autoatendimento. Um caixa eletrônico.
 
 <!-- S42 -->
@@ -255,7 +255,7 @@ Um administrador define o programa,
 e depois do login esse programa é a área de trabalho inteira.
 
 <!-- S43 -->
-Mas ele só está disponível
+Mas o Shell Launcher só está disponível
 nas edições Enterprise, Education
 e IoT Enterprise.
 
@@ -272,7 +272,7 @@ Não porque ele não possa ter outra.
 Mas porque a área de trabalho é o produto.
 
 <!-- S46 -->
-No Linux, a área de trabalho é uma escolha.
+No Linux, você escolhe a área de trabalho.
 Algumas distribuições pedem que você escolha uma
 ainda durante a instalação.
 KDE Plasma, GNOME, Xfce, Cinnamon...
@@ -287,7 +287,7 @@ para mais de um bilhão de máquinas.
 <!-- S48 -->
 Isso é uma vantagem real.
 Quando algo quebra,
-a tela do artigo de ajuda é igual à sua.
+a tela do artigo de ajuda se parece com a sua.
 O preço é que a maioria das pessoas nunca descobre
 que havia uma escolha.
 

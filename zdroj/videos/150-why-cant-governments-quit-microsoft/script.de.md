@@ -29,7 +29,7 @@ Eine Sanktion, unterschrieben in Washington,
 erreichte ein Postfach in Den Haag.
 
 <!-- S06 -->
-Jetzt denk das größer.
+Und jetzt das Ganze im großen Maßstab.
 Dein Finanzamt, deine Krankenhäuser, deine Polizei
 hängen alle an Software und Diensten
 von einer Handvoll Firmen im Ausland.
@@ -82,7 +82,7 @@ von Europas digitalem Stack dominieren.
 
 <!-- S15 -->
 Wie ist es also so weit gekommen?
-Meistens durch vernünftige Entscheidungen,
+Größtenteils durch vernünftige Entscheidungen,
 eine nach der anderen.
 
 <!-- S16 -->
@@ -127,7 +127,7 @@ mit zwanzigtausend Beschäftigten.
 Konten im Active Directory.
 E-Mail über Exchange.
 Abläufe in SharePoint.
-Excel-Makros, von denen keiner mehr weiß, wer sie geschrieben hat.
+Excel-Makros – keiner erinnert sich, sie geschrieben zu haben.
 
 <!-- S24 -->
 Das zu ersetzen heißt nicht,
@@ -187,7 +187,7 @@ und unverhältnismäßig teuer werden kann.
 <!-- S33 -->
 Und dann sagt er etwas Überraschendes.
 In der Cloud können die Vorteile
-der Bindung
+der Anbieterbindung
 die Nachteile oft überwiegen.
 
 <!-- S34 -->
@@ -203,7 +203,7 @@ Das größere ist das, was
 in Den Haag passiert ist.
 
 <!-- S36 -->
-Ein Softwareunternehmen schwebt nicht
+Ein Softwareunternehmen steht nicht
 über dem Gesetz.
 Es muss sich an die Gesetze seines Heimatlandes halten,
 auch an Sanktionen und Exportregeln.
@@ -249,7 +249,7 @@ für die Firma gelten, die ihn betreibt.
 
 <!-- S44 -->
 Der amerikanische CLOUD Act von 2018
-erlaubt US-Behörden, auf rechtlichem Weg,
+erlaubt US-Behörden, in einem rechtlichen Verfahren
 amerikanische Anbieter zur Herausgabe von Daten zu verpflichten,
 die sie besitzen, verwahren oder kontrollieren,
 auch wenn sie im Ausland gespeichert sind.
@@ -273,7 +273,7 @@ Nein, sagte er, das könne er nicht.
 Er fügte aber hinzu, dass es nie passiert sei.
 Keine solche Anfrage, sagte er,
 habe je ein europäisches Unternehmen
-oder eine öffentliche Stelle betroffen.
+oder eine öffentliche Stelle in Europa betroffen.
 
 <!-- S48 -->
 Beide Antworten können gleichzeitig stimmen.
@@ -301,7 +301,7 @@ die Rückkehr zu Windows.
 <!-- S52 -->
 Warum München umgekehrt ist,
 wird bis heute diskutiert.
-Aber die Desktop-Migration war nur ein Teil.
+Aber die Umstellung der Rechner war nur ein Teil.
 Schwieriger war alles drumherum:
 alte Anwendungen, Support, die Nutzer
 und der politische Wille.
@@ -310,12 +310,12 @@ und der politische Wille.
 Andere versuchen es jetzt.
 Das Bundesland Schleswig-Holstein
 hat fast 80 Prozent
-seiner Arbeitsplätze außerhalb der Steuerverwaltung
+seiner Arbeitsplatzrechner außerhalb der Finanzämter
 auf LibreOffice umgestellt.
 
 <!-- S53b -->
 Fast 44.000
-Postfächer sind auf Open-Source-E-Mail umgezogen.
+Postfächer sind auf ein Open-Source-Mailsystem umgezogen.
 Und das Land sagt, es spare schon jetzt
 mehr als 15 Millionen Euro
 an Lizenzkosten.
@@ -404,7 +404,7 @@ Firmen bauen sie oft viel besser,
 als es Regierungen je könnten.
 
 <!-- S66 -->
-Der Fehler ist, ohne sie
+Der Fehler ist, ohne diese Anbieter
 nicht mehr funktionieren zu können.
 
 <!-- S67 -->
@@ -416,8 +416,8 @@ Und wieder neu wählen zu können.
 
 <!-- S68 -->
 Ein Staat kann seine Software mieten.
-Er sollte aber nicht
-seine Fähigkeit zu funktionieren mieten.
+Seine Funktionsfähigkeit
+sollte er aber nicht mieten.
 
 <!-- S69 -->
 Also, hier ist eine Frage an dich.

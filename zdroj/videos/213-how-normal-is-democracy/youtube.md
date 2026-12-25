@@ -87,6 +87,16 @@ All other archive images are in the public domain or free of known restrictions.
 
 Varianta **T, mimo pokus**, koncept T4 (`BLANK PAPER` / `DETAINED FOR THIS?`, stejný prázdný list v rukou), dodal uživatel 2026-12-23. Předchozí náhled a původ v `thumbnail/PUVOD.md`.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | How Many People Actually Live in a Democracy? | `render/thumbnail.jpg` |
+| B | How Normal Is Democracy? | `render/thumbnail-b.jpg` (`DEMOCRACY` / `HOW NORMAL IS IT?`, dřívější T1) |
+
+Titul B: titul do 2026-12-23. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled, přečti si
+`docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

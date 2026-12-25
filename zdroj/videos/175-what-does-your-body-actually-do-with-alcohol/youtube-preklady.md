@@ -31,7 +31,7 @@ Joillakin ihmisillä yksikin lasi olutta riittää punastuttamaan kasvot. Se ei 
 
 Tämä video seuraa yhtä lasillista olutta kehon läpi. Minne alkoholi pääsee muutamassa minuutissa, miksi kehosi ei pysty varastoimaan sitä, miten maksa hajottaa sen asetaldehydin kautta, joka on reaktiivisempi aine kuin alkoholi itse, ja miksi kahvi ei nopeuta sitä. Miksi maksaan kertyy rasvaa, miksi krapula on pahimmillaan, kun alkoholi on melkein poissa, ja miksi alkoholi luokitellaan ryhmän 1 karsinogeeniksi prosessoidun lihan ja auringon säteilyn rinnalla. Sitten kaikkein tunnetuin väite, että lasi punaviiniä päivässä on hyväksi sydämelle, ja miten puolen miljoonan ihmisen tutkimus Kiinassa testasi sen samalla geenillä, joka saa kasvot punastumaan.
 
-Video on yleistä tietoa, ei lääketieteellinen neuvo.
+Videolla annetaan yleistä tietoa, ei lääketieteellisiä neuvoja.
 
 Lähteet: Brooks et al., The Alcohol Flushing Response: An Unrecognized Risk Factor for Esophageal Cancer from Alcohol Consumption, PLoS Medicine (2009); Millwood et al., Conventional and genetic evidence on alcohol and vascular disease aetiology: a prospective study of 500 000 men and women in China, The Lancet (2019); IARC Monographs Volume 100E, Personal Habits and Indoor Combustions (2012); U.S. National Cancer Institute, Alcohol and Cancer Risk (2025); Shaper, Wannamethee & Walker, Alcohol and mortality in British men: explaining the U-shaped curve, The Lancet (1988); Pittler, Verster & Ernst, Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials, BMJ (2005); WHO Regional Office for Europe, No level of alcohol consumption is safe for our health (2023); U.S. National Institute on Alcohol Abuse and Alcoholism (NIAAA); NHS.
 
@@ -54,7 +54,7 @@ LUVUT
 08:24 Onko punaviini hyväksi sydämelle?
 09:01 Luonnollinen koe Kiinassa
 10:21 Onko yksi olut siis vaarallinen?
-11:14 Mitä kehosi tekee sillä
+11:14 Mitä kehosi tekee sille
 
 KUVALÄHTEET
 Fatty change liver - Lipid steatosis 10X — Department of Pathology, Calicut Medical College, CC BY-SA 4.0
@@ -74,9 +74,9 @@ Que fait vraiment votre corps de l'alcool ?
 ```
 Chez certaines personnes, un seul verre de bière suffit à faire rougir le visage. Ce n'est ni une allergie ni de la gêne : environ une personne sur douze sur Terre porte une variante génétique en cause. Et ce visage rouge en dit long sur ce que l'alcool fait à tous les autres.
 
-Cette vidéo suit le parcours d'un verre de bière dans le corps. Où l'alcool arrive en quelques minutes, pourquoi votre corps ne peut pas le stocker, comment le foie le décompose en passant par l'acétaldéhyde, une substance plus réactive que l'alcool lui-même, et pourquoi le café n'accélère rien. Pourquoi la graisse s'accumule dans le foie, pourquoi la gueule de bois culmine quand l'alcool a presque disparu, et pourquoi l'alcool est classé cancérogène du groupe 1, aux côtés de la viande transformée et du rayonnement solaire. Puis l'affirmation la plus célèbre de toutes, qu'un verre de vin rouge par jour est bon pour le cœur, et comment une étude portant sur un demi-million de personnes en Chine l'a mise à l'épreuve grâce au gène même qui fait rougir les visages.
+Cette vidéo suit le parcours d'un verre de bière dans le corps. Où l'alcool arrive en quelques minutes, pourquoi votre corps ne peut pas le stocker, comment le foie le décompose en passant par l'acétaldéhyde, une substance plus réactive que l'alcool lui-même, et pourquoi le café ne peut pas accélérer ce processus. Pourquoi la graisse s'accumule dans le foie, pourquoi la gueule de bois culmine quand l'alcool a presque disparu, et pourquoi l'alcool est classé cancérogène du groupe 1, aux côtés de la viande transformée et du rayonnement solaire. Puis l'affirmation la plus célèbre de toutes, qu'un verre de vin rouge par jour est bon pour le cœur, et comment une étude portant sur un demi-million de personnes en Chine l'a mise à l'épreuve grâce au gène même qui fait rougir les visages.
 
-Cette vidéo est une information générale, pas un avis médical.
+Cette vidéo fournit des informations générales et ne constitue pas un avis médical.
 
 Sources : Brooks et al., The Alcohol Flushing Response: An Unrecognized Risk Factor for Esophageal Cancer from Alcohol Consumption, PLoS Medicine (2009); Millwood et al., Conventional and genetic evidence on alcohol and vascular disease aetiology: a prospective study of 500 000 men and women in China, The Lancet (2019); IARC Monographs Volume 100E, Personal Habits and Indoor Combustions (2012); U.S. National Cancer Institute, Alcohol and Cancer Risk (2025); Shaper, Wannamethee & Walker, Alcohol and mortality in British men: explaining the U-shaped curve, The Lancet (1988); Pittler, Verster & Ernst, Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials, BMJ (2005); WHO Regional Office for Europe, No level of alcohol consumption is safe for our health (2023); U.S. National Institute on Alcohol Abuse and Alcoholism (NIAAA); NHS.
 
@@ -134,7 +134,7 @@ BAB
 00:56 Mengikuti segelas bir
 02:00 Tubuh tidak bisa menyimpan alkohol
 02:15 Etanol, asetaldehida, asetat
-03:13 Mengapa sebagian wajah memerah
+03:13 Mengapa wajah sebagian orang memerah
 03:37 Tidak bisa dipercepat
 04:03 Apa yang dilakukannya pada hati
 05:01 Toilet dan hangover
@@ -164,7 +164,7 @@ Che cosa fa davvero il vostro corpo con l'alcol?
 ```
 Ad alcune persone basta un solo bicchiere di birra per far diventare rossa la faccia. Non è un'allergia né imbarazzo: circa una persona su dodici sulla Terra porta una variante genetica responsabile. E quella faccia rossa dice molto su ciò che l'alcol fa a tutti gli altri.
 
-Questo video segue un bicchiere di birra nel corpo. Dove arriva l'alcol nel giro di pochi minuti, perché il vostro corpo non può immagazzinarlo, come il fegato lo scompone passando per l'acetaldeide, una sostanza più reattiva dell'alcol stesso, e perché il caffè non accelera nulla. Perché il grasso si accumula nel fegato, perché i postumi raggiungono il culmine quando l'alcol è quasi sparito e perché l'alcol è classificato come cancerogeno del Gruppo 1, insieme alla carne lavorata e alla radiazione solare. Poi l'affermazione più famosa di tutte, che un bicchiere di vino rosso al giorno fa bene al cuore, e come uno studio su mezzo milione di persone in Cina l'ha messa alla prova usando lo stesso gene che causa le facce rosse.
+Questo video segue un bicchiere di birra nel corpo. Dove arriva l'alcol nel giro di pochi minuti, perché il vostro corpo non può immagazzinarlo, come il fegato lo scompone passando per l'acetaldeide, una sostanza più reattiva dell'alcol stesso, e perché il caffè non può accelerare questo processo. Perché il grasso si accumula nel fegato, perché i postumi raggiungono il culmine quando l'alcol è quasi sparito e perché l'alcol è classificato come cancerogeno del Gruppo 1, insieme alla carne lavorata e alla radiazione solare. Poi l'affermazione più famosa di tutte, che un bicchiere di vino rosso al giorno fa bene al cuore, e come uno studio su mezzo milione di persone in Cina l'ha messa alla prova usando lo stesso gene che fa arrossire il viso.
 
 Questo video offre informazioni generali, non consigli medici.
 
@@ -209,7 +209,7 @@ Was macht Ihr Körper eigentlich mit Alkohol?
 ```
 Manchen Menschen reicht ein einziges Glas Bier, damit ihr Gesicht knallrot wird. Das ist keine Allergie und keine Verlegenheit: Etwa jeder zwölfte Mensch auf der Erde trägt eine Genvariante, die dahintersteckt. Und dieses rote Gesicht verrät viel darüber, was Alkohol mit allen anderen macht.
 
-Dieses Video begleitet ein Glas Bier durch den Körper. Wohin der Alkohol innerhalb von Minuten gelangt, warum Ihr Körper ihn nicht speichern kann, wie die Leber ihn über Acetaldehyd abbaut, einen Stoff, der reaktiver ist als Alkohol selbst, und warum Kaffee daran nichts beschleunigt. Warum sich Fett in der Leber ansammelt, warum ein Kater seinen Höhepunkt erreicht, wenn der Alkohol fast weg ist, und warum Alkohol als Karzinogen der Gruppe 1 eingestuft ist, zusammen mit verarbeitetem Fleisch und Sonnenstrahlung. Dann die berühmteste Behauptung von allen, dass ein Glas Rotwein am Tag gut fürs Herz sei, und wie eine Studie mit einer halben Million Menschen in China sie mit demselben Gen überprüft hat, das die roten Gesichter verursacht.
+Dieses Video begleitet ein Glas Bier durch den Körper. Wohin der Alkohol innerhalb von Minuten gelangt, warum Ihr Körper ihn nicht speichern kann, wie die Leber ihn über Acetaldehyd abbaut, einen Stoff, der reaktiver ist als Alkohol selbst, und warum Kaffee diesen Abbau nicht beschleunigen kann. Warum sich Fett in der Leber ansammelt, warum ein Kater seinen Höhepunkt erreicht, wenn der Alkohol fast weg ist, und warum Alkohol als Karzinogen der Gruppe 1 eingestuft ist, zusammen mit verarbeitetem Fleisch und Sonnenstrahlung. Dann die berühmteste Behauptung von allen, dass ein Glas Rotwein am Tag gut fürs Herz sei, und wie eine Studie mit einer halben Million Menschen in China sie mit demselben Gen überprüft hat, das hinter den roten Gesichtern steckt.
 
 Dieses Video dient der allgemeinen Information und ist keine medizinische Beratung.
 
@@ -254,9 +254,9 @@ Co właściwie robi wasz organizm z alkoholem?
 ```
 Niektórym ludziom wystarczy jedna szklanka piwa, żeby zaczerwieniła im się twarz. To nie alergia ani zawstydzenie: mniej więcej co dwunasty człowiek na Ziemi nosi wariant genu, który za tym stoi. A ta czerwona twarz mówi wiele o tym, co alkohol robi wszystkim pozostałym.
 
-Ten film śledzi jedną szklankę piwa w drodze przez organizm. Dokąd alkohol dociera w ciągu kilku minut, dlaczego organizm nie umie go zmagazynować, jak wątroba rozkłada go przez aldehyd octowy, substancję bardziej reaktywną niż sam alkohol, i dlaczego kawa tego nie przyspieszy. Dlaczego w wątrobie odkłada się tłuszcz, dlaczego kac osiąga szczyt, gdy alkoholu prawie już nie ma, i dlaczego alkohol jest czynnikiem rakotwórczym z Grupy 1, obok przetworzonego mięsa i promieniowania słonecznego. A potem najsłynniejsze twierdzenie ze wszystkich, że kieliszek czerwonego wina dziennie jest dobry dla serca, i jak badanie pół miliona ludzi w Chinach sprawdziło je za pomocą tego samego genu, który wywołuje czerwone twarze.
+Ten film śledzi jedną szklankę piwa w drodze przez organizm. Dokąd alkohol dociera w ciągu kilku minut, dlaczego organizm nie umie go zmagazynować, jak wątroba rozkłada go, przekształcając go najpierw w aldehyd octowy, substancję bardziej reaktywną niż sam alkohol, i dlaczego kawa tego nie przyspieszy. Dlaczego w wątrobie odkłada się tłuszcz, dlaczego kac osiąga szczyt, gdy alkoholu prawie już nie ma, i dlaczego alkohol jest czynnikiem rakotwórczym z Grupy 1, obok przetworzonego mięsa i promieniowania słonecznego. A potem najsłynniejsze twierdzenie ze wszystkich, że kieliszek czerwonego wina dziennie jest dobry dla serca, i jak w badaniu z udziałem pół miliona osób w Chinach sprawdzono je za pomocą tego samego genu, który powoduje zaczerwienienie twarzy.
 
-Ten film to ogólna informacja, a nie porada lekarska.
+Ten film ma charakter ogólnoinformacyjny i nie jest poradą lekarską.
 
 Źródła: Brooks et al., The Alcohol Flushing Response: An Unrecognized Risk Factor for Esophageal Cancer from Alcohol Consumption, PLoS Medicine (2009); Millwood et al., Conventional and genetic evidence on alcohol and vascular disease aetiology: a prospective study of 500 000 men and women in China, The Lancet (2019); IARC Monographs Volume 100E, Personal Habits and Indoor Combustions (2012); U.S. National Cancer Institute, Alcohol and Cancer Risk (2025); Shaper, Wannamethee & Walker, Alcohol and mortality in British men: explaining the U-shaped curve, The Lancet (1988); Pittler, Verster & Ernst, Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials, BMJ (2005); WHO Regional Office for Europe, No level of alcohol consumption is safe for our health (2023); U.S. National Institute on Alcohol Abuse and Alcoholism (NIAAA); NHS.
 
@@ -299,7 +299,7 @@ O que o seu corpo faz de verdade com o álcool?
 ```
 Para algumas pessoas, um único copo de cerveja basta para deixar o rosto vermelho. Não é alergia nem vergonha: cerca de uma em cada doze pessoas no planeta carrega uma variante genética por trás disso. E esse rosto vermelho revela muito sobre o que o álcool faz com todas as outras.
 
-Este vídeo acompanha um copo de cerveja pelo corpo. Aonde o álcool chega em poucos minutos, por que o seu corpo não consegue armazená-lo, como o fígado o decompõe passando pelo acetaldeído, uma substância mais reativa que o próprio álcool, e por que o café não acelera isso. Por que a gordura se acumula no fígado, por que a ressaca chega ao auge quando o álcool quase sumiu e por que o álcool é classificado como cancerígeno do Grupo 1, ao lado da carne processada e da radiação solar. Depois, a afirmação mais famosa de todas, de que uma taça de vinho tinto por dia faz bem para o coração, e como um estudo com meio milhão de pessoas na China a testou usando o mesmo gene que causa os rostos vermelhos.
+Este vídeo acompanha um copo de cerveja pelo corpo. Aonde o álcool chega em poucos minutos, por que o seu corpo não consegue armazená-lo, como o fígado o decompõe passando pelo acetaldeído, uma substância mais reativa que o próprio álcool, e por que o café não acelera isso. Por que a gordura se acumula no fígado, por que a ressaca chega ao auge quando o álcool quase sumiu e por que o álcool é classificado como cancerígeno do Grupo 1, ao lado da carne processada e da radiação solar. Depois, a afirmação mais famosa de todas, de que uma taça de vinho tinto por dia faz bem para o coração, e como um estudo com meio milhão de pessoas na China a testou usando o mesmo gene que provoca a vermelhidão no rosto.
 
 Este vídeo traz informação geral, não orientação médica.
 
@@ -344,7 +344,7 @@ Vücudunuz Alkolle Aslında Ne Yapıyor?
 ```
 Bazı insanlarda tek bir bardak bira yüzün kıpkırmızı olmasına yetiyor. Bu ne alerji ne de utanma: Dünyada yaklaşık her on iki kişiden biri bunun arkasındaki gen varyantını taşıyor. Ve o kızarık yüz, alkolün diğer herkese ne yaptığı hakkında çok şey söylüyor.
 
-Bu video tek bir bardak birayı vücudun içinde takip ediyor. Alkolün dakikalar içinde nereye ulaştığını, vücudunuzun onu neden depolayamadığını, karaciğerin onu alkolün kendisinden daha reaktif bir madde olan asetaldehit üzerinden nasıl parçaladığını ve kahvenin bunu neden hızlandırmadığını. Karaciğerde neden yağ biriktiğini, akşamdan kalmalığın alkol neredeyse yok olduğunda neden zirveye çıktığını ve alkolün neden işlenmiş et ve güneş radyasyonuyla birlikte Grup 1 kanserojen olarak sınıflandırıldığını. Ardından en ünlü iddiayı, yani günde bir kadeh kırmızı şarabın kalbe iyi geldiğini, ve Çin'de yarım milyon kişiyle yapılan bir çalışmanın bunu, yüzleri kızartan aynı genle nasıl sınadığını.
+Bu video tek bir bardak birayı vücudun içinde takip ediyor. Alkolün dakikalar içinde nereye ulaştığını, vücudunuzun onu neden depolayamadığını, karaciğerin onu alkolün kendisinden daha reaktif bir madde olan asetaldehit üzerinden nasıl parçaladığını ve kahvenin bu süreci neden hızlandıramadığını anlatıyor. Karaciğerde neden yağ biriktiğini, akşamdan kalmalığın alkol neredeyse yok olduğunda neden zirveye çıktığını ve alkolün neden işlenmiş et ve güneş radyasyonuyla birlikte Grup 1 kanserojen olarak sınıflandırıldığını açıklıyor. Ardından en ünlü iddiaya, günde bir kadeh kırmızı şarabın kalbe iyi geldiği iddiasına geçiyor ve Çin'de yarım milyon kişinin katıldığı bir araştırmada bu iddianın yüzleri kızartan aynı gen kullanılarak nasıl sınandığını anlatıyor.
 
 Bu video genel bilgi amaçlıdır, tıbbi tavsiye değildir.
 
@@ -389,7 +389,7 @@ Lisanslar: creativecommons.org/licenses/by-sa/4.0
 ```
 Деяким людям вистачає однієї склянки пива, щоб обличчя стало яскраво-червоним. Це не алергія і не сором: приблизно кожна дванадцята людина на Землі має варіант гена, який за цим стоїть. І це червоне обличчя багато говорить про те, що алкоголь робить з усіма іншими.
 
-Це відео простежує шлях однієї склянки пива організмом. Куди алкоголь потрапляє за кілька хвилин, чому ваш організм не може його запасти, як печінка розщеплює його через ацетальдегід, речовину, реакційнішу за сам алкоголь, і чому кава цього не пришвидшить. Чому в печінці накопичується жир, чому похмілля досягає піку, коли алкоголю майже не лишилося, і чому алкоголь класифікують як канцероген групи 1 поряд з обробленим м'ясом і сонячним випромінюванням. А потім найвідоміше твердження з усіх — що келих червоного вина на день корисний для серця — і як дослідження пів мільйона людей у Китаї перевірило його за допомогою того самого гена, що спричиняє червоні обличчя.
+Це відео простежує шлях однієї склянки пива організмом. Куди алкоголь потрапляє за кілька хвилин, чому ваш організм не може його запасти, як печінка розщеплює його через ацетальдегід, речовину, реакційноздатнішу за сам алкоголь, і чому кава цього не пришвидшить. Чому в печінці накопичується жир, чому похмілля досягає піку, коли алкоголю майже не лишилося, і чому алкоголь класифікують як канцероген групи 1 поряд з обробленим м'ясом і сонячним випромінюванням. А потім найвідоміше твердження з усіх — що келих червоного вина на день корисний для серця — і як дослідження пів мільйона людей у Китаї перевірило його за допомогою того самого гена, що спричиняє почервоніння обличчя.
 
 Це відео має загальноінформаційний характер і не є медичною порадою.
 
@@ -434,7 +434,7 @@ Cơ thể bạn thực sự làm gì với rượu bia?
 ```
 Với một số người, chỉ một ly bia cũng đủ khiến mặt đỏ bừng. Đó không phải dị ứng hay ngượng ngùng: khoảng một trong mười hai người trên Trái Đất mang biến thể gen gây ra hiện tượng này. Và khuôn mặt đỏ ấy cho ta biết rất nhiều về những gì rượu bia làm với tất cả những người khác.
 
-Video này theo chân một ly bia đi qua cơ thể. Cồn đến đâu chỉ trong vài phút, vì sao cơ thể bạn không thể tích trữ nó, gan phân giải nó như thế nào qua acetaldehyde, một chất phản ứng mạnh hơn cả chính cồn, và vì sao cà phê không làm quá trình đó nhanh hơn. Vì sao mỡ tích tụ trong gan, vì sao cơn nôn nao lên đỉnh khi cồn gần như đã hết, và vì sao rượu bia được xếp vào Nhóm 1 các chất gây ung thư, cùng với thịt chế biến sẵn và bức xạ mặt trời. Rồi đến tuyên bố nổi tiếng nhất, rằng mỗi ngày một ly rượu vang đỏ tốt cho tim, và cách một nghiên cứu trên nửa triệu người ở Trung Quốc kiểm chứng nó bằng chính gen gây đỏ mặt.
+Video này theo chân một ly bia đi qua cơ thể. Cồn đến đâu chỉ trong vài phút, vì sao cơ thể bạn không thể tích trữ nó, gan phân giải nó như thế nào qua acetaldehyde, một chất phản ứng mạnh hơn cả chính cồn, và vì sao cà phê không làm quá trình đó nhanh hơn. Vì sao mỡ tích tụ trong gan, vì sao cơn nôn nao nặng nhất khi cồn gần như đã hết, và vì sao rượu bia được xếp vào Nhóm 1 các chất gây ung thư, cùng với thịt chế biến sẵn và bức xạ mặt trời. Rồi đến tuyên bố nổi tiếng nhất, rằng mỗi ngày một ly rượu vang đỏ tốt cho tim, và cách một nghiên cứu trên nửa triệu người ở Trung Quốc kiểm chứng nó bằng chính gen gây đỏ mặt.
 
 Video này chỉ cung cấp thông tin chung, không phải lời khuyên y tế.
 
@@ -479,7 +479,7 @@ Co vaše tělo doopravdy dělá s alkoholem?
 ```
 Některým lidem stačí jedna sklenice piva, aby jim zrudl obličej. Není to alergie ani stud: zhruba každý dvanáctý člověk na Zemi nese variantu genu, která za tím stojí. A ten rudý obličej toho hodně prozrazuje o tom, co alkohol dělá všem ostatním.
 
-Video sleduje jednu sklenici piva cestou tělem. Kam se alkohol během pár minut dostane, proč si ho tělo nedokáže uložit, jak ho játra rozkládají přes acetaldehyd, látku reaktivnější než samotný alkohol, a proč to káva neurychlí. Proč se v játrech hromadí tuk, proč kocovina vrcholí, když už alkohol skoro zmizel, a proč je alkohol karcinogen skupiny 1, stejně jako zpracované maso a sluneční záření. A pak nejslavnější tvrzení ze všech, že sklenka červeného vína denně prospívá srdci, a jak ho studie s půl milionem lidí v Číně prověřila pomocí téhož genu, který způsobuje rudé obličeje.
+Video sleduje jednu sklenici piva cestou tělem. Kam se alkohol během pár minut dostane, proč si ho tělo nedokáže uložit, jak ho játra rozkládají přes acetaldehyd, látku reaktivnější než samotný alkohol, a proč to káva neurychlí. Proč se v játrech hromadí tuk, proč kocovina vrcholí, když už alkohol skoro zmizel, a proč je alkohol karcinogen skupiny 1, stejně jako zpracované maso a sluneční záření. A pak nejslavnější tvrzení ze všech, že sklenka červeného vína denně prospívá srdci, a jak ho studie s půl milionem lidí v Číně prověřila pomocí téhož genu, který způsobuje zrudnutí obličeje.
 
 Video přináší obecné informace, nejde o lékařskou radu.
 
@@ -502,7 +502,7 @@ KAPITOLY
 06:31 Alkohol a rakovina
 07:57 Zpátky k rudým obličejům
 08:24 Prospívá červené víno srdci?
-09:01 Přírodní experiment v Číně
+09:01 Přirozený experiment v Číně
 10:21 Je tedy jedno pivo nebezpečné?
 11:14 Co s ním vaše tělo dělá
 
@@ -524,9 +524,9 @@ Licence: creativecommons.org/licenses/by-sa/4.0
 ```
 A algunas personas les basta un solo vaso de cerveza para que se les ponga la cara roja. No es una alergia ni vergüenza: alrededor de una de cada doce personas en la Tierra porta una variante genética que lo causa. Y esa cara roja dice mucho sobre lo que el alcohol nos hace a todos los demás.
 
-Este vídeo sigue el recorrido de un vaso de cerveza por el cuerpo. Adónde llega el alcohol en cuestión de minutos, por qué tu cuerpo no puede almacenarlo, cómo el hígado lo descompone pasando por el acetaldehído, una sustancia más reactiva que el propio alcohol, y por qué el café no lo acelera. Por qué se acumula grasa en el hígado, por qué la resaca alcanza su punto máximo cuando el alcohol casi ha desaparecido y por qué el alcohol está clasificado como carcinógeno del Grupo 1, junto con la carne procesada y la radiación solar. Y después, la afirmación más famosa de todas, que una copa de vino tinto al día es buena para el corazón, y cómo un estudio con medio millón de personas en China la puso a prueba usando el mismo gen que causa las caras rojas.
+Este vídeo sigue el recorrido de un vaso de cerveza por el cuerpo. Adónde llega el alcohol en cuestión de minutos, por qué tu cuerpo no puede almacenarlo, cómo el hígado lo descompone pasando por el acetaldehído, una sustancia más reactiva que el propio alcohol, y por qué el café no lo acelera. Por qué se acumula grasa en el hígado, por qué la resaca alcanza su punto máximo cuando el alcohol casi ha desaparecido y por qué el alcohol está clasificado como carcinógeno del Grupo 1, junto con la carne procesada y la radiación solar. Y después, la afirmación más famosa de todas, la de que una copa de vino tinto al día es buena para el corazón, y cómo un estudio con medio millón de personas en China la puso a prueba usando el mismo gen que provoca el enrojecimiento de la cara.
 
-Este vídeo es información general, no consejo médico.
+Este vídeo ofrece información general, no consejo médico.
 
 Fuentes: Brooks et al., The Alcohol Flushing Response: An Unrecognized Risk Factor for Esophageal Cancer from Alcohol Consumption, PLoS Medicine (2009); Millwood et al., Conventional and genetic evidence on alcohol and vascular disease aetiology: a prospective study of 500 000 men and women in China, The Lancet (2019); IARC Monographs Volume 100E, Personal Habits and Indoor Combustions (2012); U.S. National Cancer Institute, Alcohol and Cancer Risk (2025); Shaper, Wannamethee & Walker, Alcohol and mortality in British men: explaining the U-shaped curve, The Lancet (1988); Pittler, Verster & Ernst, Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials, BMJ (2005); WHO Regional Office for Europe, No level of alcohol consumption is safe for our health (2023); U.S. National Institute on Alcohol Abuse and Alcoholism (NIAAA); NHS.
 
@@ -567,11 +567,11 @@ Vad gör din kropp egentligen med alkohol?
 ```
 
 ```
-För vissa människor räcker ett enda glas öl för att ansiktet ska bli knallrött. Det är varken allergi eller genans: ungefär var tolfte människa på jorden bär på en genvariant bakom det. Och det röda ansiktet säger mycket om vad alkohol gör med alla andra.
+För vissa människor räcker ett enda glas öl för att ansiktet ska bli knallrött. Det är varken allergi eller genans: ungefär var tolfte människa på jorden bär på en genvariant som ligger bakom det. Och det röda ansiktet säger mycket om vad alkohol gör med alla andra.
 
 Den här videon följer ett glas öl genom kroppen. Vart alkoholen når inom några minuter, varför din kropp inte kan lagra den, hur levern bryter ner den via acetaldehyd, ett ämne som är mer reaktivt än alkoholen själv, och varför kaffe inte snabbar på det. Varför fett samlas i levern, varför bakfyllan är som värst när alkoholen nästan är borta och varför alkohol klassas som cancerframkallande i grupp 1, tillsammans med processat kött och solstrålning. Sedan det mest kända påståendet av alla, att ett glas rödvin om dagen är bra för hjärtat, och hur en studie med en halv miljon människor i Kina prövade det med samma gen som ger de röda ansiktena.
 
-Videon är allmän information, inte medicinsk rådgivning.
+Videon ger allmän information, inte medicinsk rådgivning.
 
 Källor: Brooks et al., The Alcohol Flushing Response: An Unrecognized Risk Factor for Esophageal Cancer from Alcohol Consumption, PLoS Medicine (2009); Millwood et al., Conventional and genetic evidence on alcohol and vascular disease aetiology: a prospective study of 500 000 men and women in China, The Lancet (2019); IARC Monographs Volume 100E, Personal Habits and Indoor Combustions (2012); U.S. National Cancer Institute, Alcohol and Cancer Risk (2025); Shaper, Wannamethee & Walker, Alcohol and mortality in British men: explaining the U-shaped curve, The Lancet (1988); Pittler, Verster & Ernst, Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials, BMJ (2005); WHO Regional Office for Europe, No level of alcohol consumption is safe for our health (2023); U.S. National Institute on Alcohol Abuse and Alcoholism (NIAAA); NHS.
 

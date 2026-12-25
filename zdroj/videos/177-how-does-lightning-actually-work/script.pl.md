@@ -78,8 +78,8 @@ wypełnia się więc ładunkiem dodatnim,
 a warstwa w środku,
 kilka kilometrów nad ziemią,
 ujemnym.
-Balony wypuszczane w burze
-zmierzyły ten układ już wiele razy.
+Balony wysyłane w chmury burzowe
+wielokrotnie zmierzyły ten rozkład.
 
 <!-- S14 -->
 Dwa ogromne obszary o przeciwnym ładunku,
@@ -90,7 +90,7 @@ wciąż rośnie.
 <!-- S15 -->
 Ale tu jest problem.
 Powietrze to bardzo dobry izolator.
-Żeby przepchnąć przez nie iskrę,
+Żeby iskra mogła się przez nie przebić,
 potrzebujesz około 3 milionów woltów
 na każdy metr.
 
@@ -102,7 +102,7 @@ Kilka kilometrów nad ziemią mniej więcej połowa.
 <!-- S17 -->
 Naukowcy wysyłali balony
 i samoloty do chmur burzowych,
-żeby zmierzyć, jak jest naprawdę.
+żeby zmierzyć, jakie pola naprawdę tam są.
 Najsilniejsze pola, jakie znajdują,
 są kilka razy za słabe
 na zwykłą iskrę.
@@ -114,9 +114,9 @@ Raz za razem.
 
 <!-- S19 -->
 Jeszcze do tego wrócimy.
-Bo kiedy piorun już wystartuje,
+Bo kiedy wyładowanie już się zacznie,
 to, co dzieje się dalej,
-jest poznane w zdumiewających szczegółach.
+znamy zaskakująco szczegółowo.
 
 <!-- S20 -->
 Nie skacze do ziemi
@@ -132,17 +132,17 @@ na maleńki ułamek milisekundy,
 i znowu się wysuwa.
 
 <!-- S22 -->
-Każdy krok idzie tam,
+Z każdym krokiem lider rusza tam,
 gdzie powietrze przed nim
 ustąpi jako pierwsze.
 Nikt nie wybiera drogi.
-Ona sama się odnajduje, krok po kroku.
+Droga powstaje krok po kroku.
 
 <!-- S23 -->
 Dlatego piorun biegnie zygzakiem.
 I dlatego się rozgałęzia.
 Kilka kroków może się udać naraz
-i każdy biegnie dalej.
+i od każdego wyładowanie biegnie dalej.
 
 <!-- S24 -->
 Z chmury kilka kilometrów nad ziemią
@@ -155,7 +155,7 @@ ziemia zaczyna odpowiadać.
 
 <!-- S26 -->
 Pole przy ziemi staje się tak silne,
-że na jego spotkanie wyrastają w górę iskry.
+że na spotkanie lidera wyrastają w górę iskry.
 Z drzew, dachów i masztów.
 Czasem z ludzi.
 
@@ -175,7 +175,7 @@ obwód się zamyka.
 <!-- S29 -->
 Ogromny prąd, zwykle
 około 30 000 amperów,
-przepływa przez kanał.
+gwałtownie przepływa przez kanał.
 To jest wyładowanie zwrotne.
 
 <!-- S30 -->
@@ -211,7 +211,7 @@ nagrzewa się tak szybko,
 <!-- S35 -->
 Jego ciśnienie skacze
 do wielokrotności normalnego.
-A potem gwałtownie rozpręża się na zewnątrz.
+A potem powietrze gwałtownie się rozpręża.
 
 <!-- S36 -->
 Ten wybuch to grzmot.
@@ -228,7 +228,7 @@ Dźwięk z dalekiego końca dociera kilka sekund później.
 <!-- S39 -->
 A ponieważ kanał się wije i skręca,
 dźwięk dociera nierównymi seriami,
-które nakładają się na siebie
+które zlewają się
 w długi, przetaczający się huk.
 
 <!-- S40 -->
@@ -313,7 +313,7 @@ niż zwykłej iskrze.
 Brzmiało to jak zgrabna teoria.
 Potem, w 1994 roku,
 naukowcy pracujący z satelitą NASA,
-zbudowanym do wypatrywania błysków promieniowania gamma
+zbudowanym do wykrywania błysków promieniowania gamma
 z głębi kosmosu,
 zgłosili coś dziwnego.
 
@@ -322,15 +322,15 @@ Niektóre z tych błysków
 przychodziły z dołu.
 Z burz na Ziemi.
 Burze wytwarzały promieniowanie gamma
-z elektronów ucieczkowych.
+za sprawą elektronów ucieczkowych.
 
 <!-- S54 -->
-Nikt jednak nie rozstrzygnął,
-czy to właśnie to uruchamia piorun,
+Nikt jednak nie ustalił z pewnością,
+czy to właśnie to wywołuje piorun,
 czy tylko coś, co piorun robi.
 
 <!-- S54b -->
-W 2025 roku jeden zespół zaproponował,
+W 2025 roku jeden zespół wysunął hipotezę,
 że promieniowanie rentgenowskie z elektronów ucieczkowych
 mogłoby wywołać pierwsze wyładowanie.
 Inni wskazują na streamery,
@@ -338,7 +338,7 @@ słabe iskry wyrastające z lodu.
 
 <!-- S55 -->
 45 razy na sekundę
-coś uruchamia piorun na niebie.
+coś wywołuje piorun na niebie.
 I wciąż nie potrafimy z pewnością powiedzieć co.
 
 <!-- S56 -->
@@ -348,7 +348,7 @@ najdziwniejsza rzecz, jaką robi piorun.
 <!-- S57 -->
 W 1963 roku radioastronom
 Roger Jennison
-leciał nocnym lotem
+leciał nocnym samolotem
 z Nowego Jorku do Waszyngtonu,
 przez burzę.
 
@@ -389,19 +389,19 @@ wyłoniła się kula światła.
 przesuwając się nad ziemią.
 
 <!-- S63 -->
-Jej światło zawierało
-krzem, żelazo i wapń.
+W jej świetle były ślady
+krzemu, żelaza i wapnia.
 Pierwiastki, z których składa się gleba.
 
 <!-- S64 -->
 To pasuje do wcześniejszego pomysłu.
 Piorun odparowuje glebę,
 a gorące opary tworzą cząstki,
-które powoli spalają się w powietrzu
-jako świecąca kula.
+które powoli spalają się w powietrzu,
+tworząc świecącą kulę.
 
 <!-- S65 -->
-Ale nie pasuje do Jennisona.
+Ale nie pasuje do przypadku Jennisona.
 W przejściu tamtego samolotu
 nie było żadnej gleby.
 

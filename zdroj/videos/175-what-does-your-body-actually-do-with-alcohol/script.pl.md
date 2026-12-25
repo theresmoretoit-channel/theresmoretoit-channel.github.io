@@ -4,9 +4,9 @@ wystarczy jedna szklanka piwa,
 żeby zaczerwieniła im się twarz.
 
 <!-- S02 -->
-Nie trochę na różowo.
-Na czerwono, w ciągu paru minut,
-często z kołataniem serca
+Nie lekko zaróżowiona.
+Jaskrawoczerwona, w ciągu paru minut,
+często z przyspieszonym biciem serca
 i falą mdłości.
 
 <!-- S03 -->
@@ -43,12 +43,12 @@ którym czerwienieje twarz,
 mówią nam tyle o wszystkich pozostałych?
 
 <!-- S09 -->
-Prześledźmy jedną szklankę piwa.
+Prześledźmy drogę jednej szklanki piwa.
 
 <!-- S10 -->
 Zawiera około 18 gramów
 czystego alkoholu, etanolu.
-Małą, prostą cząsteczkę,
+To mała, prosta cząsteczka,
 która miesza się z wodą
 i przenika przez tłuszczowe błony.
 
@@ -56,12 +56,12 @@ i przenika przez tłuszczowe błony.
 Dlatego porusza się tak łatwo.
 Około jednej piątej wchłania się
 w żołądku,
-resztę w jelicie cienkim.
+reszta w jelicie cienkim.
 
 <!-- S12 -->
 Stamtąd trafia do krwi
-i rozchodzi się w wodzie
-niemal każdej tkanki ciała.
+i rozchodzi się w wodzie zawartej
+niemal we wszystkich tkankach ciała.
 Mięśnie, narządy, mózg.
 
 <!-- S13 -->
@@ -70,17 +70,17 @@ Dociera nawet do nienarodzonego dziecka.
 
 <!-- S14 -->
 W mózgu alkohol nasila działanie GABA,
-główny sygnał, który każe neuronom
+głównego sygnału, który każe neuronom
 się uspokoić,
-i tłumi glutaminian,
-sygnał, który każe im wysyłać impulsy.
+i osłabia działanie glutaminianu,
+sygnału, który każe im wysyłać impulsy.
 
 <!-- S15 -->
 Więc to uczucie rozluźnienia
 to nie mózg, który działa lepiej.
 To mózg, który zwalnia.
 Najpierw osąd,
-potem czas reakcji, potem równowaga.
+potem refleks, potem równowaga.
 
 <!-- S16 -->
 Ponad 90 % alkoholu
@@ -107,7 +107,7 @@ Odrywa od etanolu dwa atomy wodoru
 i zostaje aldehyd octowy.
 
 <!-- S20 -->
-To ta substancja od czerwonych twarzy.
+To ta substancja, przez którą czerwienieją twarze.
 I jest znacznie bardziej reaktywna
 i szkodliwa dla komórek
 niż sam etanol.
@@ -151,14 +151,14 @@ działa dużo wolniej.
 
 <!-- S27 -->
 Z jedną wadliwą kopią
-działa tylko z ułamkiem normalnej szybkości.
+osiąga tylko ułamek normalnej szybkości.
 Z dwiema prawie wcale.
 Aldehyd octowy się gromadzi
 i twarz robi się czerwona.
 
 <!-- S28 -->
-I jest jeszcze jedna rzecz
-w tej drodze.
+I jeszcze jedno,
+jeśli chodzi o tę drogę.
 Nie da się jej przyspieszyć.
 
 <!-- S29 -->
@@ -190,7 +190,7 @@ kiedy spada wam cukier we krwi.
 
 <!-- S33 -->
 Picie zalewa wątrobę NADH
-i te inne zadania zwalniają.
+i te inne zadania idą wolniej.
 Spalanie tłuszczu zwalnia,
 a tłuszcz zaczyna się gromadzić.
 
@@ -248,10 +248,10 @@ Alkoholu już nie ma,
 i właśnie wtedy boli najbardziej.
 
 <!-- S43 -->
-A kiedy badacze mierzyli
+A kiedy naukowcy badali
 ludzi na kacu,
 wskaźniki odwodnienia
-nie odzwierciedlały wiarygodnie, jak źle się czuli.
+nie pozwalały wiarygodnie ocenić, jak źle się czuli.
 Odwodnienie ma swój udział.
 Tylko nie jest najważniejsze.
 
@@ -261,19 +261,19 @@ Szczerze mówiąc, nikt nie wie dokładnie.
 Ale składa się na to kilka czynników.
 
 <!-- S45 -->
-Jedna to układ odpornościowy.
+Jednym z nich jest układ odpornościowy.
 Po ostrym piciu
-sygnały napędzające stan zapalny
-rosną we krwi,
-te same, przez które czujecie się chorzy,
+rośnie we krwi poziom sygnałów
+napędzających stan zapalny,
+tego samego rodzaju co te, przez które źle się czujecie,
 kiedy macie gorączkę.
 
 <!-- S46 -->
-Druga to sen.
+Drugim jest sen.
 Większa dawka może sprawić,
 że zaśniecie szybciej.
-Ale rozbija drugą połowę
-nocy.
+Ale w drugiej połowie nocy
+sen jest przerywany.
 Budzicie się wcześnie
 i budzicie się zmęczeni.
 
@@ -281,13 +281,13 @@ i budzicie się zmęczeni.
 A jeśli chodzi o sposoby na kaca,
 przeglądy badań
 nie znalazły żadnego środka
-z przekonującymi dowodami.
+o przekonująco udowodnionym działaniu.
 Jedynym pewnym sposobem jest czas.
 
 <!-- S48 -->
 Teraz wróćmy do tej cząsteczki
 w środku
-i do części, której większość ludzi nigdy nie łączy
+i do tego, czego większość ludzi nigdy nie łączy
 z kieliszkiem wina.
 
 <!-- S49 -->
@@ -297,7 +297,7 @@ zalicza napoje alkoholowe do Grupy 1.
 Rakotwórcze dla ludzi.
 
 <!-- S50 -->
-To ta sama grupa co palenie tytoniu.
+Do tej samej grupy należy palenie tytoniu.
 Co brzmi alarmująco,
 dopóki nie zobaczycie, co jeszcze w niej jest.
 Przetworzone mięso. Promieniowanie słoneczne.
@@ -317,7 +317,7 @@ wątroby, jelita grubego
 i u kobiet piersi.
 
 <!-- S53 -->
-Aldehyd octowy to duża część wyjaśnienia.
+W dużej mierze odpowiada za to aldehyd octowy.
 Uszkadza DNA,
 a uszkodzenia, których nie naprawiono,
 mogą zamienić się w mutacje.
@@ -389,7 +389,7 @@ albo mieli problemy z alkoholem.
 
 <!-- S65 -->
 Wrzućcie ich do grupy niepijących,
-a umiarkowani pijący wyglądają zdrowo
+a ci, którzy piją umiarkowanie, wyglądają zdrowo
 w porównaniu z nimi.
 Badacze nazywają ich „sick quitters”: rzucili picie z powodu choroby.
 
@@ -399,9 +399,9 @@ co robi sam alkohol,
 bez takiego zniekształcenia?
 
 <!-- S67 -->
-Nie da się losowo przydzielić
-pół miliona ludzi
-do picia przez 20 lat.
+Nie da się losowo wyznaczyć
+pół miliona ludzi,
+którzy mają pić przez 20 lat.
 
 <!-- S68 -->
 Ale natura zrobiła już coś podobnego.
@@ -437,29 +437,29 @@ powinni mieć więcej udarów.
 <!-- S73 -->
 Nie mieli.
 Ryzyko udaru rosło równomiernie
-wraz z ilością, którą według genów
-ludzie wypiją.
+wraz z ilością alkoholu,
+jaką ludziom przewidywały geny.
 Ochronnego spadku ryzyka
 po prostu nie było.
 
 <!-- S74 -->
 W przypadku zawałów
-wynik nie był jednoznaczny w żadną stronę.
+wynik nie był jednoznaczny.
 Ale przy udarze zdrowy kieliszek
 nie przeszedł testu.
 
 <!-- S75 -->
-Czerwone twarze,
+Zaczerwienienie twarzy,
 które potrafi wywołać jedno piwo,
-pomogły rozstrzygnąć pytanie,
-na które zwykłe badania nie umiały dobrze odpowiedzieć.
+pomogło odpowiedzieć na pytanie,
+z którym zwykłe badania sobie nie radziły.
 
 <!-- S76 -->
 Czy to znaczy,
 że jedno piwo jest niebezpieczne?
 
 <!-- S77 -->
-Nie, nie w żadnym dramatycznym sensie.
+Nie, nie jakoś dramatycznie.
 Ryzyko rośnie z dawką.
 Przy jednym drinku od czasu do czasu
 dodatkowe ryzyko jest małe.
@@ -468,13 +468,13 @@ Ale nie jest zerowe.
 <!-- S78 -->
 Ujmijmy to w liczbach.
 Według danych australijskich,
-przeliczonych na amerykańskie porcje,
+przeliczonych na amerykańskie porcje standardowe,
 około 17 na 100 kobiet,
-które piją mniej niż 1 drinka tygodniowo,
+które piją mniej niż 1 porcję standardową tygodniowo,
 zachoruje na nowotwór związany z alkoholem.
 
 <!-- S79 -->
-Przy 1 drinku dziennie
+Przy 1 porcji standardowej dziennie
 szacunek wynosi około 19.
 To średnia dla populacji,
 a nie prognoza dla konkretnej kobiety.
@@ -485,7 +485,7 @@ A w przypadku raka
 nie okazał się wolny od ryzyka.
 
 <!-- S81 -->
-To właśnie mają na myśli instytucje zdrowia,
+To właśnie mają na myśli instytucje ochrony zdrowia,
 kiedy mówią, że nie ma bezpiecznej ilości.
 Nie że kieliszek wina wam zaszkodzi,
 tylko że nikt nie może obiecać, że nie zaszkodzi.
@@ -496,7 +496,7 @@ niemal do każdej części ciała
 i spowalnia narząd, którym myślicie.
 
 <!-- S83 -->
-A po drodze, rozkładając go,
+A podczas jego rozkładu
 wasz organizm wytwarza coś
 bardziej szkodliwego niż to, co wypiliście.
 

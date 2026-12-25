@@ -32,12 +32,12 @@ A let pokračuje dál.
 <!-- S07 -->
 Když se nad tím zamyslíš, je to zvláštní.
 Silný blesk může nést
-200 000 ampér.
+200 000 ampérů.
 
 <!-- S08 -->
 A letadlo, kterým prochází,
-veze tuny paliva,
-velkou část z nich v křídlech.
+nese tuny paliva,
+velkou část přímo v křídlech.
 
 <!-- S09 -->
 Tak proč se nic nestane?
@@ -74,24 +74,24 @@ Blesk potřebuje místo, kde začít.
 Dlouhý tenký vodič
 je přesně takové místo.
 Na jeho koncích
-se elektrické pole zhušťuje,
+se elektrické pole koncentruje,
 až je dost silné na to,
 aby vzduch roztrhlo.
 
 <!-- S15 -->
 Letadlo je taky dlouhý tenký vodič.
-Nos, konce křídel, ocas.
+Příď, konce křídel, ocas.
 Jen nemá ten drát.
 
 <!-- S16 -->
 Když s ním vletíš do správné části mraku,
-začnou mu z obou konců
-zároveň růst jiskry.
+začnou se z obou konců
+zároveň šířit jiskry.
 Natahují se opačnými směry,
 k oblastem s opačným nábojem.
 
 <!-- S17 -->
-Když se spojí,
+Když se kanál propojí,
 letadlo není terč.
 Je kusem blesku,
 někde uprostřed.
@@ -121,32 +121,32 @@ v okolí přitom žádné blesky nebyly.
 
 <!-- S22 -->
 36 sekund po startu
-si raketa a její vlečka spalin
-spustily vlastní blesk.
+vyvolaly raketa a její vlečka spalin
+samy blesk.
 Druhý následoval
 o 16 sekund později.
 
 <!-- S22b -->
-Přístroje lodi se zbláznily.
+Přístroje lodi začaly ukazovat nesmysly.
 Jeden z řídících na zemi
-si vzpomněl na nenápadný přepínač.
+si vzpomněl na málo známý přepínač.
 Posádka ho přepnula,
-údaje se vrátily
+přístroje zas ukazovaly správně
 a Apollo 12 letělo dál k Měsíci.
 
 <!-- S23 -->
 Zpátky k letadlu.
-Blesk se spojil.
+Kanál blesku je propojený.
 Co dělá proud?
 
 <!-- S24 -->
-Obvykle vstoupí na ostré hraně,
-třeba na nose nebo na konci křídla,
-a odejde jinou,
-často ocasem.
+Obvykle vstoupí do letadla na ostré hraně,
+třeba na přídi nebo na konci křídla,
+a vystoupí na jiné,
+často na ocasu.
 
 <!-- S25 -->
-Mezi tím teče
+Mezi těmito místy teče
 samotným letadlem,
 po plášti
 a konstrukcí pod ním.
@@ -163,46 +163,46 @@ aby mezi nimi mohl proud přejít.
 <!-- S25c -->
 Špatný spoj
 může proud donutit,
-aby mezeru přeskočil obloukem.
-A právě tam to pálí,
-dělá důlky nebo jiskří.
+aby přes mezeru přeskočil v oblouku.
+A právě tam vznikají ohořelá místa,
+důlky nebo jiskry.
 
 <!-- S26 -->
-Záblesk blesku může trvat
+Bleskový výboj může trvat
 půl sekundy i déle.
 Za tu dobu letadlo popoletí
 o desítky metrů,
 ale kanál zůstane na místě.
 
 <!-- S27 -->
-Takže bod, kde se blesk dotýká,
+Takže místo, kde se blesk dotýká letadla,
 přeskakuje po plášti dozadu
-a nechává za sebou řadu drobných spálenin,
+a nechává za sebou řadu drobných ohořelých stop,
 jako stehy.
 
 <!-- S28 -->
 Hliník ten proud vede snadno
-a plášť s rámem jsou spojené
+a plášť a kostra jsou spojené
 do jedné vodivé konstrukce.
 Ta chrání lidi uvnitř.
 
 <!-- S28b -->
 Elektronika potřebuje víc pomoci.
-Elektromagnetická pole zásahu
+Elektromagnetická pole, která úder vytvoří,
 se pořád můžou dostat ke kabeláži
 a indukovat v ní napěťové špičky,
 takže se kritické systémy navrhují
 a zkoušejí tak, aby je vydržely.
 
 <!-- S28c -->
-Ochrana je proto ve vrstvách.
+Ochrana má proto několik vrstev.
 Kritické systémy jsou zdvojené
 a jejich kopie jsou od sebe oddělené.
 Kabely jsou stíněné
 a vedené podle přísných pravidel.
 Zařízení mají přepěťovou ochranu
 a software je navržený tak,
-aby poškozená data poznal a zvládl.
+aby poškozená data rozpoznal a poradil si s nimi.
 
 <!-- S29 -->
 Ze stejného důvodu
@@ -219,15 +219,15 @@ gumy.
 Inženýři to nenechávají náhodě.
 Rozdělí letadlo do zón.
 Kam blesk nejspíš udeří nejdřív.
-Kam ho let posune.
+Kudy ho let potáhne po plášti.
 A kudy jen projde.
 
 <!-- S32 -->
-Každá zóna je postavená
-na proud, se kterým musí počítat.
+Každá zóna je navržená
+na proud, který v ní lze čekat.
 Nejpřísnější standardní zkouška
 používá proud až
-200 000 ampér.
+200 000 ampérů.
 
 <!-- S33 -->
 Po přistání
@@ -240,8 +240,8 @@ tam, kudy blesk odešel.
 
 <!-- S34 -->
 Bouřkám se piloti stejně vyhýbají.
-Ne hlavně kvůli bleskům,
-ale kvůli prudké turbulenci
+Ani ne tak kvůli bleskům,
+jako spíš kvůli prudké turbulenci
 a kroupám.
 
 <!-- S35 -->
@@ -276,7 +276,7 @@ Vyšetřovatelé nikdy nezjistili,
 kde přesně jiskra vznikla.
 
 <!-- S41 -->
-Odpověď proto musela být
+Řešení proto muselo být
 všude najednou.
 
 <!-- S41b -->
@@ -296,7 +296,7 @@ To znamená uzavřít
 tři různé cesty k palivu.
 
 <!-- S42 -->
-První vede rovnou stěnou.
+První vede přímo skrz stěnu.
 Kde se blesk zachytí,
 může roztavit kov
 a dokonce propálit díru.
@@ -321,7 +321,7 @@ nevytvořily uvnitř oblouk.
 
 <!-- S43 -->
 Třetí cestou je odvětrání.
-Jeho vyústění jsou umístěná
+Jeho vývody jsou umístěné
 mimo místa, kam blesk nejspíš udeří.
 Kde je to potřeba, protiplamenné pojistky
 pomáhají zastavit oheň,
@@ -329,25 +329,25 @@ aby se nedostal do nádrží.
 
 <!-- S44 -->
 V roce 1996
-vybuchl u New Yorku let TWA 800.
+vybuchlo u pobřeží New Yorku letadlo TWA 800.
 Tentokrát to nebyl blesk,
 ale tentýž nepřítel:
 výpary v palivové nádrži.
 
 <!-- S45 -->
-Nehoda vedla k novým pravidlům,
-po etapách.
-Nejdřív k pravidlům, která měla odstranit
+Po nehodě přišla nová pravidla,
+postupně.
+Nejdřív pravidla, která měla odstranit
 zdroje vznícení uvnitř nádrží.
-Později k pravidlům, která měla omezit, jak často
+Později pravidla, která měla omezit, jak často
 se výpary v nádrži
 vůbec můžou stát hořlavými.
 
 <!-- S46 -->
 Některá dopravní letadla na to používají dusík.
 Prostor nad palivem plní
-vzduchem obohaceným o dusík,
-který má málo kyslíku.
+vzduchem obohaceným o dusík
+a chudým na kyslík.
 Díky tomu se výpary
 zapalují mnohem hůř.
 
@@ -361,11 +361,11 @@ používat kompozity
 na velkou část konstrukce.
 
 <!-- S49 -->
-Zhruba polovinu Boeingu 787
-podle hmotnosti
+Zhruba polovinu hmotnosti
+Boeingu 787
 tvoří uhlíkový kompozit.
 Airbus A350 je na tom podobně.
-Je lehký, pevný
+Kompozit je lehký, pevný
 a nekoroduje.
 
 <!-- S50 -->
@@ -394,11 +394,11 @@ kterou hliník dával zadarmo,
 tedy bylo potřeba vestavět znovu.
 
 <!-- S53 -->
-V kompozitních křídlech 787
+Po ploše kompozitních křídel 787
 jemná kovová síťka
 pomáhá rozvádět proud.
-Jiné kompozitní části
-používají vodivé kovové fólie a pásky.
+Na jiných kompozitních částech
+jsou vodivé kovové fólie a pásky.
 
 <!-- S54 -->
 Kritické spojovací prvky v nádržích
@@ -421,14 +421,14 @@ samo letadlo.
 Inženýři se proto neptají jen,
 jestli do letadla blesk udeří.
 Ptají se, kde se ho dotkne,
-kam ho let posune,
+kudy ho let potáhne,
 kudy odejde
-a kam se nikdy nesmí dostat.
+a k čemu se nikdy nesmí dostat.
 
 <!-- S58 -->
 Jde po cestě,
 o které už před lety
-rozhodli lidé, kteří ji nikdy neuvidí.
+rozhodli lidé, kteří ho nikdy neuvidí.
 
 <!-- S59 -->
 Záblesk, který vidíš ze sedadla,

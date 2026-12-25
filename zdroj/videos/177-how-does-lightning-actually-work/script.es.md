@@ -18,14 +18,14 @@ en millonésimas de segundo.
 <!-- S04 -->
 Y, sin embargo, los campos eléctricos
 dentro de una tormenta
-parecen demasiado débiles
-para encender una simple chispa.
+parecen muchísimo más débiles de lo necesario
+para que salte una simple chispa.
 
 <!-- S05 -->
 Entonces, ¿cómo funciona realmente un rayo?
 ¿De dónde saca una nube su carga?
 ¿Por qué un rayo zigzaguea?
-¿Y cómo empieza siquiera?
+¿Y cómo llega siquiera a empezar?
 
 <!-- S06 -->
 Sigamos un rayo
@@ -40,7 +40,7 @@ el aire de su interior puede subir
 a más de 100 kilómetros por hora.
 
 <!-- S08 -->
-Casi toda esa torre
+La mayor parte de esa torre
 está muy por debajo del punto de congelación.
 Pero no toda su agua se ha congelado.
 Gotitas diminutas siguen líquidas
@@ -54,7 +54,7 @@ y el granizo se vuelve más pesado.
 
 <!-- S10 -->
 Mientras tanto, diminutos cristales de hielo
-suben arrastrados junto a él.
+suben arrastrados y lo dejan atrás.
 El granizo y los cristales chocan,
 una y otra vez,
 por toda la nube.
@@ -79,7 +79,7 @@ y una capa en el medio,
 a unos pocos kilómetros de altura,
 de carga negativa.
 Los globos enviados a las tormentas
-han medido el resultado muchas veces.
+han medido esa distribución muchas veces.
 
 <!-- S14 -->
 Dos enormes regiones de carga opuesta,
@@ -90,7 +90,7 @@ no deja de crecer.
 <!-- S15 -->
 Pero aquí está el problema.
 El aire es un muy buen aislante.
-Para hacer pasar una chispa a través de él,
+Para que una chispa lo atraviese,
 necesitas unos 3 millones de voltios
 por cada metro.
 
@@ -102,10 +102,10 @@ A unos pocos kilómetros, más o menos la mitad.
 <!-- S17 -->
 Los científicos han metido globos
 y aviones en nubes de tormenta
-para medir lo que pasa de verdad.
+para medir los campos reales.
 Los campos más intensos que encuentran
-son varias veces demasiado débiles
-para una chispa normal.
+son varias veces más débiles
+de lo que exige una chispa normal.
 A menudo, unas diez veces.
 
 <!-- S18 -->
@@ -121,7 +121,7 @@ se conoce con un detalle asombroso.
 <!-- S20 -->
 No salta hasta el suelo
 de una sola vez.
-Va tanteando su camino hacia abajo, a pasos.
+Va bajando a tientas, paso a paso.
 
 <!-- S21 -->
 Un tenue canal de aire brillante,
@@ -132,7 +132,7 @@ durante una minúscula fracción de milisegundo
 y vuelve a avanzar.
 
 <!-- S22 -->
-Cada paso va hacia donde
+En cada paso avanza hacia donde
 el aire que tiene delante
 cede primero.
 Nadie elige el camino.
@@ -141,8 +141,8 @@ El camino se descubre paso a paso.
 <!-- S23 -->
 Por eso el rayo zigzaguea.
 Y por eso se ramifica.
-Varios pasos pueden avanzar a la vez,
-y cada uno sigue adelante.
+Varios pasos pueden prosperar a la vez,
+y cada uno sigue su camino.
 
 <!-- S24 -->
 Desde una nube a unos pocos kilómetros de altura,
@@ -155,7 +155,7 @@ el suelo empieza a responder.
 
 <!-- S26 -->
 El campo cerca del suelo se vuelve tan intenso
-que suben chispas a su encuentro.
+que suben chispas al encuentro del líder.
 Desde árboles, tejados y mástiles.
 A veces, desde personas.
 
@@ -186,12 +186,12 @@ a un tercio de la velocidad de la luz, más o menos.
 <!-- S31 -->
 La parte más brillante del destello
 se mueve hacia arriba, no hacia abajo.
-Solo que es demasiado rápida
-para que tus ojos lo noten.
+Solo que es muchísimo más rápida
+de lo que tus ojos pueden captar.
 
 <!-- S32 -->
 Luego, muchas veces, vuelve a pasar.
-A menudo, carga nueva fluye
+A menudo fluye carga nueva
 hacia el mismo canal,
 y llega otra descarga.
 De tres a cinco, de media,
@@ -210,8 +210,8 @@ que no tiene tiempo de apartarse.
 
 <!-- S35 -->
 Su presión se dispara
-a muchas veces la normal.
-Y entonces estalla hacia fuera.
+hasta muchas veces la normal.
+Y entonces el aire se expande de golpe.
 
 <!-- S36 -->
 Esa explosión es el trueno.
@@ -222,8 +222,8 @@ en lugar de dar un simple estallido?
 
 <!-- S38 -->
 Porque el canal mide kilómetros.
-La parte más cercana te llega primero.
-El extremo lejano llega segundos después.
+Primero te llega el sonido de la parte más cercana.
+El del extremo lejano, segundos después.
 
 <!-- S39 -->
 Y como el canal se retuerce y se dobla,
@@ -254,8 +254,8 @@ por encima de tu cabeza.
 <!-- S43 -->
 Pero todo eso llega
 después del primerísimo paso.
-El que el campo de la nube
-es demasiado débil para provocar.
+Aquel para el que el campo de la nube
+no tiene fuerza suficiente.
 
 <!-- S44 -->
 Durante décadas,
@@ -282,7 +282,7 @@ un cristal solo refuerza el campo
 en una distancia minúscula.
 Todavía se discute
 si eso basta
-para que crezca un rayo entero.
+para que surja todo un rayo.
 
 <!-- S48 -->
 La segunda idea empieza
@@ -313,7 +313,7 @@ que una chispa normal.
 Parecía una teoría muy elegante.
 Luego, en 1994,
 científicos que trabajaban con un satélite de la NASA,
-construido para vigilar destellos de rayos gamma
+construido para detectar destellos de rayos gamma
 del espacio profundo,
 informaron de algo extraño.
 
@@ -322,7 +322,7 @@ Algunos de esos destellos
 venían de abajo.
 De tormentas en la Tierra.
 Las tormentas producían rayos gamma
-a partir de electrones desbocados.
+mediante electrones desbocados.
 
 <!-- S54 -->
 Lo que nadie ha resuelto
@@ -365,7 +365,7 @@ Lo publicó en 1969
 en la revista Nature.
 Se llama rayo globular.
 La gente lo ha descrito durante siglos.
-Esferas luminosas que flotan o quedan suspendidas
+Esferas luminosas que se desplazan o quedan suspendidas
 y desaparecen al cabo de unos segundos.
 
 <!-- S60 -->
@@ -389,19 +389,19 @@ Brilló durante un segundo y medio, más o menos,
 desplazándose por el suelo.
 
 <!-- S63 -->
-Su luz contenía
+En su luz había rastros de
 silicio, hierro y calcio.
-Los elementos del suelo.
+Los elementos de la tierra.
 
 <!-- S64 -->
 Eso encaja con una idea anterior.
-El rayo vaporiza el suelo,
+El rayo vaporiza la tierra,
 y el vapor caliente forma partículas
-que arden lentamente en el aire,
-como una bola luminosa.
+que arden lentamente en el aire
+y forman una bola luminosa.
 
 <!-- S65 -->
-Pero no encaja con Jennison.
+Pero no encaja con el caso de Jennison.
 No había tierra
 en el pasillo de aquel avión.
 

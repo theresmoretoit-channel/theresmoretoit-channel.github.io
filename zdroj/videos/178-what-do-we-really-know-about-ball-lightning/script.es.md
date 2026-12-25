@@ -53,7 +53,7 @@ aparecieron justo después de un relámpago.
 <!-- S09 -->
 Los testigos describen
 finales distintos.
-Algunas bolas se apagan en silencio.
+Algunas bolas se van apagando en silencio.
 Otras desaparecen con un estallido seco.
 
 <!-- S10 -->
@@ -90,7 +90,7 @@ El caso más famoso
 tiene como protagonista a un científico.
 En 1753, en San Petersburgo,
 Georg Richmann medía
-la electricidad de una tormenta
+la electricidad en una tormenta
 con una barra de hierro.
 
 <!-- S15 -->
@@ -122,7 +122,7 @@ en su casa, cerca de allí, en ese mismo momento.
 Sobrevivió.
 
 <!-- S18 -->
-Leído con atención,
+Leyendo bien el relato,
 parece un accidente corriente
 causado por un rayo.
 Los casos más famosos
@@ -152,7 +152,7 @@ primero necesitas una idea
 de qué es.
 
 <!-- S23 -->
-En 2000, dos investigadores de Nueva Zelanda,
+En 2000, dos investigadores en Nueva Zelanda,
 John Abrahamson y James Dinniss,
 propusieron que, cuando un rayo cae en el suelo,
 puede vaporizar el silicio que contiene.
@@ -167,15 +167,15 @@ Esa idea se puede poner a prueba.
 En 2006, en la Universidad de Tel Aviv,
 unos ingenieros concentraron microondas
 sobre un trozo de silicio.
-Fundieron un punto diminuto,
-y de él se elevó
+Lo fundieron en un punto diminuto,
+y de ahí se elevó
 una bola de fuego luminosa.
 
 <!-- S26 -->
 Medía unos 3 centímetros de diámetro.
-Brillaba mientras
-las microondas estaban encendidas.
-En cuanto se apagaban, desaparecía
+Brilló mientras
+se emitían microondas.
+En cuanto se cortaron, desapareció
 en unas centésimas de segundo.
 
 <!-- S27 -->
@@ -183,7 +183,7 @@ Un año después, en Brasil,
 unos investigadores generaron un arco eléctrico
 sobre una fina oblea de silicio.
 Bolas luminosas, de hasta el tamaño
-de pelotas de ping-pong, salieron despedidas,
+de pelotas de ping-pong, salieron despedidas de ella,
 y algunas duraron hasta 8 segundos.
 
 <!-- S28 -->
@@ -219,26 +219,26 @@ Brilló durante un segundo y medio, más o menos.
 En ese tiempo, se desplazó
 unos 10 metros hacia un lado
 y subió un poco.
-Su color pasó del blanco
-a un brillo rojizo,
-y luego se apagó.
+Su brillo pasó del blanco
+a un tono rojizo,
+y luego se fue apagando.
 
 <!-- S33 -->
 No estaban buscando rayos globulares.
 Pero sus instrumentos
-registraron cada instante.
+lo registraron de principio a fin.
 Parece ser el primer espectro
 de un rayo globular jamás registrado.
 
 <!-- S34 -->
-Su luz contenía
-silicio, hierro y calcio.
+En su luz había rastros
+de silicio, hierro y calcio.
 Los elementos del suelo.
-Eso encaja con la idea del suelo.
+Eso encaja con la hipótesis del suelo.
 
 <!-- S35 -->
 Pero algunas bolas aparecen
-donde no hay suelo en absoluto.
+donde no hay tierra en absoluto.
 En 1963, un radioastrónomo vio una
 flotar por el pasillo de un avión de pasajeros,
 en pleno vuelo.
@@ -250,7 +250,7 @@ tras ventanas y puertas cerradas.
 
 <!-- S37 -->
 Estos testimonios son difíciles
-de encajar con polvo en combustión.
+de explicar con polvo en combustión.
 Puede que pase algo más.
 
 <!-- S38 -->
@@ -263,11 +263,11 @@ Donde las ondas se acumulan,
 el aire empieza a brillar.
 
 <!-- S39 -->
-Las ondas de radio atraviesan el vidrio,
+Las ondas de radio pueden atravesar el vidrio,
 así que la idea ofrece
 una posible explicación.
 Pero necesita una fuente potente de ondas
-que nadie ha encontrado de forma convincente
+que nadie ha detectado de forma convincente
 en una tormenta.
 
 <!-- S40 -->
@@ -286,15 +286,15 @@ no hubiera ninguna bola?
 Los investigadores pueden hacer que alguien vea luz
 sin nada delante de los ojos.
 Un campo magnético fuerte y variable
-aplicado cerca de la nuca
+generado junto a la parte trasera de la cabeza
 hace que el cerebro vea destellos y formas.
 Es una técnica habitual
 en la investigación del cerebro.
 
 <!-- S43 -->
 Y un rayo de larga duración,
-uno que parpadea
-siguiendo el mismo canal
+uno que destella
+una y otra vez por el mismo canal
 durante un segundo o más,
 genera un campo magnético
 que cambia de forma parecida.
@@ -320,7 +320,7 @@ los campos resultaron
 más de 10 veces más débiles.
 Para engañar al cerebro,
 habría que estar a pocos metros
-del rayo.
+del punto de impacto.
 
 <!-- S47 -->
 El propio ojo es más fácil de engañar.
@@ -357,6 +357,6 @@ Así que aquí va una pregunta para ti.
 ¿Qué explicación te parece
 más convincente?
 ¿El suelo que arde, las ondas de radio,
-una ilusión de la vista,
+una ilusión óptica,
 o algo que a nadie se le ha ocurrido todavía?
 Cuéntamelo en los comentarios.

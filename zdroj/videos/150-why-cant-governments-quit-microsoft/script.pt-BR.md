@@ -12,7 +12,7 @@ Por causa de uma assinatura em Washington.
 <!-- S03 -->
 Em fevereiro daquele ano, os Estados Unidos
 tinham imposto sanções contra ele.
-E o e-mail dele rodava na Microsoft,
+E o e-mail dele ficava hospedado na Microsoft,
 uma empresa americana.
 
 <!-- S04 -->
@@ -20,7 +20,7 @@ A Microsoft diz que nunca deixou
 de atender o próprio tribunal.
 Mas esteve em contato com o tribunal
 durante todo o processo
-que fez com que ele perdesse o acesso.
+que levou o procurador a perder o acesso.
 
 <!-- S05 -->
 A cadeia exata de decisões é contestada.
@@ -29,8 +29,8 @@ Uma sanção assinada em Washington
 chegou a uma caixa de entrada em Haia.
 
 <!-- S06 -->
-Agora amplie isso.
-A sua Receita, os seus hospitais, a sua polícia
+Agora imagine isso em grande escala.
+A Receita, os hospitais e a polícia do seu país
 dependem todos de software e serviços
 de um punhado de empresas estrangeiras.
 
@@ -38,7 +38,7 @@ de um punhado de empresas estrangeiras.
 O seu país continuaria funcionando
 se esse software dobrasse de preço da noite para o dia?
 Ou se o fabricante
-não pudesse mais vendê-lo para vocês?
+não tivesse mais permissão para vendê-lo ao seu país?
 
 <!-- S08 -->
 Os governos sabem de tudo isso.
@@ -105,7 +105,7 @@ E é exatamente por isso que os governos as escolheram.
 <!-- S19 -->
 Os funcionários já as conhecem.
 Os administradores sabem operá-las.
-Documentos e aplicativos contam com elas.
+Documentos e aplicativos são feitos para elas.
 
 <!-- S20 -->
 Quando você precisa de vinte mil computadores,
@@ -133,7 +133,7 @@ Macros de Excel que ninguém lembra de ter escrito.
 Substituir isso não é questão
 de instalar Linux e LibreOffice.
 Você migra documentos, reescreve aplicativos,
-refaz os logins, treina as pessoas de novo
+refaz o sistema de login, treina as pessoas de novo
 e testa tudo.
 
 <!-- S25 -->
@@ -194,7 +194,7 @@ muitas vezes podem superar as desvantagens.
 Então a pergunta não é
 como evitar toda dependência.
 Isso é impossível.
-É se você sabe quais tem
+É se você sabe de quais depende
 e se existe uma saída de verdade.
 
 <!-- S35 -->
@@ -205,7 +205,7 @@ em Haia.
 <!-- S36 -->
 Uma empresa de software não paira
 acima da lei.
-Ela responde ao país a que pertence,
+Ela está sujeita às leis do país a que pertence,
 incluindo as sanções e as regras de exportação dele.
 
 <!-- S37 -->
@@ -269,11 +269,11 @@ nunca seriam entregues às autoridades americanas
 sem o consentimento explícito da França?
 
 <!-- S47 -->
-Não, ele disse, não poderia.
+Ele disse que não, que não poderia.
 Mas acrescentou que isso nunca tinha acontecido.
 Nenhum pedido desse tipo, segundo ele,
 jamais tinha atingido uma empresa europeia
-ou um órgão público.
+ou um órgão público europeu.
 
 <!-- S48 -->
 As duas respostas podem ser verdadeiras ao mesmo tempo.
@@ -301,7 +301,7 @@ pela volta ao Windows.
 <!-- S52 -->
 Por que Munique voltou atrás
 ainda é motivo de debate.
-Mas migrar os desktops era só uma parte.
+Mas migrar os computadores para Linux era só uma parte.
 O desafio maior era tudo em volta:
 aplicativos antigos, suporte, usuários
 e compromisso político.
@@ -310,12 +310,12 @@ e compromisso político.
 Outros estão tentando agora.
 O estado alemão de Schleswig-Holstein
 migrou quase 80%
-das estações de trabalho fora da administração tributária
+das estações de trabalho fora das repartições fiscais
 para o LibreOffice.
 
 <!-- S53b -->
 Migrou quase 44 mil
-caixas de correio para e-mail de código aberto.
+caixas de e-mail para um sistema de código aberto.
 E diz que já economiza
 mais de 15 milhões de euros
 em licenças.
@@ -325,7 +325,7 @@ Na Chancelaria do Estado,
 mais de duzentas pessoas
 já trabalham com Linux.
 Cerca de vinte postos ainda estão esperando,
-presos a aplicativos especializados.
+porque dependem de aplicativos especializados.
 
 <!-- S54 -->
 E o Tribunal Penal Internacional,
@@ -362,8 +362,8 @@ mas a ideia é prática.
 <!-- S59 -->
 Nenhum país consegue fabricar todos os chips
 e escrever todos os programas sozinho.
-Mas pode saber onde
-estão as suas dependências críticas,
+Mas pode saber de que
+depende de forma crítica,
 manter o controle dos seus dados
 e exigir padrões abertos.
 
@@ -381,7 +381,7 @@ você ainda conseguiria acessar os seus próprios dados?
 
 <!-- S62 -->
 Conseguiria transferir os seus aplicativos?
-Outra pessoa conseguiria assumir?
+Outro fornecedor conseguiria assumir?
 E quanto tempo isso levaria?
 Uma semana. Um mês. Cinco anos.
 
@@ -415,7 +415,7 @@ os seus fornecedores de tecnologia.
 E poder escolher de novo.
 
 <!-- S68 -->
-Um governo pode alugar o seu software.
+Um governo pode alugar o software que usa.
 Não deveria alugar
 a sua capacidade de funcionar.
 

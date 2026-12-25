@@ -44,7 +44,7 @@ ei tullut näkyviin lainkaan.
 
 <!-- S09 -->
 Kysymys ei siis ole, voiko Windowsissa
-olla toinen työpöytä.
+olla toisenlainen työpöytä.
 Aina on voinut.
 Kysymys on, miksi lähes kukaan ei ole nähnyt sellaista.
 
@@ -56,13 +56,13 @@ kaikki se on yksi ohjelma, explorer.exe.
 
 <!-- S11 -->
 Kyllä, sama explorer.exe,
-jonka avaat Resurssienhallintana tiedostojen selaamista varten.
+jonka avaat, kun selaat tiedostojasi.
 Se tekee kahta työtä,
 ja useimmat huomaavat niistä vain toisen.
 
 <!-- S12 -->
 Sillä toisella työllä on nimi: kuori.
-Se on kerros, jota kosketat.
+Se on kerros, jota käytät suoraan.
 Sen alla ovat ydin, ajurit
 ja palvelut, jotka pitävät Windowsin käynnissä.
 
@@ -89,12 +89,12 @@ siihen yksinkertaista painiketta.
 
 <!-- S15 -->
 Tässä sekoittuu kolme käsitettä.
-Kuori on se, mistä käynnistät asioita:
+Kuori on se, mistä käynnistät ohjelmat:
 tehtäväpalkki, valikot, työpöytä.
 Ikkunamanageri hallitsee, miten ikkunat
 sijoittuvat, pinoutuvat ja saavat kohdistuksen.
 Työpöytäympäristö
-kokoaa koko käyttökokemuksen yhteen.
+kokoaa kaiken yhdeksi kokonaisuudeksi.
 
 <!-- S16 -->
 Linuxissa näitä osia voi yhdistellä
@@ -110,15 +110,15 @@ ja ostaa korvaajan Järjestelmänhallinnalle.
 
 <!-- S18 -->
 Norton Desktop for Windows
-antoi sinulle oman työpöydän,
-omat tiedostotyökalut ja oman käynnistimen,
-saman Windowsin päällä kuin ennenkin.
+toi mukanaan oman työpöytänsä,
+omat tiedostotyökalunsa ja oman käynnistimensä,
+ja alla toimi yhä sama Windows.
 
 <!-- S19 -->
-Jotkut tietokonevalmistajat vaihtoivat sen
+Jotkut valmistajat vaihtoivat Järjestelmänhallinnan
 jo ennen kuin asiakas edes käynnisti koneen.
-Packard Bellin Navigator tervehti ostajia
-talolla, jonka läpi saattoi kulkea huone kerrallaan.
+Packard Bellin Navigatorissa ostajia odotti
+talo, jonka läpi saattoi kulkea huone kerrallaan.
 
 <!-- S20 -->
 Sitten Windows 95 antoi tehtävän explorer.exelle,
@@ -134,11 +134,11 @@ Tunnetuin projekti oli LiteStep.
 <!-- S22 -->
 Se lainasi ulkoasunsa AfterStepiltä,
 Unix-ikkunamanagerilta, jonka esikuva oli NeXTSTEP.
-NeXTSTEPin kehitti Steve Jobsin Applen jälkeen perustama yhtiö.
+NeXTSTEPin kehitti yhtiö, jonka Steve Jobs perusti lähdettyään Applelta.
 
 <!-- S23 -->
 LiteStepissä ei ollut Käynnistä-valikkoa, ellet rakentanut sellaista.
-Kaikki oli moduuli:
+Kaikki oli moduuleja:
 telakka täällä, kello tuolla,
 valikko, joka aukesi minne tahansa napsautit hiiren oikealla.
 
@@ -161,7 +161,7 @@ piti idean hengissä Windows 2000:ssa ja XP:ssä.
 <!-- S27 -->
 Emerge Desktop pilkkoi kuoren erillisiin osiin:
 käynnistin, ilmoitusalue, tehtäväluettelo,
-jokainen pieni ohjelma, jonka saattoi pitää tai jättää pois.
+kukin niistä pieni ohjelma, jonka sai pitää tai jättää pois.
 
 <!-- S28 -->
 Miksi nähdä niin paljon vaivaa?
@@ -229,12 +229,12 @@ Seelen UI tekee sen toisin.
 Se ei korvaa explorer.exeä.
 Se piilottaa tehtäväpalkin ja tuo omat osansa:
 telakan, palkin, widgetit
-ja ikkunamanagerin, joka asettelee ikkunasi vierekkäin.
+ja ikkunamanagerin, joka laatoittaa ikkunasi.
 
 <!-- S39 -->
 Lopputulos voi näyttää aivan muulta kuin Windowsilta.
 Mutta pinnan alla explorer.exe on yhä käynnissä.
-Se on uudet kasvot, ei uusi kuori.
+Kyse on uusista kasvoista, ei uudesta kuoresta.
 
 <!-- S40 -->
 Entä Microsoft?
@@ -251,11 +251,11 @@ Itsepalvelukassa. Pankkiautomaatti.
 <!-- S42 -->
 Moni niistä on Windows-tietokone,
 jonka koko kuori on yksi sovellus.
-Ylläpitäjä nimeää ohjelman,
+Ylläpitäjä määrittää ohjelman,
 ja kirjautumisen jälkeen se ohjelma on koko työpöytä.
 
 <!-- S43 -->
-Mutta se on saatavilla vain
+Mutta Shell Launcher on saatavilla vain
 Enterprise-, Education-
 ja IoT Enterprise -versioissa.
 
@@ -272,7 +272,7 @@ Ei siksi, ettei siinä voisi olla toista.
 Vaan siksi, että työpöytä on tuote.
 
 <!-- S46 -->
-Linuxissa työpöytä on valinta.
+Linuxissa työpöydän saa valita.
 Jotkut jakelut pyytävät sinua valitsemaan sellaisen
 jo asennuksen aikana.
 KDE Plasma, GNOME, Xfce, Cinnamon...
@@ -287,7 +287,7 @@ yli miljardille koneelle.
 <!-- S48 -->
 Se on todellinen etu.
 Kun jokin hajoaa,
-ohjeartikkelin näyttökuva näyttää samalta kuin sinun näyttösi.
+ohjeartikkelin näyttökuva näyttää samanlaiselta kuin omasi.
 Hintana on, että useimmat eivät koskaan saa tietää,
 että valinnanvaraa oli.
 
@@ -311,5 +311,5 @@ Ja ohjelmiston voi vaihtaa.
 Joten tässä sinulle kysymys.
 Jos Windows antaisi sinun valita työpöydän
 asennuksen aikana, kuten jotkut Linux-jakelut,
-vaihtaisitko, vai pitäisitkö sen, jonka tunnet?
+vaihtaisitko vai pitäisitkö sen, jonka tunnet?
 Kerro kommenteissa.

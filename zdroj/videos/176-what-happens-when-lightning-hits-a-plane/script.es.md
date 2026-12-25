@@ -26,7 +26,7 @@ cuando a un avión le cae un rayo?
 Para la gente a bordo,
 normalmente muy poco.
 Un destello al otro lado de la ventanilla.
-Un golpe fuerte.
+Un estruendo.
 Y el vuelo sigue su camino.
 
 <!-- S07 -->
@@ -85,13 +85,13 @@ Solo que no tiene el cable.
 
 <!-- S16 -->
 Si un avión entra en la zona adecuada de una nube,
-empiezan a crecer chispas
+empiezan a brotar chispas
 desde los dos extremos a la vez.
-Se estiran en direcciones opuestas,
+Se extienden en direcciones opuestas,
 hacia zonas de carga opuesta.
 
 <!-- S17 -->
-Cuando se conectan,
+Cuando se completa la conexión,
 el avión no es el blanco.
 Es un trozo del rayo,
 en algún punto del medio.
@@ -116,27 +116,27 @@ en las inmediaciones.
 La prueba más famosa de esto
 ni siquiera es un avión.
 En noviembre de 1969,
-el Apolo 12 despegó hacia nubes grises y lluviosas,
+el Apolo 12 despegó y entró en nubes grises y lluviosas,
 sin rayos en la zona.
 
 <!-- S22 -->
 36 segundos después del despegue,
 el cohete y su columna de gases de escape
-provocaron un rayo propio.
+provocaron su propio rayo.
 Un segundo rayo llegó
 16 segundos más tarde.
 
 <!-- S22b -->
-Las lecturas de la nave se volvieron locas.
+Las lecturas de la nave dejaron de tener sentido.
 Un controlador en tierra
 se acordó de un interruptor poco conocido.
 La tripulación lo accionó,
-las lecturas volvieron
+las lecturas volvieron a la normalidad
 y el Apolo 12 siguió rumbo a la Luna.
 
 <!-- S23 -->
 Volvamos al avión.
-El rayo ya se ha conectado.
+El canal del rayo ya está completo.
 ¿Qué hace la corriente?
 
 <!-- S24 -->
@@ -164,8 +164,8 @@ para que la corriente pueda pasar de una a otra.
 Una mala conexión
 puede obligar a la corriente
 a saltar en forma de arco por un hueco.
-Y ahí es donde quema,
-deja picaduras o saca chispas.
+Y ahí es donde se producen quemaduras,
+picaduras o chispas.
 
 <!-- S26 -->
 Un rayo puede durar
@@ -219,7 +219,7 @@ de goma.
 Los ingenieros no dejan esto al azar.
 Dividen el avión en zonas.
 Dónde es probable que el rayo golpee primero.
-Por dónde se arrastrará a lo largo del avión.
+Por dónde lo arrastrará el avance del avión.
 Y por dónde solo pasará.
 
 <!-- S32 -->
@@ -235,7 +235,7 @@ un avión alcanzado se inspecciona
 antes de volver al servicio normal.
 Los mecánicos buscan picaduras,
 pintura chamuscada
-y, de vez en cuando, un pequeño agujero
+y algún que otro pequeño agujero
 por donde salió el rayo.
 
 <!-- S34 -->
@@ -249,7 +249,7 @@ Pero hay un lugar
 donde una chispa es especialmente peligrosa.
 
 <!-- S36 -->
-Los aviones comerciales llevan mucho combustible
+Los aviones comerciales llevan gran parte de su combustible
 en depósitos dentro de las alas.
 Y por encima del combustible
 hay una capa de vapor,
@@ -276,7 +276,7 @@ Los investigadores nunca averiguaron
 dónde se había formado exactamente la chispa.
 
 <!-- S41 -->
-Así que la respuesta tenía que estar
+Así que la solución tenía que estar
 en todas partes a la vez.
 
 <!-- S41b -->
@@ -365,7 +365,7 @@ Aproximadamente la mitad de un Boeing 787,
 en peso,
 es material compuesto de fibra de carbono.
 El Airbus A350 es parecido.
-Es ligero, resistente
+Este material es ligero, resistente
 y no se corroe.
 
 <!-- S50 -->
@@ -394,11 +394,11 @@ que el aluminio daba gratis
 hubo que volver a construirla.
 
 <!-- S53 -->
-En las alas de material compuesto del 787,
+Sobre las alas de material compuesto del 787,
 una fina malla metálica
 ayuda a repartir la corriente.
-Otras zonas de material compuesto
-usan láminas y tiras metálicas conductoras.
+En otras zonas de material compuesto
+se usan láminas y tiras metálicas conductoras.
 
 <!-- S54 -->
 Las fijaciones críticas de los depósitos
@@ -421,19 +421,19 @@ el que provoca el rayo.
 Así que los ingenieros no se preguntan solo
 si le caerá un rayo.
 Se preguntan dónde tocará el rayo,
-por dónde se arrastrará,
+por dónde lo irá arrastrando el avión,
 por dónde saldrá
 y adónde no debe llegar nunca.
 
 <!-- S58 -->
 Sigue un camino
-que se decidió hace años,
-por personas que nunca lo verán.
+que decidieron hace años
+personas que nunca verán el rayo.
 
 <!-- S59 -->
 El destello que ves desde tu asiento
 no significa que el avión haya tenido suerte.
-Es el avión haciendo
+Significa que el avión hace
 justo aquello para lo que se construyó.
 
 <!-- S60 -->

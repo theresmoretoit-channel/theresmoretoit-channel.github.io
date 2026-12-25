@@ -12,7 +12,7 @@ ve bir mide bulantısı dalgasıyla.
 <!-- S03 -->
 Bu bir alerji değil,
 utanma da değil.
-Ailelerde görülüyor.
+Ailelerde kuşaktan kuşağa geçiyor.
 Dünyada yaklaşık her on iki kişiden biri
 bunun arkasındaki gen varyantını taşıyor.
 
@@ -40,7 +40,7 @@ aslında ne yapıyor?
 <!-- S08 -->
 Ve yüzü kızaran insanlar
 neden bize
-herkes hakkında bu kadar çok şey söylüyor?
+diğer herkes hakkında bu kadar çok şey söylüyor?
 
 <!-- S09 -->
 Tek bir bardak birayı takip edelim.
@@ -48,7 +48,7 @@ Tek bir bardak birayı takip edelim.
 <!-- S10 -->
 İçinde yaklaşık 18 gram
 saf alkol, yani etanol var.
-Küçük, basit bir molekül;
+Bu küçük, basit molekül
 suyla karışıyor
 ve yağdan oluşan zarlardan kayıp geçiyor.
 
@@ -60,8 +60,8 @@ geri kalanı ince bağırsakta.
 
 <!-- S12 -->
 Oradan kana geçiyor
-ve vücudunuzdaki neredeyse her dokunun
-suyuna yayılıyor.
+ve vücudunuzdaki neredeyse tüm dokulardaki
+suya yayılıyor.
 Kaslar, organlar, beyin.
 
 <!-- S13 -->
@@ -69,18 +69,18 @@ Doğmamış bir bebeğe bile ulaşıyor.
 Plasenta onu durdurmuyor.
 
 <!-- S14 -->
-Beyinde alkol, GABA'yı güçlendiriyor;
-nöronlara sakinleşmelerini söyleyen
-ana sinyali,
-ve glutamatı bastırıyor,
-onlara uyarı iletmelerini söyleyen sinyali.
+Beyinde alkol, GABA'nın etkisini artırıyor.
+GABA, nöronlara sakinleşmelerini söyleyen
+ana sinyal.
+Glutamatın etkisini ise bastırıyor;
+bu da onlara ateşlenmelerini söyleyen sinyal.
 
 <!-- S15 -->
 Yani o rahatlama hissi,
 beynin daha iyi çalışması değil.
 Beynin yavaşlatılması.
 Önce muhakeme,
-sonra tepki süresi, sonra denge.
+sonra tepkiler, sonra denge.
 
 <!-- S16 -->
 Alkolün %90'ından fazlası
@@ -96,8 +96,8 @@ Alkolü depolamanın hiçbir yolu yok.
 <!-- S18 -->
 Bu yüzden karaciğer onu
 geldikçe işlemek zorunda.
-Ve bunu yaparken
-alkol, karaciğerin kendi kimyasını
+Ve karaciğer bunu yaparken
+alkol de onun kendi kimyasını
 değiştiriyor.
 
 <!-- S19 -->
@@ -107,7 +107,7 @@ Etanolden iki hidrojen atomu koparıyor,
 geriye asetaldehit kalıyor.
 
 <!-- S20 -->
-Kızaran yüzlerdeki madde bu.
+Yüzlerin kızarmasına yol açan madde bu.
 Ve etanolün kendisinden
 çok daha reaktif
 ve hücrelere çok daha zararlı.
@@ -122,9 +122,9 @@ ve hücrenin onarması gereken hasarlar bırakıyor.
 Bu yüzden vücut ondan hızla kurtulmaya çalışıyor.
 İkinci bir enzim,
 aldehit dehidrojenaz,
-onu asetata dönüştürüyor;
-asetik asidin yakın bir akrabasına,
-sirkeye kokusunu veren asidin.
+onu asetata dönüştürüyor.
+Asetat, sirkeye kokusunu veren
+asetik asidin yakın bir akrabası.
 
 <!-- S23 -->
 Asetat çok daha az zararlı.
@@ -150,9 +150,9 @@ ALDH2 adlı bir versiyonu
 çok daha yavaş çalışıyor.
 
 <!-- S27 -->
-Tek bir kusurlu kopyayla
-normal hızının ancak küçük bir kısmıyla çalışıyor.
-İki kopyayla neredeyse hiç çalışmıyor.
+Genin tek kopyası kusurluysa
+enzim normal hızının çok altında çalışıyor.
+İki kopya da kusurluysa neredeyse hiç çalışmıyor.
 Asetaldehit birikiyor
 ve yüz kızarıyor.
 
@@ -162,9 +162,9 @@ bir şey daha var.
 Hızlandırılamıyor.
 
 <!-- S29 -->
-Yaygın bir kaba kural,
+Yaygın bir pratik kurala göre bu hız
 saatte yaklaşık bir İngiliz alkol birimi,
-yani 8 gram alkoldür.
+yani 8 gram alkol.
 Ama gerçek hız
 kişiden kişiye değişiyor.
 
@@ -172,8 +172,8 @@ kişiden kişiye değişiyor.
 Kahve bunu hızlandırmaz.
 Soğuk duş da,
 büyük bir bardak su da.
-Kendinizi daha uyanık hissettirebilirler.
-Sizi daha az sarhoş yapmazlar.
+Daha uyanık hissetmenizi sağlayabilirler.
+Ama sarhoşluğunuzu azaltmazlar.
 
 <!-- S31 -->
 Bu enzimler her çalıştığında
@@ -195,7 +195,7 @@ Yağ yakımı yavaşlıyor
 ve yağ birikmeye başlıyor.
 
 <!-- S34 -->
-Bu yüzden günde 60 gramdan fazla,
+Bu yüzden günde 60 gramdan fazla alkol,
 yani yaklaşık üç buçuk bardak bira içen
 ve bunu en az 2 hafta sürdüren
 insanların 10'da 9'undan fazlasında
@@ -209,7 +209,7 @@ yağlı karaciğer
 birkaç hafta içinde toparlanabilir.
 
 <!-- S36 -->
-Ama yıllarca ağır içmek
+Ama yıllarca aşırı içki içmek
 iltihaplanmaya,
 ardından da yara dokusuna yol açabilir.
 Bu yara dokusu yaygınlaştığında
@@ -244,12 +244,12 @@ Ama zamanlama buna uymuyor.
 Akşamdan kalmalık,
 kandaki alkol sıfıra yaklaştığında
 zirveye çıkıyor.
-İçki çoktan gitmiş oluyor
-ve tam o zaman en çok acıtıyor.
+Alkol kandan çoktan çekilmiş oluyor
+ve en kötü hissettiğiniz an tam da bu.
 
 <!-- S43 -->
 Ve araştırmacılar
-akşamdan kalma insanları ölçtüğünde,
+akşamdan kalma kişilerde ölçüm yaptığında,
 susuzluk göstergeleri
 ne kadar kötü hissettikleriyle güvenilir biçimde örtüşmedi.
 Susuzluk işin bir parçası.
@@ -262,25 +262,25 @@ Ama birkaç şey işin içinde.
 
 <!-- S45 -->
 Biri bağışıklık sistemi.
-Ağır içmeden sonra
-iltihabı tetikleyen sinyaller
-kanda yükseliyor;
+Çok fazla içtikten sonra
+iltihabı tetikleyen sinyal maddelerinin
+kandaki düzeyi yükseliyor;
 ateşiniz olduğunda
-sizi hasta hissettiren türden sinyaller.
+sizi hasta hissettiren türden maddeler.
 
 <!-- S46 -->
 Bir diğeri uyku.
 Daha yüksek bir doz
-daha hızlı uyumanızı sağlayabilir.
-Ama gecenin ikinci yarısını
-paramparça ediyor.
+daha çabuk uykuya dalmanızı sağlayabilir.
+Ama gecenin ikinci yarısında
+uykunuz sık sık bölünüyor.
 Erken uyanıyorsunuz
 ve yorgun uyanıyorsunuz.
 
 <!-- S47 -->
 Tedaviye gelince,
 araştırmaları inceleyen derlemeler
-arkasında ikna edici kanıt olan
+etkisi ikna edici biçimde kanıtlanmış
 hiçbir çare bulamadı.
 Tek güvenilir çare zaman.
 
@@ -297,7 +297,7 @@ alkollü içkileri Grup 1'e koyuyor.
 İnsanlar için kanserojen.
 
 <!-- S50 -->
-Bu, tütün içiciliğiyle aynı grup.
+Tütün içimi de aynı grupta.
 Kulağa endişe verici geliyor,
 ta ki içinde başka neler olduğunu görene kadar.
 İşlenmiş et. Güneş radyasyonu.
@@ -327,7 +327,7 @@ Ama tek yol bu değil.
 Alkol ayrıca östrojen düzeylerini yükseltiyor,
 bu da meme kanserinde önemli.
 Ve hücrelere kendi yöntemleriyle zarar veren
-reaktif oksijen molekülleri üretiyor.
+reaktif oksijen türleri üretiyor.
 
 <!-- S55 -->
 Yani mesele, alkolün zararsız olup
@@ -384,12 +384,12 @@ kimlerdi?
 <!-- S64 -->
 Birçoğu bırakmıştı.
 Çünkü hastaydılar,
-ya ilaç kullanıyorlardı
+ya da ilaç kullanıyorlardı
 ya da alkolle sorun yaşamışlardı.
 
 <!-- S65 -->
 Onları içmeyenler grubuna koyun,
-ılımlı içenler onların yanında
+ölçülü içenler onların yanında
 sağlıklı görünür.
 Araştırmacılar onlara "hastalık nedeniyle içkiyi bırakanlar" diyor.
 
@@ -400,8 +400,8 @@ nasıl anlarsınız?
 
 <!-- S67 -->
 Yarım milyon insanı
-20 yıl boyunca içmeleri için
-rastgele seçemezsiniz.
+kurayla 20 yıl boyunca
+içki içen gruba atayamazsınız.
 
 <!-- S68 -->
 Ama doğa buna yakın bir şeyi zaten yapmış.
@@ -419,7 +419,7 @@ Bunlardan biri kızarmaya yol açıyor.
 Bu varyantları taşıyan erkekler
 daha az içme eğiliminde,
 sağlıkları yüzünden değil,
-içmek onlara daha kötü hissettirdiği için.
+içince kendilerini daha kötü hissettikleri için.
 
 <!-- S71 -->
 Bu randomize bir deneme değil.
@@ -436,21 +436,21 @@ daha fazla inme geçirmesi gerekirdi.
 
 <!-- S73 -->
 Geçirmediler.
-İnme riski, genlerin
-tahmin ettiği içki miktarı arttıkça
+İnme riski, genlere göre
+öngörülen içki miktarı arttıkça
 istikrarlı biçimde yükseldi.
 Koruyucu etkiye işaret eden düşüş
 hiç görülmedi.
 
 <!-- S74 -->
 Kalp krizlerinde
-sonuç iki yönde de net değildi.
+sonuç net bir yön göstermedi.
 Ama inmede, sağlıklı kadeh
 testi geçemedi.
 
 <!-- S75 -->
 Tek bir biranın yol açabildiği
-kızarmış yüzler,
+yüz kızarması,
 sıradan araştırmaların yanıtlamakta zorlandığı
 bir soruyu çözmeye yardım etti.
 
@@ -459,7 +459,7 @@ Peki bu, tek bir biranın
 tehlikeli olduğu anlamına mı geliyor?
 
 <!-- S77 -->
-Hayır, dramatik bir anlamda değil.
+Hayır, ciddi anlamda değil.
 Risk dozla birlikte artıyor.
 Arada bir içilen tek bir kadehte
 ek risk küçük.
@@ -468,13 +468,13 @@ Ama sıfır değil.
 <!-- S78 -->
 Bir rakam verelim.
 Avustralya verilerine göre,
-Amerikan içki ölçülerine uyarlanmış hâliyle,
-haftada 1 kadehten az içen
+Amerikan standart içki ölçüsüne uyarlanmış hâliyle,
+haftada 1 standart içkiden az içen
 her 100 kadından yaklaşık 17'si
 alkolle bağlantılı bir kansere yakalanacak.
 
 <!-- S79 -->
-Günde 1 kadehte
+Günde 1 standart içkide
 tahmin yaklaşık 19.
 Bu bir nüfus ortalaması,
 herhangi bir kadın için bir öngörü değil.
@@ -492,11 +492,11 @@ zarar vermeyeceğine kimsenin söz veremeyeceği.
 
 <!-- S82 -->
 Dakikalar içinde alkol
-neredeyse her yerinize ulaşıyor
+vücudunuzun neredeyse her yerine ulaşıyor
 ve düşünmenizi sağlayan organı yavaşlatıyor.
 
 <!-- S83 -->
-Ve onu parçalarken yol boyunca
+Ve onu parçalarken
 vücudunuz, içtiğinizden
 daha zararlı bir şey üretiyor.
 

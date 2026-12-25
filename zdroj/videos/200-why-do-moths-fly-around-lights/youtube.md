@@ -156,6 +156,16 @@ uncluttered, readable when scaled down to 150 pixels wide.
 > odpověď (záda ke světlu). T1 je kratší otázka a čte se líp ve 150 px; T2 nese past, ale je delší.
 > Po dodání: `-strip`, 1280×720, `thumb_check.py`, `thumbnail/PUVOD.md`, pak `thumbnails.set` (50).
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | Why Do Moths Fly Around Lights? | `render/thumbnail.jpg` |
+| B | What Are Moths Really Doing Around Your Lamp? | `render/thumbnail-b.jpg` (`MOTHS` / `LOVE THE LIGHT?`) |
+
+Titul B: opora S04–S05; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, den po vydání**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 4. Titulky

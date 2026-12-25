@@ -58,11 +58,11 @@ todo eso es un solo programa, explorer.exe.
 Sí, el mismo explorer.exe
 que abres para ver tus archivos: el Explorador de archivos.
 Hace dos trabajos,
-y casi todo el mundo solo se fija en uno.
+y la mayoría de la gente solo se fija en uno.
 
 <!-- S12 -->
 Ese segundo trabajo tiene nombre: el shell.
-Es la capa que tocas.
+Es la capa con la que interactúas.
 Debajo están el núcleo, los controladores
 y los servicios que mantienen Windows en marcha.
 
@@ -75,7 +75,7 @@ y todas las demás ventanas siguen funcionando.
 
 <!-- S14 -->
 Vuelve a iniciarlo y el escritorio regresa.
-Es casi la prueba más clara que existe
+Es difícil encontrar una prueba más clara
 de que el escritorio es solo otro programa.
 
 <!-- S14b -->
@@ -89,7 +89,7 @@ un botón sencillo para usarlo.
 
 <!-- S15 -->
 Aquí se confunden tres términos.
-El shell es desde donde abres las cosas:
+El shell es la parte desde la que abres los programas:
 la barra de tareas, los menús, el escritorio.
 Un gestor de ventanas controla cómo las ventanas
 se colocan, se apilan y reciben el foco.
@@ -115,8 +115,8 @@ sus propias herramientas de archivos y su propio lanzador,
 sobre el mismo Windows de siempre.
 
 <!-- S19 -->
-Algunos fabricantes lo sustituían
-antes de que el cliente encendiera el ordenador.
+Algunos fabricantes cambiaban el Administrador de programas
+antes de que el cliente encendiera el PC.
 El Navigator de Packard Bell recibía a los compradores
 con una casa que se podía recorrer habitación por habitación.
 
@@ -143,7 +143,7 @@ un dock aquí, un reloj allá,
 un menú que se abría dondequiera que hicieras clic derecho.
 
 <!-- S24 -->
-Los temas se compartían como fondos de pantalla.
+Sus temas se compartían igual que los fondos de pantalla.
 Algunos parecían futuristas.
 Otros, una estación de trabajo Unix.
 Otros apenas dejaban nada en la pantalla.
@@ -151,7 +151,7 @@ Otros apenas dejaban nada en la pantalla.
 <!-- S25 -->
 Blackbox for Windows fue en la dirección contraria.
 Copiaba Blackbox, un gestor de ventanas minimalista de Unix,
-hasta quedarse en un único menú sencillo
+hasta el último detalle: un único menú sencillo
 y una barra de herramientas fina.
 
 <!-- S26 -->
@@ -255,7 +255,7 @@ Un administrador indica el programa
 y, tras iniciar sesión, ese programa es todo el escritorio.
 
 <!-- S43 -->
-Pero solo está disponible
+Pero Shell Launcher solo está disponible
 en las ediciones Enterprise, Education
 e IoT Enterprise.
 
@@ -272,9 +272,9 @@ No porque no pueda tener otro.
 Sino porque el escritorio es el producto.
 
 <!-- S46 -->
-En Linux, el escritorio es una elección.
+En Linux, el escritorio lo eliges tú.
 Algunas distribuciones te piden que elijas uno
-mientras todavía estás instalando.
+ya durante la instalación.
 KDE Plasma, GNOME, Xfce, Cinnamon...
 
 <!-- S47 -->

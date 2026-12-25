@@ -69,7 +69,7 @@ tylko jedną rzecz naraz.
 
 <!-- S12 -->
 Jeśli zacznie czekać na coś powolnego,
-nie może reagować na ruchy myszy,
+nie może reagować na mysz,
 dopóki czeka.
 Okno wciąż tam jest,
 ale przestaje reagować.
@@ -108,9 +108,9 @@ na nic, co może być powolne.
 <!-- S17 -->
 Wolny dysk. Dysk sieciowy.
 Zdalny serwer. Duże obliczenia.
-Taka praca należy gdzie indziej,
-do wątku w tle
-albo do wywołania asynchronicznego.
+Takie operacje trzeba robić gdzie indziej:
+w wątku w tle
+albo przez wywołanie asynchroniczne.
 
 <!-- S18 -->
 Czy zaczynałeś od C++ Buildera,
@@ -131,7 +131,7 @@ aplikacja wydaje się zepsuta.
 
 <!-- S21 -->
 To czemu po prostu nie przenieść
-całej powolnej pracy do innego wątku
+wszystkich czasochłonnych operacji do innego wątku
 i mieć spokój?
 
 <!-- S22 -->
@@ -159,8 +159,8 @@ Pozycję menu z napisem „ładowanie”.
 <!-- S25 -->
 Przeniesienie pracy do innego wątku
 to ta łatwa część.
-Trudne jest zaprojektowanie
-tej chwili,
+Trudne jest zaprojektowanie tego,
+co ma się dziać w chwili,
 kiedy jeszcze nie znasz odpowiedzi.
 
 <!-- S26 -->
@@ -169,10 +169,10 @@ bo właśnie tu
 Eksplorator plików miał problem.
 
 <!-- S27 -->
-Wyjaśnienie przyszło od Iana LeGrowa,
-wiceprezesa Microsoftu
-odpowiedzialnego za rdzeń Windows,
-który odpowiadał na pytania na Microsoft Ignite.
+Wyjaśnił to Ian LeGrow,
+wiceprezes Microsoftu
+odpowiedzialny za rdzeń Windows,
+odpowiadając na pytania na Microsoft Ignite.
 
 <!-- S28 -->
 Jednym z przykładów było pytanie,
@@ -180,7 +180,7 @@ które Eksplorator ciągle sobie zadawał.
 Słowami LeGrowa:
 „Och, czy ten plik z OneDrive
 jest dostępny, czy nie?
-Zrobię sprawdzenie sieci”.
+Sprawdzę to przez sieć”.
 
 <!-- S29 -->
 Pomyśl, co to oznacza.
@@ -189,8 +189,8 @@ Niektóre pliki w nim
 mogą istnieć tylko w chmurze.
 
 <!-- S30 -->
-Sprawdzenie tego może wymagać sieci.
-A jeśli to sprawdzenie działa w wątku UI,
+Sprawdzenie tego może wymagać dostępu do sieci.
+A jeśli to sprawdzenie odbywa się w wątku UI,
 całe okno czeka na odpowiedź.
 
 <!-- S31 -->
@@ -213,15 +213,15 @@ Jak opisał to
 serwis technologiczny Windows Latest,
 menu rosło
 i przesuwało się pod kursorem,
-w miarę jak te pozycje się wypełniały,
+w miarę jak wczytywały się te pozycje,
 więc ludzie klikali niewłaściwą pozycję.
 
 <!-- S34 -->
 To ta trudna część, o której była mowa.
 Menu pojawiło się,
 zanim wiedziało, co w nim będzie,
-a potem przestawiło się
-pod twoją ręką.
+a potem jego pozycje się przestawiły
+tuż pod kursorem.
 
 <!-- S35 -->
 To nie tylko działa powoli.
@@ -257,7 +257,7 @@ jak bardzo to naprawdę pomaga.
 Mimo to spójrz, czym jest ta poprawka.
 Nie nowym silnikiem renderowania.
 Nie nowym systemem plików.
-Przeniesieniem powolnej pracy z wątku,
+Przeniesieniem czasochłonnych operacji z wątku,
 który utrzymuje okno przy życiu.
 
 <!-- S41 -->
@@ -305,13 +305,13 @@ pewnie sam w sobie wyglądał niewinnie.
 <!-- S47 -->
 Ktoś idzie na skróty.
 Zależność staje się trwała.
-Komponent, który zaczynał jako prosty,
+Komponent, który na początku był prosty,
 w końcu odpowiada
 za dziesięć niezwiązanych ze sobą rzeczy.
 
 <!-- S48 -->
 Jeden komponent wywołuje drugi.
-Ten pyta o coś jeszcze innego.
+Ten z kolei zwraca się do kolejnego.
 A gdzieś dalej w tym łańcuchu
 niewinnie wyglądające wywołanie
 czeka na sieć.
@@ -320,7 +320,7 @@ czeka na sieć.
 Wszystko nadal działa,
 przynajmniej zwykle,
 więc nikt nie chce ryzykować
-i cokolwiek tam ruszać.
+i czegokolwiek tam ruszać.
 
 <!-- S50 -->
 I ludzie to zauważyli.
@@ -331,7 +331,7 @@ otwierają się całą wieczność
 i czasem się zawieszają.
 
 <!-- S51 -->
-Microsoft próbował,
+Microsoft próbował sprawić,
 żeby Eksplorator wydawał się szybszy.
 W 2025 roku zaczął testować
 ładowanie Eksploratora w tle,
@@ -342,7 +342,7 @@ aktualizacja przyspieszyła jego uruchamianie.
 <!-- S52 -->
 Dzięki temu okno pojawia się wcześniej.
 Ale to nie pomaga,
-kiedy klikasz plik prawym przyciskiem
+kiedy klikasz plik prawym przyciskiem,
 a pozycja menu musi najpierw
 pobrać coś z sieci.
 
@@ -350,7 +350,7 @@ pobrać coś z sieci.
 Jest różnica
 między tym, żeby aplikacja
 wyglądała na szybszą,
-a naprawieniem przyczyny,
+a usunięciem przyczyny,
 dla której ciągle się zacina.
 
 <!-- S54 -->
@@ -391,7 +391,7 @@ kiedy przyjdzie odpowiedź.
 Jeśli sieć jest wolna,
 ikonka chmurki może pojawić się
 chwilę później.
-Okno nie.
+Okno nie powinno.
 
 <!-- S60 -->
 Prawdziwym problemem nie było więc to,
@@ -409,8 +409,8 @@ która mówi im,
 
 <!-- S62 -->
 Problem polegał na tym,
-że podstawowa zasada inżynierska
-nie była konsekwentnie przestrzegana,
+że podstawowej zasady inżynierskiej
+nie pilnowano konsekwentnie,
 w miarę jak oprogramowanie się rozwijało.
 
 <!-- S63 -->
@@ -438,22 +438,22 @@ na czekaniu na sieć.
 Microsoft twierdzi,
 że w Eksploratorze w dużej mierze już to zrobił.
 Jeśli to się sprawdzi, to dobra wiadomość.
-Zobaczymy, jak to będzie działać,
+Zobaczymy, jakie to zrobi wrażenie,
 kiedy dotrze do wszystkich.
 
 <!-- S67 -->
-Ale ta lekcja jest większa
-niż jeden menedżer plików.
+Ale ta lekcja wykracza
+poza jeden menedżer plików.
 Oprogramowanie nie zachowuje jakości
 tylko dlatego, że każda funkcja działa.
 Zachowuje ją, kiedy zasady
-obowiązują setną funkcję
-tak samo jak pierwszą.
+dotyczą setnej funkcji
+tak samo jak pierwszej.
 
 <!-- S68 -->
 Mam więc dla ciebie pytanie.
 Który program na twoim komputerze
-wciąż się zawiesza, kiedy nie powinien,
+wciąż się zawiesza, choć nie powinien,
 i jak myślisz,
 na co czeka?
 Napisz mi w komentarzach.

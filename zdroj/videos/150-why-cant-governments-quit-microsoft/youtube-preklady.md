@@ -34,7 +34,7 @@ Miksi hallitukset eivät pääse eroon Microsoftista?
 ```
 
 ```
-Toukokuuhun 2025 mennessä Kansainvälisen rikostuomioistuimen pääsyyttäjä oli menettänyt pääsyn sähköpostiinsa. Ei hakkeroinnin takia. Yhdysvallat oli asettanut hänet pakotteiden kohteeksi, ja hänen sähköpostinsa toimi Microsoftin, amerikkalaisen yhtiön, palvelussa. Kuvittele nyt sama koko maan mittakaavassa: verottaja, sairaalat ja poliisi ovat kaikki riippuvaisia kourallisen ulkomaisen yhtiön ohjelmistoista. Hallitukset tietävät tämän, ja silti ne allekirjoittavat sopimuksia yhä uudelleen. Miksi hallitukset eivät siis pääse eroon Microsoftista?
+Toukokuuhun 2025 mennessä Kansainvälisen rikostuomioistuimen pääsyyttäjä oli menettänyt pääsyn sähköpostiinsa. Ei hakkeroinnin takia. Yhdysvallat oli asettanut hänet pakotteiden kohteeksi, ja hänen sähköpostinsa toimi Microsoftin, amerikkalaisen yhtiön, palvelussa. Kuvittele nyt sama koko maan mittakaavassa: verottaja, sairaalat ja poliisi ovat kaikki riippuvaisia muutaman ulkomaisen yhtiön ohjelmistoista. Hallitukset tietävät tämän, ja silti ne allekirjoittavat sopimuksia yhä uudelleen. Miksi hallitukset eivät siis pääse eroon Microsoftista?
 
 Videossa käydään läpi Tšekin hallituksen puitesopimus Microsoftin tuotteista, miksi kaikille jo tutun ohjelmiston valitseminen oli järkevä päätös, miltä toimittajaloukku näyttää ministeriön sisällä, Britannian hallituksen yllättävä neuvo toimittajaloukusta pilvessä, mitä CLOUD Act tarkoittaa Euroopassa säilytettäville tiedoille, mitä Microsoft France kertoi valaehtoisesti Ranskan senaatille, Münchenin LiMux, Schleswig-Holsteinin siirtyminen avoimeen lähdekoodiin sekä yksinkertainen testi, jonka jokainen hallitus voi tehdä itselleen.
 
@@ -81,9 +81,9 @@ Pourquoi les gouvernements n'arrivent-ils pas à se passer de Microsoft ?
 ```
 
 ```
-En mai 2025, le procureur de la Cour pénale internationale avait perdu l'accès à sa messagerie. Pas à cause d'un piratage. Les États-Unis l'avaient placé sous sanctions, et sa messagerie tournait sur Microsoft, une entreprise américaine. Maintenant, passe à l'échelle d'un pays entier : le fisc, les hôpitaux et la police dépendent tous de logiciels d'une poignée d'entreprises étrangères. Les gouvernements le savent, et ils continuent pourtant de signer les contrats. Alors pourquoi les gouvernements n'arrivent-ils pas à se passer de Microsoft ?
+En mai 2025, le procureur de la Cour pénale internationale avait perdu l'accès à sa messagerie. Pas à cause d'un piratage. Les États-Unis l'avaient placé sous sanctions, et sa messagerie était hébergée par Microsoft, une entreprise américaine. Maintenant, imagine la même chose à l'échelle d'un pays entier : le fisc, les hôpitaux et la police dépendent tous de logiciels d'une poignée d'entreprises étrangères. Les gouvernements le savent, et ils continuent pourtant de signer les contrats. Alors pourquoi les gouvernements n'arrivent-ils pas à se passer de Microsoft ?
 
-Au programme : l'accord-cadre du gouvernement tchèque pour les produits Microsoft, pourquoi choisir le logiciel que tout le monde connaît déjà était la décision raisonnable, à quoi ressemble l'enfermement propriétaire dans un ministère, le conseil surprenant du gouvernement britannique sur l'enfermement dans le cloud, ce que le CLOUD Act change pour les données stockées en Europe, ce que Microsoft France a déclaré sous serment devant le Sénat, LiMux à Munich, le passage du Schleswig-Holstein à l'open source, et un test simple que tout gouvernement peut faire sur lui-même.
+Au programme : l'accord-cadre du gouvernement tchèque pour les produits Microsoft, pourquoi choisir le logiciel que tout le monde connaît déjà était la décision raisonnable, à quoi ressemble l'enfermement propriétaire dans un ministère, le conseil surprenant du gouvernement britannique sur l'enfermement dans le cloud, ce que le CLOUD Act change pour les données stockées en Europe, ce que Microsoft France a déclaré sous serment devant le Sénat français, LiMux à Munich, le passage du Schleswig-Holstein à l'open source, et un test simple que tout gouvernement peut faire sur lui-même.
 
 Sources : Czech Ministry of the Interior, Central purchase of Microsoft products (2024); AP, Trump's sanctions on ICC's chief prosecutor have halted tribunal's work (May 2025); Executive Order 14203 (2025); The Register (October 2025, February 2026); European Parliament, European Software and Cyber Dependencies, PE 778.576 (2025); UK Government Digital Service, Managing technical lock-in in the cloud; 18 U.S.C. § 2713 (CLOUD Act); French Senate, commission of inquiry into public procurement, hearing of 10 June 2025; Land Schleswig-Holstein, press releases (December 2025, September 2026); Wikipedia: LiMux.
 
@@ -222,9 +222,9 @@ Warum kommen Regierungen nicht von Microsoft los?
 ```
 
 ```
-Bis Mai 2025 hatte der Chefankläger des Internationalen Strafgerichtshofs den Zugang zu seinen E-Mails verloren. Nicht wegen eines Hackerangriffs. Die USA hatten Sanktionen gegen ihn verhängt, und seine E-Mails liefen über Microsoft, ein amerikanisches Unternehmen. Jetzt denk das auf ein ganzes Land hoch: Finanzämter, Krankenhäuser und Polizei hängen alle an Software von einer Handvoll Firmen im Ausland. Regierungen wissen das und unterschreiben die Verträge trotzdem weiter. Warum kommen Regierungen also nicht von Microsoft los?
+Bis Mai 2025 hatte der Chefankläger des Internationalen Strafgerichtshofs den Zugang zu seinen E-Mails verloren. Nicht wegen eines Hackerangriffs. Die USA hatten Sanktionen gegen ihn verhängt, und seine E-Mails liefen über Microsoft, ein amerikanisches Unternehmen. Jetzt übertrag das auf ein ganzes Land: Finanzämter, Krankenhäuser und Polizei hängen alle an Software von einer Handvoll Firmen im Ausland. Regierungen wissen das und unterschreiben die Verträge trotzdem weiter. Warum kommen Regierungen also nicht von Microsoft los?
 
-In diesem Video geht es um den Rahmenvertrag der tschechischen Regierung für Microsoft-Produkte, warum die Software, die alle schon kennen, die vernünftige Wahl war, wie Vendor-Lock-in in einem Ministerium aussieht, den überraschenden Rat der britischen Regierung zum Lock-in in der Cloud, was der CLOUD Act für Daten bedeutet, die in Europa gespeichert sind, was Microsoft France unter Eid vor dem französischen Senat gesagt hat, das Münchner LiMux, den Umstieg Schleswig-Holsteins auf Open Source und einen einfachen Test, den jede Regierung an sich selbst machen kann.
+In diesem Video stellen wir den Rahmenvertrag der tschechischen Regierung für Microsoft-Produkte vor und erklären, warum die Software, die alle schon kennen, die vernünftige Wahl war und wie Vendor-Lock-in in einem Ministerium aussieht. Außerdem geht es um den überraschenden Rat der britischen Regierung zum Lock-in in der Cloud. Wir zeigen, was der CLOUD Act für Daten bedeutet, die in Europa gespeichert sind, und was Microsoft France unter Eid vor dem französischen Senat gesagt hat. Weitere Themen sind das Münchner LiMux, der Umstieg Schleswig-Holsteins auf Open Source und ein einfacher Test, den jede Regierung an sich selbst machen kann.
 
 Quellen: Czech Ministry of the Interior, Central purchase of Microsoft products (2024); AP, Trump's sanctions on ICC's chief prosecutor have halted tribunal's work (May 2025); Executive Order 14203 (2025); The Register (October 2025, February 2026); European Parliament, European Software and Cyber Dependencies, PE 778.576 (2025); UK Government Digital Service, Managing technical lock-in in the cloud; 18 U.S.C. § 2713 (CLOUD Act); French Senate, commission of inquiry into public procurement, hearing of 10 June 2025; Land Schleswig-Holstein, press releases (December 2025, September 2026); Wikipedia: LiMux.
 
@@ -316,7 +316,7 @@ Por que os governos não conseguem largar a Microsoft?
 ```
 
 ```
-Em maio de 2025, o procurador-chefe do Tribunal Penal Internacional já tinha perdido o acesso ao seu e-mail. Não por causa de um ataque hacker. Os Estados Unidos tinham imposto sanções contra ele, e o e-mail dele era hospedado pela Microsoft, uma empresa americana. Agora amplie isso para um país inteiro: Receita, hospitais e polícia dependem de software de um punhado de empresas estrangeiras. Os governos sabem disso e continuam assinando os contratos mesmo assim. Então por que os governos não conseguem largar a Microsoft?
+Em maio de 2025, o procurador-chefe do Tribunal Penal Internacional já tinha perdido o acesso ao seu e-mail. Não por causa de um ataque hacker. Os Estados Unidos tinham imposto sanções contra ele, e o e-mail dele era hospedado pela Microsoft, uma empresa americana. Agora imagine isso na escala de um país inteiro: Receita, hospitais e polícia dependem de software de um punhado de empresas estrangeiras. Os governos sabem disso e continuam assinando os contratos mesmo assim. Então por que os governos não conseguem largar a Microsoft?
 
 Neste vídeo: o acordo-quadro do governo tcheco para produtos Microsoft, por que escolher o software que todo mundo já conhece foi a decisão sensata, como é o aprisionamento tecnológico dentro de um ministério, o conselho surpreendente do governo britânico sobre aprisionamento na nuvem, o que o CLOUD Act significa para dados armazenados na Europa, o que a Microsoft França disse sob juramento ao Senado francês, o LiMux de Munique, a migração de Schleswig-Holstein para o código aberto e um teste simples que qualquer governo pode fazer consigo mesmo.
 
@@ -363,9 +363,9 @@ Hükümetler Neden Microsoft'tan Vazgeçemiyor?
 ```
 
 ```
-Mayıs 2025'te Uluslararası Ceza Mahkemesi'nin başsavcısı e-postasına erişimini kaybetmişti. Bir hack saldırısı yüzünden değil. ABD ona yaptırım uygulamıştı ve e-posta hizmetini bir Amerikan şirketi olan Microsoft sağlıyordu. Şimdi bunu bütün bir ülkeye büyüt: vergi daireleri, hastaneler ve polis, yurt dışındaki bir avuç şirketin yazılımına bağımlı. Hükümetler bunu biliyor, yine de sözleşmeleri imzalamaya devam ediyorlar. Peki hükümetler neden Microsoft'tan vazgeçemiyor?
+Mayıs 2025'te Uluslararası Ceza Mahkemesinin başsavcısı e-postasına erişimini kaybetmişti. Bir hack saldırısı yüzünden değil. ABD ona yaptırım uygulamıştı ve e-posta hizmetini bir Amerikan şirketi olan Microsoft sağlıyordu. Şimdi aynı durumu bütün bir ülke ölçeğinde düşün: vergi daireleri, hastaneler ve polis, yurt dışındaki bir avuç şirketin yazılımına bağımlı. Hükümetler bunu biliyor, yine de sözleşmeleri imzalamaya devam ediyorlar. Peki hükümetler neden Microsoft'tan vazgeçemiyor?
 
-Bu videoda Çek hükümetinin Microsoft ürünleri için yaptığı çerçeve anlaşmayı, herkesin zaten bildiği yazılımı seçmenin neden mantıklı bir karar olduğunu, bir bakanlığın içinde tedarikçiye bağımlılığın neye benzediğini, İngiliz hükümetinin buluttaki bağımlılık hakkındaki şaşırtıcı tavsiyesini, CLOUD Act'in Avrupa'da saklanan veriler için ne anlama geldiğini, Microsoft France'ın Fransız Senatosu'nda yemin altında ne söylediğini, Münih'in LiMux'unu, Schleswig-Holstein'ın açık kaynağa geçişini ve her hükümetin kendine uygulayabileceği basit bir testi ele alıyoruz.
+Bu videoda Çek hükümetinin Microsoft ürünleri için yaptığı çerçeve anlaşmayı, herkesin zaten bildiği yazılımı seçmenin neden mantıklı bir karar olduğunu, bir bakanlığın içinde tedarikçiye bağımlılığın neye benzediğini, İngiliz hükümetinin buluttaki bağımlılık hakkındaki şaşırtıcı tavsiyesini, CLOUD Act'in Avrupa'da saklanan veriler için ne anlama geldiğini, Microsoft France'ın Fransız Senatosunda yemin altında ne söylediğini, Münih'in LiMux'unu, Schleswig-Holstein'ın açık kaynağa geçişini ve her hükümetin kendine uygulayabileceği basit bir testi ele alıyoruz.
 
 Kaynaklar: Czech Ministry of the Interior, Central purchase of Microsoft products (2024); AP, Trump's sanctions on ICC's chief prosecutor have halted tribunal's work (May 2025); Executive Order 14203 (2025); The Register (October 2025, February 2026); European Parliament, European Software and Cyber Dependencies, PE 778.576 (2025); UK Government Digital Service, Managing technical lock-in in the cloud; 18 U.S.C. § 2713 (CLOUD Act); French Senate, commission of inquiry into public procurement, hearing of 10 June 2025; Land Schleswig-Holstein, press releases (December 2025, September 2026); Wikipedia: LiMux.
 
@@ -375,7 +375,7 @@ Metnin tamamı, kaynaklar ve çeviriler: https://theresmoretoit-channel.github.i
 
 BÖLÜMLER
 00:00 E-postasını kaybeden savcı
-00:43 Şimdi bunu büyüt
+00:43 Şimdi daha büyük ölçekte düşün
 01:09 14 milyar Çek korunası
 01:50 Sadece Çekler değil
 02:04 Bu noktaya nasıl gelindi?
@@ -385,7 +385,7 @@ BÖLÜMLER
 04:55 Lahey'e dönüş
 05:36 Satın almak mı, kiralamak mı?
 05:50 Veriler nerede saklanıyor?
-06:19 Fransız Senatosu'nda yemin altında
+06:19 Fransız Senatosunda yemin altında
 07:01 Linux kurun işte!
 07:38 Schleswig-Holstein
 08:10 Yine Lahey'deki mahkeme
@@ -459,7 +459,7 @@ Vì sao các chính phủ không thể từ bỏ Microsoft?
 ```
 Đến tháng 5 năm 2025, công tố viên trưởng của Tòa án Hình sự Quốc tế đã mất quyền truy cập vào email của mình. Không phải vì bị tấn công mạng. Hoa Kỳ đã áp lệnh trừng phạt ông, và email của ông do Microsoft, một công ty Mỹ, cung cấp. Giờ hãy hình dung điều đó ở quy mô cả một quốc gia: cơ quan thuế, bệnh viện và cảnh sát đều phụ thuộc vào phần mềm của một nhúm công ty nước ngoài. Các chính phủ biết điều này, vậy mà họ vẫn tiếp tục ký hợp đồng. Thế thì vì sao các chính phủ không thể từ bỏ Microsoft?
 
-Video này đi qua thỏa thuận khung của chính phủ Séc về sản phẩm Microsoft, vì sao chọn phần mềm mà ai cũng đã quen là quyết định hợp lý, sự phụ thuộc vào nhà cung cấp (vendor lock-in) thể hiện ra sao bên trong một bộ của chính phủ, lời khuyên bất ngờ của chính phủ Anh về lock-in trên đám mây, CLOUD Act có ý nghĩa gì với dữ liệu lưu trữ ở châu Âu, Microsoft France đã khai gì khi tuyên thệ trước Thượng viện Pháp, LiMux của Munich, việc Schleswig-Holstein chuyển sang mã nguồn mở, và một bài kiểm tra đơn giản mà chính phủ nào cũng có thể tự làm.
+Video này điểm qua thỏa thuận khung của chính phủ Séc về sản phẩm Microsoft, vì sao chọn phần mềm mà ai cũng đã quen là quyết định hợp lý, sự phụ thuộc vào nhà cung cấp (vendor lock-in) thể hiện ra sao bên trong một bộ của chính phủ, lời khuyên bất ngờ của chính phủ Anh về lock-in trên đám mây, CLOUD Act có ý nghĩa gì với dữ liệu lưu trữ ở châu Âu, Microsoft France đã khai gì trước Thượng viện Pháp sau khi tuyên thệ, LiMux của Munich, việc Schleswig-Holstein chuyển sang mã nguồn mở, và một bài kiểm tra đơn giản mà bất kỳ chính phủ nào cũng có thể dùng để tự đánh giá mình.
 
 Nguồn: Czech Ministry of the Interior, Central purchase of Microsoft products (2024); AP, Trump's sanctions on ICC's chief prosecutor have halted tribunal's work (May 2025); Executive Order 14203 (2025); The Register (October 2025, February 2026); European Parliament, European Software and Cyber Dependencies, PE 778.576 (2025); UK Government Digital Service, Managing technical lock-in in the cloud; 18 U.S.C. § 2713 (CLOUD Act); French Senate, commission of inquiry into public procurement, hearing of 10 June 2025; Land Schleswig-Holstein, press releases (December 2025, September 2026); Wikipedia: LiMux.
 
@@ -479,7 +479,7 @@ CHƯƠNG
 04:55 Trở lại La Hay
 05:36 Mua hay thuê
 05:50 Dữ liệu được lưu ở đâu
-06:19 Tuyên thệ trước Thượng viện Pháp
+06:19 Lời khai sau khi tuyên thệ trước Thượng viện Pháp
 07:01 Thì cài Linux đi!
 07:38 Schleswig-Holstein
 08:10 Lại là tòa án ở La Hay
@@ -506,7 +506,7 @@ Proč se vlády nedokážou zbavit Microsoftu?
 ```
 Do května 2025 přišel hlavní žalobce Mezinárodního trestního soudu o přístup ke svému e-mailu. Ne kvůli hackerům. Spojené státy na něj uvalily sankce a jeho pošta běžela u Microsoftu, americké firmy. A teď si to představ v měřítku celé země: finanční úřady, nemocnice i policie závisí na softwaru hrstky firem ze zahraničí. Vlády tohle všechno vědí, a smlouvy podepisují dál. Proč se tedy vlády nedokážou zbavit Microsoftu?
 
-Ve videu projdeme rámcovou dohodu ministerstva vnitra na produkty Microsoft, proč byl software, který všichni znají, rozumná volba, jak vypadá uzamčení u dodavatele uvnitř ministerstva, překvapivou radu britské vlády o uzamčení v cloudu, co znamená americký CLOUD Act pro data uložená v Evropě, co řekl Microsoft France pod přísahou francouzskému Senátu, mnichovský LiMux, přechod Šlesvicka-Holštýnska na open source a jednoduchý test, který si může udělat každá vláda.
+Ve videu projdeme rámcovou dohodu české vlády na produkty Microsoft, proč byl software, který všichni znají, rozumná volba, jak vypadá uzamčení u dodavatele uvnitř ministerstva, překvapivou radu britské vlády o uzamčení v cloudu, co znamená americký CLOUD Act pro data uložená v Evropě, co řekl Microsoft France pod přísahou francouzskému Senátu, mnichovský LiMux, přechod Šlesvicka-Holštýnska na open source a jednoduchý test, který si může udělat každá vláda.
 
 Zdroje: Czech Ministry of the Interior, Central purchase of Microsoft products (2024); AP, Trump's sanctions on ICC's chief prosecutor have halted tribunal's work (May 2025); Executive Order 14203 (2025); The Register (October 2025, February 2026); European Parliament, European Software and Cyber Dependencies, PE 778.576 (2025); UK Government Digital Service, Managing technical lock-in in the cloud; 18 U.S.C. § 2713 (CLOUD Act); French Senate, commission of inquiry into public procurement, hearing of 10 June 2025; Land Schleswig-Holstein, press releases (December 2025, September 2026); Wikipedia: LiMux.
 
@@ -524,7 +524,7 @@ KAPITOLY
 03:33 Vendor lock-in
 04:24 Rada britské vlády
 04:55 Zpátky do Haagu
-05:36 Koupit, nebo pronajmout
+05:36 Koupit, nebo si pronajmout
 05:50 Kde jsou data uložená
 06:19 Pod přísahou ve francouzském Senátu
 07:01 Tak si nainstalujte Linux!

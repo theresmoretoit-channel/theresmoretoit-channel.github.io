@@ -69,18 +69,18 @@ Llega incluso al bebé antes de nacer.
 La placenta no lo detiene.
 
 <!-- S14 -->
-En el cerebro, el alcohol amplifica el GABA,
+En el cerebro, el alcohol amplifica el efecto del GABA,
 la principal señal que les dice a las neuronas
 que se calmen,
-y atenúa el glutamato,
+y atenúa el efecto del glutamato,
 la señal que les dice que se activen.
 
 <!-- S15 -->
 Así que esa sensación de relajación
-no es el cerebro funcionando mejor.
-Es el cerebro yendo más despacio.
+no significa que el cerebro funcione mejor.
+Significa que va más despacio.
 Primero el juicio,
-luego el tiempo de reacción, luego el equilibrio.
+luego la capacidad de reacción, luego el equilibrio.
 
 <!-- S16 -->
 Más del 90 % del alcohol
@@ -107,7 +107,7 @@ Le quita dos átomos de hidrógeno al etanol,
 y lo que queda es acetaldehído.
 
 <!-- S20 -->
-Esa es la sustancia de las caras rojas.
+Esa es la sustancia que pone roja la cara.
 Y es mucho más reactiva
 y dañina para las células
 que el propio etanol.
@@ -130,7 +130,7 @@ el ácido que da al vinagre su olor.
 El acetato es mucho menos dañino.
 La mayor parte sale del hígado
 y se quema en otras partes del cuerpo
-hasta dióxido de carbono y agua.
+hasta convertirse en dióxido de carbono y agua.
 
 <!-- S24 -->
 Etanol. Acetaldehído. Acetato.
@@ -163,7 +163,7 @@ No se puede acelerar.
 
 <!-- S29 -->
 Una regla práctica habitual
-es una unidad de alcohol británica por hora,
+es más o menos una unidad de alcohol británica por hora,
 es decir, 8 gramos de alcohol.
 Pero el ritmo real varía
 de una persona a otra.
@@ -212,7 +212,7 @@ en cuestión de semanas.
 Pero años de consumo intenso
 pueden causar inflamación
 y después cicatrización.
-Cuando esa cicatrización se extiende,
+Cuando esa cicatrización es extensa,
 se llama cirrosis.
 Y puede ser permanente.
 
@@ -244,12 +244,12 @@ Pero no cuadra con los tiempos.
 La resaca alcanza su punto máximo
 cuando el alcohol en la sangre
 se acerca a cero.
-La bebida ya no está,
+El alcohol ya se ha eliminado,
 y justo entonces es cuando más duele.
 
 <!-- S43 -->
-Y cuando los investigadores midieron
-a personas con resaca,
+Y cuando los investigadores hicieron mediciones
+en personas con resaca,
 los marcadores de deshidratación
 no reflejaban de forma fiable lo mal que se sentían.
 La deshidratación influye.
@@ -263,17 +263,17 @@ Pero intervienen varias cosas.
 <!-- S45 -->
 Una es el sistema inmunitario.
 Después de beber mucho,
-las señales que impulsan la inflamación
+las sustancias que impulsan la inflamación
 aumentan en la sangre,
-las mismas que te hacen sentir mal
+del mismo tipo que las que te hacen sentir mal
 cuando tienes fiebre.
 
 <!-- S46 -->
 Otra es el sueño.
 Una dosis mayor puede hacer
 que te duermas antes.
-Pero rompe la segunda mitad
-de la noche.
+Pero en la segunda mitad
+de la noche el sueño se interrumpe.
 Te despiertas temprano
 y te despiertas cansado.
 
@@ -281,7 +281,7 @@ y te despiertas cansado.
 En cuanto a los remedios,
 las revisiones de la investigación
 no han encontrado ninguno
-con pruebas convincentes detrás.
+con una eficacia demostrada de forma convincente.
 El único remedio fiable es el tiempo.
 
 <!-- S48 -->
@@ -297,7 +297,7 @@ clasifica las bebidas alcohólicas en el Grupo 1.
 Carcinógeno para los seres humanos.
 
 <!-- S50 -->
-Es el mismo grupo que fumar tabaco.
+En ese mismo grupo está el tabaquismo.
 Lo cual suena alarmante,
 hasta que ves qué más hay en él.
 La carne procesada. La radiación solar.
@@ -317,7 +317,7 @@ el hígado, el intestino grueso
 y, en las mujeres, la mama.
 
 <!-- S53 -->
-El acetaldehído es una gran parte de la explicación.
+Buena parte de la culpa la tiene el acetaldehído.
 Daña el ADN,
 y el daño que no se repara
 puede convertirse en mutaciones.
@@ -326,7 +326,7 @@ puede convertirse en mutaciones.
 Pero no es la única vía.
 El alcohol también eleva los niveles de estrógeno,
 lo que influye en el cáncer de mama.
-Y produce moléculas reactivas de oxígeno
+Y produce especies reactivas de oxígeno
 que dañan las células a su manera.
 
 <!-- S55 -->
@@ -353,14 +353,14 @@ Y quienes beben de todos modos,
 sobre todo en exceso,
 tienen un riesgo varias veces mayor
 de cáncer de esófago
-que las personas que beben lo mismo
+que el de quienes beben lo mismo
 sin la variante.
 
 <!-- S59 -->
 Es una de las señales más claras
 de que el vínculo con el acetaldehído
 no es solo una teoría.
-Un gen que eleva el acetaldehído
+Un gen que eleva el nivel de acetaldehído
 también eleva el riesgo.
 
 <!-- S60 -->
@@ -391,7 +391,7 @@ o habían tenido problemas con el alcohol.
 Mételas en el grupo de los no bebedores,
 y los bebedores moderados parecen sanos
 en comparación.
-Los investigadores los llaman «exbebedores enfermos».
+Los investigadores las llaman «exbebedores enfermos».
 
 <!-- S66 -->
 Entonces, ¿cómo averiguas
@@ -401,7 +401,7 @@ sin ese tipo de sesgo?
 <!-- S67 -->
 No puedes asignar al azar
 a medio millón de personas
-a beber durante 20 años.
+para que beban durante 20 años.
 
 <!-- S68 -->
 Pero la naturaleza ya hizo algo parecido.
@@ -439,8 +439,8 @@ No fue así.
 El riesgo de ictus subió de forma constante
 con lo que los genes predecían
 que la gente bebería.
-La caída protectora
-sencillamente no estaba ahí.
+La caída protectora del riesgo
+sencillamente no apareció.
 
 <!-- S74 -->
 En los infartos,
@@ -449,9 +449,9 @@ Pero en el ictus, la copa saludable
 no superó la prueba.
 
 <!-- S75 -->
-Las caras rojas
+El enrojecimiento
 que puede provocar una sola cerveza
-ayudaron a resolver una pregunta
+ayudó a resolver una pregunta
 que a los estudios corrientes les costaba responder.
 
 <!-- S76 -->
@@ -459,7 +459,7 @@ Entonces, ¿significa eso
 que una cerveza es peligrosa?
 
 <!-- S77 -->
-No, no en ningún sentido dramático.
+No, al menos no de forma dramática.
 El riesgo crece con la dosis.
 Con una copa de vez en cuando,
 el riesgo añadido es pequeño.
@@ -468,13 +468,13 @@ Pero no es cero.
 <!-- S78 -->
 Pongámosle una cifra.
 Con datos australianos,
-recalculados para el tamaño de las bebidas en Estados Unidos,
+recalculados para la bebida estándar de Estados Unidos,
 unas 17 de cada 100 mujeres
-que toman menos de 1 bebida a la semana
+que toman menos de 1 bebida estándar a la semana
 desarrollarán un cáncer relacionado con el alcohol.
 
 <!-- S79 -->
-Con 1 bebida al día,
+Con 1 bebida estándar al día,
 la estimación ronda las 19.
 Es un promedio para una población,
 no un pronóstico para ninguna mujer en concreto.
@@ -492,11 +492,11 @@ sino que nadie puede prometer que no.
 
 <!-- S82 -->
 En cuestión de minutos, el alcohol llega
-a casi todas las partes de ti,
+a casi todas las partes del cuerpo,
 y ralentiza el órgano con el que piensas.
 
 <!-- S83 -->
-Y por el camino, al descomponerlo,
+Y al descomponerlo,
 tu cuerpo fabrica algo
 más dañino que lo que bebiste.
 

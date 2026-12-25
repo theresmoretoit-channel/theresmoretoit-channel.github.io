@@ -53,12 +53,12 @@ comparvero subito dopo un lampo.
 <!-- S09 -->
 I testimoni descrivono
 finali diversi.
-Alcune sfere si spengono in silenzio.
+Alcune sfere si spengono piano, in silenzio.
 Altre svaniscono con uno schiocco secco.
 
 <!-- S10 -->
 Alcuni parlano di un odore,
-come di ozono o di zolfo bruciato.
+come di ozono o di zolfo che brucia.
 Nel Dartmoor, nel 1638,
 si disse che la chiesa si era riempita
 di un odore fetido di zolfo.
@@ -74,7 +74,7 @@ quasi 5.000 segnalazioni.
 Migliaia di persone,
 che non si erano mai incontrate,
 descrivono la stessa cosa.
-È difficile liquidarlo.
+È difficile liquidare tutto questo.
 
 <!-- S13 -->
 Ma un racconto non è una misura.
@@ -90,7 +90,7 @@ Il caso più famoso
 riguarda uno scienziato.
 Nel 1753, a San Pietroburgo,
 Georg Richmann stava misurando
-l'elettricità di un temporale
+l'elettricità atmosferica durante un temporale
 con un'asta di ferro.
 
 <!-- S15 -->
@@ -122,7 +122,7 @@ in casa sua, lì vicino, nello stesso momento.
 Sopravvisse.
 
 <!-- S18 -->
-A leggere con attenzione,
+A leggere bene il resoconto,
 sembra un normale
 incidente causato da un fulmine.
 I casi più famosi
@@ -136,7 +136,7 @@ Ed è questa la parte difficile.
 <!-- S20 -->
 Il fulmine globulare dura pochi secondi.
 Compare senza preavviso,
-da qualche parte in un temporale,
+in un punto qualsiasi del temporale,
 e nessuno sa esattamente dove.
 Non puoi puntarci contro uno strumento
 prima ancora che esista.
@@ -152,13 +152,13 @@ prima devi avere un'idea
 di che cosa sia.
 
 <!-- S23 -->
-Nel 2000, due ricercatori neozelandesi,
+Nel 2000, due ricercatori in Nuova Zelanda,
 John Abrahamson e James Dinniss,
 ipotizzarono che un fulmine, colpendo il terreno,
-possa vaporizzare il silicio che contiene.
+potesse vaporizzarne il silicio.
 
 <!-- S24 -->
-Il vapore si raffredda in minuscole particelle,
+Raffreddandosi, il vapore forma minuscole particelle,
 e le particelle bruciano lentamente nell'aria.
 Una sfera rarefatta di polvere incandescente.
 
@@ -167,23 +167,23 @@ Una sfera rarefatta di polvere incandescente.
 Nel 2006, all'Università di Tel Aviv,
 degli ingegneri concentrarono microonde
 su un pezzo di silicio.
-Fusero un minuscolo punto,
+Lo fusero in un punto minuscolo,
 e da lì si alzò
 una sfera di fuoco luminosa.
 
 <!-- S26 -->
 Aveva un diametro di circa 3 centimetri.
 Brillò finché
-le microonde rimasero accese.
-Quando si spensero, svanì
+le microonde restarono attive.
+Appena le spensero, svanì
 in pochi centesimi di secondo.
 
 <!-- S27 -->
 Un anno dopo, in Brasile,
 dei ricercatori accesero un arco elettrico
 su un sottile wafer di silicio.
-Se ne staccarono sfere luminose, grandi fino
-a una pallina da ping-pong,
+Se ne staccarono sfere luminose, grandi al massimo
+come una pallina da ping-pong,
 e alcune durarono fino a 8 secondi.
 
 <!-- S28 -->
@@ -216,12 +216,12 @@ comparve una sfera di luce.
 
 <!-- S32 -->
 Brillò per circa un secondo e mezzo.
-In quel tempo si spostò
+In quel lasso di tempo si spostò
 di circa 10 metri di lato
 e salì un po'.
-Il suo colore passò dal bianco
-a un bagliore rossastro,
-e poi si spense.
+Il suo bagliore passò dal bianco
+al rossastro,
+e poi si affievolì.
 
 <!-- S33 -->
 Non stavano cercando un fulmine globulare.
@@ -231,10 +231,10 @@ Sembra essere il primo spettro
 di un fulmine globulare mai registrato.
 
 <!-- S34 -->
-La sua luce conteneva
+Nella sua luce c'erano tracce di
 silicio, ferro e calcio.
 Gli elementi del terreno.
-Si accorda con l'idea del terreno che brucia.
+Si accorda con l'ipotesi del terreno.
 
 <!-- S35 -->
 Ma alcune sfere compaiono
@@ -257,13 +257,13 @@ Forse succede qualcos'altro.
 Nel 1955, il fisico sovietico
 Pëtr Kapica
 ipotizzò che il fulmine globulare
-sia alimentato da onde radio
+fosse alimentato da onde radio
 provenienti dal temporale stesso.
 Dove le onde si accumulano,
 l'aria inizia a brillare.
 
 <!-- S39 -->
-Le onde radio attraversano il vetro,
+Le onde radio possono attraversare il vetro,
 quindi l'idea offre
 una possibile spiegazione.
 Ma richiede una forte sorgente di onde
@@ -271,9 +271,9 @@ di cui nessuno ha trovato prove convincenti
 in un temporale.
 
 <!-- S40 -->
-Quindi un'idea si accorda con il terreno,
-un'altra forse con le finestre,
-e nessuna si accorda con tutto.
+Quindi un'idea spiega gli elementi del terreno,
+un'altra forse spiega le finestre chiuse,
+e nessuna spiega tutto.
 
 <!-- S41 -->
 Poi, nel 2010, due fisici
@@ -283,7 +283,7 @@ E se, in alcuni casi,
 la sfera non ci fosse affatto?
 
 <!-- S42 -->
-I ricercatori sanno far vedere luce a una persona
+I ricercatori sanno far vedere della luce a una persona
 che non ha niente davanti agli occhi.
 Un campo magnetico forte e variabile,
 applicato vicino alla nuca,
@@ -292,8 +292,8 @@ fa vedere al cervello lampi e forme.
 nella ricerca sul cervello.
 
 <!-- S43 -->
-E un fulmine lungo,
-uno che sfarfalla
+E un fulmine prolungato,
+con scariche ripetute
 lungo lo stesso canale
 per un secondo o più,
 crea un campo magnetico
@@ -307,9 +307,9 @@ Anche al chiuso.
 Anche su un aereo.
 
 <!-- S45 -->
-Questo potrebbe spiegare l'aereo di linea.
+Questo potrebbe spiegare il caso dell'aereo di linea.
 E una sfera dietro una finestra chiusa
-non dovrebbe attraversare il vetro.
+non avrebbe bisogno di attraversare il vetro.
 Non ci sarebbe niente.
 
 <!-- S46 -->
@@ -320,12 +320,12 @@ i campi risultarono
 più di 10 volte più deboli.
 Per ingannare il cervello,
 bisognerebbe trovarsi a pochi metri
-dal fulmine.
+dal punto colpito.
 
 <!-- S47 -->
 L'occhio stesso è più facile da ingannare.
 Quindi l'idea è rimasta in piedi,
-ma ne è uscita indebolita.
+ma con argomenti più deboli.
 E resta ancora da verificare.
 Potrebbe spiegare alcune segnalazioni.
 Ma non può spiegare una sfera
@@ -357,6 +357,6 @@ Allora, ecco una domanda per te.
 Quale spiegazione ti sembra
 più convincente?
 Il terreno che brucia, le onde radio,
-un inganno dell'occhio,
+un'illusione ottica,
 o qualcosa a cui nessuno ha ancora pensato?
 Scrivimelo nei commenti.

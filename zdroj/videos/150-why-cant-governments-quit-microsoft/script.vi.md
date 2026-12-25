@@ -12,7 +12,7 @@ Mà vì một chữ ký ở Washington.
 <!-- S03 -->
 Tháng 2 năm đó, Hoa Kỳ
 đã áp lệnh trừng phạt ông.
-Và email của ông chạy trên Microsoft,
+Và ông dùng dịch vụ email của Microsoft,
 một công ty Mỹ.
 
 <!-- S04 -->
@@ -20,7 +20,7 @@ Microsoft nói họ chưa bao giờ ngừng
 cung cấp dịch vụ cho chính tòa án.
 Nhưng họ đã liên lạc với tòa án
 trong suốt quá trình
-dẫn đến việc ông bị ngắt kết nối.
+dẫn đến việc ông mất quyền truy cập email.
 
 <!-- S05 -->
 Vẫn còn tranh cãi về trình tự cụ thể của các quyết định.
@@ -92,7 +92,7 @@ Thuế, căn cước, phán quyết của tòa,
 hồ sơ đất đai, cuộc gọi khẩn cấp.
 
 <!-- S17 -->
-Và trong các văn phòng của nó,
+Và trong các công sở nhà nước,
 phần mềm trông rất quen thuộc.
 Windows. Office. Outlook.
 Active Directory. Teams.
@@ -119,7 +119,7 @@ Còn nhà nước thì không thể ngừng hoạt động
 trong lúc suy nghĩ.
 
 <!-- S22 -->
-Vậy sao không chuyển đi luôn?
+Vậy sao không chuyển sang thứ khác luôn?
 Hãy hình dung một bộ
 với hai mươi nghìn nhân viên.
 
@@ -142,7 +142,7 @@ mà cơ quan thuế không được đóng cửa
 dù chỉ một ngày.
 
 <!-- S26 -->
-Đó gọi là vendor lock-in, bị khóa chặt vào nhà cung cấp.
+Đó gọi là vendor lock-in, bị ràng buộc vào nhà cung cấp.
 Rời bỏ một nhà cung cấp trở nên khó khăn,
 hoặc tốn kém đến mức
 nó không còn là một lựa chọn thực sự.
@@ -157,7 +157,7 @@ một điều khoản nào trong hợp đồng.
 Mỗi năm, thêm nhiều ứng dụng
 được xây trên hệ thống bạn đang có.
 Thêm nhiều nhân viên học cách dùng nó.
-Thêm nhiều dữ liệu dồn lại trong các định dạng của nó.
+Thêm nhiều dữ liệu dồn lại dưới các định dạng của nó.
 
 <!-- S29 -->
 Chính công nghệ
@@ -187,7 +187,7 @@ và đắt đỏ một cách bất hợp lý.
 <!-- S33 -->
 Rồi họ nói một điều đáng ngạc nhiên.
 Trên đám mây, lợi ích
-của việc bị khóa vào một nhà cung cấp
+của việc bị ràng buộc vào một nhà cung cấp
 thường có thể lớn hơn bất lợi.
 
 <!-- S34 -->
@@ -205,7 +205,7 @@ Vấn đề lớn hơn là chuyện đã xảy ra
 <!-- S36 -->
 Một công ty phần mềm không đứng
 trên pháp luật.
-Nó phải tuân theo quốc gia mà nó thuộc về,
+Nó phải tuân theo luật của quốc gia mà nó thuộc về,
 kể cả các lệnh trừng phạt và quy định xuất khẩu.
 
 <!-- S37 -->
@@ -272,8 +272,8 @@ nếu không có sự đồng ý rõ ràng của Pháp không?
 Không, ông nói, ông không thể.
 Nhưng ông nói thêm rằng chuyện đó chưa từng xảy ra.
 Theo lời ông, chưa có yêu cầu nào như vậy
-từng liên quan đến một công ty châu Âu
-hay một cơ quan công quyền.
+từng ảnh hưởng đến công ty
+hay cơ quan công quyền nào ở châu Âu.
 
 <!-- S48 -->
 Cả hai câu trả lời có thể cùng đúng.
@@ -300,8 +300,8 @@ quay lại Windows.
 
 <!-- S52 -->
 Vì sao Munich quay đầu
-đến nay vẫn còn tranh luận.
-Nhưng việc chuyển đổi máy tính chỉ là một phần.
+đến nay vẫn còn gây tranh cãi.
+Nhưng chuyển máy tính sang Linux chỉ là một phần.
 Thách thức khó hơn là mọi thứ xung quanh:
 ứng dụng cũ, hỗ trợ, người dùng
 và cam kết chính trị.
@@ -315,8 +315,8 @@ sang LibreOffice.
 
 <!-- S53b -->
 Bang này đã chuyển gần 44.000
-hộp thư sang email mã nguồn mở.
-Và cho biết họ đã tiết kiệm được
+hộp thư sang hệ thống email mã nguồn mở.
+Và cho biết hiện họ tiết kiệm được
 hơn 15 triệu euro
 phí bản quyền.
 
@@ -324,8 +324,8 @@ phí bản quyền.
 Tại Văn phòng Chính quyền bang,
 hơn hai trăm người
 hiện làm việc trên Linux.
-Khoảng hai mươi chỗ làm vẫn đang chờ,
-vì gắn với các ứng dụng chuyên dụng.
+Khoảng hai mươi máy tính vẫn đang chờ,
+vì phụ thuộc vào các ứng dụng chuyên dụng.
 
 <!-- S54 -->
 Còn Tòa án Hình sự Quốc tế,
@@ -363,7 +363,7 @@ nhưng ý tưởng thì rất thực tế.
 Không quốc gia nào có thể tự làm mọi con chip
 và tự viết mọi chương trình.
 Nhưng họ có thể biết
-những phụ thuộc then chốt của mình nằm ở đâu,
+mình phụ thuộc vào đâu ở những khâu then chốt,
 giữ quyền kiểm soát dữ liệu của mình
 và đòi hỏi tiêu chuẩn mở.
 
@@ -376,7 +376,7 @@ bất lực về công nghệ.
 <!-- S61 -->
 Đây là một phép thử đơn giản.
 Nếu nhà cung cấp phần mềm lớn nhất của bạn
-ngày mai ngừng phục vụ bạn,
+ngày mai ngừng cung cấp dịch vụ cho bạn,
 bạn có còn truy cập được dữ liệu của chính mình không?
 
 <!-- S62 -->
@@ -404,8 +404,8 @@ Các công ty thường làm ra nó tốt hơn nhiều
 so với những gì chính phủ có thể làm.
 
 <!-- S66 -->
-Sai lầm là trở nên không thể
-vận hành nếu thiếu họ.
+Sai lầm là để mình phụ thuộc đến mức
+không thể vận hành nếu thiếu họ.
 
 <!-- S67 -->
 Rốt cuộc, đó chính là

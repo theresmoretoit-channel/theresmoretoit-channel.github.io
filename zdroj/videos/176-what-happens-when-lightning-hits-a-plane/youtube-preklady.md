@@ -33,7 +33,7 @@ Mitä tapahtuu, kun salama iskee lentokoneeseen?
 ```
 Tavalliseen matkustajakoneeseen iskee salama noin kerran vuodessa. Koneessa oleville se tarkoittaa yleensä välähdystä ikkunan takana ja kovaa pamausta, ja sitten lento jatkuu. Se on outoa, kun voimakas salama voi kuljettaa 200 000 ampeeria ja kone kuljettaa tonneittain polttoainetta, suuren osan siitä siipien sisällä.
 
-Tämä video seuraa virtaa pilvestä koneen läpi ja takaisin ulos. Miten tutkijat Floridassa tekevät salamoita tarkoituksella pienellä raketilla ja kuparilangalla, miten lentokone voi laukaista oman salamansa, mitä Apollo 12:lle tapahtui 36 sekuntia laukaisun jälkeen, miksi salaman osumasta jää koneeseen rivi palojälkiä kuin tikkejä, miten yksi salamanisku vuonna 1963 muutti jokaisen polttoainesäiliön säännöt ja miksi hiilikuitukoneisiin piti rakentaa metallihäkki takaisin.
+Tämä video seuraa virtaa pilvestä koneen läpi ja takaisin ulos. Miten tutkijat Floridassa tekevät salamoita tarkoituksella pienellä raketilla ja kuparilangalla, miten lentokone voi laukaista oman salamansa, mitä Apollo 12:lle tapahtui 36 sekuntia laukaisun jälkeen, miksi salaman osumasta jää koneeseen rivi palojälkiä kuin tikkejä, miten yksi salamanisku vuonna 1963 muutti kaikkia polttoainesäiliöitä koskevia määräyksiä ja miksi hiilikuiturakenteisiin matkustajakoneisiin piti rakentaa metallihäkki takaisin.
 
 Lähteet: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, Fuel Tank Flammability Reduction -sääntö (2008); Flight Safety Foundation, Aviation Safety World (kesäkuu 2010); Yhdysvaltain ilmatieteen laitos (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, Apollo 12 -lento; Boeing, 787 Dreamlinerin komposiitit; Yhdysvaltain valtiontalouden tarkastusvirasto GAO (komposiittikoneet); IEEE Spectrum (Boeing 787:n siipien salamasuojaus).
 
@@ -42,7 +42,7 @@ Tekstitykset on kirjoitettu tätä videota varten, ei luotu automaattisesti. Toi
 Koko teksti, lähteet ja käännökset: https://theresmoretoit-channel.github.io/fi/videos/what-happens-when-lightning-hits-a-plane/
 
 LUVUT
-00:00 Isku kerran vuodessa
+00:00 Salamanisku noin kerran vuodessa
 00:55 Salamoita tarkoituksella
 01:37 Lentokone on pitkä, ohut johde
 02:23 Apollo 12
@@ -53,7 +53,7 @@ LUVUT
 05:42 Pan Amin lento 214
 06:34 Kolme reittiä polttoaineeseen
 07:23 TWA 800 ja typpi
-08:01 Komposiittikoneet
+08:01 Komposiittiset matkustajakoneet
 09:20 Takaisin alkuun
 
 KUVALÄHTEET
@@ -70,9 +70,9 @@ Que se passe-t-il quand la foudre frappe un avion ?
 ```
 
 ```
-Un avion de ligne typique est frappé par la foudre environ une fois par an. Pour les gens à bord, c'est en général un éclair derrière le hublot et un grand bruit, puis le vol continue. C'est étrange, quand un éclair puissant peut transporter 200 000 ampères et que l'avion emporte des tonnes de carburant, dont une grande partie dans les ailes.
+Un avion de ligne typique est frappé par la foudre environ une fois par an. Pour les gens à bord, c'est en général un éclair derrière le hublot et une forte détonation, puis le vol continue. C'est étrange, quand un éclair puissant peut transporter 200 000 ampères et que l'avion transporte des tonnes de carburant, dont une grande partie dans les ailes.
 
-Cette vidéo suit le courant depuis le nuage, à travers l'avion, et jusqu'à sa sortie. Comment des scientifiques en Floride déclenchent la foudre exprès avec une petite fusée et un fil de cuivre, comment un avion peut déclencher sa propre foudre, ce qui est arrivé à Apollo 12 trente-six secondes après le décollage, pourquoi un avion foudroyé garde une ligne de petites brûlures comme des points de couture, comment un seul coup de foudre en 1963 a changé les règles pour tous les réservoirs de carburant, et pourquoi les avions en fibre de carbone ont dû retrouver leur cage métallique.
+Cette vidéo suit le courant depuis le nuage, à travers l'avion, et jusqu'à sa sortie. Comment des scientifiques en Floride déclenchent la foudre exprès avec une petite fusée et un fil de cuivre, comment un avion peut lui-même déclencher la foudre, ce qui est arrivé à Apollo 12 trente-six secondes après le décollage, pourquoi un avion foudroyé garde une ligne de petites brûlures comme des points de couture, comment un seul coup de foudre en 1963 a changé les règles pour tous les réservoirs de carburant, et pourquoi les avions de ligne en fibre de carbone ont dû retrouver leur cage métallique.
 
 Sources : Airbus, Safety First: Lightning strikes (2023) ; FAA, Lessons Learned: Pan Am Flight 214 ; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965) ; Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection ; 14 CFR § 25.981 Fuel tank ignition prevention ; FAA, règle Fuel Tank Flammability Reduction (2008) ; Flight Safety Foundation, Aviation Safety World (juin 2010) ; Service météorologique national des États-Unis (National Weather Service), Lightning and airplanes ; Science News, Like a Bolt from Above ; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning ; NASA, mission Apollo 12 ; Boeing, composites du 787 Dreamliner ; Government Accountability Office des États-Unis (avions en composite) ; IEEE Spectrum (protection contre la foudre des ailes du Boeing 787).
 
@@ -92,7 +92,7 @@ CHAPITRES
 05:42 Le vol Pan Am 214
 06:34 Trois chemins vers le carburant
 07:23 Le TWA 800 et l'azote
-08:01 Les avions en composite
+08:01 Les avions de ligne en composite
 09:20 Retour au début
 
 CRÉDITS DES IMAGES
@@ -109,9 +109,9 @@ Apa yang terjadi saat petir menyambar pesawat?
 ```
 
 ```
-Pesawat penumpang biasa tersambar petir kira-kira sekali setahun. Bagi orang di dalamnya, biasanya hanya ada kilatan di luar jendela dan suara dentuman keras, lalu penerbangan berlanjut. Aneh juga, padahal petir yang kuat bisa membawa 200.000 ampere dan pesawat itu membawa berton-ton bahan bakar, sebagian besar di dalam sayap.
+Pesawat penumpang biasa tersambar petir kira-kira sekali setahun. Bagi orang di dalamnya, biasanya hanya ada kilatan di luar jendela dan suara dentuman keras, lalu penerbangan berlanjut. Aneh juga, padahal petir yang kuat bisa membawa 200.000 ampere dan pesawat itu membawa berton-ton bahan bakar, banyak di antaranya di dalam sayap.
 
-Video ini mengikuti arus listrik dari awan, melewati pesawat, lalu keluar lagi. Bagaimana para ilmuwan di Florida membuat petir dengan sengaja memakai roket kecil dan kawat tembaga, bagaimana pesawat bisa memicu petirnya sendiri, apa yang terjadi pada Apollo 12 tiga puluh enam detik setelah peluncuran, kenapa pesawat yang tersambar meninggalkan deretan bekas terbakar seperti jahitan, bagaimana satu sambaran petir pada 1963 mengubah aturan untuk setiap tangki bahan bakar, dan kenapa pesawat serat karbon harus dibangunkan kembali sangkar logamnya.
+Video ini mengikuti arus listrik dari awan, melewati pesawat, lalu keluar lagi. Bagaimana para ilmuwan di Florida membuat petir dengan sengaja memakai roket kecil dan kawat tembaga, bagaimana pesawat bisa memicu petirnya sendiri, apa yang terjadi pada Apollo 12 tiga puluh enam detik setelah peluncuran, kenapa pada pesawat yang tersambar tertinggal deretan bekas terbakar seperti jahitan, bagaimana satu sambaran petir pada 1963 mengubah aturan untuk setiap tangki bahan bakar, dan kenapa sangkar logam harus dipasang kembali ke dalam pesawat penumpang berbahan serat karbon.
 
 Sumber: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, aturan Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (Juni 2010); Dinas Cuaca Nasional AS (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, misi Apollo 12; Boeing, komposit 787 Dreamliner; Government Accountability Office AS (pesawat komposit); IEEE Spectrum (perlindungan petir pada sayap Boeing 787).
 
@@ -131,7 +131,7 @@ BAB
 05:42 Penerbangan Pan Am 214
 06:34 Tiga jalur menuju bahan bakar
 07:23 TWA 800 dan nitrogen
-08:01 Pesawat komposit
+08:01 Pesawat penumpang komposit
 09:20 Kembali ke awal
 
 SUMBER GAMBAR
@@ -148,9 +148,9 @@ Cosa succede quando un fulmine colpisce un aereo?
 ```
 
 ```
-Un tipico aereo di linea viene colpito da un fulmine circa una volta all'anno. Per chi è a bordo, di solito è un lampo fuori dal finestrino e un forte boato, poi il volo continua. È strano, se un fulmine potente può portare 200.000 ampere e l'aereo trasporta tonnellate di carburante, in gran parte dentro le ali.
+Un tipico aereo di linea viene colpito da un fulmine circa una volta all'anno. Per chi è a bordo, di solito è un lampo fuori dal finestrino e un forte boato, poi il volo continua. È strano, visto che un fulmine potente può portare 200.000 ampere e l'aereo trasporta tonnellate di carburante, in gran parte dentro le ali.
 
-Questo video segue la corrente dalla nuvola, attraverso l'aereo e di nuovo fuori. Come in Florida gli scienziati creano fulmini apposta con un piccolo razzo e un filo di rame, come un aereo può innescare un fulmine tutto suo, cosa successe all'Apollo 12 trentasei secondi dopo il lancio, perché su un aereo colpito resta una fila di bruciature come punti di cucitura, come un solo fulmine nel 1963 ha cambiato le regole per ogni serbatoio di carburante, e perché negli aerei in fibra di carbonio la gabbia metallica è stata ricostruita.
+Questo video segue la corrente dalla nuvola, attraverso l'aereo e di nuovo fuori. Come in Florida gli scienziati creano fulmini apposta con un piccolo razzo e un filo di rame, come un aereo può innescare un fulmine tutto suo, cosa successe all'Apollo 12 trentasei secondi dopo il lancio, perché su un aereo colpito resta una fila di bruciature come punti di cucitura, come un solo fulmine nel 1963 ha cambiato le regole per ogni serbatoio di carburante, e perché negli aerei di linea in fibra di carbonio si è dovuta reintegrare la gabbia metallica.
 
 Fonti: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, norma Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (giugno 2010); Servizio meteorologico nazionale degli Stati Uniti (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, missione Apollo 12; Boeing, i compositi del 787 Dreamliner; Government Accountability Office degli Stati Uniti (aerei in composito); IEEE Spectrum (protezione dai fulmini delle ali del Boeing 787).
 
@@ -170,7 +170,7 @@ CAPITOLI
 05:42 Il volo Pan Am 214
 06:34 Tre vie verso il carburante
 07:23 Il TWA 800 e l'azoto
-08:01 Gli aerei in composito
+08:01 Gli aerei di linea in composito
 09:20 Di nuovo all'inizio
 
 CREDITI DELLE IMMAGINI
@@ -189,7 +189,7 @@ Was passiert, wenn ein Blitz ein Flugzeug trifft?
 ```
 Ein typisches Passagierflugzeug wird etwa einmal im Jahr vom Blitz getroffen. Für die Menschen an Bord ist das meistens ein Lichtblitz vor dem Fenster und ein lauter Knall, und dann geht der Flug weiter. Eigentlich seltsam, denn ein starker Blitz kann 200.000 Ampere führen, und das Flugzeug hat tonnenweise Treibstoff an Bord, einen großen Teil davon in den Flügeln.
 
-Dieses Video folgt dem Strom von der Wolke durch das Flugzeug und wieder hinaus. Wie Forscher in Florida mit einer kleinen Rakete und einem Kupferdraht absichtlich Blitze erzeugen, wie ein Flugzeug selbst einen Blitz auslösen kann, was mit Apollo 12 sechsunddreißig Sekunden nach dem Start geschah, warum ein getroffenes Flugzeug eine Reihe von Brandspuren wie Nahtstiche trägt, wie ein einziger Blitzeinschlag 1963 die Regeln für jeden Treibstofftank verändert hat und warum man in Flugzeuge aus Kohlefaser den Metallkäfig wieder einbauen musste.
+Dieses Video folgt dem Strom von der Wolke durch das Flugzeug und wieder hinaus. Wie Forscher in Florida mit einer kleinen Rakete und einem Kupferdraht absichtlich Blitze erzeugen, wie ein Flugzeug selbst einen Blitz auslösen kann, was mit Apollo 12 sechsunddreißig Sekunden nach dem Start geschah, warum ein getroffenes Flugzeug eine Reihe von Brandspuren wie Nahtstiche trägt, wie ein einziger Blitzeinschlag 1963 die Regeln für jeden Treibstofftank verändert hat und warum man in Verkehrsflugzeuge aus Kohlefaser den Metallkäfig wieder einbauen musste.
 
 Quellen: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, Vorschrift Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (Juni 2010); Nationaler Wetterdienst der USA (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, Mission Apollo 12; Boeing, Verbundwerkstoffe der 787 Dreamliner; US-Rechnungshof GAO (Flugzeuge aus Verbundwerkstoff); IEEE Spectrum (Blitzschutz der Flügel der Boeing 787).
 
@@ -209,7 +209,7 @@ KAPITEL
 05:42 Pan-Am-Flug 214
 06:34 Drei Wege zum Treibstoff
 07:23 TWA 800 und Stickstoff
-08:01 Flugzeuge aus Verbundwerkstoff
+08:01 Verkehrsflugzeuge aus Verbundwerkstoff
 09:20 Zurück zum Anfang
 
 BILDNACHWEIS
@@ -228,7 +228,7 @@ Co się dzieje, kiedy piorun uderza w samolot?
 ```
 W typowy samolot pasażerski piorun uderza mniej więcej raz w roku. Dla ludzi na pokładzie to zwykle błysk za oknem i głośny huk, a potem lot trwa dalej. To dziwne, skoro silny piorun może nieść 200 000 amperów, a samolot wiezie tony paliwa, w dużej części w skrzydłach.
 
-Ten film śledzi prąd od chmury, przez samolot, aż z powrotem na zewnątrz. Jak naukowcy na Florydzie celowo wywołują pioruny małą rakietą i miedzianym drutem, jak samolot może sam wywołać piorun, co stało się z Apollo 12 trzydzieści sześć sekund po starcie, dlaczego na trafionym samolocie zostaje rząd śladów oparzeń jak ściegi, jak jedno uderzenie pioruna w 1963 roku zmieniło przepisy dla każdego zbiornika paliwa i dlaczego w samolotach z włókna węglowego trzeba było z powrotem wbudować metalową klatkę.
+Ten film śledzi prąd od chmury, przez samolot, aż z powrotem na zewnątrz. Jak naukowcy na Florydzie celowo wywołują pioruny małą rakietą i miedzianym drutem, jak samolot może sam wywołać piorun, co stało się z Apollo 12 trzydzieści sześć sekund po starcie, dlaczego na trafionym samolocie zostaje rząd wypalonych śladów jak ściegi, jak jedno uderzenie pioruna w 1963 roku zmieniło przepisy dla każdego zbiornika paliwa i dlaczego w samolotach pasażerskich z włókna węglowego trzeba było z powrotem wbudować metalową klatkę.
 
 Źródła: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, przepis Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (czerwiec 2010); Narodowa Służba Meteorologiczna USA (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, misja Apollo 12; Boeing, kompozyty w 787 Dreamliner; Government Accountability Office USA (samoloty z kompozytów); IEEE Spectrum (ochrona odgromowa skrzydeł Boeinga 787).
 
@@ -237,7 +237,7 @@ Napisy są pisane do tego filmu, nie generowane automatycznie. Jako druga ście�
 Pełna transkrypcja, źródła i tłumaczenia: https://theresmoretoit-channel.github.io/pl/videos/what-happens-when-lightning-hits-a-plane/
 
 ROZDZIAŁY
-00:00 Mniej więcej raz w roku
+00:00 Uderzenie pioruna mniej więcej raz w roku
 00:55 Pioruny na zamówienie
 01:37 Samolot to długi, cienki przewodnik
 02:23 Apollo 12
@@ -248,7 +248,7 @@ ROZDZIAŁY
 05:42 Lot Pan Am 214
 06:34 Trzy drogi do paliwa
 07:23 TWA 800 i azot
-08:01 Samoloty z kompozytów
+08:01 Samoloty pasażerskie z kompozytów
 09:20 Z powrotem na początku
 
 ŹRÓDŁA ZDJĘĆ
@@ -267,7 +267,7 @@ O que acontece quando um raio atinge um avião?
 ```
 Um avião de passageiros típico é atingido por um raio mais ou menos uma vez por ano. Para quem está a bordo, geralmente é só um clarão do lado de fora da janela e um estrondo, e o voo segue normalmente. É estranho, já que um raio forte pode carregar 200 mil ampères e o avião leva toneladas de combustível, boa parte dentro das asas.
 
-Este vídeo acompanha a corrente desde a nuvem, através do avião, até sair de novo. Como cientistas na Flórida produzem raios de propósito com um pequeno foguete e um fio de cobre, como um avião pode provocar o próprio raio, o que aconteceu com a Apollo 12 trinta e seis segundos depois da decolagem, por que um avião atingido fica com uma fileira de marcas de queimadura como pontos de costura, como um único raio em 1963 mudou as regras para todos os tanques de combustível e por que os aviões de fibra de carbono tiveram que ganhar de volta a gaiola de metal.
+Este vídeo acompanha a corrente desde a nuvem, através do avião, até sair de novo. Como cientistas na Flórida produzem raios de propósito com um pequeno foguete e um fio de cobre, como um avião pode provocar o próprio raio, o que aconteceu com a Apollo 12 trinta e seis segundos depois da decolagem, por que um avião atingido fica com uma fileira de marcas de queimadura como pontos de costura, como um único raio em 1963 mudou as regras para todos os tanques de combustível e por que os aviões de passageiros de fibra de carbono tiveram que ganhar de volta a gaiola de metal.
 
 Fontes: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, regra Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (junho de 2010); Serviço Meteorológico Nacional dos EUA (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, missão Apollo 12; Boeing, compósitos do 787 Dreamliner; Government Accountability Office dos EUA (aviões de compósito); IEEE Spectrum (proteção contra raios nas asas do Boeing 787).
 
@@ -276,7 +276,7 @@ As legendas foram escritas para este vídeo, não geradas automaticamente. Como 
 Transcrição completa, fontes e traduções: https://theresmoretoit-channel.github.io/pt-br/videos/what-happens-when-lightning-hits-a-plane/
 
 CAPÍTULOS
-00:00 Atingido uma vez por ano
+00:00 Atingido cerca de uma vez por ano
 00:55 Raios de propósito
 01:37 Um avião é um condutor longo e fino
 02:23 Apollo 12
@@ -287,7 +287,7 @@ CAPÍTULOS
 05:42 O voo Pan Am 214
 06:34 Três caminhos até o combustível
 07:23 O TWA 800 e o nitrogênio
-08:01 Aviões de compósito
+08:01 Aviões de passageiros de compósito
 09:20 De volta ao começo
 
 CRÉDITOS DAS IMAGENS
@@ -306,7 +306,7 @@ Bir uçağa yıldırım düşünce ne olur?
 ```
 Tipik bir yolcu uçağına yılda yaklaşık bir kez yıldırım düşer. Uçaktakiler için bu genellikle pencerenin dışında bir parlama ve yüksek bir patlama sesi demektir, sonra uçuş devam eder. Tuhaf, çünkü güçlü bir yıldırım 200.000 amper taşıyabilir ve uçak, büyük kısmı kanatlarda olmak üzere tonlarca yakıt taşır.
 
-Bu video akımı buluttan uçağın içinden geçip yeniden dışarı çıkana kadar izliyor. Florida'daki bilim insanlarının küçük bir roket ve bakır bir telle yıldırımı nasıl bilerek oluşturduğu, bir uçağın kendi yıldırımını nasıl başlatabildiği, Apollo 12'nin fırlatmadan otuz altı saniye sonra başına ne geldiği, yıldırım çarpmış bir uçakta neden dikiş izleri gibi bir sıra yanık izi kaldığı, 1963'teki tek bir yıldırımın her yakıt tankının kurallarını nasıl değiştirdiği ve karbon fiber uçaklara metal kafesin neden yeniden yerleştirilmesi gerektiği.
+Bu video akımı buluttan uçağın içinden geçip yeniden dışarı çıkana kadar izliyor. Florida'daki bilim insanlarının küçük bir roket ve bakır bir telle yıldırımı nasıl bilerek oluşturduğu, bir uçağın kendi yıldırımını nasıl başlatabildiği, Apollo 12'nin fırlatmadan otuz altı saniye sonra başına ne geldiği, yıldırım çarpmış bir uçakta neden dikiş izleri gibi bir sıra yanık izi kaldığı, 1963'teki tek bir yıldırımın tüm yakıt tankları için geçerli kuralları nasıl değiştirdiği ve karbon fiber yolcu uçaklarına metal kafesin neden yeniden yerleştirilmesi gerektiği.
 
 Kaynaklar: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, Fuel Tank Flammability Reduction kuralı (2008); Flight Safety Foundation, Aviation Safety World (Haziran 2010); ABD Ulusal Hava Durumu Servisi (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, Apollo 12 görevi; Boeing, 787 Dreamliner'ın kompozitleri; ABD Sayıştayı GAO (kompozit uçaklar); IEEE Spectrum (Boeing 787 kanatlarının yıldırım koruması).
 
@@ -315,7 +315,7 @@ Altyazılar bu video için yazıldı, otomatik olarak oluşturulmadı. İkinci s
 Metnin tamamı, kaynaklar ve çeviriler: https://theresmoretoit-channel.github.io/tr/videos/what-happens-when-lightning-hits-a-plane/
 
 BÖLÜMLER
-00:00 Yılda yaklaşık bir kez
+00:00 Yılda yaklaşık bir yıldırım çarpması
 00:55 Bilerek yıldırım oluşturmak
 01:37 Uçak uzun, ince bir iletkendir
 02:23 Apollo 12
@@ -326,7 +326,7 @@ BÖLÜMLER
 05:42 Pan Am 214 seferi
 06:34 Yakıta giden üç yol
 07:23 TWA 800 ve azot
-08:01 Kompozit uçaklar
+08:01 Kompozit yolcu uçakları
 09:20 Başa dönüş
 
 GÖRSEL KAYNAKLARI
@@ -345,7 +345,7 @@ via NASA Image and Video Library
 ```
 У звичайний пасажирський літак блискавка б'є приблизно раз на рік. Для людей на борту це зазвичай спалах за ілюмінатором і гучний удар, а потім політ триває. Дивно, бо потужна блискавка може нести 200 000 ампер, а літак везе тонни пального, значна частина якого — у крилах.
 
-Це відео стежить за струмом від хмари крізь літак і знову назовні. Як науковці у Флориді навмисно створюють блискавки маленькою ракетою і мідним дротом, як літак може сам запустити блискавку, що сталося з «Аполлоном-12» через тридцять шість секунд після старту, чому на ураженому літаку лишається ряд опіків, наче стібки, як один удар блискавки 1963 року змінив правила для кожного паливного бака і чому в літаки з вуглепластику довелося знову вбудувати металеву клітку.
+Це відео стежить за струмом від хмари крізь літак і знову назовні. Як науковці у Флориді навмисно створюють блискавки маленькою ракетою і мідним дротом, як літак може сам викликати блискавку, що сталося з «Аполлоном-12» через тридцять шість секунд після старту, чому на ураженому літаку лишається ряд підпалин, наче стібки, як один удар блискавки 1963 року змінив правила для кожного паливного бака і чому в пасажирські літаки з вуглепластику довелося знову вбудувати металеву клітку.
 
 Джерела: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, правило Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (червень 2010); Національна метеорологічна служба США (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, місія «Аполлон-12»; Boeing, композити 787 Dreamliner; Рахункова палата США GAO (композитні літаки); IEEE Spectrum (блискавкозахист крил Boeing 787).
 
@@ -365,7 +365,7 @@ via NASA Image and Video Library
 05:42 Рейс Pan Am 214
 06:34 Три шляхи до пального
 07:23 TWA 800 і азот
-08:01 Композитні літаки
+08:01 Композитні пасажирські літаки
 09:20 Назад до початку
 
 ДЖЕРЕЛА ЗОБРАЖЕНЬ
@@ -382,9 +382,9 @@ via NASA Image and Video Library
 ```
 
 ```
-Một chiếc máy bay chở khách thông thường bị sét đánh khoảng một lần mỗi năm. Với những người trên máy bay, thường chỉ là một tia chớp ngoài cửa sổ và một tiếng nổ lớn, rồi chuyến bay tiếp tục. Thật lạ, khi một tia sét mạnh có thể mang 200.000 ampe và máy bay đang chở hàng tấn nhiên liệu, phần lớn nằm trong cánh.
+Một chiếc máy bay chở khách thông thường bị sét đánh khoảng một lần mỗi năm. Với những người trên máy bay, thường chỉ là một tia chớp ngoài cửa sổ và một tiếng nổ lớn, rồi chuyến bay tiếp tục. Thật lạ, khi một tia sét mạnh có thể mang 200.000 ampe và máy bay đang chở hàng tấn nhiên liệu, một phần đáng kể nằm trong cánh.
 
-Video này đi theo dòng điện từ đám mây, xuyên qua máy bay rồi ra ngoài. Các nhà khoa học ở Florida tạo ra sét một cách có chủ ý bằng một quả tên lửa nhỏ và một sợi dây đồng như thế nào, máy bay có thể tự khởi phát tia sét ra sao, chuyện gì đã xảy ra với Apollo 12 ba mươi sáu giây sau khi phóng, vì sao máy bay bị sét đánh để lại một hàng vết cháy như những mũi khâu, một cú sét năm 1963 đã thay đổi quy định cho mọi thùng nhiên liệu như thế nào, và vì sao máy bay sợi carbon phải được lắp lại chiếc lồng kim loại.
+Video này đi theo dòng điện từ đám mây, xuyên qua máy bay rồi ra ngoài. Các nhà khoa học ở Florida tạo ra sét một cách có chủ ý bằng một quả tên lửa nhỏ và một sợi dây đồng như thế nào, máy bay có thể tự khởi phát tia sét ra sao, chuyện gì đã xảy ra với Apollo 12 ba mươi sáu giây sau khi phóng, vì sao trên máy bay bị sét đánh lại có một hàng vết cháy như những mũi khâu, một cú sét năm 1963 đã thay đổi quy định cho mọi thùng nhiên liệu như thế nào, và vì sao máy bay chở khách làm bằng sợi carbon phải được lắp lại chiếc lồng kim loại.
 
 Nguồn: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, quy định Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (tháng 6 năm 2010); Cơ quan Khí tượng Quốc gia Hoa Kỳ (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, sứ mệnh Apollo 12; Boeing, vật liệu composite của 787 Dreamliner; Văn phòng Kiểm toán Chính phủ Hoa Kỳ GAO (máy bay composite); IEEE Spectrum (chống sét cho cánh Boeing 787).
 
@@ -393,7 +393,7 @@ Phụ đề được viết riêng cho video này, không phải tạo tự đ�
 Toàn văn, nguồn và bản dịch: https://theresmoretoit-channel.github.io/vi/videos/what-happens-when-lightning-hits-a-plane/
 
 CHƯƠNG
-00:00 Khoảng một lần mỗi năm
+00:00 Bị sét đánh khoảng một lần mỗi năm
 00:55 Tạo sét có chủ ý
 01:37 Máy bay là một vật dẫn dài và mảnh
 02:23 Apollo 12
@@ -404,7 +404,7 @@ CHƯƠNG
 05:42 Chuyến bay Pan Am 214
 06:34 Ba con đường tới nhiên liệu
 07:23 TWA 800 và nitơ
-08:01 Máy bay composite
+08:01 Máy bay chở khách bằng composite
 09:20 Trở lại điểm khởi đầu
 
 NGUỒN HÌNH ẢNH
@@ -421,9 +421,9 @@ Co se stane, když do letadla udeří blesk?
 ```
 
 ```
-Běžné dopravní letadlo zasáhne blesk zhruba jednou za rok. Pro lidi na palubě to většinou znamená záblesk za okénkem a hlasitou ránu, a let pak pokračuje dál. Je to zvláštní, když silný blesk může nést 200 000 ampér a letadlo veze tuny paliva, velkou část z nich v křídlech.
+Běžné dopravní letadlo zasáhne blesk zhruba jednou za rok. Pro lidi na palubě to většinou znamená záblesk za okénkem a hlasitou ránu a let pak pokračuje dál. Je to zvláštní, když silný blesk může nést 200 000 ampérů a letadlo nese tuny paliva, velkou část z nich v křídlech.
 
-Tohle video sleduje proud od mraku přes letadlo až zase ven. Jak vědci na Floridě vyrábějí blesky schválně pomocí malé rakety a měděného drátu, jak si letadlo dokáže spustit vlastní blesk, co se stalo s Apollem 12 šestatřicet sekund po startu, proč na zasaženém letadle zůstane řada spálenin jako stehy, jak jeden úder blesku v roce 1963 změnil pravidla pro každou palivovou nádrž a proč se do letadel z uhlíkových vláken musela kovová klec vestavět znovu.
+Tohle video sleduje proud od mraku přes letadlo až zase ven. Jak vědci na Floridě vyrábějí blesky schválně pomocí malé rakety a měděného drátu, jak letadlo dokáže samo vyvolat blesk, co se stalo s Apollem 12 šestatřicet sekund po startu, proč na zasaženém letadle zůstane řada spálenin jako stehy, jak jeden úder blesku v roce 1963 změnil pravidla pro každou palivovou nádrž a proč se do dopravních letadel z uhlíkových vláken musela kovová klec vestavět znovu.
 
 Zdroje: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, předpis Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (červen 2010); americká národní meteorologická služba (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, mise Apollo 12; Boeing, kompozity Boeingu 787 Dreamliner; americký Nejvyšší kontrolní úřad GAO (kompozitní letadla); IEEE Spectrum (ochrana křídel Boeingu 787 před bleskem).
 
@@ -432,7 +432,7 @@ Titulky jsou psané pro tohle video, ne strojový přepis. Jako druhá zvuková 
 Celý text, zdroje a překlady: https://theresmoretoit-channel.github.io/cs/videos/what-happens-when-lightning-hits-a-plane/
 
 KAPITOLY
-00:00 Zhruba jednou za rok
+00:00 Zásah zhruba jednou za rok
 00:55 Blesky schválně
 01:37 Letadlo je dlouhý tenký vodič
 02:23 Apollo 12
@@ -443,7 +443,7 @@ KAPITOLY
 05:42 Let Pan Am 214
 06:34 Tři cesty k palivu
 07:23 TWA 800 a dusík
-08:01 Kompozitní letadla
+08:01 Kompozitní dopravní letadla
 09:20 Zpátky na začátku
 
 ZDROJE OBRÁZKŮ
@@ -460,9 +460,9 @@ via NASA Image and Video Library
 ```
 
 ```
-A un avión de pasajeros típico le cae un rayo más o menos una vez al año. Para la gente a bordo suele ser un destello al otro lado de la ventanilla y un golpe fuerte, y el vuelo sigue su camino. Es raro, porque un rayo fuerte puede llevar 200 000 amperios y el avión lleva toneladas de combustible, buena parte dentro de las alas.
+A un avión de pasajeros típico le cae un rayo más o menos una vez al año. Para la gente a bordo suele ser un destello al otro lado de la ventanilla y un fuerte estruendo, y el vuelo sigue su camino. Es raro, porque un rayo fuerte puede llevar 200 000 amperios y el avión lleva toneladas de combustible, buena parte dentro de las alas.
 
-Este vídeo sigue la corriente desde la nube, a través del avión y de vuelta afuera. Cómo los científicos en Florida provocan rayos a propósito con un pequeño cohete y un cable de cobre, cómo un avión puede provocar su propio rayo, qué le pasó al Apolo 12 treinta y seis segundos después del despegue, por qué un avión alcanzado queda con una fila de quemaduras como puntadas, cómo un solo rayo en 1963 cambió las normas de todos los depósitos de combustible y por qué a los aviones de fibra de carbono hubo que volver a ponerles la jaula metálica.
+Este vídeo sigue la corriente desde la nube, a través del avión, hasta que vuelve a salir. Cómo los científicos en Florida provocan rayos a propósito con un pequeño cohete y un cable de cobre, cómo un avión puede provocar su propio rayo, qué le pasó al Apolo 12 treinta y seis segundos después del despegue, por qué un avión alcanzado queda con una fila de quemaduras como puntadas, cómo un solo rayo en 1963 cambió las normas de todos los depósitos de combustible y por qué a los aviones de pasajeros de fibra de carbono hubo que volver a ponerles la jaula metálica.
 
 Fuentes: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, norma Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (junio de 2010); Servicio Meteorológico Nacional de EE. UU. (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, misión Apolo 12; Boeing, materiales compuestos del 787 Dreamliner; Government Accountability Office de EE. UU. (aviones de material compuesto); IEEE Spectrum (protección contra rayos de las alas del Boeing 787).
 
@@ -471,7 +471,7 @@ Los subtítulos están escritos para este vídeo, no generados automáticamente.
 Transcripción completa, fuentes y traducciones: https://theresmoretoit-channel.github.io/es/videos/what-happens-when-lightning-hits-a-plane/
 
 CAPÍTULOS
-00:00 Un rayo al año
+00:00 Un rayo al año, más o menos
 00:55 Rayos a propósito
 01:37 Un avión es un conductor largo y delgado
 02:23 Apolo 12
@@ -482,7 +482,7 @@ CAPÍTULOS
 05:42 El vuelo 214 de Pan Am
 06:34 Tres caminos hacia el combustible
 07:23 El TWA 800 y el nitrógeno
-08:01 Aviones de material compuesto
+08:01 Aviones de pasajeros de material compuesto
 09:20 De vuelta al principio
 
 CRÉDITOS DE LAS IMÁGENES
@@ -501,7 +501,7 @@ Vad händer när blixten slår ner i ett flygplan?
 ```
 Ett vanligt passagerarflygplan träffas av blixten ungefär en gång om året. För dem ombord blir det oftast en ljusblixt utanför fönstret och en hög smäll, och sedan fortsätter flygningen. Det är konstigt, när en kraftig blixt kan leda 200 000 ampere och planet har tonvis med bränsle ombord, mycket av det i vingarna.
 
-Den här videon följer strömmen från molnet, genom planet och ut igen. Hur forskare i Florida skapar blixtar med flit med en liten raket och en koppartråd, hur ett flygplan kan starta en egen blixt, vad som hände Apollo 12 trettiosex sekunder efter starten, varför ett träffat plan får en rad brännmärken som stygn, hur ett enda blixtnedslag 1963 ändrade reglerna för varje bränsletank och varför flygplan av kolfiber fick metallburen inbyggd igen.
+Den här videon följer strömmen från molnet, genom planet och ut igen. Hur forskare i Florida skapar blixtar med flit med en liten raket och en koppartråd, hur ett flygplan självt kan utlösa en blixt, vad som hände Apollo 12 trettiosex sekunder efter starten, varför ett träffat plan får en rad brännmärken som stygn, hur ett enda blixtnedslag 1963 ändrade reglerna för varje bränsletank och varför metallburen behövde byggas in igen i passagerarflygplan av kolfiber.
 
 Källor: Airbus, Safety First: Lightning strikes (2023); FAA, Lessons Learned: Pan Am Flight 214; Civil Aeronautics Board, Aircraft Accident Report: Pan American World Airways Boeing 707-121, Elkton, Maryland (1965); Federal Register 83 FR 47548 (2018), 14 CFR § 25.954 Fuel system lightning protection; 14 CFR § 25.981 Fuel tank ignition prevention; FAA, regeln Fuel Tank Flammability Reduction (2008); Flight Safety Foundation, Aviation Safety World (juni 2010); USA:s nationella vädertjänst (National Weather Service), Lightning and airplanes; Science News, Like a Bolt from Above; Journal of Geophysical Research, Aircraft charging and its influence on triggered lightning; NASA, Apollo 12-uppdraget; Boeing, kompositerna i 787 Dreamliner; amerikanska riksrevisionen GAO (kompositflygplan); IEEE Spectrum (blixtskydd för Boeing 787:ans vingar).
 
@@ -510,7 +510,7 @@ Undertexterna är skrivna för den här videon, inte automatgenererade. Som andr
 Hela texten, källor och översättningar: https://theresmoretoit-channel.github.io/sv/videos/what-happens-when-lightning-hits-a-plane/
 
 KAPITEL
-00:00 Ungefär en gång om året
+00:00 Blixtnedslag ungefär en gång om året
 00:55 Blixtar med flit
 01:37 Ett flygplan är en lång, tunn ledare
 02:23 Apollo 12
@@ -521,7 +521,7 @@ KAPITEL
 05:42 Pan Am Flight 214
 06:34 Tre vägar till bränslet
 07:23 TWA 800 och kväve
-08:01 Kompositflygplan
+08:01 Passagerarflygplan av komposit
 09:20 Tillbaka till början
 
 BILDKÄLLOR

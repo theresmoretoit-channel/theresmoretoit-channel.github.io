@@ -20,7 +20,7 @@ Microsoft twierdzi, że nigdy nie przestał
 świadczyć usług samemu Trybunałowi.
 Był jednak z Trybunałem w kontakcie
 przez cały proces,
-który doprowadził do odłączenia prokuratora.
+w wyniku którego prokurator stracił dostęp do poczty.
 
 <!-- S05 -->
 Dokładny ciąg decyzji jest sporny.
@@ -30,7 +30,7 @@ dotarła do skrzynki odbiorczej w Hadze.
 
 <!-- S06 -->
 A teraz przenieś to na większą skalę.
-Twój urząd skarbowy, twoje szpitale, twoja policja
+Urząd skarbowy, szpitale i policja w twoim kraju
 zależą od oprogramowania i usług
 garstki zagranicznych firm.
 
@@ -38,7 +38,7 @@ garstki zagranicznych firm.
 Czy twój kraj nadal by działał,
 gdyby to oprogramowanie z dnia na dzień podrożało dwukrotnie?
 Albo gdyby jego producentowi
-nie wolno było już wam go sprzedawać?
+nie wolno było już sprzedawać go twojemu krajowi?
 
 <!-- S08 -->
 Rządy to wszystko wiedzą.
@@ -105,7 +105,7 @@ I właśnie dlatego rządy je wybrały.
 <!-- S19 -->
 Urzędnicy już je znają.
 Administratorzy umieją nimi zarządzać.
-Dokumenty i aplikacje są pod nie przygotowane.
+Dokumenty i aplikacje są do nich dostosowane.
 
 <!-- S20 -->
 Kiedy potrzebujesz dwudziestu tysięcy komputerów,
@@ -127,7 +127,7 @@ z dwudziestoma tysiącami pracowników.
 Konta w Active Directory.
 Poczta na Exchange.
 Przepływy pracy w SharePoincie.
-Makra w Excelu, których autorów nikt już nie pamięta.
+Makra w Excelu, o których nikt nie pamięta, że je pisał.
 
 <!-- S24 -->
 Zastąpienie tego to nie kwestia
@@ -155,7 +155,7 @@ Nie musi być nawet
 
 <!-- S28 -->
 Co roku powstaje więcej aplikacji
-na systemie, który już masz.
+opartych na systemie, który już masz.
 Więcej pracowników się go uczy.
 Więcej danych gromadzi się w jego formatach.
 
@@ -205,7 +205,7 @@ w Hadze.
 <!-- S36 -->
 Firma programistyczna nie stoi
 ponad prawem.
-Podlega państwu, z którego pochodzi,
+Podlega prawu kraju, z którego pochodzi,
 w tym jego sankcjom i przepisom eksportowym.
 
 <!-- S37 -->
@@ -249,7 +249,7 @@ firmę, która go obsługuje.
 
 <!-- S44 -->
 Amerykański CLOUD Act z 2018 roku
-pozwala władzom USA, w trybie prawnym,
+pozwala władzom USA, na drodze prawnej,
 żądać od amerykańskich dostawców wydania danych,
 które są w ich posiadaniu, pieczy lub pod ich kontrolą,
 nawet jeśli są przechowywane za granicą.
@@ -269,11 +269,11 @@ nigdy nie trafią do władz USA
 bez wyraźnej zgody Francji?
 
 <!-- S47 -->
-Nie, powiedział, nie mógł.
+Odpowiedział, że nie może tego zagwarantować.
 Dodał jednak, że to się nigdy nie zdarzyło.
 Żadne takie żądanie, jak twierdził,
 nigdy nie dotyczyło europejskiej firmy
-ani instytucji publicznej.
+ani europejskiej instytucji publicznej.
 
 <!-- S48 -->
 Obie odpowiedzi mogą być prawdziwe jednocześnie.
@@ -301,7 +301,7 @@ za powrotem do Windowsa.
 <!-- S52 -->
 Dlaczego Monachium się wycofało,
 wciąż jest przedmiotem sporów.
-Ale migracja komputerów była tylko jedną częścią.
+Ale przejście komputerów na Linuksa było tylko częścią.
 Trudniejsze było wszystko wokół:
 stare aplikacje, wsparcie, użytkownicy
 i polityczna determinacja.
@@ -310,12 +310,12 @@ i polityczna determinacja.
 Inni próbują teraz.
 Niemiecki land Szlezwik-Holsztyn
 przeniósł prawie 80 procent
-stanowisk pracy poza urzędami skarbowymi
+stacji roboczych poza urzędami skarbowymi
 na LibreOffice.
 
 <!-- S53b -->
 Przeniósł prawie 44 tysiące
-skrzynek pocztowych na pocztę open source.
+skrzynek pocztowych na otwarty system pocztowy.
 I twierdzi, że już oszczędza
 ponad 15 milionów euro
 na licencjach.
@@ -350,7 +350,7 @@ i naprawiać o trzeciej w nocy.
 <!-- S57 -->
 Prawdziwym celem
 nie jest więc pozbycie się Microsoftu.
-Tylko dopilnowanie, żeby Microsoft
+Chodzi o to, żeby Microsoft
 nie był jedyną realną opcją.
 
 <!-- S58 -->
@@ -362,8 +362,8 @@ ale chodzi o coś praktycznego.
 <!-- S59 -->
 Żaden kraj nie wyprodukuje każdego chipu
 ani nie napisze każdego programu sam.
-Ale może wiedzieć, gdzie
-są jego krytyczne zależności,
+Ale może wiedzieć, od czego
+zależy jego funkcjonowanie,
 zachować kontrolę nad swoimi danymi
 i wymagać otwartych standardów.
 
@@ -415,13 +415,13 @@ swoich dostawców technologii.
 I możliwość ponownego wyboru.
 
 <!-- S68 -->
-Rząd może wynajmować swoje oprogramowanie.
-Nie powinien wynajmować
+Rząd może wynajmować oprogramowanie od firm.
+Nie powinien wynajmować od nich
 swojej zdolności do działania.
 
 <!-- S69 -->
 Mam więc dla ciebie pytanie.
-Gdyby największy dostawca oprogramowania w twoim kraju
+Gdyby największy dostawca oprogramowania dla twojego kraju
 jutro się wycofał,
 co zepsułoby się jako pierwsze?
 Napisz w komentarzach.

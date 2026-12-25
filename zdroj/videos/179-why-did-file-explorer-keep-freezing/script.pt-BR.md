@@ -84,7 +84,7 @@ Nada acontece.
 Você clica de novo.
 
 <!-- S13d -->
-Continua nada.
+Ainda nada.
 
 <!-- S14 -->
 Depois de uns cinco segundos,
@@ -110,7 +110,7 @@ Um disco lento. Uma unidade de rede.
 Um servidor remoto. Um cálculo pesado.
 Esse trabalho tem que ficar em outro lugar,
 numa thread em segundo plano,
-ou atrás de uma chamada assíncrona.
+ou numa chamada assíncrona.
 
 <!-- S18 -->
 Se você começou com C++ Builder,
@@ -121,7 +121,7 @@ deu de cara com essa regra logo cedo.
 O Android até fica de olho nisso.
 Se a thread principal de um app não responde
 aos comandos por uns cinco segundos,
-o sistema oferece fechar o app.
+o sistema oferece a opção de fechar o app.
 
 <!-- S20 -->
 Porque o usuário não quer saber
@@ -131,7 +131,7 @@ o aplicativo parece quebrado.
 
 <!-- S21 -->
 Então por que não simplesmente passar
-todo o trabalho lento para outra thread
+todo o trabalho demorado para outra thread
 e pronto?
 
 <!-- S22 -->
@@ -180,7 +180,7 @@ que o Explorador vivia fazendo.
 Nas palavras de LeGrow:
 "Ah, esse arquivo do OneDrive
 está disponível ou não?
-Vou fazer uma verificação de rede."
+Vou verificar isso pela rede."
 
 <!-- S29 -->
 Pense no que isso significa.
@@ -189,7 +189,7 @@ Alguns dos arquivos nela
 podem existir só na nuvem.
 
 <!-- S30 -->
-Descobrir isso pode exigir a rede.
+Descobrir isso pode exigir acesso à rede.
 E se essa verificação roda na thread da interface,
 a janela inteira espera a resposta.
 
@@ -213,7 +213,7 @@ Como descreveu
 o site de tecnologia Windows Latest,
 o menu crescia
 e se deslocava sob o cursor
-conforme esses itens iam sendo preenchidos,
+conforme esses itens iam carregando,
 e as pessoas clicavam no item errado.
 
 <!-- S34 -->
@@ -257,7 +257,7 @@ o quanto isso ajuda de verdade.
 Mesmo assim, olhe o que é a correção.
 Não é um novo motor de renderização.
 Não é um novo sistema de arquivos.
-É tirar o trabalho lento da thread
+É tirar o trabalho demorado da thread
 que mantém a janela viva.
 
 <!-- S41 -->
@@ -300,7 +300,7 @@ e muitas outras partes do Windows.
 Cada uma delas foi adicionada
 por alguém, em algum momento,
 e cada acréscimo
-provavelmente parecia inofensivo sozinho.
+provavelmente parecia inofensivo por si só.
 
 <!-- S47 -->
 Alguém pega um atalho.
@@ -311,8 +311,8 @@ por dez coisas que não têm nada a ver.
 
 <!-- S48 -->
 Um componente chama outro.
-Esse pergunta a mais alguém.
-E em algum ponto lá no fim da cadeia,
+Esse, por sua vez, consulta outro.
+E em algum ponto mais adiante na cadeia,
 uma chamada de aparência inocente
 espera pela rede.
 
@@ -334,7 +334,7 @@ e às vezes travavam.
 A Microsoft até tentou
 fazer o Explorador parecer mais rápido.
 Em 2025, começou a testar
-carregar o Explorador em segundo plano,
+o carregamento do Explorador em segundo plano,
 antes mesmo de você abri-lo.
 E em junho de 2026,
 uma atualização acelerou a abertura dele.
@@ -350,12 +350,12 @@ alguma coisa na rede.
 Existe uma diferença
 entre fazer um aplicativo
 parecer mais rápido
-e corrigir o motivo
+e eliminar a causa
 de ele viver travando.
 
 <!-- S54 -->
-E é aqui que fica
-mais interessante do que threads.
+E é aqui que a coisa fica
+mais interessante do que as threads.
 Não há nada de errado
 em o Explorador de Arquivos conhecer o OneDrive.
 
@@ -367,9 +367,9 @@ de um gerenciador de arquivos moderno.
 
 <!-- S56 -->
 O problema começa
-quando a resposta do OneDrive
-decide se o Explorador
-consegue responder a você.
+quando o Explorador só consegue
+responder a você
+se o OneDrive responder.
 Isso já não é integração.
 Isso é dependência.
 
@@ -414,14 +414,14 @@ não foi aplicada com consistência
 conforme o software evoluía.
 
 <!-- S63 -->
-Uma interface que responde na hora
+Uma interface que responde rápido
 não deveria ser algo que você anuncia
 como uma melhoria de desempenho.
 Deveria ser um requisito
 que todo recurso novo tem que cumprir.
 
 <!-- S64 -->
-Às vezes a melhor melhoria
+Às vezes o melhor aprimoramento
 não é mais um recurso.
 Não é mais um assistente,
 mais um painel de recomendações
@@ -438,12 +438,12 @@ esperando pela rede.
 A Microsoft diz
 que agora já fez boa parte disso no Explorador.
 Se isso se confirmar, é uma boa notícia.
-Vamos ver como fica
+Vamos ver qual vai ser a sensação
 quando chegar a todo mundo.
 
 <!-- S67 -->
-Mas a lição é maior
-do que um gerenciador de arquivos.
+Mas a lição vai além
+de um único gerenciador de arquivos.
 Um software não continua bom
 só porque cada recurso funciona.
 Ele continua bom quando as regras
@@ -453,7 +453,7 @@ tanto quanto para o primeiro.
 <!-- S68 -->
 Então aqui vai uma pergunta para você.
 Que programa no seu computador
-ainda trava quando não deveria,
+ainda trava mesmo quando não deveria,
 e o que você acha
 que ele está esperando?
 Conta pra mim nos comentários.

@@ -33,7 +33,7 @@ en başından takip edelim.
 Ve başlangıç buzdur.
 
 <!-- S07 -->
-Bir fırtına bulutu, yükselen havadan bir kuledir,
+Bir fırtına bulutu, yükselen havadan oluşan bir kuledir,
 çoğu zaman 10 kilometreden daha yüksektir.
 Güçlü bir fırtınada
 içerideki hava
@@ -60,7 +60,7 @@ tekrar tekrar,
 bulutun her yerinde.
 
 <!-- S11 -->
-Birbirlerinden her sekişte
+Her çarpışıp ayrıldıklarında
 biraz elektrik yükü yer değiştirir.
 Bulutun en soğuk kısımlarında,
 yaklaşık eksi 15 derecenin altında,
@@ -68,7 +68,7 @@ dolu tanesi genelde negatif yüklü,
 kristal ise pozitif yüklü ayrılır.
 
 <!-- S12 -->
-Sonra yükselen hava onları ayıklar.
+Sonra yükselen hava onları birbirinden ayırır.
 Hafif kristaller onunla tepeye çıkar.
 Ağır dolu taneleri daha aşağıda kalır.
 
@@ -79,19 +79,19 @@ ortadaki bir katmanda ise,
 birkaç kilometre yukarıda,
 negatif yük birikir.
 Fırtınaların içine gönderilen balonlar
-bu sonucu defalarca ölçtü.
+bu dağılımı defalarca ölçtü.
 
 <!-- S14 -->
 Zıt yüklü iki devasa bölge,
-kilometrelerce uzakta.
+birbirinden kilometrelerce uzakta.
 Ve aralarındaki gerilim
 artmaya devam eder.
 
 <!-- S15 -->
 Ama sorun şu.
 Hava çok iyi bir yalıtkandır.
-İçinden zorla bir kıvılcım geçirmek için
-her metre başına
+Bir kıvılcımın havayı delip geçmesi için
+metre başına
 yaklaşık 3 milyon volta ihtiyacın var.
 
 <!-- S16 -->
@@ -116,7 +116,7 @@ Tekrar tekrar.
 Buna daha sonra döneceğiz.
 Çünkü bir yıldırım bir kez başladığında,
 sonra olanlar
-şaşırtıcı ayrıntılarla biliniyor.
+şaşırtıcı derecede ayrıntılı biliniyor.
 
 <!-- S20 -->
 Yere tek seferde
@@ -134,15 +134,15 @@ ve yeniden ilerler.
 <!-- S22 -->
 Her basamak,
 öndeki havanın
-ilk nerede yol verirse oraya gider.
+ilk yol verdiği yere uzanır.
 Yolu kimse seçmez.
 Yol, adım adım bulunur.
 
 <!-- S23 -->
 Yıldırımın zikzak çizmesinin nedeni bu.
 Dallanmasının nedeni de.
-Birkaç basamak aynı anda başarılı olabilir
-ve her biri yoluna devam eder.
+Yıldırım aynı anda birkaç yönde ilerleyebilir
+ve her kol kendi yoluna devam eder.
 
 <!-- S24 -->
 Birkaç kilometre yukarıdaki bir buluttan
@@ -155,7 +155,7 @@ yer cevap vermeye başlar.
 
 <!-- S26 -->
 Yerin yakınındaki alan o kadar güçlenir ki
-onu karşılamak için kıvılcımlar yükselir.
+öncü boşalmayı karşılamak için kıvılcımlar yükselir.
 Ağaçlardan, çatılardan ve direklerden.
 Bazen insanlardan.
 
@@ -184,14 +184,14 @@ Yerden buluta geri,
 ışık hızının yaklaşık üçte biriyle.
 
 <!-- S31 -->
-Çakmanın en parlak kısmı
+Şimşeğin en parlak kısmı
 aşağı değil, yukarı hareket eder.
-Sadece gözlerinin fark edemeyeceği
-kadar hızlıdır.
+Sadece gözlerinin fark etmesi için
+fazlasıyla hızlıdır.
 
 <!-- S32 -->
 Sonra çoğu zaman yeniden olur.
-Taze yük çoğu zaman
+Yeni yük çoğu zaman
 aynı kanala akar
 ve bir boşalma daha gelir.
 Ortalama üç ila beş,
@@ -199,7 +199,7 @@ aralarında saniyenin birkaç yüzde biri.
 
 <!-- S33 -->
 Yıldırımın titreşmesinin nedeni bu.
-Tek bir çakma görmüyorsun.
+Tek bir parlama görmüyorsun.
 Birkaç tane görüyorsun,
 çoğu zaman aynı yerde.
 
@@ -211,7 +211,7 @@ yoldan çekilmeye vakti olmaz.
 <!-- S35 -->
 Basıncı birden
 normalin kat kat üstüne fırlar.
-Sonra dışarı doğru patlar.
+Sonra hava dışarı doğru patlar.
 
 <!-- S36 -->
 O patlama gök gürültüsüdür.
@@ -240,7 +240,7 @@ geriye yalnızca boğuk gümbürtü kalır.
 <!-- S41 -->
 Ses yaklaşık bir kilometreyi
 üç saniyede alır.
-Yani çakmadan gök gürültüsüne kadar say,
+Yani şimşekle gök gürültüsü arasını say,
 üçe böl
 ve ne kadar uzakta olduğunu bilirsin.
 
@@ -253,9 +253,9 @@ başının üstünden geçirir.
 
 <!-- S43 -->
 Ama bunların hepsi
-en ilk basamaktan sonra gelir.
-Bulutun alanının
-atmaya yetmediği o basamaktan.
+o ilk adımdan sonra gelir.
+Hani bulutun alanının
+atmaya gücünün yetmediği adım.
 
 <!-- S44 -->
 Onlarca yıldır
@@ -280,8 +280,8 @@ Ve minik bir kıvılcım büyüyebilir.
 Sorun şu ki
 bir kristal alanı
 yalnızca minicik bir mesafede güçlendirir.
-Bunun koca bir yıldırımı büyütmeye
-yetip yetmediği
+Bunun, kıvılcımın büyüyüp
+koca bir yıldırıma dönüşmesine yetip yetmediği
 hâlâ tartışılıyor.
 
 <!-- S48 -->
@@ -306,35 +306,35 @@ ve onlar da hızlanır.
 <!-- S51 -->
 Neredeyse ışık hızında hareket eden
 bir elektron çığı.
-Ve sıradan bir kıvılcımdan
+Ve sıradan bir kıvılcımın gerektirdiğinden
 çok daha zayıf bir alan ona yeter.
 
 <!-- S52 -->
 Kulağa derli toplu bir teori gibi geliyordu.
 Sonra 1994'te,
 uzayın derinliklerinden gelen
-gama ışını patlamalarını izlemek için yapılmış
+gama ışını patlamalarını yakalamak için yapılmış
 bir NASA uydusuyla çalışan bilim insanları
 tuhaf bir şey bildirdi.
 
 <!-- S53 -->
 Patlamaların bir kısmı
 aşağıdan geliyordu.
-Dünya'daki fırtınalardan.
-Fırtınalar, kaçak elektronlardan
+Dünya'daki gök gürültülü fırtınalardan.
+Fırtınalar, kaçak elektronlar aracılığıyla
 gama ışınları üretiyordu.
 
 <!-- S54 -->
-Kimsenin çözemediği şey,
-yıldırımı başlatanın bu mu olduğu,
-yoksa sadece yıldırımın bir yan ürünü mü olduğu.
+Henüz kesin olarak bilinmeyen şu:
+yıldırımı başlatan bu mu,
+yoksa bu sadece yıldırımın bir yan ürünü mü?
 
 <!-- S54b -->
 2025'te bir ekip,
 kaçak elektronlardan çıkan X ışınlarının
 ilk boşalmayı tetikleyebileceğini öne sürdü.
-Başkaları ise streamer'ları,
-yani buzdan büyüyen sönük kıvılcımları işaret ediyor.
+Başkaları ise streamer'lara işaret ediyor:
+buz kristallerinden büyüyen sönük kıvılcımlar.
 
 <!-- S55 -->
 Saniyede 45 kez
@@ -350,10 +350,10 @@ en tuhaf şey bile değil.
 Roger Jennison,
 bir gece uçuşuyla
 New York'tan Washington'a gidiyordu,
-bir fırtınanın içinden geçerek.
+gök gürültülü bir fırtınanın içinden geçerek.
 
 <!-- S58 -->
-Parlak bir çakma ve bir patlama oldu.
+Parlak bir ışık çaktı ve bir patlama oldu.
 Saniyeler sonra, parlayan bir top,
 yaklaşık 20 santimetre çapında,
 kokpitten çıkıp süzüldü
@@ -390,7 +390,7 @@ yerin üzerinde kayarak.
 
 <!-- S63 -->
 Işığında
-silisyum, demir ve kalsiyum vardı.
+silisyum, demir ve kalsiyum izleri vardı.
 Toprağın elementleri.
 
 <!-- S64 -->
@@ -401,13 +401,13 @@ havada yavaş yavaş yanar
 ve parlayan bir top oluşturur.
 
 <!-- S65 -->
-Ama Jennison'la uyuşmuyor.
+Ama Jennison'ın gördükleriyle uyuşmuyor.
 O uçağın koridorunda
 hiç toprak yoktu.
 
 <!-- S66 -->
 Yıldırım topu tek bir şey olabilir.
-Ya da birbirine benzeyen
+Ya da tesadüfen birbirine benzeyen
 birkaç farklı şey.
 
 <!-- S67 -->

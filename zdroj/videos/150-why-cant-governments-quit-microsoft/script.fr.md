@@ -12,7 +12,7 @@ Pas à cause d'une panne de courant.
 <!-- S03 -->
 En février, les États-Unis
 l'avaient placé sous sanctions.
-Et sa messagerie tournait sur Microsoft,
+Et sa messagerie était hébergée par Microsoft,
 une entreprise américaine.
 
 <!-- S04 -->
@@ -20,7 +20,7 @@ Microsoft affirme n'avoir jamais cessé
 de fournir ses services à la Cour elle-même.
 Mais l'entreprise était en contact avec la Cour
 tout au long du processus
-qui a abouti à sa déconnexion.
+qui a privé le procureur de sa messagerie.
 
 <!-- S05 -->
 L'enchaînement exact des décisions est contesté.
@@ -29,8 +29,8 @@ Une sanction signée à Washington
 a atteint une boîte mail à La Haye.
 
 <!-- S06 -->
-Maintenant, change d'échelle.
-Ton fisc, tes hôpitaux, ta police
+Maintenant, imagine ça à grande échelle.
+Le fisc, les hôpitaux, la police de ton pays
 dépendent tous de logiciels et de services
 d'une poignée d'entreprises étrangères.
 
@@ -83,7 +83,7 @@ presque chaque couche du numérique européen.
 <!-- S15 -->
 Alors comment en est-on arrivé là ?
 Surtout par des décisions raisonnables,
-une à une.
+prises une à une.
 
 <!-- S16 -->
 Un État moderne
@@ -126,14 +126,14 @@ de vingt mille agents.
 <!-- S23 -->
 Des comptes dans Active Directory.
 La messagerie sur Exchange.
-Des procédures dans SharePoint.
+Des flux de travail dans SharePoint.
 Des macros Excel que personne ne se souvient d'avoir écrites.
 
 <!-- S24 -->
 Remplacer tout ça, ce n'est pas juste
 installer Linux et LibreOffice.
 Tu migres les documents, tu réécris les applications,
-tu reconfigures les accès, tu formes à nouveau les gens
+tu refais l'authentification, tu formes à nouveau les gens
 et tu testes tout.
 
 <!-- S25 -->
@@ -187,14 +187,14 @@ et d'un coût disproportionné.
 <!-- S33 -->
 Puis il dit quelque chose de surprenant.
 Dans le cloud, les avantages
-d'être enfermé chez un fournisseur
+de dépendre d'un seul fournisseur
 peuvent souvent l'emporter sur les inconvénients.
 
 <!-- S34 -->
 La question n'est donc pas
 comment éviter toute dépendance.
 C'est impossible.
-C'est de savoir si tu sais lesquelles tu as,
+C'est de savoir de quoi tu dépends,
 et s'il existe une vraie porte de sortie.
 
 <!-- S35 -->
@@ -203,9 +203,9 @@ Le plus gros, c'est ce qui s'est passé
 à La Haye.
 
 <!-- S36 -->
-Un éditeur de logiciels ne flotte pas
+Un éditeur de logiciels n'est pas
 au-dessus des lois.
-Il obéit au pays dont il relève,
+Il est soumis au droit de son pays,
 y compris à ses sanctions et à ses règles d'exportation.
 
 <!-- S37 -->
@@ -244,7 +244,7 @@ dans un centre de données sur son propre territoire.
 
 <!-- S43 -->
 Mais l'endroit où se trouve un serveur
-ne décide pas des lois qui s'appliquent
+ne détermine pas quelles lois s'appliquent
 à l'entreprise qui l'exploite.
 
 <!-- S44 -->
@@ -273,7 +273,7 @@ Non, a-t-il dit, il ne le pouvait pas.
 Mais il a ajouté que ce n'était jamais arrivé.
 Aucune demande de ce type, selon lui,
 n'avait jamais concerné une entreprise européenne
-ou un organisme public.
+ou un organisme public européen.
 
 <!-- S48 -->
 Les deux réponses peuvent être vraies à la fois.
@@ -301,7 +301,7 @@ le retour à Windows.
 <!-- S52 -->
 Pourquoi Munich a fait marche arrière
 fait encore débat.
-Mais la migration des postes n'était qu'une partie.
+Mais migrer les postes n'était qu'une partie du travail.
 Le plus dur, c'était tout le reste :
 les vieilles applications, le support, les utilisateurs
 et la volonté politique.
@@ -310,7 +310,7 @@ et la volonté politique.
 D'autres essaient maintenant.
 Le Land allemand de Schleswig-Holstein
 a fait passer près de 80 %
-de ses postes de travail, hors administration fiscale,
+de ses postes de travail, hors centres des impôts,
 à LibreOffice.
 
 <!-- S53b -->
@@ -318,14 +318,14 @@ Il a migré près de 44 000
 boîtes mail vers une messagerie open source.
 Et il affirme économiser déjà
 plus de 15 millions d'euros
-de licences.
+en frais de licence.
 
 <!-- S53c -->
 À la Chancellerie du Land,
 plus de deux cents personnes
 travaillent désormais sous Linux.
 Une vingtaine de postes attendent encore,
-liés à des applications spécialisées.
+car ils dépendent d'applications spécialisées.
 
 <!-- S54 -->
 Et la Cour pénale internationale,
@@ -362,8 +362,8 @@ mais l'idée est concrète.
 <!-- S59 -->
 Aucun pays ne peut fabriquer chaque puce
 et écrire chaque programme lui-même.
-Mais il peut savoir où
-se trouvent ses dépendances critiques,
+Mais il peut savoir quelles sont
+ses dépendances critiques,
 garder le contrôle de ses données
 et exiger des standards ouverts.
 
@@ -376,7 +376,7 @@ technologiquement impuissant.
 <!-- S61 -->
 Voici un test simple.
 Si ton plus gros fournisseur de logiciels
-cessait de te servir demain,
+cessait demain de te fournir ses services,
 pourrais-tu encore accéder à tes propres données ?
 
 <!-- S62 -->
@@ -398,8 +398,8 @@ et testé avant la crise,
 pas pendant.
 
 <!-- S65 -->
-Acheter des logiciels à une entreprise
-n'est pas l'erreur.
+Acheter des logiciels à une entreprise,
+ce n'est pas ça, l'erreur.
 Les entreprises les conçoivent souvent bien mieux
 que les États ne le pourraient jamais.
 
@@ -415,7 +415,7 @@ ses fournisseurs de technologie.
 Et pouvoir choisir à nouveau.
 
 <!-- S68 -->
-Un gouvernement peut louer ses logiciels.
+Un gouvernement peut louer les logiciels qu'il utilise.
 Il ne devrait pas louer
 sa capacité à fonctionner.
 

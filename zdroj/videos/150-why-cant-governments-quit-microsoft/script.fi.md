@@ -12,15 +12,15 @@ Vaan Washingtonissa tehdyn allekirjoituksen takia.
 <!-- S03 -->
 Saman vuoden helmikuussa Yhdysvallat
 oli asettanut hänet pakotteiden kohteeksi.
-Ja hänen sähköpostinsa pyöri Microsoftilla,
-amerikkalaisella yhtiöllä.
+Ja hänen sähköpostipalvelunsa tarjosi Microsoft,
+amerikkalainen yhtiö.
 
 <!-- S04 -->
-Microsoft sanoo, ettei se koskaan lopettanut
-palvelujaan itse tuomioistuimelle.
+Microsoft sanoo, ettei se koskaan lakannut
+palvelemasta itse tuomioistuinta.
 Mutta se oli yhteydessä tuomioistuimeen
 koko sen prosessin ajan,
-joka johti hänen yhteytensä katkaisuun.
+jonka myötä hän menetti pääsyn sähköpostiinsa.
 
 <!-- S05 -->
 Päätösten tarkka ketju on kiistanalainen.
@@ -30,7 +30,7 @@ ulottui postilaatikkoon Haagissa.
 
 <!-- S06 -->
 Kuvittele nyt sama isommassa mittakaavassa.
-Verottajasi, sairaalasi, poliisisi
+Maasi verohallinto, sairaalat ja poliisi
 ovat kaikki riippuvaisia ohjelmistoista ja palveluista,
 joita tarjoaa kourallinen ulkomaisia yhtiöitä.
 
@@ -38,7 +38,7 @@ joita tarjoaa kourallinen ulkomaisia yhtiöitä.
 Toimisiko maasi yhä,
 jos ohjelmiston hinta tuplaantuisi yhdessä yössä?
 Tai jos sen valmistaja
-ei enää saisi myydä sitä teille?
+ei enää saisi myydä sitä sinulle?
 
 <!-- S08 -->
 Hallitukset tietävät kaiken tämän.
@@ -127,14 +127,14 @@ jossa on kaksikymmentätuhatta työntekijää.
 Tilit Active Directoryssa.
 Sähköposti Exchangessa.
 Työnkulut SharePointissa.
-Excel-makroja, joiden kirjoittamista kukaan ei muista.
+Excel-makroja, joita kukaan ei muista kirjoittaneensa.
 
 <!-- S24 -->
 Sen korvaaminen ei ole vain
 Linuxin ja LibreOfficen asentamista.
 Siirrät asiakirjat, kirjoitat sovellukset uudelleen,
-rakennat kirjautumiset uudestaan, koulutat ihmiset uudelleen
-ja testaat kaiken.
+rakennat kirjautumisjärjestelmän uudelleen,
+koulutat ihmiset uudelleen ja testaat kaiken.
 
 <!-- S25 -->
 Ja teet sen
@@ -221,7 +221,7 @@ ja paljon rahaa.
 
 <!-- S39 -->
 Mutta Haagin tuomioistuin
-näyttää riskin todellisen muodon.
+näyttää, millainen riski todella on.
 Ei koko maa pimenemässä.
 Yksi ihminen, toisen hallituksen tähtäimessä.
 
@@ -237,8 +237,8 @@ Vuokraamasi palvelu on olemassa
 vain niin kauan kuin joku sitä tarjoaa.
 
 <!-- S42 -->
-Mikä tuo meidät dataan.
-Hallitus voi säilyttää tiedostonsa
+Tästä päästään dataan.
+Valtio voi säilyttää tiedostonsa
 datakeskuksessa omien rajojensa sisällä.
 Se kuulostaa rauhoittavalta.
 
@@ -256,7 +256,7 @@ vaikka se olisi tallennettu ulkomaille.
 
 <!-- S45 -->
 Kesäkuussa 2025
-Ranskan senaatti kuulusteli
+Ranskan senaatti kuuli
 Microsoft Francen
 yhteiskuntasuhteiden ja lakiasioiden johtajaa,
 joka todisti valaehtoisesti.
@@ -269,11 +269,11 @@ ei koskaan luovutettaisi Yhdysvaltain viranomaisille
 ilman Ranskan nimenomaista suostumusta?
 
 <!-- S47 -->
-Ei, hän sanoi, ei pystynyt.
+Ei pystynyt, hän sanoi.
 Mutta hän lisäsi, ettei niin ollut koskaan käynyt.
 Yksikään tällainen pyyntö ei hänen mukaansa
-ollut koskaan koskenut eurooppalaista yritystä
-tai julkista toimijaa.
+ollut koskaan koskenut yritystä
+tai julkista toimijaa Euroopassa.
 
 <!-- S48 -->
 Molemmat vastaukset voivat olla totta yhtä aikaa.
@@ -295,8 +295,8 @@ omaan Linuxiinsa nimeltä LiMux.
 <!-- S51 -->
 Vuonna 2017, kolme vuotta sen jälkeen
 kun uusi pormestari aloitti,
-kaupunginvaltuusto äänesti
-paluusta Windowsiin.
+kaupunginvaltuusto päätti äänestyksellä
+palata Windowsiin.
 
 <!-- S52 -->
 Miksi München perääntyi,
@@ -310,12 +310,12 @@ ja poliittinen sitoutuminen.
 Toiset yrittävät nyt.
 Saksan Schleswig-Holsteinin osavaltio
 on siirtänyt lähes 80 prosenttia
-verohallinnon ulkopuolisista työasemistaan
+verotoimistojen ulkopuolisista työasemistaan
 LibreOfficeen.
 
 <!-- S53b -->
 Se on siirtänyt lähes 44 000
-postilaatikkoa avoimen lähdekoodin sähköpostiin.
+postilaatikkoa avoimen lähdekoodin sähköpostijärjestelmään.
 Ja se kertoo säästävänsä jo
 yli 15 miljoonaa euroa
 lisenssimaksuissa.
@@ -362,7 +362,7 @@ mutta ajatus on käytännöllinen.
 <!-- S59 -->
 Mikään maa ei pysty valmistamaan jokaista sirua
 ja kirjoittamaan jokaista ohjelmaa itse.
-Mutta se voi tietää, missä
+Mutta se voi tietää, mitkä
 sen kriittiset riippuvuudet ovat,
 pitää datansa hallinnassaan
 ja vaatia avoimia standardeja.
@@ -370,7 +370,7 @@ ja vaatia avoimia standardeja.
 <!-- S60 -->
 Tavoite ei ole tulla
 teknologisesti eristetyksi.
-Vaan olla tulematta
+Vaan välttää joutumasta
 teknologisesti avuttomaksi.
 
 <!-- S61 -->
@@ -400,12 +400,12 @@ ei sen aikana.
 <!-- S65 -->
 Ohjelmiston ostaminen yritykseltä
 ei ole virhe.
-Yritykset tekevät sen usein paljon paremmin
+Yritykset tekevät ohjelmistoja usein paljon paremmin
 kuin valtiot koskaan pystyisivät.
 
 <!-- S66 -->
 Virhe on joutua tilaan, jossa
-ei pysty toimimaan ilman niitä.
+ei pysty toimimaan ilman näitä yrityksiä.
 
 <!-- S67 -->
 Lopulta juuri sitä
@@ -415,7 +415,7 @@ teknologiatoimittajansa.
 Ja kykyä valita uudelleen.
 
 <!-- S68 -->
-Hallitus voi vuokrata ohjelmistonsa.
+Hallitus voi vuokrata käyttämänsä ohjelmistot.
 Sen ei pitäisi vuokrata
 kykyään toimia.
 

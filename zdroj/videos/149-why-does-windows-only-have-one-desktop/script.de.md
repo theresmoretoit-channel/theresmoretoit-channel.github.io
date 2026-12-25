@@ -71,11 +71,11 @@ Keiner davon braucht eine Taskleiste.
 Beende den Explorer im Task-Manager,
 und Taskleiste und Symbole verschwinden...
 aber der Editor, dein Browser,
-jedes andere Fenster läuft weiter.
+und alle anderen Fenster funktionieren weiter.
 
 <!-- S14 -->
 Starte ihn neu, und der Desktop ist wieder da.
-Einen deutlicheren Beweis gibt es kaum,
+Einen deutlicheren Beweis dafür gibt es kaum,
 dass der Desktop nur ein weiteres Programm ist.
 
 <!-- S14b -->
@@ -89,7 +89,7 @@ einen einfachen Knopf dafür gegeben.
 
 <!-- S15 -->
 Drei Begriffe werden hier gern verwechselt.
-Die Shell ist das, von wo aus du Dinge startest:
+Die Shell ist die Oberfläche, über die du Programme startest:
 die Taskleiste, die Menüs, der Desktop.
 Ein Fenstermanager steuert, wie Fenster
 platziert, gestapelt und fokussiert werden.
@@ -99,9 +99,9 @@ verbindet das alles zu einer einheitlichen Oberfläche.
 <!-- S16 -->
 Unter Linux lassen sich diese Teile
 auf viele verschiedene Arten kombinieren.
-Unter Windows ersetzt ein Austausch der Shell
-weder die Fensterverwaltung des Systems
-noch die Art, wie Anwendungen ihre Fensterrahmen zeichnen.
+Unter Windows lässt ein Austausch der Shell
+die Fensterverwaltung des Systems unberührt,
+ebenso die Art, wie Anwendungen ihre Fensterrahmen zeichnen.
 
 <!-- S17 -->
 Das hielt die Leute nicht davon ab, es zu versuchen.
@@ -110,12 +110,12 @@ und einen Ersatz für den Programm-Manager kaufen.
 
 <!-- S18 -->
 Norton Desktop for Windows
-gab dir einen eigenen Desktop,
-eigene Dateiwerkzeuge und einen eigenen Launcher,
+brachte seinen eigenen Desktop,
+eigene Dateiwerkzeuge und einen eigenen Launcher mit,
 und darunter lief dasselbe Windows.
 
 <!-- S19 -->
-Manche Computerhersteller tauschten ihn aus,
+Manche Computerhersteller ersetzten den Programm-Manager,
 bevor der Kunde den Rechner überhaupt einschaltete.
 Packard Bells Navigator empfing Käufer
 mit einem Haus, durch das man Raum für Raum gehen konnte.
@@ -180,7 +180,7 @@ für alles andere.
 Und zum Teil wegen Linux.
 Dort war es normal, sich seinen Desktop auszusuchen,
 und manche Windows-Nutzer wollten
-dieselbe Wahl.
+dieselbe Wahl haben.
 
 <!-- S31 -->
 Die meisten dieser Projekte gibt es nicht mehr.
@@ -255,7 +255,7 @@ Ein Administrator legt das Programm fest,
 und nach der Anmeldung ist dieses Programm der ganze Desktop.
 
 <!-- S43 -->
-Aber es gibt ihn nur
+Den Shell Launcher gibt es aber nur
 in den Editionen Enterprise, Education
 und IoT Enterprise.
 
@@ -273,7 +273,7 @@ Sondern weil der Desktop das Produkt ist.
 
 <!-- S46 -->
 Unter Linux hast du beim Desktop die Wahl.
-Manche Distributionen lassen dich einen aussuchen,
+Manche Distributionen fordern dich auf, einen auszuwählen,
 während du noch installierst.
 KDE Plasma, GNOME, Xfce, Cinnamon...
 

@@ -48,9 +48,9 @@ Hãy theo chân một ly bia.
 <!-- S10 -->
 Nó chứa khoảng 18 gam
 cồn nguyên chất, tức ethanol.
-Một phân tử nhỏ, đơn giản,
+Đó là một phân tử nhỏ, đơn giản,
 hòa tan trong nước
-và lách qua được các màng chất béo.
+và lách qua được các màng lipid.
 
 <!-- S11 -->
 Vì thế nó di chuyển rất dễ dàng.
@@ -60,8 +60,8 @@ phần còn lại ở ruột non.
 
 <!-- S12 -->
 Từ đó nó đi vào máu
-và lan vào nước
-của gần như mọi mô trong cơ thể.
+và lan vào phần nước
+trong gần như mọi mô của cơ thể.
 Cơ bắp, các cơ quan, não.
 
 <!-- S13 -->
@@ -69,10 +69,10 @@ Nó thậm chí đến được thai nhi.
 Nhau thai không ngăn được nó.
 
 <!-- S14 -->
-Trong não, cồn khuếch đại GABA,
+Trong não, cồn khuếch đại tác dụng của GABA,
 tín hiệu chính bảo các nơ-ron
 hãy dịu xuống,
-và làm yếu glutamate,
+và làm yếu tác dụng của glutamate,
 tín hiệu bảo chúng phát xung.
 
 <!-- S15 -->
@@ -80,7 +80,7 @@ Vậy cảm giác thư giãn đó
 không phải là não hoạt động tốt hơn.
 Mà là não đang bị làm chậm lại.
 Trước tiên là khả năng phán đoán,
-rồi thời gian phản xạ, rồi thăng bằng.
+rồi đến khả năng phản ứng, rồi thăng bằng.
 
 <!-- S16 -->
 Hơn 90 % lượng cồn
@@ -97,8 +97,8 @@ Nhưng không có cách nào tích trữ cồn.
 Vì vậy gan phải xử lý nó
 ngay khi nó đến.
 Và trong lúc làm việc đó,
-cồn làm thay đổi hóa học
-của chính lá gan.
+cồn làm thay đổi các quá trình hóa học
+ngay trong lá gan.
 
 <!-- S19 -->
 Bước đầu tiên do một enzyme
@@ -107,7 +107,7 @@ Nó tách hai nguyên tử hydro khỏi ethanol,
 và thứ còn lại là acetaldehyde.
 
 <!-- S20 -->
-Đó chính là chất của những khuôn mặt đỏ.
+Đó chính là chất khiến mặt người ta đỏ bừng.
 Và nó phản ứng mạnh hơn nhiều
 và gây hại cho tế bào hơn nhiều
 so với chính ethanol.
@@ -151,8 +151,8 @@ hoạt động chậm hơn nhiều.
 
 <!-- S27 -->
 Với một bản sao lỗi,
-nó chỉ chạy được một phần nhỏ tốc độ bình thường.
-Với hai bản sao lỗi, nó gần như không chạy.
+nó chỉ hoạt động bằng một phần nhỏ tốc độ bình thường.
+Với hai bản sao lỗi, nó gần như không hoạt động.
 Acetaldehyde tích tụ lại,
 và khuôn mặt đỏ lên.
 
@@ -197,7 +197,7 @@ và mỡ bắt đầu tích tụ.
 <!-- S34 -->
 Đó là lý do mỡ tích tụ trong gan
 ở hơn 9 trên 10 người
-uống trên 60 gam mỗi ngày,
+uống trên 60 gam cồn mỗi ngày,
 khoảng ba ly rưỡi bia,
 trong ít nhất 2 tuần.
 
@@ -209,7 +209,7 @@ và gan nhiễm mỡ có thể hồi phục
 trong vòng vài tuần.
 
 <!-- S36 -->
-Nhưng nhiều năm uống nhiều
+Nhưng uống nhiều suốt nhiều năm
 có thể gây viêm,
 rồi đến xơ hóa.
 Khi xơ hóa lan rộng,
@@ -241,17 +241,17 @@ Bạn chỉ bị mất nước thôi.
 Nhưng thời điểm lại không khớp với lời giải thích đó.
 
 <!-- S42 -->
-Cơn nôn nao lên đến đỉnh
+Cơn nôn nao lên đến đỉnh điểm
 khi lượng cồn trong máu
 gần về không.
-Cồn trong người đã gần hết,
+Cồn trong máu đã hết,
 và đó lại là lúc khó chịu nhất.
 
 <!-- S43 -->
-Và khi các nhà nghiên cứu đo
+Và khi các nhà nghiên cứu kiểm tra
 những người đang nôn nao,
 các chỉ dấu mất nước
-không phản ánh đáng tin cậy mức độ họ thấy tệ.
+không cho biết một cách đáng tin cậy họ khó chịu đến đâu.
 Mất nước có góp phần.
 Chỉ là nó không phải chuyện chính.
 
@@ -263,17 +263,17 @@ Nhưng có vài yếu tố liên quan.
 <!-- S45 -->
 Một là hệ miễn dịch.
 Sau khi uống nhiều,
-các tín hiệu thúc đẩy viêm
-tăng lên trong máu,
-cùng loại khiến bạn thấy mệt mỏi
+nồng độ các chất tín hiệu gây viêm
+trong máu tăng lên,
+cùng loại khiến bạn thấy khó chịu
 khi bị sốt.
 
 <!-- S46 -->
 Yếu tố khác là giấc ngủ.
 Một liều lớn hơn có thể giúp bạn
 ngủ nhanh hơn.
-Nhưng nó phá vỡ nửa sau
-của đêm.
+Nhưng nó làm giấc ngủ bị gián đoạn
+vào nửa sau của đêm.
 Bạn thức dậy sớm,
 và thấy mệt mỏi.
 
@@ -281,7 +281,7 @@ và thấy mệt mỏi.
 Còn về cách chữa,
 các tổng quan nghiên cứu
 không tìm thấy phương thuốc nào
-có bằng chứng thuyết phục.
+có bằng chứng thuyết phục về hiệu quả.
 Cách chữa đáng tin duy nhất là thời gian.
 
 <!-- S48 -->
@@ -297,7 +297,7 @@ xếp đồ uống có cồn vào Nhóm 1.
 Gây ung thư cho người.
 
 <!-- S50 -->
-Đó là cùng nhóm với hút thuốc lá.
+Hút thuốc lá cũng thuộc nhóm này.
 Nghe có vẻ đáng báo động,
 cho đến khi bạn thấy trong đó còn có gì.
 Thịt chế biến sẵn. Bức xạ mặt trời.
@@ -317,7 +317,7 @@ gan, đại trực tràng,
 và ở phụ nữ, vú.
 
 <!-- S53 -->
-Acetaldehyde là một phần lớn lý do.
+Một nguyên nhân quan trọng là acetaldehyde.
 Nó làm hỏng DNA,
 và tổn thương không được sửa chữa
 có thể trở thành đột biến.
@@ -326,7 +326,7 @@ có thể trở thành đột biến.
 Nhưng đó không phải con đường duy nhất.
 Rượu bia còn làm tăng nồng độ estrogen,
 điều này quan trọng với ung thư vú.
-Và nó tạo ra các phân tử oxy phản ứng
+Và nó tạo ra các dạng oxy hoạt tính
 gây hại cho tế bào theo cách riêng.
 
 <!-- S55 -->
@@ -351,8 +351,8 @@ Họ tạo ra nhiều acetaldehyde hơn
 từ mỗi ly.
 Và những người trong số họ vẫn uống,
 nhất là uống nhiều,
-có nguy cơ cao gấp nhiều lần
-bị ung thư thực quản
+có nguy cơ ung thư thực quản
+cao gấp nhiều lần
 so với những người uống cùng lượng
 mà không mang biến thể đó.
 
@@ -360,7 +360,7 @@ mà không mang biến thể đó.
 Đó là một trong những dấu hiệu rõ nhất
 cho thấy mối liên hệ với acetaldehyde
 không chỉ là lý thuyết.
-Một gen làm tăng acetaldehyde
+Một gen làm tăng nồng độ acetaldehyde
 cũng làm tăng nguy cơ.
 
 <!-- S60 -->
@@ -389,8 +389,8 @@ hoặc từng có vấn đề với rượu bia.
 
 <!-- S65 -->
 Xếp họ vào nhóm không uống,
-và người uống vừa phải trông khỏe mạnh
-khi so sánh.
+thì so ra, người uống vừa phải
+trông khỏe mạnh hơn.
 Các nhà nghiên cứu gọi họ là "người bỏ rượu vì bệnh".
 
 <!-- S66 -->
@@ -399,9 +399,9 @@ bản thân rượu bia làm gì,
 mà không bị kiểu sai lệch đó?
 
 <!-- S67 -->
-Bạn không thể chia ngẫu nhiên
+Bạn không thể phân ngẫu nhiên
 nửa triệu người
-để uống rượu suốt 20 năm.
+vào nhóm uống rượu suốt 20 năm.
 
 <!-- S68 -->
 Nhưng tự nhiên đã làm một điều gần giống thế.
@@ -437,10 +437,10 @@ lẽ ra phải bị đột quỵ nhiều hơn.
 <!-- S73 -->
 Họ không bị đột quỵ nhiều hơn.
 Nguy cơ đột quỵ tăng đều
-theo lượng mà gen dự đoán
-người ta sẽ uống.
-Đoạn trũng thể hiện tác dụng bảo vệ
-đơn giản là không có.
+theo lượng uống được dự đoán
+dựa trên gen.
+Mức giảm nguy cơ nhờ tác dụng bảo vệ
+đơn giản là không xuất hiện.
 
 <!-- S74 -->
 Với nhồi máu cơ tim,
@@ -449,8 +449,8 @@ Nhưng với đột quỵ, ly rượu tốt cho sức khỏe
 đã không vượt qua được phép thử.
 
 <!-- S75 -->
-Những khuôn mặt đỏ
-mà chỉ một ly bia có thể gây ra
+Hiện tượng đỏ mặt
+mà chỉ một ly bia cũng có thể gây ra
 đã giúp giải đáp một câu hỏi
 mà các nghiên cứu thông thường khó trả lời.
 
@@ -459,22 +459,22 @@ Vậy điều đó có nghĩa là
 một ly bia là nguy hiểm?
 
 <!-- S77 -->
-Không, không theo nghĩa kịch tính nào cả.
+Không, không đến mức đáng sợ như vậy.
 Nguy cơ tăng theo liều lượng.
 Thỉnh thoảng một ly,
 nguy cơ tăng thêm là nhỏ.
 Nhưng không phải bằng không.
 
 <!-- S78 -->
-Hãy gắn một con số.
+Hãy xem con số cụ thể.
 Dựa trên dữ liệu của Úc,
-được tính lại theo cỡ đồ uống của Mỹ,
+được quy đổi theo đơn vị cồn tiêu chuẩn của Mỹ,
 khoảng 17 trên 100 phụ nữ
-uống ít hơn 1 ly mỗi tuần
+uống ít hơn 1 đơn vị cồn mỗi tuần
 sẽ mắc một loại ung thư liên quan đến rượu bia.
 
 <!-- S79 -->
-Ở mức 1 ly mỗi ngày,
+Ở mức 1 đơn vị cồn mỗi ngày,
 ước tính là khoảng 19.
 Đó là mức trung bình của cả một cộng đồng,
 không phải dự báo cho bất kỳ người phụ nữ cụ thể nào.
@@ -488,15 +488,15 @@ chưa có mức uống nào
 Đó là ý của các cơ quan y tế
 khi họ nói không có mức an toàn.
 Không phải một ly rượu vang sẽ làm hại bạn,
-mà là không ai có thể hứa rằng nó sẽ không.
+mà là không ai có thể hứa rằng nó sẽ không gây hại.
 
 <!-- S82 -->
 Chỉ trong vài phút, cồn đến được
-gần như mọi bộ phận của bạn,
+gần như mọi bộ phận trong cơ thể bạn,
 và làm chậm cơ quan bạn dùng để suy nghĩ.
 
 <!-- S83 -->
-Và trên đường phân giải nó,
+Và trong quá trình phân giải nó,
 cơ thể bạn tạo ra một thứ
 độc hại hơn chính thứ bạn đã uống.
 

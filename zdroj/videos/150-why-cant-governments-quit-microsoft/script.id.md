@@ -12,7 +12,7 @@ Tapi karena sebuah tanda tangan di Washington.
 <!-- S03 -->
 Februari tahun itu, Amerika Serikat
 menjatuhkan sanksi kepadanya.
-Dan emailnya berjalan di Microsoft,
+Dan emailnya memakai layanan Microsoft,
 perusahaan Amerika.
 
 <!-- S04 -->
@@ -20,17 +20,17 @@ Microsoft bilang tidak pernah berhenti
 melayani mahkamah itu sendiri.
 Tapi Microsoft terus berhubungan dengan mahkamah
 sepanjang proses
-yang berujung pada pemutusan aksesnya.
+yang berujung pada putusnya akses email sang jaksa.
 
 <!-- S05 -->
-Rantai keputusan persisnya masih diperdebatkan.
+Urutan persis keputusannya masih diperdebatkan.
 Tapi ketergantungannya tidak.
 Sanksi yang ditandatangani di Washington
 sampai ke kotak masuk di Den Haag.
 
 <!-- S06 -->
 Sekarang bayangkan dalam skala besar.
-Kantor pajakmu, rumah sakitmu, polisimu
+Kantor pajak, rumah sakit, dan polisi di negaramu
 semuanya bergantung pada perangkat lunak dan layanan
 dari segelintir perusahaan asing.
 
@@ -38,7 +38,7 @@ dari segelintir perusahaan asing.
 Apakah negaramu masih bisa berfungsi
 kalau harga perangkat lunak itu tiba-tiba naik dua kali lipat?
 Atau kalau pembuatnya
-tidak lagi diizinkan menjualnya kepada kalian?
+tidak lagi diizinkan menjualnya ke negaramu?
 
 <!-- S08 -->
 Pemerintah tahu semua ini.
@@ -64,7 +64,7 @@ untuk kementerian dan lembaga negara lainnya.
 
 <!-- S12 -->
 Itu batas atas, bukan tagihan.
-Uangnya dibelanjakan pesanan demi pesanan,
+Uangnya dikeluarkan per pesanan,
 lewat tender kecil di antara pemasok yang disetujui.
 
 <!-- S13 -->
@@ -93,7 +93,7 @@ catatan pertanahan, panggilan darurat.
 
 <!-- S17 -->
 Dan di dalam kantornya,
-perangkat lunaknya pasti sudah kamu kenal.
+perangkat lunaknya terlihat sangat familier.
 Windows. Office. Outlook.
 Active Directory. Teams.
 
@@ -127,7 +127,7 @@ dengan dua puluh ribu pegawai.
 Akun di Active Directory.
 Email di Exchange.
 Alur kerja di SharePoint.
-Makro Excel yang tak ada yang ingat siapa pembuatnya.
+Makro Excel yang tak seorang pun ingat pernah menulisnya.
 
 <!-- S24 -->
 Menggantinya bukan sekadar
@@ -179,16 +179,16 @@ semua orang di meja itu tahu.
 
 <!-- S32 -->
 Pemerintah Inggris
-punya panduan resmi tepat soal ini.
+punya panduan resmi persis tentang hal ini.
 Panduan itu memperingatkan bahwa berganti penyedia
 bisa menjadi sulit, memakan waktu,
 dan mahal secara tidak proporsional.
 
 <!-- S33 -->
 Lalu panduan itu mengatakan sesuatu yang mengejutkan.
-Di cloud, keuntungan
-terkunci pada satu pemasok
-sering kali bisa lebih besar daripada kerugiannya.
+Di cloud, bergantung pada satu pemasok
+sering kali bisa lebih banyak untungnya
+daripada ruginya.
 
 <!-- S34 -->
 Jadi pertanyaannya bukan
@@ -209,7 +209,7 @@ Ia tunduk pada negara asalnya,
 termasuk sanksi dan aturan ekspornya.
 
 <!-- S37 -->
-Hampir selalu, itu tidak berpengaruh apa-apa.
+Biasanya, itu sama sekali tidak berpengaruh.
 Sampai hubungan antara dua negara
 memburuk.
 
@@ -251,7 +251,7 @@ bagi perusahaan yang mengelolanya.
 CLOUD Act Amerika tahun 2018
 memungkinkan otoritas AS, lewat proses hukum,
 mewajibkan penyedia Amerika menyerahkan data
-yang ada dalam penguasaan, penyimpanan, atau kendali mereka,
+yang ada dalam penguasaan, penjagaan, atau kendali mereka,
 bahkan jika data itu disimpan di luar negeri.
 
 <!-- S45 -->
@@ -272,8 +272,8 @@ tanpa persetujuan tegas dari Prancis?
 Tidak, katanya, dia tidak bisa.
 Tapi dia menambahkan bahwa itu belum pernah terjadi.
 Menurutnya, tidak ada permintaan seperti itu
-yang pernah menyangkut perusahaan Eropa
-atau lembaga publik.
+yang pernah menyangkut perusahaan
+atau lembaga publik di Eropa.
 
 <!-- S48 -->
 Kedua jawaban itu bisa benar sekaligus.
@@ -308,7 +308,7 @@ dan komitmen politik.
 
 <!-- S53 -->
 Yang lain sedang mencoba sekarang.
-Negara bagian Jerman Schleswig-Holstein
+Negara bagian Schleswig-Holstein di Jerman
 sudah memindahkan hampir 80 persen
 workstation-nya di luar kantor pajak
 ke LibreOffice.
@@ -318,14 +318,14 @@ Ia juga sudah memindahkan hampir 44.000
 kotak surat ke email sumber terbuka.
 Dan katanya, ia sudah menghemat
 lebih dari 15 juta euro
-biaya lisensi.
+dari biaya lisensi.
 
 <!-- S53c -->
 Di kantor perdana menteri negara bagian itu,
 lebih dari dua ratus orang
 kini bekerja dengan Linux.
-Sekitar dua puluh meja kerja masih menunggu,
-karena terikat pada aplikasi khusus.
+Sekitar dua puluh komputer kerja masih menunggu,
+karena bergantung pada aplikasi khusus.
 
 <!-- S54 -->
 Dan Mahkamah Pidana Internasional,
@@ -362,15 +362,15 @@ tapi gagasannya praktis.
 <!-- S59 -->
 Tidak ada negara yang bisa membuat setiap chip
 dan menulis setiap program sendiri.
-Tapi ia bisa tahu di mana
-ketergantungan pentingnya berada,
+Tapi ia bisa tahu
+apa saja ketergantungan pentingnya,
 memegang kendali atas datanya,
 dan menuntut standar terbuka.
 
 <!-- S60 -->
 Tujuannya bukan menjadi
 terisolasi secara teknologi.
-Tapi menghindari menjadi
+Tapi agar tidak menjadi
 tak berdaya secara teknologi.
 
 <!-- S61 -->
@@ -404,7 +404,7 @@ Perusahaan sering membuatnya jauh lebih baik
 daripada yang bisa dilakukan pemerintah.
 
 <!-- S66 -->
-Kesalahannya adalah menjadi tidak mampu
+Kesalahannya adalah sampai tidak mampu
 berfungsi tanpa mereka.
 
 <!-- S67 -->
@@ -421,7 +421,7 @@ kemampuannya untuk berfungsi.
 
 <!-- S69 -->
 Jadi, ini pertanyaan untukmu.
-Kalau pemasok perangkat lunak terbesar di negaramu
+Kalau pemasok perangkat lunak terbesar bagi negaramu
 pergi begitu saja besok,
 apa yang akan rusak duluan?
 Tulis di kolom komentar.

@@ -20,7 +20,7 @@ Microsoft dice que nunca dejó
 de dar servicio a la propia Corte.
 Pero estuvo en contacto con la Corte
 durante todo el proceso
-que acabó con su desconexión.
+que dejó al fiscal sin acceso a su correo.
 
 <!-- S05 -->
 La cadena exacta de decisiones está en disputa.
@@ -38,7 +38,7 @@ de un puñado de empresas extranjeras.
 ¿Seguiría funcionando tu país
 si ese software duplicara su precio de la noche a la mañana?
 ¿O si su fabricante
-ya no tuviera permiso para vendérselo?
+ya no tuviera permiso para vendértelo?
 
 <!-- S08 -->
 Los gobiernos saben todo esto.
@@ -46,7 +46,7 @@ Y aun así siguen firmando los contratos.
 ¿Por qué?
 
 <!-- S09 -->
-Pongamos la República Checa.
+Tomemos la República Checa.
 En septiembre de 2024,
 su Ministerio del Interior firmó
 un acuerdo marco para productos de Microsoft.
@@ -68,7 +68,7 @@ El dinero se gasta pedido a pedido,
 en licitaciones más pequeñas entre proveedores autorizados.
 
 <!-- S13 -->
-Comprar en bloque le da al Gobierno
+Agrupar la demanda le da al Gobierno
 más poder de negociación.
 Pero también convierte el mismo ecosistema
 en la opción por defecto de muchas instituciones.
@@ -105,7 +105,7 @@ Y precisamente por eso los gobiernos las eligieron.
 <!-- S19 -->
 El personal ya las conoce.
 Los administradores saben gestionarlas.
-Los documentos y las aplicaciones cuentan con ellas.
+Los documentos y las aplicaciones están pensados para ellas.
 
 <!-- S20 -->
 Cuando necesitas veinte mil ordenadores,
@@ -133,7 +133,7 @@ Macros de Excel que nadie recuerda haber escrito.
 Reemplazar todo eso no es cuestión
 de instalar Linux y LibreOffice.
 Migras documentos, reescribes aplicaciones,
-reconfiguras los accesos, vuelves a formar a la gente
+rehaces el inicio de sesión, vuelves a formar a la gente
 y lo pruebas todo.
 
 <!-- S25 -->
@@ -203,13 +203,13 @@ El mayor es lo que pasó
 en La Haya.
 
 <!-- S36 -->
-Una empresa de software no flota
+Una empresa de software no está
 por encima de la ley.
-Responde ante el país al que pertenece,
-incluidas sus sanciones y sus normas de exportación.
+Debe cumplir las leyes de su país,
+también sus sanciones y sus normas de exportación.
 
 <!-- S37 -->
-Casi siempre, eso no importa nada.
+La mayoría de las veces, eso no importa nada.
 Hasta que las relaciones entre dos países
 se tuercen.
 
@@ -251,7 +251,7 @@ a la empresa que lo gestiona.
 La CLOUD Act estadounidense de 2018
 permite a las autoridades de EE. UU., por vía legal,
 exigir a los proveedores estadounidenses que entreguen los datos
-que estén en su posesión, custodia o control,
+que estén en su posesión o bajo su custodia o control,
 aunque estén almacenados en el extranjero.
 
 <!-- S45 -->
@@ -273,7 +273,7 @@ No, dijo, no podía.
 Pero añadió que nunca había ocurrido.
 Según él, ninguna solicitud así
 había afectado nunca a una empresa europea
-ni a un organismo público.
+ni a un organismo público europeo.
 
 <!-- S48 -->
 Las dos respuestas pueden ser ciertas a la vez.
@@ -301,8 +301,8 @@ volver a Windows.
 <!-- S52 -->
 Por qué Múnich dio marcha atrás
 sigue siendo motivo de debate.
-Pero migrar los escritorios era solo una parte.
-Lo difícil era todo lo que había alrededor:
+Pero migrar los ordenadores era solo una parte.
+Lo más difícil era todo lo que había alrededor:
 aplicaciones antiguas, soporte, usuarios
 y voluntad política.
 
@@ -310,12 +310,12 @@ y voluntad política.
 Otros lo están intentando ahora.
 El estado alemán de Schleswig-Holstein
 ha pasado casi el 80 %
-de sus puestos de trabajo, sin contar las oficinas tributarias,
+de sus equipos, sin contar las oficinas tributarias,
 a LibreOffice.
 
 <!-- S53b -->
 Ha migrado casi 44.000
-buzones a correo de código abierto.
+buzones a un sistema de correo de código abierto.
 Y asegura que ya ahorra
 más de 15 millones de euros
 en licencias.
@@ -362,8 +362,8 @@ pero la idea es práctica.
 <!-- S59 -->
 Ningún país puede fabricar todos los chips
 y escribir todos los programas por sí mismo.
-Pero sí puede saber dónde
-están sus dependencias críticas,
+Pero sí puede saber cuáles
+son sus dependencias críticas,
 mantener el control de sus datos
 y exigir estándares abiertos.
 
@@ -400,7 +400,7 @@ no durante ella.
 <!-- S65 -->
 Comprar software a una empresa
 no es el error.
-Las empresas a menudo lo hacen mucho mejor
+Las empresas a menudo lo desarrollan mucho mejor
 de lo que podría hacerlo cualquier gobierno.
 
 <!-- S66 -->
@@ -415,7 +415,7 @@ a tus proveedores de tecnología.
 Y poder volver a elegir.
 
 <!-- S68 -->
-Un gobierno puede alquilar su software.
+Un gobierno puede alquilar el software que usa.
 Lo que no debería alquilar
 es su capacidad de funcionar.
 

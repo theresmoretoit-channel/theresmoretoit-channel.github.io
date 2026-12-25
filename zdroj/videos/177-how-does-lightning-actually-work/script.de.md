@@ -12,7 +12,7 @@ etwa 30.000 °C erreichen.
 <!-- S03 -->
 Das ist fünfmal heißer
 als die Oberfläche der Sonne.
-Und diese Hitze erreicht sie
+Und so heiß wird die Luft
 in Millionstelsekunden.
 
 <!-- S04 -->
@@ -29,7 +29,7 @@ Und wie fängt er überhaupt an?
 
 <!-- S06 -->
 Verfolgen wir einen Blitz
-von ganz am Anfang.
+ganz von Anfang an.
 Und am Anfang steht Eis.
 
 <!-- S07 -->
@@ -69,7 +69,7 @@ und der Kristall positiv.
 
 <!-- S12 -->
 Dann sortiert die aufsteigende Luft sie.
-Die leichten Kristalle trägt sie nach oben.
+Die leichten Kristalle trägt sie bis ganz nach oben.
 Der schwere Graupel bleibt weiter unten.
 
 <!-- S13 -->
@@ -79,7 +79,7 @@ und eine Schicht in der Mitte,
 in ein paar Kilometern Höhe,
 mit negativer.
 Ballons, die man in Gewitterwolken aufsteigen ließ,
-haben das Ergebnis viele Male gemessen.
+haben diese Verteilung oft gemessen.
 
 <!-- S14 -->
 Zwei riesige Bereiche mit entgegengesetzter Ladung,
@@ -90,7 +90,7 @@ wächst immer weiter.
 <!-- S15 -->
 Aber hier ist das Problem.
 Luft ist ein sehr guter Isolator.
-Um einen Funken durch sie zu zwingen,
+Damit ein Funke sie durchschlägt,
 brauchst du etwa 3 Millionen Volt
 pro Meter.
 
@@ -102,9 +102,9 @@ In ein paar Kilometern Höhe etwa die Hälfte.
 <!-- S17 -->
 Forscher haben Ballons
 und Flugzeuge in Gewitterwolken geschickt,
-um die echten Felder zu messen.
+um die tatsächlichen Felder zu messen.
 Die stärksten Felder, die sie finden,
-sind mehrfach zu schwach
+sind um ein Mehrfaches zu schwach
 für einen gewöhnlichen Funken.
 Oft etwa zehnmal zu schwach.
 
@@ -132,7 +132,7 @@ für einen winzigen Bruchteil einer Millisekunde,
 und schiebt sich erneut vor.
 
 <!-- S22 -->
-Jede Stufe geht dorthin,
+Bei jeder Stufe geht es dorthin,
 wo die Luft davor
 zuerst nachgibt.
 Niemand wählt den Weg.
@@ -141,8 +141,8 @@ Er wird gefunden, Stufe für Stufe.
 <!-- S23 -->
 Darum verläuft ein Blitz im Zickzack.
 Und darum verzweigt er sich.
-Mehrere Stufen können gleichzeitig gelingen,
-und jede läuft weiter.
+Mehrere Stufen können zugleich durchbrechen,
+und jede wächst weiter.
 
 <!-- S24 -->
 Aus einer Wolke in ein paar Kilometern Höhe
@@ -156,14 +156,14 @@ fängt der Boden an zu antworten.
 <!-- S26 -->
 Das Feld am Boden wird so stark,
 dass dem Leitblitz Funken entgegenschießen.
-Aus Bäumen, Dächern und Masten.
-Manchmal aus Menschen.
+Von Bäumen, Dächern und Masten.
+Manchmal von Menschen.
 
 <!-- S27 -->
 Das ist ein Grund, warum hohe Gebäude
 immer wieder getroffen werden.
 Das Empire State Building
-schlägt es mehr als 20-mal im Jahr ein.
+wird mehr als 20-mal im Jahr getroffen.
 So viel zu der Behauptung,
 der Blitz schlage nie zweimal an derselben Stelle ein.
 
@@ -365,7 +365,7 @@ Er beschrieb es 1969
 in der Zeitschrift Nature.
 Man nennt es Kugelblitz.
 Menschen beschreiben ihn seit Jahrhunderten.
-Leuchtende Kugeln, die treiben oder schweben
+Leuchtende Kugeln, die treiben oder auf der Stelle schweben
 und nach ein paar Sekunden verschwinden.
 
 <!-- S60 -->
@@ -389,7 +389,7 @@ Sie leuchtete etwa anderthalb Sekunden
 und trieb über den Boden.
 
 <!-- S63 -->
-Ihr Licht enthielt
+In ihrem Licht fanden sich Spuren von
 Silizium, Eisen und Calcium.
 Die Elemente des Bodens.
 
@@ -397,11 +397,11 @@ Die Elemente des Bodens.
 Das passt zu einer älteren Idee.
 Der Blitz verdampft Erdboden,
 und der heiße Dampf bildet Teilchen,
-die langsam in der Luft verbrennen,
-als leuchtende Kugel.
+die langsam in der Luft verbrennen
+und so eine leuchtende Kugel bilden.
 
 <!-- S65 -->
-Aber zu Jennison passt es nicht.
+Aber zu Jennisons Fall passt es nicht.
 Es gab keine Erde
 im Gang dieses Flugzeugs.
 

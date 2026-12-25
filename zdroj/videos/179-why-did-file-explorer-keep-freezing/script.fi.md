@@ -13,7 +13,7 @@ loputtomia latausilmaisimia.
 
 <!-- S03 -->
 Ja korjaus?
-Suuri osa työstä, joka saattaa tarvita
+Suuri osa toiminnoista, joihin saatetaan tarvita
 verkkoa tai levyä,
 siirrettiin pois säikeestä,
 joka pyörittää käyttöliittymää.
@@ -110,7 +110,7 @@ Hidas levy. Verkkoasema.
 Etäpalvelin. Raskas laskenta.
 Sellainen työ kuuluu muualle,
 taustasäikeeseen
-tai asynkronisen kutsun taakse.
+tai asynkroniseen kutsuun.
 
 <!-- S18 -->
 Aloitit sitten C++ Builderilla,
@@ -131,8 +131,8 @@ sovellus tuntuu rikkinäiseltä.
 
 <!-- S21 -->
 Miksei sitten vain siirretä
-kaikkea hidasta työtä toiseen säikeeseen
-ja olla sillä selvä?
+kaikkia aikaa vieviä tehtäviä toiseen säikeeseen,
+niin asia olisi sillä selvä?
 
 <!-- S22 -->
 Koska taustasäie
@@ -160,7 +160,7 @@ Valikon kohta, jossa lukee ”ladataan”.
 Työn siirtäminen toiseen säikeeseen
 on se helppo osa.
 Vaikeaa on suunnitella
-se hetki,
+se, mitä tapahtuu silloin,
 kun et vielä tiedä vastausta.
 
 <!-- S26 -->
@@ -170,7 +170,7 @@ Resurssienhallinta kompasteli.
 
 <!-- S27 -->
 Selitys tuli Ian LeGrow’lta,
-Microsoftin varatoimitusjohtajalta,
+Microsoftin varajohtajalta,
 joka vastaa Windowsin ytimestä,
 kun hän vastasi kysymyksiin Microsoft Ignitessa.
 
@@ -180,7 +180,7 @@ jota Resurssienhallinta kysyi yhä uudelleen.
 LeGrow’n sanoin:
 ”Ai, onko se OneDrive-tiedosto
 saatavilla vai ei?
-Teen verkkotarkistuksen.”
+Tarkistan sen verkosta.”
 
 <!-- S29 -->
 Mieti, mitä se tarkoittaa.
@@ -189,7 +189,7 @@ Osa sen tiedostoista
 saattaa olla olemassa vain pilvessä.
 
 <!-- S30 -->
-Sen selvittäminen voi vaatia verkkoa.
+Sen selvittämiseen voidaan tarvita verkkoa.
 Ja jos tarkistus ajetaan UI-säikeessä,
 koko ikkuna odottaa vastausta.
 
@@ -213,15 +213,15 @@ Kuten teknologiasivusto Windows Latest
 asian kuvasi,
 valikko kasvoi
 ja siirtyili kohdistimen alla
-sitä mukaa kuin kohdat täyttyivät,
+sitä mukaa kuin kohdat latautuivat,
 joten ihmiset klikkasivat väärää kohtaa.
 
 <!-- S34 -->
 Siinä on se aiemmin mainittu vaikea osa.
 Valikko ilmestyi
 ennen kuin se tiesi, mitä siinä on,
-ja järjesti sitten itsensä uudelleen
-kätesi alla.
+ja järjesti sitten kohtansa uudelleen
+kohdistimen alla.
 
 <!-- S35 -->
 Se ei ole vain hidasta.
@@ -230,7 +230,7 @@ Sitä on epämiellyttävä käyttää.
 <!-- S36 -->
 LeGrow kuvasi korjausta
 perusteelliseksi siivoukseksi.
-Moni asia, joka saattaa tarvita
+Moni asia, johon saatetaan tarvita
 verkkoa tai levytarkistusta,
 siirrettiin erillisiin säikeisiin.
 
@@ -254,10 +254,10 @@ ole vielä mitannut,
 kuinka paljon se oikeasti auttaa.
 
 <!-- S40 -->
-Katso silti, mikä korjaus on.
+Katso silti, mistä korjauksessa on kyse.
 Ei uusi renderöintimoottori.
 Ei uusi tiedostojärjestelmä.
-Vain hitaan työn siirtäminen pois säikeestä,
+Vain aikaa vievien tehtävien siirtäminen pois säikeestä,
 joka pitää ikkunan hengissä.
 
 <!-- S41 -->
@@ -305,13 +305,13 @@ näytti luultavasti yksinään harmittomalta.
 <!-- S47 -->
 Joku oikaisee.
 Riippuvuudesta tulee pysyvä.
-Komponentti, joka alkoi yksinkertaisena,
+Alun perin yksinkertainen komponentti
 päätyy vastaamaan
 kymmenestä toisiinsa liittymättömästä asiasta.
 
 <!-- S48 -->
 Yksi komponentti kutsuu toista.
-Se kysyy jotain muuta.
+Se puolestaan kysyy seuraavalta.
 Ja jossain alempana ketjussa
 viattoman näköinen kutsu
 odottaa verkkoa.
@@ -350,7 +350,7 @@ jotain verkosta.
 On eri asia
 saada sovellus
 näyttämään nopeammalta
-kuin korjata syy siihen,
+kuin poistaa syy siihen,
 miksi se jatkuvasti jumittuu.
 
 <!-- S54 -->
@@ -362,7 +362,7 @@ että Resurssienhallinta tietää OneDrivesta.
 <!-- S55 -->
 Pienen pilvikuvakkeen näyttäminen
 tiedoston vieressä on integraatiota.
-Sitä odotat
+Sitä odottaisi
 modernilta tiedostonhallinnalta.
 
 <!-- S56 -->
@@ -391,7 +391,7 @@ kun vastaus tulee.
 Jos verkko on hidas,
 pilvikuvake voi ilmestyä
 hetkeä myöhemmin.
-Ikkuna ei.
+Ikkunan ei pitäisi.
 
 <!-- S60 -->
 Todellinen ongelma ei siis ollut se,
@@ -409,13 +409,13 @@ olemaan tukkimatta UI-säiettä.
 
 <!-- S62 -->
 Ongelma oli se,
-että perustavanlaatuista suunnittelusääntöä
-ei valvottu johdonmukaisesti
+että ohjelmistokehityksen perussäännön
+noudattamista ei valvottu johdonmukaisesti
 ohjelmiston kehittyessä.
 
 <!-- S63 -->
-Nopeasti reagoivan käyttöliittymän
-ei pitäisi olla jotain, mitä ilmoitetaan
+Nopeasti reagoivaa käyttöliittymää
+ei pitäisi esitellä
 suorituskykyparannuksena.
 Sen pitäisi olla vaatimus,
 joka jokaisen uuden ominaisuuden on täytettävä.
@@ -436,14 +436,14 @@ verkon odottamiseen.
 
 <!-- S66 -->
 Microsoft sanoo
-tehneensä sen Resurssienhallinnalle nyt pitkälti.
-Jos parannus kestää, se on hyvä uutinen.
+tehneensä Resurssienhallinnassa nyt suuren osan siitä.
+Jos tämä pitää paikkansa, se on hyvä uutinen.
 Katsotaan, miltä se tuntuu,
-kun se on päässyt kaikille.
+kun päivitys on kaikilla.
 
 <!-- S67 -->
-Mutta opetus on suurempi
-kuin yksi tiedostonhallinta.
+Mutta opetus ulottuu
+yhtä tiedostonhallintaa laajemmalle.
 Ohjelmisto ei pysy hyvänä
 vain siksi, että jokainen ominaisuus toimii.
 Se pysyy hyvänä, kun säännöt

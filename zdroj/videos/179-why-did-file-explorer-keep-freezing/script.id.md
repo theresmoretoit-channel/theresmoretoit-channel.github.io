@@ -13,7 +13,7 @@ indikator loading yang tak ada habisnya.
 
 <!-- S03 -->
 Lalu perbaikannya?
-Banyak pekerjaan yang mungkin butuh
+Banyak proses yang mungkin butuh
 jaringan atau disk
 dipindahkan dari thread
 yang menjalankan antarmuka pengguna.
@@ -32,7 +32,7 @@ dan merespons klikmu.
 
 <!-- S06 -->
 Bagi sebagian besar programmer yang membuat
-aplikasi grafis,
+aplikasi berantarmuka grafis,
 ini salah satu aturan pertama
 yang mereka pelajari.
 
@@ -46,7 +46,7 @@ Dan kenapa perbaikannya tidak sesederhana
 
 <!-- S08 -->
 Kita mulai dari dasarnya.
-Sebagian besar aplikasi grafis
+Sebagian besar aplikasi berantarmuka grafis
 punya satu thread utama
 untuk antarmuka pengguna.
 
@@ -58,7 +58,7 @@ di layar selalu diperbarui.
 
 <!-- S10 -->
 Kamu mengklik sebuah folder.
-Aplikasinya harus menyadari klik itu,
+Aplikasinya harus mendeteksi klik itu,
 membuka folder, menampilkan isinya,
 dan tetap siap untuk apa pun yang kamu lakukan berikutnya.
 
@@ -107,15 +107,15 @@ apa pun yang mungkin lambat.
 
 <!-- S17 -->
 Disk yang lambat. Drive jaringan.
-Server jarak jauh. Perhitungan besar.
+Server jarak jauh. Perhitungan berat.
 Pekerjaan seperti itu harus ditangani di tempat lain,
 di thread latar belakang,
-atau di balik panggilan asinkron.
+atau lewat panggilan asinkron.
 
 <!-- S18 -->
 Entah kamu mulai dengan C++ Builder,
 Qt, atau aplikasi Android,
-kamu pasti bertemu aturan ini sejak awal.
+kamu pasti sudah mengenal aturan ini sejak awal.
 
 <!-- S19 -->
 Android bahkan mengawasinya.
@@ -126,18 +126,18 @@ sistem menawarkan untuk menutup aplikasinya.
 <!-- S20 -->
 Karena pengguna tidak peduli
 seberapa penting pekerjaan itu.
-Kalau sebuah klik tidak melakukan apa-apa,
+Kalau sudah diklik tapi tidak terjadi apa-apa,
 aplikasinya terasa rusak.
 
 <!-- S21 -->
 Jadi kenapa tidak langsung saja memindahkan
-semua pekerjaan lambat ke thread lain
-dan selesai?
+semua proses yang makan waktu ke thread lain
+dan beres?
 
 <!-- S22 -->
 Karena thread latar belakang
 bisa menemukan jawabannya,
-tapi tidak bisa begitu saja masuk ke jendela
+tapi tidak bisa begitu saja langsung mengakses jendela
 dan mengubahnya.
 Ia harus menyerahkan hasilnya
 kembali ke thread UI.
@@ -159,8 +159,8 @@ Item menu yang bertuliskan "memuat".
 <!-- S25 -->
 Memindahkan pekerjaan ke thread lain
 adalah bagian yang mudah.
-Bagian yang sulit adalah merancang
-untuk saat
+Bagian yang sulit adalah merancang aplikasi
+agar siap menghadapi saat
 ketika kamu belum tahu jawabannya.
 
 <!-- S26 -->
@@ -177,10 +177,10 @@ saat menjawab pertanyaan di Microsoft Ignite.
 <!-- S28 -->
 Salah satu contohnya adalah pertanyaan
 yang terus diajukan Explorer.
-Dalam kata-kata LeGrow:
+Begini kata LeGrow:
 "Oh, file OneDrive itu
 tersedia atau tidak?
-Saya cek jaringan dulu."
+Saya cek lewat jaringan dulu."
 
 <!-- S29 -->
 Pikirkan apa artinya.
@@ -196,7 +196,7 @@ seluruh jendela menunggu jawabannya.
 <!-- S31 -->
 LeGrow juga menyebut pengecekan disk
 dan operasi lain
-yang mungkin harus menyentuh
+yang mungkin perlu mengakses
 penyimpanan atau jaringan.
 
 <!-- S32 -->
@@ -213,7 +213,7 @@ Seperti digambarkan
 situs teknologi Windows Latest,
 menunya membesar
 dan bergeser di bawah kursor
-saat item-item itu terisi,
+saat item-item itu selesai dimuat,
 sehingga orang mengklik item yang salah.
 
 <!-- S34 -->
@@ -248,17 +248,17 @@ penyebab macet
 sudah hilang.
 
 <!-- S39 -->
-Jadi sebagian macet masih ada.
-Dan sejauh ini, belum ada yang di luar Microsoft
-mengukur
+Jadi Explorer masih bisa macet.
+Dan sejauh ini, belum ada orang di luar Microsoft
+yang mengukur
 seberapa besar sebenarnya manfaatnya.
 
 <!-- S40 -->
 Tetap saja, lihat apa perbaikannya.
 Bukan mesin rendering baru.
 Bukan sistem file baru.
-Hanya memindahkan pekerjaan lambat dari thread
-yang menjaga jendela tetap hidup.
+Hanya memindahkan proses yang makan waktu dari thread
+yang menjaga jendela tetap responsif.
 
 <!-- S41 -->
 Jadi bagaimana pekerjaan itu
@@ -268,8 +268,8 @@ LeGrow mengatakannya langsung:
 
 <!-- S42 -->
 "Yang terjadi seiring waktu
-adalah hal-hal ditambahkan ke thread UI
-yang seharusnya tidak ada di sana."
+adalah hal-hal mulai ditambahkan ke thread UI
+padahal seharusnya tidak ada di sana."
 
 <!-- S43 -->
 Seiring waktu.
@@ -283,7 +283,7 @@ dan pengalaman sebanyak ini
 tidak begitu saja lupa aturan
 yang dipelajari pemula sejak awal.
 Perusahaan itu perlahan menjauh dari aturan itu,
-satu tambahan kecil demi satu tambahan kecil.
+lewat tambahan-tambahan kecil, satu per satu.
 
 <!-- S44 -->
 File Explorer punya sejarah puluhan tahun.
@@ -300,7 +300,7 @@ dan banyak bagian Windows lainnya.
 Masing-masing ditambahkan
 oleh seseorang, pada suatu saat,
 dan setiap tambahan
-mungkin terlihat tidak berbahaya kalau berdiri sendiri.
+kemungkinan besar tampak aman kalau berdiri sendiri.
 
 <!-- S47 -->
 Seseorang mengambil jalan pintas.
@@ -311,14 +311,14 @@ atas sepuluh hal yang tidak saling berhubungan.
 
 <!-- S48 -->
 Satu komponen memanggil komponen lain.
-Yang itu bertanya ke hal lain lagi.
-Dan di suatu tempat jauh di ujung rantai,
-panggilan yang kelihatannya polos
+Komponen itu bertanya ke komponen lain lagi.
+Dan di suatu tempat lebih jauh dalam rantai itu,
+panggilan yang kelihatannya tidak berbahaya
 menunggu jaringan.
 
 <!-- S49 -->
 Semuanya masih berfungsi
-hampir sepanjang waktu,
+sebagian besar waktu,
 jadi tidak ada yang mau ambil risiko
 menyentuhnya.
 
@@ -334,7 +334,7 @@ dan kadang macet.
 Microsoft memang sudah berusaha
 membuat Explorer terasa lebih cepat.
 Pada 2025, Microsoft mulai menguji
-memuat Explorer di latar belakang,
+pemuatan Explorer di latar belakang,
 bahkan sebelum kamu membukanya.
 Dan pada Juni 2026,
 sebuah pembaruan mempercepat peluncurannya.
@@ -343,7 +343,7 @@ sebuah pembaruan mempercepat peluncurannya.
 Itu membuat jendelanya muncul lebih cepat.
 Tapi itu tidak membantu
 saat kamu mengklik kanan sebuah file
-dan sebuah item menu pergi mencari
+dan sebuah item menu mulai mencari
 sesuatu di jaringan.
 
 <!-- S53 -->
@@ -351,7 +351,7 @@ Ada perbedaan
 antara membuat aplikasi
 terlihat lebih cepat,
 dan mengatasi penyebab
-aplikasi itu terus tersendat.
+aplikasi itu terus macet.
 
 <!-- S54 -->
 Dan di sinilah ceritanya jadi
@@ -367,9 +367,9 @@ dari pengelola file modern.
 
 <!-- S56 -->
 Masalahnya dimulai
-ketika respons OneDrive
-menentukan apakah Explorer
-bisa menjawabmu.
+ketika Explorer hanya bisa
+menjawabmu kalau OneDrive
+juga menjawab.
 Itu bukan integrasi lagi.
 Itu ketergantungan.
 
@@ -391,7 +391,7 @@ saat jawabannya datang.
 Kalau jaringannya lambat,
 ikon awan boleh muncul
 sesaat kemudian.
-Jendelanya tidak.
+Jendelanya tidak boleh.
 
 <!-- S60 -->
 Jadi masalah sebenarnya
@@ -442,8 +442,8 @@ Kita lihat bagaimana rasanya
 setelah sampai ke semua orang.
 
 <!-- S67 -->
-Tapi pelajarannya lebih besar
-daripada satu pengelola file.
+Tapi pelajarannya berlaku lebih luas
+dari sekadar satu pengelola file.
 Perangkat lunak tidak tetap bagus
 hanya karena setiap fitur berfungsi.
 Ia tetap bagus kalau aturannya

@@ -13,7 +13,7 @@ nekonečné načítání.
 
 <!-- S03 -->
 A ta oprava?
-Spoustu práce, která může potřebovat
+Spoustu práce, při které může být potřeba
 síť nebo disk,
 přesunuli pryč z vlákna,
 které obsluhuje uživatelské rozhraní.
@@ -53,7 +53,7 @@ pro uživatelské rozhraní.
 <!-- S09 -->
 Zpracovává kliknutí myší,
 vstup z klávesnice a události okna
-a udržuje aktuální to,
+a průběžně aktualizuje to,
 co vidíš na obrazovce.
 
 <!-- S10 -->
@@ -110,7 +110,7 @@ Pomalý disk. Síťová jednotka.
 Vzdálený server. Velký výpočet.
 Taková práce patří jinam,
 do vlákna na pozadí
-nebo za asynchronní volání.
+nebo do asynchronního volání.
 
 <!-- S18 -->
 Ať jsi začínal s C++ Builderem,
@@ -131,12 +131,12 @@ aplikace působí rozbitě.
 
 <!-- S21 -->
 Tak proč prostě nepřesunout
-všechnu pomalou práci do jiného vlákna
-a nemít pokoj?
+všechny zdlouhavé operace do jiného vlákna
+a mít hotovo?
 
 <!-- S22 -->
 Protože vlákno na pozadí
-odpověď sice najde,
+odpověď sice může najít,
 ale nemůže jen tak sáhnout do okna
 a změnit ho.
 Výsledek musí předat zpátky
@@ -180,7 +180,7 @@ kterou si Průzkumník pořád kladl.
 LeGrowovými slovy:
 „Je ten soubor na OneDrivu
 dostupný, nebo ne?
-Udělám kontrolu sítě.“
+Zkontroluju to přes síť.“
 
 <!-- S29 -->
 Představ si, co to znamená.
@@ -189,15 +189,15 @@ Některé soubory v ní
 můžou existovat jen v cloudu.
 
 <!-- S30 -->
-Zjistit to může vyžadovat síť.
+K tomu může být potřeba síť.
 A pokud ta kontrola běží v UI vlákně,
 celé okno čeká na odpověď.
 
 <!-- S31 -->
 LeGrow zmínil i kontroly disku
 a další operace,
-které můžou sahat
-na úložiště nebo do sítě.
+které můžou vyžadovat přístup
+k úložišti nebo k síti.
 
 <!-- S32 -->
 Totéž se dělo
@@ -230,8 +230,8 @@ Je to nepříjemné na používání.
 <!-- S36 -->
 LeGrow tu opravu popsal
 jako velký úklid.
-Spousta věcí, které můžou potřebovat
-síť nebo kontrolu disku,
+Spousta věcí, ke kterým může být potřeba
+síť nebo kontrola disku,
 se přesunula do samostatných vláken.
 
 <!-- S37 -->
@@ -254,10 +254,10 @@ nezměřil,
 jak moc to doopravdy pomáhá.
 
 <!-- S40 -->
-Přesto se podívej, co ta oprava je.
+Přesto se podívej, v čem ta oprava spočívá.
 Žádný nový vykreslovací engine.
 Žádný nový souborový systém.
-Jen přesunutí pomalé práce z vlákna,
+Jen přesunutí zdlouhavých operací z vlákna,
 které drží okno při životě.
 
 <!-- S41 -->
@@ -283,7 +283,7 @@ a zkušenostmi
 jen tak nezapomněla pravidlo,
 které se začátečníci učí hned zkraje.
 Vzdalovala se od něj
-po jednom malém přírůstku.
+s každým malým přídavkem.
 
 <!-- S44 -->
 Průzkumník má za sebou desítky let historie.
@@ -304,8 +304,8 @@ nejspíš sám o sobě vypadal neškodně.
 
 <!-- S47 -->
 Někdo si zkrátí cestu.
-Ze závislosti se stane trvalá.
-Komponenta, která začínala jednoduše,
+Závislost se stane trvalou.
+Původně jednoduchá komponenta
 nakonec odpovídá
 za deset nesouvisejících věcí.
 
@@ -349,8 +349,8 @@ na něco ptát do sítě.
 <!-- S53 -->
 Je rozdíl mezi tím,
 když aplikace jen
-vypadá rychleji,
-a tím, když opravíš důvod,
+vypadá rychlejší,
+a tím, když odstraníš příčinu,
 proč se pořád zasekává.
 
 <!-- S54 -->
@@ -391,7 +391,7 @@ až odpověď dorazí.
 Když je síť pomalá,
 ikonka mráčku se může objevit
 o chvilku později.
-Okno ne.
+Okno by nemělo.
 
 <!-- S60 -->
 Skutečný problém tedy nebyl v tom,
@@ -410,14 +410,14 @@ ať neblokují UI vlákno.
 <!-- S62 -->
 Problém byl v tom,
 že se základní inženýrské pravidlo
-nevynucovalo důsledně,
-jak se software vyvíjel.
+s dalším vývojem softwaru
+důsledně nehlídalo.
 
 <!-- S63 -->
 Rozhraní, které rychle reaguje,
 by nemělo být něco, co oznamuješ
 jako zlepšení výkonu.
-Mělo by to být požadavek,
+Měl by to být požadavek,
 který musí splnit každá nová funkce.
 
 <!-- S64 -->
@@ -437,13 +437,13 @@ další tři vteřiny
 <!-- S66 -->
 Microsoft tvrdí,
 že to u Průzkumníku už z velké části udělal.
-Jestli to vydrží, je to dobrá zpráva.
+Jestli se to potvrdí, je to dobrá zpráva.
 Uvidíme, jak to bude působit,
 až se to dostane ke všem.
 
 <!-- S67 -->
-Jenže to poučení je větší
-než jeden správce souborů.
+Jenže to poučení přesahuje
+jeden správce souborů.
 Software nezůstane dobrý
 jen proto, že každá funkce funguje.
 Zůstane dobrý, když pravidla
@@ -453,7 +453,7 @@ stejně jako pro první.
 <!-- S68 -->
 Tak tady je otázka pro tebe.
 Který program na tvém počítači
-pořád zamrzá, když by neměl,
+pořád zamrzá, i když by neměl,
 a na co si myslíš,
 že čeká?
 Napiš mi to do komentářů.

@@ -26,8 +26,8 @@ czy w ogóle istnieje.
 
 <!-- S05 -->
 Co więc naprawdę wiemy?
-Nie w co ludzie wierzą,
-ale co zostało policzone,
+Nie to, w co ludzie wierzą,
+ale to, co zostało policzone,
 zmierzone albo wytworzone w laboratorium?
 
 <!-- S06 -->
@@ -89,8 +89,8 @@ opisane słowami mogą brzmieć podobnie.
 Najsłynniejszy przypadek
 dotyczy naukowca.
 W 1753 roku w Petersburgu
-Georg Richmann mierzył
-elektryczność burzy
+Georg Richmann mierzył podczas burzy
+elektryczność atmosferyczną
 żelaznym prętem.
 
 <!-- S15 -->
@@ -99,7 +99,7 @@ opublikowanej po jego śmierci
 kula niebieskiego ognia
 wielkości pięści
 przeskoczyła z pręta na jego głowę.
-Zginął na miejscu.
+Zginął natychmiast.
 
 <!-- S16 -->
 Często wymienia się go jako najsłynniejszą
@@ -110,7 +110,7 @@ więc ładunek nie miał którędy odpłynąć do gruntu.
 
 <!-- S17 -->
 Stał mniej więcej
-30 centymetrów od niego.
+30 centymetrów od pręta.
 Kiedy piorun uderzył w pręt na dachu,
 wyładowanie przeskoczyło
 z pręta na niego.
@@ -136,7 +136,7 @@ I to jest ta trudna część.
 <!-- S20 -->
 Piorun kulisty trwa kilka sekund.
 Pojawia się bez ostrzeżenia,
-gdzieś w burzy,
+gdzieś podczas burzy,
 i nikt nie wie dokładnie gdzie.
 Nie możesz wycelować w niego przyrządu,
 zanim w ogóle zaistnieje.
@@ -152,9 +152,9 @@ trzeba najpierw mieć pojęcie,
 czym on właściwie jest.
 
 <!-- S23 -->
-W 2000 roku dwaj badacze z Nowej Zelandii,
+W 2000 roku dwaj badacze pracujący w Nowej Zelandii,
 John Abrahamson i James Dinniss,
-zaproponowali, że gdy piorun uderza w glebę,
+wysunęli hipotezę, że gdy piorun uderza w glebę,
 może odparować zawarty w niej krzem.
 
 <!-- S24 -->
@@ -167,7 +167,7 @@ Ten pomysł da się sprawdzić.
 W 2006 roku na Uniwersytecie w Tel Awiwie
 inżynierowie skupili mikrofale
 na kawałku krzemu.
-Stopili maleńki punkt,
+Stopili go w maleńkim miejscu,
 a z niego wzniosła się
 świecąca kula ognia.
 
@@ -192,7 +192,7 @@ prawdziwego zjawiska.
 Czas trwania albo świecenie.
 Ale kule są małe
 i powstają na stole laboratoryjnym,
-a nie z pioruna.
+a nie za sprawą pioruna.
 
 <!-- S29 -->
 Do tego
@@ -219,28 +219,28 @@ pojawiła się kula światła.
 W tym czasie przesunęła się
 o około 10 metrów w bok
 i nieco się uniosła.
-Jej barwa zmieniła się z białej
-na czerwonawą poświatę,
-a potem zgasła.
+Jej biała poświata przeszła
+w czerwonawą,
+a potem stopniowo zgasła.
 
 <!-- S33 -->
 Wcale nie szukali pioruna kulistego.
 Ale ich przyrządy
-zarejestrowały każdą jego chwilę.
+zarejestrowały je od początku do końca.
 To chyba pierwsze zarejestrowane
 widmo pioruna kulistego.
 
 <!-- S34 -->
-Jego światło zawierało
-krzem, żelazo i wapń.
+W jego świetle wykryto
+ślady krzemu, żelaza i wapnia.
 Pierwiastki występujące w glebie.
-To pasuje do hipotezy o płonącej glebie.
+To pasuje do hipotezy o glebie.
 
 <!-- S35 -->
 Ale niektóre kule pojawiają się
 tam, gdzie w ogóle nie ma gleby.
 W 1963 roku radioastronom zobaczył, jak jedna
-przepływa między fotelami samolotu pasażerskiego
+przepływa wzdłuż przejścia w samolocie pasażerskim
 w czasie lotu.
 
 <!-- S36 -->
@@ -263,12 +263,12 @@ Tam, gdzie fale się skupiają,
 powietrze zaczyna świecić.
 
 <!-- S39 -->
-Fale radiowe przechodzą przez szkło,
+Fale radiowe mogą przechodzić przez szkło,
 więc ten pomysł daje
 jedno możliwe wyjaśnienie.
-Ale wymaga silnego źródła fal,
-którego nikt przekonująco nie znalazł
-w burzy.
+Ale wymaga silnego źródła fal w burzy,
+a jego istnienia nikt dotąd
+przekonująco nie wykazał.
 
 <!-- S40 -->
 Jeden pomysł pasuje więc do gleby,
@@ -286,15 +286,15 @@ A co, jeśli w niektórych przypadkach
 Badacze potrafią sprawić, że człowiek widzi światło,
 choć nic nie ma przed oczami.
 Silne, zmienne pole magnetyczne
-utrzymywane przy tylnej części głowy
+wytwarzane tuż przy potylicy
 sprawia, że mózg widzi błyski i kształty.
 To standardowa technika
 w badaniach mózgu.
 
 <!-- S43 -->
-A długie uderzenie pioruna,
-takie, które migocze
-w tym samym kanale
+A długotrwałe uderzenie pioruna,
+w którym wyładowania raz po raz biegną
+tym samym kanałem
 przez sekundę lub dłużej,
 wytwarza pole magnetyczne,
 które zmienia się w podobny sposób.
@@ -320,12 +320,12 @@ pola wyszły
 ponad 10 razy słabsze.
 Żeby oszukać mózg,
 trzeba by stać kilka metrów
-od uderzenia.
+od miejsca uderzenia.
 
 <!-- S47 -->
 Samo oko łatwiej oszukać.
 Pomysł więc przetrwał,
-ale wyszedł z tego osłabiony.
+ale argumenty za nim osłabły.
 I wciąż nie został sprawdzony.
 Może wyjaśniać niektóre relacje.
 Nie wyjaśni jednak kuli,
@@ -347,7 +347,7 @@ Nazwa piorun kulisty
 może obejmować więcej niż jedną rzecz.
 
 <!-- S50 -->
-Po stuleciach relacji
+Po stuleciach obserwacji
 nikt nie wytworzył w laboratorium kuli,
 która robiłaby wszystko,
 co opisują świadkowie.
@@ -357,6 +357,6 @@ Mam więc dla ciebie pytanie.
 Które wyjaśnienie wydaje ci się
 najbardziej przekonujące?
 Płonąca gleba, fale radiowe,
-złudzenie oka,
+złudzenie wzrokowe
 czy coś, na co nikt jeszcze nie wpadł?
 Napisz mi w komentarzach.

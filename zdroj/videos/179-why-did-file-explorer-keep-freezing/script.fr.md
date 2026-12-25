@@ -13,9 +13,9 @@ des indicateurs de chargement sans fin.
 
 <!-- S03 -->
 Et la solution ?
-Une bonne partie du travail qui peut nécessiter
+Une bonne partie des opérations qui peuvent nécessiter
 le réseau ou le disque
-a été retirée du thread
+ont été retirées du thread
 qui fait tourner l'interface utilisateur.
 
 <!-- S04 -->
@@ -52,13 +52,13 @@ pour l'interface utilisateur.
 
 <!-- S09 -->
 Il gère les clics de souris,
-le clavier et les événements de fenêtre,
+la saisie au clavier et les événements de fenêtre,
 et il tient à jour
 ce que tu vois à l'écran.
 
 <!-- S10 -->
 Tu cliques sur un dossier.
-L'application doit remarquer le clic,
+L'application doit détecter le clic,
 ouvrir le dossier, afficher son contenu,
 et rester prête pour ce que tu feras ensuite.
 
@@ -110,7 +110,7 @@ Un disque lent. Un lecteur réseau.
 Un serveur distant. Un gros calcul.
 Ce travail-là a sa place ailleurs,
 dans un thread en arrière-plan,
-ou derrière un appel asynchrone.
+ou dans un appel asynchrone.
 
 <!-- S18 -->
 Que tu aies commencé avec C++ Builder,
@@ -118,7 +118,7 @@ Qt ou une appli Android,
 tu es tombé sur cette règle très tôt.
 
 <!-- S19 -->
-Android la surveille même.
+Android vérifie même qu'elle est respectée.
 Si le thread principal d'une appli ne répond pas
 aux commandes pendant environ cinq secondes,
 le système propose de fermer l'appli.
@@ -131,13 +131,13 @@ l'application paraît cassée.
 
 <!-- S21 -->
 Alors pourquoi ne pas simplement déplacer
-tout le travail lent vers un autre thread
+toutes les opérations longues vers un autre thread
 et en finir ?
 
 <!-- S22 -->
 Parce que le thread en arrière-plan
 peut trouver la réponse,
-mais il ne peut pas simplement aller dans la fenêtre
+mais il ne peut pas simplement intervenir dans la fenêtre
 et la modifier.
 Il doit renvoyer le résultat
 au thread d'interface.
@@ -159,9 +159,9 @@ Un élément de menu qui dit « chargement ».
 <!-- S25 -->
 Déplacer le travail vers un autre thread,
 c'est la partie facile.
-Le plus dur, c'est de concevoir
-le moment
-où tu ne connais pas encore la réponse.
+Le plus dur, c'est de prévoir
+ce qui se passe
+quand tu ne connais pas encore la réponse.
 
 <!-- S26 -->
 Garde ça en tête,
@@ -175,12 +175,12 @@ chargé du cœur de Windows,
 qui répondait à des questions à Microsoft Ignite.
 
 <!-- S28 -->
-Un exemple était une question
+Par exemple, une question
 que l'Explorateur n'arrêtait pas de se poser.
 Selon les mots de LeGrow :
 « Oh, ce fichier OneDrive,
 il est disponible ou pas ?
-Je vais faire une vérification réseau. »
+Je vais vérifier ça sur le réseau. »
 
 <!-- S29 -->
 Réfléchis à ce que ça veut dire.
@@ -189,7 +189,7 @@ Certains des fichiers qu'il contient
 n'existent peut-être que dans le cloud.
 
 <!-- S30 -->
-Pour le savoir, il faut parfois le réseau.
+Pour le savoir, il peut falloir passer par le réseau.
 Et si cette vérification tourne sur le thread d'interface,
 toute la fenêtre attend la réponse.
 
@@ -213,7 +213,7 @@ Comme l'a décrit
 le site tech Windows Latest,
 le menu grandissait
 et se décalait sous le curseur
-à mesure que ces éléments se remplissaient,
+à mesure que ces éléments se chargeaient,
 si bien que les gens cliquaient sur le mauvais.
 
 <!-- S34 -->
@@ -221,7 +221,7 @@ C'est la partie difficile de tout à l'heure.
 Le menu est apparu
 avant de savoir ce qu'il contenait,
 puis s'est réorganisé
-sous ta main.
+sous ton curseur.
 
 <!-- S35 -->
 Ce n'est pas seulement lent.
@@ -240,7 +240,7 @@ environ 80 %
 des causes de blocage dans l'Explorateur.
 
 <!-- S38 -->
-Remarque ce que ce chiffre veut dire.
+Note bien ce que ce chiffre veut dire.
 Il ne signifie pas que l'Explorateur
 est 80 % plus rapide.
 Il signifie que 80 %
@@ -254,10 +254,10 @@ n'a mesuré
 à quel point ça aide vraiment.
 
 <!-- S40 -->
-Quand même, regarde ce qu'est la correction.
+Mais regarde en quoi consiste la correction.
 Pas un nouveau moteur de rendu.
 Pas un nouveau système de fichiers.
-Juste sortir le travail lent du thread
+Juste sortir les opérations longues du thread
 qui maintient la fenêtre en vie.
 
 <!-- S41 -->
@@ -273,7 +273,7 @@ alors qu'elles n'auraient pas dû y être. »
 
 <!-- S43 -->
 Avec le temps.
-Personne ne s'est assis pour décider
+Personne n'a décidé un beau jour
 que l'interface
 attendrait le réseau.
 
@@ -312,7 +312,7 @@ de dix choses sans rapport entre elles.
 <!-- S48 -->
 Un composant en appelle un autre.
 Celui-ci interroge encore autre chose.
-Et quelque part au bout de la chaîne,
+Et quelque part plus loin dans la chaîne,
 un appel d'apparence innocente
 attend le réseau.
 
@@ -350,12 +350,12 @@ quelque chose sur le réseau.
 Il y a une différence
 entre faire en sorte qu'une application
 ait l'air plus rapide,
-et corriger la raison
-pour laquelle elle se bloque sans arrêt.
+et éliminer la cause
+de ses blocages à répétition.
 
 <!-- S54 -->
-Et c'est là que ça devient
-plus intéressant que les threads.
+Et c'est là que l'histoire devient
+plus intéressante qu'une affaire de threads.
 Il n'y a rien de mal à ce que
 l'Explorateur de fichiers connaisse OneDrive.
 
@@ -367,7 +367,7 @@ d'un gestionnaire de fichiers moderne.
 
 <!-- S56 -->
 Le problème commence
-quand la réponse de OneDrive
+quand le fait que OneDrive réponde ou non
 décide si l'Explorateur
 peut te répondre.
 Ce n'est plus de l'intégration.
@@ -438,7 +438,7 @@ les trois secondes suivantes
 Microsoft affirme
 l'avoir désormais fait en grande partie pour l'Explorateur.
 Si ça se confirme, c'est une bonne nouvelle.
-On verra ce que ça donne
+On verra ce que ça donne à l'usage
 quand ça arrivera chez tout le monde.
 
 <!-- S67 -->

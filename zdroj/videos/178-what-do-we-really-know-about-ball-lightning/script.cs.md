@@ -57,8 +57,8 @@ Některé koule tiše vyhasnou.
 Jiné zmizí s ostrou ránou.
 
 <!-- S10 -->
-Někteří lidé zmiňují zápach,
-jako ozon nebo hořící síra.
+Někteří lidé zmiňují zápach
+jako po ozonu nebo hořící síře.
 Na Dartmooru v roce 1638
 byl prý kostel plný
 odporného sirného zápachu.
@@ -82,15 +82,15 @@ A 500 lidí,
 kteří něco viděli,
 nemuselo vidět
 totéž.
-Různé události
-můžou slovy znít podobně.
+Popisy různých událostí
+můžou znít podobně.
 
 <!-- S14 -->
 Nejslavnější případ
 se týká vědce.
 V roce 1753 v Petrohradu
 měřil Georg Richmann
-elektřinu bouřky
+elektřinu v bouřce
 železnou tyčí.
 
 <!-- S15 -->
@@ -99,7 +99,7 @@ zveřejněné po jeho smrti
 mu koule modrého ohně,
 velká jako pěst,
 skočila z tyče na hlavu.
-Zemřel na místě.
+Byl okamžitě mrtvý.
 
 <!-- S16 -->
 Často se uvádí jako nejslavnější
@@ -148,42 +148,42 @@ nebo mít obrovské štěstí.
 
 <!-- S22 -->
 Kdo ho chce vyrobit,
-potřebuje nejdřív tušit,
+musí mít nejdřív představu,
 co to vlastně je.
 
 <!-- S23 -->
-V roce 2000 dva výzkumníci z Nového Zélandu,
+V roce 2000 dva výzkumníci na Novém Zélandu,
 John Abrahamson a James Dinniss,
-navrhli, že když blesk udeří do půdy,
+přišli s myšlenkou, že když blesk udeří do půdy,
 může odpařit křemík, který v ní je.
 
 <!-- S24 -->
-Pára vychladne na drobné částečky
+Jak pára chladne, vzniknou drobné částečky
 a ty pak ve vzduchu pomalu hoří.
-Rozvolněná koule žhnoucího prachu.
+Řídká koule žhnoucího prachu.
 
 <!-- S25 -->
 Takový nápad se dá otestovat.
 V roce 2006 na Telavivské univerzitě
 inženýři zaměřili mikrovlny
 na kousek křemíku.
-Roztavili malinkou skvrnu
+Roztavili ho na malinkém místě
 a z ní se vznesla
 zářící ohnivá koule.
 
 <!-- S26 -->
 Měla v průměru asi 3 centimetry.
 Svítila tak dlouho,
-dokud běžely mikrovlny.
-Jakmile přestaly, zmizela
+dokud byly zapnuté mikrovlny.
+Jakmile je vypnuli, zmizela
 během pár setin sekundy.
 
 <!-- S27 -->
 O rok později v Brazílii
 zapálili výzkumníci elektrický oblouk
 na tenké křemíkové destičce.
-Odletovaly z ní zářící koule až velikosti
-pingpongových míčků
+Odletovaly z ní zářící koule velké až
+jako pingpongové míčky
 a některé vydržely až 8 sekund.
 
 <!-- S28 -->
@@ -219,22 +219,22 @@ Svítila asi půldruhé sekundy.
 Za tu dobu se posunula
 asi o 10 metrů do strany
 a trochu vystoupala.
-Její barva se změnila z bílé
-na načervenalou záři
+Její bílá záře
+přešla v načervenalou
 a pak vyhasla.
 
 <!-- S33 -->
 Kulový blesk vůbec nehledali.
 Jenže jejich přístroje
-zaznamenaly každý jeho okamžik.
+zachytily ho od začátku do konce.
 Zdá se, že je to vůbec první zaznamenané
 spektrum kulového blesku.
 
 <!-- S34 -->
-Jeho světlo obsahovalo
-křemík, železo a vápník.
+V jeho světle byly stopy
+křemíku, železa a vápníku.
 Prvky půdy.
-To sedí k představě s hořící půdou.
+To odpovídá té představě o půdě.
 
 <!-- S35 -->
 Jenže některé koule se objeví
@@ -250,14 +250,14 @@ za zavřenými okny a dveřmi.
 
 <!-- S37 -->
 Tahle hlášení se těžko
-srovnávají s hořícím prachem.
+vysvětlují hořícím prachem.
 Možná jde o něco jiného.
 
 <!-- S38 -->
 V roce 1955 sovětský fyzik
 Pjotr Kapica
-navrhl, že kulový blesk
-živí rádiové vlny
+vyslovil domněnku, že kulovému blesku
+dodávají energii rádiové vlny
 přicházející ze samotné bouřky.
 Kde se vlny nahromadí,
 začne vzduch zářit.
@@ -267,13 +267,13 @@ Rádiové vlny projdou sklem,
 takže ten nápad nabízí
 jedno možné vysvětlení.
 Jenže potřebuje silný zdroj vln,
-který v bouřce nikdo
-přesvědčivě nenašel.
+který v bouřce zatím nikdo
+přesvědčivě neprokázal.
 
 <!-- S40 -->
-Jedno vysvětlení tedy sedí k půdě,
-druhé by mohlo sedět k oknům,
-a žádné nesedí ke všemu.
+Jedno vysvětlení tedy sedí na půdu,
+druhé by mohlo sedět na okna,
+a žádné nesedí na všechno.
 
 <!-- S41 -->
 Pak v roce 2010 dva fyzici
@@ -283,17 +283,17 @@ Co když v některých případech
 žádná koule vůbec není?
 
 <!-- S42 -->
-Výzkumníci umějí přimět člověka vidět světlo,
+Výzkumníci umějí zařídit, že člověk vidí světlo,
 i když nemá nic před očima.
 Silné, proměnlivé magnetické pole
-přiložené k zadní části hlavy
+vytvořené u zadní části hlavy
 přiměje mozek vidět záblesky a tvary.
 Je to běžná technika
 ve výzkumu mozku.
 
 <!-- S43 -->
 A dlouhý úder blesku,
-který bliká
+který opakovaně probíhá
 týmž kanálem
 sekundu i déle,
 vytváří magnetické pole,
@@ -307,7 +307,7 @@ I uvnitř budovy.
 I v letadle.
 
 <!-- S45 -->
-To by mohlo vysvětlit to letadlo.
+To by mohlo vysvětlit ten případ v letadle.
 A koule za zavřeným oknem
 by nemusela procházet sklem.
 Nic by tam nebylo.
@@ -320,12 +320,12 @@ vyšla pole
 víc než 10krát slabší.
 Aby se mozek dal oklamat,
 musel by člověk stát pár metrů
-od úderu.
+od místa úderu.
 
 <!-- S47 -->
 Samotné oko se oklame snáz.
 Nápad tedy přežil,
-ale jeho argumenty zeslábly.
+ale argumenty pro něj zeslábly.
 A dodnes nebyl otestován.
 Mohl by vysvětlit některá hlášení.
 Nevysvětlí ale kouli,
@@ -347,7 +347,7 @@ Pod názvem kulový blesk
 se možná skrývá víc věcí.
 
 <!-- S50 -->
-Ani po staletích hlášení
+Ani po staletích pozorování
 nikdo nevyrobil v laboratoři kouli,
 která by dělala všechno,
 co popisují svědci.
@@ -357,6 +357,6 @@ Takže otázka pro tebe.
 Které vysvětlení ti připadá
 nejpřesvědčivější?
 Hořící půda, rádiové vlny,
-klam oka,
+zrakový klam,
 nebo něco, na co ještě nikdo nepřišel?
 Napiš mi to do komentářů.

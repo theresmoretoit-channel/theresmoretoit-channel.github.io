@@ -84,6 +84,16 @@ Licences: creativecommons.org/licenses/by-sa/2.5, /by-sa/2.0, /by/2.0, /by-sa/3.
 
 Varianta **T, mimo pokus**. `render/thumbnail.jpg` (T1), původ v `thumbnail/PUVOD.md`.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | How Did You Debug a Program Made of Cardboard? | `render/thumbnail.jpg` |
+| B | What Happened When You Dropped Your Program? | `render/thumbnail-b.jpg` (`YOUR CODE` / `WHAT NOW?`, T2) |
+
+Titul B: opora S47–S58; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

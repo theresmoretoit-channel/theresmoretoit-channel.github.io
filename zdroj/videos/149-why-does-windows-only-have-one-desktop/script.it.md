@@ -56,13 +56,13 @@ tutto questo è un unico programma, explorer.exe.
 
 <!-- S11 -->
 Sì, lo stesso explorer.exe
-che apri come Esplora file per sfogliare i tuoi file.
+che apri quando sfogli i tuoi file.
 Fa due lavori,
-e quasi tutti ne notano solo uno.
+e la maggior parte della gente ne nota solo uno.
 
 <!-- S12 -->
 Quel secondo lavoro ha un nome: la shell.
-È lo strato che tocchi con mano.
+È lo strato con cui interagisci direttamente.
 Sotto ci sono il kernel, i driver
 e i servizi che tengono in piedi Windows.
 
@@ -89,15 +89,15 @@ un semplice pulsante per usarlo.
 
 <!-- S15 -->
 Qui si confondono tre termini.
-La shell è ciò da cui avvii le cose:
+La shell è il punto da cui avvii i programmi:
 la barra delle applicazioni, i menu, il desktop.
 Un window manager decide dove stanno le finestre,
 come si sovrappongono e quale è attiva.
 Un ambiente desktop
-tiene insieme tutta l'esperienza.
+riunisce il tutto in un'unica esperienza.
 
 <!-- S16 -->
-Su Linux questi pezzi si possono combinare
+Su Linux questi elementi si possono combinare
 in molti modi diversi.
 Su Windows, sostituire la shell
 non sostituisce la gestione delle finestre del sistema,
@@ -115,7 +115,7 @@ strumenti per i file e un launcher propri,
 sopra lo stesso Windows di sempre.
 
 <!-- S19 -->
-Alcuni produttori di computer lo sostituivano
+Alcuni produttori sostituivano il Program Manager
 prima ancora che il cliente accendesse la macchina.
 Il Navigator di Packard Bell accoglieva gli acquirenti
 con una casa da esplorare stanza per stanza.
@@ -132,7 +132,7 @@ attorno a quell'interruttore nacque un'intera comunità.
 Il progetto più noto era LiteStep.
 
 <!-- S22 -->
-Prendeva il suo aspetto da AfterStep,
+Riprendeva l'aspetto di AfterStep,
 un window manager Unix ispirato a NeXTSTEP,
 dell'azienda che Steve Jobs fondò dopo aver lasciato Apple.
 
@@ -151,8 +151,8 @@ Altri non lasciavano quasi nulla sullo schermo.
 <!-- S25 -->
 Blackbox for Windows andò nella direzione opposta.
 Copiava Blackbox, un window manager Unix minimalista,
-fino a ridursi a un solo menu essenziale
-e a una barra degli strumenti sottile.
+fin nei dettagli: un solo menu essenziale
+e una sottile barra degli strumenti.
 
 <!-- S26 -->
 Il suo successore, bbLean,
@@ -168,7 +168,7 @@ Perché darsi tanta pena?
 In parte perché l'aspetto di XP
 era facile da riconoscere e difficile da cambiare.
 I temi cambiavano i colori e i pulsanti.
-La disposizione restava.
+La disposizione restava la stessa.
 
 <!-- S29 -->
 In parte per la memoria.
@@ -227,9 +227,9 @@ tra cui Impostazioni e Sicurezza di Windows.
 <!-- S38 -->
 Seelen UI ci arriva in un altro modo.
 Non sostituisce explorer.exe.
-Nasconde la barra delle applicazioni e porta pezzi suoi:
+Nasconde la barra delle applicazioni e aggiunge elementi propri:
 un dock, una barra, widget
-e un window manager che affianca le tue finestre a mosaico.
+e un window manager che dispone le tue finestre a mosaico.
 
 <!-- S39 -->
 Il risultato può non somigliare per niente a Windows.
@@ -255,7 +255,7 @@ Un amministratore indica il programma,
 e dopo l'accesso quel programma è tutto il desktop.
 
 <!-- S43 -->
-Ma è disponibile solo
+Ma Shell Launcher è disponibile solo
 nelle edizioni Enterprise, Education
 e IoT Enterprise.
 
@@ -274,7 +274,7 @@ Ma perché il desktop è il prodotto.
 <!-- S46 -->
 Su Linux il desktop è una scelta.
 Alcune distribuzioni ti chiedono di sceglierne uno
-mentre stai ancora installando.
+durante l'installazione.
 KDE Plasma, GNOME, Xfce, Cinnamon...
 
 <!-- S47 -->
@@ -287,12 +287,12 @@ per più di un miliardo di macchine.
 <!-- S48 -->
 È un vantaggio reale.
 Quando qualcosa si rompe,
-la schermata nella guida è uguale alla tua.
-Il prezzo è che quasi nessuno scopre mai
+la schermata nella guida somiglia alla tua.
+Il prezzo è che la maggior parte della gente non scopre mai
 che c'era una scelta.
 
 <!-- S49 -->
-La gente sostituiva il desktop di Windows
+Le persone sostituivano il desktop di Windows
 prima ancora che esistesse Windows 95.
 Costruivano dock, menu essenziali
 e desktop che non somigliavano a nient'altro.

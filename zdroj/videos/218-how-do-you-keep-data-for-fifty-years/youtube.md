@@ -84,6 +84,16 @@ CHAPTERS
 
 Varianta **T, mimo pokus**. `render/thumbnail.jpg` (T1), původ v `thumbnail/PUVOD.md`. Koncepty v `notes.md`, „Náhled“.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | How Do You Keep Data for Fifty Years? | `render/thumbnail.jpg` |
+| B | Where Should You Keep Your Photos for Fifty Years? | `render/thumbnail-b.jpg` (`50 YEARS` / `CAN YOU OPEN IT?`, T2) |
+
+Titul B: opora S09 a S64–S66; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

@@ -49,7 +49,7 @@ bahkan pada suhu minus 20 derajat.
 <!-- S09 -->
 Saat tetes-tetes itu menabrak
 sebutir hujan es lunak,
-tetes itu langsung membeku menempel padanya,
+tetes itu langsung membeku dan menempel padanya,
 dan butir es itu makin berat.
 
 <!-- S10 -->
@@ -60,7 +60,7 @@ berulang-ulang,
 di seluruh awan.
 
 <!-- S11 -->
-Setiap kali keduanya terpental,
+Setiap kali keduanya saling terpental,
 sedikit muatan listrik berpindah.
 Di bagian awan yang paling dingin,
 di bawah sekitar minus 15 derajat,
@@ -76,10 +76,10 @@ Butir es yang berat tetap di bawah.
 Jadi puncak awan
 terisi muatan positif,
 dan sebuah lapisan di tengah,
-beberapa kilometer di ketinggian,
+di ketinggian beberapa kilometer,
 terisi muatan negatif.
 Balon yang diterbangkan ke dalam badai
-sudah berkali-kali mengukur hasil ini.
+sudah berkali-kali mengukur sebaran muatan ini.
 
 <!-- S14 -->
 Dua wilayah raksasa bermuatan berlawanan,
@@ -90,7 +90,7 @@ terus bertambah.
 <!-- S15 -->
 Tapi ini masalahnya.
 Udara adalah isolator yang sangat baik.
-Untuk memaksa percikan menembusnya,
+Agar percikan bisa menembusnya,
 kamu butuh sekitar 3 juta volt
 untuk setiap meter.
 
@@ -102,11 +102,11 @@ Beberapa kilometer di atas, kira-kira separuhnya.
 <!-- S17 -->
 Para ilmuwan sudah menerbangkan balon
 dan pesawat ke dalam awan badai
-untuk mengukur langsung.
+untuk mengukur medan yang sebenarnya.
 Medan terkuat yang mereka temukan
-beberapa kali terlalu lemah
-untuk percikan biasa.
-Sering kali sekitar sepuluh kali.
+beberapa kali lebih lemah
+dari yang dibutuhkan percikan biasa.
+Sering kali sekitar sepuluh kali lipat.
 
 <!-- S18 -->
 Namun awan tetap saja menghasilkan petir.
@@ -121,7 +121,7 @@ sudah dipahami dengan sangat rinci.
 <!-- S20 -->
 Petir tidak melompat ke tanah
 sekaligus.
-Ia meraba jalannya ke bawah, bertahap.
+Ia turun sambil meraba-raba, bertahap.
 
 <!-- S21 -->
 Saluran udara yang berpendar redup,
@@ -142,7 +142,7 @@ Jalur itu ditemukan, selangkah demi selangkah.
 Itulah sebabnya petir berbentuk zig-zag.
 Dan kenapa petir bercabang.
 Beberapa langkah bisa berhasil sekaligus,
-dan masing-masing terus berlanjut.
+dan masing-masing terus menjalar.
 
 <!-- S24 -->
 Dari awan beberapa kilometer di atas,
@@ -155,7 +155,7 @@ tanah mulai menjawab.
 
 <!-- S26 -->
 Medan di dekat tanah menjadi begitu kuat
-sehingga percikan naik untuk menyambutnya.
+sehingga percikan naik menyambut leader.
 Dari pohon, atap, dan tiang.
 Kadang dari manusia.
 
@@ -186,7 +186,7 @@ dengan kecepatan sekitar sepertiga kecepatan cahaya.
 <!-- S31 -->
 Bagian kilatan yang paling terang
 bergerak naik, bukan turun.
-Hanya saja terlalu cepat
+Hanya saja jauh terlalu cepat
 untuk bisa dibedakan oleh matamu.
 
 <!-- S32 -->
@@ -221,14 +221,14 @@ Jadi kenapa guntur bergemuruh,
 bukannya hanya berdentum sekali?
 
 <!-- S38 -->
-Karena salurannya panjangnya berkilo-kilometer.
+Karena panjang salurannya berkilo-kilometer.
 Suara dari bagian terdekat sampai ke kamu lebih dulu.
 Suara dari ujung yang jauh datang beberapa detik kemudian.
 
 <!-- S39 -->
 Dan karena salurannya berliku-liku,
-suara datang dalam semburan tak beraturan
-yang menumpuk
+suara datang bertubi-tubi tak beraturan
+lalu menyatu
 menjadi gemuruh panjang yang bergulung.
 
 <!-- S40 -->
@@ -254,8 +254,8 @@ melewati kepalamu.
 <!-- S43 -->
 Tapi semua itu terjadi
 setelah langkah yang paling pertama.
-Langkah yang medan awan
-terlalu lemah untuk memulainya.
+Langkah yang tak sanggup dimulai
+oleh medan awan yang terlalu lemah.
 
 <!-- S44 -->
 Selama puluhan tahun,
@@ -281,12 +281,12 @@ Masalahnya,
 kristal hanya memperkuat medan
 dalam jarak yang sangat pendek.
 Apakah itu cukup
-untuk menumbuhkan petir utuh
+untuk tumbuh menjadi petir utuh
 masih diperdebatkan.
 
 <!-- S48 -->
 Gagasan kedua dimulai
-dari tempat yang jauh lebih jauh.
+dari tempat yang lebih jauh lagi.
 Di luar angkasa.
 
 <!-- S49 -->
@@ -310,10 +310,10 @@ Dan longsoran ini butuh medan yang jauh lebih lemah
 daripada percikan biasa.
 
 <!-- S52 -->
-Kedengarannya teori yang rapi.
+Kedengarannya seperti teori yang rapi.
 Lalu, pada 1994,
 ilmuwan yang bekerja dengan satelit NASA,
-yang dibuat untuk mengamati semburan sinar gamma
+yang dibuat untuk memantau semburan sinar gamma
 dari luar angkasa yang jauh,
 melaporkan sesuatu yang aneh.
 
@@ -322,7 +322,7 @@ Sebagian semburan itu
 datang dari bawah.
 Dari badai petir di Bumi.
 Badai itu menghasilkan sinar gamma
-dari elektron yang lepas kendali.
+lewat elektron yang lepas kendali.
 
 <!-- S54 -->
 Yang belum terjawab
@@ -386,10 +386,10 @@ Sebuah petir menyambar tanah.
 Dan dari titik sambaran itu,
 muncul sebuah bola cahaya.
 Bola itu bersinar sekitar satu setengah detik,
-sambil bergerak melintasi tanah.
+sambil melayang melintasi tanah.
 
 <!-- S63 -->
-Cahayanya mengandung
+Cahayanya menunjukkan jejak
 silikon, besi, dan kalsium.
 Unsur-unsur tanah.
 
@@ -398,7 +398,7 @@ Itu cocok dengan gagasan yang lebih lama.
 Petir menguapkan tanah,
 dan uap panasnya membentuk partikel
 yang terbakar perlahan di udara,
-sebagai bola bercahaya.
+dan membentuk bola bercahaya.
 
 <!-- S65 -->
 Tapi itu tidak cocok dengan kasus Jennison.

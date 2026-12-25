@@ -88,6 +88,16 @@ All archive images are in the public domain.
 
 Varianta **T, mimo pokus**, koncept T4 (`HEALERS` / `ON STRIKE?`, stejný healer se svítící holí), dodal uživatel 2026-12-23. Předchozí náhled a původ v `thumbnail/PUVOD.md`.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | What Does an MMO Healer Do When Nobody Gets Hurt? | `render/thumbnail.jpg` |
+| B | Why Would an MMO Healer Avoid Healing? | `render/thumbnail-b.jpg` (`HEALER` / `NOTHING TO HEAL?`, dřívější T1) |
+
+Titul B: opora S43–S45b, odpověď přijde až ve druhé půlce; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled, přečti si
+`docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

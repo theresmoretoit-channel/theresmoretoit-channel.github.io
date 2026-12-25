@@ -36,7 +36,7 @@ Ein starker Blitz kann
 
 <!-- S08 -->
 Und das Flugzeug, durch das er fließt,
-hat tonnenweise Treibstoff an Bord,
+führt tonnenweise Treibstoff mit,
 ein großer Teil davon in den Flügeln.
 
 <!-- S09 -->
@@ -57,11 +57,11 @@ die einen dünnen Kupferdraht
 bis zum Boden hinter sich herzieht.
 
 <!-- S12 -->
-Innerhalb von Augenblicken
+Innerhalb weniger Augenblicke
 findet der Blitz den Draht
 und rast an ihm hinunter,
 und das Kupfer verdampft
-in einem grünen Aufleuchten.
+mit einem grünen Aufleuchten.
 
 <!-- S13 -->
 Warum funktioniert das?
@@ -74,7 +74,7 @@ Ein Blitz braucht einen Ort, an dem er beginnen kann.
 Ein langer, dünner Leiter
 ist genau so ein Ort.
 An seinen Enden
-drängt sich das elektrische Feld zusammen,
+konzentriert sich das elektrische Feld,
 bis es stark genug ist,
 um die Luft aufzureißen.
 
@@ -86,12 +86,12 @@ Nur eben ohne den Draht.
 <!-- S16 -->
 Flieg damit in den richtigen Teil einer Wolke,
 und an beiden Enden zugleich
-beginnen Funken zu wachsen.
-Sie strecken sich in entgegengesetzte Richtungen,
+entstehen Funken.
+Sie breiten sich in entgegengesetzte Richtungen aus,
 zu Bereichen mit entgegengesetzter Ladung.
 
 <!-- S17 -->
-Wenn sie sich verbinden,
+Sobald die Verbindung steht,
 ist das Flugzeug nicht das Ziel.
 Es ist ein Stück des Blitzes,
 irgendwo in der Mitte.
@@ -127,16 +127,16 @@ Ein zweiter folgte
 16 Sekunden später.
 
 <!-- S22b -->
-Die Anzeigen des Raumschiffs spielten verrückt.
+Die Anzeigen des Raumschiffs zeigten nur noch Unsinn.
 Ein Mitarbeiter der Bodenkontrolle
 erinnerte sich an einen kaum bekannten Schalter.
 Die Crew legte ihn um,
-die Anzeigen kamen zurück,
+die Anzeigen waren wieder normal,
 und Apollo 12 flog weiter zum Mond.
 
 <!-- S23 -->
 Zurück zum Flugzeug.
-Der Blitz hat sich verbunden.
+Der Blitzkanal ist jetzt geschlossen.
 Was macht der Strom?
 
 <!-- S24 -->
@@ -158,14 +158,14 @@ verbunden sein.
 Platten, Türen und bewegliche Flächen
 sind mit Metallbändern
 oder Verbindungselementen leitend verbunden,
-damit der Strom zwischen ihnen übergehen kann.
+damit der Strom von Teil zu Teil fließen kann.
 
 <!-- S25c -->
 Eine schlechte Verbindung
 kann den Strom zwingen,
 als Lichtbogen über einen Spalt zu springen.
-Und genau dort brennt er,
-hinterlässt Krater oder schlägt Funken.
+Und genau dort entstehen Brandstellen,
+kleine Krater oder Funken.
 
 <!-- S26 -->
 Ein Blitz kann
@@ -182,7 +182,7 @@ wie die Stiche einer Naht.
 
 <!-- S28 -->
 Aluminium leitet diesen Strom problemlos,
-und Außenhaut und Rahmen sind
+und Außenhaut und Gerippe sind
 zu einer leitenden Struktur verbunden.
 Sie schirmt die Menschen im Inneren ab.
 
@@ -197,7 +197,7 @@ und geprüft, dass sie ihnen standhalten.
 <!-- S28c -->
 Der Schutz besteht also aus mehreren Schichten.
 Kritische Systeme sind doppelt vorhanden,
-und die Kopien liegen getrennt voneinander.
+und räumlich voneinander getrennt.
 Kabel sind abgeschirmt
 und nach strengen Regeln verlegt.
 Geräte haben Überspannungsschutz,
@@ -223,8 +223,8 @@ Wo er an der Außenhaut entlanggezogen wird.
 Und wo er nur hindurchfließt.
 
 <!-- S32 -->
-Jede Zone ist für den Strom gebaut,
-mit dem sie rechnen muss.
+Jede Zone ist für den Strom ausgelegt,
+der dort zu erwarten ist.
 Der härteste Standardtest
 arbeitet mit einem Strom von bis zu
 200.000 Ampere.
@@ -235,7 +235,7 @@ wird ein getroffenes Flugzeug untersucht,
 bevor es wieder in den normalen Betrieb geht.
 Mechaniker suchen nach Kratern,
 versengtem Lack
-und gelegentlich nach einem kleinen Loch
+und nach vereinzelten kleinen Löchern
 dort, wo der Blitz ausgetreten ist.
 
 <!-- S34 -->
@@ -249,7 +249,7 @@ Aber es gibt einen Ort,
 an dem ein Funke besonders gefährlich ist.
 
 <!-- S36 -->
-Verkehrsflugzeuge haben viel ihres Treibstoffs
+Verkehrsflugzeuge haben einen großen Teil ihres Treibstoffs
 in Tanks in den Flügeln.
 Und über dem Treibstoff
 liegt eine Schicht aus Treibstoffdampf,
@@ -329,19 +329,19 @@ in die Tanks gelangt.
 
 <!-- S44 -->
 1996
-explodierte TWA-Flug 800 vor New York.
+explodierte TWA-Flug 800 vor der Küste New Yorks.
 Diesmal kein Blitz,
 aber derselbe Feind:
 Dampf in einem Treibstofftank.
 
 <!-- S45 -->
 Der Absturz führte zu neuen Vorschriften,
-in Etappen.
+schrittweise.
 Zuerst zu Regeln, die Zündquellen
 in Tanks beseitigen sollten.
-Später zu Regeln, die seltener machen sollten,
-dass der Treibstoffdampf in einem Tank
-überhaupt entzündlich wird.
+Später zu Regeln, die verringern sollten,
+wie oft der Treibstoffdampf in einem Tank
+überhaupt entzündlich werden kann.
 
 <!-- S46 -->
 Manche Verkehrsflugzeuge nutzen dafür Stickstoff.
@@ -362,7 +362,7 @@ für einen großen Teil ihrer Struktur zu nutzen.
 
 <!-- S49 -->
 Etwa die Hälfte einer Boeing 787
-besteht, nach Gewicht,
+besteht gewichtsmäßig
 aus Kohlefaser-Verbundwerkstoff.
 Beim Airbus A350 ist es ähnlich.
 Das Material ist leicht, fest
@@ -394,11 +394,11 @@ den Aluminium gratis mitbrachte,
 musste man also wieder einbauen.
 
 <!-- S53 -->
-In den Verbundflügeln der 787
+Auf den Verbundflügeln der 787
 hilft ein feines Metallgitter,
-den Strom zu verteilen.
-Andere Verbundbereiche
-nutzen leitfähige Metallfolien und -streifen.
+den Strom über die Fläche zu verteilen.
+In anderen Verbundbereichen
+werden leitfähige Metallfolien und -streifen genutzt.
 
 <!-- S54 -->
 Kritische Verbindungselemente in den Tanks
@@ -428,7 +428,7 @@ und was er niemals erreichen darf.
 <!-- S58 -->
 Er folgt einem Weg,
 über den schon vor Jahren entschieden wurde,
-von Menschen, die ihn nie sehen werden.
+von Menschen, die den Blitz nie sehen werden.
 
 <!-- S59 -->
 Der Blitz, den du von deinem Platz aus siehst,

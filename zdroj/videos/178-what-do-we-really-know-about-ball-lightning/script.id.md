@@ -43,8 +43,8 @@ Kira-kira 1 dari 30 orang.
 
 <!-- S08 -->
 Dan gambaran mereka
-cocok satu sama lain secara mengejutkan.
-Bola yang khas berdiameter
+ternyata sangat mirip satu sama lain.
+Biasanya, bola itu berdiameter
 sekitar 25 sentimeter.
 Sebagian besar hanya bertahan beberapa detik.
 Dan hampir 3 dari 4
@@ -53,7 +53,7 @@ muncul tepat setelah kilatan petir.
 <!-- S09 -->
 Para saksi menggambarkan
 akhir yang berbeda-beda.
-Sebagian bola memudar dengan tenang.
+Sebagian bola meredup lalu lenyap tanpa suara.
 Yang lain lenyap dengan letusan keras.
 
 <!-- S10 -->
@@ -90,7 +90,7 @@ Kasus paling terkenal
 melibatkan seorang ilmuwan.
 Pada 1753, di Sankt Peterburg,
 Georg Richmann sedang mengukur
-listrik dari badai
+listrik di udara saat badai
 dengan sebatang besi.
 
 <!-- S15 -->
@@ -106,7 +106,7 @@ Ia sering disebut sebagai korban
 petir bola yang paling terkenal.
 Tapi batang besinya terisolasi
 dari tanah,
-jadi tidak punya jalur ke bumi.
+jadi arus listriknya tidak bisa mengalir ke tanah.
 
 <!-- S17 -->
 Ia berdiri sekitar
@@ -122,7 +122,7 @@ di rumahnya tak jauh dari situ, pada saat yang sama.
 Ia selamat.
 
 <!-- S18 -->
-Jika dibaca dengan cermat,
+Jika laporannya dibaca dengan cermat,
 ini tampak seperti kecelakaan biasa
 akibat sambaran petir.
 Kasus paling terkenal
@@ -158,16 +158,16 @@ mengusulkan bahwa saat petir menyambar tanah,
 petir itu bisa menguapkan silikon di dalam tanah itu.
 
 <!-- S24 -->
-Uap itu mendingin menjadi partikel-partikel kecil,
+Saat mendingin, uap itu membentuk partikel-partikel kecil,
 dan partikel itu terbakar perlahan di udara.
-Segumpal debu pijar yang longgar.
+Bola renggang dari debu berpijar.
 
 <!-- S25 -->
 Gagasan itu bisa diuji.
 Pada 2006, di Universitas Tel Aviv,
 para insinyur memfokuskan gelombang mikro
 ke sepotong silikon.
-Mereka melelehkan satu titik kecil,
+Mereka melelehkan sebagian kecil permukaannya,
 dan dari situ naiklah
 sebuah bola api yang bercahaya.
 
@@ -181,13 +181,13 @@ dalam beberapa perseratus detik.
 <!-- S27 -->
 Setahun kemudian, di Brasil,
 para peneliti menyalakan busur listrik
-pada sekeping tipis silikon.
+pada sekeping silikon tipis.
 Bola-bola bercahaya, hingga sebesar
 bola pingpong, terlontar darinya,
 dan sebagian bertahan hingga 8 detik.
 
 <!-- S28 -->
-Masing-masing meniru sebagian
+Tiap percobaan meniru sebagian
 dari fenomena aslinya.
 Lama bertahannya, atau cahayanya.
 Tapi bolanya kecil,
@@ -205,12 +205,12 @@ para peneliti di sebuah dataran tinggi
 di barat laut Tiongkok
 sedang mempelajari petir biasa.
 Kamera mereka sedang merekam,
-begitu juga instrumen yang memecah cahaya
+begitu juga instrumen yang menguraikan cahaya
 menjadi warna-warnanya.
 
 <!-- S31 -->
 Sekitar 900 meter dari mereka,
-sebuah petir menyambar tanah.
+petir menyambar tanah.
 Dan tepat setelahnya,
 muncul sebuah bola cahaya.
 
@@ -226,15 +226,15 @@ lalu memudar.
 <!-- S33 -->
 Mereka tidak sedang mencari petir bola.
 Tapi instrumen mereka
-merekam setiap momennya.
+merekamnya dari awal sampai akhir.
 Tampaknya inilah spektrum pertama
 petir bola yang pernah direkam.
 
 <!-- S34 -->
-Cahayanya mengandung
+Dalam cahayanya ada jejak
 silikon, besi, dan kalsium.
 Unsur-unsur tanah.
-Itu cocok dengan gagasan tanah yang menguap.
+Itu cocok dengan gagasan tentang tanah.
 
 <!-- S35 -->
 Tapi sebagian bola muncul
@@ -250,7 +250,7 @@ di balik jendela dan pintu yang tertutup.
 
 <!-- S37 -->
 Laporan-laporan ini sulit
-dicocokkan dengan debu yang terbakar.
+dijelaskan dengan debu yang terbakar.
 Mungkin ada hal lain yang terjadi.
 
 <!-- S38 -->
@@ -267,12 +267,12 @@ Gelombang radio bisa menembus kaca,
 jadi gagasan ini menawarkan
 satu penjelasan yang mungkin.
 Tapi ia butuh sumber gelombang yang kuat,
-yang belum ditemukan siapa pun secara meyakinkan
-di dalam badai.
+yang belum dibuktikan siapa pun secara meyakinkan
+ada di dalam badai.
 
 <!-- S40 -->
-Jadi, satu gagasan cocok dengan temuan tanah,
-yang lain mungkin cocok dengan kasus jendela,
+Jadi, satu gagasan cocok dengan unsur-unsur tanah,
+yang lain mungkin cocok dengan bola di balik jendela,
 dan tidak ada yang cocok dengan semuanya.
 
 <!-- S41 -->
@@ -286,15 +286,15 @@ sebenarnya tidak ada bola sama sekali?
 Peneliti bisa membuat seseorang melihat cahaya
 tanpa ada apa pun di depan matanya.
 Medan magnet yang kuat dan berubah-ubah,
-yang didekatkan ke bagian belakang kepala,
+yang dibuat di dekat bagian belakang kepala,
 membuat otak melihat kilatan dan bentuk.
 Ini teknik standar
 dalam penelitian otak.
 
 <!-- S43 -->
-Dan sambaran petir yang panjang,
-yang berkedip-kedip
-di saluran yang sama
+Dan sambaran petir yang berlangsung lama,
+yang berulang-ulang melewati
+saluran yang sama
 selama satu detik atau lebih,
 menghasilkan medan magnet
 yang berubah dengan cara serupa.
@@ -320,12 +320,12 @@ medannya ternyata
 lebih dari 10 kali lebih lemah.
 Untuk mengelabui otak,
 kamu harus berdiri hanya beberapa meter
-dari sambaran itu.
+dari titik sambaran.
 
 <!-- S47 -->
 Mata sendiri lebih mudah dikelabui.
 Jadi gagasan ini bertahan,
-tapi dasarnya jadi lebih lemah.
+tapi argumen pendukungnya melemah.
 Dan sampai sekarang belum diuji.
 Ia mungkin menjelaskan sebagian laporan.
 Tapi tidak bisa menjelaskan bola
@@ -336,7 +336,7 @@ atau yang spektrumnya terekam.
 <!-- S48 -->
 Jadi, apa yang benar-benar kita ketahui?
 Setidaknya sebagian peristiwa ini nyata.
-Mereka pernah terekam kamera.
+Peristiwa itu pernah terekam kamera.
 Dan setidaknya sekali,
 cahayanya pernah diukur.
 
@@ -347,7 +347,7 @@ Nama petir bola
 mungkin mencakup lebih dari satu hal.
 
 <!-- S50 -->
-Setelah berabad-abad laporan,
+Setelah berabad-abad dilaporkan,
 belum ada yang membuat bola di laboratorium
 yang bisa melakukan semua hal
 yang digambarkan para saksi.

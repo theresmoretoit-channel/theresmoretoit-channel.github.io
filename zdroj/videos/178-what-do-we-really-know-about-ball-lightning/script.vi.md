@@ -90,7 +90,7 @@ Trường hợp nổi tiếng nhất
 liên quan đến một nhà khoa học.
 Năm 1753, ở Sankt-Peterburg,
 Georg Richmann đang đo
-điện của một cơn dông
+điện trong cơn dông
 bằng một thanh sắt.
 
 <!-- S15 -->
@@ -122,8 +122,8 @@ tại nhà mình gần đó, vào cùng thời điểm.
 Ông ấy sống sót.
 
 <!-- S18 -->
-Đọc kỹ thì
-nó trông giống một tai nạn
+Đọc kỹ bản tường thuật,
+thì đây giống một tai nạn
 do sét đánh thông thường.
 Những trường hợp nổi tiếng nhất
 thường lại là bằng chứng yếu nhất.
@@ -148,8 +148,8 @@ hoặc thật sự may mắn.
 
 <!-- S22 -->
 Muốn tạo ra nó,
-trước hết bạn cần có ý niệm
-về việc nó là gì.
+trước hết bạn cần hình dung
+được nó là gì.
 
 <!-- S23 -->
 Năm 2000, hai nhà nghiên cứu ở New Zealand,
@@ -158,14 +158,14 @@ John Abrahamson và James Dinniss,
 nó có thể làm bốc hơi silic trong đất.
 
 <!-- S24 -->
-Hơi đó nguội đi thành những hạt li ti,
+Khi nguội đi, hơi đó tạo thành những hạt li ti,
 và các hạt này cháy chậm trong không khí.
 Một quả cầu bụi phát sáng, kết tụ lỏng lẻo.
 
 <!-- S25 -->
 Ý tưởng đó có thể kiểm chứng được.
 Năm 2006, tại Đại học Tel Aviv,
-các kỹ sư chiếu tập trung vi sóng
+các kỹ sư hội tụ vi sóng
 vào một mẩu silic.
 Họ làm nóng chảy một điểm nhỏ xíu,
 và từ đó bốc lên
@@ -174,8 +174,8 @@ một quả cầu lửa phát sáng.
 <!-- S26 -->
 Nó có đường kính khoảng 3 centimet.
 Nó phát sáng chừng nào
-vi sóng còn bật.
-Khi vi sóng tắt, nó biến mất
+máy phát vi sóng còn bật.
+Khi tắt máy, nó biến mất
 chỉ trong vài phần trăm giây.
 
 <!-- S27 -->
@@ -190,7 +190,7 @@ và một số tồn tại tới 8 giây.
 Mỗi thí nghiệm mô phỏng được một phần
 của hiện tượng thật.
 Thời gian tồn tại, hoặc ánh sáng.
-Nhưng chúng nhỏ,
+Nhưng những quả cầu này nhỏ,
 và được tạo ra trên bàn thí nghiệm,
 chứ không phải do sét.
 
@@ -204,8 +204,8 @@ Tháng 7 năm 2012,
 các nhà nghiên cứu trên một cao nguyên
 ở tây bắc Trung Quốc
 đang nghiên cứu sét thông thường.
-Họ đang cho máy quay chạy,
-cùng các thiết bị tách ánh sáng
+Máy quay của họ đang ghi hình,
+và họ có các thiết bị tách ánh sáng
 thành các màu khác nhau.
 
 <!-- S31 -->
@@ -231,8 +231,8 @@ Có vẻ đây là quang phổ đầu tiên
 của sét hòn từng được ghi lại.
 
 <!-- S34 -->
-Ánh sáng của nó chứa
-silic, sắt và canxi.
+Trong ánh sáng của nó có dấu vết
+của silic, sắt và canxi.
 Các nguyên tố có trong đất.
 Điều đó khớp với giả thuyết về đất.
 
@@ -256,8 +256,8 @@ Có thể có điều gì đó khác đang diễn ra.
 <!-- S38 -->
 Năm 1955, nhà vật lý Liên Xô
 Pyotr Kapitsa
-cho rằng sét hòn
-được nuôi bởi sóng vô tuyến
+đưa ra giả thuyết rằng sét hòn
+được cấp năng lượng bởi sóng vô tuyến
 đến từ chính cơn dông.
 Ở nơi sóng dồn lại,
 không khí bắt đầu phát sáng.
@@ -267,12 +267,12 @@ Sóng vô tuyến có thể đi xuyên qua kính,
 nên ý tưởng này đưa ra
 một lời giải thích khả dĩ.
 Nhưng nó cần một nguồn sóng mạnh,
-mà chưa ai tìm thấy một cách thuyết phục
-trong cơn dông.
+mà đến nay chưa ai chứng minh thuyết phục
+là có trong cơn dông.
 
 <!-- S40 -->
-Vậy một ý tưởng khớp với đất,
-một ý tưởng khác có thể khớp với cửa sổ,
+Vậy một ý tưởng khớp với dấu vết của đất,
+ý tưởng khác có thể khớp với chuyện cửa sổ,
 và không ý tưởng nào khớp với tất cả.
 
 <!-- S41 -->
@@ -286,15 +286,15 @@ chẳng hề có quả cầu nào cả?
 Nhà nghiên cứu có thể khiến một người thấy ánh sáng
 dù chẳng có gì trước mắt họ.
 Một từ trường mạnh và biến thiên,
-đặt gần phía sau đầu,
+tạo ra gần phía sau đầu,
 khiến não thấy những chớp sáng và hình dạng.
 Đây là một kỹ thuật tiêu chuẩn
 trong nghiên cứu não bộ.
 
 <!-- S43 -->
 Và một cú sét kéo dài,
-chớp nháy
-dọc theo cùng một kênh
+lóe sáng lặp đi lặp lại
+dọc theo cùng một kênh phóng điện
 trong một giây hoặc lâu hơn,
 tạo ra một từ trường
 biến thiên theo cách tương tự.
@@ -319,19 +319,19 @@ Với một cú sét điển hình,
 từ trường tính ra
 yếu hơn trên 10 lần.
 Để đánh lừa được não,
-bạn phải đứng cách cú sét
+bạn phải đứng cách chỗ sét đánh
 chỉ vài mét.
 
 <!-- S47 -->
 Bản thân con mắt thì dễ bị đánh lừa hơn.
 Vậy ý tưởng này vẫn trụ lại,
-nhưng lập luận của nó đã yếu đi.
+nhưng lý lẽ ủng hộ nó đã yếu đi.
 Và đến nay nó vẫn chưa được kiểm chứng.
 Nó có thể giải thích một số báo cáo.
 Nhưng không thể giải thích một quả cầu
 để lại vết bỏng,
-hay một quả hiện lên trong máy quay,
-hoặc trong quang phổ.
+hay một quả được máy quay ghi lại,
+hoặc hiện ra trong quang phổ.
 
 <!-- S48 -->
 Vậy chúng ta thực sự biết gì?
@@ -357,6 +357,6 @@ Vậy đây là câu hỏi dành cho bạn.
 Bạn thấy lời giải thích nào
 thuyết phục nhất?
 Đất cháy, sóng vô tuyến,
-một trò đánh lừa thị giác,
+một ảo giác thị giác,
 hay một điều chưa ai từng nghĩ tới?
 Hãy cho mình biết trong phần bình luận.

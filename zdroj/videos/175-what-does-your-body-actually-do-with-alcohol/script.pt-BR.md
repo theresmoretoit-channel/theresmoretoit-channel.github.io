@@ -69,10 +69,10 @@ Chega até a um bebê ainda no útero.
 A placenta não a barra.
 
 <!-- S14 -->
-No cérebro, o álcool amplifica o GABA,
+No cérebro, o álcool amplifica o efeito do GABA,
 o principal sinal que diz aos neurônios
 para se acalmarem,
-e abafa o glutamato,
+e abafa o efeito do glutamato,
 o sinal que diz a eles para disparar.
 
 <!-- S15 -->
@@ -80,7 +80,7 @@ Então aquela sensação de relaxamento
 não é o cérebro funcionando melhor.
 É o cérebro sendo desacelerado.
 Primeiro o julgamento,
-depois o tempo de reação, depois o equilíbrio.
+depois os reflexos, depois o equilíbrio.
 
 <!-- S16 -->
 Mais de 90 % do álcool
@@ -101,13 +101,13 @@ o álcool muda a química
 do próprio fígado.
 
 <!-- S19 -->
-O primeiro passo é de uma enzima
+Quem dá o primeiro passo é uma enzima
 chamada álcool desidrogenase.
 Ela tira dois átomos de hidrogênio do etanol,
 e o que sobra é acetaldeído.
 
 <!-- S20 -->
-Essa é a substância dos rostos vermelhos.
+É essa a substância que deixa o rosto vermelho.
 E ela é muito mais reativa
 e prejudicial às células
 do que o próprio etanol.
@@ -159,7 +159,7 @@ e o rosto fica vermelho.
 <!-- S28 -->
 E tem mais uma coisa
 sobre esse caminho.
-Ele não pode ser apressado.
+Não dá para acelerá-lo.
 
 <!-- S29 -->
 Uma regra prática comum
@@ -238,13 +238,13 @@ para a ressaca.
 Você só está desidratado.
 
 <!-- S41 -->
-Mas isso não bate com o momento.
+Mas a cronologia não bate.
 
 <!-- S42 -->
 A ressaca chega ao auge
 quando o álcool no sangue
 se aproxima de zero.
-A bebida já foi embora,
+O álcool já sumiu do sangue,
 e é justamente aí que dói mais.
 
 <!-- S43 -->
@@ -262,18 +262,18 @@ Mas várias coisas estão envolvidas.
 
 <!-- S45 -->
 Uma é o sistema imunológico.
-Depois de beber muito,
-os sinais que provocam inflamação
-sobem no sangue,
-do mesmo tipo que faz você se sentir mal
+Quando você bebe muito,
+sobe no sangue o nível das substâncias
+que provocam inflamação,
+do mesmo tipo das que fazem você se sentir mal
 quando está com febre.
 
 <!-- S46 -->
 Outra é o sono.
 Uma dose maior pode fazer você
 pegar no sono mais rápido.
-Mas ela fragmenta a segunda metade
-da noite.
+Mas ela fragmenta o sono
+na segunda metade da noite.
 Você acorda cedo
 e acorda cansado.
 
@@ -281,7 +281,7 @@ e acorda cansado.
 Quanto às curas,
 revisões das pesquisas
 não encontraram nenhum remédio
-com evidências convincentes.
+com eficácia comprovada de forma convincente.
 A única cura confiável é o tempo.
 
 <!-- S48 -->
@@ -317,7 +317,7 @@ fígado, intestino
 e, nas mulheres, mama.
 
 <!-- S53 -->
-O acetaldeído é uma grande parte do motivo.
+Boa parte disso se deve ao acetaldeído.
 Ele danifica o DNA,
 e o dano que não é reparado
 pode virar mutação.
@@ -325,8 +325,8 @@ pode virar mutação.
 <!-- S54 -->
 Mas não é o único caminho.
 O álcool também aumenta os níveis de estrogênio,
-o que pesa no câncer de mama.
-E produz moléculas reativas de oxigênio
+o que pesa no risco de câncer de mama.
+E produz espécies reativas de oxigênio
 que danificam as células do seu próprio jeito.
 
 <!-- S55 -->
@@ -360,7 +360,7 @@ sem a variante.
 É um dos sinais mais claros
 de que a ligação com o acetaldeído
 não é só uma teoria.
-Um gene que aumenta o acetaldeído
+Um gene que aumenta o nível de acetaldeído
 também aumenta o risco.
 
 <!-- S60 -->
@@ -437,20 +437,20 @@ deveriam ter tido mais AVCs.
 <!-- S73 -->
 Não tiveram.
 O risco de AVC subiu de forma constante
-conforme o quanto os genes previam
-que as pessoas beberiam.
-A curva protetora
-simplesmente não estava lá.
+à medida que aumentava o consumo
+previsto pelos genes.
+A queda protetora do risco
+simplesmente não apareceu.
 
 <!-- S74 -->
 Para infartos,
-o resultado não foi claro em nenhuma direção.
+o resultado não foi conclusivo.
 Mas para o AVC, a taça saudável
 não passou no teste.
 
 <!-- S75 -->
-Os rostos vermelhos
-que uma única cerveja pode provocar
+Os rostos que ficam vermelhos
+com uma única cerveja
 ajudaram a resolver uma questão
 que os estudos comuns tinham dificuldade de responder.
 
@@ -459,16 +459,16 @@ Então isso quer dizer
 que uma cerveja é perigosa?
 
 <!-- S77 -->
-Não, não em nenhum sentido dramático.
+Não, pelo menos nada dramático.
 O risco cresce com a dose.
 Com uma dose de vez em quando,
 o risco extra é pequeno.
 Mas não é zero.
 
 <!-- S78 -->
-Vamos colocar um número.
+Vamos colocar isso em números.
 Com dados australianos,
-recalculados para o tamanho das doses nos Estados Unidos,
+recalculados para a dose-padrão dos Estados Unidos,
 cerca de 17 em cada 100 mulheres
 que tomam menos de 1 dose por semana
 vão ter um câncer relacionado ao álcool.
@@ -487,16 +487,16 @@ se mostrou livre de risco.
 <!-- S81 -->
 É isso que as autoridades de saúde querem dizer
 quando falam que não existe nível seguro.
-Não que uma taça de vinho vai fazer mal a você,
+Não que uma taça de vinho vá fazer mal a você,
 mas que ninguém pode prometer que não vai.
 
 <!-- S82 -->
 Em poucos minutos, o álcool chega
-a quase todas as partes de você
+a quase todas as partes do seu corpo
 e desacelera o órgão com que você pensa.
 
 <!-- S83 -->
-E, no caminho para decompô-lo,
+E, ao decompô-lo,
 o seu corpo produz algo
 mais nocivo do que aquilo que você bebeu.
 
@@ -509,7 +509,7 @@ depois do primeiro gole.
 <!-- S85 -->
 O seu corpo não consegue armazenar álcool.
 Precisa processá-lo à medida que ele chega.
-Ele o trata como uma tarefa.
+Para o corpo, isso é uma tarefa.
 
 <!-- S86 -->
 Então, aqui vai uma pergunta para você.

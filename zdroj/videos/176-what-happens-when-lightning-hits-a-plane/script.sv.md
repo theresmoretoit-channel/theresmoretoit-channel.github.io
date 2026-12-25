@@ -16,7 +16,7 @@ var inte alls på väg mot planet.
 <!-- S04 -->
 De fanns inte
 förrän planet flög in.
-Det var planet som startade dem.
+Det var planet som utlöste dem.
 
 <!-- S05 -->
 Så vad händer egentligen
@@ -31,12 +31,12 @@ Och sedan fortsätter flygningen.
 
 <!-- S07 -->
 Det är konstigt, om du tänker efter.
-En kraftig blixt kan leda
+En kraftig blixt kan föra
 200 000 ampere.
 
 <!-- S08 -->
 Och planet som den passerar genom
-har tonvis med bränsle ombord,
+för med sig tonvis med bränsle,
 mycket av det inne i vingarna.
 
 <!-- S09 -->
@@ -53,7 +53,7 @@ med flit.
 <!-- S11 -->
 När ett åskväder drar förbi ovanför
 skjuter de upp en liten raket i det,
-som drar en tunn koppartråd
+och raketen drar en tunn koppartråd
 efter sig ända ner till marken.
 
 <!-- S12 -->
@@ -66,7 +66,7 @@ i ett grönt sken.
 <!-- S13 -->
 Varför fungerar det?
 Under ett åskmoln
-verkar ett enormt elektriskt fält på luften.
+utsätts luften för ett enormt elektriskt fält.
 Men luft är en mycket bra isolator.
 En blixt behöver någonstans att börja.
 
@@ -91,7 +91,7 @@ De sträcker sig åt motsatta håll,
 mot områden med motsatt laddning.
 
 <!-- S17 -->
-När de möts
+När de når fram
 är planet inte målet.
 Det är en bit av blixten,
 någonstans i mitten.
@@ -106,7 +106,7 @@ Det händer oftast inne i moln,
 medan planet stiger
 eller går ner för landning,
 några kilometer upp,
-där luften ligger nära fryspunkten.
+där temperaturen ligger nära fryspunkten.
 
 <!-- S20 -->
 Ofta utan något åskväder
@@ -116,7 +116,7 @@ i närheten.
 Det mest berömda beviset på det här
 är inte ens ett flygplan.
 I november 1969
-sköts Apollo 12 upp i grå regnmoln,
+sköts Apollo 12 upp rakt in i grå regnmoln,
 utan några blixtar i området.
 
 <!-- S22 -->
@@ -127,16 +127,16 @@ En andra följde
 16 sekunder senare.
 
 <!-- S22b -->
-Rymdfarkostens mätvärden blev helt galna.
-En av flygledarna i markkontrollen
+Rymdfarkostens mätvärden blev rena nonsens.
+En av operatörerna i markkontrollen
 kom ihåg en strömbrytare som få kände till.
 Besättningen slog om den,
-mätvärdena kom tillbaka,
+mätvärdena blev normala igen,
 och Apollo 12 fortsatte till månen.
 
 <!-- S23 -->
 Tillbaka till planet.
-Blixten har kopplat ihop.
+Blixtens grenar har kopplats ihop.
 Vad gör strömmen?
 
 <!-- S24 -->
@@ -146,9 +146,9 @@ och lämnar planet vid en annan,
 ofta stjärten.
 
 <!-- S25 -->
-Där emellan flyter den
+Däremellan flyter den
 genom själva planet,
-längs skrovet
+längs ytterhöljet
 och genom strukturen under det.
 
 <!-- S25b -->
@@ -163,9 +163,9 @@ så att strömmen kan ta sig mellan dem.
 <!-- S25c -->
 En dålig förbindelse
 kan tvinga strömmen
-att slå en ljusbåge över ett glapp.
-Och det är där den bränner,
-gör gropar eller gnistrar.
+att bilda en ljusbåge över ett glapp.
+Och just där uppstår brännmärken,
+gropar eller gnistor.
 
 <!-- S26 -->
 En blixt kan pågå
@@ -175,14 +175,14 @@ flera tiotals meter,
 men blixtkanalen stannar där den är.
 
 <!-- S27 -->
-Så punkten där blixten slår an
-hoppar bakåt längs skrovet
+Så punkten där blixten träffar planet
+hoppar bakåt längs ytterhöljet
 och lämnar en rad små brännmärken,
 som stygn.
 
 <!-- S28 -->
 Aluminium leder strömmen lätt,
-och skrovet och stommen är sammanfogade
+och ytterhöljet och stommen är sammanfogade
 till en enda ledande struktur.
 Den skyddar människorna inuti.
 
@@ -205,8 +205,8 @@ och mjukvaran är byggd
 för att upptäcka och hantera felaktiga data.
 
 <!-- S29 -->
-Det är samma anledning
-till att en bil skyddar dig i ett åskväder.
+Av samma anledning
+skyddar en bil dig i ett åskväder.
 Inte gummidäcken.
 
 <!-- S30 -->
@@ -224,7 +224,7 @@ Och där den bara passerar igenom.
 
 <!-- S32 -->
 Varje zon är byggd
-för den ström den kan vänta sig.
+för den ström som kan väntas där.
 Det strängaste standardtestet
 använder en ström på upp till
 200 000 ampere.
@@ -235,7 +235,7 @@ inspekteras ett träffat plan
 innan det återgår till normal trafik.
 Mekaniker letar efter gropar,
 bränd färg
-och då och då ett litet hål
+och ett och annat litet hål
 där blixten lämnade planet.
 
 <!-- S34 -->
@@ -252,8 +252,8 @@ där en gnista är särskilt farlig.
 Trafikflygplan har mycket av sitt bränsle
 i tankar inne i vingarna.
 Och ovanför bränslet
-finns ett lager av ånga,
-blandad med luft.
+finns ett lager av bränsleångor,
+blandade med luft.
 
 <!-- S37 -->
 Den 8 december 1963
@@ -263,7 +263,7 @@ och väntade på att ett åskväder skulle dra förbi.
 
 <!-- S38 -->
 Blixten slog ner i vänster vinge.
-Ånga i en bränsletank antändes,
+Ångor i en bränsletank antändes,
 tanken exploderade,
 och den yttre delen av vingen
 bröts av.
@@ -276,7 +276,7 @@ Utredarna fick aldrig veta
 exakt var gnistan hade uppstått.
 
 <!-- S41 -->
-Så svaret måste finnas
+Så lösningen måste finnas
 överallt på en gång.
 
 <!-- S41b -->
@@ -289,7 +289,7 @@ för blixtskydd av bränslesystem.
 År 1967 stod det i reglerna.
 Ett bränslesystem måste vara konstruerat
 så att en blixt
-inte kan antända ångan inuti.
+inte kan antända ångorna inuti.
 
 <!-- S41d -->
 Det innebär att stänga
@@ -297,7 +297,7 @@ tre olika vägar till bränslet.
 
 <!-- S42 -->
 Den första går rakt genom väggen.
-Där en blixt slår an
+Där en blixt träffar
 kan den smälta metall
 och till och med bränna hål.
 Så i utsatta områden
@@ -310,7 +310,7 @@ Paneler, lock och kopplingar
 är elektriskt förbundna
 med den omgivande strukturen,
 vilket minskar de spänningsskillnader
-som skulle kunna orsaka en.
+som skulle kunna orsaka en gnista.
 
 <!-- S42c -->
 Rör och ledningar som går in i tanken
@@ -322,7 +322,7 @@ skapar en ljusbåge inuti.
 <!-- S43 -->
 Den tredje är tankarnas avluftningar.
 Deras utlopp är placerade
-bort från troliga nedslagspunkter.
+långt från troliga nedslagspunkter.
 Där det behövs hjälper flamspärrar
 till att hindra eld från att ta sig
 in i tankarna.
@@ -332,7 +332,7 @@ in i tankarna.
 exploderade TWA Flight 800 utanför New York.
 Inte blixten den här gången,
 men samma fiende:
-ånga i en bränsletank.
+ångor i en bränsletank.
 
 <!-- S45 -->
 Olyckan ledde till nya regler,
@@ -340,15 +340,15 @@ i etapper.
 Först regler för att ta bort
 antändningskällor inne i tankar.
 Senare regler för att minska hur ofta
-ångan i en tank
-över huvud taget kan bli brandfarlig.
+ångorna i en tank
+över huvud taget kan bli brandfarliga.
 
 <!-- S46 -->
 Vissa trafikflygplan gör det med kväve.
 De fyller utrymmet ovanför bränslet
 med kväverik luft
 som innehåller lite syre.
-Det gör ångan
+Det gör ångorna
 mycket svårare att antända.
 
 <!-- S47 -->
@@ -390,15 +390,15 @@ som hela konstruktionen ska förhindra.
 
 <!-- S52 -->
 Så metallburen
-som aluminium gav gratis
+som aluminium gav på köpet
 fick byggas in igen.
 
 <!-- S53 -->
 Över 787:ans kompositvingar
 hjälper ett fint metallnät
 till att sprida strömmen.
-Andra kompositdelar
-använder ledande metallfolier och metallremsor.
+I andra kompositdelar
+används ledande metallfolier och metallremsor.
 
 <!-- S54 -->
 Kritiska fästelement i tankarna
@@ -415,12 +415,12 @@ Och därmed är vi tillbaka vid början.
 Att undvika åskväder hjälper.
 Men det kan inte ta bort risken,
 eftersom det ofta är planet
-som startar blixten.
+som utlöser blixten.
 
 <!-- S57 -->
 Så ingenjörer frågar inte bara
 om planet kommer att träffas.
-De frågar var blixten slår an,
+De frågar var blixten träffar,
 var den dras med längs skrovet,
 var den lämnar planet
 och vad den aldrig får nå.
@@ -428,7 +428,7 @@ och vad den aldrig får nå.
 <!-- S58 -->
 Den följer en väg
 som bestämdes för flera år sedan,
-av människor som aldrig kommer att se den.
+av människor som aldrig kommer att se blixten.
 
 <!-- S59 -->
 Blixten du ser från din plats
@@ -440,5 +440,5 @@ precis det som det byggdes för.
 Så här kommer en fråga till dig.
 Om blixten slog ner i ditt plan,
 skulle du vilja att piloten berättade det,
-eller vill du hellre inte veta?
+eller skulle du hellre slippa veta?
 Skriv det i kommentarerna.

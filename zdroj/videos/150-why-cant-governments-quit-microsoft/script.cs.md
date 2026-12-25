@@ -20,7 +20,7 @@ Microsoft tvrdí, že soudu jako celku
 služby nikdy nepřerušil.
 Byl ale se soudem v kontaktu
 po celou dobu procesu,
-který skončil jeho odpojením.
+po kterém žalobce o přístup přišel.
 
 <!-- S05 -->
 Přesný sled rozhodnutí je sporný.
@@ -127,17 +127,17 @@ s dvaceti tisíci zaměstnanci.
 Účty v Active Directory.
 Pošta na Exchange.
 Pracovní procesy v SharePointu.
-Makra v Excelu, o kterých nikdo neví, kdo je psal.
+Makra v Excelu, která si nikdo nepamatuje, že by psal.
 
 <!-- S24 -->
-K nahrazení nestačí
+Nahradit tohle neznamená jen
 nainstalovat Linux a LibreOffice.
 Převedeš dokumenty, přepíšeš aplikace,
 předěláš přihlašování, přeškolíš lidi
 a všechno otestuješ.
 
 <!-- S25 -->
-A to celé
+A to celé,
 aniž by finanční úřad
 zavřel byť na jediný den.
 
@@ -156,7 +156,7 @@ napsané ve smlouvě.
 <!-- S28 -->
 Každý rok vzniká víc aplikací
 nad systémem, který už máš.
-Víc lidí se ho naučí.
+Víc lidí se s ním naučí pracovat.
 Víc dat se nahromadí v jeho formátech.
 
 <!-- S29 -->
@@ -186,15 +186,15 @@ a neúměrně drahý.
 
 <!-- S33 -->
 A pak řekne něco překvapivého.
-V cloudu výhody
+V cloudu můžou výhody
 uzamčení
-často převáží nevýhody.
+často převážit nevýhody.
 
 <!-- S34 -->
 Otázka tedy nezní,
 jak se vyhnout každé závislosti.
 To nejde.
-Zní, jestli víš, které závislosti máš,
+Jde o to, jestli víš, na čem závisíš,
 a jestli z nich vede skutečná cesta ven.
 
 <!-- S35 -->
@@ -233,14 +233,14 @@ a pronájmem služby.
 <!-- S41 -->
 Koupený počítač funguje dál,
 i když jeho výrobce zmizí.
-Pronajatá služba existuje
+Pronajatá služba existuje,
 jen dokud ji někdo poskytuje.
 
 <!-- S42 -->
 A tím se dostáváme k datům.
 Stát může mít svoje soubory
 v datacentru na vlastním území.
-To zní uklidňujícím dojmem.
+To působí uklidňujícím dojmem.
 
 <!-- S43 -->
 Jenže to, kde server stojí,
@@ -249,7 +249,7 @@ pro firmu, která ho provozuje.
 
 <!-- S44 -->
 Americký CLOUD Act z roku 2018
-dovoluje americkým úřadům, řádnou právní cestou,
+dovoluje americkým úřadům řádnou právní cestou
 přikázat americkým poskytovatelům vydat data,
 která mají v držení, úschově nebo pod kontrolou,
 i když jsou uložená v zahraničí.
@@ -265,7 +265,7 @@ který vypovídal pod přísahou.
 Může zaručit,
 že data francouzských občanů,
 která stát svěřil Microsoftu,
-nikdy nepředá americkým úřadům
+nikdy nebudou předána americkým úřadům
 bez výslovného souhlasu Francie?
 
 <!-- S47 -->
@@ -301,7 +301,7 @@ návrat k Windows.
 <!-- S52 -->
 O tom, proč Mnichov couvl,
 se dodnes vedou spory.
-Přechod desktopů byl ale jen jedna část.
+Převod počítačů na Linux byl ale jen jedna část.
 Těžší bylo všechno kolem:
 staré aplikace, podpora, uživatelé
 a politická vůle.
@@ -316,7 +316,7 @@ na LibreOffice.
 <!-- S53b -->
 Skoro 44 tisíc
 e-mailových schránek převedla na open-source řešení.
-A tvrdí, že už teď ušetří
+A tvrdí, že už teď šetří
 víc než 15 milionů eur
 na licencích.
 
@@ -324,8 +324,8 @@ na licencích.
 Ve státní kanceláři
 dnes víc než dvě stě lidí
 pracuje na Linuxu.
-Zhruba dvacet míst ještě čeká,
-svázaných se specializovanými aplikacemi.
+Zhruba dvacet pracovišť ještě čeká,
+protože závisí na specializovaných aplikacích.
 
 <!-- S54 -->
 A Mezinárodní trestní soud,
@@ -350,8 +350,8 @@ a opravovat ve tři ráno.
 <!-- S57 -->
 Skutečným cílem tedy
 není zbavit se Microsoftu.
-Je to zajistit, aby Microsoft
-nebyl jediná reálná možnost.
+Jde o to, aby Microsoft
+nebyl jedinou reálnou možností.
 
 <!-- S58 -->
 Tomu se říká
@@ -362,21 +362,21 @@ ale ta myšlenka je praktická.
 <!-- S59 -->
 Žádná země nevyrobí každý čip
 a nenapíše každý program sama.
-Může ale vědět, kde jsou
-její kritické závislosti,
+Může ale vědět, na čem
+kriticky závisí,
 držet si kontrolu nad svými daty
 a trvat na otevřených standardech.
 
 <!-- S60 -->
-Cílem není stát se
-technologicky izolovaným.
-Cílem je nestát se
-technologicky bezmocným.
+Cílem není, aby se země
+technologicky izolovala.
+Cílem je, aby nebyla
+technologicky bezmocná.
 
 <!-- S61 -->
 Tady je jednoduchý test.
-Kdyby tvůj největší dodavatel softwaru
-ti zítra přestal sloužit,
+Kdyby ti tvůj největší dodavatel softwaru
+zítra přestal poskytovat služby,
 dostal by ses ještě ke svým datům?
 
 <!-- S62 -->
@@ -404,8 +404,8 @@ Firmy ho často dělají mnohem líp,
 než by to kdy dokázal stát.
 
 <!-- S66 -->
-Chybou je dostat se tam,
-kde bez nich nedokážeš fungovat.
+Chybou je dostat se do stavu,
+kdy bez nich nedokážeš fungovat.
 
 <!-- S67 -->
 Tohle nakonec
@@ -421,7 +421,7 @@ vlastní schopnost fungovat.
 
 <!-- S69 -->
 Tak tady je otázka pro tebe.
-Kdyby největší dodavatel softwaru tvé země
+Kdyby největší dodavatel softwaru pro tvou zemi
 zítra odešel,
 co by se rozbilo jako první?
 Napiš mi to do komentářů.

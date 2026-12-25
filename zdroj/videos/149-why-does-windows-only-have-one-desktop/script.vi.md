@@ -45,7 +45,7 @@ sẽ không hề xuất hiện.
 <!-- S09 -->
 Vậy câu hỏi không phải là Windows
 có thể có desktop khác hay không.
-Windows vốn đã làm được điều đó từ lâu.
+Windows vốn luôn làm được điều đó.
 Câu hỏi là vì sao gần như chẳng ai từng thấy.
 
 <!-- S10 -->
@@ -56,13 +56,13 @@ tất cả là một chương trình, explorer.exe.
 
 <!-- S11 -->
 Đúng vậy, chính explorer.exe
-mà bạn mở để xem các tệp trong File Explorer.
+mà bạn mở mỗi khi xem các tệp của mình.
 Nó làm hai việc,
 và hầu hết mọi người chỉ để ý một việc.
 
 <!-- S12 -->
 Việc thứ hai có tên: shell.
-Đó là lớp mà bạn chạm vào.
+Đó là lớp giao diện mà bạn trực tiếp tương tác.
 Bên dưới là nhân hệ điều hành, các driver
 và các dịch vụ giữ cho Windows chạy.
 
@@ -89,15 +89,15 @@ một nút bấm đơn giản để dùng.
 
 <!-- S15 -->
 Có ba thuật ngữ hay bị lẫn lộn.
-Shell là nơi bạn mở mọi thứ:
+Shell là nơi bạn khởi chạy mọi thứ:
 thanh tác vụ, các menu, màn hình nền.
-Trình quản lý cửa sổ điều khiển cách các cửa sổ
-được đặt, xếp chồng và nhận tiêu điểm.
+Trình quản lý cửa sổ quyết định các cửa sổ
+nằm đâu, chồng nhau theo thứ tự nào, cái nào đang hoạt động.
 Môi trường desktop
-gắn kết toàn bộ trải nghiệm lại với nhau.
+gộp tất cả thành một trải nghiệm thống nhất.
 
 <!-- S16 -->
-Trên Linux, các mảnh này có thể kết hợp
+Trên Linux, các thành phần này có thể kết hợp
 theo nhiều cách khác nhau.
 Trên Windows, thay shell
 không làm thay đổi cách hệ thống quản lý cửa sổ,
@@ -110,15 +110,15 @@ và mua một thứ thay thế cho Program Manager.
 
 <!-- S18 -->
 Norton Desktop for Windows
-cho bạn desktop riêng,
+cho bạn desktop riêng của nó,
 công cụ quản lý tệp riêng và trình khởi chạy riêng,
-trên nền chính Windows ấy.
+còn bên dưới vẫn là chính Windows ấy.
 
 <!-- S19 -->
-Một số hãng máy tính thay nó
+Một số hãng máy tính thay Program Manager
 trước cả khi khách hàng bật máy.
 Navigator của Packard Bell chào đón người mua
-bằng một ngôi nhà có thể đi qua từng phòng.
+bằng một ngôi nhà mà bạn có thể đi qua từng phòng.
 
 <!-- S20 -->
 Rồi Windows 95 giao việc đó cho explorer.exe,
@@ -151,7 +151,7 @@ Có cái gần như chẳng để lại gì trên màn hình.
 <!-- S25 -->
 Blackbox for Windows đi theo hướng ngược lại.
 Nó sao chép Blackbox, một trình quản lý cửa sổ Unix tối giản,
-chỉ còn lại một menu đơn giản
+đến từng chi tiết, kể cả một menu đơn giản duy nhất
 và một thanh công cụ mảnh.
 
 <!-- S26 -->
@@ -173,7 +173,7 @@ Bố cục thì vẫn vậy.
 <!-- S29 -->
 Một phần vì bộ nhớ.
 Trên một máy có 128 megabyte,
-một shell nhẹ hơn hứa hẹn thêm chỗ
+một shell nhẹ hơn hứa hẹn chừa thêm bộ nhớ
 cho mọi thứ khác.
 
 <!-- S30 -->
@@ -195,7 +195,7 @@ Qua nhiều năm, desktop của nó không còn chỉ là
 một tệp thực thi duy nhất nữa.
 
 <!-- S33 -->
-Trải nghiệm desktop ngày nay được trải ra
+Trải nghiệm desktop ngày nay được phân tán
 trên nhiều tiến trình,
 thành phần hệ thống và ứng dụng đóng gói.
 Ngay cả menu Bắt đầu cũng chạy như một chương trình riêng.
@@ -208,7 +208,7 @@ một desktop thay thế hoàn chỉnh
 khó hơn so với trước đây.
 
 <!-- S35 -->
-Thế nhưng nó vẫn chạy được.
+Thế nhưng việc thay shell vẫn làm được.
 Cairo Desktop, một dự án mã nguồn mở,
 hiện vẫn chạy trên Windows 11.
 
@@ -219,7 +219,7 @@ và các thư mục bạn có thể ghim lên thanh thành từng chồng.
 
 <!-- S37 -->
 Nó có thể chạy song song với explorer.exe,
-hoặc thay thế làm shell.
+hoặc đảm nhận vai trò shell.
 Ở chế độ thứ hai đó,
 một số phần của Windows 11 có thể trục trặc,
 trong đó có Cài đặt và Bảo mật Windows.
@@ -255,7 +255,7 @@ Quản trị viên chỉ định chương trình,
 và sau khi đăng nhập, chương trình đó là toàn bộ desktop.
 
 <!-- S43 -->
-Nhưng nó chỉ có
+Nhưng Shell Launcher chỉ có
 trên các phiên bản Enterprise, Education
 và IoT Enterprise.
 
@@ -272,7 +272,7 @@ Không phải vì nó không thể có cái khác.
 Mà vì desktop chính là sản phẩm.
 
 <!-- S46 -->
-Trên Linux, desktop là một lựa chọn.
+Trên Linux, bạn tự chọn desktop.
 Một số bản phân phối yêu cầu bạn chọn một cái
 ngay khi đang cài đặt.
 KDE Plasma, GNOME, Xfce, Cinnamon...
@@ -287,7 +287,7 @@ cho hơn một tỷ máy tính.
 <!-- S48 -->
 Đó là một lợi thế thật sự.
 Khi có gì hỏng,
-màn hình trong bài hướng dẫn trông giống hệt của bạn.
+màn hình trong bài hướng dẫn trông giống màn hình của bạn.
 Cái giá là hầu hết mọi người không bao giờ biết
 rằng đã từng có lựa chọn.
 

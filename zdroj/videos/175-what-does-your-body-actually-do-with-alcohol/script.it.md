@@ -5,7 +5,7 @@ per far diventare rossa la faccia.
 
 <!-- S02 -->
 Non un po' rosata.
-Rosso acceso, nel giro di pochi minuti,
+Di un rosso acceso, nel giro di pochi minuti,
 spesso con il cuore che batte forte
 e un'ondata di nausea.
 
@@ -48,9 +48,9 @@ Seguiamo un solo bicchiere di birra.
 <!-- S10 -->
 Contiene circa 18 grammi
 di alcol puro, l'etanolo.
-Una molecola piccola e semplice,
+È una molecola piccola e semplice,
 che si mescola con l'acqua
-e scivola attraverso le membrane grasse.
+e scivola attraverso le membrane lipidiche.
 
 <!-- S11 -->
 Ecco perché si muove così facilmente.
@@ -69,10 +69,10 @@ Raggiunge perfino il bambino non ancora nato.
 La placenta non lo ferma.
 
 <!-- S14 -->
-Nel cervello, l'alcol amplifica il GABA,
+Nel cervello, l'alcol potenzia l'azione del GABA,
 il principale segnale che dice ai neuroni
 di calmarsi,
-e attenua il glutammato,
+e attenua quella del glutammato,
 il segnale che dice loro di attivarsi.
 
 <!-- S15 -->
@@ -80,7 +80,7 @@ Quindi quella sensazione di rilassamento
 non è il cervello che funziona meglio.
 È il cervello che rallenta.
 Prima il giudizio,
-poi i tempi di reazione, poi l'equilibrio.
+poi la velocità di reazione, poi l'equilibrio.
 
 <!-- S16 -->
 Oltre il 90 % dell'alcol
@@ -130,7 +130,7 @@ l'acido che dà all'aceto il suo odore.
 L'acetato è molto meno dannoso.
 Per lo più lascia il fegato
 e viene bruciato altrove nel corpo,
-fino ad anidride carbonica e acqua.
+producendo anidride carbonica e acqua.
 
 <!-- S24 -->
 Etanolo. Acetaldeide. Acetato.
@@ -178,7 +178,7 @@ Non vi rendono meno ubriachi.
 <!-- S31 -->
 Ogni volta che quegli enzimi lavorano,
 passano l'idrogeno
-a una molecola aiutante chiamata NAD,
+a una molecola ausiliaria chiamata NAD,
 che così diventa NADH.
 
 <!-- S32 -->
@@ -248,8 +248,8 @@ L'alcol se n'è già andato,
 ed è proprio allora che si sta peggio.
 
 <!-- S43 -->
-E quando i ricercatori hanno misurato
-persone con i postumi,
+E quando i ricercatori hanno fatto misurazioni
+su persone con i postumi,
 gli indicatori di disidratazione
 non rispecchiavano in modo affidabile quanto stessero male.
 La disidratazione c'entra.
@@ -265,21 +265,21 @@ Una è il sistema immunitario.
 Dopo una forte bevuta,
 i segnali che alimentano l'infiammazione
 aumentano nel sangue,
-dello stesso tipo che vi fa sentire male
+simili a quelli che vi fanno sentire male
 quando avete la febbre.
 
 <!-- S46 -->
 Un'altra è il sonno.
 Una dose più alta può farvi
 addormentare più in fretta.
-Ma spezzetta la seconda metà
-della notte.
+Ma nella seconda metà della notte
+il sonno diventa frammentato.
 Vi svegliate presto,
 e vi svegliate stanchi.
 
 <!-- S47 -->
 Quanto ai rimedi,
-le revisioni della ricerca
+le revisioni degli studi
 non hanno trovato nessun rimedio
 sostenuto da prove convincenti.
 L'unico rimedio affidabile è il tempo.
@@ -287,7 +287,7 @@ L'unico rimedio affidabile è il tempo.
 <!-- S48 -->
 Ora torniamo a quella molecola
 in mezzo,
-e alla parte che quasi nessuno collega mai
+e alla parte che i più non collegano mai
 a un bicchiere di vino.
 
 <!-- S49 -->
@@ -297,7 +297,7 @@ classifica le bevande alcoliche nel Gruppo 1.
 Cancerogeno per l'uomo.
 
 <!-- S50 -->
-È lo stesso gruppo del fumo di tabacco.
+Nello stesso gruppo c'è il fumo di tabacco.
 Il che sembra allarmante,
 finché non vedete cos'altro c'è dentro.
 La carne lavorata. La radiazione solare.
@@ -317,7 +317,7 @@ il fegato, il colon-retto
 e, nelle donne, il seno.
 
 <!-- S53 -->
-L'acetaldeide è una parte importante del perché.
+In gran parte è colpa dell'acetaldeide.
 Danneggia il DNA,
 e i danni che non vengono riparati
 possono diventare mutazioni.
@@ -350,7 +350,7 @@ le persone che arrossiscono.
 Producono più acetaldeide
 da ogni bicchiere.
 E quelle che bevono comunque,
-soprattutto molto,
+soprattutto in grandi quantità,
 hanno un rischio parecchie volte più alto
 di cancro all'esofago
 rispetto a chi beve la stessa quantità
@@ -360,7 +360,7 @@ senza la variante.
 È uno dei segnali più chiari
 che il legame con l'acetaldeide
 non è solo una teoria.
-Un gene che fa salire l'acetaldeide
+Un gene che fa salire i livelli di acetaldeide
 fa salire anche il rischio.
 
 <!-- S60 -->
@@ -391,7 +391,7 @@ o avevano avuto problemi con l'alcol.
 Mettetele nel gruppo dei non bevitori,
 e i bevitori moderati sembrano sani
 al confronto.
-I ricercatori li chiamano "sick quitters": chi ha smesso perché malato.
+I ricercatori le chiamano "sick quitters": chi ha smesso perché malato.
 
 <!-- S66 -->
 Allora come si scopre
@@ -437,8 +437,8 @@ avrebbero dovuto avere più ictus.
 <!-- S73 -->
 Non è andata così.
 Il rischio di ictus cresceva costantemente
-con la quantità che, secondo i geni,
-le persone avrebbero bevuto.
+con il consumo di alcol che i geni
+lasciavano prevedere.
 Il calo protettivo
 semplicemente non c'era.
 
@@ -449,9 +449,9 @@ Ma per l'ictus, il bicchiere salutare
 non ha superato la prova.
 
 <!-- S75 -->
-Le facce rosse
+Il rossore al viso
 che una sola birra può provocare
-hanno aiutato a chiudere una questione
+ha aiutato a chiudere una questione
 a cui gli studi ordinari faticavano a rispondere.
 
 <!-- S76 -->
@@ -466,15 +466,15 @@ il rischio in più è piccolo.
 Ma non è zero.
 
 <!-- S78 -->
-Mettiamoci un numero.
+Vediamo i numeri.
 In base a dati australiani,
-ricalcolati sulle porzioni americane,
+ricalcolati sulla dose standard americana,
 circa 17 donne su 100
-che bevono meno di 1 bicchiere a settimana
+che bevono meno di 1 dose standard a settimana
 svilupperanno un tumore legato all'alcol.
 
 <!-- S79 -->
-Con 1 bicchiere al giorno,
+Con 1 dose standard al giorno,
 la stima è di circa 19.
 È una media su una popolazione,
 non una previsione per una singola donna.
@@ -492,7 +492,7 @@ ma che nessuno può promettere che non lo farà.
 
 <!-- S82 -->
 Nel giro di pochi minuti, l'alcol raggiunge
-quasi ogni parte di voi,
+quasi ogni parte del vostro corpo,
 e rallenta l'organo con cui pensate.
 
 <!-- S83 -->

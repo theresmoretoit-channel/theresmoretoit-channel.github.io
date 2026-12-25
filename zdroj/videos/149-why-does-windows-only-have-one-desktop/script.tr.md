@@ -62,7 +62,7 @@ ve çoğu insan yalnızca birini fark eder.
 
 <!-- S12 -->
 O ikinci işin bir adı var: kabuk.
-Senin dokunduğun katman bu.
+Doğrudan etkileşime girdiğin katman bu.
 Altında çekirdek, sürücüler
 ve Windows'u çalışır tutan hizmetler bulunur.
 
@@ -89,15 +89,15 @@ hiçbir zaman basit bir düğme verilmedi.
 
 <!-- S15 -->
 Burada üç kavram birbirine karışır.
-Kabuk, bir şeyleri başlattığın yerdir:
+Kabuk, programları başlattığın yerdir:
 görev çubuğu, menüler, masaüstü.
-Pencere yöneticisi, pencerelerin nasıl
-yerleşeceğini, üst üste dizileceğini ve odak alacağını yönetir.
+Pencere yöneticisi, pencerelerin yerini,
+üst üste binme sırasını ve hangisinin etkin olduğunu belirler.
 Masaüstü ortamı
-tüm deneyimi bir araya getirir.
+hepsini tek bir bütünde birleştirir.
 
 <!-- S16 -->
-Linux'ta bu parçalar
+Linux'ta bu bileşenler
 pek çok farklı şekilde birleştirilebilir.
 Windows'ta kabuğu değiştirmek
 sistemin pencere yönetimini değiştirmez,
@@ -110,12 +110,12 @@ Program Yöneticisi'nin yerine geçen bir program satın alabilirdin.
 
 <!-- S18 -->
 Norton Desktop for Windows
-sana kendi masaüstünü,
+sana Norton'un kendi masaüstünü,
 kendi dosya araçlarını ve kendi başlatıcısını verirdi,
-alttaki aynı Windows'un üzerinde.
+altta ise yine aynı Windows çalışırdı.
 
 <!-- S19 -->
-Bazı bilgisayar üreticileri onu
+Bazı bilgisayar üreticileri Program Yöneticisi'ni
 müşteri bilgisayarı açmadan önce değiştirirdi.
 Packard Bell'in Navigator'ı alıcıları
 oda oda gezilebilen bir evle karşılardı.
@@ -150,9 +150,9 @@ Bazıları ekranda neredeyse hiçbir şey bırakmazdı.
 
 <!-- S25 -->
 Blackbox for Windows ters yöne gitti.
-Minimalist bir Unix pencere yöneticisi olan Blackbox'ı kopyaladı,
-tek bir sade menüye
-ve ince bir araç çubuğuna kadar.
+Minimalist bir Unix pencere yöneticisi olan Blackbox'ı,
+tek sade menüsü
+ve ince araç çubuğu dâhil birebir kopyaladı.
 
 <!-- S26 -->
 Halefi bbLean,
@@ -161,7 +161,7 @@ bu fikri Windows 2000 ve XP'de yaşattı.
 <!-- S27 -->
 Emerge Desktop kabuğu ayrı parçalara böldü:
 bir başlatıcı, bir bildirim alanı, bir görev listesi;
-her biri tutabileceğin ya da atabileceğin küçük bir program.
+her biri tutabileceğin ya da silebileceğin küçük bir program.
 
 <!-- S28 -->
 Neden bu kadar zahmete girilsin?
@@ -186,7 +186,7 @@ aynı seçeneği istiyordu.
 O projelerin çoğu artık yok.
 LiteStep'in son sürümü bir ön sürümdü,
 2014'ten kalma ve hâlâ alfa olarak işaretli.
-Emerge Desktop ve SharpEnviro da durdu.
+Emerge Desktop ve SharpEnviro da sona erdi.
 
 <!-- S32 -->
 Küçük gönüllü ekipler bunun nedenlerinden biriydi.
@@ -229,7 +229,7 @@ Seelen UI işe farklı yaklaşıyor.
 explorer.exe'nin yerine geçmiyor.
 Görev çubuğunu gizleyip kendi parçalarını getiriyor:
 bir dock, bir çubuk, widget'lar
-ve pencerelerini yan yana döşeyen bir pencere yöneticisi.
+ve pencerelerini karo gibi döşeyen bir pencere yöneticisi.
 
 <!-- S39 -->
 Sonuç Windows'a hiç benzemeyebilir.
@@ -249,13 +249,13 @@ buna benzer bir şey kullanmışsındır.
 Self servis kasa. Bir ATM.
 
 <!-- S42 -->
-Bunların çoğu, tüm kabuğu
+Bunların birçoğu, tüm kabuğu
 tek bir uygulamadan ibaret olan Windows bilgisayarlarıdır.
 Bir yönetici programı belirler
 ve oturum açıldıktan sonra o program masaüstünün tamamıdır.
 
 <!-- S43 -->
-Ama yalnızca
+Ama Shell Launcher yalnızca
 Enterprise, Education
 ve IoT Enterprise sürümlerinde var.
 
@@ -267,12 +267,12 @@ sıradan kullanıcılar için
 normal bir masaüstü ayarına dönüştürmedi.
 
 <!-- S45 -->
-Peki Windows neden tek bir masaüstü varmış gibi görünüyor?
+Peki neden Windows'un tek bir masaüstü varmış gibi görünüyor?
 Başka bir tane olamayacağı için değil.
 Masaüstü ürünün kendisi olduğu için.
 
 <!-- S46 -->
-Linux'ta masaüstü bir seçimdir.
+Linux'ta masaüstünü sen seçersin.
 Bazı dağıtımlar daha kurulum sırasında
 birini seçmeni ister.
 KDE Plasma, GNOME, Xfce, Cinnamon...
@@ -281,8 +281,8 @@ KDE Plasma, GNOME, Xfce, Cinnamon...
 Windows'ta masaüstü, Microsoft'un
 her reklamda, her ekran görüntüsünde
 ve her destek sayfasında gösterdiği şeydir.
-Tek masaüstü, bir milyardan fazla makine için
-tek bir talimat seti demektir.
+Tek masaüstü, bir milyardan fazla makinede
+aynı talimatların geçerli olması demektir.
 
 <!-- S48 -->
 Bu gerçek bir avantaj.
@@ -295,7 +295,7 @@ bir seçeneği olduğunu hiç öğrenmemesi.
 İnsanlar Windows masaüstünü
 daha Windows 95 ortada yokken değiştiriyordu.
 Dock'lar, yalın menüler
-ve hiçbir şeye benzemeyen masaüstleri yaptılar.
+ve başka hiçbir şeye benzemeyen masaüstleri yaptılar.
 
 <!-- S50 -->
 O projelerin çoğu artık yok.
@@ -304,12 +304,12 @@ Tıkladığın her görev çubuğunun altında
 o tek ayar hâlâ duruyor, başka bir ad bekliyor.
 
 <!-- S51 -->
-Masaüstü sadece bir yazılım parçası.
+Masaüstü de sadece bir yazılım.
 Ve yazılım değiştirilebilir.
 
 <!-- S52 -->
 O zaman sana bir soru.
 Windows, bazı Linux dağıtımları gibi,
 kurulum sırasında masaüstünü seçmene izin verseydi
-değiştirir miydin, yoksa bildiğinle mi kalırdın?
+değiştirir miydin, yoksa alıştığınla mı devam ederdin?
 Yorumlarda bana yaz.

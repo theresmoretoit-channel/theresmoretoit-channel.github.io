@@ -90,6 +90,16 @@ creativecommons.org/licenses/by-sa/3.0
 
 Varianta **T, mimo pokus**, koncept T1 (`COOKIES` / `WHY THAT NAME?`), vybral uživatel 2026-12-20.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | Why Do Computers Have Cookies and Zombies? | `render/thumbnail.jpg` |
+| B | Why Do Computers Have Zombies You Can't Kill? | `render/thumbnail-b.jpg` (`ZOMBIES` / `IN YOUR COMPUTER?`) |
+
+Titul B: opora S58–S69; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

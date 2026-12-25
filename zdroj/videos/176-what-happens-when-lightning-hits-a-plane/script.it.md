@@ -31,7 +31,7 @@ E poi il volo continua.
 
 <!-- S07 -->
 È strano, se ci pensi.
-Un fulmine potente può portare
+Un fulmine potente può trasportare
 200.000 ampere.
 
 <!-- S08 -->
@@ -41,9 +41,9 @@ in gran parte dentro le ali.
 
 <!-- S09 -->
 Allora perché non succede niente?
-E come fa un aereo
+E, prima ancora, come fa un aereo
 a creare
-il proprio fulmine, tanto per cominciare?
+il proprio fulmine?
 
 <!-- S10 -->
 Partiamo da un campo in Florida,
@@ -85,21 +85,21 @@ Solo che non ha il filo.
 
 <!-- S16 -->
 Se lo fai volare nella parte giusta di una nuvola,
-e cominciano a crescere scintille
+cominciano a svilupparsi scintille
 da entrambe le estremità contemporaneamente.
 Si allungano in direzioni opposte,
 verso zone di carica opposta.
 
 <!-- S17 -->
-Quando si collegano,
+Quando il collegamento si completa,
 l'aereo non è il bersaglio.
 È un pezzo del fulmine,
 da qualche parte nel mezzo.
 
 <!-- S18 -->
 I ricercatori stimano
-che circa nove fulminazioni su dieci
-sugli aerei comincino così.
+che circa nove fulmini su dieci
+che colpiscono un aereo comincino così.
 
 <!-- S19 -->
 Succede soprattutto dentro le nuvole,
@@ -116,27 +116,27 @@ nelle immediate vicinanze.
 La prova più famosa di tutto questo
 non è nemmeno un aereo.
 Nel novembre 1969,
-l'Apollo 12 partì dentro nuvole grigie e piovose,
+l'Apollo 12 si lanciò tra nuvole grigie e piovose,
 senza fulmini nella zona.
 
 <!-- S22 -->
 36 secondi dopo il lancio,
 il razzo e il suo pennacchio di scarico
 innescarono un fulmine tutto loro.
-Un secondo seguì
+Un altro ne seguì
 16 secondi dopo.
 
 <!-- S22b -->
-Le letture della navicella impazzirono.
+I dati della navicella impazzirono.
 Un controllore a terra
 si ricordò di un interruttore poco noto.
 L'equipaggio lo azionò,
-le letture tornarono
+i dati tornarono normali
 e l'Apollo 12 proseguì verso la Luna.
 
 <!-- S23 -->
 Torniamo all'aereo.
-Il fulmine si è collegato.
+Il collegamento è completo.
 Cosa fa la corrente?
 
 <!-- S24 -->
@@ -163,19 +163,19 @@ così la corrente può passare da uno all'altro.
 <!-- S25c -->
 Un collegamento difettoso
 può costringere la corrente
-a scoccare un arco attraverso uno spazio.
-Ed è lì che brucia,
-lascia crateri o fa scintille.
+a saltare un varco con un arco elettrico.
+Ed è lì che si formano bruciature,
+piccoli crateri o scintille.
 
 <!-- S26 -->
 Un fulmine può durare
 mezzo secondo o più.
-In quel tempo l'aereo avanza
+In quel lasso di tempo l'aereo avanza
 di decine di metri,
 ma il canale resta dov'è.
 
 <!-- S27 -->
-Così il punto in cui il fulmine tocca
+Così il punto di contatto del fulmine
 salta all'indietro lungo il rivestimento,
 lasciando una fila di piccole bruciature,
 come punti di cucitura.
@@ -218,13 +218,13 @@ di gomma.
 <!-- S31 -->
 Gli ingegneri non lo lasciano al caso.
 Dividono l'aereo in zone.
-Dove è probabile che il fulmine colpisca per primo.
+Dove è probabile il primo contatto del fulmine.
 Dove verrà trascinato lungo l'aereo.
 E dove si limiterà a passare.
 
 <!-- S32 -->
 Ogni zona è costruita
-per la corrente che può aspettarsi.
+per la corrente prevista in quel punto.
 La prova standard più severa
 usa una corrente fino a
 200.000 ampere.
@@ -276,7 +276,7 @@ Gli investigatori non scoprirono mai
 dove si fosse formata esattamente la scintilla.
 
 <!-- S41 -->
-Quindi la risposta doveva essere
+Quindi la soluzione doveva essere
 ovunque contemporaneamente.
 
 <!-- S41b -->
@@ -324,24 +324,24 @@ La terza sono gli sfiati.
 Le loro uscite sono collocate
 lontano dai probabili punti d'impatto.
 Dove serve, i rompifiamma
-aiutano a impedire che il fuoco arrivi
-fino ai serbatoi.
+aiutano a impedire che il fuoco si propaghi
+dentro i serbatoi.
 
 <!-- S44 -->
 Nel 1996,
-il volo TWA 800 esplose al largo di New York.
+l'aereo del volo TWA 800 esplose al largo di New York.
 Stavolta non un fulmine,
 ma lo stesso nemico:
 i vapori in un serbatoio di carburante.
 
 <!-- S45 -->
 L'incidente portò a nuove norme,
-per fasi.
+introdotte per gradi.
 Prima, norme per eliminare
 le fonti di innesco dentro i serbatoi.
-Poi, norme per ridurre quanto spesso
+Poi, norme per ridurre la frequenza con cui
 i vapori di un serbatoio
-potessero diventare infiammabili.
+potessero anche solo diventare infiammabili.
 
 <!-- S46 -->
 Alcuni aerei di linea lo fanno con l'azoto.
@@ -363,9 +363,9 @@ per gran parte della struttura.
 <!-- S49 -->
 Circa metà di un Boeing 787,
 in peso,
-è composito in fibra di carbonio.
+è in composito di fibra di carbonio.
 L'Airbus A350 è simile.
-È leggero, resistente
+Il composito è leggero, resistente
 e non si corrode.
 
 <!-- S50 -->
@@ -386,19 +386,19 @@ o intorno agli elementi di fissaggio.
 <!-- S51b -->
 Dentro un serbatoio di carburante,
 un arco del genere è esattamente la scintilla
-che tutto il progetto deve impedire.
+che tutto il progetto mira a impedire.
 
 <!-- S52 -->
 Così la gabbia metallica
 che l'alluminio dava gratis
-è stata ricostruita all'interno.
+si è dovuta reintegrare nella struttura.
 
 <!-- S53 -->
-Sulle ali in composito del 787,
+Su tutta la superficie delle ali in composito del 787,
 una sottile rete metallica
 aiuta a distribuire la corrente.
-Altre zone in composito
-usano lamine e strisce metalliche conduttive.
+In altre zone in composito
+si usano lamine e strisce metalliche conduttive.
 
 <!-- S54 -->
 Gli elementi di fissaggio critici nei serbatoi
@@ -420,20 +420,20 @@ a innescare il fulmine.
 <!-- S57 -->
 Quindi gli ingegneri non si chiedono solo
 se verrà colpito.
-Si chiedono dove toccherà il fulmine,
+Si chiedono in quale punto il fulmine toccherà l'aereo,
 dove verrà trascinato,
 da dove uscirà
-e dove non dovrà mai arrivare.
+e che cosa non dovrà mai raggiungere.
 
 <!-- S58 -->
 Segue un percorso
 deciso anni prima,
-da persone che non lo vedranno mai.
+da persone che non vedranno mai quel fulmine.
 
 <!-- S59 -->
 Il lampo che vedi dal tuo posto
-non è l'aereo che ha avuto fortuna.
-È l'aereo che fa
+non significa che l'aereo abbia avuto fortuna.
+Significa che sta facendo
 esattamente ciò per cui è stato costruito.
 
 <!-- S60 -->

@@ -18,7 +18,7 @@ za pouhé miliontiny sekundy.
 <!-- S04 -->
 A přitom se elektrická pole
 uvnitř bouřky
-zdají být příliš slabá
+zdají být až příliš slabá
 i na obyčejnou jiskru.
 
 <!-- S05 -->
@@ -48,8 +48,8 @@ i při minus 20 stupních.
 
 <!-- S09 -->
 Když takové kapičky narazí
-na zrnko sněhové krupky,
-okamžitě na něm přimrznou
+na sněhovou krupku,
+okamžitě k ní přimrznou
 a krupka těžkne.
 
 <!-- S10 -->
@@ -102,7 +102,7 @@ Pár kilometrů vysoko zhruba polovina.
 <!-- S17 -->
 Vědci posílali do bouřkových mraků
 balony i letadla,
-aby změřili, jak to je doopravdy.
+aby změřili, jaká pole tam doopravdy jsou.
 Nejsilnější pole, která naměří,
 jsou několikrát slabší,
 než obyčejná jiskra potřebuje.
@@ -115,8 +115,8 @@ Znovu a znovu.
 <!-- S19 -->
 K tomu se ještě vrátíme.
 Protože jakmile blesk jednou začne,
-tomu, co následuje,
-rozumíme do pozoruhodných podrobností.
+o tom, co následuje,
+víme pozoruhodně podrobně.
 
 <!-- S20 -->
 Neskočí k zemi
@@ -141,7 +141,7 @@ Najde se krok za krokem.
 <!-- S23 -->
 Proto blesk kličkuje.
 A proto se větví.
-Několik kroků může uspět naráz
+Několik kroků se může povést naráz
 a každý pokračuje dál.
 
 <!-- S24 -->
@@ -155,7 +155,7 @@ začne odpovídat země.
 
 <!-- S26 -->
 Pole u země zesílí natolik,
-že mu vstříc vyrazí jiskry.
+že vůdčímu výboji vyrazí vstříc jiskry.
 Ze stromů, střech a stožárů.
 Někdy i z lidí.
 
@@ -174,7 +174,7 @@ obvod se uzavře.
 
 <!-- S29 -->
 Obrovský proud, obvykle
-kolem 30 000 ampér,
+kolem 30 000 ampérů,
 se prožene kanálem.
 To je zpětný výboj.
 
@@ -186,7 +186,7 @@ zhruba třetinovou rychlostí světla.
 <!-- S31 -->
 Nejjasnější část záblesku
 se pohybuje nahoru, ne dolů.
-Jen je to příliš rychlé,
+Jen je to zdaleka příliš rychlé,
 než aby to oko rozeznalo.
 
 <!-- S32 -->
@@ -211,7 +211,7 @@ se ohřeje tak rychle,
 <!-- S35 -->
 Jeho tlak vyskočí
 na mnohonásobek normálu.
-A pak se prudce rozepne.
+A pak se vzduch prudce rozepne.
 
 <!-- S36 -->
 Tenhle výbuch je hrom.
@@ -246,7 +246,7 @@ a víš, jak daleko to bylo.
 
 <!-- S42 -->
 Hrom je jen zřídka slyšet
-dál než na 15 kilometrů.
+o moc dál než na 15 kilometrů.
 Teplejší vzduch u země
 ohne zvuk nahoru,
 nad tvou hlavu.
@@ -322,10 +322,10 @@ Některé ty záblesky
 přicházely zespodu.
 Z bouřek na Zemi.
 Bouřky vytvářely gama záření
-z ubíhajících elektronů.
+prostřednictvím ubíhajících elektronů.
 
 <!-- S54 -->
-Nikdo ale nerozhodl,
+Zatím ale nikdo s jistotou nezjistil,
 jestli právě tohle blesk spouští,
 nebo je to jen něco, co blesk dělá.
 
@@ -348,12 +348,12 @@ to nejpodivnější, co blesk dělá.
 <!-- S57 -->
 V roce 1963 letěl radioastronom
 jménem Roger Jennison
-nočním letem
+nočním spojem
 z New Yorku do Washingtonu,
 uprostřed bouřky.
 
 <!-- S58 -->
-Zablesklo se a ozvala se rána.
+Jasně se zablesklo a ozvala se rána.
 O pár sekund později zářící koule,
 asi 20 centimetrů v průměru,
 vyplula z kokpitu
@@ -389,8 +389,8 @@ Svítila asi půldruhé sekundy
 a posouvala se nad zemí.
 
 <!-- S63 -->
-Její světlo obsahovalo
-křemík, železo a vápník.
+V jejím světle byly stopy
+křemíku, železa a vápníku.
 Prvky, které tvoří půdu.
 
 <!-- S64 -->
@@ -398,10 +398,10 @@ To sedí na starší představu.
 Blesk odpaří půdu
 a z horkých výparů vzniknou částice,
 které pomalu hoří ve vzduchu
-jako zářící koule.
+a tvoří zářící kouli.
 
 <!-- S65 -->
-Jenže na Jennisona to nesedí.
+Jenže na Jennisonův případ to nesedí.
 Žádná půda
 v uličce toho letadla nebyla.
 

@@ -83,6 +83,16 @@ All other archive images are in the public domain.
 
 Varianta **T, mimo pokus**. `render/thumbnail.jpg` (T1), původ v `thumbnail/PUVOD.md`.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | What's at the Edge of the Universe? | `render/thumbnail.jpg` |
+| B | What Happens If You Fly to the Edge of the Universe? | `render/thumbnail-b.jpg` (`THE EDGE` / `THEN WHAT?`, T2) |
+
+Titul B: opora S01–S02 a S47–S53; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

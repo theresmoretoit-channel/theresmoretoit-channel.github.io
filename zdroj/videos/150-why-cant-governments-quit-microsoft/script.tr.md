@@ -1,6 +1,6 @@
 <!-- S01 -->
 Mayıs 2025'te
-Uluslararası Ceza Mahkemesi'nin
+Uluslararası Ceza Mahkemesinin
 başsavcısı
 e-postasına erişimini kaybetmişti.
 
@@ -12,25 +12,25 @@ Washington'daki bir imza yüzünden.
 <!-- S03 -->
 O şubat, ABD
 ona yaptırım uygulamıştı.
-Ve e-postası Microsoft'ta çalışıyordu,
-yani bir Amerikan şirketinde.
+Ve e-posta hizmetini Microsoft sağlıyordu,
+yani bir Amerikan şirketi.
 
 <!-- S04 -->
-Microsoft, mahkemenin kendisine
+Microsoft, kurum olarak mahkemeye
 hizmet vermeyi hiç bırakmadığını söylüyor.
 Ama şirket, mahkemeyle
-onun bağlantısının kesilmesine yol açan
+başsavcının e-posta erişimini kaybetmesine yol açan
 süreç boyunca temas halindeydi.
 
 <!-- S05 -->
-Kararların tam olarak nasıl alındığı tartışmalı.
+Kararlar zincirinin ayrıntıları tartışmalı.
 Ama bağımlılık tartışmalı değil.
 Washington'da imzalanan bir yaptırım
 Lahey'deki bir gelen kutusuna ulaştı.
 
 <!-- S06 -->
-Şimdi bunu büyüt.
-Vergi dairen, hastanelerin, polisin
+Şimdi bunu büyük ölçekte düşün.
+Ülkendeki vergi daireleri, hastaneler, polis
 hepsi yurt dışındaki bir avuç şirketin
 yazılımına ve hizmetlerine bağımlı.
 
@@ -38,7 +38,7 @@ yazılımına ve hizmetlerine bağımlı.
 Bu yazılımın fiyatı bir gecede iki katına çıksa
 ülken hâlâ işleyebilir miydi?
 Ya da üreticisinin
-onu size satmasına artık izin verilmese?
+onu sana satmasına artık izin verilmese?
 
 <!-- S08 -->
 Hükümetler bunların hepsini biliyor.
@@ -104,7 +104,7 @@ Hükümetler de tam bu yüzden onları seçti.
 
 <!-- S19 -->
 Personel onları zaten biliyor.
-Sistem yöneticileri onları nasıl işleteceğini biliyor.
+Sistem yöneticileri onları nasıl işleteceklerini biliyor.
 Belgeler ve uygulamalar onlara göre yapılmış.
 
 <!-- S20 -->
@@ -167,7 +167,7 @@ biraz daha uzar.
 
 <!-- S30 -->
 Şimdi tedarikçinin fiyatları artırdığını düşün.
-Ya da güvendiğin bir özelliği
+Ya da bel bağladığın bir özelliği
 daha pahalı bir aboneliğe taşıdığını.
 
 <!-- S31 -->
@@ -187,14 +187,14 @@ ve orantısız derecede pahalı olabileceği uyarısında bulunuyor.
 <!-- S33 -->
 Sonra da şaşırtıcı bir şey söylüyor.
 Bulutta, bir tedarikçiye
-bağlı kalmanın avantajları
+bağımlı olmanın avantajları
 çoğu zaman dezavantajlarından daha büyük olabilir.
 
 <!-- S34 -->
 Yani soru,
 her bağımlılıktan nasıl kaçınılacağı değil.
 Bu imkânsız.
-Soru, hangi bağımlılıklarının olduğunu bilip bilmediğin
+Asıl soru, nelere bağımlı olduğunu bilip bilmediğin
 ve gerçek bir çıkış yolu olup olmadığı.
 
 <!-- S35 -->
@@ -269,10 +269,10 @@ ABD makamlarına asla verilmeyeceğini
 garanti edebilir miydi?
 
 <!-- S47 -->
-Hayır, dedi, edemezdi.
+Hayır, garanti edemeyeceğini söyledi.
 Ama bunun hiç yaşanmadığını da ekledi.
 Ona göre böyle bir talep
-hiçbir zaman bir Avrupa şirketini
+bugüne dek Avrupa'daki hiçbir şirketi
 ya da kamu kurumunu etkilememişti.
 
 <!-- S48 -->
@@ -301,8 +301,8 @@ Windows'a geri dönmek için oy verdi.
 <!-- S52 -->
 Münih'in neden geri adım attığı
 hâlâ tartışılıyor.
-Ama masaüstü geçişi işin yalnızca bir parçasıydı.
-Asıl zor olan çevresindeki her şeydi:
+Ama bilgisayarları Linux'a geçirmek yalnızca bir parçaydı.
+Daha zor olan ise çevresindeki her şeydi:
 eski uygulamalar, destek, kullanıcılar
 ve siyasi kararlılık.
 
@@ -314,17 +314,17 @@ yüzde 80'e yakınını
 LibreOffice'e geçirdi.
 
 <!-- S53b -->
-Yaklaşık 44.000
-posta kutusunu açık kaynaklı e-postaya taşıdı.
+Neredeyse 44.000
+posta kutusunu açık kaynaklı bir e-posta sistemine taşıdı.
 Ve şimdiden
-15 milyon eurodan fazla
-lisans ücreti tasarruf ettiğini söylüyor.
+lisans ücretlerinde 15 milyon eurodan fazla
+tasarruf ettiğini söylüyor.
 
 <!-- S53c -->
 Eyalet Başbakanlığında
 iki yüzden fazla kişi
 artık Linux'la çalışıyor.
-Yaklaşık yirmi masa hâlâ bekliyor,
+Yaklaşık yirmi bilgisayar hâlâ bekliyor,
 çünkü özel uygulamalara bağlılar.
 
 <!-- S54 -->
@@ -362,8 +362,8 @@ ama fikir pratik.
 <!-- S59 -->
 Hiçbir ülke her çipi üretip
 her programı kendi başına yazamaz.
-Ama kritik bağımlılıklarının
-nerede olduğunu bilebilir,
+Ama kritik noktalarda neye
+bağımlı olduğunu bilebilir,
 verilerinin kontrolünü elinde tutabilir
 ve açık standartlarda ısrar edebilir.
 
@@ -393,7 +393,7 @@ Yalnızca kâğıt üzerinde var olan bir çıkış planı
 
 <!-- S64 -->
 Teknik olarak mümkün,
-karşılanabilir
+maliyeti karşılanabilir
 ve krizden önce test edilmiş olmalı,
 kriz sırasında değil.
 
@@ -415,7 +415,7 @@ seçebilmek.
 Ve yeniden seçebilmek.
 
 <!-- S68 -->
-Bir hükümet yazılımını kiralayabilir.
+Bir hükümet kullandığı yazılımı kiralayabilir.
 Ama işleyebilme yeteneğini
 kiralamamalı.
 

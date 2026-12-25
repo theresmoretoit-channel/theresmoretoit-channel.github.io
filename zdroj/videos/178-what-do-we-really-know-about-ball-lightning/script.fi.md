@@ -48,11 +48,11 @@ Tyypillinen pallo on halkaisijaltaan
 noin 25 senttimetriä.
 Useimmat kestävät vain muutaman sekunnin.
 Ja lähes kolme neljästä
-ilmestyi heti salamaniskun jälkeen.
+ilmestyi heti salamanvälähdyksen jälkeen.
 
 <!-- S09 -->
-Silminnäkijöiden kuvauksissa
-pallon loppu vaihtelee.
+Silminnäkijöiden mukaan
+pallot katoavat eri tavoin.
 Jotkin pallot hiipuvat hiljaa pois.
 Toiset katoavat terävän pamauksen kera.
 
@@ -90,7 +90,7 @@ Kuuluisin tapaus
 koskee tiedemiestä.
 Vuonna 1753 Pietarissa
 Georg Richmann mittasi
-ukkosmyrskyn sähköä
+sähköä ukkosmyrskyssä
 rautatangolla.
 
 <!-- S15 -->
@@ -106,7 +106,7 @@ Häntä kutsutaan usein pallosalaman
 kuuluisimmaksi uhriksi.
 Mutta hänen tankonsa oli eristetty
 maasta,
-joten sillä ei ollut reittiä maahan.
+joten virta ei päässyt purkautumaan maahan.
 
 <!-- S17 -->
 Hän seisoi noin
@@ -118,12 +118,12 @@ tangosta häneen.
 <!-- S17b -->
 Hänen ystävänsä Mihail Lomonosov
 teki samaa koetta
-omassa talossaan lähellä, samalla hetkellä.
+samalla hetkellä läheisessä talossaan.
 Hän selvisi.
 
 <!-- S18 -->
-Tarkasti luettuna
-se näyttää tavalliselta
+Kun selostuksen lukee tarkkaan,
+tapaus näyttää tavalliselta
 salamaonnettomuudelta.
 Kuuluisimmat tapaukset
 ovat usein heikoimpia todisteita.
@@ -136,15 +136,15 @@ Ja siinä on se vaikea osa.
 <!-- S20 -->
 Pallosalama kestää muutaman sekunnin.
 Se ilmestyy varoittamatta,
-jossain myrskyssä,
+jossain kohtaa ukkosmyrskyä,
 eikä kukaan tiedä tarkalleen missä.
 Et voi suunnata mittalaitetta siihen
 ennen kuin se on olemassa.
 
 <!-- S21 -->
 Jäljelle jää kaksi vaihtoehtoa.
-Tee sellainen itse,
-tai ole todella onnekas.
+Joko teet sellaisen itse,
+tai sinulla käy todella hyvä tuuri.
 
 <!-- S22 -->
 Jotta sellaisen voisi tehdä,
@@ -152,13 +152,13 @@ täytyy ensin olla jokin käsitys
 siitä, mikä se on.
 
 <!-- S23 -->
-Vuonna 2000 kaksi uusiseelantilaista tutkijaa,
+Vuonna 2000 kaksi tutkijaa Uudessa-Seelannissa,
 John Abrahamson ja James Dinniss,
 esittivät, että kun salama iskee maaperään,
 se voi höyrystää siinä olevan piin.
 
 <!-- S24 -->
-Höyry jäähtyy pieniksi hiukkasiksi,
+Kun höyry jäähtyy, siitä syntyy pieniä hiukkasia,
 ja hiukkaset palavat hitaasti ilmassa.
 Löyhä pallo hehkuvaa pölyä.
 
@@ -219,22 +219,22 @@ Se hehkui noin puolitoista sekuntia.
 Sinä aikana se ajelehti
 noin 10 metriä sivuttain
 ja nousi hieman.
-Sen väri muuttui valkoisesta
-punertavaksi hehkuksi,
+Sen valkoinen hehku
+muuttui punertavaksi,
 ja sitten se hiipui.
 
 <!-- S33 -->
 He eivät etsineet pallosalamaa.
 Mutta heidän laitteensa
-tallensivat sen joka hetken.
+tallensivat sen alusta loppuun.
 Se näyttää olevan ensimmäinen koskaan tallennettu
 pallosalaman spektri.
 
 <!-- S34 -->
-Sen valossa oli
-piitä, rautaa ja kalsiumia.
+Sen valossa oli jälkiä
+piistä, raudasta ja kalsiumista.
 Maaperän alkuaineita.
-Se sopii ajatukseen palavasta maaperästä.
+Se sopii maaperähypoteesiin.
 
 <!-- S35 -->
 Mutta joitakin palloja ilmestyy
@@ -250,7 +250,7 @@ suljettujen ikkunoiden ja ovien taakse.
 
 <!-- S37 -->
 Näitä kertomuksia on vaikea
-sovittaa yhteen palavan pölyn kanssa.
+selittää palavalla pölyllä.
 Kyse voi olla jostain muusta.
 
 <!-- S38 -->
@@ -267,13 +267,13 @@ Radioaallot pääsevät lasin läpi,
 joten ajatus tarjoaa
 yhden mahdollisen selityksen.
 Mutta se vaatii voimakkaan aaltojen lähteen,
-jota kukaan ei ole vakuuttavasti löytänyt
-ukkosmyrskystä.
+jota kukaan ei ole vakuuttavasti
+havainnut ukkosmyrskyssä.
 
 <!-- S40 -->
-Yksi ajatus siis sopii maaperään,
-toinen ehkä ikkunoihin,
-eikä kumpikaan sovi kaikkeen.
+Yksi ajatus siis selittää maaperän,
+toinen ehkä ikkunat,
+eikä kumpikaan selitä kaikkea.
 
 <!-- S41 -->
 Sitten vuonna 2010 kaksi fyysikkoa
@@ -292,8 +292,8 @@ Se on vakiintunut menetelmä
 aivotutkimuksessa.
 
 <!-- S43 -->
-Ja pitkä salamanisku,
-joka välkkyy
+Ja pitkäkestoinen salamanisku,
+joka välkähtelee yhä uudelleen
 samaa kanavaa pitkin
 sekunnin tai pidempään,
 synnyttää magneettikentän,
@@ -315,12 +315,12 @@ Siellä ei olisi mitään.
 <!-- S46 -->
 Mutta myöhemmin kirjoittajat
 korjasivat omaa laskelmaansa.
-Tyypillisellä iskulla
+Tyypillisessä iskussa
 kentät osoittautuivat
 yli 10 kertaa heikommiksi.
 Jotta aivot hämääntyisivät,
 sinun pitäisi seistä muutaman metrin päässä
-iskusta.
+iskukohdasta.
 
 <!-- S47 -->
 Silmää itseään on helpompi hämätä.
@@ -336,7 +336,7 @@ tai spektrissä.
 <!-- S48 -->
 Mitä me siis oikeasti tiedämme?
 Ainakin osa näistä ilmiöistä on todellisia.
-Niitä on kuvattu.
+Niitä on saatu videolle.
 Ja ainakin kerran
 niiden valo on mitattu.
 
@@ -347,7 +347,7 @@ Nimi pallosalama
 saattaa kattaa useamman kuin yhden asian.
 
 <!-- S50 -->
-Vuosisatojen kertomusten jälkeenkään
+Vaikka pallosalamoista on kerrottu vuosisatoja,
 kukaan ei ole tehnyt laboratoriossa palloa,
 joka tekisi kaiken sen,
 mitä silminnäkijät kuvaavat.
@@ -357,6 +357,6 @@ Tässä siis kysymys sinulle.
 Mikä selitys on sinusta
 vakuuttavin?
 Palava maaperä, radioaallot,
-silmän harha,
+silmänharha
 vai jokin, mitä kukaan ei ole vielä keksinyt?
 Kerro kommenteissa.

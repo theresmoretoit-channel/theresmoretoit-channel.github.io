@@ -69,18 +69,18 @@ Es erreicht sogar ein ungeborenes Kind.
 Die Plazenta hält es nicht auf.
 
 <!-- S14 -->
-Im Gehirn verstärkt Alkohol GABA,
-das wichtigste Signal, das Nervenzellen sagt,
+Im Gehirn verstärkt Alkohol die Wirkung von GABA,
+dem wichtigsten Signal, das Nervenzellen sagt,
 dass sie sich beruhigen sollen,
-und dämpft Glutamat,
-das Signal, das sie feuern lässt.
+und dämpft die Wirkung von Glutamat,
+dem Signal, das sie feuern lässt.
 
 <!-- S15 -->
 Das entspannte Gefühl heißt also nicht,
 dass das Gehirn besser arbeitet.
 Es heißt, dass es gebremst wird.
 Zuerst das Urteilsvermögen,
-dann die Reaktionszeit, dann das Gleichgewicht.
+dann die Reaktionen, dann das Gleichgewicht.
 
 <!-- S16 -->
 Über 90 % davon
@@ -107,7 +107,7 @@ Es entfernt vom Ethanol zwei Wasserstoffatome,
 und übrig bleibt Acetaldehyd.
 
 <!-- S20 -->
-Das ist der Stoff aus den roten Gesichtern.
+Das ist der Stoff, der die Gesichter rot werden lässt.
 Und er ist weit reaktiver
 und schädlicher für Zellen
 als Ethanol selbst.
@@ -141,7 +141,7 @@ ist der in der Mitte.
 <!-- S25 -->
 Normalerweise arbeitet das zweite Enzym
 schnell genug,
-damit der Acetaldehyd niedrig bleibt.
+damit der Acetaldehydspiegel niedrig bleibt.
 
 <!-- S26 -->
 Bei Menschen, die rot werden,
@@ -190,7 +190,7 @@ wenn Ihr Blutzucker sinkt.
 
 <!-- S33 -->
 Trinken überschwemmt die Leber mit NADH,
-und diese anderen Aufgaben werden langsamer.
+und diese anderen Aufgaben laufen langsamer.
 Die Fettverbrennung verlangsamt sich,
 und Fett beginnt sich anzusammeln.
 
@@ -209,7 +209,7 @@ bei dem kann sich eine Fettleber
 innerhalb von Wochen erholen.
 
 <!-- S36 -->
-Aber jahrelanges starkes Trinken
+Aber jahrelanger starker Alkoholkonsum
 kann Entzündungen auslösen
 und danach Vernarbung.
 Wenn diese Vernarbung ausgedehnt ist,
@@ -229,7 +229,7 @@ Und zwar oft.
 Normalerweise sagt ein Hormon namens Vasopressin
 den Nieren, dass sie Wasser zurückhalten sollen.
 Alkohol unterdrückt es,
-also lassen die Nieren mehr Wasser los.
+also scheiden die Nieren mehr Wasser aus.
 
 <!-- S40 -->
 Lange Zeit
@@ -244,14 +244,14 @@ Aber das passt nicht zum zeitlichen Verlauf.
 Ein Kater erreicht seinen Höhepunkt,
 wenn der Alkohol im Blut
 gegen null geht.
-Das Getränk ist schon weg,
+Der Alkohol ist schon weg,
 und genau dann tut es am meisten weh.
 
 <!-- S43 -->
 Und als Forscher
 Menschen mit Kater untersuchten,
-passten die Werte für Dehydrierung
-nicht zuverlässig dazu, wie schlecht es ihnen ging.
+ließen die Werte für Dehydrierung
+nicht zuverlässig erkennen, wie schlecht es ihnen ging.
 Dehydrierung gehört dazu.
 Sie ist nur nicht die Hauptsache.
 
@@ -262,18 +262,18 @@ Aber mehrere Dinge spielen mit.
 
 <!-- S45 -->
 Eines ist das Immunsystem.
-Nach starkem Trinken
-steigen im Blut die Signale,
+Nach starkem Alkoholkonsum
+steigt im Blut der Spiegel der Botenstoffe,
 die Entzündungen antreiben,
-dieselbe Art, durch die Sie sich krank fühlen,
+genau solcher, durch die Sie sich krank fühlen,
 wenn Sie Fieber haben.
 
 <!-- S46 -->
 Ein anderes ist der Schlaf.
 Eine größere Menge kann Sie
 schneller einschlafen lassen.
-Aber sie zerstückelt die zweite Hälfte
-der Nacht.
+Aber in der zweiten Hälfte
+der Nacht schlafen Sie unruhig.
 Sie wachen früh auf,
 und Sie wachen müde auf.
 
@@ -297,7 +297,7 @@ stuft alkoholische Getränke in Gruppe 1 ein.
 Krebserregend für den Menschen.
 
 <!-- S50 -->
-Das ist dieselbe Gruppe wie Tabakrauchen.
+In dieselbe Gruppe fällt auch das Tabakrauchen.
 Das klingt alarmierend,
 bis Sie sehen, was noch darin steht.
 Verarbeitetes Fleisch. Sonnenstrahlung.
@@ -317,7 +317,7 @@ Leber, Darm
 und bei Frauen die Brust.
 
 <!-- S53 -->
-Acetaldehyd ist ein großer Teil der Erklärung.
+Das liegt zu einem großen Teil am Acetaldehyd.
 Er schädigt die DNA,
 und Schäden, die nicht repariert werden,
 können zu Mutationen werden.
@@ -326,7 +326,7 @@ können zu Mutationen werden.
 Aber das ist nicht der einzige Weg.
 Alkohol erhöht auch den Östrogenspiegel,
 was bei Brustkrebs eine Rolle spielt.
-Und er erzeugt reaktive Sauerstoffmoleküle,
+Und er erzeugt reaktive Sauerstoffspezies,
 die Zellen auf ihre eigene Weise schädigen.
 
 <!-- S55 -->
@@ -350,8 +350,8 @@ wieder ins Spiel.
 Sie bilden aus jedem Glas
 mehr Acetaldehyd.
 Und diejenigen unter ihnen, die trotzdem trinken,
-besonders viel,
-haben ein mehrfach so hohes Risiko
+vor allem, wenn sie viel trinken,
+haben ein mehrfach höheres Risiko
 für Speiseröhrenkrebs
 als Menschen, die genauso viel trinken,
 aber die Variante nicht haben.
@@ -360,7 +360,7 @@ aber die Variante nicht haben.
 Es ist eines der deutlichsten Zeichen,
 dass der Zusammenhang mit Acetaldehyd
 nicht nur Theorie ist.
-Ein Gen, das den Acetaldehyd erhöht,
+Ein Gen, das den Acetaldehydspiegel erhöht,
 erhöht auch das Risiko.
 
 <!-- S60 -->
@@ -391,7 +391,7 @@ oder Probleme mit Alkohol gehabt hatten.
 Zählen Sie sie zu den Nichttrinkern,
 und mäßige Trinker sehen im Vergleich
 gesund aus.
-Forscher sprechen von „Sick Quitters“: Sie haben wegen Krankheit aufgehört.
+Forscher sprechen von „Sick Quitters“: sie haben wegen Krankheit aufgehört.
 
 <!-- S66 -->
 Wie findet man also heraus,
@@ -437,10 +437,10 @@ mehr Schlaganfälle haben müssen.
 <!-- S73 -->
 Hatten sie nicht.
 Das Schlaganfallrisiko stieg stetig
-mit der Menge, die die Gene
-an Trinken vorhersagten.
-Der schützende Rückgang
-war einfach nicht da.
+mit dem Alkoholkonsum, den die Gene
+bei den Menschen vorhersagten.
+Der schützende Rückgang des Risikos
+blieb einfach aus.
 
 <!-- S74 -->
 Bei Herzinfarkten
@@ -449,9 +449,9 @@ Aber beim Schlaganfall hat das gesunde Glas
 den Test nicht bestanden.
 
 <!-- S75 -->
-Die roten Gesichter,
+Die Gesichtsrötung,
 die ein einziges Bier hervorrufen kann,
-halfen, eine Frage zu klären,
+half, eine Frage zu klären,
 mit der sich gewöhnliche Studien schwertaten.
 
 <!-- S76 -->
@@ -468,13 +468,13 @@ Aber es ist nicht null.
 <!-- S78 -->
 Machen wir es konkret.
 Nach australischen Daten,
-umgerechnet auf amerikanische Getränkegrößen,
+umgerechnet auf US-Standardgetränke,
 erkranken etwa 17 von 100 Frauen,
-die weniger als ein Getränk pro Woche trinken,
-an einem alkoholbedingten Krebs.
+die weniger als ein Standardgetränk pro Woche trinken,
+an einer Krebsart, die mit Alkohol zusammenhängt.
 
 <!-- S79 -->
-Bei einem Getränk am Tag
+Bei einem Standardgetränk am Tag
 liegt die Schätzung bei etwa 19.
 Das ist ein Durchschnitt für eine Bevölkerung,
 keine Vorhersage für eine einzelne Frau.
@@ -492,11 +492,11 @@ sondern dass niemand versprechen kann, dass es Ihnen nicht schadet.
 
 <!-- S82 -->
 Innerhalb von Minuten erreicht Alkohol
-fast jeden Teil von Ihnen
+fast jeden Teil Ihres Körpers
 und bremst das Organ, mit dem Sie denken.
 
 <!-- S83 -->
-Und auf dem Weg zu seinem Abbau
+Und beim Abbau des Alkohols
 bildet Ihr Körper etwas,
 das schädlicher ist als das, was Sie getrunken haben.
 

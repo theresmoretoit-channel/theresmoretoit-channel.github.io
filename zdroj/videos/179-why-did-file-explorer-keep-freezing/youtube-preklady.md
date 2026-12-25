@@ -32,7 +32,7 @@ Miksi Windowsin Resurssienhallinta jumittui jatkuvasti?
 ```
 Marraskuussa 2026 Microsoft ilmoitti, että Windows 11:n Resurssienhallinta oli muuttunut huomattavasti nopeammaksi. Yhtiö oli vihdoin selvittänyt, miksi ohjelma jumittui jatkuvasti, ja korjaus oli yllättävä: työ, joka saattaa tarvita verkkoa tai levyä, siirrettiin pois säikeestä, joka pyörittää käyttöliittymää. Se on yksi ensimmäisistä säännöistä, jotka ohjelmoijat oppivat.
 
-Tämä video selittää, mikä käyttöliittymäsäie on, miksi ikkuna ”ei vastaa”, vaikka suoritin on lähes jouten, miksi hitaan työn siirtäminen toiseen säikeeseen on vasta se helppo osa, mitä Microsoftin Ian LeGrow kertoi Ignitessa siitä, miten se työ alun perin päätyi sinne, ja missä kohtaa pilvipalvelun kanssa toimiminen muuttuu siitä riippumiseksi.
+Tämä video selittää, mikä käyttöliittymäsäie on, miksi ikkuna ”ei vastaa”, vaikka suoritin on lähes jouten, miksi aikaa vievän työn siirtäminen toiseen säikeeseen on vasta se helppo osa, mitä Microsoftin Ian LeGrow kertoi Ignitessa siitä, miten se työ alun perin päätyi sinne, ja missä kohtaa integraatio pilvipalveluun muuttuu riippuvuudeksi.
 
 Lähteet I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -49,7 +49,7 @@ LUVUT
 04:22 Ladataan, ladataan, ladataan
 04:56 80 % jumien syistä
 05:42 Miten se päätyi sinne?
-07:03 Näyttää nopeammalta vai on korjattu
+07:03 Nopeammalta näyttäminen vai korjaus
 07:49 Integraatio vai riippuvuus
 08:41 Sääntö, ei ominaisuus
 09:40 Sadas ominaisuus
@@ -64,7 +64,7 @@ Pourquoi l'Explorateur de fichiers de Windows se figeait-il sans arrêt ?
 ```
 En novembre 2026, Microsoft a annoncé que l'Explorateur de fichiers de Windows 11 était devenu nettement plus rapide. L'entreprise avait enfin découvert pourquoi il n'arrêtait pas de se figer, et la correction avait de quoi surprendre : le travail qui peut nécessiter le réseau ou le disque a été retiré du thread qui fait tourner l'interface utilisateur. C'est l'une des toutes premières règles qu'apprennent les programmeurs.
 
-Cette vidéo explique ce qu'est le thread d'interface, pourquoi une fenêtre « ne répond pas » alors que le processeur est presque inactif, pourquoi déplacer le travail lent vers un autre thread n'est que la partie facile, ce qu'Ian LeGrow, de Microsoft, a dit à Ignite sur la façon dont ce travail s'était retrouvé là, et à quel moment l'intégration d'un service cloud devient une dépendance.
+Cette vidéo explique ce qu'est le thread d'interface, pourquoi une fenêtre « ne répond pas » alors que le processeur est presque inactif, pourquoi déplacer les opérations longues vers un autre thread n'est que la partie facile, ce qu'Ian LeGrow, de Microsoft, a dit à Ignite sur la façon dont ces opérations s'étaient retrouvées là, et à quel moment l'intégration d'un service cloud devient une dépendance.
 
 Sources : I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -96,7 +96,7 @@ Kenapa File Explorer Windows Terus Macet?
 ```
 Pada November 2026, Microsoft mengumumkan bahwa File Explorer di Windows 11 sudah jauh lebih cepat. Microsoft akhirnya tahu kenapa program itu terus macet, dan perbaikannya mengejutkan: pekerjaan yang mungkin butuh jaringan atau disk dipindahkan dari thread yang menjalankan antarmuka pengguna. Itu salah satu aturan pertama yang dipelajari programmer.
 
-Video ini menjelaskan apa itu thread UI, kenapa sebuah jendela "tidak merespons" padahal prosesornya hampir menganggur, kenapa memindahkan pekerjaan lambat ke thread lain baru bagian yang mudah, apa yang dikatakan Ian LeGrow dari Microsoft di Ignite tentang bagaimana pekerjaan itu bisa sampai di sana, dan kapan integrasi dengan layanan cloud berubah menjadi ketergantungan.
+Video ini menjelaskan apa itu thread UI, kenapa sebuah jendela "tidak merespons" padahal prosesornya hampir menganggur, kenapa memindahkan pekerjaan yang makan waktu ke thread lain baru bagian yang mudah, apa yang dikatakan Ian LeGrow dari Microsoft di Ignite tentang bagaimana pekerjaan itu bisa sampai di sana, dan kapan integrasi dengan layanan cloud berubah menjadi ketergantungan.
 
 Sumber: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -128,7 +128,7 @@ Perché Esplora file di Windows continuava a bloccarsi?
 ```
 A novembre 2026 Microsoft ha annunciato che Esplora file di Windows 11 era diventato molto più veloce. L'azienda aveva finalmente scoperto perché continuava a bloccarsi, e la soluzione era sorprendente: il lavoro che può richiedere la rete o il disco è stato spostato fuori dal thread che gestisce l'interfaccia utente. È una delle primissime regole che imparano i programmatori.
 
-Questo video spiega che cos'è il thread dell'interfaccia, perché una finestra «non risponde» mentre il processore è quasi inattivo, perché spostare il lavoro lento in un altro thread è solo la parte facile, che cosa ha detto Ian LeGrow di Microsoft a Ignite su come quel lavoro ci fosse finito, e quando l'integrazione con un servizio cloud diventa dipendenza.
+Questo video spiega che cos'è il thread dell'interfaccia, perché una finestra «non risponde» mentre il processore è quasi inattivo, perché spostare le operazioni lunghe in un altro thread è solo la parte facile, che cosa ha detto Ian LeGrow di Microsoft a Ignite su come quelle operazioni ci fossero finite, e quando l'integrazione con un servizio cloud diventa dipendenza.
 
 Fonti: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -160,7 +160,7 @@ Warum ist der Datei-Explorer von Windows ständig eingefroren?
 ```
 Im November 2026 kündigte Microsoft an, dass der Datei-Explorer in Windows 11 deutlich schneller geworden sei. Das Unternehmen hatte endlich herausgefunden, warum das Programm ständig einfror, und die Lösung überrascht: Arbeit, die womöglich das Netzwerk oder die Festplatte braucht, wurde aus dem Thread verlagert, der die Benutzeroberfläche betreibt. Das ist eine der ersten Regeln, die Programmierer lernen.
 
-Dieses Video erklärt, was der UI-Thread ist, warum ein Fenster „Keine Rückmeldung“ meldet, während der Prozessor fast untätig ist, warum das Verlagern langsamer Arbeit in einen anderen Thread nur der einfache Teil ist, was Ian LeGrow von Microsoft auf der Ignite darüber gesagt hat, wie diese Arbeit überhaupt dorthin kam, und wann aus der Integration eines Cloud-Dienstes eine Abhängigkeit wird.
+Dieses Video erklärt, was der UI-Thread ist, warum ein Fenster „Keine Rückmeldung“ meldet, während der Prozessor fast untätig ist, warum das Verlagern zeitaufwendiger Arbeit in einen anderen Thread nur der einfache Teil ist, was Ian LeGrow von Microsoft auf der Ignite darüber gesagt hat, wie diese Arbeit überhaupt dorthin kam, und wann aus der Integration eines Cloud-Dienstes eine Abhängigkeit wird.
 
 Quellen: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -192,7 +192,7 @@ Dlaczego Eksplorator plików Windows ciągle się zawieszał?
 ```
 W listopadzie 2026 roku Microsoft ogłosił, że Eksplorator plików w Windows 11 stał się znacznie szybszy. Firma w końcu odkryła, dlaczego program ciągle się zawieszał, a poprawka zaskakuje: pracę, która może wymagać sieci albo dysku, przeniesiono z wątku obsługującego interfejs użytkownika. To jedna z pierwszych zasad, jakich uczą się programiści.
 
-Ten film wyjaśnia, czym jest wątek interfejsu, dlaczego okno „nie odpowiada”, choć procesor prawie nic nie robi, dlaczego przeniesienie powolnej pracy do innego wątku to dopiero łatwa część, co Ian LeGrow z Microsoftu powiedział na Ignite o tym, jak ta praca w ogóle się tam znalazła, i kiedy integracja z usługą w chmurze zamienia się w zależność.
+Ten film wyjaśnia, czym jest wątek interfejsu, dlaczego okno „nie odpowiada”, choć procesor prawie nic nie robi, dlaczego przeniesienie czasochłonnej pracy do innego wątku to dopiero łatwa część, co Ian LeGrow z Microsoftu powiedział na Ignite o tym, jak ta praca w ogóle się tam znalazła, i kiedy integracja z usługą w chmurze zamienia się w zależność.
 
 Źródła: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -224,7 +224,7 @@ Por que o Explorador de Arquivos do Windows vivia travando?
 ```
 Em novembro de 2026, a Microsoft anunciou que o Explorador de Arquivos do Windows 11 tinha ficado bem mais rápido. A empresa finalmente tinha descoberto por que o programa vivia travando, e a correção surpreende: o trabalho que pode precisar da rede ou do disco foi tirado da thread que roda a interface do usuário. Essa é uma das primeiras regras que programadores aprendem.
 
-Este vídeo explica o que é a thread da interface, por que uma janela "não está respondendo" enquanto o processador está quase ocioso, por que passar o trabalho lento para outra thread é só a parte fácil, o que Ian LeGrow, da Microsoft, disse no Ignite sobre como esse trabalho foi parar lá, e quando a integração com um serviço de nuvem vira dependência.
+Este vídeo explica o que é a thread da interface, por que uma janela "não está respondendo" enquanto o processador está quase ocioso, por que passar o trabalho demorado para outra thread é só a parte fácil, o que Ian LeGrow, da Microsoft, disse no Ignite sobre como esse trabalho foi parar lá, e quando a integração com um serviço de nuvem vira dependência.
 
 Fontes: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -256,7 +256,7 @@ Windows Dosya Gezgini neden sürekli donuyordu?
 ```
 Kasım 2026'da Microsoft, Windows 11'deki Dosya Gezgini'nin belirgin şekilde hızlandığını duyurdu. Şirket sonunda programın neden sürekli donduğunu bulmuştu ve çözüm şaşırtıcıydı: ağa ya da diske ihtiyaç duyabilecek işler, kullanıcı arayüzünü çalıştıran iş parçacığından başka yere taşındı. Bu, programcıların öğrendiği ilk kurallardan biridir.
 
-Bu video, arayüz iş parçacığının ne olduğunu, işlemci neredeyse boştayken bir pencerenin neden "yanıt vermiyor" dediğini, yavaş işi başka bir iş parçacığına taşımanın neden sadece kolay kısım olduğunu, Microsoft'tan Ian LeGrow'un Ignite'ta o işin oraya en başta nasıl girdiği hakkında ne söylediğini ve bir bulut hizmetiyle entegrasyonun ne zaman bağımlılığa dönüştüğünü anlatıyor.
+Bu video, arayüz iş parçacığının ne olduğunu, işlemci neredeyse boştayken bir pencerenin neden "yanıt vermiyor" dediğini, zaman alan işleri başka bir iş parçacığına taşımanın neden sadece kolay kısım olduğunu, Microsoft'tan Ian LeGrow'un Ignite'ta o işlerin oraya en başta nasıl girdiği hakkında ne söylediğini ve bir bulut hizmetiyle entegrasyonun ne zaman bağımlılığa dönüştüğünü anlatıyor.
 
 Kaynaklar: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -268,12 +268,12 @@ BÖLÜMLER
 00:00 Microsoft'tan iyi haber
 00:59 Arayüz için tek bir iş parçacığı
 01:38 Yanıt vermiyor
-02:49 Neden başka bir iş parçacığı yetmiyor?
+02:49 Neden basitçe başka bir iş parçacığı kullanmıyoruz?
 03:38 "O OneDrive dosyası mevcut mu?"
 04:22 Yükleniyor, yükleniyor, yükleniyor
 04:56 Donmaların %80'i
 05:42 Oraya nasıl girdi?
-07:03 Hızlı görünmek mi, düzelmek mi
+07:03 Daha hızlı görünmek mi, düzelmek mi
 07:49 Entegrasyon mu, bağımlılık mı
 08:41 Özellik değil, kural
 09:40 Yüzüncü özellik
@@ -288,7 +288,7 @@ BÖLÜMLER
 ```
 У листопаді 2026 року Microsoft оголосив, що Провідник у Windows 11 став помітно швидшим. Компанія нарешті з'ясувала, чому програма постійно зависала, і виправлення дивує: роботу, якій може знадобитися мережа чи диск, винесли з потоку, що обслуговує інтерфейс користувача. Це одне з перших правил, які вивчають програмісти.
 
-Це відео пояснює, що таке потік інтерфейсу, чому вікно «не відповідає», хоча процесор майже нічого не робить, чому перенесення повільної роботи в інший потік — це лише легка частина, що Ян ЛеҐроу з Microsoft сказав на Ignite про те, як ця робота взагалі там опинилася, і коли інтеграція з хмарним сервісом перетворюється на залежність.
+Це відео пояснює, що таке потік інтерфейсу, чому вікно «не відповідає», хоча процесор майже нічого не робить, чому перенесення тривалої роботи в інший потік — це лише легка частина, що Ян ЛеҐроу з Microsoft сказав на Ignite про те, як ця робота взагалі там опинилася, і коли інтеграція з хмарним сервісом перетворюється на залежність.
 
 Джерела: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -320,7 +320,7 @@ Vì sao File Explorer của Windows cứ bị đơ?
 ```
 Tháng 11 năm 2026, Microsoft thông báo File Explorer trên Windows 11 đã nhanh hơn đáng kể. Công ty cuối cùng đã tìm ra vì sao chương trình này cứ bị đơ, và cách sửa khá bất ngờ: những việc có thể cần đến mạng hoặc ổ đĩa đã được chuyển ra khỏi luồng chạy giao diện người dùng. Đó là một trong những quy tắc đầu tiên mà lập trình viên học được.
 
-Video này giải thích luồng giao diện là gì, vì sao một cửa sổ "không phản hồi" trong khi bộ xử lý gần như rảnh rỗi, vì sao chuyển việc chậm sang một luồng khác mới chỉ là phần dễ, Ian LeGrow của Microsoft đã nói gì tại Ignite về việc những việc đó lọt vào đó như thế nào, và khi nào việc tích hợp với một dịch vụ đám mây trở thành sự phụ thuộc.
+Video này giải thích luồng giao diện là gì, vì sao một cửa sổ "không phản hồi" trong khi bộ xử lý gần như rảnh rỗi, vì sao chuyển các tác vụ mất nhiều thời gian sang một luồng khác mới chỉ là phần dễ, Ian LeGrow của Microsoft đã nói gì tại Ignite về việc ban đầu các tác vụ này được đưa vào luồng giao diện như thế nào, và khi nào việc tích hợp với một dịch vụ đám mây trở thành sự phụ thuộc.
 
 Nguồn: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -350,9 +350,9 @@ Proč Průzkumník ve Windows pořád zamrzal?
 ```
 
 ```
-V listopadu 2026 Microsoft oznámil, že Průzkumník souborů ve Windows 11 je podstatně rychlejší. Firma konečně zjistila, proč pořád zamrzal, a oprava překvapí: práci, která může potřebovat síť nebo disk, přesunuli pryč z vlákna, které obsluhuje uživatelské rozhraní. To je jedno z prvních pravidel, která se programátoři učí.
+V listopadu 2026 Microsoft oznámil, že Průzkumník souborů ve Windows 11 je podstatně rychlejší. Firma konečně zjistila, proč pořád zamrzal, a oprava překvapí: operace, ke kterým může být potřeba síť nebo disk, přesunuli pryč z vlákna, které obsluhuje uživatelské rozhraní. To je jedno z prvních pravidel, která se programátoři učí.
 
-Video vysvětluje, co je UI vlákno, proč okno „nereaguje“, i když procesor skoro zahálí, proč je přesunutí pomalé práce do jiného vlákna jen ta snadná část, co řekl Ian LeGrow z Microsoftu na Ignite o tom, jak se ta práce do vlákna vůbec dostala, a kdy se z integrace s cloudovou službou stává závislost.
+Video vysvětluje, co je UI vlákno, proč okno „nereaguje“, i když procesor skoro zahálí, proč je přesunout časově náročné operace do jiného vlákna jen ta snadná část, co řekl Ian LeGrow z Microsoftu na Ignite o tom, jak se ty operace do vlákna vůbec dostaly, a kdy se z integrace s cloudovou službou stává závislost.
 
 Zdroje: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -384,7 +384,7 @@ KAPITOLY
 ```
 En noviembre de 2026, Microsoft anunció que el Explorador de archivos de Windows 11 se había vuelto bastante más rápido. La empresa por fin había descubierto por qué el programa se congelaba una y otra vez, y la solución sorprende: el trabajo que puede necesitar la red o el disco se sacó del hilo que ejecuta la interfaz de usuario. Es una de las primeras reglas que aprenden los programadores.
 
-Este vídeo explica qué es el hilo de la interfaz, por qué una ventana «no responde» mientras el procesador está casi inactivo, por qué mover el trabajo lento a otro hilo es solo la parte fácil, qué dijo Ian LeGrow, de Microsoft, en Ignite sobre cómo acabó ahí ese trabajo, y cuándo la integración con un servicio en la nube se convierte en dependencia.
+Este vídeo explica qué es el hilo de la interfaz, por qué una ventana «no responde» mientras el procesador está casi inactivo, por qué pasar a otro hilo las tareas que tardan es solo la parte fácil, qué dijo Ian LeGrow, de Microsoft, en Ignite sobre cómo acabaron ahí esas tareas, y cuándo la integración con un servicio en la nube se convierte en dependencia.
 
 Fuentes: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 
@@ -416,7 +416,7 @@ Varför frös Utforskaren i Windows hela tiden?
 ```
 I november 2026 meddelade Microsoft att Utforskaren i Windows 11 hade blivit betydligt snabbare. Företaget hade äntligen kommit fram till varför programmet hela tiden frös, och lösningen överraskar: arbete som kan behöva nätverket eller disken flyttades bort från tråden som kör användargränssnittet. Det är en av de första regler som programmerare lär sig.
 
-Den här videon förklarar vad UI-tråden är, varför ett fönster ”inte svarar” medan processorn nästan står still, varför det bara är den enkla delen att flytta långsamt arbete till en annan tråd, vad Microsofts Ian LeGrow sa på Ignite om hur det arbetet hamnade där från början, och när integration med en molntjänst blir ett beroende.
+Den här videon förklarar vad UI-tråden är, varför ett fönster ”inte svarar” medan processorn nästan står still, varför det bara är den enkla delen att flytta tidskrävande arbete till en annan tråd, vad Microsofts Ian LeGrow sa på Ignite om hur det arbetet hamnade där från början, och när integration med en molntjänst blir ett beroende.
 
 Källor: I. LeGrow and R. Seiler, Raising the Bar for Windows Quality, Microsoft Ignite 2026 (session BRK396 and its transcript); Windows Latest (2026); Windows Insider Blog (2025, 2026); Microsoft Learn, Preventing Hangs in Windows Applications; Microsoft Learn, Keep the UI thread responsive; Android Developers, ANRs; Microsoft Support, KB5095093 (2026); Microsoft Tech Community (2021).
 

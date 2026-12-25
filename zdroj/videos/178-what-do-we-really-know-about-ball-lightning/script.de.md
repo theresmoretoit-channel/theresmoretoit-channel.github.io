@@ -82,15 +82,15 @@ Und 500 Menschen,
 die etwas gesehen haben,
 haben nicht unbedingt
 dasselbe gesehen.
-Verschiedene Ereignisse
-können in Worten ähnlich klingen.
+Beschreibungen verschiedener Ereignisse
+können ähnlich klingen.
 
 <!-- S14 -->
 Der berühmteste Fall
 betrifft einen Wissenschaftler.
 1753, in Sankt Petersburg,
 maß Georg Richmann
-die Elektrizität eines Gewitters
+die Elektrizität in einem Gewitter
 mit einer Eisenstange.
 
 <!-- S15 -->
@@ -104,9 +104,9 @@ Er war sofort tot.
 <!-- S16 -->
 Er gilt oft als das berühmteste
 Opfer eines Kugelblitzes.
-Aber seine Stange war gegen Erde
+Aber seine Stange war vom Boden
 isoliert,
-sie hatte also keinen Weg zur Erde.
+der Strom konnte also nicht zur Erde abfließen.
 
 <!-- S17 -->
 Er stand etwa
@@ -122,14 +122,14 @@ in seinem Haus ganz in der Nähe, im selben Moment.
 Er überlebte.
 
 <!-- S18 -->
-Genau gelesen
-sieht es aus wie ein gewöhnlicher
+Liest man den Bericht genau,
+klingt es nach einem gewöhnlichen
 Blitzunfall.
 Die berühmtesten Fälle
 sind oft die schwächsten Belege.
 
 <!-- S19 -->
-Geschichten allein entscheiden es also nicht.
+Geschichten allein klären die Frage also nicht.
 Wir brauchen Messungen.
 Und genau das ist das Schwierige.
 
@@ -158,7 +158,7 @@ dass ein Blitz, der in den Boden einschlägt,
 das Silizium darin verdampfen kann.
 
 <!-- S24 -->
-Der Dampf kühlt zu winzigen Teilchen ab,
+Beim Abkühlen entstehen daraus winzige Teilchen,
 und die Teilchen verbrennen langsam in der Luft.
 Eine lockere Kugel aus glühendem Staub.
 
@@ -167,14 +167,14 @@ Diese Idee lässt sich testen.
 2006, an der Universität Tel Aviv,
 richteten Ingenieure Mikrowellen
 auf ein Stück Silizium.
-Sie schmolzen einen winzigen Fleck,
+Sie schmolzen es an einer winzigen Stelle,
 und daraus stieg
 eine leuchtende Feuerkugel auf.
 
 <!-- S26 -->
 Sie hatte etwa 3 Zentimeter Durchmesser.
 Sie leuchtete so lange,
-wie die Mikrowellen an waren.
+wie die Mikrowellen eingeschaltet waren.
 Nach dem Abschalten verschwand sie
 in wenigen Hundertstelsekunden.
 
@@ -183,7 +183,7 @@ Ein Jahr später, in Brasilien,
 zündeten Forscher einen Lichtbogen
 auf einer dünnen Siliziumscheibe.
 Leuchtende Kugeln, bis zur Größe
-von Tischtennisbällen, flogen davon,
+von Tischtennisbällen, flogen von ihr weg,
 und manche hielten bis zu 8 Sekunden.
 
 <!-- S28 -->
@@ -219,28 +219,28 @@ Sie leuchtete etwa anderthalb Sekunden.
 In dieser Zeit trieb sie
 etwa 10 Meter zur Seite
 und stieg ein wenig auf.
-Ihre Farbe wechselte von Weiß
-zu einem rötlichen Glühen,
+Ihr weißes Leuchten
+ging in ein rötliches Glühen über,
 und dann verblasste sie.
 
 <!-- S33 -->
 Sie suchten gar nicht nach Kugelblitzen.
 Aber ihre Instrumente
-zeichneten jeden Moment davon auf.
-Es scheint das erste Spektrum
-eines Kugelblitzes überhaupt zu sein.
+zeichneten alles von Anfang bis Ende auf.
+Es scheint das erste je aufgezeichnete
+Spektrum eines Kugelblitzes zu sein.
 
 <!-- S34 -->
-Sein Licht enthielt
-Silizium, Eisen und Calcium.
+Im Licht der Kugel fanden sich Spuren
+von Silizium, Eisen und Calcium.
 Die Elemente des Erdbodens.
-Das passt zur Idee mit dem brennenden Boden.
+Das passt zur Idee mit dem Erdboden.
 
 <!-- S35 -->
 Aber manche Kugeln erscheinen dort,
 wo es gar keinen Erdboden gibt.
 1963 sah ein Radioastronom eine
-durch den Gang eines Passagierflugzeugs schweben,
+den Gang eines Passagierflugzeugs entlangschweben,
 mitten im Flug.
 
 <!-- S36 -->
@@ -249,8 +249,8 @@ die in Innenräumen erschien,
 hinter geschlossenen Fenstern und Türen.
 
 <!-- S37 -->
-Diese Berichte passen schlecht
-zu brennendem Staub.
+Diese Berichte lassen sich schlecht
+mit brennendem Staub erklären.
 Vielleicht steckt etwas anderes dahinter.
 
 <!-- S38 -->
@@ -263,7 +263,7 @@ Wo sich die Wellen aufstauen,
 beginnt die Luft zu leuchten.
 
 <!-- S39 -->
-Radiowellen gehen durch Glas,
+Radiowellen können durch Glas gehen,
 also bietet die Idee
 eine mögliche Erklärung.
 Aber sie braucht eine starke Wellenquelle,
@@ -307,7 +307,7 @@ Sogar drinnen.
 Sogar in einem Flugzeug.
 
 <!-- S45 -->
-Das könnte das Passagierflugzeug erklären.
+Das könnte den Fall im Flugzeug erklären.
 Und eine Kugel hinter einem geschlossenen Fenster
 müsste nicht durch das Glas.
 Da wäre gar nichts.
@@ -320,12 +320,12 @@ fielen die Felder
 mehr als 10-mal schwächer aus.
 Um das Gehirn zu täuschen,
 müsstest du in wenigen Metern Entfernung
-vom Einschlag stehen.
+vom Einschlagort stehen.
 
 <!-- S47 -->
 Das Auge selbst lässt sich leichter täuschen.
 Die Idee hat also überlebt,
-aber sie steht schwächer da.
+aber die Argumente dafür wurden schwächer.
 Und sie ist bis heute ungetestet.
 Sie könnte manche Berichte erklären.
 Aber keine Kugel,
@@ -347,7 +347,7 @@ Der Name Kugelblitz
 steht vielleicht für mehr als eine Sache.
 
 <!-- S50 -->
-Nach Jahrhunderten von Berichten
+Trotz jahrhundertelanger Berichte
 hat noch niemand im Labor einen erzeugt,
 der alles zeigt,
 was die Augenzeugen beschreiben.
@@ -357,6 +357,6 @@ Darum eine Frage an dich.
 Welche Erklärung findest du
 am überzeugendsten?
 Brennender Boden, Radiowellen,
-eine Täuschung des Auges
+eine optische Täuschung
 oder etwas, an das noch niemand gedacht hat?
 Schreib es mir in die Kommentare.

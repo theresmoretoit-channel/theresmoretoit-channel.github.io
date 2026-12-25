@@ -13,10 +13,10 @@ Ladeanzeigen zeigte.
 
 <!-- S03 -->
 Und die Lösung?
-Viel Arbeit, die womöglich
-das Netzwerk oder die Festplatte braucht,
-wurde aus dem Thread verlagert,
-der die Benutzeroberfläche betreibt.
+Viele Aufgaben, für die womöglich
+das Netzwerk oder die Festplatte nötig ist,
+wurden aus dem Thread verlagert,
+der für die Benutzeroberfläche zuständig ist.
 
 <!-- S04 -->
 Moment.
@@ -97,7 +97,7 @@ Dein Prozessor ist vielleicht fast untätig.
 Deine SSD ist vielleicht völlig in Ordnung.
 Das spielt keine Rolle.
 Der eine Thread, der mit dir kommuniziert,
-wartet gerade.
+ist mit Warten beschäftigt.
 
 <!-- S16 -->
 Deshalb lautet eine der ersten Regeln
@@ -108,9 +108,9 @@ auf etwas warten, das langsam sein könnte.
 <!-- S17 -->
 Eine langsame Festplatte. Ein Netzlaufwerk.
 Ein entfernter Server. Eine große Berechnung.
-Solche Arbeit gehört woandershin,
+Solche Aufgaben gehören woandershin,
 in einen Hintergrund-Thread
-oder hinter einen asynchronen Aufruf.
+oder in einen asynchronen Aufruf.
 
 <!-- S18 -->
 Ob du mit C++ Builder angefangen hast,
@@ -131,7 +131,7 @@ wirkt die Anwendung kaputt.
 
 <!-- S21 -->
 Warum also nicht einfach
-die ganze langsame Arbeit in einen anderen Thread schieben
+alles Zeitaufwendige in einen anderen Thread verlagern
 und fertig?
 
 <!-- S22 -->
@@ -159,8 +159,8 @@ Einen Menüeintrag mit „Wird geladen“.
 <!-- S25 -->
 Arbeit in einen anderen Thread zu verlagern,
 ist der einfache Teil.
-Der schwierige Teil ist der Entwurf
-für den Moment,
+Der schwierige Teil ist, beim Entwurf
+an den Moment zu denken,
 in dem du die Antwort noch nicht kennst.
 
 <!-- S26 -->
@@ -180,7 +180,7 @@ die der Explorer immer wieder stellte.
 In LeGrows Worten:
 „Oh, ist diese OneDrive-Datei
 verfügbar oder nicht?
-Ich mache mal eine Netzwerkprüfung.“
+Ich prüfe das mal übers Netzwerk.“
 
 <!-- S29 -->
 Überleg mal, was das bedeutet.
@@ -213,7 +213,7 @@ Wie die Tech-Seite Windows Latest
 es beschrieb,
 wuchs das Menü
 und verschob sich unter dem Mauszeiger,
-während sich diese Einträge füllten,
+während diese Einträge nach und nach geladen wurden,
 sodass Leute auf den falschen Eintrag klickten.
 
 <!-- S34 -->
@@ -230,14 +230,14 @@ Es ist unangenehm zu benutzen.
 <!-- S36 -->
 LeGrow beschrieb die Lösung
 als großes Aufräumen.
-Vieles, was womöglich
-das Netzwerk oder eine Festplattenprüfung braucht,
+Vieles, wofür womöglich
+das Netzwerk oder eine Festplattenprüfung nötig ist,
 wurde in separate Threads ausgelagert.
 
 <!-- S37 -->
 Microsoft sagt, damit sei man
 etwa 80 Prozent
-der Dinge losgeworden, die den Explorer hängen ließen.
+der Dinge losgeworden, durch die der Explorer hängen blieb.
 
 <!-- S38 -->
 Achte darauf, was diese Zahl bedeutet.
@@ -257,7 +257,7 @@ wie viel es tatsächlich bringt.
 Trotzdem: Schau dir an, was die Lösung ist.
 Keine neue Rendering-Engine.
 Kein neues Dateisystem.
-Nur langsame Arbeit raus aus dem Thread,
+Nur zeitaufwendige Aufgaben raus aus dem Thread,
 der das Fenster am Leben hält.
 
 <!-- S41 -->
@@ -267,9 +267,9 @@ Wir müssen nicht raten.
 LeGrow hat es direkt gesagt:
 
 <!-- S42 -->
-„Mit der Zeit ist passiert,
-dass Dinge zum UI-Thread hinzugefügt wurden,
-die dort nicht hätten sein sollen.“
+„Mit der Zeit sind Dinge
+im UI-Thread gelandet,
+die dort nicht hingehörten.“
 
 <!-- S43 -->
 Mit der Zeit.
@@ -286,7 +286,7 @@ Es ist nach und nach von dieser Regel abgekommen,
 eine kleine Ergänzung nach der anderen.
 
 <!-- S44 -->
-Der Datei-Explorer blickt auf Jahrzehnte Geschichte zurück.
+Der Datei-Explorer hat eine jahrzehntelange Geschichte.
 Er ist nicht nur ein Fenster,
 das die Dateien auf deiner SSD zeigt.
 
@@ -305,13 +305,13 @@ sah für sich allein wohl harmlos aus.
 <!-- S47 -->
 Man nimmt eine Abkürzung.
 Eine Abhängigkeit wird dauerhaft.
-Eine Komponente, die einfach anfing,
+Eine Komponente, die anfangs einfach war,
 ist am Ende zuständig
 für zehn Dinge, die nichts miteinander zu tun haben.
 
 <!-- S48 -->
 Eine Komponente ruft eine andere auf.
-Die fragt wiederum etwas anderes.
+Die wendet sich wiederum an die nächste.
 Und irgendwo weiter unten in der Kette
 wartet ein harmlos aussehender Aufruf
 auf das Netzwerk.
@@ -333,7 +333,7 @@ und würden manchmal einfrieren.
 <!-- S51 -->
 Microsoft hat durchaus versucht,
 den Explorer schneller wirken zu lassen.
-2025 begann es zu testen,
+2025 testete Microsoft,
 den Explorer im Hintergrund vorzuladen,
 noch bevor du ihn überhaupt öffnest.
 Und im Juni 2026
@@ -350,12 +350,12 @@ im Netzwerk auf die Suche nach etwas macht.
 Es ist ein Unterschied,
 ob man eine Anwendung
 schneller wirken lässt
-oder den Grund behebt,
-warum sie ständig hängen bleibt.
+oder die Ursache dafür beseitigt,
+dass sie ständig hängen bleibt.
 
 <!-- S54 -->
-Und hier wird es
-interessanter als Threads.
+Und hier wird es spannender
+als die Frage nach den Threads.
 Es ist nichts falsch daran,
 dass der Datei-Explorer OneDrive kennt.
 
@@ -367,8 +367,8 @@ von einem modernen Dateimanager.
 
 <!-- S56 -->
 Das Problem beginnt,
-wenn die Antwort von OneDrive
-darüber entscheidet, ob der Explorer
+wenn davon, ob OneDrive antwortet,
+abhängt, ob der Explorer
 dir antworten kann.
 Das ist dann keine Integration mehr.
 Das ist Abhängigkeit.
@@ -384,14 +384,14 @@ oder ein Menü anzuzeigen.
 Frag ruhig die Cloud.
 Aber warte nicht auf sie.
 Zeig, was du schon weißt,
-und füll den Rest auf,
+und ergänz den Rest,
 wenn die Antwort kommt.
 
 <!-- S59 -->
 Wenn das Netzwerk langsam ist,
 kann das Wolkensymbol
 einen Moment später erscheinen.
-Das Fenster nicht.
+Das Fenster sollte das nicht.
 
 <!-- S60 -->
 Das eigentliche Problem war also nicht,
@@ -414,7 +414,7 @@ nicht konsequent durchgesetzt wurde,
 während sich die Software weiterentwickelte.
 
 <!-- S63 -->
-Eine Oberfläche, die sofort reagiert,
+Eine reaktionsschnelle Oberfläche
 sollte nichts sein, was man
 als Leistungsverbesserung ankündigt.
 Sie sollte eine Anforderung sein,
@@ -442,8 +442,8 @@ Mal sehen, wie es sich anfühlt,
 wenn es bei allen angekommen ist.
 
 <!-- S67 -->
-Aber die Lehre ist größer
-als ein einzelner Dateimanager.
+Aber die Lehre geht
+über einen einzelnen Dateimanager hinaus.
 Software bleibt nicht gut,
 nur weil jede Funktion funktioniert.
 Sie bleibt gut, wenn die Regeln

@@ -19,6 +19,8 @@ Registr podle překladů scénáře: tyká všech třináct jazyků (fi *sinä*,
 
 Codex (`codex lokalizace.txt`) zapracován: *two jobs* v popisu a kapitole 01:22 jako „funkce“, ne „práce“ (cs, fr, pt-BR, uk, es, sv; ve scénářích zůstává, tam navazuje S12), tr *alternatif* místo *yedek* (= záložní) a kapitola 04:44, uk a de „alternativní plochy“, it *attorno a LiteStep*, id a vi „jak bude plocha vypadat“, id kapitola 02:12 bez „biasa“, fi *vaihtoehtoiset*.
 
+Druhé kolo (`codex-high/popisy.txt`, 2026-12-21) zapracováno podle `codex-high/popisy.posouzeni.md`: id a vi nově „kterou plochu používáš“ (místo „jak bude vypadat“), it *funzioni*, tr *alternatif* i ve varování, uk *у квитковому автоматі*, de *kauften*, sv zápor ve výčtu.
+
 ## suomi (`fi`)
 
 ```
@@ -118,9 +120,9 @@ Kenapa Windows Hanya Punya Satu Desktop?
 ```
 Bayangkan kamu menyalakan PC Windows dan tidak menemukan taskbar, tombol Mulai, atau satu ikon pun di desktop. Program, driver, dan file kamu masih persis di tempat kamu meninggalkannya. Hanya desktopnya yang berubah, dan sakelar yang mengubahnya hanyalah satu pengaturan. Jadi, kenapa Windows hanya punya satu desktop?
 
-Video ini membahas pengaturan yang menentukan seperti apa desktop kamu, dua tugas explorer.exe, desktop pengganti yang dibeli orang di awal tahun 90-an, LiteStep dan komunitas yang tumbuh di sekitarnya, Blackbox, bbLean, dan Emerge Desktop, Cairo Desktop dan Seelen UI di Windows 11 saat ini, serta fitur resmi Microsoft yang mungkin pernah kamu pakai di mesin tiket tanpa sadar.
+Video ini membahas pengaturan yang menentukan desktop mana yang kamu gunakan, dua tugas explorer.exe, desktop pengganti yang dibeli orang di awal tahun 90-an, LiteStep dan komunitas yang tumbuh di sekitarnya, Blackbox, bbLean, dan Emerge Desktop, Cairo Desktop dan Seelen UI di Windows 11 saat ini, serta fitur resmi Microsoft yang mungkin pernah kamu pakai di mesin tiket tanpa sadar.
 
-Ini bukan tutorial: mengubah nilai Shell tanpa pengganti yang berfungsi bisa membuatmu sama sekali tanpa desktop.
+Ini bukan tutorial: mengubah nilai Shell tanpa pengganti yang berfungsi bisa membuatmu tidak punya desktop sama sekali.
 
 Sumber: Microsoft Learn, Shell Launcher overview; Microsoft, Shell entry (Winlogon) and Custom user interface policy; Microsoft KB Q58341, Windows 3.0 SYSTEM.INI [boot] section; Windows Insider Blog, Build 18317 (2019); Cairo Desktop, ManagedShell source code; Wikipedia: LiteStep, Packard Bell Navigator, List of alternative shells for Windows.
 
@@ -163,7 +165,7 @@ Perché Windows ha un solo desktop?
 ```
 Immagina di accendere un PC Windows e di non trovare la barra delle applicazioni, né il pulsante Start, né una sola icona sul desktop. I tuoi programmi, i driver e i file sono esattamente dove li avevi lasciati. È cambiato solo il desktop, e l'interruttore che lo cambia è una singola impostazione. Allora perché Windows ha un solo desktop?
 
-In questo video: l'impostazione che decide che cos'è il tuo desktop, i due lavori di explorer.exe, i desktop sostitutivi che si compravano nei primi anni '90, LiteStep e la comunità nata attorno a LiteStep, Blackbox, bbLean ed Emerge Desktop, Cairo Desktop e Seelen UI oggi su Windows 11, e una funzione ufficiale di Microsoft che forse hai usato a una biglietteria automatica senza saperlo.
+In questo video: l'impostazione che decide che cos'è il tuo desktop, le due funzioni di explorer.exe, i desktop sostitutivi che si compravano nei primi anni '90, LiteStep e la comunità nata attorno a LiteStep, Blackbox, bbLean ed Emerge Desktop, Cairo Desktop e Seelen UI oggi su Windows 11, e una funzione ufficiale di Microsoft che forse hai usato a una biglietteria automatica senza saperlo.
 
 Non è un tutorial: cambiare il valore Shell senza un sostituto funzionante può lasciarti senza alcun desktop.
 
@@ -178,7 +180,7 @@ CAPITOLI
 00:25 Una sola impostazione
 00:50 Windows 3.0, 1990
 01:11 La vera domanda
-01:22 I due lavori di explorer.exe
+01:22 Le due funzioni di explorer.exe
 02:12 Su Android è un'impostazione
 02:26 Shell, window manager, desktop
 02:57 Norton Desktop e Packard Bell
@@ -208,7 +210,7 @@ Warum hat Windows nur einen Desktop?
 ```
 Stell dir vor, du schaltest einen Windows-PC ein und findest keine Taskleiste, keinen Startknopf und kein einziges Symbol auf dem Desktop. Deine Programme, Treiber und Dateien sind genau da, wo du sie gelassen hast. Nur der Desktop hat sich geändert, und der Schalter, der ihn ändert, ist eine einzige Einstellung. Warum hat Windows also nur einen Desktop?
 
-Im Video geht es um die Einstellung, die entscheidet, was dein Desktop ist, um die zwei Aufgaben des Explorers, um alternative Desktops, die man Anfang der 90er kaufen konnte, um LiteStep und die Community, die darum entstand, um Blackbox, bbLean und Emerge Desktop, um Cairo Desktop und Seelen UI unter Windows 11 heute und um eine offizielle Microsoft-Funktion, die du vielleicht schon an einem Fahrkartenautomaten benutzt hast, ohne es zu wissen.
+Im Video geht es um die Einstellung, die entscheidet, was dein Desktop ist, um die zwei Aufgaben des Explorers, um alternative Desktops, die sich die Leute Anfang der 90er kauften, um LiteStep und die Community, die darum entstand, um Blackbox, bbLean und Emerge Desktop, um Cairo Desktop und Seelen UI unter Windows 11 heute und um eine offizielle Microsoft-Funktion, die du vielleicht schon an einem Fahrkartenautomaten benutzt hast, ohne es zu wissen.
 
 Das ist keine Anleitung: Wer den Wert Shell ohne funktionierenden Ersatz ändert, steht am Ende womöglich ganz ohne Desktop da.
 
@@ -345,7 +347,7 @@ Bir Windows bilgisayarını açtığını düşün: ne görev çubuğu var, ne B
 
 Bu videoda şunlar var: masaüstünün ne olacağına karar veren ayar, explorer.exe'nin iki işi, 90'ların başında insanların satın aldığı alternatif masaüstleri, LiteStep ve etrafında oluşan topluluk, Blackbox, bbLean ve Emerge Desktop, bugün Windows 11'de çalışan Cairo Desktop ve Seelen UI, ve belki de farkında olmadan bir bilet makinesinde kullandığın resmî bir Microsoft özelliği.
 
-Bu bir rehber değil: Shell değerini çalışan bir yedeği olmadan değiştirirsen masaüstün tamamen ortadan kalkabilir.
+Bu bir rehber değil: Shell değerini çalışan bir alternatif olmadan değiştirirsen masaüstün tamamen ortadan kalkabilir.
 
 Kaynaklar: Microsoft Learn, Shell Launcher overview; Microsoft, Shell entry (Winlogon) and Custom user interface policy; Microsoft KB Q58341, Windows 3.0 SYSTEM.INI [boot] section; Windows Insider Blog, Build 18317 (2019); Cairo Desktop, ManagedShell source code; Wikipedia: LiteStep, Packard Bell Navigator, List of alternative shells for Windows.
 
@@ -388,7 +390,7 @@ Lisans: gnu.org/licenses/gpl.html
 ```
 Уяви, що вмикаєш комп'ютер із Windows і не бачиш ні панелі завдань, ні кнопки «Пуск», ні жодного значка на робочому столі. Твої програми, драйвери й файли лежать саме там, де ти їх залишив. Змінився лише робочий стіл, а перемикач, що його змінює, — це одне-єдине налаштування. То чому у Windows лише один робочий стіл?
 
-У відео: налаштування, яке визначає, що таке твій робочий стіл, дві функції explorer.exe, альтернативні робочі столи, які купували на початку 90-х, LiteStep і спільнота, що виросла навколо нього, Blackbox, bbLean та Emerge Desktop, Cairo Desktop і Seelen UI на сучасній Windows 11, а також офіційна функція Microsoft, якою ти, можливо, вже користувався біля квиткового автомата, навіть не знаючи про це.
+У відео: налаштування, яке визначає, що таке твій робочий стіл, дві функції explorer.exe, альтернативні робочі столи, які купували на початку 90-х, LiteStep і спільнота, що виросла навколо нього, Blackbox, bbLean та Emerge Desktop, Cairo Desktop і Seelen UI на сучасній Windows 11, а також офіційна функція Microsoft, якою ти, можливо, вже користувався у квитковому автоматі, навіть не знаючи про це.
 
 Це не інструкція: якщо змінити значення Shell без робочої заміни, можна залишитися зовсім без робочого столу.
 
@@ -433,7 +435,7 @@ Vì sao Windows chỉ có một desktop?
 ```
 Hãy tưởng tượng bạn bật một máy tính Windows và không thấy thanh tác vụ, không có nút Bắt đầu, cũng chẳng có lấy một biểu tượng nào trên màn hình nền. Các chương trình, driver và tệp của bạn vẫn nằm đúng chỗ bạn để. Chỉ có desktop thay đổi, và công tắc thay đổi nó chỉ là một thiết lập duy nhất. Vậy vì sao Windows chỉ có một desktop?
 
-Video này nói về thiết lập quyết định desktop của bạn sẽ như thế nào, hai việc mà explorer.exe làm, những desktop thay thế mà người ta mua vào đầu thập niên 90, LiteStep và cộng đồng hình thành quanh nó, Blackbox, bbLean và Emerge Desktop, Cairo Desktop và Seelen UI trên Windows 11 ngày nay, và một tính năng chính thức của Microsoft mà có thể bạn đã dùng ở máy bán vé mà không biết.
+Video này nói về thiết lập quyết định bạn sử dụng desktop nào, hai việc mà explorer.exe làm, những desktop thay thế mà người ta mua vào đầu thập niên 90, LiteStep và cộng đồng hình thành quanh nó, Blackbox, bbLean và Emerge Desktop, Cairo Desktop và Seelen UI trên Windows 11 ngày nay, và một tính năng chính thức của Microsoft mà có thể bạn đã dùng ở máy bán vé mà không biết.
 
 Đây không phải bài hướng dẫn: đổi giá trị Shell mà không có chương trình thay thế hoạt động được có thể khiến bạn không còn desktop nào cả.
 
@@ -566,7 +568,7 @@ Varför har Windows bara ett skrivbord?
 ```
 
 ```
-Tänk dig att du startar en Windows-dator och inte hittar något aktivitetsfält, ingen Start-knapp och inte en enda ikon på skrivbordet. Dina program, drivrutiner och filer ligger precis där du lämnade dem. Det är bara skrivbordet som har ändrats, och reglaget som ändrar det är en enda inställning. Så varför har Windows bara ett skrivbord?
+Tänk dig att du startar en Windows-dator och inte hittar något aktivitetsfält, någon Start-knapp eller en enda ikon på skrivbordet. Dina program, drivrutiner och filer ligger precis där du lämnade dem. Det är bara skrivbordet som har ändrats, och reglaget som ändrar det är en enda inställning. Så varför har Windows bara ett skrivbord?
 
 I videon går vi igenom inställningen som avgör vad ditt skrivbord är, de två funktioner som explorer.exe har, ersättningsskrivborden som folk köpte i början av 90-talet, LiteStep och gemenskapen som växte fram kring det, Blackbox, bbLean och Emerge Desktop, Cairo Desktop och Seelen UI på dagens Windows 11, och en officiell Microsoft-funktion som du kanske har använt i en biljettautomat utan att veta om det.
 

@@ -37,7 +37,7 @@ Güçlü bir yıldırım
 <!-- S08 -->
 İçinden geçtiği uçak da
 tonlarca yakıt taşıyor,
-büyük kısmı kanatların içinde.
+büyük bir kısmı kanatların içinde.
 
 <!-- S09 -->
 Peki neden hiçbir şey olmuyor?
@@ -53,8 +53,8 @@ bilerek oluşturuyor.
 <!-- S11 -->
 Tepelerinden bir fırtına geçerken
 içine küçük bir roket fırlatıyorlar,
-roket arkasında ince bir bakır tel
-yere kadar uzatıyor.
+roketin arkasından ince bir bakır tel
+yere kadar uzanıyor.
 
 <!-- S12 -->
 Birkaç an içinde
@@ -86,20 +86,20 @@ Sadece teli yok.
 <!-- S16 -->
 Uçağı bulutun doğru kısmına sokarsan,
 iki ucundan aynı anda
-kıvılcımlar büyümeye başlar.
+kıvılcımlar uzamaya başlar.
 Zıt yönlere uzanırlar,
 zıt yüklü bölgelere doğru.
 
 <!-- S17 -->
-Birleştiklerinde
+Yıldırım kanalı tamamlandığında
 uçak hedef değildir.
 Yıldırımın bir parçasıdır,
 ortasında bir yerde.
 
 <!-- S18 -->
 Araştırmacılar,
-uçaklara düşen her on yıldırımdan
-dokuzunun böyle başladığını tahmin ediyor.
+uçaklara düşen yıldırımların yaklaşık
+onda dokuzunun böyle başladığını tahmin ediyor.
 
 <!-- S19 -->
 Bu çoğunlukla bulutun içinde,
@@ -127,28 +127,28 @@ kendi yıldırımlarını tetikledi.
 16 saniye sonra geldi.
 
 <!-- S22b -->
-Uzay aracının göstergeleri çıldırdı.
+Uzay aracının göstergeleri saçma değerler gösterdi.
 Yerdeki kontrolörlerden biri
 az bilinen bir anahtarı hatırladı.
 Mürettebat anahtarı çevirdi,
-göstergeler geri geldi
+göstergeler normale döndü
 ve Apollo 12 Ay'a doğru yoluna devam etti.
 
 <!-- S23 -->
 Uçağa dönelim.
-Yıldırımın iki ucu birleşti.
+Yıldırım kanalı tamamlandı.
 Akım ne yapıyor?
 
 <!-- S24 -->
 Genellikle keskin bir kenardan girer,
 burun ya da bir kanat ucu gibi,
-ve başka bir yerden çıkar,
+ve başka bir kenardan çıkar,
 çoğu zaman kuyruktan.
 
 <!-- S25 -->
 Arada da
 uçağın kendisinden akar,
-gövde kaplaması boyunca
+dış kaplama boyunca
 ve altındaki yapının içinden.
 
 <!-- S25b -->
@@ -158,14 +158,14 @@ bağlı olması gerekir.
 Paneller, kapılar ve hareketli yüzeyler
 metal şeritlerle
 ya da bağlantı elemanlarıyla elektriksel olarak birbirine bağlanır,
-böylece akım aralarından geçebilir.
+böylece akım bir parçadan diğerine geçebilir.
 
 <!-- S25c -->
 Kötü bir bağlantı
-akımı, bir boşluğun üzerinden
-ark atlamaya zorlayabilir.
-İşte orada yakar,
-çukurlar açar ya da kıvılcım çıkarır.
+akımı, aradaki boşluktan
+ark yaparak atlamaya zorlayabilir.
+İşte orada yanık izleri,
+küçük çukurlar ya da kıvılcımlar oluşur.
 
 <!-- S26 -->
 Bir yıldırım
@@ -177,7 +177,7 @@ ama yıldırım kanalı olduğu yerde kalır.
 <!-- S27 -->
 Böylece yıldırımın dokunduğu nokta
 kaplama boyunca geriye doğru sıçrar
-ve arkasında küçük yanık izlerinden bir sıra bırakır,
+ve arkasında sıra sıra küçük yanık izleri bırakır,
 dikiş izleri gibi.
 
 <!-- S28 -->
@@ -187,7 +187,7 @@ tek bir iletken yapı halinde birleştirilmiştir.
 İçerideki insanları bu yapı korur.
 
 <!-- S28b -->
-Elektroniğin daha fazla yardıma ihtiyacı var.
+Elektronik sistemlerin ise ek korumaya ihtiyacı var.
 Yıldırımın elektromanyetik alanları
 yine de kablolara ulaşabilir
 ve içlerinde aşırı gerilimler oluşturabilir,
@@ -195,7 +195,7 @@ bu yüzden kritik sistemler
 bunlara dayanacak şekilde tasarlanır ve test edilir.
 
 <!-- S28c -->
-Yani koruma katman katmandır.
+Yani koruma birkaç katmandan oluşur.
 Kritik sistemler yedeklenir
 ve kopyalar birbirinden ayrı tutulur.
 Kablolar ekranlanır
@@ -234,9 +234,9 @@ en fazla
 yıldırım çarpmış bir uçak,
 normal hizmete dönmeden önce incelenir.
 Teknisyenler küçük çukurlar,
-kavrulmuş boya
-ve arada bir de yıldırımın çıktığı yerde
-küçük bir delik ararlar.
+yanmış boya
+ve yıldırımın çıktığı yerde bazen oluşan
+küçük delikleri ararlar.
 
 <!-- S34 -->
 Pilotlar zaten fırtınaların etrafından dolaşır.
@@ -249,7 +249,7 @@ Ama bir yer var ki
 orada bir kıvılcım özellikle tehlikelidir.
 
 <!-- S36 -->
-Yolcu uçakları yakıtlarının büyük kısmını
+Yolcu uçakları yakıtlarının büyük bir kısmını
 kanatların içindeki tanklarda taşır.
 Ve yakıtın üstünde
 havayla karışmış
@@ -276,7 +276,7 @@ Müfettişler kıvılcımın tam olarak nerede
 oluştuğunu hiçbir zaman bulamadı.
 
 <!-- S41 -->
-Yani cevabın
+Yani çözümün
 aynı anda her yerde olması gerekiyordu.
 
 <!-- S41b -->
@@ -296,7 +296,7 @@ Bu da yakıta giden
 üç farklı yolu kapatmak demek.
 
 <!-- S42 -->
-Birincisi doğrudan duvarın içinden geçer.
+Birincisi doğrudan tank duvarının içinden geçer.
 Yıldırımın tutunduğu yerde
 metal eriyebilir,
 hatta bir delik bile açılabilir.
@@ -329,7 +329,7 @@ ilerlemesini durdurmaya yardım eder.
 
 <!-- S44 -->
 1996'da
-TWA 800 seferi New York açıklarında patladı.
+TWA 800 seferindeki uçak New York açıklarında patladı.
 Bu sefer yıldırım değildi,
 ama düşman aynıydı:
 bir yakıt tankındaki buhar.
@@ -340,8 +340,8 @@ aşama aşama.
 Önce, tankların içindeki
 tutuşma kaynaklarını ortadan kaldıran kurallar.
 Sonra, bir tanktaki buharın
-ne sıklıkla
-yanıcı hale gelebileceğini azaltan kurallar.
+yanıcı hale gelme
+sıklığını azaltan kurallar.
 
 <!-- S46 -->
 Bazı yolcu uçakları bunu azotla yapar.
@@ -357,7 +357,7 @@ alüminyumdan yapılmış uçaklar için geliştirildi.
 
 <!-- S48 -->
 Sonra yeni nesil yolcu uçakları
-yapılarının büyük kısmında
+yapılarının büyük bir kısmında
 kompozit kullanmaya başladı.
 
 <!-- S49 -->
@@ -365,7 +365,7 @@ Bir Boeing 787'nin
 ağırlıkça yaklaşık yarısı
 karbon fiber kompozittir.
 Airbus A350 de benzer.
-Hafiftir, sağlamdır
+Bu malzeme hafiftir, sağlamdır
 ve korozyona uğramaz.
 
 <!-- S50 -->
@@ -377,7 +377,7 @@ iletmez.
 
 <!-- S51 -->
 Korumasız kompozite yıldırım çarparsa
-akımın kolay bir yolu yoktur.
+akımın kolayca geçebileceği bir yol yoktur.
 Malzemeyi aşırı ısıtabilir,
 katmanlarına zarar verebilir
 ve açıkta kalan kenarlarda
@@ -391,10 +391,10 @@ böyle bir ark, tam da bütün tasarımın
 <!-- S52 -->
 Yani alüminyumun
 bedavaya sağladığı metal kafesin
-yeniden içine yerleştirilmesi gerekti.
+tasarıma yeniden eklenmesi gerekti.
 
 <!-- S53 -->
-787'nin kompozit kanatları boyunca
+787'nin kompozit kanatlarının yüzeyinde
 ince bir metal ağ
 akımın yayılmasına yardım eder.
 Diğer kompozit bölgelerde
@@ -421,20 +421,20 @@ Ama riski ortadan kaldıramaz,
 Yani mühendisler sadece
 uçağa yıldırım düşüp düşmeyeceğini sormaz.
 Yıldırımın nereye dokunacağını,
-nereye sürükleneceğini,
+kaplama üzerinde nerelerden sürükleneceğini,
 nereden çıkacağını
 ve asla nereye ulaşmaması gerektiğini sorarlar.
 
 <!-- S58 -->
-Yıldırım, yıllar önce
-belirlenmiş bir yolu izler,
-onu hiç görmeyecek insanlar tarafından.
+Yıldırım, onu hiç görmeyecek
+insanların yıllar önce
+belirlediği bir yolu izler.
 
 <!-- S59 -->
 Koltuğundan gördüğün parlama,
 uçağın şanslı olduğu anlamına gelmez.
-Uçak sadece
-tam olarak yapıldığı işi yapıyordur.
+Uçak, ne için yapıldıysa
+tam da onu yapıyordur.
 
 <!-- S60 -->
 O zaman sana bir sorum var.

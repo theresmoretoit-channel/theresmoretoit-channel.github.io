@@ -52,7 +52,7 @@ för användargränssnittet.
 
 <!-- S09 -->
 Den hanterar musklick,
-tangentbord och fönsterhändelser,
+tangenttryckningar och fönsterhändelser,
 och den håller det du ser
 på skärmen uppdaterat.
 
@@ -69,7 +69,7 @@ en sak i taget.
 
 <!-- S12 -->
 Om den börjar vänta på något långsamt
-kan den inte svara på din mus
+kan den inte reagera på musen
 medan den väntar.
 Fönstret finns kvar,
 men det slutar reagera.
@@ -110,7 +110,7 @@ En långsam disk. En nätverksenhet.
 En fjärrserver. En stor beräkning.
 Sånt arbete hör hemma någon annanstans,
 i en bakgrundstråd
-eller bakom ett asynkront anrop.
+eller i ett asynkront anrop.
 
 <!-- S18 -->
 Oavsett om du började med C++ Builder,
@@ -120,7 +120,7 @@ stötte du på den här regeln tidigt.
 <!-- S19 -->
 Android håller till och med koll på det.
 Om en apps huvudtråd inte svarar
-på inmatning på ungefär fem sekunder
+på inmatning inom ungefär fem sekunder
 erbjuder systemet att stänga appen.
 
 <!-- S20 -->
@@ -131,7 +131,7 @@ känns programmet trasigt.
 
 <!-- S21 -->
 Så varför inte bara flytta
-allt långsamt arbete till en annan tråd
+allt tidskrävande arbete till en annan tråd
 och vara klar med det?
 
 <!-- S22 -->
@@ -159,9 +159,9 @@ Ett menyalternativ där det står ”laddar”.
 <!-- S25 -->
 Att flytta arbete till en annan tråd
 är den enkla delen.
-Det svåra är att designa
-för ögonblicket
-när du ännu inte vet svaret.
+Det svåra är att bestämma
+vad som ska hända
+medan du ännu inte vet svaret.
 
 <!-- S26 -->
 Kom ihåg det,
@@ -180,7 +180,7 @@ som Utforskaren ställde hela tiden.
 Med LeGrows ord:
 ”Åh, är den där OneDrive-filen
 tillgänglig eller inte?
-Jag gör en nätverkskontroll.”
+Jag kollar det via nätverket.”
 
 <!-- S29 -->
 Tänk på vad det betyder.
@@ -189,7 +189,7 @@ Vissa av filerna i den
 kanske bara finns i molnet.
 
 <!-- S30 -->
-Att ta reda på det kan kräva nätverket.
+För att ta reda på det kan nätverket behövas.
 Och om den kontrollen körs på UI-tråden
 väntar hela fönstret på svaret.
 
@@ -213,15 +213,15 @@ Som techsajten Windows Latest
 beskrev det
 växte menyn
 och flyttade sig under markören
-medan alternativen fylldes i,
+allteftersom alternativen laddades in,
 så folk klickade på fel alternativ.
 
 <!-- S34 -->
-Det är den svåra delen från tidigare.
+Det är den svåra delen vi pratade om.
 Menyn dök upp
 innan den visste vad den innehöll,
 och sen ordnade den om sig
-under din hand.
+mitt under markören.
 
 <!-- S35 -->
 Det är inte bara långsamt.
@@ -235,7 +235,7 @@ nätverket eller en diskkontroll
 flyttades över till separata trådar.
 
 <!-- S37 -->
-Microsoft säger att det gjorde sig av med
+Microsoft säger att det tog bort
 ungefär 80 procent
 av det som fick Utforskaren att hänga sig.
 
@@ -257,7 +257,7 @@ hur mycket det faktiskt hjälper.
 Men titta ändå på vad lösningen är.
 Ingen ny renderingsmotor.
 Inget nytt filsystem.
-Bara att flytta långsamt arbete bort från tråden
+Bara att flytta tidskrävande arbete bort från tråden
 som håller fönstret vid liv.
 
 <!-- S41 -->
@@ -300,26 +300,26 @@ och många andra delar av Windows.
 Var och en av dem lades till
 av någon, vid något tillfälle,
 och varje tillägg
-såg nog ofarligt ut för sig.
+såg nog ofarligt ut i sig.
 
 <!-- S47 -->
 Någon tar en genväg.
 Ett beroende blir permanent.
-En komponent som började enkel
+En komponent som från början var enkel
 blir till slut ansvarig
 för tio saker som inte hör ihop.
 
 <!-- S48 -->
 En komponent anropar en annan.
-Den frågar något annat.
+Den frågar i sin tur en tredje.
 Och någonstans längre ner i kedjan
-väntar ett oskyldigt anrop
+väntar ett till synes oskyldigt anrop
 på nätverket.
 
 <!-- S49 -->
 Allt fungerar ju fortfarande
 för det mesta,
-så ingen vill riskera
+så ingen vill ta risken
 att röra det.
 
 <!-- S50 -->
@@ -367,9 +367,9 @@ av en modern filhanterare.
 
 <!-- S56 -->
 Problemet börjar
-när OneDrives svar
-avgör om Utforskaren
-kan svara dig.
+när Utforskaren bara
+kan svara dig
+om OneDrive svarar.
 Då är det inte integration längre.
 Då är det beroende.
 
@@ -410,11 +410,11 @@ att inte blockera UI-tråden.
 <!-- S62 -->
 Problemet var
 att en grundläggande ingenjörsregel
-inte följdes konsekvent
+inte upprätthölls konsekvent
 när programvaran utvecklades.
 
 <!-- S63 -->
-Ett gränssnitt som svarar direkt
+Ett gränssnitt som svarar snabbt
 borde inte vara något man tillkännager
 som en prestandaförbättring.
 Det borde vara ett krav
@@ -437,12 +437,12 @@ de följande tre sekunderna
 <!-- S66 -->
 Microsoft säger
 att man nu har gjort mycket av det i Utforskaren.
-Om det håller är det goda nyheter.
+Om det stämmer är det goda nyheter.
 Vi får se hur det känns
 när det har nått alla.
 
 <!-- S67 -->
-Men lärdomen är större
+Men lärdomen gäller mer
 än en enda filhanterare.
 Programvara förblir inte bra
 bara för att varje funktion fungerar.
@@ -453,7 +453,7 @@ lika mycket som den första.
 <!-- S68 -->
 Så här kommer en fråga till dig.
 Vilket program på din dator
-fryser fortfarande när det inte borde,
+fryser fortfarande fast det inte borde,
 och vad tror du
 att det väntar på?
 Skriv det i kommentarerna.

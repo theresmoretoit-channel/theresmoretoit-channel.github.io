@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (201)
+### Videos (202)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -215,5 +215,6 @@ Videos about questions that sound simple until you look closer.
 - [How Did One Flight Plan Cripple Britain's Airspace?](https://theresmoretoit-channel.github.io/videos/how-did-one-flight-plan-cripple-britains-airspace/)
 - [What Does a Plane Do When Its Computers Disagree?](https://theresmoretoit-channel.github.io/videos/what-does-a-plane-do-when-its-computers-disagree/)
 - [How Could Deadly Radiation Feed Life on Europa?](https://theresmoretoit-channel.github.io/videos/how-could-deadly-radiation-feed-life-on-europa/)
+- [Why Do Computers Have Cookies and Zombies?](https://theresmoretoit-channel.github.io/videos/why-do-computers-have-cookies-and-zombies/)
 - [What Did Stockholm See in the Sky in 1535?](https://theresmoretoit-channel.github.io/videos/what-did-stockholm-see-in-the-sky-in-1535/)
 - [When Will the Next Ice Age Start?](https://theresmoretoit-channel.github.io/videos/when-will-the-next-ice-age-start/)

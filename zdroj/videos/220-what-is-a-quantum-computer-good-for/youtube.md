@@ -88,6 +88,16 @@ Licences: creativecommons.org/licenses/by-sa/3.0
 
 Varianta **T, mimo pokus**, koncept T3 (`QUANTUM` / `SLOWER THAN THIS?`, kvantový počítač a starý telefon), dodal uživatel 2026-12-23. Předchozí náhled a původ v `thumbnail/PUVOD.md`.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | What Is a Quantum Computer Actually Good For? | `render/thumbnail.jpg` |
+| B | What Would You Do With a Quantum Computer? | `render/thumbnail-b.jpg` (`QUANTUM` / `GOOD FOR WHAT?`, dřívější T1) |
+
+Titul B: opora S01 a závěrečná otázka S63; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled, přečti si
+`docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 5. Nastavení

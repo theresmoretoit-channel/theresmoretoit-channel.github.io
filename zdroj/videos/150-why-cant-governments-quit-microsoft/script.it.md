@@ -12,7 +12,7 @@ Per una firma a Washington.
 <!-- S03 -->
 A febbraio gli Stati Uniti
 lo avevano sottoposto a sanzioni.
-E la sua email girava su Microsoft,
+E la sua email era gestita da Microsoft,
 un'azienda americana.
 
 <!-- S04 -->
@@ -20,7 +20,7 @@ Microsoft dice di non aver mai smesso
 di fornire i servizi alla Corte in sé.
 Ma è stata in contatto con la Corte
 per tutto il processo
-che ha portato alla sua disconnessione.
+che ha portato il procuratore a perdere l'accesso.
 
 <!-- S05 -->
 L'esatta catena delle decisioni è controversa.
@@ -30,7 +30,7 @@ ha raggiunto una casella di posta all'Aia.
 
 <!-- S06 -->
 Ora immagina tutto questo su scala nazionale.
-Il tuo fisco, i tuoi ospedali, la tua polizia
+Il fisco, gli ospedali, la polizia del tuo paese
 dipendono tutti da software e servizi
 di una manciata di aziende straniere.
 
@@ -38,7 +38,7 @@ di una manciata di aziende straniere.
 Il tuo paese funzionerebbe ancora
 se quel software raddoppiasse di prezzo da un giorno all'altro?
 O se il suo produttore
-non potesse più vendervelo?
+non fosse più autorizzato a vendertelo?
 
 <!-- S08 -->
 I governi tutto questo lo sanno.
@@ -130,10 +130,10 @@ Flussi di lavoro in SharePoint.
 Macro di Excel che nessuno ricorda di aver scritto.
 
 <!-- S24 -->
-Sostituire tutto questo non vuol dire
+Per sostituire tutto questo non basta
 installare Linux e LibreOffice.
 Migri i documenti, riscrivi le applicazioni,
-rifai gli accessi, formi di nuovo il personale
+ricostruisci i login, formi di nuovo il personale
 e testi tutto.
 
 <!-- S25 -->
@@ -149,7 +149,7 @@ che smette di essere una vera opzione.
 
 <!-- S27 -->
 Ed ecco la parte strana.
-Nessuno deve costringerti a restare.
+Non serve che qualcuno ti costringa a restare.
 Non serve nemmeno
 una clausola nel contratto.
 
@@ -194,7 +194,7 @@ spesso possono superare gli svantaggi.
 Quindi la domanda non è
 come evitare ogni dipendenza.
 È impossibile.
-È se sai quali hai
+È se sai da cosa dipendi
 e se esiste una vera via d'uscita.
 
 <!-- S35 -->
@@ -205,11 +205,11 @@ all'Aia.
 <!-- S36 -->
 Un'azienda di software non è
 al di sopra della legge.
-Risponde al paese a cui appartiene,
-comprese le sue sanzioni e le sue regole sull'export.
+Risponde alle leggi del suo paese,
+comprese sanzioni e regole sull'export.
 
 <!-- S37 -->
-Quasi sempre, non conta nulla.
+Il più delle volte, non conta nulla.
 Finché i rapporti tra due paesi
 non si guastano.
 
@@ -243,15 +243,15 @@ in un data center entro i propri confini.
 Sembra rassicurante.
 
 <!-- S43 -->
-Ma dove si trova un server
-non decide quali leggi si applicano
+Ma il luogo in cui si trova un server
+non determina quali leggi si applicano
 all'azienda che lo gestisce.
 
 <!-- S44 -->
 Il CLOUD Act americano del 2018
-consente alle autorità statunitensi, con procedura legale,
+consente alle autorità statunitensi, per vie legali,
 di imporre ai fornitori americani di consegnare i dati
-in loro possesso, custodia o controllo,
+in loro possesso, custodia o sotto il loro controllo,
 anche quando sono conservati all'estero.
 
 <!-- S45 -->
@@ -273,7 +273,7 @@ No, ha detto, non poteva.
 Ma ha aggiunto che non era mai successo.
 Nessuna richiesta del genere, secondo lui,
 aveva mai riguardato un'azienda europea
-o un ente pubblico.
+o un ente pubblico europeo.
 
 <!-- S48 -->
 Entrambe le risposte possono essere vere insieme.
@@ -325,7 +325,7 @@ Nella sua Cancelleria di Stato
 più di duecento persone
 lavorano ormai su Linux.
 Una ventina di postazioni aspettano ancora,
-legate ad applicazioni specialistiche.
+perché dipendono da applicazioni specialistiche.
 
 <!-- S54 -->
 E la Corte penale internazionale,
@@ -345,7 +345,7 @@ E più di un'azienda può mantenerlo.
 Ma l'open source non è un'infrastruttura gratis.
 Qualcuno deve comunque applicare le patch,
 dare assistenza
-e ripararlo alle tre di notte.
+e risolvere i guasti alle tre di notte.
 
 <!-- S57 -->
 Quindi il vero obiettivo
@@ -362,21 +362,21 @@ ma l'idea è pratica.
 <!-- S59 -->
 Nessun paese può produrre ogni chip
 e scrivere ogni programma da solo.
-Ma può sapere dove
-sono le sue dipendenze critiche,
+Ma può sapere quali sono
+le sue dipendenze critiche,
 mantenere il controllo dei propri dati
 e pretendere standard aperti.
 
 <!-- S60 -->
 L'obiettivo non è diventare
-tecnologicamente isolati.
+tecnologicamente isolato.
 È evitare di diventare
-tecnologicamente impotenti.
+tecnologicamente impotente.
 
 <!-- S61 -->
 Ecco un test semplice.
 Se il tuo principale fornitore di software
-smettesse di servirti domani,
+smettesse domani di fornirti i suoi servizi,
 potresti ancora accedere ai tuoi dati?
 
 <!-- S62 -->
@@ -400,7 +400,7 @@ non durante.
 <!-- S65 -->
 Comprare software da un'azienda
 non è l'errore.
-Spesso le aziende lo fanno molto meglio
+Spesso le aziende lo sviluppano molto meglio
 di quanto potrebbe mai fare uno Stato.
 
 <!-- S66 -->

@@ -107,6 +107,16 @@ creativecommons.org/licenses/by/4.0, creativecommons.org/licenses/by-sa/4.0
 Varianta **T, mimo pokus**, koncept T1 (`WANTED` / `HOW MANY VICTIMS?`), vybral uživatel. Původ a měření
 v `thumbnail/PUVOD.md`, zadání v `notes.md`, „Náhled — koncepty T“.
 
+### A/B test ve Studiu (připraveno 2026-12-24, zakládá uživatel ručně)
+
+| | titul | náhled |
+|---|---|---|
+| **A** (první, zůstane při neprůkazném výsledku) | How Many People Have Mosquitoes Killed? | `render/thumbnail.jpg` |
+| B | Who Says Mosquitoes Killed Half of Everyone? | `render/thumbnail-b.jpg` (`HALF OF US` / `KILLED BY THIS?`) |
+
+Titul B: opora S01–S09; návrh agenta. Stav: **nastaven uživatelem 2026-12-24, před vydáním**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
+
 ---
 
 ## 4. Titulky

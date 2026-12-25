@@ -9,7 +9,7 @@ znowu to się zdarzy.
 Pewnie nawet kilka razy.
 
 <!-- S03 -->
-I tu zaczyna się dziwna część.
+I tu robi się dziwnie.
 Większość tych piorunów
 wcale nie zmierzała w stronę samolotu.
 
@@ -36,7 +36,7 @@ Silny piorun może nieść
 
 <!-- S08 -->
 A samolot, przez który przechodzi,
-wiezie tony paliwa,
+niesie tony paliwa,
 w dużej części w skrzydłach.
 
 <!-- S09 -->
@@ -85,13 +85,13 @@ Tylko że nie ma drutu.
 
 <!-- S16 -->
 Wleć nim we właściwą część chmury,
-a iskry zaczną wyrastać
+a iskry zaczną wybiegać
 z obu końców naraz.
-Wyciągają się w przeciwne strony,
+Biegną w przeciwne strony,
 ku obszarom o przeciwnym ładunku.
 
 <!-- S17 -->
-Kiedy się połączą,
+Kiedy nawiążą połączenie,
 samolot nie jest celem.
 Jest kawałkiem pioruna,
 gdzieś pośrodku.
@@ -116,7 +116,7 @@ w najbliższej okolicy.
 Najsłynniejszy dowód na to
 to wcale nie samolot.
 W listopadzie 1969 roku
-Apollo 12 wystartował w szare, deszczowe chmury,
+Apollo 12 wystartował i wleciał w szare, deszczowe chmury,
 choć w okolicy nie było piorunów.
 
 <!-- S22 -->
@@ -127,16 +127,16 @@ Drugi nastąpił
 16 sekund później.
 
 <!-- S22b -->
-Odczyty statku zwariowały.
+Przyrządy statku pokazywały bzdury.
 Jeden z kontrolerów na ziemi
 przypomniał sobie o mało znanym przełączniku.
 Załoga go przestawiła,
-odczyty wróciły
+odczyty wróciły do normy
 i Apollo 12 poleciał dalej na Księżyc.
 
 <!-- S23 -->
 Wróćmy do samolotu.
-Piorun się połączył.
+Obie gałęzie pioruna się połączyły.
 Co robi prąd?
 
 <!-- S24 -->
@@ -163,9 +163,9 @@ albo łącznikami,
 <!-- S25c -->
 Słabe połączenie
 może sprawić, że prąd
-przeskoczy szczelinę łukiem.
-I właśnie tam pali,
-robi wżery albo iskrzy.
+przeskoczy szczelinę łukiem elektrycznym.
+I właśnie tam powstają nadpalenia,
+wżery albo iskry.
 
 <!-- S26 -->
 Wyładowanie może trwać
@@ -177,7 +177,7 @@ ale kanał zostaje tam, gdzie był.
 <!-- S27 -->
 Punkt, w którym piorun dotyka samolotu,
 przeskakuje więc po poszyciu do tyłu
-i zostawia rząd małych śladów oparzeń,
+i zostawia rząd drobnych nadpaleń,
 jak ściegi.
 
 <!-- S28 -->
@@ -188,7 +188,7 @@ To ona osłania ludzi w środku.
 
 <!-- S28b -->
 Elektronika potrzebuje więcej pomocy.
-Pola elektromagnetyczne uderzenia
+Pola elektromagnetyczne powstające przy uderzeniu
 i tak mogą dotrzeć do okablowania
 i indukować w nim przepięcia,
 dlatego krytyczne systemy projektuje się
@@ -219,12 +219,12 @@ gumy.
 Inżynierowie nie zostawiają tego przypadkowi.
 Dzielą samolot na strefy.
 Gdzie piorun najpewniej uderzy najpierw.
-Gdzie zostanie przeciągnięty po poszyciu.
+Którędy będzie przeciągany po poszyciu.
 I którędy tylko przejdzie.
 
 <!-- S32 -->
-Każda strefa jest zbudowana
-na prąd, jakiego może się spodziewać.
+Każdą strefę projektuje się z myślą
+o prądzie, jakiego można w niej oczekiwać.
 Najostrzejszy test standardowy
 wykorzystuje prąd o natężeniu do
 200 000 amperów.
@@ -235,13 +235,13 @@ trafiony samolot przechodzi przegląd,
 zanim wróci do normalnej eksploatacji.
 Mechanicy szukają wżerów,
 przypalonej farby
-i czasem małej dziury
-w miejscu, którędy piorun wyszedł.
+i ewentualnej małej dziury
+w miejscu, gdzie piorun wyszedł.
 
 <!-- S34 -->
 Piloci i tak omijają burze.
-Nie głównie z powodu piorunów,
-tylko z powodu gwałtownych turbulencji
+Nie tyle z powodu piorunów,
+co z powodu gwałtownych turbulencji
 i gradu.
 
 <!-- S35 -->
@@ -276,7 +276,7 @@ Badacze nigdy nie ustalili,
 gdzie dokładnie powstała iskra.
 
 <!-- S41 -->
-Odpowiedź musiała więc być
+Rozwiązanie musiało więc działać
 wszędzie naraz.
 
 <!-- S41b -->
@@ -297,7 +297,7 @@ trzech różnych dróg do paliwa.
 
 <!-- S42 -->
 Pierwsza prowadzi prosto przez ściankę.
-Tam, gdzie piorun się zaczepi,
+Tam, gdzie piorun uderzy,
 może stopić metal,
 a nawet wypalić dziurę.
 Dlatego w miejscach narażonych
@@ -328,8 +328,8 @@ pomagają zatrzymać ogień,
 zanim dotrze do zbiorników.
 
 <!-- S44 -->
-W 1996 roku
-lot TWA 800 eksplodował u wybrzeży Nowego Jorku.
+W 1996 roku samolot lotu TWA 800
+eksplodował u wybrzeży Nowego Jorku.
 Tym razem nie piorun,
 ale ten sam wróg:
 opary w zbiorniku paliwa.
@@ -339,12 +339,12 @@ Katastrofa doprowadziła do nowych przepisów,
 wprowadzanych etapami.
 Najpierw przepisów, które miały usunąć
 źródła zapłonu wewnątrz zbiorników.
-Później przepisów, które miały ograniczyć,
-jak często opary w zbiorniku
-w ogóle mogą stać się palne.
+Później przepisów, które miały sprawić,
+żeby opary w zbiorniku
+rzadziej mogły stać się palne.
 
 <!-- S46 -->
-Niektóre samoloty pasażerskie robią to azotem.
+Niektóre samoloty pasażerskie wykorzystują do tego azot.
 Wypełniają przestrzeń nad paliwem
 powietrzem wzbogaconym w azot,
 ubogim w tlen.
@@ -394,7 +394,7 @@ którą aluminium dawało za darmo,
 trzeba było więc wbudować z powrotem.
 
 <!-- S53 -->
-W kompozytowych skrzydłach 787
+Na całej powierzchni kompozytowych skrzydeł 787
 cienka metalowa siatka
 pomaga rozprowadzić prąd.
 Inne części z kompozytu
@@ -421,19 +421,19 @@ wywołuje piorun.
 Inżynierowie nie pytają więc tylko,
 czy samolot zostanie trafiony.
 Pytają, gdzie piorun go dotknie,
-dokąd zostanie przeciągnięty,
+którędy będzie przeciągany,
 którędy wyjdzie
 i dokąd nigdy nie może dotrzeć.
 
 <!-- S58 -->
 Idzie drogą,
 o której już przed laty
-zdecydowali ludzie, którzy nigdy jej nie zobaczą.
+zdecydowali ludzie, którzy nigdy go nie zobaczą.
 
 <!-- S59 -->
 Błysk, który widzisz ze swojego fotela,
 nie oznacza, że samolot miał szczęście.
-To samolot robi
+To znak, że samolot robi
 dokładnie to, do czego go zbudowano.
 
 <!-- S60 -->
