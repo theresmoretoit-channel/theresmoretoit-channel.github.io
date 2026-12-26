@@ -1,0 +1,170 @@
+{
+  "title": "What's at the Edge of the Universe?",
+  "slug": "219-whats-at-the-edge-of-the-universe",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly illustration, deep indigo and warm amber palette, vast quiet cosmic space, no text",
+    "negative": "text, letters, words, numbers, watermark, logo, human faces, blurry, low quality, deformed"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 219,
+    "music_sections": [
+      [
+        "S01",
+        "S04"
+      ],
+      [
+        "S23",
+        "S26"
+      ],
+      [
+        "S33",
+        "S34b"
+      ],
+      [
+        "S46",
+        "S47"
+      ],
+      [
+        "S53",
+        "S60"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "karta_autora": {
+    "s": 7.0,
+    "veta": [
+      "The Earth’s",
+      "surface has",
+      "no edge."
+    ],
+    "dovetek": [
+      "And it isn’t infinite.",
+      "Could space be like that?"
+    ],
+    "titulky": {
+      "cs": [
+        "Povrch Země nemá okraj.",
+        "A přesto není nekonečný.\nNemohl by na tom být vesmír stejně?"
+      ],
+      "sv": [
+        "Jordens yta har ingen kant.",
+        "Och ändå är den inte oändlig.\nKan rymden vara likadan?"
+      ],
+      "es": [
+        "La superficie de la Tierra\nno tiene borde.",
+        "Y tampoco es infinita.\n¿Podría ser así el espacio?"
+      ],
+      "pt-BR": [
+        "A superfície da Terra não tem borda.",
+        "E também não é infinita.\nSerá que o espaço é assim?"
+      ],
+      "de": [
+        "Die Erdoberfläche hat keinen Rand.",
+        "Und trotzdem ist sie nicht unendlich.\nKönnte es mit dem Raum genauso sein?"
+      ],
+      "fr": [
+        "La surface de la Terre n'a pas de bord.",
+        "Et pourtant, elle n'est pas infinie.\nEt si l'espace était comme ça ?"
+      ],
+      "it": [
+        "La superficie della Terra\nnon ha un bordo.",
+        "Eppure non è infinita.\nE se lo spazio fosse così?"
+      ],
+      "pl": [
+        "Powierzchnia Ziemi nie ma krawędzi.",
+        "A jednak nie jest nieskończona.\nCzy z przestrzenią może być tak samo?"
+      ],
+      "id": [
+        "Permukaan Bumi tidak punya tepi.",
+        "Tapi luasnya tetap terhingga.\nMungkinkah ruang juga seperti itu?"
+      ],
+      "tr": [
+        "Dünya'nın yüzeyinin kenarı yok.",
+        "Ama sonsuz da değil.\nUzay da böyle olabilir mi?"
+      ],
+      "uk": [
+        "Поверхня Землі не має краю.",
+        "І все ж вона не нескінченна.\nМоже, і простір такий самий?"
+      ],
+      "vi": [
+        "Bề mặt Trái Đất không có rìa.",
+        "Nhưng nó cũng không vô hạn.\nLiệu không gian có như vậy không?"
+      ],
+      "fi": [
+        "Maapallon pinnalla ei ole reunaa.",
+        "Silti se ei ole ääretön.\nVoisiko avaruus olla samanlainen?"
+      ]
+    }
+  },
+  "pronounce": {
+    "1979": "nineteen seventy-nine"
+  }
+}

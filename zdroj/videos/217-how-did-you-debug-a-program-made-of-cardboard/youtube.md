@@ -1,6 +1,6 @@
 # YouTube — 217 „How Did You Debug a Program Made of Cardboard?“
 
-Stav: **předělané a nahrané 2026-12-26** (`gfBOZeq0Lu4`, soukromé, termín určí uživatel) (karta autora, 26 překreslených scén, výřez S49). `script.md` 0.5, 578,7 s (9:39) včetně sedmisekundové karty.
+Stav: **předělané a nahrané 2026-12-26** (`gfBOZeq0Lu4`), vychází 2027-01-04 19:30 (karta autora, 26 překreslených scén, výřez S49). `script.md` 0.5, 578,7 s (9:39) včetně sedmisekundové karty.
 Dřívější nahrání bez karty je smazané.
 
 | | |
@@ -94,7 +94,7 @@ Varianta **T, mimo pokus**. `render/thumbnail.jpg` (T1), původ v `thumbnail/PUV
 | **A** (první, zůstane při neprůkazném výsledku) | How Did You Debug a Program Made of Cardboard? | `render/thumbnail.jpg` |
 | B | What Happened When You Dropped Your Program? | `render/thumbnail-b.jpg` (`YOUR CODE` / `WHAT NOW?`, T2) |
 
-Titul B: opora S47–S58; návrh agenta. Stav: **smazáním videa 2026-12-25 zanikl, po novém nahrání založit znovu**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
+Titul B: opora S47–S58; návrh agenta. Stav: **založený znovu 2026-12-26 po novém nahrání**; dokud běží, na titul ani náhled přes API nesahat. Než se přes API sáhne na titul, popis, lokalizace nebo náhled,
 přečti si `docs/thumbnail-styl.md`, „A/B test ve Studiu: jak ho založit“.
 
 ---
