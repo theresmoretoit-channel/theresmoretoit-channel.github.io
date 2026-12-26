@@ -1,6 +1,6 @@
 # YouTube — 222 „What Do Fireworks Actually Do to Animals?“
 
-Stav: **nahráno 2026-12-25** jako soukromé, https://youtu.be/tPByYIQdsnA; metadata, náhled A, 13 lokalizací, 15 titulkových stop a playlist hotové. Zbývá ručně ve Studiu: americká stopa, závěrečná obrazovka, termín, nakonec A/B/C test.
+Stav: **nahráno 2026-12-25** jako soukromé, https://youtu.be/tPByYIQdsnA; metadata, náhled A, 13 lokalizací, 15 titulkových stop a playlist hotové. Uživatel 2026-12-25 naklikal zbytek ve Studiu a naplánoval (termín ověřený z API). **Běží A/B/C test: přes API nesahat na titul, popis, lokalizace ani náhled.**
 
 **Vychází 2026-12-31 v 18:00** (potvrdil uživatel 2026-12-25). `script.md` 0.6, s kartou autora 630,7 s (10:31).
 
