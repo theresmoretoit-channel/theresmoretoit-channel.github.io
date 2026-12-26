@@ -1,0 +1,179 @@
+{
+  "title": "What Is a Quantum Computer Actually Good For?",
+  "slug": "220-what-is-a-quantum-computer-good-for",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly illustration, muted deep blue and violet palette, no text (video zatím nemá žádnou SDXL scénu)",
+    "negative": "text, letters, words, numbers, watermark, logo, human faces, blurry, low quality, deformed"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 220,
+    "music_sections": [
+      [
+        "S01",
+        "S05"
+      ],
+      [
+        "S16",
+        "S18b"
+      ],
+      [
+        "S28",
+        "S33"
+      ],
+      [
+        "S44",
+        "S48"
+      ],
+      [
+        "S60",
+        "S63"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "1981": "nineteen eighty-one",
+    "1994": "nineteen ninety-four",
+    "1996": "nineteen ninety-six",
+    "2017": "twenty seventeen",
+    "2021": "twenty twenty-one",
+    "2025": "twenty twenty-five",
+    "2026": "twenty twenty-six",
+    "320": "three hundred and twenty",
+    "880": "eight hundred and eighty",
+    "256": "two hundred and fifty-six"
+  },
+  "karta_autora": {
+    "s": 7.0,
+    "veta": [
+      "Can you play games",
+      "on a quantum",
+      "computer?"
+    ],
+    "dovetek": [
+      "That’s what I wanted to know.",
+      "Then I heard about the code-breaking."
+    ],
+    "titulky": {
+      "cs": [
+        "Dá se na kvantovém počítači pařit?",
+        "To mě zajímalo.\nPak jsem slyšel o tom louskání šifer."
+      ],
+      "sv": [
+        "Går det att spela spel\npå en kvantdator?",
+        "Det var det jag ville veta. Sedan\nhörde jag det där om att knäcka koder."
+      ],
+      "es": [
+        "¿Se puede jugar a videojuegos\nen un ordenador cuántico?",
+        "Eso quería saber.\nLuego oí lo de romper cifrados."
+      ],
+      "pt-BR": [
+        "Dá para jogar\nnum computador quântico?",
+        "Era isso que eu queria saber. Depois\nouvi falar da quebra de criptografia."
+      ],
+      "de": [
+        "Kann man auf einem\nQuantencomputer zocken?",
+        "Das wollte ich wissen. Dann hörte ich\nvon der Sache mit dem Codeknacken."
+      ],
+      "fr": [
+        "Peut-on jouer à des jeux vidéo\nsur un ordinateur quantique ?",
+        "C'est ce que je voulais savoir. Puis j'ai\nentendu parler du cassage du chiffrement."
+      ],
+      "it": [
+        "Si può giocare ai videogiochi\nsu un computer quantistico?",
+        "Era ciò che volevo sapere. Poi ho sentito\nche potrebbe violare i codici cifrati."
+      ],
+      "pl": [
+        "Czy na komputerze kwantowym\nda się grać?",
+        "Tego chciałem się dowiedzieć.\nPotem usłyszałem o łamaniu szyfrów."
+      ],
+      "id": [
+        "Bisakah main game\ndi komputer kuantum?",
+        "Itu yang ingin kuketahui. Lalu aku\nmendengar soal pembobolan enkripsi."
+      ],
+      "tr": [
+        "Kuantum bilgisayarında\noyun oynanır mı?",
+        "Merak ettiğim buydu.\nSonra şifrelemeyi kırma işini duydum."
+      ],
+      "uk": [
+        "Чи можна грати в ігри\nна квантовому комп'ютері?",
+        "Саме це мене цікавило.\nА потім я почув про злам шифрів."
+      ],
+      "vi": [
+        "Có chơi game được\ntrên máy tính lượng tử không?",
+        "Đó là điều tôi muốn biết.\nRồi tôi nghe nói đến chuyện phá mã."
+      ],
+      "fi": [
+        "Voiko kvanttitietokoneella pelata?",
+        "Sen halusin tietää.\nSitten kuulin salausten murtamisesta."
+      ]
+    }
+  }
+}
