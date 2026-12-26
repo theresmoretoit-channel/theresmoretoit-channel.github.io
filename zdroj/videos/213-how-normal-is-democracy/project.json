@@ -1,0 +1,182 @@
+{
+  "title": "How Many People Actually Live in a Democracy?",
+  "slug": "213-how-normal-is-democracy",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly editorial illustration, empty city squares and quiet streets under a flat grey overcast sky, plain paper, ballot boxes and stadium terraces, muted slate, ink blue and parchment palette, a single warm amber accent, calm observational mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, brand, human faces, close-up face, flags, national emblems, real politicians, weapons, gore, oversaturated, neon, blurry, low quality, deformed, extra limbs, sunrise, sunset, dawn, dusk, lens flare"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 213,
+    "music_sections": [
+      [
+        "S01",
+        "S05"
+      ],
+      [
+        "S17",
+        "S20b"
+      ],
+      [
+        "S34",
+        "S35"
+      ],
+      [
+        "S38",
+        "S38"
+      ],
+      [
+        "S43",
+        "S43"
+      ],
+      [
+        "S47",
+        "S50"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "1900": "nineteen hundred",
+    "1958": "nineteen fifty-eight",
+    "2001": "two thousand and one",
+    "2010": "twenty ten",
+    "2017": "twenty seventeen",
+    "2018": "twenty eighteen",
+    "2022": "twenty twenty-two",
+    "2025": "twenty twenty-five",
+    "2026": "twenty twenty-six"
+  },
+  "karta_autora": {
+    "s": 8.0,
+    "veta": [
+      "I always took",
+      "democracy",
+      "for granted."
+    ],
+    "dovetek": [
+      "Then I was shocked to hear",
+      "how few people are that lucky."
+    ],
+    "titulky": {
+      "cs": [
+        "Demokracii jsem vždycky bral\njako samozřejmost.",
+        "Pak mě šokovalo, jak málo lidí\nmá takové štěstí."
+      ],
+      "sv": [
+        "Jag hade alltid tagit\ndemokratin för given.",
+        "Sedan blev jag chockad över att höra\nhur få människor som har den turen."
+      ],
+      "es": [
+        "Siempre di la democracia\npor sentada.",
+        "Luego me impactó saber\nqué poca gente tiene esa suerte."
+      ],
+      "pt-BR": [
+        "Sempre achei que a democracia\nera algo garantido.",
+        "Depois fiquei chocado ao saber\nque tão pouca gente tem essa sorte."
+      ],
+      "de": [
+        "Demokratie war für mich immer\nselbstverständlich.",
+        "Dann hörte ich, wie wenige Menschen\ndieses Glück haben. Das war ein Schock."
+      ],
+      "fr": [
+        "J'ai toujours considéré la démocratie\ncomme acquise.",
+        "Puis j'ai été choqué d'apprendre\nque si peu de gens ont cette chance."
+      ],
+      "it": [
+        "Ho sempre dato la democrazia\nper scontata.",
+        "Poi sono rimasto scioccato nel sentire\nche così poca gente ha questa fortuna."
+      ],
+      "pl": [
+        "Demokrację zawsze uważałem\nza oczywistość.",
+        "Potem zaszokowało mnie,\njak niewielu ludzi ma takie szczęście."
+      ],
+      "id": [
+        "Saya selalu menganggap demokrasi\nsebagai hal yang sudah semestinya.",
+        "Lalu saya terkejut mendengar betapa\nsedikitnya orang yang seberuntung itu."
+      ],
+      "tr": [
+        "Demokrasiyi hep doğal bir şey\nolarak gördüm.",
+        "Sonra bu şansa sahip insanların\nne kadar az olduğunu duyunca şoke oldum."
+      ],
+      "uk": [
+        "Я завжди сприймав демократію\nяк щось само собою зрозуміле.",
+        "А потім мене шокувало,\nяк мало людей мають таке щастя."
+      ],
+      "vi": [
+        "Tôi luôn coi dân chủ\nlà điều hiển nhiên.",
+        "Rồi tôi sốc khi nghe rằng\nrất ít người có được may mắn đó."
+      ],
+      "fi": [
+        "Olin aina pitänyt demokratiaa\nitsestäänselvyytenä.",
+        "Sitten järkytyin kuullessani,\nkuinka harvalla on sellainen onni."
+      ]
+    }
+  }
+}
