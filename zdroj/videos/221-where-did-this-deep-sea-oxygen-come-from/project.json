@@ -1,0 +1,116 @@
+{
+  "title": "Where Did This Deep-Sea Oxygen Come From?",
+  "slug": "221-where-did-this-deep-sea-oxygen-come-from",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "karta_autora": {
+    "s": 9.0, "od": [3.4, 4.6],
+    "y": 70,
+    "sirka": 1620,
+    "veta": [
+      "An unexpected rise in oxygen,",
+      "at the bottom of the sea?"
+    ],
+    "dovetek": [
+      "I came across it in an article.",
+      "So I decided to look deeper."
+    ],
+    "titulky": {
+      "cs": ["Nečekaný nárůst kyslíku\nna dně moře?", "Narazil jsem na něj v článku.\nTak jsem se rozhodl jít víc do hloubky."],
+      "sv": ["En oväntad ökning av syre\npå havets botten?", "Jag stötte på det i en artikel.\nSå jag bestämde mig för att gå djupare."],
+      "es": ["¿Un aumento inesperado de oxígeno\nen el fondo del mar?", "Me lo encontré en un artículo.\nAsí que decidí ir más a fondo."],
+      "pt-BR": ["Um aumento inesperado de oxigênio\nno fundo do mar?", "Encontrei isso em um artigo.\nEntão decidi ir mais fundo."],
+      "de": ["Ein unerwarteter Anstieg von Sauerstoff\nam Meeresgrund?", "Ich bin in einem Artikel darauf gestoßen.\nAlso ging ich der Sache auf den Grund."],
+      "fr": ["Une hausse inattendue de l’oxygène,\nau fond de la mer ?", "Je suis tombé dessus dans un article.\nAlors j’ai décidé de creuser."],
+      "it": ["Un aumento inatteso di ossigeno,\nin fondo al mare?", "Ne ho letto per caso in un articolo.\nCosì ho deciso di andare più a fondo."],
+      "pl": ["Nieoczekiwany wzrost ilości tlenu\nna dnie morza?", "Natknąłem się na to w artykule.\nPostanowiłem więc zejść głębiej."],
+      "id": ["Kenaikan oksigen yang tak terduga,\ndi dasar laut?", "Saya menemukannya di sebuah artikel.\nJadi saya memutuskan menggali lebih dalam."],
+      "tr": ["Denizin dibinde\nbeklenmedik bir oksijen artışı mı?", "Buna bir makalede rastladım.\nBen de daha derine inmeye karar verdim."],
+      "uk": ["Несподіване зростання рівня кисню\nна дні моря?", "Я натрапив на це в статті.\nТож вирішив копнути глибше."],
+      "vi": ["Oxy tăng bất ngờ\ndưới đáy biển?", "Tôi tình cờ đọc được trong một bài báo.\nVậy là tôi quyết định tìm hiểu sâu hơn."],
+      "fi": ["Odottamaton hapen lisääntyminen\nmeren pohjassa?", "Törmäsin siihen eräässä artikkelissa.\nPäätin siis sukeltaa syvemmälle."]
+    }
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly illustration, muted deep-sea blue and slate palette, no text",
+    "negative": "text, letters, words, numbers, watermark, logo, human faces, blurry, low quality, deformed"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 221,
+    "music_sections": [["S01", "S06"], ["S22", "S28"], ["S43", "S45"], ["S54", "S56b"], ["S57", "S59"]]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "2013": "twenty thirteen",
+    "2015": "twenty fifteen",
+    "2018": "twenty eighteen",
+    "2021": "twenty twenty-one",
+    "2024": "twenty twenty-four",
+    "2026": "twenty twenty-six"
+  }
+}
