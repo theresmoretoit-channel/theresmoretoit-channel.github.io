@@ -1,0 +1,187 @@
+{
+  "title": "Why Do Some People Need Two Panels?",
+  "slug": "196-why-do-some-people-need-two-panels",
+  "languages": [
+    "en",
+    "cs",
+    "sv",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "id",
+    "tr",
+    "uk",
+    "vi",
+    "fi"
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "voice": {
+    "engine": "kokoro",
+    "name": "bf_emma",
+    "speed": 0.88,
+    "lang": "en-gb"
+  },
+  "timing": {
+    "scene_pause": 0.8,
+    "lead_in": 0.15,
+    "tail": 1.2,
+    "sentence_pause": 0.45,
+    "min_sentence_words": 1
+  },
+  "video": {
+    "transition": "dissolve",
+    "transition_dur": 0.6,
+    "source_resolution": [
+      2560,
+      1440
+    ],
+    "supersample": 3,
+    "supersample_draft": 2,
+    "crf": 18,
+    "preset": "slow"
+  },
+  "sdxl": {
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "steps": 30,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "hires_denoise": 0.45,
+    "style": "painterly editorial illustration, home computing history, beige personal computers, glowing CRT monitors, mechanical keyboards, floppy disks, cluttered desks in dim rooms, deep navy-black background, cobalt blue and cyan tones, warm amber as the only accent, calm nostalgic mood, restrained detail, subtle film grain, cinematic wide composition, no text",
+    "negative": "text, letters, words, numbers, caption, label, watermark, signature, logo, brand, readable screen, user interface, faces, close-up face, oversaturated, neon, blurry, low quality, deformed, sunrise, sunset, dawn, dusk, lens flare"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "music": "audio/music.wav",
+    "music_gain_db": -36,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 6,
+      "attack": 20,
+      "release": 900
+    },
+    "music_root": 146.83,
+    "music_seed": 196,
+    "music_sections": [
+      [
+        "S01",
+        "S11"
+      ],
+      [
+        "S23",
+        "S25"
+      ],
+      [
+        "S43",
+        "S46"
+      ],
+      [
+        "S76",
+        "S85"
+      ]
+    ]
+  },
+  "subtitles": {
+    "max_chars": 42,
+    "burn_in": false,
+    "lead_in": 0.15,
+    "frazovani": true
+  },
+  "pronounce": {
+    "mid-1980s": "mid nineteen-eighties",
+    "1984": "nineteen eighty-four",
+    "1986": "nineteen eighty-six",
+    "1991": "nineteen ninety-one",
+    "1993": "nineteen ninety-three",
+    "1994": "nineteen ninety-four",
+    "1996": "nineteen ninety-six",
+    "1997": "nineteen ninety-seven",
+    "2011": "twenty eleven",
+    "2012": "twenty twelve",
+    "2014": "twenty fourteen",
+    "2026": "twenty twenty-six",
+    "Regensburg": "Raygunsbook"
+  },
+  "archive_grade": {
+    "saturation": 95,
+    "tint_amount": 0,
+    "vignette": false
+  },
+  "karta_autora": {
+    "s": 8.0,
+    "od": [
+      3.0,
+      4.6
+    ],
+    "veta": [
+      "I fought in plenty",
+      "of flame wars about",
+      "file managers."
+    ],
+    "dovetek": [
+      "I never understood the one-window side.",
+      "This time, I tried to."
+    ],
+    "titulky": {
+      "cs": [
+        "Mám za sebou spoustu flamewarů\no správcích souborů.",
+        "Zastánce jednoho okna jsem nikdy nechápal.\nTentokrát jsem se o to pokusil."
+      ],
+      "sv": [
+        "Jag har varit med i massor av\nnätbråk om filhanterare.",
+        "Jag har aldrig förstått enfönsterfolket.\nDen här gången försökte jag."
+      ],
+      "es": [
+        "He participado en un montón de\nflame wars sobre gestores de archivos.",
+        "Nunca entendí a los de una sola ventana.\nEsta vez lo he intentado."
+      ],
+      "pt-BR": [
+        "Já entrei em muita flame war\nsobre gerenciadores de arquivos.",
+        "Nunca entendi o lado de uma janela só.\nDesta vez, eu tentei."
+      ],
+      "de": [
+        "Ich habe viele Flamewars\nüber Dateimanager mitgemacht.",
+        "Die Ein-Fenster-Fraktion verstand ich nie.\nDiesmal habe ich es versucht."
+      ],
+      "fr": [
+        "J'ai participé à plein de flame wars\nsur les gestionnaires de fichiers.",
+        "Je n'ai jamais compris ceux qui n'ont\nqu'une fenêtre. Cette fois, j'ai essayé."
+      ],
+      "it": [
+        "Ho partecipato a un sacco di flame war\nsui file manager.",
+        "Non ho mai capito chi usa\nuna sola finestra. Stavolta ci ho provato."
+      ],
+      "pl": [
+        "Mam za sobą mnóstwo flame warów\no menedżery plików.",
+        "Nigdy nie rozumiałem zwolenników\njednego okna. Tym razem spróbowałem."
+      ],
+      "id": [
+        "Aku sudah sering ikut perang komentar\nsoal pengelola file.",
+        "Aku tak pernah paham kubu satu jendela.\nKali ini aku mencoba memahaminya."
+      ],
+      "tr": [
+        "Dosya yöneticileri yüzünden\nbir sürü internet kavgasına girdim.",
+        "Tek pencerecileri hiç anlamadım.\nBu kez anlamaya çalıştım."
+      ],
+      "uk": [
+        "Я брав участь у безлічі флеймів\nпро файлові менеджери.",
+        "Я ніколи не розумів прихильників\nодного вікна. Цього разу спробував."
+      ],
+      "vi": [
+        "Tôi từng tham gia vô số cuộc cãi vã\ntrên mạng về trình quản lý tệp.",
+        "Tôi chưa bao giờ hiểu phe một cửa sổ.\nLần này, tôi đã cố hiểu họ."
+      ],
+      "fi": [
+        "Olen ottanut osaa lukuisiin nettiriitoihin\ntiedostonhallintaohjelmista.",
+        "En ole koskaan ymmärtänyt yhden ikkunan\nväkeä. Tällä kertaa yritin."
+      ]
+    }
+  }
+}
