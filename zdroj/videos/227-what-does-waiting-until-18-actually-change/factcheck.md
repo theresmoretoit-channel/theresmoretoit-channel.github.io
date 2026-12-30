@@ -1,0 +1,11 @@
+<https://pubmed.ncbi.nlm.nih.gov/31348498/>
+<https://www.msdmanuals.com/en-au/professional/pediatrics/growth-and-development/physical-growth-and-sexual-maturation-of-adolescents>
+<https://pubmed.ncbi.nlm.nih.gov/32152785/>
+<https://abstracts.eurospe.org/hrp/0097/hrp0097p2-105>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC12347267/>
+<https://www.legislation.gov.uk/uksi/2024/1319/made>
+<https://www.hra.nhs.uk/about-us/news-updates/an-update-on-the-pathways-trial/>
+<https://www.kcl.ac.uk/research/pathways-trial>
+<https://pubmed.ncbi.nlm.nih.gov/33529227/>
+<https://pubmed.ncbi.nlm.nih.gov/36763938/>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC9387709/>
