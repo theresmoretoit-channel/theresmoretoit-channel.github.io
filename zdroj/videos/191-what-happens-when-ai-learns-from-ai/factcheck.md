@@ -1,0 +1,9 @@
+<https://www.nature.com/articles/s41586-024-07566-y>
+<https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07566-y/MediaObjects/41586_2024_7566_MOESM1_ESM.pdf>
+<https://arxiv.org/abs/2305.17493>
+<https://arxiv.org/abs/2307.01850>
+<https://en.wikipedia.org/wiki/Somerset_towers>
+<https://graphite.io/five-percent/more-articles-are-now-created-by-ai-than-humans>
+<https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do>
+<http://web.archive.org/web/20220428122145/https://www.europol.europa.eu/cms/sites/default/files/documents/Europol_Innovation_Lab_Facing_Reality_Law_Enforcement_And_The_Challenge_Of_Deepfakes.pdf>
+<https://www.europol.europa.eu/cms/sites/default/files/documents/Europol_Innovation_Lab_Facing_Reality_Law_Enforcement_And_The_Challenge_Of_Deepfakes.pdf>

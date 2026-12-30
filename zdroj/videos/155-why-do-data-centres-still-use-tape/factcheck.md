@@ -1,0 +1,12 @@
+<https://www.blocksandfiles.com/tape/2025/07/29/why-lto-10-fell-short-on-speed-and-backward-compatibility/1588360>
+<https://heise.de/-10420420>
+<https://www.provideocoalition.com/tape-vs-drives-your-lto-questions-answered/>
+<https://iasa-web.org/node/556>
+<https://tapebackup.org/lto-tape-price-trend/lto10-price>
+<https://magstor.com/collections/lto-10>
+<https://www.maxmybuild.com/storage/hard-drives/seagate-exos-x24/24tb>
+<https://hddhunt.com/blog/hdd-price-per-tb-august-2026/>
+<https://tapebackup.org/why-tape/lto-tape-drive>
+<https://www.shi.com/product/44196370/Quantum-LTO-9-HH-Tape-drive>
+<https://www.ontrack.com/en-gb/services/tape/migration>
+<https://magstor.com/pages/data-migration>

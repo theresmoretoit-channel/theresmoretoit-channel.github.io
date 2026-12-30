@@ -1,0 +1,9 @@
+<https://www.nature.com/articles/s41598-020-78687-3>
+<https://pubmed.ncbi.nlm.nih.gov/25945558/>
+<https://link.springer.com/article/10.1186/2046-7648-2-19>
+<https://www.skybrary.aero/index.php/G-induced_Impairment_and_the_Risk_Of_G-LOC>
+<https://en.wikipedia.org/wiki/Acceleration_onset_cueing>
+<https://pilotinstitute.com/somatogravic-illusion/>
+<https://arxiv.org/abs/2209.13781>
+<https://www.sci.news/physics/graviton-detector-14489.html>
+<https://www.stevens.edu/news/building-the-worlds-first-graviton-detector>

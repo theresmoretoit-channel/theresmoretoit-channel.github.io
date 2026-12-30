@@ -1,0 +1,3 @@
+<https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-s-healers-have-had-enough-and-are-going-on-strike-after-streamer-tears-through-dawntrail-s-first-dungeon-preview-without-needing-them-at-all/>
+<https://www.gamesradar.com/games/final-fantasy/as-final-fantasy-14-raiders-tear-through-the-mmos-hardest-duty-with-no-healers-and-then-no-tanks-the-community-can-only-see-this-going-one-way-now-its-time-to-clear-without-dps/>
+<https://www.gamesradar.com/games/final-fantasy/after-13-years-final-fantasy-14-is-finally-letting-healers-be-healers-by-removing-cast-times-for-attack-spells-and-changing-gcd-heals-we-want-healing-to-be-a-healers-main-priority/>

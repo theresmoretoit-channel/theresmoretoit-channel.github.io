@@ -1,0 +1,9 @@
+<https://academic.oup.com/jcem/article/102/11/3869/4157558>
+<https://www.auanews.net/issues/articles/2023/february-2023/world-professional-association-for-transgender-health-standards-of-care-8-update-for-urology>
+<https://www.med.umich.edu/1libr/ComprehensiveGenderServicesProgram/MasculinzingHormones.pdf>
+<https://www.nhs.uk/conditions/gender-dysphoria/treatment/>
+<https://tau.amegroups.org/article/view/26549/html>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC9827403>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC6908408>
+<https://doaj.org/article/1813f78971fb467e86a563a2088d83cc>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC8099405>

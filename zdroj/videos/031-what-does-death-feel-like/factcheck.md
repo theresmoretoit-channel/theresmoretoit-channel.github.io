@@ -1,0 +1,11 @@
+<https://en.wikipedia.org/wiki/Eigengrau>
+<https://journals.sagepub.com/doi/abs/10.1089/brain.2012.0107>
+<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10728865/>
+<https://academic.oup.com/bja/article/113/4/549/2920161>
+<https://academic.oup.com/bja/article/110/4/501/359122>
+<https://pubmed.ncbi.nlm.nih.gov/25236896/>
+<https://www.bjaed.org/article/S2058-5349>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC3848716/>
+<https://www.faculty.umb.edu/adam_beresford/courses/phil_381_08/1_lucretius_death.pdf>
+<https://www.poetryintranslation.com/PITBR/Latin/LucretiusDeRerumNaturaBkIII.php>
+<https://oyc.yale.edu/philosophy/phil-176/lecture-18>

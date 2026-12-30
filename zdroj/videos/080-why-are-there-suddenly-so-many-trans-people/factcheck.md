@@ -1,0 +1,17 @@
+<https://williamsinstitute.law.ucla.edu/wp-content/uploads/Trans-Pop-Update-Aug-2025.pdf>
+<https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria>
+<https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd>
+<https://www.nhs.uk/conditions/gender-dysphoria/>
+<https://encyclopedia.ushmm.org/content/en/article/magnus-hirschfeld-2>
+<https://encyclopedia.ushmm.org/content/en/article/book-burning>
+<https://weimar.bundesarchiv.de/WEIMAR/DE/Content/Virtuelle-Ausstellungen/Aufbruch-in-die-Moderne/institut-fuer-sexualwissenschaft.html>
+<https://www.magnus-hirschfeld.de/gedenken/historisches/institut/>
+<https://provenienz.gbv.de/Institut_f%C3%BCr_Sexualwissenschaft_>
+<https://www.verbrannte-buecher.de/geschichte/buecherverbrennungen-1933/die-pluenderung-des-berliner-instituts-fuer-sexualwissenschaft>
+<https://www.lilielbe.org/narrative/publicationHistory.html>
+<https://www.lilielbe.org/>
+<https://mh-stiftung.de/en/projects/lsbtiq-biographies/lili-elbe/>
+<https://humanrights.ca/story/what-two-spirit-part-one-origins>
+<https://translaw.clpr.org.in/case-law/nalsa-third-gender-identity/>
+<https://tgeu.org/hungarian-government-outlaws-lgr/>
+<https://en.wikipedia.org/wiki/Institut_f%C3%BCr_Sexualwissenschaft>

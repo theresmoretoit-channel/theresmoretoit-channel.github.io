@@ -1,0 +1,13 @@
+<https://www.nature.com/articles/s41561-024-01480-8>
+<https://doi.org/10.31223/X5WB0X>
+<https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1721853/full>
+<https://eartharxiv.org/repository/object/7817/download/14777/>
+<https://f1000research.com/articles/15-729>
+<https://www.republik.ch/2026/05/23/das-raetsel-um-den-dunklen-sauerstoff-aus-der-tiefsee>
+<https://heise.de/-9953528>
+<https://metals.co/tmc-statement-on-claims-of-dark-oxygen-production/>
+<https://www.maritimemagazines.com/marine-technology/202602/dori-just-keep-swimming/>
+<https://www.sciencealert.com/a-deep-sea-expedition-will-soon-confirm-if-dark-oxygen-exists>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC4965819/>
+<https://www.science.org/content/article/claim-seafloor-dark-oxygen-faces-doubts>
+<https://www.ldf.uni-hamburg.de/sonne/wochenberichte.html>

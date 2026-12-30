@@ -1,0 +1,12 @@
+<https://en.wikipedia.org/wiki/Fuel_dumping>
+<https://en.wikipedia.org/wiki/Boeing_747-400>
+<https://www.flugzeuginfo.net/acdata_php/acdata_7474_en.php>
+<https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-400_Rev_F.pdf>
+<https://apps.dtic.mil/sti/tr/pdf/ADA109307.pdf>
+<https://apps.dtic.mil/sti/tr/pdf/ADA089010.pdf>
+<https://skybrary.aero/articles/fuel-dumping-guidance-flight-crews>
+<https://simpleflying.com/true-boeing-737-cant-dump-fuel/>
+<https://www.transglobaltraining.com/boeing-777-fuel-jettison/>
+<https://aerospaceglobalnews.com/news/fuel-dump>
+<https://www.flightdeckfriend.com/ask-a-pilot/how-much-fuel-does-a-jumbo-jet-burn/>
+<https://www.airbus.com/sites/g/files/jlcbta136/files/2021-11/Airbus-Aircraft-AC-A380.pdf>

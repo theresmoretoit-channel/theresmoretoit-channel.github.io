@@ -1,0 +1,15 @@
+<https://www.euronews.com/my-europe/2026/09/16/canada-to-become-first-associate-member-of-the-eu>
+<https://www.cbc.ca/news/politics/eu-canada-associate-member-9.7345827>
+<https://www.theglobeandmail.com/world/article-eu-chief-canada-first-associate-member-carney-von-der-leyen/>
+<https://en.wikipedia.org/wiki/Security_Action_for_Europe>
+<https://en.wikipedia.org/wiki/Canada%E2%80%93European_Union_relations>
+<https://en.wikipedia.org/wiki/Horizon_Europe>
+<https://en.wikisource.org/wiki/Consolidated_version_of_the_Treaty_on_European_Union/Title_VI:_Final_Provisions>
+<https://en.wikipedia.org/wiki/Carbon_Border_Adjustment_Mechanism>
+<https://en.wikipedia.org/wiki/Norway%E2%80%93European_Union_relations>
+<https://en.wikipedia.org/wiki/European_Economic_Area>
+<https://civitas.org.uk/2013/08/12/fax-democracy-norway-has-more-clout-than-you-know/>
+<https://blogs.lse.ac.uk/brexit/2017/11/20/youll-hate-it-why-the-norway-option-amounts-to-self-inflicted-subservience-to-the-eu/>
+<https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline>
+<https://en.wikipedia.org/wiki/Economy_of_Canada>
+<https://en.wikipedia.org/wiki/European_Coal_and_Steel_Community>

@@ -1,0 +1,15 @@
+<https://arxiv.org/abs/2503.14499>
+<https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/>
+<https://metr.org/blog/2026-1-29-time-horizon-1-1/>
+<https://metr.org/time-horizons/>
+<https://x.com/METR_Evals/status/2052896623852929510>
+<https://the-decoder.com/metr-says-it-can-barely-measure-claude-mythos-palo-alto-networks-warns-of-autonomous-ai-attackers/>
+<https://llmlearner.com/rankings/metr-time-horizons-v1-1>
+<https://www.anthropic.com/engineering/building-effective-agents>
+<https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/>
+<https://www.eweek.com/news/replit-ai-coding-assistant-failure/>
+<https://incidentdatabase.ai/reports/5593/>
+<https://www.theregister.com/2025/07/22/replit_saastr_response/>
+<https://brave.com/blog/comet-prompt-injection/>
+<https://techcrunch.com/2025/12/22/openai-says-ai-browsers-may-always-be-vulnerable-to-prompt-injection-attacks/>
+<https://fortune.com/2025/12/23/openai-ai-browser-prompt-injections-cybersecurity-hackers/>

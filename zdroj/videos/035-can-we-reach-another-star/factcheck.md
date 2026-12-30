@@ -1,0 +1,11 @@
+<https://science.nasa.gov/mission/voyager/frequently-asked-questions/>
+<https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/>
+<https://www.jpl.nasa.gov/news/nasa-turns-off-two-voyager-science-instruments-to-extend-mission/>
+<https://arxiv.org/pdf/2307.12160>
+<https://arxiv.org/abs/1608.05284>
+<https://breakthroughinitiatives.org/concept/3>
+<https://asd.gsfc.nasa.gov/blueshift/index.php/2015/07/22/how-many-stars-in-the-milky-way/>
+<https://science.nasa.gov/exoplanets/other-stars-other-worlds/our-nearest-celestial-neighbor-an-exotic-3-star-system/>
+<https://assets.publishing.service.gov.uk/media/688a28656478525675739051/DUKES_2025_Chapter_5.pdf>
+<https://www.neso.energy/news/britains-energy-explained-2025-review>
+<https://www.britannica.com/topic/Step-Pyramid-of-Djoser>

@@ -1,0 +1,9 @@
+<https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html>
+<https://rochester.edu/news/email.php?refno=4022>
+<https://www.dnr.state.mn.us/state-parks/tours/lake-vermilion-soudan.html>
+<https://en.wikipedia.org/wiki/Project_ELF>
+<https://en.wikipedia.org/wiki/Communication_with_submarines>
+<https://news.uchicago.edu/article/2017/08/03/worlds-smallest-neutrino-detector-observes-elusive-interactions-particles>
+<https://cerncourier.com/a/full-coherence-at-fifty/>
+<https://www.forbes.com/sites/brucedorminey/2012/04/30/neutrinos-to-give-high-frequency-traders-the-millisecond-edge/>
+<https://fisherp.mit.edu/wp-content/uploads/2021/03/icecubed.pdf>

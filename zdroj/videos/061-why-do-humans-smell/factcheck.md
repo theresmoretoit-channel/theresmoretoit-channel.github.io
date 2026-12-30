@@ -1,0 +1,13 @@
+<https://elifesciences.org/articles/34995>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC11742315/>
+<https://www.nature.com/articles/s41598-020-68860-z>
+<https://pubmed.ncbi.nlm.nih.gov/19710689/>
+<https://esajournals.onlinelibrary.wiley.com/doi/10.1890/0012-9658>
+<https://impact.ed.ac.uk/research/future-health-and-care/discovering-the-smell-of-parkinsons/>
+<https://www.sciencehistory.org/stories/distillations-pod/the-smell-of-shame/>
+<https://www.cosmeticsandskin.com/companies/odorono.php>
+<https://www.etymonline.com/word/b.o>
+<https://tokyoesque.com/smell-harassment-japanese-personal-care-industry/>
+<https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0274143>
+<https://link.springer.com/article/10.1007/s10071-017-1139-x>
+<https://royalsocietypublishing.org/doi/10.1098/rspb.2014.2994>

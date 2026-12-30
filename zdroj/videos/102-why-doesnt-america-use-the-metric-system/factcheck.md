@@ -1,0 +1,13 @@
+<https://en.wikipedia.org/wiki/Metrication>
+<https://www.nist.gov/pml/us-surveyfoot>
+<https://www.nist.gov/blogs/taking-measure/pirates-caribbean-metric-edition>
+<https://www.snopes.com/fact-check/metric-system-pirates/>
+<https://www.bipm.org/en/countries/us>
+<https://www.presidency.ucsb.edu/documents/statement-signing-the-metric-conversion-act-1975>
+<https://www.everycrsreport.com/reports/95-875.html>
+<https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf>
+<https://www.rte.ie/news/2005/0120/metric.html>
+<https://ntrs.nasa.gov/api/citations/19930014020/downloads/19930014020.pdf>
+<https://www.jalopnik.com/2260737/us-highway-19-uses-metric-system-arizona/>
+<https://www.amusingplanet.com/2026/01/interstate-19-americas-only-metric.html>
+<https://www.kgun9.com/news/community-inspired-journalism/sahuarita-and-green-valley-news/community-pushback-grows-over-proposal-to-replace-metric-signs-on-i-19>

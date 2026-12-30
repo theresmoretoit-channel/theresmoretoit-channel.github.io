@@ -1,0 +1,10 @@
+<https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77/dcf77-time-code.html>
+<https://www.meteotime.com/en/>
+<https://en.wikipedia.org/wiki/DCF77>
+<https://www.ptb.de/cms/en/presseaktuelles/journals-magazines/ptb-news/ptb-news-ausgaben/archivederptb-news/news03-2/ptb-time-service-prolonged.html>
+<https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027>
+<https://lilting.ch/en/articles/leap-second-abolition-adopted-cgpm>
+<https://www.bipm.org/en/cgpm-2022/resolution-4>
+<https://www.arrl.org/news/nist-fy-2019-budget-would-eliminate-wwv-and-wwvh>
+<https://swling.com/blog/2018/08/nist-official-response-to-closure-questions>
+<https://www.npr.org/2018/08/25/641835302/what-closing-a-government-radio-station-would-mean-for-your-clocks>

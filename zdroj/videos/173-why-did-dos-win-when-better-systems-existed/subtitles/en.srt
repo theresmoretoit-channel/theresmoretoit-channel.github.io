@@ -1,0 +1,806 @@
+1
+00:00:00,000 --> 00:00:05,800
+In 1982, if you bought an IBM PC,
+you could choose your operating system.
+
+2
+00:00:06,368 --> 00:00:08,188
+One option cost forty dollars.
+
+3
+00:00:08,268 --> 00:00:11,071
+Another cost two hundred and forty.
+
+4
+00:00:11,371 --> 00:00:13,291
+The cheap one was brand new.
+
+5
+00:00:14,191 --> 00:00:18,071
+Most of it had been written by one
+engineer at a small company in Seattle.
+
+6
+00:00:18,786 --> 00:00:20,766
+The expensive one came from the company
+
+7
+00:00:20,996 --> 00:00:25,006
+whose system was already the standard
+on business microcomputers.
+
+8
+00:00:25,709 --> 00:00:28,109
+Almost everyone chose the cheap one.
+
+9
+00:00:28,906 --> 00:00:30,586
+It was called PC DOS.
+
+10
+00:00:30,666 --> 00:00:34,866
+And under its other name, MS-DOS,
+it ran most of the world's
+
+11
+00:00:35,096 --> 00:00:38,046
+IBM-compatible PCs for over a decade.
+
+12
+00:00:38,689 --> 00:00:40,989
+It could run one program at a time.
+
+13
+00:00:41,569 --> 00:00:44,969
+It did nothing to stop programs
+from overwriting each other.
+
+14
+00:00:45,729 --> 00:00:49,349
+And however much memory you added,
+most programs still had to fit
+
+15
+00:00:49,579 --> 00:00:52,649
+inside the first six hundred
+and forty kilobytes.
+
+16
+00:00:53,104 --> 00:00:54,944
+And it wasn't the only choice.
+
+17
+00:00:55,364 --> 00:00:57,084
+There were systems for the same PC
+
+18
+00:00:57,314 --> 00:01:00,944
+that could run several programs at once,
+for several users.
+
+19
+00:01:01,850 --> 00:01:05,130
+So why did DOS win,
+when better systems existed?
+
+20
+00:01:05,957 --> 00:01:07,877
+Price is part of the answer.
+
+21
+00:01:08,317 --> 00:01:10,017
+But it can't be all of it.
+
+22
+00:01:10,177 --> 00:01:14,437
+Because years later, a rival DOS appeared
+that was better, ran the same programs...
+
+23
+00:01:14,697 --> 00:01:15,977
+and still lost.
+
+24
+00:01:18,417 --> 00:01:21,617
+Let's start with the company
+behind the expensive option.
+
+25
+00:01:22,311 --> 00:01:25,651
+In the 1970s,
+a programmer called Gary Kildall
+
+26
+00:01:25,881 --> 00:01:28,731
+wrote an operating system called CP/M.
+
+27
+00:01:29,276 --> 00:01:33,376
+His company, Digital Research,
+licensed it to computer makers,
+
+28
+00:01:33,756 --> 00:01:37,576
+and by 1980 it ran on machines
+from dozens of manufacturers.
+
+29
+00:01:38,631 --> 00:01:40,171
+A program written for CP/M
+
+30
+00:01:40,401 --> 00:01:43,631
+could run on almost all of them,
+with little or no change.
+
+31
+00:01:44,531 --> 00:01:46,091
+That was the whole point.
+
+32
+00:01:46,771 --> 00:01:52,831
+When Intel's sixteen-bit chips arrived,
+Digital Research made CP/M-86 for them.
+
+33
+00:01:53,591 --> 00:01:56,351
+That was the two-hundred-and-forty-dollar
+option.
+
+34
+00:01:56,981 --> 00:01:59,361
+But Digital Research didn't stop there.
+
+35
+00:01:59,921 --> 00:02:05,201
+By early 1983, it was selling
+Concurrent CP/M for the IBM PC.
+
+36
+00:02:05,821 --> 00:02:10,341
+It could run several programs at once,
+and switch between them with a keystroke.
+
+37
+00:02:10,969 --> 00:02:15,569
+Soon it could run DOS programs too,
+and it became known as Concurrent DOS.
+
+38
+00:02:16,499 --> 00:02:18,309
+Some versions served several users
+
+39
+00:02:18,539 --> 00:02:21,869
+from one computer,
+each at their own cheap terminal.
+
+40
+00:02:22,745 --> 00:02:26,665
+And the most advanced system
+on the list came from Microsoft itself.
+
+41
+00:02:27,385 --> 00:02:32,585
+Microsoft had licensed Unix from AT&T,
+and sold its own version, called Xenix.
+
+42
+00:02:33,731 --> 00:02:37,031
+Xenix could run many programs
+for many users at once.
+
+43
+00:02:37,871 --> 00:02:42,551
+And on the newer PC AT, it could keep
+them from crashing into each other.
+
+44
+00:02:43,067 --> 00:02:45,727
+It ran on IBM-compatible PCs.
+
+45
+00:02:46,427 --> 00:02:50,747
+And for a while in the 1980s,
+it was one of the most widely installed
+
+46
+00:02:50,977 --> 00:02:53,007
+versions of Unix in the world.
+
+47
+00:02:53,597 --> 00:02:58,317
+So Microsoft sold both the simple system
+and the sophisticated one.
+
+48
+00:02:58,598 --> 00:03:00,958
+And it was the simple one that took over.
+
+49
+00:03:03,328 --> 00:03:05,208
+DOS was simple for a reason.
+
+50
+00:03:05,908 --> 00:03:10,268
+The original IBM PC
+had an Intel 8088 processor.
+
+51
+00:03:11,042 --> 00:03:13,782
+The chip had no way
+to keep programs apart.
+
+52
+00:03:14,482 --> 00:03:17,162
+Any program could write
+to any part of memory.
+
+53
+00:03:17,639 --> 00:03:21,239
+And the cheapest model came
+with just sixteen kilobytes of memory.
+
+54
+00:03:21,999 --> 00:03:25,359
+A system built for many users
+needed many times that.
+
+55
+00:03:25,971 --> 00:03:27,751
+So DOS did very little.
+
+56
+00:03:28,391 --> 00:03:32,091
+It loaded a program, handed
+it the machine, and got out of the way.
+
+57
+00:03:32,725 --> 00:03:36,265
+Many programs went around DOS
+and talked straight to the hardware.
+
+58
+00:03:37,045 --> 00:03:38,785
+The screen, the keyboard, the disks.
+
+59
+00:03:39,457 --> 00:03:43,037
+That made them fast.
+And it's going to matter later.
+
+60
+00:03:45,517 --> 00:03:47,257
+So where did DOS come from?
+
+61
+00:03:47,877 --> 00:03:52,217
+In 1980, IBM needed an operating system
+for its new PC.
+
+62
+00:03:53,103 --> 00:03:56,763
+For the operating system,
+it went to Digital Research first.
+
+63
+00:03:57,603 --> 00:04:02,263
+The talks didn't produce a deal, and
+exactly why is still argued about today.
+
+64
+00:04:02,750 --> 00:04:04,830
+So IBM went to Microsoft,
+
+65
+00:04:05,070 --> 00:04:08,490
+which didn't have an operating system
+for the PC either.
+
+66
+00:04:08,690 --> 00:04:10,870
+But a small Seattle company did.
+
+67
+00:04:11,630 --> 00:04:15,090
+At Seattle Computer Products,
+an engineer called Tim Paterson
+
+68
+00:04:15,320 --> 00:04:17,670
+had written one for Intel's new chip.
+
+69
+00:04:18,260 --> 00:04:20,030
+He called it QDOS.
+
+70
+00:04:20,280 --> 00:04:22,520
+The Quick and Dirty Operating System.
+
+71
+00:04:23,065 --> 00:04:25,045
+And it was meant to feel familiar.
+
+72
+00:04:25,625 --> 00:04:29,105
+Programs talked to it
+the same way they talked to CP/M,
+
+73
+00:04:29,345 --> 00:04:32,105
+so CP/M programs were easy to convert.
+
+74
+00:04:33,248 --> 00:04:38,740
+Microsoft licensed it in December 1980
+for twenty-five thousand dollars.
+
+75
+00:04:39,040 --> 00:04:42,260
+In July 1981, just weeks before IBM
+
+76
+00:04:42,490 --> 00:04:45,280
+unveiled the PC, it bought the whole thing
+
+77
+00:04:45,510 --> 00:04:46,710
+for another fifty thousand.
+
+78
+00:04:47,840 --> 00:04:52,540
+Gary Kildall saw his own design in it,
+and threatened IBM with a lawsuit.
+
+79
+00:04:53,440 --> 00:04:57,620
+IBM's answer was to offer CP/M-86 as well.
+
+80
+00:04:58,165 --> 00:04:59,885
+At six times the price.
+
+81
+00:05:00,795 --> 00:05:03,575
+Who was to blame for that price
+is argued about too.
+
+82
+00:05:03,655 --> 00:05:06,655
+But to a customer,
+the choice looked simple.
+
+83
+00:05:08,365 --> 00:05:11,265
+And there was one more detail
+in Microsoft's deal.
+
+84
+00:05:12,065 --> 00:05:15,305
+It was free to sell the same system
+to other computer makers.
+
+85
+00:05:16,079 --> 00:05:22,099
+In 1983, Compaq started selling a PC
+that ran the same software as IBM's.
+
+86
+00:05:22,459 --> 00:05:24,459
+Dozens of companies followed.
+
+87
+00:05:25,137 --> 00:05:30,137
+Each of them needed an operating system
+that behaved exactly like IBM's.
+
+88
+00:05:30,757 --> 00:05:32,777
+And Microsoft would sell them one.
+
+89
+00:05:33,721 --> 00:05:37,701
+And this is where those programs that
+talked straight to the hardware come back.
+
+90
+00:05:38,297 --> 00:05:41,817
+In 1983, Lotus 1-2-3 arrived.
+
+91
+00:05:42,637 --> 00:05:46,657
+A spreadsheet so fast
+that businesses bought PCs just to run it.
+
+92
+00:05:47,227 --> 00:05:51,027
+It was fast partly because,
+for the screen, it bypassed DOS
+
+93
+00:05:51,257 --> 00:05:54,647
+and wrote straight into
+the IBM PC's video memory.
+
+94
+00:05:55,080 --> 00:05:57,020
+So the PC version only worked properly
+
+95
+00:05:57,250 --> 00:06:01,140
+on machines that behaved
+exactly like an IBM PC.
+
+96
+00:06:01,917 --> 00:06:04,437
+Reviewers and clone makers
+leaned on two programs
+
+97
+00:06:04,667 --> 00:06:09,877
+as the toughest test: Lotus 1-2-3
+and Microsoft Flight Simulator.
+
+98
+00:06:10,424 --> 00:06:13,324
+If those two ran,
+most other things would too.
+
+99
+00:06:14,355 --> 00:06:16,135
+And now the loop closes.
+
+100
+00:06:16,775 --> 00:06:20,175
+Developers wrote for DOS,
+because that's where the customers were.
+
+101
+00:06:20,810 --> 00:06:24,970
+Customers bought DOS machines,
+because that's where the programs were.
+
+102
+00:06:25,335 --> 00:06:28,935
+And every new clone
+put another copy of DOS on another desk.
+
+103
+00:06:30,013 --> 00:06:34,093
+Against that, it didn't matter much
+that Concurrent DOS could juggle programs,
+
+104
+00:06:34,373 --> 00:06:36,853
+or that Xenix could serve a whole office.
+
+105
+00:06:37,511 --> 00:06:39,851
+A better system
+was still a different system.
+
+106
+00:06:39,931 --> 00:06:44,811
+And a different system couldn't promise
+to run everything people had paid for.
+
+107
+00:06:44,891 --> 00:06:49,071
+Especially the fast programs
+that talked straight to the hardware.
+
+108
+00:06:49,835 --> 00:06:52,255
+Even Microsoft couldn't change that.
+
+109
+00:06:52,735 --> 00:06:57,835
+By 1987, it had agreed to fold Xenix
+into AT&T's own Unix,
+
+110
+00:06:57,995 --> 00:07:00,335
+and left the selling to a partner company.
+
+111
+00:07:02,605 --> 00:07:05,505
+So that's our answer.
+The network effect. Right?
+
+112
+00:07:06,400 --> 00:07:07,600
+Not quite.
+
+113
+00:07:09,161 --> 00:07:13,381
+Because in 1988,
+Digital Research tried something else.
+
+114
+00:07:13,693 --> 00:07:16,773
+Instead of a different system,
+it built the same one.
+
+115
+00:07:17,433 --> 00:07:20,553
+A DOS of its own,
+written to run MS-DOS programs.
+
+116
+00:07:21,385 --> 00:07:22,994
+DR-DOS.
+
+117
+00:07:23,295 --> 00:07:25,755
+Now the network effect was on its side.
+
+118
+00:07:26,435 --> 00:07:31,029
+Almost any DOS program people already
+owned would run on DR-DOS too.
+
+119
+00:07:31,529 --> 00:07:36,249
+And in 1990, DR-DOS 5 did something
+MS-DOS couldn't.
+
+120
+00:07:36,745 --> 00:07:39,745
+Remember those six hundred
+and forty kilobytes?
+
+121
+00:07:39,925 --> 00:07:42,785
+DOS and its drivers lived inside them,
+
+122
+00:07:42,865 --> 00:07:46,245
+and every kilobyte they took
+was one a program couldn't use.
+
+123
+00:07:46,933 --> 00:07:51,513
+On newer PCs, DR-DOS could move
+much of itself out of that space.
+
+124
+00:07:51,953 --> 00:07:54,333
+Programs suddenly had room again.
+
+125
+00:07:54,903 --> 00:07:56,483
+Reviewers liked it.
+
+126
+00:07:56,663 --> 00:07:58,903
+Some computer makers shipped it.
+
+127
+00:07:59,617 --> 00:08:02,097
+But DR-DOS ran into three walls.
+
+128
+00:08:03,049 --> 00:08:07,849
+First, as DR-DOS 5 was arriving,
+Microsoft started telling PC makers
+
+129
+00:08:08,079 --> 00:08:12,889
+that MS-DOS 5 was coming,
+with the same kind of memory features.
+
+130
+00:08:13,469 --> 00:08:16,569
+It didn't ship until June 1991.
+
+131
+00:08:17,398 --> 00:08:19,448
+Second, the licences.
+
+132
+00:08:19,898 --> 00:08:23,018
+Since 1988, many PC makers
+had paid Microsoft
+
+133
+00:08:23,248 --> 00:08:27,918
+for every computer they shipped,
+whether it came with MS-DOS or not.
+
+134
+00:08:28,525 --> 00:08:30,225
+Why would they agree to that?
+
+135
+00:08:30,745 --> 00:08:35,385
+Most felt they had to offer MS-DOS anyway,
+and profit margins were thin.
+
+136
+00:08:36,225 --> 00:08:38,045
+Several executives later testified
+
+137
+00:08:38,275 --> 00:08:41,825
+that it was the only licence
+that made financial sense.
+
+138
+00:08:42,513 --> 00:08:47,053
+For those makers, putting DR-DOS
+on a machine meant paying for DOS twice.
+
+139
+00:08:47,915 --> 00:08:49,375
+And third, Windows.
+
+140
+00:08:50,272 --> 00:08:56,432
+In late 1991, test versions of Windows 3.1
+contained a hidden check.
+
+141
+00:08:57,067 --> 00:08:59,947
+Run them on DR-DOS,
+and they showed a cryptic message.
+
+142
+00:09:00,177 --> 00:09:04,107
+"Non-fatal error detected. Error 2726."
+
+143
+00:09:06,127 --> 00:09:08,787
+The message wasn't reporting a real fault.
+
+144
+00:09:09,447 --> 00:09:12,307
+The code was checking
+whether Windows was running on MS-DOS.
+
+145
+00:09:13,563 --> 00:09:15,403
+In the final release,
+the code was still there,
+
+146
+00:09:15,633 --> 00:09:18,483
+and still ran,
+but the warning was switched off.
+
+147
+00:09:20,853 --> 00:09:24,873
+Years later, internal Microsoft emails
+came out in court.
+
+148
+00:09:25,536 --> 00:09:27,896
+One Microsoft vice president,
+Brad Silverberg,
+
+149
+00:09:28,126 --> 00:09:30,636
+wrote that users should
+"feel uncomfortable",
+
+150
+00:09:31,136 --> 00:09:34,636
+and when something went wrong,
+"suspect that the problem is DR-DOS".
+
+151
+00:09:35,915 --> 00:09:38,715
+By then,
+Novell had bought Digital Research.
+
+152
+00:09:38,895 --> 00:09:44,255
+And in 1996, the company that took
+over DR-DOS sued Microsoft.
+
+153
+00:09:45,058 --> 00:09:46,918
+The case was settled in 2000.
+
+154
+00:09:48,038 --> 00:09:49,998
+No verdict was ever reached.
+
+155
+00:09:50,618 --> 00:09:53,318
+The amount stayed secret
+for almost ten years,
+
+156
+00:09:53,398 --> 00:09:56,998
+until court papers put it at about two
+hundred and eighty million dollars.
+
+157
+00:09:57,758 --> 00:09:59,938
+And by then, it no longer mattered.
+
+158
+00:10:00,678 --> 00:10:03,798
+Windows 95 had arrived with DOS inside it,
+
+159
+00:10:03,878 --> 00:10:06,698
+and the market for DOS on its own
+had all but gone.
+
+160
+00:10:09,458 --> 00:10:11,258
+So why did DOS win?
+
+161
+00:10:12,607 --> 00:10:14,507
+At first, because it was cheap,
+
+162
+00:10:14,607 --> 00:10:17,507
+and it came with
+the most important PC of its day.
+
+163
+00:10:17,822 --> 00:10:19,502
+Then because Microsoft could sell it
+
+164
+00:10:19,732 --> 00:10:23,742
+to every company copying that PC,
+and the programs followed.
+
+165
+00:10:24,403 --> 00:10:27,943
+But when a better DOS came along
+that ran almost all of those programs,
+
+166
+00:10:28,403 --> 00:10:31,463
+the network effect
+couldn't protect MS-DOS anymore.
+
+167
+00:10:32,115 --> 00:10:35,235
+What protected it then
+wasn't how good MS-DOS was.
+
+168
+00:10:35,615 --> 00:10:37,715
+It was the deals, and Windows.
+
+169
+00:10:40,655 --> 00:10:43,995
+A better system has to run
+what people already use.
+
+170
+00:10:44,635 --> 00:10:47,795
+And it has to reach them
+through the companies that sell computers.
+
+171
+00:10:48,689 --> 00:10:50,749
+DR-DOS managed the first.
+
+172
+00:10:51,269 --> 00:10:53,169
+It never got enough of the second.
+
+173
+00:10:54,443 --> 00:10:56,303
+So here's a question for you.
+
+174
+00:10:56,823 --> 00:10:59,003
+Think of the software you use every day.
+
+175
+00:10:59,343 --> 00:11:01,203
+Do you use it because it's the best...
+
+176
+00:11:01,303 --> 00:11:04,693
+or because everyone else does?
+Let me know in the comments.

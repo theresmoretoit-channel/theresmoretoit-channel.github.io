@@ -1,0 +1,17 @@
+<https://ignite.microsoft.com/en-US/sessions/1787856633494001EZjH-1791588070182001CQou>
+<https://medius.microsoft.com/Embed/video-nc/afdd94fe-40ff-48d1-9d42-497a5f5cc54e>
+<https://medius.microsoft.com/video/asset/Transcript/afdd94fe-40ff-48d1-9d42-497a5f5cc54e>
+<https://www.windowslatest.com/2026/11/29/loading-loading-loading-microsoft-reveals-why-windows-11s-file-explorer-kept-hanging-and-says-it-now-opens-substantially-faster/>
+<https://blogs.windows.com/windows-insider/?p=179122>
+<https://learn.microsoft.com/en-us/previous-versions/windows/win32/win7appqual/preventing-hangs-in-windows-applications>
+<https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/keep-the-ui-thread-responsive>
+<https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/how-to-make-thread-safe-calls>
+<https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-ishungappwindow>
+<https://developer.android.com/topic/performance/vitals/anr>
+<https://techcommunity.microsoft.com/discussions/windows11/onedrive-issues-on-windows-11/2674325>
+<https://support.microsoft.com/kb/5055627>
+<https://windowslatest.com/2025/04/30/windows-11-kb5055627-finally-makes-file-explorer-faster-on-windows-11-24h2>
+<https://blogs.windows.com/windows-insider/2025/11/21/announcing-windows-11-insider-preview-build-26100-7271-dev-beta-channels/>
+<https://www.windowslatest.com/2026/06/28/microsoft-begins-rolling-out-a-faster-file-explorer-on-windows-11-and-no-its-not-preloading/>
+<https://support.microsoft.com/help/5095093>
+<https://www.windowslatest.com/2026/10/29/windows-11s-faster-customizable-right-click-menu-released-enable-it-right-now-using-these-steps/>

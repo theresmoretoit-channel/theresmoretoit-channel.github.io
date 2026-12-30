@@ -1,0 +1,14 @@
+<https://en.wikipedia.org/wiki/Potassium-40>
+<https://hps.org/ate_faq/faqradbods/>
+<https://lappweb.in2p3.fr/neutrinos/anchiffres.html>
+<https://arxiv.org/pdf/2012.03035>
+<https://arxiv.org/abs/2010.04728>
+<https://www.nature.com/articles/ngeo1205.pdf>
+<https://newscenter.lbl.gov/2011/07/17/kamland-geoneutrinos/>
+<https://arxiv.org/pdf/astro-ph/0601514>
+<https://people.ast.cam.ac.uk/~pettini/Intro%20Cosmology/Lecture08.pdf>
+<https://arxiv.org/pdf/1206.2503>
+<https://arxiv.org/pdf/1702.06940>
+<https://arxiv.org/pdf/astro-ph/9710216>
+<https://arxiv.org/pdf/2503.14744>
+<https://media.nature.com/original/magazine-assets/d41586-020-01000-9/d41586-020-01000-9.pdf>

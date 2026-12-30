@@ -1,0 +1,11 @@
+<https://www.computerhistory.org/collections/catalog/102663113>
+<https://oasis-open.org/cover/OMG-MDA2001-03-08a.htm>
+<https://en.wikipedia.org/wiki/UML_Partners>
+<https://en.wikipedia.org/wiki/Model-driven_architecture>
+<https://www.forrester.com/report/New-Development-Platforms-Emerge-For-CustomerFacing-Applications/RES113411>
+<https://siliconangle.com/2016/05/21/analyst-gives-the-low-down-on-low-code-know16/>
+<https://www.commitstrip.com/en/2016/08/25/a-very-comprehensive-and-precise-spec/>
+<https://haskellforall.com/2026/03/a-sufficiently-detailed-spec-is-code>
+<https://www.cs.utexas.edu/~EWD/indexBibTeX.html>
+<https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html>
+<https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf>

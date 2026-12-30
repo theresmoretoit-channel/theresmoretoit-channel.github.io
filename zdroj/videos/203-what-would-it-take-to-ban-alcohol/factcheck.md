@@ -1,0 +1,14 @@
+<https://docs.iza.org/dp6783.pdf>
+<https://nap.nationalacademies.org/read/5530/chapter/225.html>
+<https://www.csmonitor.com/1988/0428/osug.html>
+<https://www.radiosvoboda.org/a/2037758.html>
+<https://istmat.org/files/uploads/15970/stat_egeg_1912_gos_fin.pdf>
+<https://www.irs.gov/pub/irs-soi/1913dbfullar.pdf>
+<https://fraser.stlouisfed.org/title/annual-report-secretary-treasury-state-finances-194/annual-report-secretary-treasury-state-finances-fiscal-year-ended-june-30-1913-appendices-5559/fulltext>
+<https://ideas.repec.org/a/aea/aecrev/v81y1991i2p242-47.html>
+<https://eh.net/encyclopedia/alcohol-prohibition/>
+<https://www.scb.se/hitta-statistik/redaktionellt/knappt-nej-till-alkoholforbud-i-forsta-folkomrostningen/>
+<https://www.devdiscourse.com/article/technology/3888489-over-17-lakh-arrested-under-bihar-prohibition-law-since-2016-official>
+<https://scroll.in/latest/1074639/scroll_in>
+<https://www.theweek.in/wire-updates/national/2026/03/17/hooch-claimed-354-lives-in-bihar-since-start-of-prohibition-in-2016-police.amp.html>
+<https://digi.econbiz.de/viewer/fulltext/1830571079/132/>

@@ -1,0 +1,10 @@
+<https://eur-lex.europa.eu/eli/dir/2010/13/oj>
+<https://www.nielsen.com/news-center/2025/streaming-reaches-historic-tv-milestone-eclipses-combined-broadcast-and-cable-viewing-for-first-time/>
+<https://www.nielsen.com/data-center/the-gauge/>
+<https://www.npr.org/2023/09/22/1201028854/amazon-prime-video-commercials-2024>
+<https://www.sportbusiness.com/news/tech-issues-hit-netflix-amid-65m-concurrent-paul-tyson-streams/>
+<https://techcrunch.com/2023/11/19/india-and-australia-world-cup-final-shatters-streaming-records-on-hotstar>
+<https://rm.coe.int/key-trends-2026-en/48802b0032>
+<https://radio-spectrum-policy-group.ec.europa.eu/document/download/1f058f8e-0228-455c-b04e-24519da81c67_en?filename=RSPG25-033final-RSPG_Report_on_future_use_470-694_MHz_band.pdf>
+<https://www.gsma.com/get-involved/gsma-membership/gsma_resources/how-spains-mobile-networks-performed-during-the-iberian-grid-collapse/>
+<https://publishers.org/news/aap-statshot-annual-report-publishing-revenues-totaled-32-5-billion-for-calendar-year-2024/>

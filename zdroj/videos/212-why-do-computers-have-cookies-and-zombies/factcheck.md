@@ -1,0 +1,12 @@
+<https://www.templetons.com/brad/spamterm.html>
+<https://web.archive.org/web/19961027104920/http://www.netscape.com/newsref/std/cookie_spec.html>
+<https://montulli.blogspot.com/2013/05/the-reasoning-behind-web-cookies.html>
+<https://hiddenheroes.netguru.com/lou-montulli>
+<https://www.taipeitimes.com/News/worldbiz/archives/2001/09/06/0000101872>
+<https://www.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man3/fseek.3s>
+<https://www.tuhs.org/cgi-bin/utree.pl?file=V5/usr/sys/proc.h>
+<https://multicians.org/shell.html>
+<https://man7.org/linux/man-pages/man1/ps.1.html>
+<http://www.ibras.dk/montypython/episode25.htm>
+<https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html>
+<https://groups.google.com/g/rec.games.mud/c/fUxvPNpEZEA>

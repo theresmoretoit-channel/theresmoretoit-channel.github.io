@@ -1,0 +1,11 @@
+<https://en.wikipedia.org/wiki/Five_Members>
+<https://domaci.hn.cz/c1-67852300-babis-i-okamura-se-zatim-soudu-vyhnou-proti-jejich-dalsimu-stihani-bylo-104-poslancu-ano-spd-a-motoristu>
+<https://www.irozhlas.cz/zpravy-domov/soud-rozdelil-kauzu-capi-hnizdo-nagyovou-bude-soudit-samostatne-babise-nevydala_2603121204_mst>
+<https://www.irozhlas.cz/zpravy-domov/kauza-capi-hnizdo-soud-2026-aktualne-nagyova-babis_2605040925_ako>
+<https://www.irozhlas.cz/zpravy-domov/nagyova-dostala-od-soudu-v-kauze-capi-hnizdo-opet-podminku-musi-take-zaplatit_2608311138_ako>
+<https://www.europarl.europa.eu/doceo/document/TA-10-2025-04-01_EN.html>
+<https://brnodaily.com/2025/04/01/news/european-parliament-strips-czech-mep-nagyova-of-immunity-in-subsidy-fraud-case/>
+<https://cs.wikipedia.org/wiki/Kauza_%C4%8Cap%C3%AD_hn%C3%ADzdo>
+<https://www.denik.cz/krimi/capi-hnizdo-vrchni-soud-andrej-babis-20250623.html>
+<https://www.expats.cz/czech-news/article/pavel-to-appoint-babis-as-pm-after-resolution-of-agrofert-conflict>
+<https://msp.gov.cz/documents/d/vrchni-soud-v-praze/tiskova-zprava-3-to-34-2024>

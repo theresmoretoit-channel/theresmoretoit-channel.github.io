@@ -1,0 +1,13 @@
+<https://bea.aero/en/investigation-reports/notified-events/detail/accident-to-the-airbus-a330-203-registered-f-gzcp-and-operated-by-air-france-occured-on-06-01-2009-in-the-atlantic-ocean/>
+<https://isasi.org/Documents/ISASI-2011-Paper-BEA-PHOENIX-WHOI-A4.pdf>
+<https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes>
+<https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-AC-2016-5-PDF-E.pdf>
+<https://starlink.com/aviation>
+<https://aviationweek.com/business-aviation/interiors-connectivity/early-reviews-are-rave-new-satcom-system>
+<https://content.spacex.com/cms-assets/Case%20study%20%28done%29/connectivity%20business%201_United.pdf>
+<https://news.alaskaair.com/guest-experience/alaska-airlines-to-launch-new-era-of-inflight-connectivity/>
+<https://bst-tsb.gc.ca/eng/medias-media/fiches-facts/a20f0002/enregistreurs-recorders/20200309.html>
+<https://bea.aero/fileadmin/uploads/tx_elyextendttnews/triggered.transmission.of.flight.data_03.pdf>
+<https://www.icao.int/sites/default/files/Meetings/a42/Documents/WP/wp_331_en.pdf>
+<https://www.icao.int/sites/default/files/MID/MeetingDocs/2024/MID%20SAR%20Workshop/PPT/PPT9-Autonomous-Distress-Tracking-and-SIT-185-messages.pdf>
+<https://www.federalregister.gov/documents/2026/02/02/2026-02110/25-hour-cockpit-voice-recorder-cvr-requirement-new-aircraft-production>

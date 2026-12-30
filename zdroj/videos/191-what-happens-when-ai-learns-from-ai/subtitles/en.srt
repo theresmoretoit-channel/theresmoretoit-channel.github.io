@@ -1,0 +1,690 @@
+1
+00:00:00,000 --> 00:00:02,260
+This paragraph is about church towers.
+
+2
+00:00:02,340 --> 00:00:05,360
+Who built them in medieval England,
+and how.
+
+3
+00:00:06,199 --> 00:00:11,419
+Researchers gave text like this to a small
+AI model and asked it to keep writing.
+
+4
+00:00:11,883 --> 00:00:14,943
+Then they trained a new model
+on what the first one had written.
+
+5
+00:00:15,583 --> 00:00:18,463
+Then another,
+on what the second one wrote.
+
+6
+00:00:19,213 --> 00:00:23,693
+Nine generations later, given the same
+paragraph, the model wrote this.
+
+7
+00:00:24,344 --> 00:00:25,384
+Black-tailed jackrabbits.
+
+8
+00:00:25,614 --> 00:00:27,164
+White-tailed jackrabbits.
+
+9
+00:00:27,394 --> 00:00:28,844
+Blue-tailed jackrabbits.
+
+10
+00:00:29,074 --> 00:00:31,724
+Red-tailed jackrabbits. Yellow...
+
+11
+00:00:31,954 --> 00:00:33,784
+and there the excerpt ends, mid-word.
+
+12
+00:00:34,943 --> 00:00:38,023
+To be fair, the first model
+wasn't much good either.
+
+13
+00:00:38,663 --> 00:00:41,923
+It's tiny, and it got its churches wrong
+right from the start.
+
+14
+00:00:42,657 --> 00:00:44,537
+But the mistakes aren't the story.
+
+15
+00:00:45,197 --> 00:00:46,737
+The story is the drift.
+
+16
+00:00:47,357 --> 00:00:48,417
+Each generation learnt
+
+17
+00:00:48,647 --> 00:00:50,257
+from the one before, and every time,
+
+18
+00:00:50,487 --> 00:00:51,877
+something went missing.
+
+19
+00:00:52,927 --> 00:00:55,907
+So why does a model forget
+what it once knew?
+
+20
+00:00:55,987 --> 00:00:57,707
+And what does it forget first?
+
+21
+00:00:58,423 --> 00:01:00,163
+It doesn't go mad overnight.
+
+22
+00:01:00,823 --> 00:01:03,223
+First, it quietly forgets the rare things.
+
+23
+00:01:04,003 --> 00:01:08,643
+Statisticians call the rare things at
+the edges of a distribution "the tails".
+
+24
+00:01:09,323 --> 00:01:14,043
+With all those jackrabbits,
+that's a coincidence. But it's a good one.
+
+25
+00:01:15,199 --> 00:01:19,939
+To see how fast it happens, we ran
+a simple simulation of the same mechanism.
+
+26
+00:01:20,319 --> 00:01:22,859
+Not the experiment from the paper.
+
+27
+00:01:22,939 --> 00:01:25,619
+Just the idea behind it.
+
+28
+00:01:26,073 --> 00:01:27,793
+Take ten thousand words.
+
+29
+00:01:28,473 --> 00:01:30,673
+A few are common, most of them are rare.
+
+30
+00:01:31,413 --> 00:01:33,113
+Write a hundred thousand words of text,
+
+31
+00:01:33,343 --> 00:01:36,353
+using each word as often
+as it really turns up.
+
+32
+00:01:36,603 --> 00:01:41,263
+Then build a new word list from that text
+alone, and write the next text from it.
+
+33
+00:01:41,819 --> 00:01:46,319
+After a single generation, fourteen
+per cent of the vocabulary was gone.
+
+34
+00:01:46,949 --> 00:01:49,539
+Every word that vanished was a rare one.
+
+35
+00:01:49,867 --> 00:01:52,067
+And here's why nobody would notice.
+
+36
+00:01:52,947 --> 00:01:54,707
+In ordinary text, the lost words
+
+37
+00:01:54,937 --> 00:01:58,087
+add up to only about two per cent
+of all the words used.
+
+38
+00:01:58,754 --> 00:02:03,394
+In this simulation, once a word drops
+out of the data, it can't be passed on.
+
+39
+00:02:04,074 --> 00:02:07,374
+The next generation never sees it,
+so it never learns it.
+
+40
+00:02:09,794 --> 00:02:12,194
+That's the whole problem in one sentence.
+
+41
+00:02:12,994 --> 00:02:17,474
+A model only ever sees a sample,
+and a sample is never the full picture.
+
+42
+00:02:18,063 --> 00:02:20,083
+Here's the cleanest way to see it.
+
+43
+00:02:20,743 --> 00:02:23,743
+The most famous shape in statistics,
+the bell curve.
+
+44
+00:02:24,243 --> 00:02:28,083
+Most values sit in the middle,
+fewer and fewer towards the edges.
+
+45
+00:02:28,893 --> 00:02:30,333
+Draw a hundred points from it.
+
+46
+00:02:30,423 --> 00:02:33,433
+Work out the curve those points suggest.
+
+47
+00:02:33,913 --> 00:02:35,913
+Draw a hundred new points from that curve.
+
+48
+00:02:36,143 --> 00:02:37,343
+And again.
+
+49
+00:02:37,612 --> 00:02:41,892
+Every time, the new curve comes out
+a little too wide, or a little too narrow.
+
+50
+00:02:42,412 --> 00:02:45,512
+Pure chance. It should all even out.
+
+51
+00:02:46,181 --> 00:02:47,321
+It doesn't.
+
+52
+00:02:47,401 --> 00:02:51,941
+After fifty generations, in a typical run,
+values far out from the middle
+
+53
+00:02:52,171 --> 00:02:55,381
+had become over twenty times rarer
+than when we started.
+
+54
+00:02:56,071 --> 00:02:58,831
+After a hundred generations,
+the spread of the curve
+
+55
+00:02:59,061 --> 00:03:02,391
+was down to a little over a third
+of what it started with.
+
+56
+00:03:03,530 --> 00:03:05,490
+Now here's the strange part.
+
+57
+00:03:07,120 --> 00:03:09,600
+We ran the whole thing ten thousand times.
+
+58
+00:03:10,460 --> 00:03:12,900
+And if you average the spread
+across all those runs,
+
+59
+00:03:12,980 --> 00:03:14,780
+it stays right where it started.
+
+60
+00:03:15,295 --> 00:03:17,155
+That isn't a quirk of our simulation.
+
+61
+00:03:18,375 --> 00:03:21,955
+For this kind of repeated sampling,
+it's mathematically guaranteed.
+
+62
+00:03:22,775 --> 00:03:25,315
+And yet almost every single run
+is collapsing.
+
+63
+00:03:26,169 --> 00:03:28,269
+Run by run, the curves get narrower.
+
+64
+00:03:28,349 --> 00:03:30,609
+And each one drifts somewhere else.
+
+65
+00:03:30,689 --> 00:03:32,189
+One ends up over here.
+
+66
+00:03:32,269 --> 00:03:34,169
+Another, over there.
+
+67
+00:03:34,717 --> 00:03:37,397
+The average holds steady
+because a handful of runs
+
+68
+00:03:37,627 --> 00:03:40,497
+blow up enormously wide,
+and they balance out
+
+69
+00:03:40,727 --> 00:03:42,277
+all the ones that are shrinking.
+
+70
+00:03:43,026 --> 00:03:46,886
+After a thousand generations,
+ninety-six runs out of a hundred
+
+71
+00:03:47,116 --> 00:03:50,506
+had shrunk below a tenth
+of the spread they started with.
+
+72
+00:03:51,015 --> 00:03:54,275
+For this simple model,
+researchers have proved where it ends.
+
+73
+00:03:55,035 --> 00:03:57,635
+With probability one,
+the spread goes to zero.
+
+74
+00:03:58,015 --> 00:04:00,855
+Every run becomes a single, narrow spike.
+
+75
+00:04:01,495 --> 00:04:03,635
+Just a different spike each time.
+
+76
+00:04:04,216 --> 00:04:06,496
+So the average isn't lying, exactly.
+
+77
+00:04:06,976 --> 00:04:10,316
+It's describing a world
+that none of the runs end up in.
+
+78
+00:04:13,186 --> 00:04:15,486
+And that's why this is so hard to spot.
+
+79
+00:04:16,186 --> 00:04:19,366
+Each generation looks
+almost exactly like the last.
+
+80
+00:04:19,966 --> 00:04:22,966
+Each step is tiny,
+and could go either way.
+
+81
+00:04:23,290 --> 00:04:24,890
+But the steps don't cancel out.
+
+82
+00:04:24,970 --> 00:04:28,110
+They add up. And the edges go first.
+
+83
+00:04:30,628 --> 00:04:32,248
+So that's the mechanism.
+
+84
+00:04:32,948 --> 00:04:36,168
+The real question is
+whether this loop is actually happening.
+
+85
+00:04:36,827 --> 00:04:40,447
+AI companies train their models
+on huge snapshots of the web.
+
+86
+00:04:40,527 --> 00:04:44,347
+And the web is filling up
+with text written by AI.
+
+87
+00:04:45,139 --> 00:04:47,739
+One analysis took fifty-five thousand
+English articles
+
+88
+00:04:47,969 --> 00:04:50,359
+from one of those public web archives.
+
+89
+00:04:51,249 --> 00:04:56,559
+By 2025, about half of all new articles
+were mostly written by AI.
+
+90
+00:04:57,054 --> 00:04:58,534
+But it isn't climbing anymore.
+
+91
+00:04:59,274 --> 00:05:02,054
+For about a year,
+it's been hovering around half.
+
+92
+00:05:02,834 --> 00:05:06,094
+And AI detectors sometimes flag
+human writing too,
+
+93
+00:05:06,174 --> 00:05:08,394
+so treat the exact number with care.
+
+94
+00:05:09,501 --> 00:05:11,421
+You may have heard a bigger number.
+
+95
+00:05:12,101 --> 00:05:17,261
+Up to ninety per cent of everything online
+could be AI-generated by 2026.
+
+96
+00:05:17,725 --> 00:05:22,685
+That came from a 2022 report
+by Europol, the EU's police agency.
+
+97
+00:05:23,585 --> 00:05:26,265
+Its source was a footnote
+pointing to a book.
+
+98
+00:05:26,933 --> 00:05:30,913
+In a revised version from 2024,
+the sentence is gone.
+
+99
+00:05:31,653 --> 00:05:34,433
+The report only says
+that the chapter was updated.
+
+100
+00:05:34,793 --> 00:05:37,193
+And it's 2026 now.
+
+101
+00:05:37,763 --> 00:05:39,683
+Here's another thing worth knowing.
+
+102
+00:05:40,063 --> 00:05:43,843
+We couldn't find a single documented case
+of a commercial AI model
+
+103
+00:05:44,073 --> 00:05:47,263
+getting worse because of AI text
+on the web.
+
+104
+00:05:47,667 --> 00:05:50,747
+And the experiment from the start
+of this video was small.
+
+105
+00:05:51,527 --> 00:05:54,207
+A tiny model, retrained nine times.
+
+106
+00:05:55,047 --> 00:05:59,327
+The full collapse to a single spike
+was shown in simpler mathematical models.
+
+107
+00:06:00,076 --> 00:06:02,676
+So model collapse is real as a mechanism.
+
+108
+00:06:03,456 --> 00:06:07,436
+Whether it's happening to the AI
+you use today is still an open question.
+
+109
+00:06:10,016 --> 00:06:14,236
+So the obvious rule would be:
+keep AI-written text out of training.
+
+110
+00:06:14,956 --> 00:06:17,836
+Except that some AI companies
+do the opposite.
+
+111
+00:06:18,605 --> 00:06:23,445
+In December 2024,
+Microsoft released a model called Phi-4.
+
+112
+00:06:23,825 --> 00:06:28,385
+Forty per cent of the text it was trained
+on had been written by other AI models.
+
+113
+00:06:29,090 --> 00:06:31,410
+On purpose. And it worked.
+
+114
+00:06:32,230 --> 00:06:35,250
+In their tests, extra passes
+through the AI-written text
+
+115
+00:06:35,480 --> 00:06:37,990
+did better than adding fresh text
+from the web.
+
+116
+00:06:38,619 --> 00:06:42,779
+So AI can learn from AI.
+That isn't the problem.
+
+117
+00:06:43,853 --> 00:06:47,393
+It doesn't mean forty per cent
+is a safe number for everyone.
+
+118
+00:06:47,673 --> 00:06:50,693
+It worked because of how
+that text was made.
+
+119
+00:06:51,333 --> 00:06:54,453
+It was written by a stronger model
+than the one being trained.
+
+120
+00:06:55,173 --> 00:06:56,973
+It was filtered and checked.
+
+121
+00:06:57,433 --> 00:06:59,653
+It started from human material.
+
+122
+00:07:00,413 --> 00:07:02,573
+And the human data never left the mix.
+
+123
+00:07:03,317 --> 00:07:05,937
+Compare that with the loop
+in the Nature paper.
+
+124
+00:07:06,577 --> 00:07:09,457
+There, every generation learnt
+from the one before.
+
+125
+00:07:09,977 --> 00:07:14,557
+Nothing was checked, and in its harshest
+version, the original was thrown away.
+
+126
+00:07:14,936 --> 00:07:17,576
+And that last part
+turns out to matter most.
+
+127
+00:07:18,917 --> 00:07:22,957
+In 2024, another team
+ran the loop again with one change.
+
+128
+00:07:23,757 --> 00:07:26,297
+Instead of replacing the old data
+with the new,
+
+129
+00:07:26,377 --> 00:07:28,777
+they kept everything, and kept adding.
+
+130
+00:07:29,062 --> 00:07:33,842
+When the data was replaced, the errors
+kept growing, generation after generation.
+
+131
+00:07:34,702 --> 00:07:37,002
+When it piled up, the errors levelled off.
+
+132
+00:07:37,682 --> 00:07:40,302
+In their maths,
+the error could never even double.
+
+133
+00:07:40,981 --> 00:07:42,861
+Our little simulation agrees.
+
+134
+00:07:43,721 --> 00:07:46,341
+Keep just ten fresh values
+in every hundred,
+
+135
+00:07:46,421 --> 00:07:49,761
+and the curve still hasn't collapsed
+after a thousand generations.
+
+136
+00:07:50,807 --> 00:07:54,587
+How much AI-written data is safe
+is still being argued over.
+
+137
+00:07:55,287 --> 00:07:58,307
+Some researchers say most of it can be,
+if it's filtered.
+
+138
+00:07:59,207 --> 00:08:04,227
+One theoretical paper argues that in some
+settings, even one per cent can hurt.
+
+139
+00:08:04,616 --> 00:08:06,296
+But on one thing they agree.
+
+140
+00:08:06,556 --> 00:08:10,556
+Throw away the original human data,
+and the edges disappear.
+
+141
+00:08:11,770 --> 00:08:13,750
+And the edges aren't just numbers.
+
+142
+00:08:14,590 --> 00:08:16,530
+The authors of the Nature paper point out
+
+143
+00:08:16,760 --> 00:08:20,510
+that rare events are often the ones
+that matter to marginalised groups.
+
+144
+00:08:21,233 --> 00:08:24,153
+AI-written text won't go away on its own.
+
+145
+00:08:24,933 --> 00:08:28,193
+If the human part is going to last,
+someone has to keep it,
+
+146
+00:08:28,273 --> 00:08:30,393
+and keep track of where it came from.
+
+147
+00:08:31,489 --> 00:08:35,329
+So if AI can learn from its own creations,
+how do we make sure
+
+148
+00:08:35,559 --> 00:08:38,589
+it doesn't eventually forget
+the world that created it?
+
+149
+00:08:40,959 --> 00:08:42,839
+So here's a question for you.
+
+150
+00:08:43,019 --> 00:08:47,459
+Should AI-generated data
+ever replace human-made data in training?
+
+151
+00:08:48,379 --> 00:08:50,599
+And if so, where would you draw the line?
+
+152
+00:08:51,059 --> 00:08:52,329
+Let me know in the comments.

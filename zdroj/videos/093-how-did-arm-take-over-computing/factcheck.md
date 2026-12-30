@@ -1,0 +1,17 @@
+<https://archive.computerhistory.org/resources/access/text/2012/05/102746196-05-01-acc.pdf>
+<https://www.theregister.com/2012/05/03/unsung_heroes_of_tech_arm_creators_sophie_wilson_and_steve_furber/?page=3>
+<https://gunkies.org/wiki/ARM>
+<https://archivesit.org.uk/blog/arm/>
+<https://newsroom.arm.com/arm-official-history>
+<https://www.datacenterdynamics.com/en/news/arm-posts-recording-breaking-revenue-for-full-year-and-q4-26-with-its-share-of-hyperscaler-cpu-compute-hitting-50/>
+<https://www.sec.gov/Archives/edgar/data/1973239/000197323925000016/arm-20250331.htm>
+<https://en.wikipedia.org/wiki/Bill_Mensch>
+<https://en.wikipedia.org/wiki/Western_Design_Center>
+<https://www.theregister.com/2016/02/09/arm1_reverse_engineered/>
+<https://en.wikipedia.org/wiki/Intel_80286>
+<https://computinghistory.org.uk/det/5852/>
+<https://en.wikipedia.org/wiki/Nokia_6110>
+<https://research.cs.wisc.edu/vertical/wiki/index.php/Isa-power-struggles>
+<https://www.usenix.org/conference/cooldc16/workshop-program/presentation/hirki>
+<https://appleinsider.com/articles/20/06/09/how-arm-has-already-saved-apple---twice>
+<https://www.cultofmac.com/97055/>

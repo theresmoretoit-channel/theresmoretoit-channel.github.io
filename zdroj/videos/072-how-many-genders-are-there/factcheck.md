@@ -1,0 +1,12 @@
+<https://about.fb.com/de/news/2014/09/facebook-erweitert-gender-optionen-jetzt-auch-in-deutschland/>
+<https://pubmed.ncbi.nlm.nih.gov/36934747/>
+<https://www.ncbi.nlm.nih.gov/books/NBK26914/>
+<https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/complete-androgen-insensitivity-syndrome-cais>
+<https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/differences-in-sex-development/>
+<https://www.who.int/health-topics/gender>
+<https://www.apa.org/ed/schools/primer/gender-identity>
+<https://www.apa.org/about/policy/resolution-gender-identity-change-efforts.pdf>
+<https://dictionary.apa.org/nonbinary>
+<https://www.nationalacademies.org/read/26424>
+<https://www.genome.gov/genetics-glossary/Gamete>
+<https://medlineplus.gov/genetics/condition/androgen-insensitivity-syndrome/>

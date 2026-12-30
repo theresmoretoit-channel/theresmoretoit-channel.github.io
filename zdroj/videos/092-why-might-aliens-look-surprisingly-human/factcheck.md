@@ -1,0 +1,14 @@
+<https://pubmed.ncbi.nlm.nih.gov/33751651/>
+<https://par.nsf.gov/servlets/purl/10281804>
+<https://en.wikipedia.org/wiki/Carcinisation>
+<https://www.newsweek.com/crabs-evolved-five-times-carcinization-scientists-dont-know-why-1638921>
+<https://blog.waikato.ac.nz/bioblog/2020/11/crabs-carcinization-and-crappy-headlines/>
+<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059158/>
+<https://www.pnas.org/doi/10.1073/pnas.0500232102>
+<https://royalsocietypublishing.org/rspb/article-abstract/271/suppl_3/S88/116983/>
+<https://en.wikipedia.org/wiki/Dale_Russell>
+<https://en.wikipedia.org/wiki/Stenonychosaurus>
+<https://en.wikipedia.org/wiki/Dinosauroid>
+<https://darrennaish.blogspot.com/2006/11/dinosauroids-revisited.html>
+<https://www.scientificamerican.com/blog/tetrapod-zoology/dinosauroids-revisited-revisited/>
+<https://www.science.org/doi/10.1126/science.aam5979>

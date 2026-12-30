@@ -1,0 +1,15 @@
+<https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/>
+<https://ssd.jpl.nasa.gov/horizons/>
+<https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/>
+<https://science.nasa.gov/mission/voyager/voyager-1/>
+<https://breakthroughinitiatives.org/news/4>
+<https://breakthroughinitiatives.org/initiative/3>
+<https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere>
+<https://science.nasa.gov/missions/webb/nasas-webb-reveals-steamy-atmosphere-of-distant-planet-in-detail>
+<https://www.nature.com/articles/s41586-023-06687-0>
+<https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/>
+<https://www.jpl.nasa.gov/news/autonomous-systems-help-nasas-perseverance-do-more-science-on-mars/>
+<https://www.jpl.nasa.gov/news/nasas-self-driving-perseverance-mars-rover-takes-the-wheel>
+<https://www.jpl.nasa.gov/news/nasa-mars-rover-can-choose-laser-targets-on-its-own>
+<https://lweb.cfa.harvard.edu/~loeb/Bracewell1960.pdf>
+<https://en.wikipedia.org/wiki/Bracewell_probe>

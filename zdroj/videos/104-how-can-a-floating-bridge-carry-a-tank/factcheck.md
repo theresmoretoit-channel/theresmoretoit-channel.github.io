@@ -1,0 +1,9 @@
+<https://www.army.mod.uk/learn-and-explore/equipment/engineering-equipment/m3-amphibious-bridging-vehicle/>
+<https://gdels.com/m3.php>
+<https://ceobs.org/ukraine-damage-map-bilohorivka-river-crossing/>
+<https://www.army.mil/article/284080>
+<https://home.army.mil/wood/contact/publications/ppb/Failure-to-Consider-Protection-in-Large-Scale-Combat-Operations-The-Siverskyi-Donets-River-Crossing>
+<https://en.apa.az/europe/british-ministry-of-defense-russia-lost-significant-armoured-manoeuvre-elements-during-crossing-of-siverskyi-donets-river-375878>
+<https://en.wikipedia.org/wiki/Evergreen_Point_Floating_Bridge>
+<https://www.joint-forces.com/features/21267-the-nato-improved-ribbon-bridge-family-part-2>
+<https://man.fas.org/dod-101/sys/land/wsh2013/146.pdf>

@@ -1,0 +1,11 @@
+<https://web.archive.org/web/20140722230204/http://www.orau.org/ptp/Library/accidents/la-13638.pdf>
+<https://web.archive.org/web/20140912141857/http://www.orau.org/ptp/pdf/accidentsurvivorslanl.pdf>
+<https://www.osti.gov/servlets/purl/6211144>
+<https://www.osti.gov/servlets/purl/876514-I1Txj9>
+<https://ahf.nuclearmuseum.org/voices/oral-histories/raemer-schreibers-interview-1993/>
+<https://web.archive.org/web/20160524022150/http://www.newyorker.com/tech/elements/demon-core-the-strange-death-of-louis-slotin>
+<https://web.archive.org/web/20140407081649/http://blog.nuclearsecrecy.com/2013/08/16/the-third-cores-revenge/>
+<https://ahf.nuclearmuseum.org/death-louis-slotin/>
+<https://web.archive.org/web/2016/http://www-personal.umich.edu/~sanders/214/other/news/040301Slotin.html>
+<https://ahf.nuclearmuseum.org/ahf/profile/louis-slotin/>
+<https://ahf.nuclearmuseum.org/ahf/profile/harry-daghlian/>

@@ -1,0 +1,15 @@
+<http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Politik/Politik+als+Beruf>
+<https://de.wikipedia.org/wiki/Politik_als_Beruf>
+<https://en.wikipedia.org/wiki/Politics_as_a_Vocation>
+<https://en.wikipedia.org/wiki/Disarmament_of_Hezbollah>
+<https://en.wikipedia.org/wiki/2026_Lebanon_war>
+<https://www.aa.com.tr/en/middle-east/lebanese-prime-minister-bans-hezbollah-s-military-activities/3846514>
+<https://www.aljazeera.com/features/2026/3/3/lebanons-ban-on-hezbollah-activities-bold-but-difficult-to-implement>
+<https://www.naharnet.com/stories/en/318707-cabinet-bans-hezbollah-military-activities-demands-group-to-hand-over-arms>
+<https://www.cnn.com/2026/01/08/middleeast/hezbollah-disarmament-israel-lebanon-conflict-intl>
+<https://www.hudson.org/national-security-defense/hezbollah-a-state-within-a-state>
+<https://www.fdd.org/analysis/2025/07/15/hezbollah-is-a-state-within-the-state-not-only-heavy-and-medium-weapons/>
+<https://en.wikipedia.org/wiki/Territory_of_the_Islamic_State>
+<https://en.wikipedia.org/wiki/Hisbah_of_the_Islamic_State>
+<https://www.brookings.edu/articles/the-legal-foundations-of-the-islamic-state/>
+<https://pomeps.org/the-non-economic-logic-of-rebel-taxation-evidence-from-an-islamic-state-controlled-district>

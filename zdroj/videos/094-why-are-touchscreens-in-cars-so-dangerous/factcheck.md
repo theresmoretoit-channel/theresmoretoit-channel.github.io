@@ -1,0 +1,11 @@
+<https://www.govinfo.gov/link/fr/78/24861>
+<https://www.nhtsa.gov/sites/nhtsa.gov/files/811781.pdf>
+<https://attheu.utah.edu/facultystaff/caution-ahead/>
+<https://www.vibilagare.se/test/resultatet-bil-bil-sa-osakert-ar-infotainmentsystemet>
+<https://www.carguide.ph/2022/08/test-reveals-infotainment-touchscreens.html>
+<https://www.topgear.com/car-news/swedish-test-finds-car-touchscreens-are-worse-buttons>
+<https://www.npr.org/sections/health-shots/2013/06/12/190949902/hands-free-gadgets-in-car-dont-mean-driving-is-risk-free>
+<https://www.slashgear.com/1877760/why-automakers-avoid-touchscreen-controls>
+<https://www.carscoops.com/2025/03/vw-brings-back-physical-buttons-for-volume-heating-fans-and-hazard-lights/>
+<https://newmobility.news/en/2024/03/08/euro-ncap-to-punish-manufacturers-for-excessive-touchscreen-controls/>
+<https://Wapcar.my/news/euro-ncap-from-2026-cars-must-have-physical-buttons-for-basic-functions-or-risk-losing-points-77930>

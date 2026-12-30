@@ -1,0 +1,649 @@
+1
+00:00:00,000 --> 00:00:02,940
+Just after half past eight
+on a public holiday,
+
+2
+00:00:03,140 --> 00:00:06,520
+one flight plan arrived at a computer
+in the south of England.
+
+3
+00:00:07,243 --> 00:00:09,043
+There was nothing wrong with it.
+
+4
+00:00:09,543 --> 00:00:13,463
+It was an ordinary airliner,
+flying from Los Angeles to Paris.
+
+5
+00:00:14,167 --> 00:00:17,387
+Less than twenty seconds later,
+the computer had stopped.
+
+6
+00:00:18,027 --> 00:00:19,227
+And so had its backup.
+
+7
+00:00:20,860 --> 00:00:24,980
+Those two machines processed the flight
+plans for the whole of British airspace.
+
+8
+00:00:25,841 --> 00:00:27,821
+An estimated seven hundred thousand
+
+9
+00:00:27,901 --> 00:00:30,701
+passengers were caught up
+in what followed.
+
+10
+00:00:31,335 --> 00:00:33,025
+It wasn't a cyberattack.
+
+11
+00:00:33,155 --> 00:00:36,195
+And the airline had filed
+everything correctly.
+
+12
+00:00:36,801 --> 00:00:40,781
+So how did one ordinary flight plan
+cripple a whole country's airspace?
+
+13
+00:00:43,311 --> 00:00:45,531
+The answer starts with three letters.
+
+14
+00:00:46,108 --> 00:00:50,308
+When an airline plans a flight, it writes
+the route as a list of waypoints.
+
+15
+00:00:50,648 --> 00:00:53,588
+Points on the map, each with a short code.
+
+16
+00:00:54,227 --> 00:00:56,487
+This route included DVL.
+
+17
+00:00:56,907 --> 00:00:58,887
+That's Devils Lake, in North Dakota.
+
+18
+00:00:59,408 --> 00:01:00,748
+But there's another DVL.
+
+19
+00:01:00,978 --> 00:01:03,168
+Deauville, on the coast of France,
+
+20
+00:01:03,398 --> 00:01:06,548
+more than three and a half thousand
+nautical miles away.
+
+21
+00:01:06,929 --> 00:01:09,109
+That isn't as careless as it sounds.
+
+22
+00:01:09,929 --> 00:01:12,169
+Around the world,
+more than three thousand waypoints
+
+23
+00:01:12,399 --> 00:01:14,809
+are thought to share a code
+with another one.
+
+24
+00:01:15,304 --> 00:01:18,064
+The usual answer
+is to keep them far apart.
+
+25
+00:01:19,004 --> 00:01:22,904
+If two points are on different continents,
+nobody should confuse them.
+
+26
+00:01:23,102 --> 00:01:25,862
+But this flight was long enough
+to go past both.
+
+27
+00:01:28,432 --> 00:01:31,172
+Now, the British system had one job to do.
+
+28
+00:01:31,852 --> 00:01:35,532
+Take that long route, and cut out the part
+that crosses British airspace.
+
+29
+00:01:36,487 --> 00:01:38,227
+For that, it needed two points.
+
+30
+00:01:38,307 --> 00:01:41,587
+Where the plane comes in,
+and where it goes out.
+
+31
+00:01:42,175 --> 00:01:44,095
+It had two lists to work with.
+
+32
+00:01:44,675 --> 00:01:47,495
+A short one,
+the route as the airline had filed it.
+
+33
+00:01:48,275 --> 00:01:52,955
+And a long one, the same route with extra
+points filled in by a European system.
+
+34
+00:01:53,667 --> 00:01:57,327
+The way in was easy.
+That point was on both lists.
+
+35
+00:01:58,117 --> 00:01:59,737
+The way out wasn't.
+
+36
+00:02:00,097 --> 00:02:02,537
+The exit point was only on the long list.
+
+37
+00:02:03,077 --> 00:02:05,637
+That's allowed,
+and the software knew what to do.
+
+38
+00:02:06,195 --> 00:02:07,975
+It tried the next point along.
+
+39
+00:02:08,595 --> 00:02:10,795
+That wasn't on the short list either.
+
+40
+00:02:11,156 --> 00:02:15,256
+So it tried the one after that.
+DVL. And there it was.
+
+41
+00:02:16,369 --> 00:02:18,909
+Except the one it was looking for
+was in France.
+
+42
+00:02:19,009 --> 00:02:22,149
+And the one it had found
+was in North Dakota.
+
+43
+00:02:23,352 --> 00:02:28,112
+According to the computer, this plane was
+leaving Britain hours before it got there.
+
+44
+00:02:28,853 --> 00:02:31,513
+And here, the software
+did something sensible.
+
+45
+00:02:32,033 --> 00:02:33,473
+It didn't believe it.
+
+46
+00:02:34,407 --> 00:02:36,267
+Put yourself in its position.
+
+47
+00:02:36,787 --> 00:02:39,027
+You're holding a route that can't be true,
+
+48
+00:02:39,107 --> 00:02:42,127
+and the next person to see it
+is an air traffic controller.
+
+49
+00:02:42,889 --> 00:02:44,049
+You could guess.
+
+50
+00:02:44,129 --> 00:02:47,809
+But a wrong route on that screen
+could be worse than no route at all.
+
+51
+00:02:48,163 --> 00:02:49,463
+You could skip it.
+
+52
+00:02:49,683 --> 00:02:53,703
+But there's a real plane on its way,
+and somebody has to know about it.
+
+53
+00:02:53,935 --> 00:02:55,435
+And there's a bigger worry.
+
+54
+00:02:55,995 --> 00:02:58,095
+What if the problem isn't this plan?
+
+55
+00:02:58,375 --> 00:03:02,295
+What if it's you, and you're about
+to misread every plan after it?
+
+56
+00:03:02,545 --> 00:03:05,545
+So it did what safety systems
+are often built to do.
+
+57
+00:03:06,105 --> 00:03:08,025
+It stopped, and raised the alarm.
+
+58
+00:03:08,745 --> 00:03:10,445
+That's called failing safe.
+
+59
+00:03:11,105 --> 00:03:13,345
+And as far as safety goes, it worked.
+
+60
+00:03:14,145 --> 00:03:17,425
+No safety incidents were reported
+as a direct result.
+
+61
+00:03:18,503 --> 00:03:20,463
+Then the backup took over.
+
+62
+00:03:20,795 --> 00:03:22,275
+It was a proper backup.
+
+63
+00:03:22,975 --> 00:03:26,515
+A separate machine, in a separate room,
+with its own power supply.
+
+64
+00:03:26,957 --> 00:03:30,657
+If the first one had caught fire,
+this one was there to carry on.
+
+65
+00:03:30,935 --> 00:03:32,735
+But nothing had caught fire.
+
+66
+00:03:33,235 --> 00:03:35,735
+The backup was handed
+the same flight plan.
+
+67
+00:03:36,055 --> 00:03:38,175
+It was running the same software.
+
+68
+00:03:38,775 --> 00:03:40,575
+And it came to the same conclusion.
+
+69
+00:03:41,183 --> 00:03:42,503
+So it stopped too.
+
+70
+00:03:44,733 --> 00:03:46,753
+And the plane that started all this?
+
+71
+00:03:47,273 --> 00:03:50,293
+According to its plan,
+it was still somewhere over Canada,
+
+72
+00:03:50,373 --> 00:03:52,573
+about four hours from British airspace.
+
+73
+00:03:54,783 --> 00:03:58,063
+So, was there a gap in the software? Yes.
+
+74
+00:03:58,293 --> 00:04:01,363
+But it wasn't that nobody
+had seen this coming.
+
+75
+00:04:01,723 --> 00:04:04,683
+The design documents
+described this very case.
+
+76
+00:04:05,503 --> 00:04:07,683
+But in a long and complicated
+piece of work,
+
+77
+00:04:07,913 --> 00:04:10,623
+that one step never made it into the code.
+
+78
+00:04:11,251 --> 00:04:13,331
+There had also been a safety net.
+
+79
+00:04:14,271 --> 00:04:16,191
+Earlier versions had a separate check,
+
+80
+00:04:16,271 --> 00:04:18,511
+one that would have passed
+this plan to a human.
+
+81
+00:04:18,914 --> 00:04:24,074
+In 2021, part of the code was rewritten,
+and that check wasn't carried over.
+
+82
+00:04:24,463 --> 00:04:26,243
+And nothing seemed to be missing.
+
+83
+00:04:27,003 --> 00:04:30,883
+The new version got through more than four
+hundred thousand test flight plans.
+
+84
+00:04:31,523 --> 00:04:34,003
+Some of them even had duplicate codes.
+
+85
+00:04:34,782 --> 00:04:37,102
+In almost five years of real traffic,
+
+86
+00:04:37,182 --> 00:04:39,842
+the system handled
+around fifteen million plans.
+
+87
+00:04:40,659 --> 00:04:44,579
+To fall into the gap, a plan needed
+six things to be true at once.
+
+88
+00:04:45,057 --> 00:04:46,757
+You've already seen them at work.
+
+89
+00:04:47,377 --> 00:04:50,397
+The same code twice,
+once on each side of Britain.
+
+90
+00:04:50,977 --> 00:04:52,937
+The wrong one on the short list.
+
+91
+00:04:53,297 --> 00:04:55,157
+The right one missing from it.
+
+92
+00:04:55,719 --> 00:04:59,139
+Take away any one of the six,
+and the plan goes straight through.
+
+93
+00:04:59,519 --> 00:05:02,719
+The same flight had flown before
+without any trouble.
+
+94
+00:05:03,347 --> 00:05:06,227
+You can't test every route
+a plane might ever fly.
+
+95
+00:05:08,857 --> 00:05:12,017
+But all of that only explains
+the first twenty seconds.
+
+96
+00:05:12,717 --> 00:05:15,317
+The system was down for almost six hours.
+
+97
+00:05:16,017 --> 00:05:18,857
+At first, controllers still had
+what they needed.
+
+98
+00:05:19,537 --> 00:05:22,697
+The next four hours of flights
+are always kept in store.
+
+99
+00:05:23,004 --> 00:05:25,124
+But flights change all the time.
+
+100
+00:05:25,704 --> 00:05:28,784
+So from the first minute,
+that store was going out of date.
+
+101
+00:05:29,545 --> 00:05:31,905
+The engineers tried the obvious thing.
+
+102
+00:05:32,345 --> 00:05:33,805
+They restarted it.
+
+103
+00:05:33,957 --> 00:05:37,197
+But the same flight plan
+was still waiting to be delivered.
+
+104
+00:05:37,877 --> 00:05:41,437
+Every time the system came back,
+it was handed that plan again.
+
+105
+00:05:41,597 --> 00:05:43,517
+And it stopped again.
+
+106
+00:05:44,084 --> 00:05:46,724
+They had even paused the queue
+of incoming plans.
+
+107
+00:05:47,244 --> 00:05:51,644
+But this one was sitting in a different
+queue, and nobody had spotted it there.
+
+108
+00:05:52,139 --> 00:05:55,019
+The specialist on call
+tried to help from a distance.
+
+109
+00:05:55,879 --> 00:05:59,479
+When that didn't work, it took an hour
+and a half to get to the building.
+
+110
+00:06:00,067 --> 00:06:03,507
+Meanwhile, people were typing in
+flight plans by hand.
+
+111
+00:06:03,987 --> 00:06:06,327
+They could manage about sixty an hour.
+
+112
+00:06:06,867 --> 00:06:09,296
+The computer could do eight hundred.
+
+113
+00:06:09,396 --> 00:06:12,236
+So the only safe choice left
+was fewer planes.
+
+114
+00:06:13,156 --> 00:06:15,736
+By one o'clock, the limit
+for the whole of British airspace
+
+115
+00:06:15,966 --> 00:06:18,456
+was down to thirty flights an hour.
+
+116
+00:06:19,609 --> 00:06:23,829
+After about four hours, they called
+the company that had built the system.
+
+117
+00:06:24,141 --> 00:06:26,801
+It knew how those two queues
+fitted together.
+
+118
+00:06:27,461 --> 00:06:30,861
+By its own estimate,
+it had a solution within half an hour.
+
+119
+00:06:31,449 --> 00:06:34,149
+They still didn't know
+why this plan caused trouble.
+
+120
+00:06:34,749 --> 00:06:36,869
+They only knew which message to move.
+
+121
+00:06:37,242 --> 00:06:40,302
+So they set it aside. One flight plan.
+
+122
+00:06:40,442 --> 00:06:42,182
+And the rest began to flow.
+
+123
+00:06:42,845 --> 00:06:46,305
+Just before half past two,
+the system was running again.
+
+124
+00:06:47,330 --> 00:06:49,410
+For passengers, it took longer.
+
+125
+00:06:50,030 --> 00:06:53,610
+The last rerouted journeys weren't
+finished until the following weekend.
+
+126
+00:06:56,090 --> 00:06:58,150
+Afterwards, an independent review said
+
+127
+00:06:58,380 --> 00:07:01,930
+the system should have been better
+protected against a plan like this one.
+
+128
+00:07:02,610 --> 00:07:07,050
+For example, by putting it to one side
+and carrying on with the rest.
+
+129
+00:07:07,751 --> 00:07:09,651
+It also pointed at the backup.
+
+130
+00:07:10,411 --> 00:07:14,411
+With the same software on both machines,
+one gap could stop them both.
+
+131
+00:07:14,759 --> 00:07:17,999
+But that backup had been built
+mainly for broken hardware.
+
+132
+00:07:18,659 --> 00:07:20,339
+And for that, it made sense.
+
+133
+00:07:20,708 --> 00:07:23,748
+Because there are two ways
+for a machine to let you down.
+
+134
+00:07:24,067 --> 00:07:25,267
+It can break.
+
+135
+00:07:25,621 --> 00:07:27,881
+Then an exact copy saves you.
+
+136
+00:07:28,169 --> 00:07:30,869
+Or it can meet something
+it doesn't understand.
+
+137
+00:07:31,069 --> 00:07:34,449
+And then an exact copy
+won't understand it either.
+
+138
+00:07:35,693 --> 00:07:39,593
+That day, Britain didn't need a second
+computer that thought the same way.
+
+139
+00:07:39,973 --> 00:07:42,693
+What might have helped
+was one that thought differently.
+
+140
+00:07:45,383 --> 00:07:47,243
+So here's a question for you.
+
+141
+00:07:47,843 --> 00:07:50,143
+When a system meets something
+it doesn't understand,
+
+142
+00:07:50,223 --> 00:07:52,943
+should it stop,
+or set it aside and carry on?
+
+143
+00:07:53,623 --> 00:07:54,853
+Let me know in the comments.

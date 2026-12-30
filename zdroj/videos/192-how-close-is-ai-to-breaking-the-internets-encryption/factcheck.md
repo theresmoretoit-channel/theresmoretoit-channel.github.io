@@ -1,0 +1,16 @@
+<https://saweis.net/posts/rsa-896.html>
+<https://cognition.com/blog/factoring-rsa-260>
+<https://caramba.loria.fr/rsa250.txt>
+<https://members.loria.fr/PZimmermann/records/factor.html>
+<https://scottaaronson.blog/?p=10362>
+<https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/>
+<https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf>
+<https://www.anthropic.com/news/joint-statement-cryptography>
+<https://interestingengineering.com/ai-robotics/1600x-faster-google-deepmind-agents-expose-weaknesses-in-older-encryption-methods>
+<https://eprint.iacr.org/2026/2131>
+<http://simson.net/ref/1977/Gardner_RSA.pdf>
+<https://groups.google.com/g/sci.math/c/9-A8sngH7ag>
+<https://math.dartmouth.edu/~carlp/PDF/paper109.pdf>
+<https://ctlogs.dev/blog/post-quantum-tls-certificates>
+<https://scotthelme.co.uk/top-1-million-analysis-june-2026-the-state-of-crypto/>
+<https://cryptographycaffe.sandboxaq.com/posts/survey-public-keys-internet/>

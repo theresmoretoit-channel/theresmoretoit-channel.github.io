@@ -1,0 +1,15 @@
+<https://arxiv.org/abs/2405.15838>
+<https://arxiv.org/abs/2011.04149>
+<https://arxiv.org/abs/2106.10522>
+<https://quantumfrontiers.com/2026/03/12/the-femo-cofactor-and-classical-and-quantum-computing/>
+<https://arxiv.org/abs/2511.09124>
+<https://arxiv.org/abs/2601.04621>
+<https://www.quantamagazine.org/key-chemistry-question-answered-no-quantum-computer-required-20260529/>
+<https://news.uchicago.edu/story/ibm-uchicago-demonstrate-quantum-advantage-outperforming-traditional-computers-quantum>
+<https://arxiv.org/abs/2608.13110>
+<https://arxiv.org/abs/2611.32757>
+<https://arxiv.org/abs/2603.09901>
+<https://arxiv.org/abs/2607.07530>
+<https://arxiv.org/abs/2511.05465>
+<https://arxiv.org/abs/2603.22778>
+<https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/264>

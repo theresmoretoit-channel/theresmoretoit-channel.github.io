@@ -1,0 +1,10 @@
+<https://wals.info/chapter/87>
+<https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers>
+<https://sjp.pwn.pl/poradnia/haslo/szyk-przydawki-przymiotnikowej;22659.html>
+<https://www.poradnia-jezykowa.uni.lodz.pl/szczegoly/szyk-przydawki-gatunkujacej>
+<https://forum.wordreference.com/threads/all-nordic-languages-possessive-pronoun-placement.1757606/>
+<https://norskere.no/bilen-min-or-min-bil-the-placement-of-the-possessive-pronoun/>
+<https://nlsnorwegian.no/how-to-use-adjectives-correctly-in-norwegian/>
+<https://en.wikipedia.org/wiki/Adjective>
+<https://en.wikipedia.org/wiki/French_grammar>
+<https://en.wiktionary.org/wiki/pauvre>

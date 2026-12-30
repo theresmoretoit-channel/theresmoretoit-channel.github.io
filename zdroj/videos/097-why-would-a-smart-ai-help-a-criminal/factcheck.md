@@ -1,0 +1,17 @@
+<https://nickbostrom.com/superintelligentwill.pdf>
+<https://www.anthropic.com/legal/aup>
+<https://openai.com/policies/usage-policies/>
+<https://arxiv.org/abs/2203.02155>
+<https://arxiv.org/abs/2212.08073>
+<https://www.levelblue.com/en-us/resources/blogs/spiderlabs-blog/wormgpt-and-fraudgpt-the-rise-of-malicious-llms>
+<https://krebsonsecurity.com/2023/08/meet-the-brains-behind-the-malware-friendly-ai-chat-service-wormgpt/>
+<https://www.hackread.com/wormgpt-malicious-chatgpt-alternative-cybercrime/>
+<https://netenrich.com/blog/fraudgpt-the-villain-avatar-of-chatgpt>
+<https://en.wikipedia.org/wiki/Z3_>
+<https://en.wikipedia.org/wiki/Runaround_>
+<https://en.wikipedia.org/wiki/Three_Laws_of_Robotics>
+<https://anthropic.com/threat-intelligence-report-september-2026>
+<https://en.wikipedia.org/wiki/Skynet_>
+<https://en.wikipedia.org/wiki/SHODAN>
+<https://pubmed.ncbi.nlm.nih.gov/30356211/>
+<https://www.nature.com/articles/s41586-018-0637-6>

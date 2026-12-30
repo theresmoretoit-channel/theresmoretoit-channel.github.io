@@ -1,0 +1,13 @@
+<https://pubmed.ncbi.nlm.nih.gov/2708686/>
+<https://pubmed.ncbi.nlm.nih.gov/7153061/>
+<https://sites.bu.edu/stepplab/files/2019/05/2019_JOV_Case_Study.pdf>
+<https://doktori.bibl.u-szeged.hu/id/eprint/8501/2/2009_meszaros_krisztina_publikaciok.pdf#page=47>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC9690106/>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC12035520/>
+<https://pubmed.ncbi.nlm.nih.gov/38393690/>
+<https://pubmed.ncbi.nlm.nih.gov/33277130/>
+<https://dael.euracoustics.org/confs/fa2025/data/articles/000058.pdf>
+<https://pubmed.ncbi.nlm.nih.gov/10622516/>
+<https://voicefoundation.org/2024-symposium-abstracts/entry/76/>
+<https://pubmed.ncbi.nlm.nih.gov/39924373/>
+<https://sites.bu.edu/stepplab/files/2025/12/1-s2.0-S0892199724004715-main.pdf>

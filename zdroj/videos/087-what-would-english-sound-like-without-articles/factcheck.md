@@ -1,0 +1,11 @@
+<https://wals.info/feature/37A>
+<https://wals.info/feature/38A>
+<https://ucrel.lancs.ac.uk/bncfreq/lists/1_2_all_freq.txt>
+<https://www.etymonline.com/word/the>
+<https://www.etymonline.com/word/an>
+<https://www.etymonline.com/word/a>
+<https://www.etymonline.com/word/apron>
+<https://www.etymonline.com/word/adder>
+<https://dle.rae.es/el>
+<https://dle.rae.es/uno>
+<https://wals.info/datapoint/37A/wals_code_cze>

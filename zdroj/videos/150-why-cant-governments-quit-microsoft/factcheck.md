@@ -1,0 +1,10 @@
+<https://archiv.mv.gov.cz/clanek/centralni-nakup-produktu-microsoft.aspx>
+<https://www.pbs.org/newshour/world/trumps-sanctions-on-iccs-chief-prosecutor-have-halted-tribunals-work>
+<https://www.theregister.com/2026/02/18/microsoft_asks_uk_parliament_to_correct_record/>
+<https://www.theregister.com/2025/10/31/international_criminal_court_ditches_office/>
+<https://www.europarl.europa.eu/RegData/etudes/STUD/2025/778576/ECTI_STU>
+<https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud>
+<https://www.law.cornell.edu/uscode/text/18/2713>
+<https://senat.fr/compte-rendu-commissions/20250609/ce_commande_publique.html>
+<https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/251204_cds_open-source>
+<https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260919_cds_linux_stk>

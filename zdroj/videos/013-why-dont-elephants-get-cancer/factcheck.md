@@ -1,0 +1,10 @@
+<https://www.pnas.org/doi/10.1073/pnas.2303077120>
+<https://www.nature.com/articles/s41586-021-04224-5>
+<https://www.pnas.org/doi/10.1073/pnas.2422861122>
+<https://www.cancer.gov/news-events/cancer-currents-blog/2024/lonsurf-talzenna-cancer-tp53-mutations>
+<https://elifesciences.org/articles/11994>
+<https://onlinelibrary.wiley.com/doi/10.1111/eva.13383>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC9935553/>
+<https://www.cell.com/cell-reports/fulltext/S2211-1247>
+<https://faseb.onlinelibrary.wiley.com/doi/abs/10.1096/fj.202502511R>
+<https://academic.oup.com/mbe/article/39/7/msac149/6632613>

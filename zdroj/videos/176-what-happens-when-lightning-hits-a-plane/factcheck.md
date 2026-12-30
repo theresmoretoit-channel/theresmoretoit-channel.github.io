@@ -1,0 +1,13 @@
+<https://www.faa.gov/lessons_learned/transport_airplane/accidents/N709PA>
+<https://www.faa.gov/sites/faa.gov/files/Elkton707_AccReport.pdf>
+<https://safetyfirst.airbus.com/lightning-strikes/amp>
+<https://flightsafety.org/wp-content/uploads/2016/11/asw_jun10_p18-23.pdf>
+<https://www.weather.gov/safety/lightning-planes>
+<https://www.sciencenews.org/article/bolt-above>
+<https://agupubs.onlinelibrary.wiley.com>
+<https://www.gao.gov>
+<https://spectrum.ieee.org>
+<https://www.law.cornell.edu/cfr/text/14/25.981>
+<https://mms-safetyfirst.s3.eu-west-3.amazonaws.com/pdf/safety+first/lightning-strikes.pdf>
+<https://www.govinfo.gov/content/pkg/FR-2018-09-20/html/2018-20174.htm>
+<https://en.wikipedia.org/wiki/Pan_Am_Flight_214>

@@ -1,0 +1,10 @@
+<https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf>
+<https://www.gutenberg.org/ebooks/43759>
+<https://www.thelatinlibrary.com/vegetius3.html>
+<https://www.rmg.co.uk/collections/objects/rmgc-object-67323>
+<https://fas.org/initiative/status-world-nuclear-forces/>
+<https://www.nato.int/cps/en/natolive/official_texts_17120.htm>
+<https://archive.margaretthatcher.org/doc03/830118%20Franks%20Rpt%20-%20MT%20TEXT%20-%20THCR%201-20-3-36A%20f3.pdf>
+<https://es.wikisource.org/wiki/Informe_Rattenbach>
+<https://russianforces.org/blog/2022/10/did_stanislav_petrov_save_the_.shtml>
+<https://avalon.law.yale.edu/20th_century/sov003.asp>
