@@ -14,7 +14,7 @@ Videos about questions that sound simple until you look closer.
 - YouTube: https://www.youtube.com/@theres-more-to-it
 - Other languages: [cs](https://theresmoretoit-channel.github.io/cs/) · [de](https://theresmoretoit-channel.github.io/de/) · [es](https://theresmoretoit-channel.github.io/es/) · [fi](https://theresmoretoit-channel.github.io/fi/) · [fr](https://theresmoretoit-channel.github.io/fr/) · [id](https://theresmoretoit-channel.github.io/id/) · [it](https://theresmoretoit-channel.github.io/it/) · [pl](https://theresmoretoit-channel.github.io/pl/) · [pt-br](https://theresmoretoit-channel.github.io/pt-br/) · [sv](https://theresmoretoit-channel.github.io/sv/) · [tr](https://theresmoretoit-channel.github.io/tr/) · [uk](https://theresmoretoit-channel.github.io/uk/) · [vi](https://theresmoretoit-channel.github.io/vi/)
 
-### Videos (207)
+### Videos (208)
 
 - [What Is a Radio Wave Actually Travelling Through?](https://theresmoretoit-channel.github.io/videos/what-is-a-wave-waving/)
 - [Where Does the Fuel Go When a Plane Dumps It?](https://theresmoretoit-channel.github.io/videos/where-does-jet-fuel-go/)
@@ -223,3 +223,4 @@ Videos about questions that sound simple until you look closer.
 - [How Do You Keep Data for Fifty Years?](https://theresmoretoit-channel.github.io/videos/how-do-you-keep-data-for-fifty-years/)
 - [What Do Fireworks Actually Do to Animals?](https://theresmoretoit-channel.github.io/videos/what-fireworks-do-to-animals/)
 - [What Did Berlin Know About Trans People a Century Ago?](https://theresmoretoit-channel.github.io/videos/what-did-berlin-know-about-trans-people-a-century-ago/)
+- [How Do You Hide a Nuclear Test?](https://theresmoretoit-channel.github.io/videos/how-do-you-hide-a-nuclear-test/)
