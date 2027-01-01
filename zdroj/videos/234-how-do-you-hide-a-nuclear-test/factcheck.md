@@ -1,4 +1,3 @@
-<https://www.seattletimes.com/seattle-news/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test/>
 <https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/>
 <https://www.lanl.gov/media/publications/national-security-science/0720-the-trinity-test>
 <https://www.lanl.gov/media/publications/national-security-science/0720-why-wasnt-little-boy-tested>
