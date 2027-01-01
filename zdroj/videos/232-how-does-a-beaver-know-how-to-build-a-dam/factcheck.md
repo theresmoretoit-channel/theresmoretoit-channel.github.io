@@ -1,0 +1,16 @@
+<https://www.persee.fr/doc/revec_0040-3865_1967_num_21_4_4506>
+<https://amp.cbc.ca/lite/story/1.4850769>
+<https://bioone.org/journals/wildlife-biology/volume-2020/issue-3/wlb.00734/Food-caching-behavior-of-the-Eurasian-beaver-in-northern-Europe/10.2981/wlb.00734.full>
+<https://pmc.ncbi.nlm.nih.gov/articles/PMC5773300/>
+<https://doi.org/10.1139/z90-334>
+<https://doi.org/10.1139/z92-232>
+<https://doi.org/10.2307/1381919>
+<https://mspace.lib.umanitoba.ca/handle/1993/20621>
+<https://doi.org/10.1139/z89-147>
+<https://rcin.org.pl/ibs/Content/11814/PDF/BI002_2613_Cz-40-2_Acta-T37-nr38-403-411_o.pdf>
+<https://www.biorxiv.org/content/10.1101/2024.10.21.619304.full.pdf>
+<https://www.martinezbeavers.org/wp-content/uploads/2014/01/James-and-Lanman-Novel-physical-evidence-that-beaver-historically-were-native-to-the-Sierra-Nevada-Calif-Fish-Game-2012-982.pdf>
+<https://english.radio.cz/node/8841536>
+<https://www.ceskenoviny.cz/zpravy/v-chko-brdy-postavil-hraze-bobr-usetril-tak-penize-na-revitalizaci-klabavy/2626090>
+<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7403313/>
+<https://ct24.ceskatelevize.cz/clanek/regiony/bobr-v-brdech-vytvoril-mokrad-usetril-statu-miliony-357585>
